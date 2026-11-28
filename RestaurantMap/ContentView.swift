@@ -10,6 +10,7 @@ struct ContentView: View {
     /// 아이폰 듀오를 폈을 때 결과 쪽에 띄울 식당 (→ Views/FoldPanes.swift).
     @State private var foldPick = FoldRestaurantPick()
     @Environment(\.foldLayout) private var fold
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @State private var purchases = Purchases.shared
     /// 구독 6개월째 · 갱신 7일 전의 '평생으로 바꾸기' 제안 (→ LeeoGraduation).
     @State private var showsGraduation = false
@@ -26,7 +27,7 @@ struct ContentView: View {
         TabView(selection: $selectedTab) {
             // 아이폰 듀오를 펴면 왼쪽(세로면 아래)에 이 탭, 오른쪽(위)에 고른 식당 또는 취향이 선다.
             // 접혀 있거나 보통 아이폰이면 `FoldTab` 은 이 탭만 그린다. 지금 화면 그대로.
-            FoldTab { MapView(restaurants: restaurants, ranks: restaurants.regularRanks()) }
+            FoldTab { mapTab(restaurants) }
                 .tabItem {
                     Label("지도", systemImage: "map")
                 }
@@ -103,6 +104,18 @@ struct ContentView: View {
             guard due, !showsGraduation, router.restaurantID == nil else { return }
             purchases.markGraduationOffered()
             showsGraduation = true
+        }
+    }
+}
+
+extension ContentView {
+    /// 지도 탭. 아이패드의 넓은 창이면 목록과 큰 지도를 나란히 (→ Views/IPadMapSplit.swift).
+    @ViewBuilder
+    private func mapTab(_ restaurants: [Restaurant]) -> some View {
+        if IPadMapSplit.fits(sizeClass) {
+            IPadMapSplit(restaurants: restaurants, ranks: restaurants.regularRanks())
+        } else {
+            MapView(restaurants: restaurants, ranks: restaurants.regularRanks())
         }
     }
 }

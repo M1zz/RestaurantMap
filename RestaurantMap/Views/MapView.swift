@@ -105,6 +105,8 @@ struct MapView: View {
     let restaurants: [Restaurant]
     /// 나의 미슐랭 순위 (→ Regular.swift). 부르는 쪽이 한 번 세어 넘긴다.
     var ranks: [PersistentIdentifier: Int] = [:]
+    /// 아이패드에서 사이드바 목록과 함께 설 때 고른 식당 (→ IPadMapSplit). 혼자 서면 nil.
+    var focus: Binding<PersistentIdentifier?>? = nil
 
     @StateObject private var locationDelegate = LocationDelegate()
     @State private var position: MapCameraPosition = .userLocation(fallback: .automatic)
@@ -186,8 +188,26 @@ struct MapView: View {
     private func openDetail(_ restaurant: Restaurant) {
         guard !restaurant.isGone else { return }
         if foldPick?.show(restaurant, in: fold) == true { return }
+        // 목록과 함께 서 있으면 처음 누른 핀은 고르기만 한다 (목록이 그 식당으로 간다). 한 번 더 누르면 자세히.
+        if let focus, focus.wrappedValue != restaurant.persistentModelID {
+            focus.wrappedValue = restaurant.persistentModelID
+            return
+        }
         selectedRestaurant = restaurant
         showingDetail = true
+    }
+
+    /// 목록에서 고른 식당으로 지도를 옮긴다.
+    private func moveToFocus(_ id: PersistentIdentifier?) {
+        guard let id, let restaurant = restaurants.first(where: { $0.persistentModelID == id }),
+              !restaurant.isGone, restaurant.coordinate.isMappable else { return }
+        hasInitializedPosition = true  // 내 위치로 처음 옮기는 일이 고른 식당을 덮지 않게
+        withAnimation(reduceMotion ? nil : .easeInOut) {
+            position = .region(MKCoordinateRegion(
+                center: restaurant.coordinate,
+                span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
+            ))
+        }
     }
 
     var body: some View {
@@ -316,6 +336,7 @@ struct MapView: View {
             .sheet(isPresented: $showSettings) {
                 SettingsView()
             }
+            .onChange(of: focus?.wrappedValue) { _, id in moveToFocus(id) }
             .onAppear {
                 logger.info("🚀 MapView appeared")
                 locationDelegate.requestLocation()
@@ -398,7 +419,8 @@ struct MapView: View {
 
             ForEach(savedPins) { restaurant in
                 Annotation(restaurant.name, coordinate: restaurant.coordinate) {
-                    RestaurantPinView(restaurant: restaurant, rank: ranks[restaurant.persistentModelID]) {
+                    RestaurantPinView(restaurant: restaurant, rank: ranks[restaurant.persistentModelID],
+                                      isFocused: focus?.wrappedValue == restaurant.persistentModelID) {
                         openDetail(restaurant)
                     }
                 }
@@ -784,6 +806,8 @@ struct RestaurantPinView: View {
     let restaurant: Restaurant
     /// 나의 미슐랭 순위 (→ Regular.swift). 순위에 없으면 nil.
     var rank: Int? = nil
+    /// 아이패드 목록에서 고른 식당이면 크게, 테두리를 강조 색으로
+    var isFocused = false
     let onTap: () -> Void
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
 
@@ -796,8 +820,9 @@ struct RestaurantPinView: View {
         // 얼마나 자주 갔는지가 한눈에 보이는 도장 (→ VisitStamp.swift). 지도 위라 흰 바탕과 그림자를 깐다.
         VisitStamp(restaurant: restaurant, rank: rank, size: 40)
             .background(.background, in: Circle())
-            .overlay(Circle().stroke(.white, lineWidth: 2))
+            .overlay(Circle().stroke(isFocused ? Color.accentColor : .white, lineWidth: isFocused ? 4 : 2))
             .shadow(radius: 2)
+            .scaleEffect(isFocused ? 1.3 : 1)
         // 색을 구별하기 어려우면 저장한 식당 핀에 책갈피를 달아 검색 결과(파란 핀)와 모양으로도 가른다
         .overlay(alignment: .topTrailing) {
             if differentiateWithoutColor && rank == nil {
@@ -811,6 +836,7 @@ struct RestaurantPinView: View {
         }
         .accessibleTap(onTap)
         .accessibilityLabel(Text(verbatim: restaurant.name))
+        .accessibilityAddTraits(isFocused ? .isSelected : [])
         .accessibilityValue(rank.map { Text("나의 미슐랭 \($0)위") } ?? Text("저장한 식당"))
     }
 }

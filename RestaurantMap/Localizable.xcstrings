@@ -143403,6 +143403,453 @@
           }
         }
       }
+    },
+    "한 번 누르면 지도에서 보여 주고, 한 번 더 누르면 자세히 열어요." : {
+      "comment" : "iPad sidebar footer: tap once to show on map, again to open details",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jedním klepnutím ho uvidíte na mapě, dalším otevřete podrobnosti."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryk én gang for at se det på kortet, og igen for at åbne det."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einmal tippen zeigt es auf der Karte, noch einmal öffnet die Details."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Πατήστε μία φορά για να το δείτε στον χάρτη και ξανά για να το ανοίξετε."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap once to see it on the map. Tap again to open it."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap once to see it on the map. Tap again to open it."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toca una vez para verlo en el mapa y otra vez para abrirlo."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Napauta kerran nähdäksesi sen kartalla ja uudelleen avataksesi sen."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touchez une fois pour le voir sur la carte, une seconde fois pour l’ouvrir."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ketuk sekali untuk melihatnya di peta, ketuk lagi untuk membukanya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tocca una volta per vederlo sulla mappa, di nuovo per aprirlo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1回タップで地図に表示、もう1回で詳細を開きます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "한 번 누르면 지도에서 보여 주고, 한 번 더 누르면 자세히 열어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trykk én gang for å se det på kartet, og igjen for å åpne det."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tik één keer om het op de kaart te zien en nog een keer om het te openen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuknij raz, by zobaczyć miejsce na mapie, i jeszcze raz, by je otworzyć."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toque uma vez para ver no mapa e de novo para abrir."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нажмите один раз, чтобы увидеть место на карте, ещё раз — чтобы открыть его."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryck en gång för att se det på kartan och igen för att öppna det."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แตะครั้งเดียวเพื่อดูบนแผนที่ แตะอีกครั้งเพื่อเปิดรายละเอียด"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haritada görmek için bir kez, açmak için bir kez daha dokunun."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm một lần để xem trên bản đồ, chạm lần nữa để mở chi tiết."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "轻点一次在地图上显示，再点一次打开详情。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "點一下在地圖上顯示，再點一下打開詳細資料。"
+          }
+        }
+      }
+    },
+    "아이패드에서 지도와 목록을 함께" : {
+      "comment" : "Roadmap item: iPad layout",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapa a seznam vedle sebe na iPadu"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kort og liste side om side på iPad"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karte und Liste nebeneinander auf dem iPad"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χάρτης και λίστα δίπλα δίπλα στο iPad"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Map and list side by side on iPad"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Map and list side by side on iPad"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapa y lista juntos en el iPad"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kartta ja luettelo rinnakkain iPadilla"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Carte et liste côte à côte sur iPad"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peta dan daftar berdampingan di iPad"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mappa ed elenco affiancati su iPad"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPadで地図とリストを並べて"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "아이패드에서 지도와 목록을 함께"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kart og liste side om side på iPad"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kaart en lijst naast elkaar op iPad"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapa i lista obok siebie na iPadzie"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapa e lista lado a lado no iPad"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карта и список рядом на iPad"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karta och lista sida vid sida på iPad"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แผนที่และรายการเคียงกันบน iPad"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPad’de harita ve liste yan yana"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bản đồ và danh sách cạnh nhau trên iPad"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 iPad 上并排查看地图和列表"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在 iPad 上並排查看地圖和列表"
+          }
+        }
+      }
+    },
+    "큰 지도 옆에 다녀온 식당을 두고, 목록에서 고르면 지도가 그 집으로 가요. 여행이나 약속 장소를 고를 때 좋아요." : {
+      "comment" : "Roadmap item detail: iPad layout",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vaše restaurace vedle velké mapy: vyberte jednu a mapa se na ni přesune. Hodí se na plánování výletů a schůzek."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dine restauranter ved siden af et stort kort: Vælg en, og kortet hopper derhen. Godt til at planlægge rejser og aftaler."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deine Restaurants neben einer großen Karte: Wähle eins aus und die Karte springt hin. Praktisch für Reisen und Verabredungen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Τα εστιατόριά σας δίπλα σε έναν μεγάλο χάρτη: διαλέξτε ένα και ο χάρτης πηγαίνει εκεί. Ιδανικό για ταξίδια και ραντεβού."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep your restaurants next to a big map. Pick one and the map jumps to it. Great for planning trips and meetups."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep your restaurants next to a big map. Pick one and the map jumps to it. Great for planning trips and meet-ups."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tus restaurantes junto a un mapa grande: elige uno y el mapa va hasta él. Ideal para viajes y quedadas."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ravintolasi ison kartan vieressä: valitse yksi, niin kartta siirtyy sen kohdalle. Kätevä matkoja ja tapaamisia suunnitellessa."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos restaurants à côté d’une grande carte : choisissez-en un et la carte s’y rend. Idéal pour préparer un voyage ou un rendez-vous."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restoranmu di samping peta besar: pilih satu dan peta langsung ke sana. Cocok untuk merencanakan perjalanan atau janji temu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I tuoi ristoranti accanto a una grande mappa: scegline uno e la mappa ti ci porta. Comodo per viaggi e appuntamenti."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大きな地図の横に行ったお店を並べ、リストで選ぶと地図がそのお店へ。旅行や待ち合わせの店選びに便利です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "큰 지도 옆에 다녀온 식당을 두고, 목록에서 고르면 지도가 그 집으로 가요. 여행이나 약속 장소를 고를 때 좋아요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restaurantene dine ved siden av et stort kart: Velg én, så hopper kartet dit. Fint når du planlegger turer og avtaler."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je restaurants naast een grote kaart: kies er een en de kaart springt ernaartoe. Handig voor reizen en afspraken."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Twoje restauracje obok dużej mapy: wybierz jedną, a mapa do niej przejdzie. Przydaje się przy planowaniu wyjazdów i spotkań."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seus restaurantes ao lado de um mapa grande: escolha um e o mapa vai até ele. Ótimo para viagens e encontros."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши рестораны рядом с большой картой: выберите один, и карта покажет его. Удобно для поездок и встреч."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dina restauranger bredvid en stor karta: välj en så hoppar kartan dit. Smidigt när du planerar resor och träffar."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "วางร้านที่เคยไปไว้ข้างแผนที่ใหญ่ เลือกจากรายการแล้วแผนที่จะพาไปที่ร้านนั้น เหมาะกับการวางแผนเที่ยวหรือนัดเจอ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restoranların büyük bir haritanın yanında: birini seç, harita oraya gitsin. Gezi ve buluşma planlarken çok işe yarar."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt các quán đã ghé cạnh bản đồ lớn, chọn một quán là bản đồ chuyển đến đó. Tiện khi lên kế hoạch đi chơi hay hẹn gặp."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大地图旁边列出去过的餐厅，在列表里选一家，地图就跳到那里。规划旅行或约饭时很方便。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "大地圖旁邊列出去過的餐廳，在列表中選一家，地圖就跳到那裡。安排旅行或約吃飯時很方便。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"
