@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """App Store 마케팅 스크린샷: 원본 캡처 + 헤드라인 → HTML → 헤드리스 Chrome (appstore-assets 스킬).
 
-사용법: python3 scripts/make_marketing_screenshots.py [언어 ...]   (없으면 전부)
+사용법: python3 scripts/make_marketing_screenshots.py [--ipad] [언어 ...]   (없으면 전부)
+  --ipad  iPad 13" 판: raw/ipad/<언어>/ → marketing/<로케일>/ipad-NN-….png (2064x2752)
+          원본은 scripts/capture_ipad_screenshots.sh 가 찍는다. 장면으로 띄울 수 있는 4장만(방문 기록 추가 화면은 뺀다).
 
 자리
   docs/screenshots/raw/<언어>/NN-….png          원본 캡처 (1320x2868, 스토어에 안 올라감)
@@ -86,6 +88,9 @@ PHONE_FIRST = '<div class="wrap"><div class="phone"><img src="{img}"></div></div
 HTML = '<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'
 
 
+PREFIX = ""   # 제출본 파일 이름 앞. iPad 판은 "ipad-" (→ use_ipad)
+
+
 def raw_for(lang, fname):
     p = RAW / lang / fname
     return p if p.exists() else RAW / fname
@@ -102,10 +107,10 @@ def main(langs):
             src = raw_for(lang, fname)
             assert src.exists(), f"원본 없음: {src}"
             tpl = PHONE_FIRST if layout == "text-bottom" else TEXT_FIRST
-            css = BASE_CSS % vals + LAYOUTS[layout] % vals if "%(" in LAYOUTS[layout] else BASE_CSS % vals + LAYOUTS[layout]
+            css = BASE_CSS % vals + (LAYOUTS[layout] % vals if "%(" in LAYOUTS[layout] else LAYOUTS[layout])
             html = tmp / f"{lang}-{fname}.html"
             html.write_text(HTML.format(lang=lang, css=css, body=tpl.format(h=h, s=s, img=src.as_uri())), encoding="utf-8")
-            out = out_dir / fname
+            out = out_dir / (PREFIX + fname)
             # Chrome 은 그림을 다 쓰고도 안 끝나거나, 아무것도 안 그리고 끝날 때가 있다.
             # 파일이 생기고 크기가 멈추면 다 된 것으로 보고 닫는다. 세 번까지 한다.
             for _ in range(3):
@@ -133,5 +138,62 @@ def main(langs):
             print("rendered", out.relative_to(ROOT))
 
 
+# iPad 13" 판. 문구는 아이폰과 같고, 캔버스 · 기기 테두리 · 배치만 다르다.
+IPAD_W, IPAD_H = 2064, 2752
+IPAD_SHOTS = ["01-map.png", "02-list.png", "03-detail.png", "05-profile.png"]
+IPAD_CSS = """
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { width:%(W)dpx; height:%(H)dpx; overflow:hidden; }
+body { background:%(bg)s; font-family:"SF Pro Display", -apple-system, "Hiragino Sans", "PingFang SC", sans-serif; position:relative; }
+.headline { font-size:128px; font-weight:800; color:%(ink)s; letter-spacing:-3px; line-height:1.18; text-wrap:balance; text-align:center; padding:0 150px; }
+.sub { font-size:62px; font-weight:500; color:%(sub)s; letter-spacing:-1px; line-height:1.35; text-wrap:balance; text-align:center; padding:0 180px; margin-top:44px; }
+:lang(ko) .headline, :lang(ko) .sub { word-break:keep-all; }
+:lang(ko) body, body:lang(ko) { font-family:"SF Pro Display", "Apple SD Gothic Neo", sans-serif; }
+body:lang(zh-Hant) { font-family:"SF Pro Display", "PingFang TC", sans-serif; }
+body:lang(ja) { font-family:"SF Pro Display", "Hiragino Sans", sans-serif; }
+.wrap { display:flex; justify-content:center; }
+.phone { background:%(frame)s; border-radius:96px; border:3px solid %(rim)s; padding:36px;
+  box-shadow: 60px 90px 140px rgba(0,0,0,.22), 20px 30px 50px rgba(0,0,0,.12); }
+.phone img { width:100%%; display:block; border-radius:62px; }
+"""
+IPAD_LAYOUTS = {
+    "hero-bleed":  ".headline { margin-top:230px; } .wrap { margin-top:110px; } .phone { width:1660px; }",
+    "left-text":   ".headline { margin-top:230px; } .wrap { margin-top:110px; perspective:3600px; } .phone { width:1560px; transform:rotateY(-12deg) rotateX(3deg); }",
+    "text-bottom": ".wrap { margin-top:150px; perspective:3600px; } .phone { width:1440px; transform:rotateY(10deg) rotateX(2deg); } .headline { margin-top:110px; }",
+    "flat-rotate": ".headline { margin-top:230px; } .wrap { margin-top:130px; } .phone { width:1580px; transform:rotate(-4deg); }",
+    "dark": """body { background:%(dark_bg)s; } .headline { color:%(dark_ink)s; margin-top:230px; } .sub { color:%(dark_sub)s; }
+.wrap { margin-top:110px; } .phone { width:1660px; border-color:#48484e; box-shadow: 0 0 200px %(glow)s, 40px 70px 120px rgba(0,0,0,.55); }""",
+}
+
+
+# iPad 상태 막대의 날짜 · 앱 이름은 앱 언어가 아니라 시뮬레이터 시스템 언어(한국어)로 찍힌다.
+# 다른 언어 그림에 한글이 섞이지 않게 위 줄을 잘라 내고 쓴다 (원본은 그대로 둔다).
+IPAD_STATUS_BAR = 56
+_cropped = pathlib.Path(tempfile.mkdtemp())
+
+
+def raw_for_ipad(lang, fname):
+    from PIL import Image
+    src = RAW / lang / fname
+    assert src.exists(), f"원본 없음: {src}"
+    out = _cropped / f"{lang}-{fname}"
+    im = Image.open(src).convert("RGB")
+    im.crop((0, IPAD_STATUS_BAR, im.width, im.height)).save(out)
+    return out
+
+
+def use_ipad():
+    """전역 설정을 iPad 판으로 바꾼다. main() 은 그대로 쓴다."""
+    global W, H, RAW, SHOTS, BASE_CSS, LAYOUTS, PREFIX, raw_for
+    W, H, RAW = IPAD_W, IPAD_H, RAW / "ipad"
+    SHOTS = [s for s in SHOTS if s[0] in IPAD_SHOTS]
+    BASE_CSS, LAYOUTS, PREFIX = IPAD_CSS, IPAD_LAYOUTS, "ipad-"
+    raw_for = raw_for_ipad
+
+
 if __name__ == "__main__":
-    main(sys.argv[1:] or list(STORE))
+    args = sys.argv[1:]
+    if "--ipad" in args:
+        args.remove("--ipad")
+        use_ipad()
+    main(args or list(STORE))
