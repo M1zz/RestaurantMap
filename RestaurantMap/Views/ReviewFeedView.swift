@@ -173,10 +173,6 @@ struct ReviewFeedView: View {
                     others
                 } header: {
                     Text("다른 단골들의 후기", comment: "Section: reviews posted by other regulars")
-                } footer: {
-                    if store.phase == .loaded {
-                        Text("네 번 넘게 간 단골만 후기를 올릴 수 있어요. 한 번 가 보고 쓴 글은 여기 없어요.")
-                    }
                 }
             }
         }
@@ -205,8 +201,8 @@ struct ReviewFeedView: View {
         case .loaded:
             if store.visible.isEmpty {
                 status("아직 후기가 없어요",
-                       myRegulars.isEmpty ? "같은 집을 네 번 가면 단골이 되고, 단골 후기를 올릴 수 있어요."
-                                          : "내 단골집 후기를 처음으로 올려 보세요.",
+                       // 단골이 되는 법은 위 '내 단골집' 칸이 이미 말한다 — 여기서 되풀이하지 않는다
+                       myRegulars.isEmpty ? nil : "내 단골집 후기를 처음으로 올려 보세요.",
                        symbol: "heart.circle", retries: false)
             }
             ForEach(store.visible) { review in
@@ -237,11 +233,13 @@ struct ReviewFeedView: View {
         }
     }
 
-    private func status(_ title: LocalizedStringKey, _ detail: LocalizedStringKey, symbol: String, retries: Bool) -> some View {
+    private func status(_ title: LocalizedStringKey, _ detail: LocalizedStringKey?, symbol: String, retries: Bool) -> some View {
         VStack(spacing: 6) {
             Image(systemName: symbol).font(.title2).foregroundStyle(.secondary).accessibilityHidden(true)
             Text(title).font(.subheadline.weight(.semibold))
-            Text(detail).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            if let detail {
+                Text(detail).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
+            }
             if retries {
                 Button("다시 불러오기") { Task { await store.load() } }
                     .font(.subheadline)

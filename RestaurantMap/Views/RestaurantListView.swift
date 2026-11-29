@@ -176,70 +176,73 @@ struct RestaurantListView: View {
 
         NavigationStack {
             List {
-                // 내 이름을 건 맛집 — 방문마다 매긴 100점 점수의 평균이 가장 높은 여섯 곳
-                Section {
-                    if signature.isEmpty {
-                        Text(isFiltering ? "찾는 식당이 없습니다" : "방문에 100점 점수를 매기면 평균이 가장 높은 여섯 곳이 여기 올라와요.")
-                            .foregroundStyle(.secondary)
-                    } else {
-                        ForEach(signature, id: \.restaurant.persistentModelID) { entry in
-                            SignatureRow(restaurant: entry.restaurant, rank: entry.rank)
-                                .contentShape(Rectangle())
-                                .accessibleTap { openDetail(entry.restaurant) }
+                // 식당이 하나도 없으면 칸을 그리지 않는다 — 아래 덮개의 빈 화면 안내 하나만 보인다
+                if !restaurants.isEmpty {
+                    // 내 이름을 건 맛집 — 방문마다 매긴 100점 점수의 평균이 가장 높은 여섯 곳
+                    Section {
+                        if signature.isEmpty {
+                            Text(isFiltering ? "찾는 식당이 없습니다" : "방문에 100점 점수를 매기면 평균이 가장 높은 여섯 곳이 여기 올라와요.")
+                                .foregroundStyle(.secondary)
+                        } else {
+                            ForEach(signature, id: \.restaurant.persistentModelID) { entry in
+                                SignatureRow(restaurant: entry.restaurant, rank: entry.rank)
+                                    .contentShape(Rectangle())
+                                    .accessibleTap { openDetail(entry.restaurant) }
+                            }
                         }
-                    }
-                } header: {
-                    HStack {
-                        Image(systemName: "signature")
-                            .foregroundStyle(.orange)
-                            .accessibilityHidden(true)
-                        Text(verbatim: SignatureList.title(signatureName))
-                        Spacer()
-                        Button("이름 붙이기") {
-                            signatureDraft = signatureName
-                            editingSignatureName = true
+                    } header: {
+                        HStack {
+                            Image(systemName: "signature")
+                                .foregroundStyle(.orange)
+                                .accessibilityHidden(true)
+                            Text(verbatim: SignatureList.title(signatureName))
+                            Spacer()
+                            Button("이름 붙이기") {
+                                signatureDraft = signatureName
+                                editingSignatureName = true
+                            }
+                            .font(.body)
+                            .textCase(nil)
                         }
-                        .font(.body)
-                        .textCase(nil)
+                        .font(.headline)
+                    } footer: {
+                        Text("다녀온 횟수와 상관없이, 내가 매긴 점수의 평균으로만 줄 세워요.")
+                            .font(.body)
                     }
-                    .font(.headline)
-                } footer: {
-                    Text("다녀온 횟수와 상관없이, 내가 매긴 점수의 평균으로만 줄 세워요.")
-                        .font(.body)
-                }
 
-                // 나의 미슐랭 — 자주 간 집을 앱이 줄 세운다
-                Section {
-                    if michelin.isEmpty {
-                        michelinEmptyRow
-                    } else {
-                        rows(michelin, ranks: ranks)
+                    // 나의 미슐랭 — 자주 간 집을 앱이 줄 세운다
+                    Section {
+                        if michelin.isEmpty {
+                            michelinEmptyRow
+                        } else {
+                            rows(michelin, ranks: ranks)
+                        }
+                    } header: {
+                        sectionHeader("나의 미슐랭", symbol: "crown.fill", tint: .yellow, count: michelin.count)
+                    } footer: {
+                        Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
+                            .font(.caption2)
                     }
-                } header: {
-                    sectionHeader("나의 미슐랭", symbol: "crown.fill", tint: .yellow, count: michelin.count)
-                } footer: {
-                    Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
-                        .font(.caption2)
-                }
 
-                Section {
-                    if visited.isEmpty {
-                        emptyRow(isFiltering ? "찾는 식당이 없습니다" : "아직 방문한 식당이 없습니다")
-                    } else {
-                        rows(visited, ranks: ranks)
+                    Section {
+                        if visited.isEmpty {
+                            emptyRow(isFiltering ? "찾는 식당이 없습니다" : "아직 방문한 식당이 없습니다")
+                        } else {
+                            rows(visited, ranks: ranks)
+                        }
+                    } header: {
+                        sectionHeader("가본 곳", symbol: "checkmark.circle.fill", tint: .green, count: visited.count)
                     }
-                } header: {
-                    sectionHeader("가본 곳", symbol: "checkmark.circle.fill", tint: .green, count: visited.count)
-                }
 
-                Section {
-                    if wishlist.isEmpty {
-                        emptyRow(isFiltering ? "찾는 식당이 없습니다" : "아직 가보고 싶은 식당이 없습니다")
-                    } else {
-                        rows(wishlist, ranks: ranks)
+                    Section {
+                        if wishlist.isEmpty {
+                            emptyRow(isFiltering ? "찾는 식당이 없습니다" : "아직 가보고 싶은 식당이 없습니다")
+                        } else {
+                            rows(wishlist, ranks: ranks)
+                        }
+                    } header: {
+                        sectionHeader("가볼 곳", symbol: "star.circle.fill", tint: .orange, count: wishlist.count)
                     }
-                } header: {
-                    sectionHeader("가볼 곳", symbol: "star.circle.fill", tint: .orange, count: wishlist.count)
                 }
             }
             .navigationTitle("식당 목록")
@@ -487,7 +490,7 @@ struct RestaurantRow: View {
             // 얼마나 자주 갔는지가 한눈에 보이는 도장 (→ VisitStamp.swift)
             VisitStamp(restaurant: restaurant, rank: rank)
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel(rank.map { Text("\($0)위") } ?? Text(verbatim: ""))
+            .accessibilityLabel(Text(verbatim: stampLabel(regular)))
 
             VStack(alignment: .leading, spacing: 6) {
                 // 이름 + 별점
@@ -501,9 +504,10 @@ struct RestaurantRow: View {
                     FractionalStarRatingView(rating: restaurant.averageRating)
                 }
 
-                // 단골 딱지(없으면 음식 종류) + 마지막 방문일 + 다녀온 날 수 (아주 큰 글씨에서는 위아래로)
+                // 도장이 말하지 못하는 딱지(다시 간 집 · 한때 단골, 없으면 음식 종류) + 마지막 방문일 + 다녀온 날 수
+                // (아주 큰 글씨에서는 위아래로)
                 AdaptiveStack(spacing: 8) {
-                    if regular.level > .none {
+                    if regular.level == .returned || regular.isLapsed {
                         RegularBadge(regular: regular)
                     } else {
                         Text(POICategoryMapper.displayName(restaurant.category.isEmpty ? "MKPOICategoryRestaurant" : restaurant.category))
@@ -529,8 +533,8 @@ struct RestaurantRow: View {
                         .foregroundStyle(.secondary)
                     }
 
-                    // 다녀온 날 수
-                    if !restaurant.isWishlist {
+                    // 다녀온 날 수 — 도장에 숫자가 없는 단골 줄에서만. 1~3번은 도장이 숫자를 보인다.
+                    if !restaurant.isWishlist && regular.level >= .regular {
                         HStack(spacing: 2) {
                             Image(systemName: "figure.walk")
                                 .font(.caption2)
@@ -544,6 +548,19 @@ struct RestaurantRow: View {
             }
         }
         .padding(.vertical, 4)
+    }
+
+    /// 도장이 그림으로만 보이는 것(순위 · 단골 단계 · 1~3번의 횟수)을 VoiceOver 에 말로 전한다.
+    private func stampLabel(_ regular: Regular) -> String {
+        var parts: [String] = []
+        if let rank { parts.append(String(localized: "\(rank)위")) }
+        if regular.level >= .regular {
+            // 한때 단골은 오른쪽 딱지가 말한다
+            if !regular.isLapsed { parts.append(regular.title) }
+        } else if !restaurant.isWishlist {
+            parts.append(String(localized: "\(regular.days)회"))
+        }
+        return parts.joined(separator: ", ")
     }
 }
 
