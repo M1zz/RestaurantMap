@@ -781,20 +781,6 @@ struct SearchResultPinView: View {
                         .padding()
                         .frame(maxWidth: .infinity)
                     }
-
-                    Divider()
-
-                    Button {
-                        showingOptions = false
-                    } label: {
-                        HStack {
-                            Image(systemName: "xmark.circle")
-                            Text("닫기")
-                            Spacer()
-                        }
-                        .padding()
-                        .frame(maxWidth: .infinity)
-                    }
                 }
                 .frame(width: 200)
                 .presentationCompactAdaptation(.popover)
@@ -986,21 +972,6 @@ struct POIDetailView: View {
                     .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
             }
-
-            Button {
-                dismiss()
-            } label: {
-                HStack {
-                    Image(systemName: "arrow.counterclockwise")
-                    Text("닫기")
-                }
-                .frame(maxWidth: .infinity)
-                .padding()
-                .background(.blue)
-                .foregroundStyle(.white)
-                .clipShape(RoundedRectangle(cornerRadius: 12))
-            }
-            .padding(.horizontal, 40)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .padding()
@@ -1199,20 +1170,10 @@ struct KakaoPlaceDetailView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     // 장소 이름
-                    VStack(alignment: .leading, spacing: 8) {
-                        Text(place.placeName)
-                            .font(.title2)
-                            .fontWeight(.bold)
-
-                        Text(place.categoryGroupName)
-                            .font(.subheadline)
-                            .padding(.horizontal, 12)
-                            .padding(.vertical, 4)
-                            .background(.blue.opacity(0.1))
-                            .foregroundStyle(.blue)
-                            .clipShape(Capsule())
-                    }
-                    .padding(.horizontal)
+                    Text(place.placeName)
+                        .font(.title2)
+                        .fontWeight(.bold)
+                        .padding(.horizontal)
 
                     Divider()
 

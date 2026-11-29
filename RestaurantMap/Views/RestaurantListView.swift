@@ -223,8 +223,11 @@ struct RestaurantListView: View {
                     } header: {
                         sectionHeader("나의 미슐랭", symbol: "crown.fill", tint: .yellow, count: michelin.count)
                     } footer: {
-                        Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
-                            .font(.caption2)
+                        // 단골집이 올라오면 줄이 규칙을 보여 준다
+                        if michelin.isEmpty {
+                            Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
+                                .font(.caption2)
+                        }
                     }
 
                     Section {
@@ -630,10 +633,6 @@ struct ErrorSheetView: View {
 
                 Text("데이터를 불러올 수 없습니다")
                     .font(.headline)
-
-                Text("다시 시도해주세요")
-                    .font(.subheadline)
-                    .foregroundStyle(.secondary)
 
                 Button("닫기") {
                     dismiss()

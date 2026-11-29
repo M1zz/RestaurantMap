@@ -400,8 +400,6 @@ struct ReviewComposeView: View {
                         TextField("별명", text: $store.nickname)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
-                    } header: {
-                        Text("별명")
                     } footer: {
                         Text("실명 말고 별명을 적어 주세요. \(RegularReview.nicknameLength.lowerBound)~\(RegularReview.nicknameLength.upperBound)자.")
                     }

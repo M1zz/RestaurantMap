@@ -79,14 +79,6 @@ struct MenuDetailView: View {
                         Toggle("대표 메뉴", isOn: $editIsSignature)
                     } else {
                         HStack {
-                            Text("메뉴 이름")
-                                .foregroundStyle(.secondary)
-                            Spacer()
-                            Text(menuItem.name)
-                                .fontWeight(.medium)
-                        }
-
-                        HStack {
                             Text("가격")
                                 .foregroundStyle(.secondary)
                             Spacer()

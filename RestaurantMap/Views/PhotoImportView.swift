@@ -223,9 +223,6 @@ struct PhotoImportView: View {
             Label("불러왔어요", systemImage: "checkmark.circle.fill")
         } description: {
             Text("새 식당 \(result.restaurants)곳, 방문 \(result.visits)번, 사진 \(result.photos)장을 넣었어요.")
-        } actions: {
-            Button("닫기") { dismiss() }
-                .buttonStyle(.borderedProminent)
         }
     }
 

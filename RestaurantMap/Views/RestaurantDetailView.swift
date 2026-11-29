@@ -101,8 +101,6 @@ struct RestaurantDetailView: View {
                     }
                 } header: {
                     Text("메뉴")
-                } footer: {
-                    Text("메뉴마다 사진 · 내 점수 · 또 시킬지를 남길 수 있어요")
                 }
 
                 // 방문 기록 목록
@@ -162,6 +160,21 @@ struct RestaurantDetailView: View {
                             get: { restaurant.foodCategory },
                             set: { restaurant.foodCategory = $0 }
                         ))
+
+                        // 가본 곳 / 가볼 곳
+                        Picker("구분", selection: Binding(
+                            get: { restaurant.listType },
+                            set: { restaurant.listType = $0 }
+                        )) {
+                            ForEach([RestaurantListType.visited, RestaurantListType.wishlist], id: \.self) { type in
+                                HStack {
+                                    Image(systemName: type.icon)
+                                    Text(type.displayName)
+                                }
+                                .tag(type)
+                            }
+                        }
+                        .pickerStyle(.segmented)
                     } else {
                         // 보기 모드
                         LabeledContent("주소", value: restaurant.address)
@@ -188,26 +201,6 @@ struct RestaurantDetailView: View {
                                 .foregroundStyle(.blue)
                             }
                         }
-                    }
-                }
-
-                // 가본곳/가볼곳 구분
-                Section {
-                    if isEditing {
-                        Picker("구분", selection: Binding(
-                            get: { restaurant.listType },
-                            set: { restaurant.listType = $0 }
-                        )) {
-                            ForEach([RestaurantListType.visited, RestaurantListType.wishlist], id: \.self) { type in
-                                HStack {
-                                    Image(systemName: type.icon)
-                                    Text(type.displayName)
-                                }
-                                .tag(type)
-                            }
-                        }
-                        .pickerStyle(.segmented)
-                    } else {
                         LabeledContent("구분") {
                             HStack {
                                 Image(systemName: restaurant.listType.icon)
@@ -215,8 +208,6 @@ struct RestaurantDetailView: View {
                             }
                         }
                     }
-                } header: {
-                    Text("식당 구분")
                 }
 
                 Section("위치") {
@@ -441,8 +432,6 @@ extension RestaurantDetailView {
         } footer: {
             if let hint = regular.nextStep {
                 Text(verbatim: hint)
-            } else {
-                Text("직접 고르지 않아요. 다녀온 날이 쌓이면 앱이 인정해요.")
             }
         }
     }
@@ -485,8 +474,6 @@ extension RestaurantDetailView {
                 }
             } header: {
                 Text("한마디")
-            } footer: {
-                Text("단골이 된 집만 후기를 올릴 수 있어요.")
             }
         }
     }

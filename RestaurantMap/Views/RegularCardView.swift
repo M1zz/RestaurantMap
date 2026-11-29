@@ -43,14 +43,13 @@ struct RegularCardView: View {
             }
 
             HStack(spacing: 8) {
-                HStack(spacing: 3) {
-                    Image(systemName: review.level.symbol).font(.caption2).accessibilityHidden(true)
-                    Text(verbatim: review.level.title).font(.caption.weight(.semibold))
-                }
-                .padding(.horizontal, 8)
-                .padding(.vertical, 3)
-                .background(tint.opacity(0.15), in: Capsule())
-                .foregroundStyle(tint)
+                // 단계 그림은 왼쪽 위 도장이 이미 보여 준다
+                Text(verbatim: review.level.title)
+                    .font(.caption.weight(.semibold))
+                    .padding(.horizontal, 8)
+                    .padding(.vertical, 3)
+                    .background(tint.opacity(0.15), in: Capsule())
+                    .foregroundStyle(tint)
 
                 Text(verbatim: review.visitLine)
                     .font(.caption)

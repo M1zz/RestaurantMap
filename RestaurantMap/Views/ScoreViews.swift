@@ -186,14 +186,11 @@ struct TasteShiftSection: View {
             } header: {
                 Text("내가 느끼는 맛의 변화")
             } footer: {
-                Group {
-                    if changed == 0 {
-                        Text("갈 때마다 맛을 비슷하게 느끼고 있어요.")
-                    } else {
-                        Text("처음 몇 번과 요즘 몇 번에 적은 맛을 견줘요. \(changed)가지가 달라졌어요.")
-                    }
+                // 달라진 맛이 없으면 줄마다 이미 "처음과 비슷해요" 라고 말한다
+                if changed > 0 {
+                    Text("처음 몇 번과 요즘 몇 번에 적은 맛을 견줘요. \(changed)가지가 달라졌어요.")
+                        .font(.body)
                 }
-                .font(.body)
             }
         }
     }

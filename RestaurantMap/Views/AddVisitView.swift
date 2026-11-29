@@ -99,8 +99,6 @@ struct AddVisitView: View {
                         ReorderPicker(value: $wouldOrderAgain)
                     } header: {
                         Text("이 메뉴, 다음에 또 시킬까요?")
-                    } footer: {
-                        Text("메뉴 목록에서 다시 볼 수 있어요")
                     }
                 }
 
@@ -134,10 +132,6 @@ struct AddVisitView: View {
                             }
                             .padding(.vertical, 4)
                         }
-
-                        Text("\(selectedPhotos.count)장의 사진")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
                     }
                 }
 

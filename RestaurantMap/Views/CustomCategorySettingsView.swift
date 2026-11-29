@@ -12,13 +12,7 @@ struct CustomCategorySettingsView: View {
         List {
             Section("기본 제공") {
                 ForEach(FoodCategoryRepository.builtInCategories) { category in
-                    HStack {
-                        Text(category.displayName)
-                        Spacer()
-                        Text("기본")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                    }
+                    Text(category.displayName)
                 }
             }
 

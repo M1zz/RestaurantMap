@@ -62,15 +62,11 @@ struct SettingsView: View {
                     .disabled(restaurants.isEmpty)
                 } header: {
                     Text("데이터 관리")
-                } footer: {
-                    Text("내보내기는 어느 칸이든 무료예요.")
                 }
 
                 // 언어 — 기기와 다른 언어로 이 앱만 쓰기 (→ LeeoKit LeeoLanguageLink)
                 Section {
                     LeeoLanguageLink()
-                } footer: {
-                    Text("기기 언어와 상관없이 이 앱에서 쓸 언어를 고를 수 있어요.")
                 }
 
                 // 나만 쓰기
@@ -155,10 +151,6 @@ struct SettingsView: View {
                         Label("모든 데이터 삭제", systemImage: "trash")
                     }
                     .disabled(backupService.isBackingUp || backupService.isRestoring)
-                } header: {
-                    Text("초기화")
-                } footer: {
-                    Text("모든 가게와 방문 기록이 삭제됩니다. 이 작업은 되돌릴 수 없습니다.")
                 }
 
                 // 지원

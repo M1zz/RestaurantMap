@@ -132,12 +132,6 @@ struct AddRestaurantView: View {
                     TextField("카테고리 (예: 한식, 중식)", text: $category)
                     TextField("전화번호", text: $phoneNumber)
                         .keyboardType(.phonePad)
-
-                    if mapItem != nil || initialName != nil || pickedNearby != nil {
-                        Label("장소 정보에서 자동 입력됨", systemImage: "checkmark.circle.fill")
-                            .font(.caption)
-                            .foregroundStyle(.green)
-                    }
                 }
                 
                 Section("방문 정보") {
@@ -169,10 +163,6 @@ struct AddRestaurantView: View {
                                 }
                             }
                         }
-                    } else {
-                        Text("아직 방문하지 않은 식당입니다")
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
                     }
                 }
 

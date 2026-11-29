@@ -134,10 +134,11 @@ struct GoogleImportView: View {
 
     private var review: some View {
         List {
-            Section {
-                LabeledContent("가져올 곳", value: String(localized: "\(chosen.count)곳"))
-            } footer: {
-                if saveCount < chosen.count {
+            // 고른 수는 오른쪽 위 저장 단추가 말한다 — 무료 한도에 걸려 둘이 다를 때만 보인다
+            if saveCount < chosen.count {
+                Section {
+                    LabeledContent("가져올 곳", value: String(localized: "\(chosen.count)곳"))
+                } footer: {
                     VStack(alignment: .leading, spacing: 8) {
                         Text("무료로는 \(capacity)곳만 더 저장할 수 있어서, 위에서부터 \(capacity)곳만 저장돼요.")
                         Button("Plus로 모두 가져오기") { paywallFeature = .restaurants }
