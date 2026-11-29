@@ -42,25 +42,6 @@ struct SettingsView: View {
         NavigationStack {
             List {
                 plansSection
-                // 데이터 현황
-                Section {
-                    HStack {
-                        Label("저장된 가게", systemImage: "storefront")
-                        Spacer()
-                        Text("\(restaurants.count)개")
-                            .foregroundColor(.secondary)
-                    }
-
-                    HStack {
-                        Label("총 방문 기록", systemImage: "calendar")
-                        Spacer()
-                        Text("\(totalVisitCount)개")
-                            .foregroundColor(.secondary)
-                    }
-                } header: {
-                    Text("데이터 현황")
-                }
-
                 // 데이터 관리
                 Section {
                     NavigationLink {
@@ -180,18 +161,6 @@ struct SettingsView: View {
                     Text("모든 가게와 방문 기록이 삭제됩니다. 이 작업은 되돌릴 수 없습니다.")
                 }
 
-                // 앱 정보
-                Section {
-                    HStack {
-                        Label("버전", systemImage: "info.circle")
-                        Spacer()
-                        Text(appVersion)
-                            .foregroundColor(.secondary)
-                    }
-                } header: {
-                    Text("앱 정보")
-                }
-
                 // 지원
                 Section {
                     // 앞으로 만들 기능 — 원본은 RestaurantMapRoadmap.swift
@@ -214,9 +183,6 @@ struct SettingsView: View {
                         Text("관리자")
                     }
                 }
-
-                // 개발자 문의
-                DeveloperContactSection()
             }
             .onChange(of: masterMode) { _, isOn in
                 guard isOn else { return }
@@ -333,8 +299,6 @@ struct SettingsView: View {
                 Task { await purchases.restore() }
             }
             .disabled(purchases.isWorking)
-        } header: {
-            Text("인생 맛집 Plus · Pro")
         } footer: {
             if let message = purchases.failureMessage {
                 Text(message)
@@ -374,18 +338,6 @@ struct SettingsView: View {
                 Text("저장한 식당에 5분 넘게 머물다 나오면 40분 뒤에 방문 기록을 남기라고 알려 드려요. 위치를 '항상' 허용해야 해요.")
             }
         }
-    }
-
-    // MARK: - Computed Properties
-
-    private var totalVisitCount: Int {
-        restaurants.reduce(0) { $0 + ($1.visits?.count ?? 0) }
-    }
-
-    private var appVersion: String {
-        let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0"
-        let build = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? "1"
-        return "\(version) (\(build))"
     }
 
     // MARK: - Actions
@@ -435,24 +387,6 @@ struct SettingsView: View {
                 resultMessage = success ? String(localized: "모든 데이터가 삭제되었습니다.") : (backupService.errorMessage ?? String(localized: "초기화에 실패했습니다."))
                 showResultAlert = true
             }
-        }
-    }
-}
-
-// MARK: - 개발자 문의
-struct DeveloperContactSection: View {
-    var body: some View {
-        Section {
-            Link(destination: URL(string: "mailto:leeo@kakao.com")!) {
-                Label("이메일로 문의하기", systemImage: "envelope")
-            }
-            Link(destination: URL(string: "https://instagram.com/lee25_ios")!) {
-                Label("인스타그램 DM (@lee25_ios)", systemImage: "paperplane")
-            }
-        } header: {
-            Text("개발자에게 문의")
-        } footer: {
-            Text("버그 제보와 기능 제안을 환영합니다.")
         }
     }
 }

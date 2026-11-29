@@ -944,20 +944,14 @@ struct POIDetailView: View {
     let mapItem: MKMapItem
     let onAddRestaurant: () -> Void
     @Environment(\.dismiss) private var dismiss
-    @State private var isLoading = true
-    @State private var hasError = false
 
     var body: some View {
         NavigationStack {
             Group {
-                if hasError {
-                    // 오류 발생 시
+                // 최소한의 정보도 없으면 오류로 보인다
+                if mapItem.name == nil && mapItem.placemark.title == nil {
                     errorView
-                } else if isLoading {
-                    // 로딩 중
-                    loadingView
                 } else {
-                    // 정상 표시
                     contentView
                 }
             }
@@ -974,30 +968,7 @@ struct POIDetailView: View {
                     .accessibilityLabel(Text("닫기"))
                 }
             }
-            .onAppear {
-                // 데이터 검증
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-                    withAnimation {
-                        // 최소한의 정보가 있는지 확인
-                        if mapItem.name == nil && mapItem.placemark.title == nil {
-                            hasError = true
-                        }
-                        isLoading = false
-                    }
-                }
-            }
         }
-    }
-
-    private var loadingView: some View {
-        VStack(spacing: 20) {
-            ProgressView()
-                .scaleEffect(1.5)
-            Text("장소 정보를 불러오는 중...")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
 
     private var errorView: some View {

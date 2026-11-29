@@ -25,7 +25,6 @@ struct AddRestaurantView: View {
     @State private var visitDate = Date()
     @State private var menuItem = "" // 첫 방문 시 먹은 메뉴
     @State private var saveFailed = false
-    @State private var categoryIcon = "fork.knife"
     @State private var foodCategory: FoodCategory = FoodCategoryRepository.builtInCategories[0]
     @State private var listType: RestaurantListType = .visited // 가본곳/가볼곳 구분
 
@@ -52,15 +51,6 @@ struct AddRestaurantView: View {
     private var startsBlank: Bool { mapItem == nil && initialName == nil }
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "AddRestaurant")
-
-    private let iconOptions = [
-        ("fork.knife", String(localized: "포크&나이프")),
-        ("cup.and.saucer.fill", String(localized: "카페")),
-        ("wineglass.fill", String(localized: "술집")),
-        ("birthday.cake.fill", String(localized: "디저트")),
-        ("basket.fill", String(localized: "분식")),
-        ("takeoutbag.and.cup.and.straw.fill", String(localized: "패스트푸드"))
-    ]
 
 
     init(
@@ -190,40 +180,6 @@ struct AddRestaurantView: View {
                     VisitScoreSection(score: $score, stars: rating)
                 }
 
-                Section("카테고리 설정") {
-                    Group {
-                        VStack(alignment: .leading, spacing: 8) {
-                            Text("카테고리 아이콘")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-
-                            ScrollView(.horizontal, showsIndicators: false) {
-                                HStack(spacing: 12) {
-                                    ForEach(iconOptions, id: \.0) { icon, name in
-                                        VStack {
-                                            ZStack {
-                                                Circle()
-                                                    .fill(categoryIcon == icon ? .yellow.opacity(0.3) : .gray.opacity(0.1))
-                                                    .frame(width: 50, height: 50)
-                                                Image(systemName: icon)
-                                                    .font(.system(size: 24))
-                                                    .foregroundStyle(categoryIcon == icon ? .orange : .gray)
-                                            }
-                                            Text(name)
-                                                .font(.caption)
-                                                .foregroundStyle(.secondary)
-                                        }
-                                        .accessibleTap {
-                                            categoryIcon = icon
-                                        }
-                                        .accessibilityAddTraits(categoryIcon == icon ? .isSelected : [])
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-                
                 Section("위치") {
                     Button {
                         showingMap = true
@@ -428,7 +384,7 @@ struct AddRestaurantView: View {
             visitDate: visitDate,
             category: category,
             phoneNumber: phoneNumber,
-            categoryIcon: categoryIcon,
+            categoryIcon: POICategoryMapper.toIcon(category),
             foodCategory: foodCategory,
             listType: listType
         )

@@ -206,8 +206,11 @@ struct RestaurantListView: View {
                         }
                         .font(.headline)
                     } footer: {
-                        Text("다녀온 횟수와 상관없이, 내가 매긴 점수의 평균으로만 줄 세워요.")
-                            .font(.body)
+                        // 비었을 때는 본문이 같은 규칙을 이미 말한다
+                        if !signature.isEmpty {
+                            Text("다녀온 횟수와 상관없이, 내가 매긴 점수의 평균으로만 줄 세워요.")
+                                .font(.body)
+                        }
                     }
 
                     // 나의 미슐랭 — 자주 간 집을 앱이 줄 세운다
@@ -339,8 +342,6 @@ struct RestaurantListView: View {
                 if restaurants.isEmpty {
                     ContentUnavailableView {
                         Label("식당 없음", systemImage: "fork.knife.circle")
-                    } description: {
-                        Text("식당을 추가하여 시작하세요")
                     } actions: {
                         Button("식당 추가") {
                             showingAddSheet = true
@@ -578,36 +579,25 @@ extension View {
 }
 
 
-// MARK: - Restaurant Detail Wrapper with Loading State
+// MARK: - Restaurant Detail Wrapper
 struct RestaurantDetailViewWrapper: View {
     let restaurant: Restaurant
-    @State private var isLoading = true
-    @State private var hasError = false
+    /// 열 때 이미 쓸 수 없는 식당이었나 (지워졌으면 속성을 읽지 않는다)
+    @State private var hasError: Bool
+
+    init(restaurant: Restaurant) {
+        self.restaurant = restaurant
+        _hasError = State(initialValue: restaurant.isGone || restaurant.name.isEmpty)
+    }
 
     var body: some View {
-        Group {
-            if hasError {
-                ErrorSheetView()
-            } else if isLoading {
-                LoadingSheetView()
-            } else if restaurant.isGone {
-                // 이 화면에서 지웠거나 동기화로 지워진 식당 — 닫히는 동안 빈 화면으로 둔다
-                Color.clear
-            } else {
-                RestaurantDetailView(restaurant: restaurant)
-            }
-        }
-        .onAppear {
-            // 데이터 검증
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
-                withAnimation {
-                    // Restaurant 객체가 유효한지 확인 (그 사이 지워졌으면 속성을 읽지 않는다)
-                    if restaurant.isGone || restaurant.name.isEmpty {
-                        hasError = true
-                    }
-                    isLoading = false
-                }
-            }
+        if hasError {
+            ErrorSheetView()
+        } else if restaurant.isGone {
+            // 이 화면에서 지웠거나 동기화로 지워진 식당 — 닫히는 동안 빈 화면으로 둔다
+            Color.clear
+        } else {
+            RestaurantDetailView(restaurant: restaurant)
         }
     }
 }

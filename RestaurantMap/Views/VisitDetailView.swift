@@ -2,64 +2,23 @@ import SwiftUI
 import SwiftData
 import OSLog
 
-// MARK: - Wrapper with Loading Screen
+// MARK: - Wrapper
 struct VisitDetailViewWrapper: View {
     let visit: Visit
-    @State private var isLoading = true
-    @State private var hasError = false
-    @State private var showError = false
+    /// 열 때 이미 쓸 수 없는 방문이었나 (지워졌거나 식당을 잃었다)
+    @State private var hasError: Bool
 
-    private let logger = Logger(subsystem: "com.restaurantmap", category: "VisitDetail")
+    init(visit: Visit) {
+        self.visit = visit
+        _hasError = State(initialValue: visit.isGone || visit.restaurant == nil)
+    }
 
     var body: some View {
-        Group {
-            if showError {
-                ErrorSheetView()
-            } else if isLoading {
-                LoadingSheetView()
-            } else if visit.isGone {
-                // 열려 있는 사이 지워진 방문(식당 지우기 · 동기화) — 읽지 않는다
-                ErrorSheetView()
-            } else {
-                VisitDetailView(visit: visit)
-            }
-        }
-        .onAppear {
-            guard !visit.isGone else { showError = true; isLoading = false; return }
-            logger.info("🔵 VisitDetailViewWrapper.onAppear - 시작")
-            logger.info("  - Visit Date: \(visit.visitDate)")
-            logger.info("  - Visit Rating: \(visit.rating)")
-
-            // 데이터 검증
-            if visit.restaurant == nil {
-                logger.error("❌ visit.restaurant == nil")
-                hasError = true
-            } else {
-                logger.info("  ✅ Restaurant: \(visit.restaurant?.name ?? "Unknown")")
-            }
-
-            // 로딩 화면 표시 시간 증가
-            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-                logger.info("🔵 0.5초 후 - hasError: \(hasError), isLoading: \(isLoading)")
-                withAnimation {
-                    if hasError {
-                        logger.warning("⚠️ 에러로 인해 showError = true")
-                        showError = true
-                    }
-                    isLoading = false
-                }
-            }
-
-            // 하얀 화면 방지: 일정 시간 후에도 로딩 중이면 에러 표시
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
-                if isLoading {
-                    logger.error("❌ 2초 타임아웃 - 강제 에러 표시")
-                    withAnimation {
-                        showError = true
-                        isLoading = false
-                    }
-                }
-            }
+        // 열려 있는 사이 지워진 방문(식당 지우기 · 동기화)도 읽지 않는다
+        if hasError || visit.isGone {
+            ErrorSheetView()
+        } else {
+            VisitDetailView(visit: visit)
         }
     }
 }

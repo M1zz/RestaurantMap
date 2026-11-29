@@ -164,7 +164,6 @@ struct RestaurantDetailView: View {
                         ))
                     } else {
                         // 보기 모드
-                        LabeledContent("식당 이름", value: restaurant.name)
                         LabeledContent("주소", value: restaurant.address)
                         if !restaurant.category.isEmpty {
                             LabeledContent("카테고리", value: POICategoryMapper.displayName(restaurant.category))
@@ -439,8 +438,6 @@ extension RestaurantDetailView {
                     }
                 }
             }
-        } header: {
-            Text("단골 인정")
         } footer: {
             if let hint = regular.nextStep {
                 Text(verbatim: hint)

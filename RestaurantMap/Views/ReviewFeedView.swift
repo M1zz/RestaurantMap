@@ -39,27 +39,6 @@ struct ReviewFeedView: View {
             list
             .navigationTitle("단골 후기")
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    Menu {
-                        if myRegulars.isEmpty {
-                            Text("단골(네 번)이 되면 후기를 올릴 수 있어요")
-                        } else {
-                            Section("후기를 올릴 단골집") {
-                                ForEach(myRegulars) { restaurant in
-                                    Button {
-                                        composing = restaurant
-                                    } label: {
-                                        Label(restaurant.name,
-                                              systemImage: restaurant.sharedReviewID == nil ? "square.and.pencil" : "checkmark.circle")
-                                    }
-                                }
-                            }
-                        }
-                    } label: {
-                        Image(systemName: "square.and.pencil")
-                    }
-                    .accessibilityLabel(Text("단골 후기 올리기"))
-                }
                 ToolbarItem(placement: .navigationBarLeading) {
                     Menu {
                         Button {

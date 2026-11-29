@@ -18,7 +18,6 @@ struct AddVisitView: View {
     @State private var saveFailed = false
     @State private var menuItem = "" // 먹은 메뉴 이름 (텍스트)
     @State private var selectedMenu: MenuItem? // 선택한 메뉴 (등록된 메뉴 중)
-    @State private var showingAddMenu = false // 메뉴 추가 시트 표시 여부
     @State private var selectedPhotos: [UIImage] = [] // 선택한 사진들
     /// 먹은 메뉴를 다음에 또 시킬지 (메뉴에 남긴다). nil 은 안 정함.
     @State private var wouldOrderAgain: Bool?
@@ -86,30 +85,11 @@ struct AddVisitView: View {
                     if selectedMenu == nil {
                         TextField("먹은 메뉴 (예: 불고기정식, 마르게리따 피자)", text: $menuItem)
                     }
-
-                    // 메뉴가 하나도 없을 때 메뉴 추가 버튼
-                    if restaurant.menus?.isEmpty ?? true {
-                        Button {
-                            showingAddMenu = true
-                        } label: {
-                            HStack {
-                                Image(systemName: "plus.circle.fill")
-                                    .foregroundStyle(.blue)
-                                Text("메뉴 등록하러 가기")
-                                    .foregroundStyle(.blue)
-                            }
-                        }
-                    }
                 } header: {
                     HStack {
                         Text("메뉴")
                         Text("*")
                             .foregroundStyle(.red)
-                    }
-                } footer: {
-                    if restaurant.menus?.isEmpty ?? true {
-                        Text("이 식당에 등록된 메뉴가 없습니다. 메뉴를 먼저 등록하거나 직접 입력하세요.")
-                            .foregroundStyle(.secondary)
                     }
                 }
 
@@ -188,9 +168,6 @@ struct AddVisitView: View {
                     }
                     .disabled(selectedMenu == nil && menuItem.trimmingCharacters(in: .whitespaces).isEmpty)
                 }
-            }
-            .sheet(isPresented: $showingAddMenu) {
-                AddMenuView(restaurant: restaurant)
             }
         }
     }
