@@ -69,6 +69,17 @@ struct ContentView: View {
                 ErrorSheetView()
             }
         }
+        // 세끼가 넘긴 끼니: 그 자리에 저장해 둔 식당이 있으면 방문을, 없으면 식당을 날짜가 채워진 채로 연다 (→ VisitDraft)
+        .onOpenURL { url in
+            if let draft = VisitDraft(url: url) { router.visitDraft = draft }
+        }
+        .sheet(item: $router.visitDraft) { draft in
+            if let saved = draft.savedRestaurant(in: restaurants) {
+                AddVisitView(restaurant: saved, handoffDate: draft.date)
+            } else {
+                AddRestaurantView(coordinate: draft.coordinate, visitDate: draft.date)
+            }
+        }
         .onChange(of: router.restaurantID) { _, id in
             openedRestaurant = id.flatMap { modelContext.model(for: $0) as? Restaurant }
                 .map { found in restaurants.contains { $0 === found } } ?? false

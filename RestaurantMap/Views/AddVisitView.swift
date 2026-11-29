@@ -7,8 +7,10 @@ struct AddVisitView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.dismiss) private var dismiss
     let restaurant: Restaurant
+    /// 다른 앱(세끼)이 넘긴 끼니로 열었는가. 그러면 어느 식당에 남기는지 맨 위에 보여 준다.
+    private let showsRestaurant: Bool
 
-    @State private var visitDate = Date()
+    @State private var visitDate: Date
     @State private var notes = ""
     @State private var rating = 3
     /// 100점 점수 (→ VisitScore.swift). nil 은 매기지 않음.
@@ -27,10 +29,19 @@ struct AddVisitView: View {
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "AddVisit")
 
+    init(restaurant: Restaurant, handoffDate: Date? = nil) {
+        self.restaurant = restaurant
+        showsRestaurant = handoffDate != nil
+        _visitDate = State(initialValue: handoffDate ?? Date())
+    }
+
     var body: some View {
         NavigationStack {
             Form {
                 Section("방문 정보") {
+                    if showsRestaurant {
+                        LabeledContent("식당", value: restaurant.name)
+                    }
                     DatePicker("방문 날짜", selection: $visitDate, displayedComponents: .date)
 
                     VStack(alignment: .leading, spacing: 8) {

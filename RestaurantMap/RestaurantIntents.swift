@@ -26,6 +26,52 @@ final class RestaurantRouter {
     var restaurantID: PersistentIdentifier?
     /// 다녀온 뒤 알림을 눌러 들어온 식당 이름. ContentView 가 찾아서 `restaurantID` 로 바꾼다.
     var pendingName: String?
+    /// 세끼가 넘긴 끼니. ContentView 가 그날 날짜를 채운 입력 화면을 열고 비운다.
+    var visitDraft: VisitDraft?
+}
+
+/// 세끼에서 밖에서 먹은 끼니를 넘겨받는다: `com.ysoup.restaurantmap://handoff/visit?date=2026-11-30&lat=37.5&lon=127.0`.
+/// 받은 값으로 바로 저장하지 않는다. 먹은 자리에 저장해 둔 식당이 있으면 그 집의 '방문 기록 추가' 를,
+/// 없으면 그 자리 근처 식당을 보여 주는 '식당 추가' 를 날짜가 채워진 채로 열 뿐이고, 저장은 사용자가 누른다.
+struct VisitDraft: Identifiable {
+    let id = UUID()
+    let date: Date
+    /// 먹은 자리. 세끼가 자리를 남기지 않은 끼니면 nil.
+    let coordinate: CLLocationCoordinate2D?
+
+    init?(url: URL) {
+        guard url.scheme?.lowercased() == "com.ysoup.restaurantmap", url.host == "handoff", url.path == "/visit",
+              let items = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems else { return nil }
+        func value(_ name: String) -> String? { items.first { $0.name == name }?.value }
+
+        let formatter = DateFormatter()
+        formatter.calendar = Calendar(identifier: .gregorian)
+        formatter.locale = Locale(identifier: "en_US_POSIX")
+        formatter.dateFormat = "yyyy-MM-dd"
+        // 날짜가 없거나 이상하면(형식 · 1970년 이전 · 내일보다 뒤) 넘겨받지 않는다.
+        guard let text = value("date"), text.count == 10, let date = formatter.date(from: text),
+              date.timeIntervalSince1970 >= 0, date < Date.now.addingTimeInterval(86_400) else { return nil }
+        self.date = date
+
+        // 자리는 있으면 쓰고, 지도에 찍을 수 없는 값이면 버린다.
+        if let latitude = value("lat").flatMap({ Double($0) }), let longitude = value("lon").flatMap({ Double($0) }),
+           latitude.isFinite, longitude.isFinite, abs(latitude) <= 90, abs(longitude) <= 180 {
+            coordinate = CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+        } else {
+            coordinate = nil
+        }
+    }
+
+    /// 먹은 자리에서 100m 안에 저장해 둔 가장 가까운 식당.
+    func savedRestaurant(in restaurants: [Restaurant]) -> Restaurant? {
+        guard let coordinate else { return nil }
+        let here = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
+        return restaurants
+            .filter { $0.latitude.isFinite && $0.longitude.isFinite }
+            .map { (restaurant: $0, distance: CLLocation(latitude: $0.latitude, longitude: $0.longitude).distance(from: here)) }
+            .filter { $0.distance < 100 }
+            .min { $0.distance < $1.distance }?.restaurant
+    }
 }
 
 extension PersistentIdentifier {

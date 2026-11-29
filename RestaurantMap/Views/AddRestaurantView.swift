@@ -59,8 +59,11 @@ struct AddRestaurantView: View {
         initialName: String? = nil,
         initialAddress: String? = nil,
         initialPhone: String? = nil,
-        initialCategory: String? = nil
+        initialCategory: String? = nil,
+        visitDate: Date? = nil
     ) {
+        // 다른 앱(세끼)이 넘긴 끼니면 그날로 연다
+        if let visitDate { _visitDate = State(initialValue: visitDate) }
         self.coordinate = coordinate
         self.mapItem = mapItem
         self.initialName = initialName
