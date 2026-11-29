@@ -40,7 +40,7 @@ extension RestaurantMapSpec {
               title: NSLocalizedString("공유 버튼으로 맛집 담기", comment: "Roadmap item: save places from the share sheet"),
               detail: NSLocalizedString("인스타, 릴스, 블로그, 지도 앱에서 공유를 누르면 글 속 가게를 찾아 링크와 함께 가볼 곳에 담아요.", comment: "Roadmap item detail: save from share sheet")),
 
-        .init(id: "ipad", status: .building,
+        .init(id: "ipad", status: .shipped("2026.48.1"),
               title: NSLocalizedString("아이패드에서 지도와 목록을 함께", comment: "Roadmap item: iPad layout"),
               detail: NSLocalizedString("큰 지도 옆에 다녀온 식당을 두고, 목록에서 고르면 지도가 그 집으로 가요. 여행이나 약속 장소를 고를 때 좋아요.", comment: "Roadmap item detail: iPad layout")),
 

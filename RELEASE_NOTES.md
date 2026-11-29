@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.48.1
+
+### 앱스토어 (한국어)
+
+이제 아이패드에서도 쓸 수 있어요
+큰 지도 옆에 내 식당 목록이 함께 보여요
+식당과 방문 기록이 기다림 없이 바로 열려요
+화면마다 겹치던 말을 덜어 더 깔끔해졌어요
+
+### 앱스토어 (English)
+
+Now available on iPad
+Your places sit beside a big map
+Places and visits open instantly
+Cleaner screens with less repetition
+
+### 앱스토어 (en-GB)
+
+Now available on iPad
+Your places sit beside a big map
+Places and visits open instantly
+Cleaner screens with less repetition
+
+### 앱스토어 (日本語)
+
+iPadでも使えるようになりました
+大きな地図の横にお店リストを表示
+お店や来店記録がすぐに開きます
+重複した表示を減らしてすっきり
+
+### 앱스토어 (简体中文)
+
+现在也能在 iPad 上使用
+大地图旁边就是你的餐厅列表
+餐厅和到访记录秒开，无需等待
+去掉重复的文字，界面更清爽
+
+### 앱스토어 (繁體中文)
+
+現在也能在 iPad 上使用
+大地圖旁邊就是你的餐廳清單
+餐廳和造訪紀錄秒開，不用等待
+拿掉重複的文字，畫面更清爽
+
+### 앱스토어 (Русский)
+
+Теперь и на iPad
+Ваши места рядом с большой картой
+Рестораны и визиты открываются сразу
+Экраны чище, без повторов
+
+### 앱스토어 (Español)
+
+Ya disponible en iPad
+Tus sitios junto a un mapa grande
+Sitios y visitas se abren al instante
+Pantallas más limpias, sin repeticiones
+
+### 앱스토어 (Deutsch)
+
+Jetzt auch auf dem iPad
+Deine Orte neben einer großen Karte
+Orte und Besuche öffnen sofort
+Aufgeräumter, ohne Doppeltes
+
+### 앱스토어 (Français)
+
+Disponible sur iPad
+Vos adresses à côté d’une grande carte
+Adresses et visites s’ouvrent aussitôt
+Des écrans plus nets, sans répétitions
+
+### 앱스토어 (Italiano)
+
+Ora disponibile su iPad
+I tuoi posti accanto a una grande mappa
+Locali e visite si aprono subito
+Schermate più pulite, senza ripetizioni
+
+### 앱스토어 (pt-BR)
+
+Agora também no iPad
+Seus lugares ao lado de um mapa grande
+Lugares e visitas abrem na hora
+Telas mais limpas, sem repetição
+
+### 앱스토어 (ไทย)
+
+ใช้บน iPad ได้แล้ว
+รายการร้านอยู่ข้างแผนที่ใหญ่
+เปิดร้านและบันทึกการไปได้ทันที
+หน้าจอสะอาดขึ้น ไม่มีคำซ้ำ
+
+### 앱스토어 (Tiếng Việt)
+
+Giờ đã dùng được trên iPad
+Danh sách quán nằm cạnh bản đồ lớn
+Mở quán và lượt ghé ngay lập tức
+Màn hình gọn hơn, bớt lặp lại
+
+### 앱스토어 (Čeština)
+
+Nově i na iPadu
+Vaše podniky vedle velké mapy
+Podniky a návštěvy se otevřou hned
+Čistší obrazovky bez opakování
+
+### 앱스토어 (Dansk)
+
+Nu også på iPad
+Dine steder ved siden af et stort kort
+Steder og besøg åbner med det samme
+Renere skærme uden gentagelser
+
+### 앱스토어 (Ελληνικά)
+
+Τώρα και στο iPad
+Τα μέρη σας δίπλα σε μεγάλο χάρτη
+Μέρη και επισκέψεις ανοίγουν αμέσως
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+
+### 앱스토어 (Suomi)
+
+Nyt myös iPadilla
+Paikkasi ison kartan vieressä
+Paikat ja käynnit aukeavat heti
+Siistimmät näkymät ilman toistoa
+
+### 앱스토어 (Indonesia)
+
+Kini tersedia di iPad
+Daftar tempatmu di samping peta besar
+Tempat dan kunjungan langsung terbuka
+Layar lebih rapi tanpa pengulangan
+
+### 앱스토어 (Norsk bokmål)
+
+Nå også på iPad
+Stedene dine ved siden av et stort kart
+Steder og besøk åpnes med en gang
+Ryddigere skjermer uten gjentakelser
+
+### 앱스토어 (Nederlands)
+
+Nu ook op iPad
+Je plekken naast een grote kaart
+Plekken en bezoeken openen meteen
+Rustigere schermen zonder herhaling
+
+### 앱스토어 (Polski)
+
+Teraz także na iPadzie
+Twoje miejsca obok dużej mapy
+Miejsca i wizyty otwierają się od razu
+Czystsze ekrany bez powtórzeń
+
+### 앱스토어 (Svenska)
+
+Nu även på iPad
+Dina ställen bredvid en stor karta
+Ställen och besök öppnas direkt
+Renare skärmar utan upprepningar
+
+### 앱스토어 (Türkçe)
+
+Artık iPad’de de
+Mekânların büyük haritanın yanında
+Mekânlar ve ziyaretler hemen açılır
+Tekrarsız, daha sade ekranlar
+
 ## 1.0.6
 
 ### 앱스토어 (한국어)
