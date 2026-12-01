@@ -16,7 +16,7 @@ https://m1zz.github.io/RestaurantMap/
 
 ### 이름
 
-인생 맛집
+인생 맛집 - 맛집 기록 · 식당 리뷰
 
 ### 부제
 
@@ -24,7 +24,7 @@ https://m1zz.github.io/RestaurantMap/
 
 ### 키워드
 
-찐맛집,노포,맛집탐방,맛집노트,식당리뷰,미식가,먹킷리스트,단골집,맛집랭킹,맛집메모,나만의맛집,맛집공유,빵지순례,기록,저장,리스트
+찐맛집,노포,맛집탐방,맛집노트,미식가,먹킷리스트,단골집,맛집랭킹,맛집메모,나만의맛집,맛집공유,빵지순례,저장,리스트,맛집일기,카페,외식,데이트,후기,평점,핫플,술집,카페투어,오마카세
 
 ### 프로모션 텍스트
 
@@ -94,7 +94,7 @@ Rate, rank and map your meals
 
 ### 키워드
 
-tasting,date night,brunch,ranking,places,spots,bucketlist,ramen,foodie,favorites,wishlist,diary
+tasting,date night,brunch,journal,places,spots,bucketlist,ramen,foodie,favorites,wishlist,diary
 
 ### 프로모션 텍스트
 
@@ -234,7 +234,7 @@ https://m1zz.github.io/RestaurantMap/ja/
 
 ### 키워드
 
-カフェ巡り,外食記録,グルメ日記,お店リスト,行きたいお店,グルメマップ,グルメ記録,食事記録,ラーメン巡り,行きたい,レビュー,お気に入り,食べ歩き,ステーキ,カフェ,ディナー,寿司,ラーメン,日記
+カフェ巡り,外食記録,お店リスト,行きたいお店,食事記録,ラーメン巡り,レビュー,お気に入り,食べ歩き,ステーキ,カフェ,寿司,ラーメン,日記,居酒屋,焼肉,デート,口コミ,行きつけ,ランチ
 
 ### 프로모션 텍스트
 
@@ -304,7 +304,7 @@ https://m1zz.github.io/RestaurantMap/zh-Hans/
 
 ### 키워드
 
-想吃清单,美食打卡,私藏,美食地图,美食记录,美食日记,排行榜,聚餐,吃货,火锅,菜单,寿司,收藏,想去,韩餐,甜点,咖啡,拉面,日料,足迹,探店,攻略,夜宵,烧烤,评分,约会,牛排,烤肉,打卡,清单
+想吃清单,私藏,美食日记,排行榜,聚餐,吃货,火锅,菜单,寿司,收藏,想去,韩餐,甜点,咖啡,拉面,日料,足迹,探店,攻略,夜宵,烧烤,评分,约会,牛排,烤肉,打卡,清单,餐馆,饭店,小吃,常去,日记
 
 ### 프로모션 텍스트
 
@@ -374,7 +374,7 @@ https://m1zz.github.io/RestaurantMap/zh-Hant/
 
 ### 키워드
 
-探店,打卡,日記,收藏,想去,拉麵,壽司,牛排,咖啡,約會,評論,清單,攻略,足跡,燒肉,火鍋,日料,韓式,甜點,宵夜,聚餐,菜單,評分,旅行,吃貨,必吃
+探店,打卡,日記,收藏,想去,拉麵,壽司,牛排,咖啡,約會,評論,清單,攻略,足跡,燒肉,火鍋,日料,韓式,甜點,宵夜,聚餐,菜單,評分,旅行,吃貨,必吃,餐館,飯店,小吃,常去,早午餐,燒烤,居酒屋
 
 ### 프로모션 텍스트
 
@@ -724,7 +724,7 @@ Vota e classifica i tuoi pasti
 
 ### 키워드
 
-diario,preferiti,foodie,recensioni,trattoria,osteria,steak,ramen,sushi,caffè,cena,pranzo,top
+diario,preferiti,foodie,recensioni,trattoria,osteria,steak,ramen,sushi,caffè,cena,pranzo,top,pizza
 
 ### 프로모션 텍스트
 
@@ -794,7 +794,7 @@ Avalie e ranqueie suas comidas
 
 ### 키워드
 
-diário,favoritos,foodie,resenhas,gastronomia,churrasco,ramen,sushi,café,date,fotos,top,jantar
+diário,favoritos,foodie,resenhas,gastronomia,churrasco,ramen,sushi,café,date,fotos,top,jantar,pizza
 
 ### 프로모션 텍스트
 
@@ -934,7 +934,7 @@ Chấm điểm, xếp hạng bữa ngon
 
 ### 키워드
 
-nhật ký,yêu thích,review,muốn đến,bít tết,ramen,sushi,cà phê,hẹn hò,ghim,ghi chú,quán ngon,ăn vặt
+nhật ký,yêu thích,review,muốn đến,bít tết,ramen,sushi,cà phê,hẹn hò,ghim,ghi chú,nhà hàng,ăn vặt
 
 ### 프로모션 텍스트
 
@@ -1074,7 +1074,7 @@ Bedøm og rangér dine måltider
 
 ### 키워드
 
-dagbog,favoritter,madnørd,anmeldelser,ønskeliste,bøf,ramen,sushi,café,date,noter,top,frokost
+dagbog,favoritter,madnørd,anmeldelser,ønskeliste,bøf,ramen,sushi,café,date,noter,top,frokost,pizza
 
 ### 프로모션 텍스트
 
@@ -1144,7 +1144,7 @@ Insaeng: Χάρτης εστιατορίων
 
 ### 키워드
 
-ημερολόγιο,αγαπημένα,κριτικές,στέκια,μπριζόλα,ράμεν,σούσι,καφέ,ραντεβού,σημειώσεις,top
+ημερολόγιο,αγαπημένα,κριτικές,στέκια,μπριζόλα,ράμεν,σούσι,καφέ,ραντεβού,σημειώσεις,top,πίτσα,ταβέρνα
 
 ### 프로모션 텍스트
 
@@ -1214,7 +1214,7 @@ Arvioi ja järjestä ateriasi
 
 ### 키워드
 
-päiväkirja,suosikit,ruokailija,arvostelut,toivelista,pihvi,ramen,sushi,kahvila,treffit,top
+päiväkirja,suosikit,ruokailija,arvostelut,toivelista,pihvi,ramen,sushi,kahvila,treffit,top,lounas
 
 ### 프로모션 텍스트
 
@@ -1354,7 +1354,7 @@ Vurder og rangér måltidene
 
 ### 키워드
 
-dagbok,favoritter,matnerd,anmeldelser,ønskeliste,biff,ramen,sushi,kafé,date,notater,top,lunsj
+dagbok,favoritter,matnerd,anmeldelser,ønskeliste,biff,ramen,sushi,kafé,date,notater,top,lunsj,pizza
 
 ### 프로모션 텍스트
 
