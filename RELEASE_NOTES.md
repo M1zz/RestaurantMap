@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.1
+
+### 앱스토어 (한국어)
+
+다른 앱에서 넘어오면 먹은 곳의 방문 기록이 바로 열려요
+보낸 의견이 몇 개 채택됐는지 볼 수 있어요
+더 매끄럽게 쓸 수 있도록 다듬었어요
+
+### 앱스토어 (English)
+
+Coming from another app opens a visit log for that spot
+See how many of your suggestions were adopted
+General polish for a smoother experience
+
+### 앱스토어 (en-GB)
+
+Coming from another app opens a visit log for that spot
+See how many of your suggestions were adopted
+General polish for a smoother experience
+
+### 앱스토어 (日本語)
+
+ほかのアプリから来ると、その場所の訪問記録がすぐ開きます
+送った意見がいくつ採用されたか確認できます
+より快適に使えるよう細かく調整しました
+
+### 앱스토어 (简体中文)
+
+从其他应用跳转时，会直接打开该地点的到访记录
+可以查看你的建议被采纳了多少条
+细节优化，使用更顺畅
+
+### 앱스토어 (繁體中文)
+
+從其他 App 跳轉時，會直接開啟該地點的造訪紀錄
+可以查看你的建議被採納了幾則
+細節優化，使用更順暢
+
+### 앱스토어 (Русский)
+
+Переход из другого приложения сразу открывает запись визита
+Видно, сколько ваших идей мы приняли
+Мелкие улучшения для удобной работы
+
+### 앱스토어 (Español)
+
+Al llegar desde otra app se abre la visita de ese lugar
+Consulta cuántas de tus sugerencias se adoptaron
+Pequeñas mejoras para una experiencia más fluida
+
+### 앱스토어 (Deutsch)
+
+Aus einer anderen App öffnet sich direkt der Besuch dort
+Sieh, wie viele deiner Vorschläge übernommen wurden
+Feinschliff für eine flüssigere Nutzung
+
+### 앱스토어 (Français)
+
+Depuis une autre app, la visite de ce lieu s'ouvre aussitôt
+Voyez combien de vos suggestions ont été retenues
+Petites améliorations pour plus de fluidité
+
+### 앱스토어 (Italiano)
+
+Arrivando da un'altra app si apre la visita a quel locale
+Vedi quanti tuoi suggerimenti sono stati accolti
+Piccoli ritocchi per un uso più fluido
+
+### 앱스토어 (pt-BR)
+
+Vindo de outro app, a visita daquele lugar já abre
+Veja quantas sugestões suas foram adotadas
+Ajustes para uma experiência mais fluida
+
+### 앱스토어 (ไทย)
+
+เมื่อมาจากแอปอื่น บันทึกการไปร้านนั้นจะเปิดทันที
+ดูได้ว่าความคิดเห็นของคุณได้รับเลือกกี่ข้อ
+ปรับปรุงให้ใช้งานลื่นไหลขึ้น
+
+### 앱스토어 (Tiếng Việt)
+
+Từ ứng dụng khác chuyển sang, ghi chép quán đó mở ngay
+Xem bao nhiêu góp ý của bạn đã được chọn
+Tinh chỉnh để dùng mượt mà hơn
+
+### 앱스토어 (Čeština)
+
+Z jiné aplikace se rovnou otevře záznam návštěvy
+Uvidíte, kolik vašich návrhů jsme přijali
+Drobná vylepšení pro plynulejší používání
+
+### 앱스토어 (Dansk)
+
+Fra en anden app åbner besøget på stedet med det samme
+Se hvor mange af dine forslag vi har brugt
+Små forbedringer for en glattere oplevelse
+
+### 앱스토어 (Ελληνικά)
+
+Από άλλη εφαρμογή ανοίγει αμέσως η επίσκεψη στο μέρος
+Δείτε πόσες προτάσεις σας υιοθετήθηκαν
+Μικρές βελτιώσεις για πιο ομαλή χρήση
+
+### 앱스토어 (Suomi)
+
+Toisesta apista tultaessa paikan käynti avautuu heti
+Näet, montako ehdotustasi on otettu käyttöön
+Pieniä parannuksia sujuvampaan käyttöön
+
+### 앱스토어 (Indonesia)
+
+Dari aplikasi lain, catatan kunjungan langsung terbuka
+Lihat berapa saran Anda yang sudah diterima
+Penyempurnaan agar lebih nyaman dipakai
+
+### 앱스토어 (Norsk bokmål)
+
+Fra en annen app åpnes besøket på stedet med en gang
+Se hvor mange av forslagene dine vi har brukt
+Små forbedringer for en jevnere opplevelse
+
+### 앱스토어 (Nederlands)
+
+Vanuit een andere app opent het bezoek meteen
+Zie hoeveel van je suggesties zijn overgenomen
+Kleine verbeteringen voor soepeler gebruik
+
+### 앱스토어 (Polski)
+
+Z innej aplikacji od razu otwiera się wpis wizyty
+Zobacz, ile Twoich sugestii przyjęliśmy
+Drobne poprawki dla płynniejszego działania
+
+### 앱스토어 (Svenska)
+
+Från en annan app öppnas besöket på stället direkt
+Se hur många av dina förslag vi har använt
+Små förbättringar för en smidigare upplevelse
+
+### 앱스토어 (Türkçe)
+
+Başka uygulamadan gelince o yerin ziyaret kaydı açılır
+Önerilerinden kaçının kabul edildiğini gör
+Daha akıcı kullanım için küçük iyileştirmeler
+
 ## 2026.48.1
 
 ### 앱스토어 (한국어)
