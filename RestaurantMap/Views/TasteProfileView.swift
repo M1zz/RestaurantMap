@@ -33,6 +33,7 @@ struct TasteProfileView: View {
         NavigationStack {
             List {
                 mapSection(report)
+                FamousPlacesSection(me: myTaste(report))
                 selfSection
                 if !report.favorites.isEmpty { favoritesSection(report) }
                 insightSection(report)
@@ -41,6 +42,13 @@ struct TasteProfileView: View {
             .sheet(item: $opened) { RestaurantDetailView(restaurant: $0) }
             .paywall(for: $paywallFeature)
         }
+    }
+
+    /// 나의 입맛: 기록의 나, 없으면 내가 찍은 점 (→ `TastePoint.mine` 과 같은 차례).
+    private func myTaste(_ report: TasteReport) -> TastePoint? {
+        if let center = report.center { return TastePoint(depth: center.depth, kick: center.kick) }
+        guard let depth = profile?.selfDepth, let kick = profile?.selfKick else { return nil }
+        return TastePoint(depth: depth, kick: kick)
     }
 
     // MARK: 맛 지도
