@@ -90,7 +90,7 @@ struct MenuListView: View {
             }
         }
         .navigationTitle(String(localized: "\(restaurant.name)의 메뉴"))
-        .navigationBarTitleDisplayMode(.inline)
+        .inlineNavigationTitle()
         .sheet(isPresented: $showingAddMenu) {
             AddMenuView(restaurant: restaurant)
         }

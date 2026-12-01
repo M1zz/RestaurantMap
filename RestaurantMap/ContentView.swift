@@ -85,7 +85,9 @@ struct ContentView: View {
                 .map { found in restaurants.contains { $0 === found } } ?? false
         }
         // 펴면 시스템 탭바 대신 고르는 쪽 판 바닥에 막대가 선다. 취향은 결과 쪽에 서 있다.
+        #if !os(macOS)
         .foldTabBar(items: FoldTabs.items(isPrivate: isPrivate), selected: selectedTab == 3 ? 1 : selectedTab) { selectedTab = $0 }
+        #endif
         .onChange(of: isPrivate) { _, hidden in
             if hidden, selectedTab == 2 { selectedTab = 0 }
         }

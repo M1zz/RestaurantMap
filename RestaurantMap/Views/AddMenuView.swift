@@ -10,7 +10,7 @@ struct AddMenuView: View {
     @State private var price = ""
     @State private var menuDescription = ""
     @State private var isSignature = false
-    @State private var photo: UIImage?
+    @State private var photo: PlatformImage?
     @State private var myRating = 0
     @State private var wouldOrderAgain: Bool?
 
@@ -22,7 +22,7 @@ struct AddMenuView: View {
 
                     HStack {
                         TextField("가격", text: $price)
-                            .keyboardType(.numberPad)
+                            .keyboard(.numberPad)
                         Text(Locale.current.currencySymbol ?? "")
                             .foregroundStyle(.secondary)
                     }
@@ -62,7 +62,7 @@ struct AddMenuView: View {
             .scrollDismissesKeyboard(.interactively)
             #endif
             .navigationTitle("메뉴 추가")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("취소", systemImage: "xmark") {

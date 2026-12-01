@@ -19,13 +19,27 @@ struct PhotoDetailView: View {
             Color.black
                 .ignoresSafeArea()
 
+            #if os(macOS)
+            // 맥에는 옆으로 넘기는 탭이 없다 — 화살표 단추 · 화살표 키로 넘긴다.
+            if photos.indices.contains(currentIndex) {
+                ZoomableImageView(data: photos[currentIndex].data)
+                    .id(currentIndex)
+            }
+            HStack {
+                pageButton("chevron.left", by: -1)
+                Spacer()
+                pageButton("chevron.right", by: 1)
+            }
+            .padding()
+            #else
             TabView(selection: $currentIndex) {
                 ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
                     ZoomableImageView(data: photo.data)
                         .tag(index)
                 }
             }
-            .tabViewStyle(.page(indexDisplayMode: .never))
+            .pagedTabs(showsIndex: false)
+            #endif
 
             // 닫기 버튼
             VStack {
@@ -59,6 +73,26 @@ struct PhotoDetailView: View {
         }
     }
 }
+
+#if os(macOS)
+private extension PhotoDetailView {
+    func pageButton(_ symbol: String, by step: Int) -> some View {
+        let target = currentIndex + step
+        return Button {
+            currentIndex = target
+        } label: {
+            Image(systemName: symbol)
+                .font(.system(size: 28, weight: .semibold))
+                .foregroundStyle(.white.opacity(0.85))
+                .frame(width: 44, height: 44)
+        }
+        .buttonStyle(.plain)
+        .keyboardShortcut(step < 0 ? .leftArrow : .rightArrow, modifiers: [])
+        .opacity(photos.indices.contains(target) ? 1 : 0)
+        .disabled(!photos.indices.contains(target))
+    }
+}
+#endif
 
 // MARK: - Zoomable Image View
 struct ZoomableImageView: View {

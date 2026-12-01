@@ -1,6 +1,6 @@
 import Foundation
 import SwiftData
-import UIKit
+import Foundation
 
 /// 방문 사진 한 장. 사진이 기록 안에 들어 있어 iCloud 로 기록과 함께 따라간다.
 ///
@@ -20,8 +20,8 @@ final class VisitPhoto {
         self.sortOrder = sortOrder
     }
 
-    var image: UIImage? {
-        data.flatMap { UIImage(data: $0) }
+    var image: PlatformImage? {
+        data.flatMap { PlatformImage(data: $0) }
     }
 
     /// 백업(CloudKit 레코드) 이름에 쓰는 파일명. 옛 파일 방식과 같은 꼴이라 옛 백업도 그대로 되살아난다.

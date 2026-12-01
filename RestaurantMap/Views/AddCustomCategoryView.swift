@@ -58,7 +58,7 @@ struct AddCustomCategoryView: View {
                 }
             }
             .navigationTitle("새 음식 종류")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("취소", systemImage: "xmark") { dismiss() }

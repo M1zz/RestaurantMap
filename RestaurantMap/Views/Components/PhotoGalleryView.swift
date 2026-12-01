@@ -20,7 +20,7 @@ struct PhotoGalleryView: View {
                 photoThumbnail(for: photo, at: index)
             }
         }
-        .fullScreenCover(item: $opened) { opened in
+        .coverSheet(item: $opened) { opened in
             PhotoDetailView(photos: photos, initialIndex: opened.id)
         }
     }
@@ -98,13 +98,13 @@ struct PhotoDataImage<Content: View, Loading: View, Failure: View>: View {
     @ViewBuilder let loading: () -> Loading
     @ViewBuilder let failure: () -> Failure
 
-    @State private var image: UIImage?
+    @State private var image: PlatformImage?
     @State private var failed = false
 
     var body: some View {
         Group {
             if let image {
-                content(Image(uiImage: image))
+                content(Image(platformImage: image))
             } else if failed {
                 failure()
             } else {
@@ -119,12 +119,12 @@ struct PhotoDataImage<Content: View, Loading: View, Failure: View>: View {
                 return
             }
             let maxPixel = maxPixel
-            let decoded = await Task.detached(priority: .userInitiated) { () -> UIImage? in
+            let decoded = await Task.detached(priority: .userInitiated) { () -> PlatformImage? in
                 if let maxPixel { return PhotoDownsampler.image(from: data, maxPixel: maxPixel) }
-                return UIImage(data: data)
+                return PlatformImage(data: data)
             }.value
             if let decoded {
-                if let key { PhotoDownsampler.thumbnails.setObject(decoded, forKey: key, cost: decoded.cgImage.map { $0.bytesPerRow * $0.height } ?? 0) }
+                if let key { PhotoDownsampler.thumbnails.setObject(decoded, forKey: key, cost: decoded.memoryCost) }
                 image = decoded
             } else {
                 failed = true

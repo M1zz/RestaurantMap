@@ -254,7 +254,7 @@ struct RestaurantListView: View {
             .navigationTitle("식당 목록")
             .searchable(text: $searchText, prompt: Text("이름 · 동네 · 메뉴로 찾기"))
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     // 누르면 식당 추가, 길게 누르면 다른 방법
                     Menu {
                         Button { showingAddSheet = true } label: {
@@ -271,7 +271,7 @@ struct RestaurantListView: View {
                     .accessibilityLabel(Text("식당 추가"))
                 }
 
-                ToolbarItem(placement: .navigationBarLeading) {
+                ToolbarItem(placement: .cancellationAction) {
                     Menu {
                         Picker("정렬", selection: $sort) {
                             ForEach(RestaurantSort.allCases) { Text($0.title).tag($0) }
@@ -616,7 +616,7 @@ struct LoadingSheetView: View {
                 .foregroundStyle(.secondary)
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color(.systemBackground))
+        .background(Color.systemBackground)
     }
 }
 
@@ -641,7 +641,7 @@ struct ErrorSheetView: View {
             }
             .padding()
             .navigationTitle("오류")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
         }
     }
 }

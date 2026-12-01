@@ -30,7 +30,7 @@ struct VisitDetailView: View {
 
     @State private var isEditing = false
     @State private var saveFailed = false
-    @State private var editingPhotos: [UIImage] = [] // 편집 중 추가할 새 사진들
+    @State private var editingPhotos: [PlatformImage] = [] // 편집 중 추가할 새 사진들
     @State private var photosToDelete: Set<UUID> = [] // 편집 중 삭제 표시된 사진들
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "VisitDetail")
@@ -221,7 +221,7 @@ struct VisitDetailView: View {
                                     ScrollView(.horizontal, showsIndicators: false) {
                                         HStack(spacing: 12) {
                                             ForEach(Array(editingPhotos.enumerated()), id: \.offset) { index, image in
-                                                Image(uiImage: image)
+                                                Image(platformImage: image)
                                                     .resizable()
                                                     .aspectRatio(contentMode: .fill)
                                                     .frame(width: 100, height: 100)
@@ -265,7 +265,7 @@ struct VisitDetailView: View {
             #endif
             .navigationTitle(visit.restaurant?.name ?? String(localized: "방문 기록"))
             .saveFailureAlert($saveFailed)
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("닫기", systemImage: "xmark") {

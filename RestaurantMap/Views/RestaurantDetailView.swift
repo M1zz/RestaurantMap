@@ -150,10 +150,10 @@ struct RestaurantDetailView: View {
                         TextField("주소", text: $restaurant.address)
                         TextField("카테고리", text: $restaurant.category)
                         TextField("전화번호", text: $restaurant.phoneNumber)
-                            .keyboardType(.phonePad)
+                            .keyboard(.phonePad)
                         TextField("보고 저장한 글 링크", text: $restaurant.sourceLink)
-                            .keyboardType(.URL)
-                            .textInputAutocapitalization(.never)
+                            .keyboard(.url)
+                            .noAutocapitalization()
                             .autocorrectionDisabled()
 
                         FoodCategoryPicker(selection: Binding(
@@ -280,7 +280,7 @@ struct RestaurantDetailView: View {
                 }
             }
             .navigationTitle(restaurant.name)
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("닫기", systemImage: "xmark") {
@@ -355,15 +355,9 @@ struct RestaurantDetailView: View {
         // 카카오맵 URL Scheme
         let kakaoMapURL = "kakaomap://look?p=\(lat),\(lng)"
 
-        if let url = URL(string: kakaoMapURL), UIApplication.shared.canOpenURL(url) {
-            UIApplication.shared.open(url)
-        } else {
-            // 카카오맵 앱이 없으면 웹으로 열기
-            let webURL = "https://map.kakao.com/link/map/\(name),\(lat),\(lng)"
-            if let url = URL(string: webURL) {
-                UIApplication.shared.open(url)
-            }
-        }
+        // 카카오맵 앱이 없으면 웹으로
+        ExternalLink.open(app: URL(string: kakaoMapURL),
+                          orWeb: URL(string: "https://map.kakao.com/link/map/\(name),\(lat),\(lng)"))
     }
 
     private func openInNaverMap() {
@@ -374,15 +368,8 @@ struct RestaurantDetailView: View {
         // 네이버맵 URL Scheme
         let naverMapURL = "nmap://place?lat=\(lat)&lng=\(lng)&name=\(name)&appname=com.restaurantmap"
 
-        if let url = URL(string: naverMapURL), UIApplication.shared.canOpenURL(url) {
-            UIApplication.shared.open(url)
-        } else {
-            // 네이버맵 앱이 없으면 웹으로 열기
-            let webURL = "https://map.naver.com/v5/search/\(name)"
-            if let url = URL(string: webURL) {
-                UIApplication.shared.open(url)
-            }
-        }
+        // 네이버맵 앱이 없으면 웹으로
+        ExternalLink.open(app: URL(string: naverMapURL), orWeb: URL(string: "https://map.naver.com/v5/search/\(name)"))
     }
 }
 

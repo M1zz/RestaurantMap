@@ -39,7 +39,7 @@ struct ReviewFeedView: View {
             list
             .navigationTitle("단골 후기")
             .toolbar {
-                ToolbarItem(placement: .navigationBarLeading) {
+                ToolbarItem(placement: .cancellationAction) {
                     Menu {
                         Button {
                             showsRules = true
@@ -398,7 +398,7 @@ struct ReviewComposeView: View {
                 if publishes {
                     Section {
                         TextField("별명", text: $store.nickname)
-                            .textInputAutocapitalization(.never)
+                            .noAutocapitalization()
                             .autocorrectionDisabled()
                     } footer: {
                         Text("실명 말고 별명을 적어 주세요. \(RegularReview.nicknameLength.lowerBound)~\(RegularReview.nicknameLength.upperBound)자.")
@@ -419,7 +419,7 @@ struct ReviewComposeView: View {
                 }
             }
             .navigationTitle(isEditing ? Text("후기 고치기") : publishes ? Text("단골 후기 올리기") : Text(verbatim: restaurant.isGone ? "" : restaurant.name))
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("취소") { dismiss() }
@@ -520,7 +520,7 @@ struct ReviewRulesView: View {
             }
         }
         .navigationTitle("후기 규칙")
-        .navigationBarTitleDisplayMode(.inline)
+        .inlineNavigationTitle()
         .toolbar {
             ToolbarItem(placement: .confirmationAction) {
                 Button("닫기") { dismiss() }

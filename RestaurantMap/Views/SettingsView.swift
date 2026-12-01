@@ -183,7 +183,7 @@ struct SettingsView: View {
             }
             .alert("관리자 비밀번호", isPresented: $asksPasscode) {
                 SecureField("비밀번호", text: $passcode)
-                    .keyboardType(.numberPad)
+                    .keyboard(.numberPad)
                 Button("취소", role: .cancel) { masterMode = false }
                 Button("확인") {
                     if passcode != Self.adminPasscode { masterMode = false }
@@ -192,8 +192,8 @@ struct SettingsView: View {
                 Text("신고된 후기를 보려면 비밀번호를 넣어 주세요.")
             }
             .navigationTitle("설정")
-            .navigationBarTitleDisplayMode(.inline)
-            .manageSubscriptionsSheet(isPresented: $showsManageSubscription)
+            .inlineNavigationTitle()
+            .manageSubscriptions(isPresented: $showsManageSubscription)
             .paywall(for: $paywallFeature)
             .sheet(isPresented: $showsPaywall) { PaywallView() }
             .sheet(isPresented: $showsGoogleImport) { GoogleImportView() }
@@ -205,7 +205,7 @@ struct SettingsView: View {
             }
             .task { await purchases.refresh() }
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     Button("완료", systemImage: "checkmark") {
                         dismiss()
                     }

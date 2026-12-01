@@ -36,7 +36,7 @@ struct GoogleImportView: View {
                 if let progress { reading(progress) } else if lists.isEmpty { guide } else { review }
             }
             .navigationTitle("구글 지도에서 가져오기")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("취소") { dismiss() }

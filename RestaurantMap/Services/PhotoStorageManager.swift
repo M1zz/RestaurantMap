@@ -1,14 +1,13 @@
-import UIKit
 import Foundation
 import ImageIO
 
 /// 사진 데이터를 화면에 그릴 만큼만 풀어 낸다.
 ///
-/// `UIImage(data:)` 는 그릴 때 원본 크기 그대로 풀린다 — 요즘 아이폰 사진 한 장(24~48MP)이 100~190MB 다.
+/// `PlatformImage(data:)` 는 그릴 때 원본 크기 그대로 풀린다 — 요즘 아이폰 사진 한 장(24~48MP)이 100~190MB 다.
 /// 100pt 칸에 열 장을 그리면 메모리가 모자라 앱이 꺼진다. ImageIO 는 원본을 다 풀지 않고 필요한 크기로 바로 줄인다.
 enum PhotoDownsampler {
     /// 긴 변이 `maxPixel` 픽셀을 넘지 않는 그림. 방향(EXIF)은 그림에 구워 넣는다. 읽지 못하면 nil.
-    static func image(from data: Data, maxPixel: CGFloat) -> UIImage? {
+    static func image(from data: Data, maxPixel: CGFloat) -> PlatformImage? {
         guard maxPixel >= 1, !data.isEmpty,
               let source = CGImageSourceCreateWithData(data as CFData, [kCGImageSourceShouldCache: false] as CFDictionary) else { return nil }
         let options: [CFString: Any] = [
@@ -18,12 +17,12 @@ enum PhotoDownsampler {
             kCGImageSourceThumbnailMaxPixelSize: maxPixel,
         ]
         guard let cgImage = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary) else { return nil }
-        return UIImage(cgImage: cgImage)
+        return PlatformImage(cgImage: cgImage)
     }
 
     /// 작은 칸에 그릴 그림을 잠깐 쥐어 둔다 — 목록이 다시 그려질 때마다 풀지 않게. 메모리가 모자라면 시스템이 비운다.
-    static let thumbnails: NSCache<NSString, UIImage> = {
-        let cache = NSCache<NSString, UIImage>()
+    static let thumbnails: NSCache<NSString, PlatformImage> = {
+        let cache = NSCache<NSString, PlatformImage>()
         cache.countLimit = 200
         cache.totalCostLimit = 48 * 1024 * 1024
         return cache
@@ -46,10 +45,10 @@ final class PhotoStorageManager {
 
     /// 사진을 압축하여 파일로 저장하고 파일명 반환
     /// - Parameters:
-    ///   - image: 저장할 UIImage
+    ///   - image: 저장할 PlatformImage
     ///   - visitID: 방문 기록 ID (디렉토리 구분용)
     /// - Returns: 저장된 파일명 (UUID.jpg), 실패 시 nil
-    func savePhoto(_ image: UIImage, for visitID: UUID) -> String? {
+    func savePhoto(_ image: PlatformImage, for visitID: UUID) -> String? {
         // 디렉토리 생성
         guard let directoryURL = createVisitDirectory(for: visitID) else {
             print("❌ 디렉토리 생성 실패: \(visitID)")
@@ -81,8 +80,8 @@ final class PhotoStorageManager {
     /// - Parameters:
     ///   - filename: 파일명 (savePhoto에서 반환된 값)
     ///   - visitID: 방문 기록 ID
-    /// - Returns: UIImage, 실패 시 nil
-    func loadPhoto(filename: String, visitID: UUID) -> UIImage? {
+    /// - Returns: PlatformImage, 실패 시 nil
+    func loadPhoto(filename: String, visitID: UUID) -> PlatformImage? {
         guard let fileURL = photoURL(for: filename, visitID: visitID) else {
             return nil
         }
@@ -92,7 +91,7 @@ final class PhotoStorageManager {
             return nil
         }
 
-        return UIImage(data: data)
+        return PlatformImage(data: data)
     }
 
     /// 특정 사진 파일 삭제
@@ -168,14 +167,14 @@ final class PhotoStorageManager {
     // MARK: - Private Methods
 
     /// 기록에 넣을 사진 데이터. 리사이징 + JPEG 압축(~800KB 이하). (→ Visit.addPhoto)
-    func jpegData(for image: UIImage) -> Data? {
+    func jpegData(for image: PlatformImage) -> Data? {
         compressImage(image)
     }
 
     /// 이미지 압축 (리사이징 + JPEG 압축)
-    /// - Parameter image: 압축할 UIImage
+    /// - Parameter image: 압축할 PlatformImage
     /// - Returns: 압축된 Data (~800KB 이하), 실패 시 nil
-    private func compressImage(_ image: UIImage) -> Data? {
+    private func compressImage(_ image: PlatformImage) -> Data? {
         // 1. 리사이징 (최대 1024x1024)
         let resizedImage = resizeImage(image, maxSize: maxImageSize)
 
@@ -201,7 +200,7 @@ final class PhotoStorageManager {
     ///   - image: 원본 이미지
     ///   - maxSize: 최대 너비/높이
     /// - Returns: 리사이징된 이미지
-    private func resizeImage(_ image: UIImage, maxSize: CGFloat) -> UIImage {
+    private func resizeImage(_ image: PlatformImage, maxSize: CGFloat) -> PlatformImage {
         let size = image.size
 
         // 이미 작으면 그대로 반환. 크기가 0 이거나 숫자가 아닌 그림은 그리려 하면 죽으므로 건드리지 않는다.
@@ -223,12 +222,7 @@ final class PhotoStorageManager {
         // 아주 길쭉한 그림은 짧은 변이 0 에 가까워진다 — 1 아래로는 내리지 않는다
         newSize = CGSize(width: max(newSize.width.rounded(), 1), height: max(newSize.height.rounded(), 1))
 
-        let renderer = UIGraphicsImageRenderer(size: newSize)
-        let resizedImage = renderer.image { context in
-            image.draw(in: CGRect(origin: .zero, size: newSize))
-        }
-
-        return resizedImage
+        return image.resized(to: newSize)
     }
 
     /// 방문 기록의 사진 디렉토리 URL 반환

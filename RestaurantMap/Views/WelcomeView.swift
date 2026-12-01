@@ -32,32 +32,40 @@ struct WelcomeView: View {
              body: "한 번 가 보고 쓴 글 대신, 네 번 넘게 간 사람들의 후기를 봐요. 내 단골집 후기도 올릴 수 있어요."),
     ]
 
+    private func pageView(_ item: Page) -> some View {
+        ScrollView {
+            VStack(spacing: 20) {
+                Image(systemName: item.symbol)
+                    .font(.system(size: 64))
+                    .foregroundStyle(.orange)
+                    .padding(.top, 48)
+                    .accessibilityHidden(true)
+                Text(item.title)
+                    .font(.title2.bold())
+                    .multilineTextAlignment(.center)
+                Text(item.body)
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            }
+            .padding(.horizontal, 32)
+        }
+    }
+
     var body: some View {
         VStack(spacing: 0) {
+            #if os(macOS)
+            // 맥에는 옆으로 넘기는 탭이 없다 — 지금 장만 보이고 아래 단추로 넘긴다.
+            if let item = pages.first(where: { $0.id == page }) { pageView(item) }
+            #else
             TabView(selection: $page) {
                 ForEach(pages) { item in
-                    ScrollView {
-                        VStack(spacing: 20) {
-                            Image(systemName: item.symbol)
-                                .font(.system(size: 64))
-                                .foregroundStyle(.orange)
-                                .padding(.top, 48)
-                                .accessibilityHidden(true)
-                            Text(item.title)
-                                .font(.title2.bold())
-                                .multilineTextAlignment(.center)
-                            Text(item.body)
-                                .font(.body)
-                                .foregroundStyle(.secondary)
-                                .multilineTextAlignment(.center)
-                        }
-                        .padding(.horizontal, 32)
-                    }
-                    .tag(item.id)
+                    pageView(item)
+                        .tag(item.id)
                 }
             }
-            .tabViewStyle(.page(indexDisplayMode: .always))
-            .indexViewStyle(.page(backgroundDisplayMode: .always))
+            .pagedTabs(showsIndex: true)
+            #endif
 
             Button {
                 if page < pages.count - 1 {

@@ -217,9 +217,9 @@ struct MapView: View {
                 floatingButton
             }
             .navigationTitle("식당 지도")
-            .navigationBarTitleDisplayMode(.large)
+            .largeNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     Menu {
                         // 저장된 식당만 보기 토글
                         Button {
@@ -440,7 +440,9 @@ struct MapView: View {
             mapRegion = region
         }
         // 지도에 그려진 식당 · 카페 이름만 누를 수 있게 (나라 · 산 · 강 이름은 빼고)
+        #if !os(macOS)
         .mapFeatureSelectionDisabled { $0.kind != .pointOfInterest }
+        #endif
         .onChange(of: mapSelection) { _, newValue in
             guard let newValue else { return }
             // 같은 곳을 다시 눌러도 열리도록 고른 것은 바로 놓는다
@@ -461,11 +463,20 @@ struct MapView: View {
 
     /// 지도에 그려진 장소 표시를 눌렀을 때: 이름 · 주소 · 전화번호를 애플 지도에서 받아 장소 정보를 연다.
     /// 받지 못하면 표시에 적힌 이름과 좌표만으로 연다 — 나머지는 식당 추가에서 직접 적는다.
+    /// 맥의 MapKit 에는 장소 표시로 자세히 받아 오는 요청이 없다 — 이름과 좌표만으로 연다.
+    private static func mapItem(for feature: MapFeature) async -> MKMapItem? {
+        #if os(macOS)
+        nil
+        #else
+        try? await MKMapItemRequest(feature: feature).mapItem
+        #endif
+    }
+
     private func openMapFeature(_ feature: MapFeature) {
         logger.info("지도 장소 표시 탭됨: \(feature.title ?? "이름 없음")")
         Task {
             let item: MKMapItem
-            if let fetched = try? await MKMapItemRequest(feature: feature).mapItem {
+            if let fetched = await Self.mapItem(for: feature) {
                 item = fetched
             } else {
                 guard feature.coordinate.isMappable else { return }
@@ -920,7 +931,7 @@ struct SearchResultsView: View {
                 }
             }
             .navigationTitle("검색 결과 \(searchResults.count)개")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
         }
     }
 }
@@ -942,9 +953,9 @@ struct POIDetailView: View {
                 }
             }
             .navigationTitle("장소 정보")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     Button {
                         dismiss()
                     } label: {
@@ -1270,9 +1281,9 @@ struct KakaoPlaceDetailView: View {
                 .padding(.vertical)
             }
             .navigationTitle("장소 정보")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     Button {
                         dismiss()
                     } label: {

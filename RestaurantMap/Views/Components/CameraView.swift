@@ -1,3 +1,4 @@
+#if os(iOS)
 import SwiftUI
 import UIKit
 
@@ -46,4 +47,5 @@ struct CameraView: UIViewControllerRepresentable {
         }
     }
 }
+#endif
 #endif

@@ -1,6 +1,6 @@
 import Foundation
 import SwiftData
-import UIKit
+import Foundation
 
 @Model
 final class MenuItem {
@@ -66,7 +66,7 @@ final class MenuItem {
     }
 
     /// 사진을 줄여(≤1024px · ≤800KB JPEG) 붙인다. nil 을 넘기면 뗀다.
-    func setPhoto(_ image: UIImage?) {
+    func setPhoto(_ image: PlatformImage?) {
         photoData = image.flatMap { PhotoStorageManager.shared.jpegData(for: $0) }
     }
 

@@ -134,7 +134,7 @@ struct AddRestaurantView: View {
                     TextField("주소", text: $address)
                     TextField("카테고리 (예: 한식, 중식)", text: $category)
                     TextField("전화번호", text: $phoneNumber)
-                        .keyboardType(.phonePad)
+                        .keyboard(.phonePad)
                 }
                 
                 Section("방문 정보") {
@@ -204,7 +204,7 @@ struct AddRestaurantView: View {
             #endif
             .navigationTitle("식당 추가")
             .saveFailureAlert($saveFailed)
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("취소", systemImage: "xmark") {
@@ -442,7 +442,7 @@ struct MapSelectionView: View {
                     if context.region.center.isMappable { selectedLocation = context.region.center }
                 }
                 .navigationTitle("위치 선택")
-                .navigationBarTitleDisplayMode(.inline)
+                .inlineNavigationTitle()
                 .toolbar {
                     ToolbarItem(placement: .cancellationAction) {
                         Button("취소", systemImage: "xmark") {

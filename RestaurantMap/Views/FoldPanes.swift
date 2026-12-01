@@ -41,7 +41,9 @@ struct FoldTab<Choose: View>: View {
                 // 결과 쪽 판 안에서는 접히지 않은 화면처럼 선다.
                 .environment(\.foldLayout, .single)
         }
+        #if !os(macOS)
         .foldTabBarRoom()
+        #endif
     }
 }
 
@@ -65,6 +67,7 @@ private struct FoldRestaurantResult: View {
     }
 }
 
+#if !os(macOS)
 enum FoldTabs {
     /// 펼쳤을 때 고르는 쪽 판 바닥에 서는 칸. 취향(3)은 결과 쪽에 서므로 빠진다. 나만 쓰기면 단골 후기도 빠진다.
     static func items(isPrivate: Bool) -> [FoldTabBar<Int>.Item] {
@@ -74,3 +77,4 @@ enum FoldTabs {
         ] + (isPrivate ? [] : [.init(value: 2, title: String(localized: "단골 후기"), symbol: "heart.text.square")])
     }
 }
+#endif

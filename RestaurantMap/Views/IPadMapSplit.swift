@@ -29,8 +29,13 @@ struct IPadMapSplit: View {
     }
 
     /// 아이패드의 넓은 창에서만 나눠 놓는다.
+    /// 맥은 늘 넓은 창이라 늘 나눠 놓는다.
     static func fits(_ sizeClass: UserInterfaceSizeClass?) -> Bool {
+        #if os(macOS)
+        true
+        #else
         UIDevice.current.userInterfaceIdiom == .pad && sizeClass == .regular
+        #endif
     }
 }
 

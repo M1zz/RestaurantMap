@@ -20,7 +20,7 @@ struct AddVisitView: View {
     @State private var saveFailed = false
     @State private var menuItem = "" // 먹은 메뉴 이름 (텍스트)
     @State private var selectedMenu: MenuItem? // 선택한 메뉴 (등록된 메뉴 중)
-    @State private var selectedPhotos: [UIImage] = [] // 선택한 사진들
+    @State private var selectedPhotos: [PlatformImage] = [] // 선택한 사진들
     /// 먹은 메뉴를 다음에 또 시킬지 (메뉴에 남긴다). nil 은 안 정함.
     @State private var wouldOrderAgain: Bool?
 
@@ -121,7 +121,7 @@ struct AddVisitView: View {
                         ScrollView(.horizontal, showsIndicators: false) {
                             HStack(spacing: 12) {
                                 ForEach(Array(selectedPhotos.enumerated()), id: \.offset) { index, image in
-                                    Image(uiImage: image)
+                                    Image(platformImage: image)
                                         .resizable()
                                         .aspectRatio(contentMode: .fill)
                                         .frame(width: 100, height: 100)
@@ -157,7 +157,7 @@ struct AddVisitView: View {
             #endif
             .navigationTitle("방문 기록 추가")
             .saveFailureAlert($saveFailed)
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("취소", systemImage: "xmark") {

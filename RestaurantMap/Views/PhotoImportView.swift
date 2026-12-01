@@ -27,7 +27,7 @@ struct MealPhoto: Identifiable {
     let item: PhotosPickerItem
     let date: Date
     let coordinate: CLLocationCoordinate2D
-    let thumbnail: UIImage?
+    let thumbnail: PlatformImage?
 }
 
 /// 같은 날 한 자리에서 찍은 사진 묶음 = 한 끼.
@@ -142,7 +142,7 @@ struct PhotoImportView: View {
                 }
             }
             .navigationTitle("사진으로 불러오기")
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("닫기", systemImage: "xmark") {
@@ -263,7 +263,7 @@ struct PhotoImportView: View {
                 ForEach(value.photos.prefix(4)) { photo in
                     Group {
                         if let thumbnail = photo.thumbnail {
-                            Image(uiImage: thumbnail).resizable().scaledToFill()
+                            Image(platformImage: thumbnail).resizable().scaledToFill()
                         } else {
                             Color.gray.opacity(0.2)
                         }

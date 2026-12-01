@@ -8,7 +8,11 @@ import LeeoKit
 @main
 struct RestaurantMapApp: App {
     private let logger = Logger(subsystem: "com.restaurantmap", category: "App")
+    #if os(macOS)
+    @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    #else
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
+    #endif
     @Environment(\.scenePhase) private var scenePhase
     @State private var purchases = Purchases.shared
 
@@ -176,6 +180,10 @@ struct RestaurantMapApp: App {
                 StoreUnavailableView()
             }
         }
+        #if os(macOS)
+        // 맥은 지도와 목록이 나란히 서는 넓은 창으로 연다
+        .defaultSize(width: 1180, height: 780)
+        #endif
     }
 
     private func root(_ container: ModelContainer) -> some View {
@@ -221,9 +229,21 @@ struct RestaurantMapApp: App {
 
 // MARK: - AppDelegate for Notification Handling
 
-class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDelegate {
+#if os(macOS)
+typealias PlatformAppDelegate = NSApplicationDelegate
+#else
+typealias PlatformAppDelegate = UIApplicationDelegate
+#endif
+
+class AppDelegate: NSObject, PlatformAppDelegate, UNUserNotificationCenterDelegate {
     private let logger = Logger(subsystem: "com.restaurantmap", category: "AppDelegate")
 
+    #if os(macOS)
+    func applicationDidFinishLaunching(_ notification: Notification) {
+        UNUserNotificationCenter.current().delegate = self
+        setupNotificationCategories()
+    }
+    #else
     func application(
         _ application: UIApplication,
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
@@ -236,6 +256,7 @@ class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCenterDele
 
         return true
     }
+    #endif
 
     private func setupNotificationCategories() {
         let visitReminderCategory = UNNotificationCategory(

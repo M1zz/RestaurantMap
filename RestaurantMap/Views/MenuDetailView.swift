@@ -11,9 +11,9 @@ struct MenuDetailView: View {
     @State private var editPrice = ""
     @State private var editDescription = ""
     @State private var editIsSignature = false
-    @State private var editPhoto: UIImage?
+    @State private var editPhoto: PlatformImage?
     /// 편집을 시작할 때의 사진 — 손대지 않았으면 다시 줄여 저장하지 않는다
-    @State private var originalEditPhoto: UIImage?
+    @State private var originalEditPhoto: PlatformImage?
 
     var sortedVisits: [Visit] {
         (menuItem.visits ?? []).filter { !$0.isDeleted }.sorted(by: { $0.visitDate > $1.visitDate })
@@ -68,7 +68,7 @@ struct MenuDetailView: View {
 
                         HStack {
                             TextField("가격", text: $editPrice)
-                                .keyboardType(.numberPad)
+                                .keyboard(.numberPad)
                             Text(Locale.current.currencySymbol ?? "")
                                 .foregroundStyle(.secondary)
                         }
@@ -175,9 +175,9 @@ struct MenuDetailView: View {
             .onChange(of: menuItem.myRating) { _, _ in modelContext.saveNow() }
             .onChange(of: menuItem.wouldOrderAgain) { _, _ in modelContext.saveNow() }
             .navigationTitle(menuItem.name)
-            .navigationBarTitleDisplayMode(.inline)
+            .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
+                ToolbarItem(placement: .primaryAction) {
                     Button(isEditing ? LocalizedStringKey("완료") : LocalizedStringKey("편집"), systemImage: isEditing ? "checkmark" : "pencil") {
                         if isEditing {
                             saveChanges()
@@ -188,7 +188,7 @@ struct MenuDetailView: View {
                     }
                 }
 
-                ToolbarItem(placement: .navigationBarLeading) {
+                ToolbarItem(placement: .cancellationAction) {
                     if isEditing {
                         Button("취소", systemImage: "xmark") {
                             isEditing = false
@@ -360,12 +360,12 @@ struct ReorderLabel: View {
 
 /// 메뉴 사진 한 장 — 새로 고르면 바꾸고, 엑스로 뗀다.
 struct MenuPhotoField: View {
-    @Binding var image: UIImage?
-    @State private var picked: [UIImage] = []
+    @Binding var image: PlatformImage?
+    @State private var picked: [PlatformImage] = []
 
     var body: some View {
         if let image {
-            Image(uiImage: image)
+            Image(platformImage: image)
                 .resizable()
                 .aspectRatio(contentMode: .fill)
                 .frame(maxWidth: .infinity)

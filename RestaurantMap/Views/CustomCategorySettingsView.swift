@@ -44,7 +44,7 @@ struct CustomCategorySettingsView: View {
             }
         }
         .navigationTitle("음식 종류 관리")
-        .navigationBarTitleDisplayMode(.inline)
+        .inlineNavigationTitle()
         .sheet(isPresented: $showingAddSheet) {
             AddCustomCategoryView()
         }

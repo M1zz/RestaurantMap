@@ -154,6 +154,6 @@ struct RegularCardShareLink: View {
             .environment(\.colorScheme, .light)
         let renderer = ImageRenderer(content: card)
         renderer.scale = max(displayScale, 2)
-        return renderer.uiImage.map(Image.init(uiImage:))
+        return renderer.platformImage.map(Image.init(platformImage:))
     }
 }

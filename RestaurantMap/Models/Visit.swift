@@ -1,6 +1,6 @@
 import Foundation
 import SwiftData
-import UIKit
+import Foundation
 
 @Model
 final class Visit {
@@ -183,7 +183,7 @@ final class Visit {
 
     /// 사진을 줄여(≤1024px · ≤800KB JPEG) 기록에 붙인다. 이 방문이 컨텍스트에 들어갈 때 사진도 같이 들어간다.
     @discardableResult
-    func addPhoto(_ image: UIImage) -> VisitPhoto? {
+    func addPhoto(_ image: PlatformImage) -> VisitPhoto? {
         guard let data = PhotoStorageManager.shared.jpegData(for: image) else { return nil }
         let photo = VisitPhoto(data: data, sortOrder: (sortedPhotos.last?.sortOrder ?? -1) + 1)
         if photos == nil { photos = [] }
