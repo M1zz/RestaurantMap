@@ -48,7 +48,7 @@ extension RestaurantMapSpec {
         .init(id: "reviews.nearby", status: .planned,
               title: NSLocalizedString("내 주변 단골 후기", comment: "Roadmap item: nearby reviews"),
               detail: NSLocalizedString("지금 있는 곳 가까이의 단골 후기를 먼저 보여 줘요.", comment: "Roadmap item detail: nearby reviews")),
-        .init(id: "taste.match", status: .planned,
+        .init(id: "taste.match", status: .building,
               title: NSLocalizedString("입맛이 비슷한 단골", comment: "Roadmap item: regulars with similar taste"),
               detail: NSLocalizedString("맛 지도가 나와 가까운 사람의 단골 후기를 먼저 보여 줘요.", comment: "Roadmap item detail: regulars with similar taste")),
         .init(id: "a11y.voiceover", status: .building,

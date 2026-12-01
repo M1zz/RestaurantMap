@@ -459,7 +459,7 @@ extension RestaurantDetailView {
                         LockedLabel(title: "단골 카드 공유", systemImage: "square.and.arrow.up", feature: .regularCard)
                     }
                 } else if let card = RegularReview(restaurant: restaurant, id: "card", text: restaurant.regularWord,
-                                                   nickname: RegularReviews.shared.nickname, author: "") {
+                                                   nickname: RegularReviews.shared.nickname, author: "", taste: nil) {
                     RegularCardShareLink(review: card)
                 }
             } header: {

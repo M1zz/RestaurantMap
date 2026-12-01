@@ -4,6 +4,7 @@
 //
 //  단골 후기 — 네 번 넘게 간 사람만 올릴 수 있는 후기를 모아 본다.
 //  마음에 드는 집은 '가볼 곳'에 담아 내 지도로 가져온다.
+//  입맛이 비슷한 단골 — 맛 지도의 내 점과 가까운 사람의 후기를 맨 위에 따로 모은다(`TastePoint`).
 //
 //  사용자가 올린 글을 보여 주는 화면이라 신고 · 차단 · 올리기 전 규칙 동의 · 연락처가 여기 다 있다 (심사 지침 1.2).
 //
@@ -32,6 +33,18 @@ struct ReviewFeedView: View {
     private var myRegulars: [Restaurant] {
         restaurants.filter { !$0.isGone && $0.regular.isRanked }
             .sorted { $0.regular.days > $1.regular.days }
+    }
+
+    /// 나의 입맛. 맛을 적은 방문이 없고 스스로 찍지도 않았으면 nil.
+    private var myTaste: TastePoint? { TastePoint.mine(in: modelContext) }
+
+    /// 입맛이 비슷한 단골의 후기 — 가까운 사람부터. 내 글은 뺀다.
+    private func similar(to me: TastePoint) -> [RegularReview] {
+        store.visible
+            .compactMap { review in review.taste.map { (review, $0.distance(to: me)) } }
+            .filter { $0.0.author != store.me && $0.1 <= TastePoint.similarDistance }
+            .sorted { $0.1 < $1.1 }
+            .map(\.0)
     }
 
     var body: some View {
@@ -147,6 +160,10 @@ struct ReviewFeedView: View {
                 }
             }
 
+            if store.phase == .loaded, !store.visible.isEmpty {
+                similarSection
+            }
+
             if store.phase != .preparing {
                 Section {
                     others
@@ -156,6 +173,40 @@ struct ReviewFeedView: View {
             }
         }
         .refreshable { await store.load() }
+    }
+
+    /// 입맛이 비슷한 단골 칸. 내 입맛을 모르면 맛을 적는 법을 한 줄로, 비슷한 사람이 아직 없으면 칸을 숨긴다.
+    @ViewBuilder
+    private var similarSection: some View {
+        if let me = myTaste {
+            let matches = similar(to: me)
+            if !matches.isEmpty {
+                Section {
+                    ForEach(matches) { review in
+                        RegularCardView(review: review)
+                            .padding(.vertical, 6)
+                            .contextMenu { actions(for: review) }
+                    }
+                } header: {
+                    Text("입맛이 비슷한 단골", comment: "Section: reviews from regulars whose taste map is close to mine")
+                } footer: {
+                    Text("맛 지도에서 나와 가까운 사람들이 꾸준히 가는 집이에요.", comment: "Footer: why these reviews are shown first")
+                }
+            }
+        } else {
+            Section {
+                Label {
+                    Text("다녀온 날 맛을 적으면, 입맛이 비슷한 단골의 집을 먼저 보여 줘요.",
+                         comment: "Hint: record taste on visits to see reviews from people with similar taste")
+                } icon: {
+                    Image(systemName: "fork.knife.circle")
+                }
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+            } header: {
+                Text("입맛이 비슷한 단골", comment: "Section: reviews from regulars whose taste map is close to mine")
+            }
+        }
     }
 
     /// 곧 단골이 될 집 — 두세 번 간 집을 많이 간 순으로 셋.
@@ -356,7 +407,7 @@ struct ReviewComposeView: View {
     private var preview: RegularReview? {
         guard !restaurant.isGone else { return nil }
         return RegularReview(restaurant: restaurant, id: "preview", text: text,
-                      nickname: store.nickname.isEmpty ? String(localized: "별명") : store.nickname, author: "")
+                      nickname: store.nickname.isEmpty ? String(localized: "별명") : store.nickname, author: "", taste: nil)
     }
 
     private var problem: ReviewFilter.Problem? {
@@ -409,6 +460,9 @@ struct ReviewComposeView: View {
                         NavigationLink("후기 규칙 보기") { ReviewRulesView() }
                     } footer: {
                         Text("가게 이름과 위치, 다녀온 횟수, 별점과 미식 기준 평균, 한마디, 별명이 모두에게 보여요. 다녀온 날짜와 사진, 메모는 올라가지 않아요.")
+                        + Text(verbatim: " ")
+                        + Text("입맛이 비슷한 단골을 찾을 수 있게, 맛 지도에서 내 입맛의 위치도 함께 올라가요.",
+                               comment: "Review post disclosure: the author's taste-map point is published too")
                     }
                 }
 

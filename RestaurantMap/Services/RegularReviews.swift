@@ -179,7 +179,8 @@ final class RegularReviews {
         let id = restaurant.sharedReviewID.flatMap { $0.isEmpty ? nil : $0 } ?? "review-" + UUID().uuidString
         guard let review = RegularReview(restaurant: restaurant, id: id,
                                          text: text.trimmingCharacters(in: .whitespacesAndNewlines),
-                                         nickname: nickname.trimmingCharacters(in: .whitespaces), author: author) else {
+                                         nickname: nickname.trimmingCharacters(in: .whitespaces), author: author,
+                                         taste: .mine(in: restaurant.modelContext)) else {
             throw Failure.notRegular
         }
         try await save(review)
@@ -199,7 +200,8 @@ final class RegularReviews {
         guard let record = try? await database.record(for: CKRecord.ID(recordName: id)),
               !restaurant.isGone,
               let old = RegularReview(record: record),
-              var review = RegularReview(restaurant: restaurant, id: id, text: old.text, nickname: old.nickname, author: author) else { return }
+              var review = RegularReview(restaurant: restaurant, id: id, text: old.text, nickname: old.nickname, author: author,
+                                         taste: .mine(in: restaurant.modelContext)) else { return }
         review.postedAt = old.postedAt
         try? await save(review)
         if let index = reviews.firstIndex(where: { $0.id == id }) { reviews[index] = review }
@@ -401,7 +403,8 @@ extension RegularReviews {
                           rating: rating,
                           criteria: [.ingredient: 4.8 - Double(i) * 0.2, .technique: 4.6, .harmony: 4.7 - Double(i) * 0.1, .personality: 4.3],
                           consistency: i == 2 ? .mostly : .steady, text: text, nickname: nick, author: "sample-\(i)",
-                          postedAt: Date().addingTimeInterval(Double(-i - 1) * 86_400 * 2))
+                          postedAt: Date().addingTimeInterval(Double(-i - 1) * 86_400 * 2),
+                          taste: TastePoint(depth: 3.4 + Double(i) * 0.3, kick: 2.6 + Double(i) * 0.4))
         }
         return ko ? [
             review(0, "스시 하루", "fish.fill", 14, 19, .lifetime, 4.9, "샤리 온도가 갈 때마다 같아요. 제철 네타가 바뀌는 재미로 계속 갑니다.", "초밥러"),

@@ -5,13 +5,39 @@
 //  단골 후기 — 다른 사람에게 공개하는 한 건.
 //
 //  ⚠️ 단골(서로 다른 날 네 번)이 된 집에만 올릴 수 있다. 한 번 가 보고 쓰는 후기가 아니다.
-//  ⚠️ 공개하는 것은 여기 있는 것뿐이다: 가게 · 다녀온 횟수 · 몇 달째인지 · 별점 평균 · 미식 기준 평균 · 한마디 · 별명.
+//  ⚠️ 공개하는 것은 여기 있는 것뿐이다: 가게 · 다녀온 횟수 · 몇 달째인지 · 별점 평균 · 미식 기준 평균 · 한마디 · 별명,
+//     그리고 올린 사람의 입맛 한 점(맛 지도의 진하기 · 자극) — 입맛이 비슷한 단골을 찾는 데만 쓴다.
 //     다녀온 날짜 · 사진 · 메모 · 내 위치는 올리지 않는다.
 //
 
 import Foundation
 import CloudKit
 import CoreLocation
+import SwiftData
+
+/// 맛 지도 위의 한 점 — 진하기 · 자극(1~5). 사람의 입맛을 견줄 때 쓴다.
+struct TastePoint: Equatable {
+    var depth: Double
+    var kick: Double
+
+    /// 이만큼 가까우면 입맛이 비슷하다 — 두 축 모두 한 칸(1~5 중 1) 안쪽쯤.
+    static let similarDistance = 1.0
+
+    func distance(to other: TastePoint) -> Double { hypot(depth - other.depth, kick - other.kick) }
+
+    /// 나의 입맛: 기록의 나(맛 지도의 가운데). 맛을 적은 방문이 없으면 스스로 찍은 점, 그것도 없으면 nil.
+    @MainActor
+    static func mine(in context: ModelContext?) -> TastePoint? {
+        guard let context else { return nil }
+        let restaurants = (try? context.fetch(FetchDescriptor<Restaurant>())) ?? []
+        if let center = TasteReport(restaurants: restaurants).center {
+            return TastePoint(depth: center.depth, kick: center.kick)
+        }
+        let profile = (try? context.fetch(FetchDescriptor<TasteProfile>()))?.first
+        guard let depth = profile?.selfDepth, let kick = profile?.selfKick else { return nil }
+        return TastePoint(depth: depth, kick: kick)
+    }
+}
 
 struct RegularReview: Identifiable, Equatable {
     static let recordType = "RegularReview"
@@ -38,13 +64,16 @@ struct RegularReview: Identifiable, Equatable {
     /// 올린 사람 (iCloud 사용자 레코드 이름 — 사람을 알아볼 수 없는 값).
     var author: String
     var postedAt: Date
+    /// 올린 사람의 입맛. 이 칸이 생기기 전에 올린 후기와 맛을 적지 않은 사람은 nil.
+    var taste: TastePoint? = nil
 
     var coordinate: CLLocationCoordinate2D { .init(latitude: latitude, longitude: longitude) }
 }
 
 extension RegularReview {
     /// 지금 기록으로 만든 후기. 단골이 아니면 nil.
-    init?(restaurant: Restaurant, id: String, text: String, nickname: String, author: String, now: Date = Date()) {
+    init?(restaurant: Restaurant, id: String, text: String, nickname: String, author: String,
+          taste: TastePoint?, now: Date = Date()) {
         let regular = restaurant.regular
         guard regular.isRanked, let first = regular.first else { return nil }
         self.id = id
@@ -65,6 +94,7 @@ extension RegularReview {
         self.nickname = nickname
         self.author = author
         postedAt = now
+        self.taste = taste
     }
 
     init?(record: CKRecord) {
@@ -91,6 +121,9 @@ extension RegularReview {
         nickname = record["nickname"] as? String ?? ""
         self.author = author
         postedAt = record["postedAt"] as? Date ?? record.creationDate ?? .distantPast
+        if let depth = record["tasteDepth"] as? Double, let kick = record["tasteKick"] as? Double {
+            taste = TastePoint(depth: depth, kick: kick)
+        }
     }
 
     func fill(_ record: CKRecord) {
@@ -108,6 +141,8 @@ extension RegularReview {
         record["nickname"] = nickname
         record["author"] = author
         record["postedAt"] = postedAt
+        record["tasteDepth"] = taste?.depth
+        record["tasteKick"] = taste?.kick
         record["language"] = Locale.current.language.languageCode?.identifier
     }
 
