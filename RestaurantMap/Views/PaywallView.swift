@@ -75,6 +75,7 @@ struct PaywallView: View {
                 await loadPlans()
             }
         }
+        .platformSheet()
     }
 
     // MARK: 머리

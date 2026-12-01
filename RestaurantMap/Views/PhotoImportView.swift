@@ -169,6 +169,7 @@ struct PhotoImportView: View {
             }
             .onDisappear { work?.cancel() }
         }
+        .platformSheet()
     }
 
     // MARK: 처음

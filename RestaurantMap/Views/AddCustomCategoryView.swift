@@ -72,6 +72,7 @@ struct AddCustomCategoryView: View {
                 }
             }
         }
+        .platformSheet()
     }
 }
 

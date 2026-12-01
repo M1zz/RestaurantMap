@@ -175,6 +175,7 @@ struct AddVisitView: View {
                 }
             }
         }
+        .platformSheet()
     }
 
     private func saveVisit() {

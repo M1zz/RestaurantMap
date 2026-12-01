@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.2
+
+### 앱스토어 (한국어)
+
+이제 맥에서도 쓸 수 있어요
+아이폰에 남긴 기록이 맥에도 그대로 보여요
+넓은 화면에서 지도와 목록을 나란히 봐요
+
+### 앱스토어 (English)
+
+Now available on Mac
+Your iPhone records show up on your Mac too
+See the map and your list side by side
+
+### 앱스토어 (en-GB)
+
+Now available on Mac
+Your iPhone records appear on your Mac as well
+See the map and your list side by side
+
+### 앱스토어 (日本語)
+
+Macでも使えるようになりました
+iPhoneの記録がそのままMacにも表示されます
+広い画面で地図とリストを並べて見られます
+
+### 앱스토어 (简体中文)
+
+现在 Mac 上也能用了
+iPhone 上的记录会同步显示在 Mac 上
+在大屏幕上并排查看地图和列表
+
+### 앱스토어 (繁體中文)
+
+現在 Mac 上也能使用了
+iPhone 上的紀錄會同步顯示在 Mac 上
+在大螢幕上並排查看地圖和清單
+
+### 앱스토어 (Русский)
+
+Теперь доступно на Mac
+Записи с iPhone появятся и на Mac
+Карта и список рядом на большом экране
+
+### 앱스토어 (Español)
+
+Ya disponible en Mac
+Tus registros del iPhone también aparecen en el Mac
+Ve el mapa y tu lista uno al lado del otro
+
+### 앱스토어 (Deutsch)
+
+Jetzt auch für den Mac
+Deine iPhone-Einträge erscheinen auch auf dem Mac
+Karte und Liste nebeneinander sehen
+
+### 앱스토어 (Français)
+
+Désormais disponible sur Mac
+Vos notes de l’iPhone apparaissent aussi sur le Mac
+La carte et votre liste côte à côte
+
+### 앱스토어 (Italiano)
+
+Ora disponibile anche su Mac
+I tuoi ricordi dell’iPhone compaiono anche sul Mac
+Mappa ed elenco fianco a fianco
+
+### 앱스토어 (pt-BR)
+
+Agora disponível no Mac
+Seus registros do iPhone aparecem também no Mac
+Veja o mapa e a lista lado a lado
+
+### 앱스토어 (ไทย)
+
+ใช้งานบน Mac ได้แล้ว
+บันทึกจาก iPhone แสดงบน Mac ด้วย
+ดูแผนที่กับรายการคู่กันบนจอใหญ่
+
+### 앱스토어 (Tiếng Việt)
+
+Giờ đã có trên Mac
+Ghi chép trên iPhone hiện cả trên Mac
+Xem bản đồ và danh sách cạnh nhau
+
+### 앱스토어 (Čeština)
+
+Nově k dispozici i na Macu
+Záznamy z iPhonu uvidíte i na Macu
+Mapa a seznam vedle sebe
+
+### 앱스토어 (Dansk)
+
+Nu også på Mac
+Dine noter fra iPhone vises også på din Mac
+Se kortet og listen side om side
+
+### 앱스토어 (Ελληνικά)
+
+Τώρα διαθέσιμο και σε Mac
+Οι καταγραφές του iPhone εμφανίζονται και στο Mac
+Χάρτης και λίστα δίπλα δίπλα
+
+### 앱스토어 (Suomi)
+
+Nyt myös Macille
+iPhonen merkinnät näkyvät myös Macissa
+Kartta ja lista rinnakkain
+
+### 앱스토어 (Indonesia)
+
+Kini tersedia di Mac
+Catatan dari iPhone juga tampil di Mac
+Lihat peta dan daftar berdampingan
+
+### 앱스토어 (Norsk bokmål)
+
+Nå også på Mac
+Notatene fra iPhone vises også på Mac
+Se kartet og listen side om side
+
+### 앱스토어 (Nederlands)
+
+Nu ook op de Mac
+Je iPhone-notities verschijnen ook op je Mac
+Kaart en lijst naast elkaar
+
+### 앱스토어 (Polski)
+
+Teraz także na Macu
+Wpisy z iPhone’a widać też na Macu
+Mapa i lista obok siebie
+
+### 앱스토어 (Svenska)
+
+Nu även på Mac
+Dina anteckningar från iPhone syns även på Mac
+Se kartan och listan sida vid sida
+
+### 앱스토어 (Türkçe)
+
+Artık Mac’te de var
+iPhone’daki kayıtların Mac’te de görünür
+Haritayı ve listeyi yan yana gör
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)

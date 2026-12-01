@@ -256,6 +256,7 @@ struct SettingsView: View {
                 Text(resultMessage)
             }
         }
+        .platformSheet()
     }
 
     // MARK: - 인생 맛집 Plus · Pro

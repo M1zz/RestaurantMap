@@ -104,6 +104,15 @@ struct RestaurantMapApp: App {
             cloudKitDatabase: .none
         )
 
+        #if DEBUG
+        // 스크린샷 장면은 저장소를 비우고 예시로 채운다 — 실제 기록 · iCloud 와 떨어진 임시 저장소에서만.
+        // 맥 디버그 빌드는 내 iCloud 에 붙어 있어, 여기서 비우면 다른 기기의 기록까지 지워진다.
+        if ScreenshotScene.current != nil {
+            return try? ModelContainer(for: schema, configurations: [
+                ModelConfiguration(schema: schema, isStoredInMemoryOnly: true, cloudKitDatabase: .none)])
+        }
+        #endif
+
         do {
             let container: ModelContainer
             // 1. 사용자의 iCloud(앱 자체 컨테이너의 개인 데이터베이스). 기기에 있던 기록 · 사진은 그대로 올라가고,

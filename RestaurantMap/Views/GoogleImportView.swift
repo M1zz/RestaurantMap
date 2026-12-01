@@ -63,6 +63,7 @@ struct GoogleImportView: View {
             .paywall(for: $paywallFeature)
             .onDisappear { work?.cancel() }
         }
+        .platformSheet()
     }
 
     // MARK: - 안내

@@ -37,11 +37,14 @@ struct VisitDetailView: View {
 
     var body: some View {
         // 열려 있는 사이 지워진 방문의 속성을 읽으면 죽는다 — 빈 화면으로 둔다
-        if visit.isGone {
-            Color.clear
-        } else {
-            content
+        Group {
+            if visit.isGone {
+                Color.clear
+            } else {
+                content
+            }
         }
+        .platformSheet()
     }
 
     private var content: some View {

@@ -40,11 +40,14 @@ struct RestaurantDetailView: View {
     var body: some View {
         // 이 화면에서 식당을 지우면(또는 동기화 · 복원으로 지워지면) 닫히는 동안에도 다시 그려진다.
         // 지워진 식당의 속성을 읽으면 죽으므로 빈 화면으로 둔다.
-        if restaurant.isGone {
-            Color.clear
-        } else {
-            content
+        Group {
+            if restaurant.isGone {
+                Color.clear
+            } else {
+                content
+            }
         }
+        .platformSheet()
     }
 
     private var content: some View {

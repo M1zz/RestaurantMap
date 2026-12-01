@@ -78,6 +78,7 @@ struct AddMenuView: View {
                 }
             }
         }
+        .platformSheet()
     }
 
     private func saveMenuItem() {

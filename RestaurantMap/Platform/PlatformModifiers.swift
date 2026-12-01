@@ -88,6 +88,19 @@ extension View {
     }
 }
 
+extension View {
+    /// 시트로 뜨는 화면. 맥은 시트가 내용 크기를 따라가 창보다 길어지거나 너무 작아진다 —
+    /// 표준 폼 크기로 띄우고, 입력 칸은 아이폰처럼 묶음 모양으로.
+    @ViewBuilder func platformSheet() -> some View {
+        #if os(macOS)
+        formStyle(.grouped)
+            .presentationSizing(.form)
+        #else
+        self
+        #endif
+    }
+}
+
 extension Color {
     #if os(macOS)
     static let systemBackground = Color(nsColor: .windowBackgroundColor)

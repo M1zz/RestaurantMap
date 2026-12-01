@@ -253,6 +253,7 @@ struct AddRestaurantView: View {
                 logger.info("  - foodCategory: \(foodCategory.name)")
             }
         }
+        .platformSheet()
     }
     
     // MARK: 근처 식당
