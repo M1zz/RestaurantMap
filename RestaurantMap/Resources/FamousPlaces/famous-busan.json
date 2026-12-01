@@ -10,7 +10,28 @@
       },
       "cuisine": {
         "ko": "돼지국밥",
-        "en": "Pork and rice soup (dwaeji gukbap)"
+        "en": "Pork and rice soup (dwaeji gukbap)",
+        "ja": "テジクッパ（豚肉スープご飯）",
+        "zh-Hans": "猪肉汤饭",
+        "zh-Hant": "豬肉湯飯",
+        "th": "ข้าวซุปหมู (แทจีกุกบับ)",
+        "vi": "Canh cơm thịt heo (dwaeji gukbap)",
+        "id": "Sup nasi babi (dwaeji gukbap)",
+        "es": "Sopa de cerdo con arroz (dwaeji gukbap)",
+        "fr": "Soupe de porc au riz (dwaeji gukbap)",
+        "it": "Zuppa di maiale e riso (dwaeji gukbap)",
+        "pt-BR": "Sopa de porco com arroz (dwaeji gukbap)",
+        "de": "Schweinefleischsuppe mit Reis (Dwaeji-Gukbap)",
+        "ru": "Суп из свинины с рисом (твэджи кукпап)",
+        "cs": "Polévka z vepřového s rýží (dwaeji gukbap)",
+        "pl": "Zupa z wieprzowiną i ryżem (dwaeji gukbap)",
+        "el": "Σούπα με χοιρινό και ρύζι (ντουέτζι κουκμπάπ)",
+        "tr": "Domuz etli pirinçli çorba (dwaeji gukbap)",
+        "nl": "Varkensvleessoep met rijst (dwaeji gukbap)",
+        "da": "Svinekødssuppe med ris (dwaeji gukbap)",
+        "nb": "Svinekjøttsuppe med ris (dwaeji gukbap)",
+        "sv": "Fläsksoppa med ris (dwaeji gukbap)",
+        "fi": "Sianlihakeitto riisin kera (dwaeji gukbap)"
       },
       "symbol": "flame.fill",
       "address": "부산 남구 유엔평화로 35-1",
@@ -35,11 +56,137 @@
           "Long-simmered bone broth is milky white and rich.",
           "The boiled pork is tender and portions of meat are generous.",
           "Base seasoning is light; you adjust with salted shrimp, chives and chili paste."
+        ],
+        "ja": [
+          "骨を長く煮出したスープは白濁して濃厚。",
+          "スユク（ゆで豚）は柔らかく、肉もたっぷり入る。",
+          "基本の味付けは薄めで、アミの塩辛・ニラ・タデギで各自好みに調える。"
+        ],
+        "zh-Hans": [
+          "长时间熬煮的骨汤乳白浓郁。",
+          "白切猪肉软嫩，肉给得很足。",
+          "底味偏淡，各自用虾酱、韭菜和辣酱调味。"
+        ],
+        "zh-Hant": [
+          "長時間熬煮的骨湯乳白濃郁。",
+          "白切豬肉軟嫩，肉給得很足。",
+          "底味偏淡，各自用蝦醬、韭菜和辣醬調味。"
+        ],
+        "th": [
+          "น้ำซุปกระดูกที่เคี่ยวนานมีสีขาวขุ่นและเข้มข้น",
+          "หมูต้มนุ่ม และให้เนื้อมาเยอะ",
+          "รสพื้นฐานอ่อน แต่ละคนปรุงเองด้วยกุ้งเคยดอง กุยช่าย และซอสพริก"
+        ],
+        "vi": [
+          "Nước dùng xương ninh lâu trắng đục và đậm đà.",
+          "Thịt heo luộc mềm, cho thịt rất nhiều.",
+          "Vị nền nhạt, mỗi người tự nêm bằng tép muối, hẹ và tương ớt."
+        ],
+        "id": [
+          "Kaldu tulang yang direbus lama berwarna putih susu dan pekat.",
+          "Daging babi rebusnya empuk dan porsi dagingnya banyak.",
+          "Rasa dasarnya ringan; tiap orang menyesuaikan sendiri dengan udang asin, kucai, dan pasta cabai."
+        ],
+        "es": [
+          "El caldo de huesos, cocido durante horas, es blanco lechoso y sabroso.",
+          "El cerdo hervido es tierno y la ración de carne, generosa.",
+          "El punto de sal es suave; cada uno lo ajusta con gambitas saladas, cebollino chino y pasta de chile."
+        ],
+        "fr": [
+          "Mijoté longuement, le bouillon d'os est blanc laiteux et riche.",
+          "Le porc bouilli est tendre et la viande servie généreusement.",
+          "L'assaisonnement de base est léger ; chacun ajuste avec crevettes salées, ciboulette chinoise et pâte de piment."
+        ],
+        "it": [
+          "Il brodo di ossa, cotto a lungo, è bianco latte e ricco.",
+          "Il maiale bollito è tenero e la carne è abbondante.",
+          "La sapidità di base è leggera; ognuno regola con gamberetti salati, erba cipollina cinese e pasta di peperoncino."
+        ],
+        "pt-BR": [
+          "O caldo de ossos, cozido por horas, é branco leitoso e encorpado.",
+          "A carne de porco cozida é macia e vem em boa quantidade.",
+          "O tempero de base é suave; cada um ajusta com camarão salgado, cebolinha-chinesa e pasta de pimenta."
+        ],
+        "de": [
+          "Die lange gekochte Knochenbrühe ist milchig weiß und kräftig.",
+          "Das gekochte Schweinefleisch ist zart, und es gibt reichlich Fleisch.",
+          "Die Grundwürze ist mild; man schmeckt selbst mit gesalzenen Garnelen, Schnittknoblauch und Chilipaste ab."
+        ],
+        "ru": [
+          "Долго томлённый костный бульон молочно-белый и насыщенный.",
+          "Отварная свинина нежная, мяса кладут щедро.",
+          "Базовая соль слабая, каждый досаливает по вкусу солёными креветками, луком-резанцем и острой пастой."
+        ],
+        "cs": [
+          "Dlouho vařený vývar z kostí je mléčně bílý a sytý.",
+          "Vařené vepřové je měkké a masa dávají hodně.",
+          "Základní dochucení je slabé, každý si ho upraví solenými krevetkami, pažitkou a chilli pastou."
+        ],
+        "pl": [
+          "Długo gotowany wywar z kości jest mlecznobiały i esencjonalny.",
+          "Gotowana wieprzowina jest miękka, a mięsa dają sporo.",
+          "Bazowe doprawienie jest delikatne, każdy dopasowuje je solonymi krewetkami, szczypiorem i pastą chili."
+        ],
+        "el": [
+          "Ο ζωμός από κόκαλα σιγοβράζει πολλές ώρες και βγαίνει γαλακτερός και πλούσιος.",
+          "Το βραστό χοιρινό είναι τρυφερό και η μερίδα κρέατος γενναιόδωρη.",
+          "Το βασικό αλάτισμα είναι ήπιο και ο καθένας το ρυθμίζει με αλατισμένες γαρίδες, σχοινόπρασο και πάστα τσίλι."
+        ],
+        "tr": [
+          "Uzun süre kaynatılan kemik suyu süt beyazı ve yoğun.",
+          "Haşlanmış domuz eti yumuşak, et de bol konuyor.",
+          "Temel tuz hafif; herkes tuzlu karides, frenk soğanı ve acı biber ezmesiyle kendi tadına göre ayarlıyor."
+        ],
+        "nl": [
+          "De lang getrokken bottenbouillon is melkwit en vol.",
+          "Het gekookte varkensvlees is mals en je krijgt royaal vlees.",
+          "De basis is licht gezouten; je stemt zelf af met gezouten garnalen, bieslook en chilipasta."
+        ],
+        "da": [
+          "Den længe kogte benbouillon er mælkehvid og fyldig.",
+          "Det kogte svinekød er mørt, og der er rigeligt med kød.",
+          "Grundsaltningen er let; man smager selv til med saltede rejer, purløg og chilipasta."
+        ],
+        "nb": [
+          "Den langkokte beinkraften er melkehvit og fyldig.",
+          "Det kokte svinekjøttet er mørt, og det er rikelig med kjøtt.",
+          "Grunnsaltingen er lett; man smaker selv til med saltede reker, gressløk og chilipasta."
+        ],
+        "sv": [
+          "Den långkokta benbuljongen är mjölkvit och fyllig.",
+          "Det kokta fläsket är mört och köttet serveras generöst.",
+          "Grundsaltningen är lätt; man smakar själv av med saltade räkor, gräslök och chilipasta."
+        ],
+        "fi": [
+          "Pitkään haudutettu luuliemi on maidonvalkoista ja täyteläistä.",
+          "Keitetty sianliha on mureaa, ja lihaa saa runsaasti.",
+          "Perussuola on mieto, ja jokainen maustaa itse suolatuilla katkaravuilla, ruohosipulilla ja chilitahnalla."
         ]
       },
       "signature": {
         "ko": "수육백반",
-        "en": "Boiled pork set with soup"
+        "en": "Boiled pork set with soup",
+        "ja": "スユク定食（スープ付き）",
+        "zh-Hans": "白切肉套餐（配汤）",
+        "zh-Hant": "白切肉套餐（附湯）",
+        "th": "ชุดหมูต้มพร้อมซุป",
+        "vi": "Suất thịt heo luộc kèm canh",
+        "id": "Set babi rebus dengan sup",
+        "es": "Menú de cerdo hervido con sopa",
+        "fr": "Formule porc bouilli et soupe",
+        "it": "Menu di maiale bollito con zuppa",
+        "pt-BR": "Combo de porco cozido com sopa",
+        "de": "Gekochtes Schweinefleisch mit Suppe (Set)",
+        "ru": "Отварная свинина с супом и рисом",
+        "cs": "Vařené vepřové s polévkou a rýží",
+        "pl": "Gotowana wieprzowina z zupą i ryżem",
+        "el": "Βραστό χοιρινό με σούπα και ρύζι",
+        "tr": "Çorba ve pilavla haşlanmış domuz eti",
+        "nl": "Gekookt varkensvlees met soep en rijst",
+        "da": "Kogt svinekød med suppe og ris",
+        "nb": "Kokt svinekjøtt med suppe og ris",
+        "sv": "Kokt fläskkött med soppa och ris",
+        "fi": "Keitettyä sianlihaa keiton ja riisin kera"
       },
       "sources": [
         "https://korea-now.pages.dev/restaurants/busan-ssangdungi-dwaeji-gukbap",
@@ -49,7 +196,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -60,7 +228,28 @@
       },
       "cuisine": {
         "ko": "돼지국밥",
-        "en": "Pork and rice soup (dwaeji gukbap)"
+        "en": "Pork and rice soup (dwaeji gukbap)",
+        "ja": "テジクッパ（豚肉スープご飯）",
+        "zh-Hans": "猪肉汤饭",
+        "zh-Hant": "豬肉湯飯",
+        "th": "ข้าวซุปหมู (แทจีกุกบับ)",
+        "vi": "Canh cơm thịt heo (dwaeji gukbap)",
+        "id": "Sup nasi babi (dwaeji gukbap)",
+        "es": "Sopa de cerdo con arroz (dwaeji gukbap)",
+        "fr": "Soupe de porc au riz (dwaeji gukbap)",
+        "it": "Zuppa di maiale e riso (dwaeji gukbap)",
+        "pt-BR": "Sopa de porco com arroz (dwaeji gukbap)",
+        "de": "Schweinefleischsuppe mit Reis (Dwaeji-Gukbap)",
+        "ru": "Суп из свинины с рисом (твэджи кукпап)",
+        "cs": "Polévka z vepřového s rýží (dwaeji gukbap)",
+        "pl": "Zupa z wieprzowiną i ryżem (dwaeji gukbap)",
+        "el": "Σούπα με χοιρινό και ρύζι (ντουέτζι κουκμπάπ)",
+        "tr": "Domuz etli pirinçli çorba (dwaeji gukbap)",
+        "nl": "Varkensvleessoep met rijst (dwaeji gukbap)",
+        "da": "Svinekødssuppe med ris (dwaeji gukbap)",
+        "nb": "Svinekjøttsuppe med ris (dwaeji gukbap)",
+        "sv": "Fläsksoppa med ris (dwaeji gukbap)",
+        "fi": "Sianlihakeitto riisin kera (dwaeji gukbap)"
       },
       "symbol": "flame.fill",
       "address": "부산 수영구 광안해변로370번길 9-32",
@@ -85,11 +274,137 @@
           "The broth is fatty and heavy.",
           "It comes seasoned on the salty side.",
           "Loaded with pork jowl, the meat portion is huge and the rich fat flavor strong."
+        ],
+        "ja": [
+          "スープは脂が多く、どっしりと重め。",
+          "味付けは塩気強めで出てくる。",
+          "豚トロをたっぷり入れて肉の量がとても多く、香ばしい脂の味が強い。"
+        ],
+        "zh-Hans": [
+          "汤底油润厚重。",
+          "端上来时咸味偏重。",
+          "放了大量猪颈肉，肉量非常多，油脂香气浓。"
+        ],
+        "zh-Hant": [
+          "湯底油潤厚重。",
+          "端上來時鹹味偏重。",
+          "放了大量松阪豬，肉量非常多，油脂香氣濃。"
+        ],
+        "th": [
+          "น้ำซุปมันและหนักแน่น",
+          "รสชาติที่เสิร์ฟมาค่อนข้างเค็ม",
+          "ใส่สันคอหมูมาเยอะ ปริมาณเนื้อมากจนล้น และรสมันหอมชัดเจน"
+        ],
+        "vi": [
+          "Nước dùng béo và đậm nặng.",
+          "Món ra vị hơi mặn.",
+          "Bỏ thật nhiều thịt nọng heo nên lượng thịt rất nhiều, vị mỡ béo bùi rõ rệt."
+        ],
+        "id": [
+          "Kuahnya berlemak dan berat.",
+          "Rasanya datang agak asin.",
+          "Diisi banyak daging leher babi, porsi dagingnya sangat besar dan rasa lemaknya yang gurih kuat."
+        ],
+        "es": [
+          "El caldo es graso y contundente.",
+          "Llega más bien salado.",
+          "Va cargado de papada de cerdo: muchísima carne y un sabor intenso a grasa sabrosa."
+        ],
+        "fr": [
+          "Le bouillon est gras et consistant.",
+          "Il arrive plutôt salé.",
+          "Garni de joue de porc en abondance, la portion de viande est énorme et le goût de gras savoureux bien marqué."
+        ],
+        "it": [
+          "Il brodo è grasso e corposo.",
+          "Arriva piuttosto salato.",
+          "Carico di guanciale di maiale, la porzione di carne è enorme e il gusto del grasso saporito è deciso."
+        ],
+        "pt-BR": [
+          "O caldo é gorduroso e pesado.",
+          "Chega mais para o salgado.",
+          "Cheio de papada de porco, a porção de carne é enorme e o sabor da gordura é marcante."
+        ],
+        "de": [
+          "Die Brühe ist fettig und schwer.",
+          "Sie kommt eher salzig gewürzt.",
+          "Mit reichlich Schweinebacke ist die Fleischportion riesig und der nussige Fettgeschmack kräftig."
+        ],
+        "ru": [
+          "Бульон жирный и тяжёлый.",
+          "Подают его довольно солёным.",
+          "Свиной щековины кладут много, мяса очень много, и вкус жира чувствуется сильно."
+        ],
+        "cs": [
+          "Vývar je tučný a těžký.",
+          "Přichází dochucený spíš do slana.",
+          "Vepřové líčky je v něm hodně, masa je obrovská porce a chuť tuku je výrazná."
+        ],
+        "pl": [
+          "Wywar jest tłusty i ciężki.",
+          "Podają go raczej słono doprawionego.",
+          "Policzka wieprzowego jest w nim dużo, porcja mięsa jest ogromna, a smak tłuszczu wyraźny."
+        ],
+        "el": [
+          "Ο ζωμός είναι λιπαρός και βαρύς.",
+          "Έρχεται μάλλον αλμυρός.",
+          "Με άφθονο χοιρινό μάγουλο, η μερίδα κρέατος είναι τεράστια και η γεύση του λίπους έντονη."
+        ],
+        "tr": [
+          "Suyu yağlı ve ağır.",
+          "Oldukça tuzlu geliyor.",
+          "Domuz yanağı bol konduğu için et porsiyonu çok büyük, yağın lezzeti de güçlü."
+        ],
+        "nl": [
+          "De bouillon is vet en zwaar.",
+          "Hij komt aan de zoute kant op tafel.",
+          "Met veel varkenswang is de portie vlees enorm en de smaak van het vet sterk."
+        ],
+        "da": [
+          "Bouillonen er fed og tung.",
+          "Den kommer ret salt på bordet.",
+          "Med masser af svinekæbe er kødportionen enorm, og smagen af fedt er kraftig."
+        ],
+        "nb": [
+          "Kraften er fet og tung.",
+          "Den kommer ganske salt på bordet.",
+          "Med mye svinekinn er kjøttporsjonen enorm, og smaken av fett er kraftig."
+        ],
+        "sv": [
+          "Buljongen är fet och tung.",
+          "Den kommer ganska salt till bordet.",
+          "Med mycket fläskkind är köttportionen enorm och smaken av fett kraftig."
+        ],
+        "fi": [
+          "Liemi on rasvaista ja raskasta.",
+          "Se tulee pöytään melko suolaisena.",
+          "Porsaanposkea on paljon, joten liha-annos on valtava ja rasvan maku voimakas."
         ]
       },
       "signature": {
         "ko": "항정국밥",
-        "en": "Pork jowl gukbap"
+        "en": "Pork jowl gukbap",
+        "ja": "豚トロクッパ",
+        "zh-Hans": "猪颈肉汤饭",
+        "zh-Hant": "松阪豬湯飯",
+        "th": "ข้าวซุปสันคอหมู",
+        "vi": "Gukbap thịt nọng heo",
+        "id": "Gukbap daging leher babi",
+        "es": "Gukbap de papada de cerdo",
+        "fr": "Gukbap à la joue de porc",
+        "it": "Gukbap con guanciale di maiale",
+        "pt-BR": "Gukbap de papada de porco",
+        "de": "Gukbap mit Schweinebacke",
+        "ru": "Кукпап со свиной щековиной",
+        "cs": "Gukbap s vepřovou líčkou",
+        "pl": "Gukbap z policzkiem wieprzowym",
+        "el": "Κουκμπάπ με χοιρινό μάγουλο",
+        "tr": "Domuz yanağıyla gukbap",
+        "nl": "Gukbap met varkenswang",
+        "da": "Gukbap med svinekæbe",
+        "nb": "Gukbap med svinekinn",
+        "sv": "Gukbap med fläskkind",
+        "fi": "Gukbap porsaanposkella"
       },
       "sources": [
         "https://ktriptips.com/eng/food/3433027",
@@ -99,7 +414,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -110,7 +446,28 @@
       },
       "cuisine": {
         "ko": "돼지국밥 (미쉐린 빕 구르망)",
-        "en": "Dwaeji gukbap (Michelin Bib Gourmand)"
+        "en": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "ja": "テジクッパ（ミシュラン ビブグルマン）",
+        "zh-Hans": "猪肉汤饭（米其林必比登推介）",
+        "zh-Hant": "豬肉湯飯（米其林必比登推介）",
+        "th": "ข้าวซุปหมู (มิชลินบิบกูร์มองด์)",
+        "vi": "Canh cơm thịt heo (Michelin Bib Gourmand)",
+        "id": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "es": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "fr": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "it": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "pt-BR": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "de": "Dwaeji-Gukbap (Michelin Bib Gourmand)",
+        "ru": "Твэджи кукпап (Bib Gourmand гида Мишлен)",
+        "cs": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "pl": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "el": "Ντουέτζι κουκμπάπ (Michelin Bib Gourmand)",
+        "tr": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "nl": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "da": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "nb": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "sv": "Dwaeji gukbap (Michelin Bib Gourmand)",
+        "fi": "Dwaeji gukbap (Michelin Bib Gourmand)"
       },
       "symbol": "flame.fill",
       "address": "부산 남구 용호로 235",
@@ -135,11 +492,137 @@
           "The broth is clear and light, yet keeps a deep pork savoriness.",
           "Rice and meat are warmed by repeatedly pouring broth over them, so there is no gaminess and the meat stays tender.",
           "It is mild until you add chili paste and chives; the kimchi on the side is salty and briny."
+        ],
+        "ja": [
+          "スープは澄んで軽いが、豚肉の旨みは深く残る。",
+          "ご飯と肉に何度もスープをかけては切って温めるので、臭みがなく肉が柔らかい。",
+          "ヤンニョムとニラを入れるまでは薄味で、添えられるカクテキやキムチは塩気と磯の香りが強い。"
+        ],
+        "zh-Hans": [
+          "汤清而轻，猪肉的鲜味却留得很深。",
+          "饭和肉用汤反复浇淋再倒出，没有腥膻味，肉也软嫩。",
+          "加辣酱和韭菜前味道清淡，配的萝卜块泡菜和辣白菜咸且海味重。"
+        ],
+        "zh-Hant": [
+          "湯清而輕，豬肉的鮮味卻留得很深。",
+          "飯和肉用湯反覆澆淋再倒出，沒有腥羶味，肉也軟嫩。",
+          "加辣醬和韭菜前味道清淡，配的蘿蔔塊泡菜和泡菜鹹且海味重。"
+        ],
+        "th": [
+          "น้ำซุปใสและเบา แต่ความกลมกล่อมของหมูยังคงลึก",
+          "ราดน้ำซุปลงบนข้าวและเนื้อแล้วรินออกหลายรอบ จึงไม่มีกลิ่นคาวและเนื้อนุ่ม",
+          "ก่อนใส่ซอสพริกและกุยช่ายรสจะจืด ส่วนกิมจิหัวไชเท้าและกิมจิที่เสิร์ฟคู่เค็มและกลิ่นทะเลแรง"
+        ],
+        "vi": [
+          "Nước dùng trong và nhẹ nhưng vẫn giữ vị ngọt sâu của thịt heo.",
+          "Cơm và thịt được chan nước dùng rồi chắt ra nhiều lần nên không hôi và thịt mềm.",
+          "Trước khi thêm tương ớt và hẹ thì vị nhạt, còn kkakdugi và kim chi ăn kèm mặn và đậm mùi biển."
+        ],
+        "id": [
+          "Kuahnya bening dan ringan, tetapi gurih daging babinya tetap dalam.",
+          "Nasi dan daging disiram kuah lalu dituang keluar berkali-kali, jadi tidak amis dan dagingnya empuk.",
+          "Sebelum ditambah pasta cabai dan kucai rasanya hambar; kkakdugi dan kimchi pendampingnya asin dan beraroma laut kuat."
+        ],
+        "es": [
+          "El caldo es claro y ligero, pero conserva un sabor profundo a cerdo.",
+          "Se vierte caldo sobre el arroz y la carne y se escurre varias veces, así que no tiene olores fuertes y la carne queda tierna.",
+          "Es suave hasta que añades la pasta de chile y el cebollino; el kimchi de acompañamiento es salado y sabe a mar."
+        ],
+        "fr": [
+          "Le bouillon est clair et léger, mais garde une saveur de porc profonde.",
+          "Riz et viande sont réchauffés en y versant puis en égouttant le bouillon plusieurs fois : aucune odeur forte, et la viande reste tendre.",
+          "C'est doux tant qu'on n'ajoute pas pâte de piment et ciboulette chinoise ; le kimchi servi à côté est salé et iodé."
+        ],
+        "it": [
+          "Il brodo è limpido e leggero, ma conserva un sapore di maiale profondo.",
+          "Riso e carne vengono scaldati versando e scolando il brodo più volte, così non c'è odore sgradevole e la carne resta tenera.",
+          "È delicato finché non si aggiungono pasta di peperoncino ed erba cipollina; il kimchi di contorno è salato e sa di mare."
+        ],
+        "pt-BR": [
+          "O caldo é claro e leve, mas mantém um sabor profundo de porco.",
+          "O caldo é despejado sobre o arroz e a carne e escorrido várias vezes, então não há cheiro forte e a carne fica macia.",
+          "É suave até você acrescentar a pasta de pimenta e a cebolinha-chinesa; o kimchi que acompanha é salgado e tem gosto de mar."
+        ],
+        "de": [
+          "Die Brühe ist klar und leicht, behält aber einen tiefen Schweinefleischgeschmack.",
+          "Reis und Fleisch werden mehrmals mit Brühe übergossen und wieder abgegossen, so gibt es keinen strengen Geruch und das Fleisch bleibt zart.",
+          "Ohne Chilipaste und Schnittknoblauch schmeckt es mild; das Kimchi dazu ist salzig und schmeckt nach Meer."
+        ],
+        "ru": [
+          "Бульон прозрачный и лёгкий, но глубокий мясной вкус свинины остаётся.",
+          "Рис и мясо прогревают, несколько раз заливая и сливая бульон, поэтому постороннего запаха нет, а мясо остаётся нежным.",
+          "Пока не добавишь острую пасту и лук-резанец, вкус мягкий, а кимчи на гарнир солёное, с явным морским оттенком."
+        ],
+        "cs": [
+          "Vývar je čirý a lehký, a přesto si drží hlubokou chuť vepřového.",
+          "Rýže a maso se prohřívají opakovaným přeléváním vývarem, takže nemají pachuť a maso zůstává měkké.",
+          "Dokud nepřidáte chilli pastu a pažitku, je jemný, a kimči k tomu je slané s výraznou chutí moře."
+        ],
+        "pl": [
+          "Wywar jest klarowny i lekki, a mimo to zachowuje głęboki smak wieprzowiny.",
+          "Ryż i mięso podgrzewa się, kilka razy zalewając je wywarem i odlewając, więc nie ma obcego zapachu, a mięso pozostaje miękkie.",
+          "Dopóki nie dodasz pasty chili i szczypioru, jest łagodny, a kimchi do niego jest słone i wyraźnie morskie."
+        ],
+        "el": [
+          "Ο ζωμός είναι διαυγής και ελαφρύς, αλλά κρατά βαθιά γεύση χοιρινού.",
+          "Το ρύζι και το κρέας ζεσταίνονται με ζωμό που χύνεται και αδειάζει ξανά και ξανά, έτσι δεν έχουν βαριά μυρωδιά και το κρέας μένει τρυφερό.",
+          "Είναι ήπιο μέχρι να προσθέσεις πάστα τσίλι και σχοινόπρασο, ενώ το κίμτσι στο πλάι είναι αλμυρό με έντονη γεύση θάλασσας."
+        ],
+        "tr": [
+          "Suyu berrak ve hafif ama domuz etinin derin lezzetini koruyor.",
+          "Pilav ve et, üzerlerine defalarca su dökülüp süzülerek ısıtıldığı için ağır koku yok ve et yumuşak kalıyor.",
+          "Acı ezme ve frenk soğanı eklenene kadar yumuşak; yanındaki kimchi ise tuzlu ve belirgin biçimde deniz kokulu."
+        ],
+        "nl": [
+          "De bouillon is helder en licht, maar houdt een diepe varkenssmaak vast.",
+          "Rijst en vlees worden verwarmd door er herhaaldelijk bouillon over te gieten en af te gieten, dus er is geen bijsmaak en het vlees blijft mals.",
+          "Zonder chilipasta en bieslook is hij mild; de kimchi ernaast is zout en uitgesproken ziltig."
+        ],
+        "da": [
+          "Bouillonen er klar og let, men holder en dyb smag af svinekød.",
+          "Ris og kød varmes ved at hælde bouillon over og fra flere gange, så der er ingen bismag, og kødet forbliver mørt.",
+          "Den er mild, indtil man tilsætter chilipasta og purløg, og kimchien ved siden af er salt og tydeligt havagtig."
+        ],
+        "nb": [
+          "Kraften er klar og lett, men holder på en dyp smak av svinekjøtt.",
+          "Ris og kjøtt varmes ved at kraft helles over og av flere ganger, så det er ingen bismak, og kjøttet holder seg mørt.",
+          "Den er mild til man har i chilipasta og gressløk, og kimchien ved siden av er salt og tydelig havaktig."
+        ],
+        "sv": [
+          "Buljongen är klar och lätt men behåller en djup smak av fläsk.",
+          "Ris och kött värms genom att buljong hälls över och av flera gånger, så det finns ingen bismak och köttet förblir mört.",
+          "Den är mild tills man tillsätter chilipasta och gräslök, och kimchin vid sidan är salt med tydlig havssmak."
+        ],
+        "fi": [
+          "Liemi on kirkasta ja kevyttä, mutta siinä säilyy syvä sianlihan maku.",
+          "Riisi ja liha lämmitetään kaatamalla lientä päälle ja pois useaan kertaan, joten sivumakua ei ole ja liha pysyy mureana.",
+          "Se on mieto, kunnes lisää chilitahnaa ja ruohosipulia, ja lisukkeena tuleva kimchi on suolaista ja selvästi meren makuista."
         ]
       },
       "signature": {
         "ko": "돼지국밥",
-        "en": "Dwaeji gukbap"
+        "en": "Dwaeji gukbap",
+        "ja": "テジクッパ",
+        "zh-Hans": "猪肉汤饭",
+        "zh-Hant": "豬肉湯飯",
+        "th": "ข้าวซุปหมู",
+        "vi": "Canh cơm thịt heo",
+        "id": "Dwaeji gukbap",
+        "es": "Dwaeji gukbap",
+        "fr": "Dwaeji gukbap",
+        "it": "Dwaeji gukbap",
+        "pt-BR": "Dwaeji gukbap",
+        "de": "Dwaeji-Gukbap",
+        "ru": "Твэджи кукпап",
+        "cs": "Dwaeji gukbap",
+        "pl": "Dwaeji gukbap",
+        "el": "Ντουέτζι κουκμπάπ",
+        "tr": "Dwaeji gukbap",
+        "nl": "Dwaeji gukbap",
+        "da": "Dwaeji gukbap",
+        "nb": "Dwaeji gukbap",
+        "sv": "Dwaeji gukbap",
+        "fi": "Dwaeji gukbap"
       },
       "sources": [
         "https://guide.michelin.com/kr/en/busan-region/busan_1025838/restaurant/hapcheon-gukbapjip",
@@ -149,7 +632,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -160,7 +664,28 @@
       },
       "cuisine": {
         "ko": "밀면",
-        "en": "Milmyeon (Busan wheat noodles)"
+        "en": "Milmyeon (Busan wheat noodles)",
+        "ja": "ミルミョン（釜山の小麦冷麺）",
+        "zh-Hans": "小麦冷面（釜山）",
+        "zh-Hant": "小麥冷麵（釜山）",
+        "th": "มิลมยอน (บะหมี่แป้งสาลีเย็นแบบปูซาน)",
+        "vi": "Milmyeon (mì lúa mì lạnh Busan)",
+        "id": "Milmyeon (mi gandum dingin khas Busan)",
+        "es": "Milmyeon (fideos de trigo de Busan)",
+        "fr": "Milmyeon (nouilles de blé de Busan)",
+        "it": "Milmyeon (noodles di grano di Busan)",
+        "pt-BR": "Milmyeon (macarrão de trigo de Busan)",
+        "de": "Milmyeon (Weizennudeln aus Busan)",
+        "ru": "Мильмён (пусанская пшеничная лапша)",
+        "cs": "Milmyeon (pusanské pšeničné nudle)",
+        "pl": "Milmyeon (pszenny makaron z Pusan)",
+        "el": "Μιλμιόν (νουντλς σιταριού του Πουσάν)",
+        "tr": "Milmyeon (Busan buğday eriştesi)",
+        "nl": "Milmyeon (tarwenoedels uit Busan)",
+        "da": "Milmyeon (hvedenudler fra Busan)",
+        "nb": "Milmyeon (hvetenudler fra Busan)",
+        "sv": "Milmyeon (vetenudlar från Busan)",
+        "fi": "Milmyeon (busanilaiset vehnänuudelit)"
       },
       "symbol": "snowflake",
       "address": "부산 부산진구 가야공원로14번길 88-8",
@@ -184,11 +709,137 @@
           "Noodles pressed to order are chewy and springy.",
           "The seasoning is clearly Busan-style, sweet and spicy.",
           "Medicinal herbs in the bone broth leave a faint herbal note."
+        ],
+        "ja": [
+          "注文ごとに押し出す麺はもちもちと弾力がある。",
+          "甘辛い釜山式ミルミョンの味がはっきりしている。",
+          "骨スープに漢方の生薬を入れ、ほのかな薬膳の香りが漂う。"
+        ],
+        "zh-Hans": [
+          "每单现压的面条筋道有弹性。",
+          "调味酸甜带辣，釜山式小麦冷面的味道很鲜明。",
+          "骨汤里加了中药材，隐隐透出药材香。"
+        ],
+        "zh-Hant": [
+          "每單現壓的麵條Q彈有勁。",
+          "調味甜辣，釜山式小麥冷麵的味道很鮮明。",
+          "骨湯裡加了中藥材，隱隱透出藥材香。"
+        ],
+        "th": [
+          "เส้นที่กดสดทุกครั้งที่สั่งเหนียวนุ่มและเด้ง",
+          "เครื่องปรุงหวานเผ็ดแบบมิลมยอนปูซานชัดเจน",
+          "ใส่สมุนไพรจีนในน้ำซุปกระดูก จึงมีกลิ่นสมุนไพรอ่อนๆ"
+        ],
+        "vi": [
+          "Sợi mì ép tại chỗ mỗi lần gọi món dai và đàn hồi.",
+          "Gia vị ngọt cay đúng kiểu milmyeon Busan.",
+          "Nước dùng xương có thêm thảo dược Đông y nên thoảng mùi thuốc bắc."
+        ],
+        "id": [
+          "Mi yang dicetak setiap ada pesanan terasa kenyal dan elastis.",
+          "Bumbunya jelas bergaya milmyeon Busan, manis dan pedas.",
+          "Kaldu tulangnya diberi rempah obat, meninggalkan aroma herbal samar."
+        ],
+        "es": [
+          "Los fideos, prensados al momento, son elásticos y firmes.",
+          "El aliño es claramente al estilo de Busan, dulce y picante.",
+          "Las hierbas medicinales del caldo de huesos dejan un leve aroma herbal."
+        ],
+        "fr": [
+          "Les nouilles, pressées à la commande, sont fermes et élastiques.",
+          "L'assaisonnement est nettement à la mode de Busan, sucré et pimenté.",
+          "Des herbes médicinales dans le bouillon d'os laissent une légère note végétale."
+        ],
+        "it": [
+          "I noodles, estrusi al momento, sono gommosi ed elastici.",
+          "Il condimento è chiaramente in stile Busan, dolce e piccante.",
+          "Le erbe medicinali nel brodo di ossa lasciano una lieve nota erbacea."
+        ],
+        "pt-BR": [
+          "O macarrão, prensado na hora, é elástico e firme.",
+          "O tempero é bem ao estilo de Busan, doce e picante.",
+          "Ervas medicinais no caldo de ossos deixam um leve toque herbal."
+        ],
+        "de": [
+          "Die für jede Bestellung frisch gepressten Nudeln sind bissfest und elastisch.",
+          "Die Würze ist eindeutig Busan-Stil, süß und scharf.",
+          "Heilkräuter in der Knochenbrühe hinterlassen eine leichte Kräuternote."
+        ],
+        "ru": [
+          "Лапшу выдавливают под каждый заказ, она упругая и пружинистая.",
+          "Заправка явно пусанская, сладкая и острая.",
+          "Лекарственные травы в костном бульоне дают лёгкий травяной оттенок."
+        ],
+        "cs": [
+          "Nudle lisované na objednávku jsou žvýkavé a pružné.",
+          "Dochucení je jasně pusanské, sladké a pálivé.",
+          "Léčivé byliny ve vývaru z kostí zanechávají jemný bylinný tón."
+        ],
+        "pl": [
+          "Makaron wyciskany na zamówienie jest sprężysty i elastyczny.",
+          "Doprawienie jest wyraźnie pusańskie, słodkie i pikantne.",
+          "Zioła lecznicze w wywarze z kości zostawiają delikatną ziołową nutę."
+        ],
+        "el": [
+          "Τα νουντλς πρεσάρονται με κάθε παραγγελία και είναι μαστιχωτά και ελαστικά.",
+          "Η σάλτσα είναι καθαρά πουσανέζικη, γλυκιά και καυτερή.",
+          "Τα φαρμακευτικά βότανα στον ζωμό από κόκαλα αφήνουν μια διακριτική βοτανική νότα."
+        ],
+        "tr": [
+          "Siparişe göre preslenen erişteler çiğnemelik ve esnek.",
+          "Sos açıkça Busan usulü, tatlı ve acı.",
+          "Kemik suyuna katılan şifalı otlar hafif bir bitki notası bırakıyor."
+        ],
+        "nl": [
+          "De noedels worden per bestelling geperst en zijn stevig en veerkrachtig.",
+          "De saus is duidelijk Busan-stijl, zoet en pittig.",
+          "Geneeskrachtige kruiden in de bottenbouillon laten een zachte kruidige toon achter."
+        ],
+        "da": [
+          "Nudlerne presses til hver bestilling og er seje og spændstige.",
+          "Krydringen er tydeligt Busan-stil, sød og stærk.",
+          "Lægeurter i benbouillonen giver en svag urtetone."
+        ],
+        "nb": [
+          "Nudlene presses til hver bestilling og er seige og spenstige.",
+          "Krydringen er tydelig Busan-stil, søt og sterk.",
+          "Medisinske urter i beinkraften gir en svak urtetone."
+        ],
+        "sv": [
+          "Nudlarna pressas till varje beställning och är sega och spänstiga.",
+          "Kryddningen är tydligt Busan-stil, söt och stark.",
+          "Medicinska örter i benbuljongen ger en svag örtig ton."
+        ],
+        "fi": [
+          "Jokaiseen tilaukseen puristetut nuudelit ovat sitkeitä ja joustavia.",
+          "Mausteliemi on selvästi Busanin tyyliin makea ja tulinen.",
+          "Luuliemen lääkeyrtit jättävät hennon yrttisen vivahteen."
         ]
       },
       "signature": {
         "ko": "물밀면",
-        "en": "Cold milmyeon in broth"
+        "en": "Cold milmyeon in broth",
+        "ja": "ムルミルミョン（スープ冷麺）",
+        "zh-Hans": "汤小麦冷面",
+        "zh-Hant": "湯小麥冷麵",
+        "th": "มิลมยอนน้ำ",
+        "vi": "Milmyeon nước lạnh",
+        "id": "Milmyeon kuah dingin",
+        "es": "Milmyeon frío en caldo",
+        "fr": "Milmyeon froid en bouillon",
+        "it": "Milmyeon freddo in brodo",
+        "pt-BR": "Milmyeon frio no caldo",
+        "de": "Kalte Milmyeon in Brühe",
+        "ru": "Холодный мильмён в бульоне",
+        "cs": "Studený milmyeon ve vývaru",
+        "pl": "Zimny milmyeon w wywarze",
+        "el": "Κρύο μιλμιόν σε ζωμό",
+        "tr": "Et suyunda soğuk milmyeon",
+        "nl": "Koude milmyeon in bouillon",
+        "da": "Kold milmyeon i bouillon",
+        "nb": "Kald milmyeon i kraft",
+        "sv": "Kall milmyeon i buljong",
+        "fi": "Kylmä milmyeon liemessä"
       },
       "sources": [
         "https://www.ktriptips.com/kor/food/2784321",
@@ -198,7 +849,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -209,7 +881,28 @@
       },
       "cuisine": {
         "ko": "밀면 (원조 노포)",
-        "en": "Milmyeon (the original, since 1919)"
+        "en": "Milmyeon (the original, since 1919)",
+        "ja": "ミルミョン（元祖の老舗、1919年創業）",
+        "zh-Hans": "小麦冷面（创始老店，1919年起）",
+        "zh-Hant": "小麥冷麵（創始老店，1919年起）",
+        "th": "มิลมยอน (ร้านต้นตำรับ ตั้งแต่ปี 1919)",
+        "vi": "Milmyeon (quán gốc, từ năm 1919)",
+        "id": "Milmyeon (kedai perintis, sejak 1919)",
+        "es": "Milmyeon (la casa original, desde 1919)",
+        "fr": "Milmyeon (la maison d'origine, depuis 1919)",
+        "it": "Milmyeon (il locale originale, dal 1919)",
+        "pt-BR": "Milmyeon (a casa original, desde 1919)",
+        "de": "Milmyeon (das Original, seit 1919)",
+        "ru": "Мильмён (первое заведение, с 1919 года)",
+        "cs": "Milmyeon (původní podnik, od roku 1919)",
+        "pl": "Milmyeon (pierwszy lokal, od 1919 roku)",
+        "el": "Μιλμιόν (το πρώτο μαγαζί, από το 1919)",
+        "tr": "Milmyeon (ilk dükkân, 1919'dan beri)",
+        "nl": "Milmyeon (het origineel, sinds 1919)",
+        "da": "Milmyeon (den oprindelige, siden 1919)",
+        "nb": "Milmyeon (den opprinnelige, siden 1919)",
+        "sv": "Milmyeon (originalet, sedan 1919)",
+        "fi": "Milmyeon (alkuperäinen, vuodesta 1919)"
       },
       "symbol": "snowflake",
       "address": "부산 남구 우암번영로26번길 17",
@@ -233,11 +926,137 @@
           "Beef-bone broth without herbs makes it milder and rounder than other milmyeon shops.",
           "It keeps a naengmyeon-style tang alongside some sweetness.",
           "Noodles are less tough than naengmyeon but still pleasantly chewy."
+        ],
+        "ja": [
+          "漢方を使わず牛骨でとったスープで、ほかのミルミョン店よりまろやかで丸い味。",
+          "冷麺らしい酸味が残り、甘みも一緒に感じられる。",
+          "麺は冷麺ほど硬くないが、ほどよいコシがある。"
+        ],
+        "zh-Hans": [
+          "不加药材、只用牛骨熬的汤，比别家小麦冷面温和圆润。",
+          "保留了冷面式的酸爽，也带着甜味。",
+          "面条没有冷面那么韧，但仍有适度嚼劲。"
+        ],
+        "zh-Hant": [
+          "不加藥材、只用牛骨熬的湯，比別家小麥冷麵溫和圓潤。",
+          "保留了冷麵式的酸爽，也帶著甜味。",
+          "麵條沒有冷麵那麼韌，但仍有適度嚼勁。"
+        ],
+        "th": [
+          "น้ำซุปกระดูกวัวที่ไม่ใส่สมุนไพร จึงอ่อนและกลมกล่อมกว่าร้านมิลมยอนอื่น",
+          "ยังมีความเปรี้ยวแบบแนงมยอนพร้อมความหวาน",
+          "เส้นเหนียวน้อยกว่าแนงมยอน แต่ยังหนึบกำลังดี"
+        ],
+        "vi": [
+          "Nước dùng xương bò không thảo dược nên êm và tròn vị hơn các quán milmyeon khác.",
+          "Vẫn giữ vị chua kiểu naengmyeon, đi kèm chút ngọt.",
+          "Sợi mì không dai bằng naengmyeon nhưng vẫn dai vừa phải."
+        ],
+        "id": [
+          "Kaldu tulang sapi tanpa rempah obat membuatnya lebih lembut dan bulat daripada kedai milmyeon lain.",
+          "Masih ada rasa asam ala naengmyeon, disertai sedikit manis.",
+          "Minya tidak sealot naengmyeon, tapi tetap kenyal pas."
+        ],
+        "es": [
+          "El caldo de huesos de vaca, sin hierbas, es más suave y redondo que en otras casas de milmyeon.",
+          "Conserva una acidez al estilo del naengmyeon, junto con algo de dulzor.",
+          "Los fideos son menos duros que los de naengmyeon, pero tienen una agradable firmeza."
+        ],
+        "fr": [
+          "Un bouillon d'os de bœuf sans herbes le rend plus doux et plus rond que dans les autres maisons de milmyeon.",
+          "Il garde une acidité façon naengmyeon, avec un peu de sucré.",
+          "Les nouilles sont moins coriaces que celles du naengmyeon, mais restent agréablement fermes."
+        ],
+        "it": [
+          "Il brodo di ossa di manzo, senza erbe, lo rende più delicato e rotondo rispetto ad altri locali di milmyeon.",
+          "Mantiene un'acidità da naengmyeon insieme a una certa dolcezza.",
+          "I noodles sono meno duri di quelli del naengmyeon, ma piacevolmente consistenti."
+        ],
+        "pt-BR": [
+          "O caldo de ossos de boi, sem ervas, fica mais suave e redondo que o de outras casas de milmyeon.",
+          "Mantém uma acidez ao estilo do naengmyeon, com um pouco de doçura.",
+          "O macarrão é menos duro que o do naengmyeon, mas tem uma firmeza agradável."
+        ],
+        "de": [
+          "Die Rinderknochenbrühe ohne Kräuter macht es milder und runder als in anderen Milmyeon-Lokalen.",
+          "Eine Naengmyeon-typische Säure bleibt, zusammen mit etwas Süße.",
+          "Die Nudeln sind weniger zäh als Naengmyeon, aber angenehm bissfest."
+        ],
+        "ru": [
+          "Бульон на говяжьих костях без трав, поэтому вкус мягче и округлее, чем в других мильмён-закусочных.",
+          "Сохраняется кисловатость в духе нэнмёна, а вместе с ней и сладость.",
+          "Лапша не такая жёсткая, как в нэнмёне, но приятно упругая."
+        ],
+        "cs": [
+          "Vývar z hovězích kostí bez bylin je jemnější a kulatější než v jiných podnicích s milmyeonem.",
+          "Drží si kyselost jako naengmyeon a k tomu i sladkost.",
+          "Nudle jsou méně tuhé než naengmyeon, ale příjemně žvýkavé."
+        ],
+        "pl": [
+          "Wywar z wołowych kości bez ziół jest łagodniejszy i bardziej okrągły niż w innych lokalach z milmyeonem.",
+          "Zachowuje kwaskowość w stylu naengmyeonu, a obok niej słodycz.",
+          "Makaron jest mniej twardy niż w naengmyeonie, ale przyjemnie sprężysty."
+        ],
+        "el": [
+          "Ο ζωμός από μοσχαρίσια κόκαλα χωρίς βότανα το κάνει πιο ήπιο και στρογγυλό από άλλα μαγαζιά με μιλμιόν.",
+          "Κρατά μια ξινή νότα όπως στο νενγκμιόν, μαζί με λίγη γλύκα.",
+          "Τα νουντλς είναι λιγότερο σκληρά από του νενγκμιόν, αλλά ευχάριστα μαστιχωτά."
+        ],
+        "tr": [
+          "Otsuz sığır kemiği suyu sayesinde diğer milmyeon dükkânlarından daha yumuşak ve yuvarlak.",
+          "Naengmyeon'daki gibi bir ekşilik korunuyor, yanında biraz da tatlılık var.",
+          "Erişteler naengmyeon kadar sert değil ama hoş biçimde çiğnemelik."
+        ],
+        "nl": [
+          "Bouillon van runderbotten zonder kruiden maakt hem milder en ronder dan bij andere milmyeonzaken.",
+          "Er blijft een frisse zuurheid zoals bij naengmyeon, met wat zoetheid erbij.",
+          "De noedels zijn minder taai dan naengmyeon, maar prettig stevig."
+        ],
+        "da": [
+          "Bouillon af oksekødsben uden urter gør den mildere og rundere end hos andre milmyeon-steder.",
+          "Den beholder en naengmyeon-agtig syrlighed med lidt sødme ved siden af.",
+          "Nudlerne er mindre seje end naengmyeon, men behageligt faste."
+        ],
+        "nb": [
+          "Kraft av storfebein uten urter gjør den mildere og rundere enn hos andre milmyeon-steder.",
+          "Den beholder en naengmyeon-aktig syrlighet med litt sødme ved siden av.",
+          "Nudlene er mindre seige enn naengmyeon, men behagelig faste."
+        ],
+        "sv": [
+          "Buljong på nötben utan örter gör den mildare och rundare än hos andra milmyeonställen.",
+          "Den behåller en naengmyeonaktig syrlighet med lite sötma bredvid.",
+          "Nudlarna är mindre sega än naengmyeon men behagligt fasta."
+        ],
+        "fi": [
+          "Naudanluuliemi ilman yrttejä tekee siitä miedomman ja pyöreämmän kuin muissa milmyeon-paikoissa.",
+          "Siinä säilyy naengmyeonin tapainen happamuus ja sen rinnalla hieman makeutta.",
+          "Nuudelit ovat vähemmän sitkeitä kuin naengmyeonissa, mutta miellyttävän napakoita."
         ]
       },
       "signature": {
         "ko": "밀면",
-        "en": "Milmyeon"
+        "en": "Milmyeon",
+        "ja": "ミルミョン",
+        "zh-Hans": "小麦冷面",
+        "zh-Hant": "小麥冷麵",
+        "th": "มิลมยอน",
+        "vi": "Milmyeon",
+        "id": "Milmyeon",
+        "es": "Milmyeon",
+        "fr": "Milmyeon",
+        "it": "Milmyeon",
+        "pt-BR": "Milmyeon",
+        "de": "Milmyeon",
+        "ru": "Мильмён",
+        "cs": "Milmyeon",
+        "pl": "Milmyeon",
+        "el": "Μιλμιόν",
+        "tr": "Milmyeon",
+        "nl": "Milmyeon",
+        "da": "Milmyeon",
+        "nb": "Milmyeon",
+        "sv": "Milmyeon",
+        "fi": "Milmyeon"
       },
       "sources": [
         "https://www.busan.go.kr/news/totalnews01/view?dataNo=64252",
@@ -247,7 +1066,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -258,7 +1098,28 @@
       },
       "cuisine": {
         "ko": "밀면",
-        "en": "Milmyeon (Busan wheat noodles)"
+        "en": "Milmyeon (Busan wheat noodles)",
+        "ja": "ミルミョン（釜山の小麦冷麺）",
+        "zh-Hans": "小麦冷面（釜山）",
+        "zh-Hant": "小麥冷麵（釜山）",
+        "th": "มิลมยอน (บะหมี่แป้งสาลีเย็นแบบปูซาน)",
+        "vi": "Milmyeon (mì lúa mì lạnh Busan)",
+        "id": "Milmyeon (mi gandum dingin khas Busan)",
+        "es": "Milmyeon (fideos de trigo de Busan)",
+        "fr": "Milmyeon (nouilles de blé de Busan)",
+        "it": "Milmyeon (noodles di grano di Busan)",
+        "pt-BR": "Milmyeon (macarrão de trigo de Busan)",
+        "de": "Milmyeon (Weizennudeln aus Busan)",
+        "ru": "Мильмён (пусанская пшеничная лапша)",
+        "cs": "Milmyeon (pusanské pšeničné nudle)",
+        "pl": "Milmyeon (pszenny makaron z Pusan)",
+        "el": "Μιλμιόν (νουντλς σιταριού του Πουσάν)",
+        "tr": "Milmyeon (Busan buğday eriştesi)",
+        "nl": "Milmyeon (tarwenoedels uit Busan)",
+        "da": "Milmyeon (hvedenudler fra Busan)",
+        "nb": "Milmyeon (hvetenudler fra Busan)",
+        "sv": "Milmyeon (vetenudlar från Busan)",
+        "fi": "Milmyeon (busanilaiset vehnänuudelit)"
       },
       "symbol": "snowflake",
       "address": "부산 부산진구 서면문화로 48-1",
@@ -282,11 +1143,137 @@
           "Long-boiled bone broth carries an herbal aroma and a sweet finish.",
           "Noodles are chewy, somewhere between naengmyeon and guksu.",
           "The bibim version has a fairly hot, punchy sauce."
+        ],
+        "ja": [
+          "長く煮込んだ骨スープに生薬の香りが漂い、後味は甘い。",
+          "麺は冷麺とククスの中間くらいのコシ。",
+          "ビビンミルミョンはタレがかなり辛くて強い。"
+        ],
+        "zh-Hans": [
+          "久熬的骨汤带着药材香，回味偏甜。",
+          "面条介于冷面和汤面之间，有嚼劲。",
+          "拌小麦冷面的酱料相当辣，味道很冲。"
+        ],
+        "zh-Hant": [
+          "久熬的骨湯帶著藥材香，回味偏甜。",
+          "麵條介於冷麵和湯麵之間，有嚼勁。",
+          "拌小麥冷麵的醬料相當辣，味道很衝。"
+        ],
+        "th": [
+          "น้ำซุปกระดูกที่ต้มนานมีกลิ่นสมุนไพรและจบด้วยรสหวาน",
+          "เส้นหนึบอยู่ระหว่างแนงมยอนกับกุกซู",
+          "มิลมยอนแบบคลุกใช้ซอสที่ค่อนข้างเผ็ดและจัดจ้าน"
+        ],
+        "vi": [
+          "Nước dùng xương nấu lâu thoảng mùi thảo dược và hậu vị ngọt.",
+          "Sợi mì dai, nằm giữa naengmyeon và guksu.",
+          "Bản trộn bibim có nước sốt khá cay và gắt."
+        ],
+        "id": [
+          "Kaldu tulang yang direbus lama beraroma herbal dengan akhir yang manis.",
+          "Minya kenyal, di antara naengmyeon dan guksu.",
+          "Versi bibim memakai saus yang cukup pedas dan tajam."
+        ],
+        "es": [
+          "El caldo de huesos, hervido largo tiempo, tiene aroma a hierbas y un final dulce.",
+          "Los fideos son firmes, a medio camino entre el naengmyeon y el guksu.",
+          "La versión bibim lleva una salsa bastante picante y potente."
+        ],
+        "fr": [
+          "Le bouillon d'os longuement cuit porte un arôme d'herbes et finit sur une note sucrée.",
+          "Les nouilles sont fermes, entre naengmyeon et guksu.",
+          "La version bibim a une sauce assez piquante et relevée."
+        ],
+        "it": [
+          "Il brodo di ossa, bollito a lungo, ha un aroma di erbe e un finale dolce.",
+          "I noodles sono consistenti, a metà tra naengmyeon e guksu.",
+          "La versione bibim ha una salsa piuttosto piccante e decisa."
+        ],
+        "pt-BR": [
+          "O caldo de ossos, fervido por muito tempo, tem aroma de ervas e final adocicado.",
+          "O macarrão é firme, entre o naengmyeon e o guksu.",
+          "A versão bibim tem um molho bem picante e forte."
+        ],
+        "de": [
+          "Die lange gekochte Knochenbrühe trägt ein Kräuteraroma und endet süßlich.",
+          "Die Nudeln sind bissfest, irgendwo zwischen Naengmyeon und Guksu.",
+          "Die Bibim-Variante hat eine ziemlich scharfe, kräftige Sauce."
+        ],
+        "ru": [
+          "Долго варёный костный бульон пахнет травами и сладко заканчивается.",
+          "Лапша упругая, нечто среднее между нэнмёном и куксу.",
+          "В острой версии пибим соус довольно жгучий и резкий."
+        ],
+        "cs": [
+          "Dlouho vařený vývar z kostí voní bylinami a končí sladce.",
+          "Nudle jsou žvýkavé, něco mezi naengmyeonem a guksu.",
+          "Verze bibim má dost pálivou a ostrou omáčku."
+        ],
+        "pl": [
+          "Długo gotowany wywar z kości pachnie ziołami i kończy się słodko.",
+          "Makaron jest sprężysty, coś pomiędzy naengmyeonem a guksu.",
+          "Wersja bibim ma dość ostry, wyrazisty sos."
+        ],
+        "el": [
+          "Ο ζωμός από κόκαλα βράζει πολλή ώρα, μυρίζει βότανα και τελειώνει γλυκά.",
+          "Τα νουντλς είναι μαστιχωτά, κάτι ανάμεσα σε νενγκμιόν και γκουκσού.",
+          "Η εκδοχή μπιμπίμ έχει αρκετά καυτερή και έντονη σάλτσα."
+        ],
+        "tr": [
+          "Uzun kaynatılan kemik suyunda bitki kokusu var ve tatlı bitiyor.",
+          "Erişteler çiğnemelik, naengmyeon ile guksu arasında bir yerde.",
+          "Bibim versiyonunun sosu epey acı ve sert."
+        ],
+        "nl": [
+          "De lang getrokken bottenbouillon heeft een kruidige geur en een zoete afdronk.",
+          "De noedels zijn stevig, ergens tussen naengmyeon en guksu in.",
+          "De bibimversie heeft een behoorlijk hete, krachtige saus."
+        ],
+        "da": [
+          "Den længe kogte benbouillon dufter af urter og slutter sødt.",
+          "Nudlerne er seje, et sted mellem naengmyeon og guksu.",
+          "Bibim-udgaven har en ret stærk, kraftig sauce."
+        ],
+        "nb": [
+          "Den langkokte beinkraften dufter av urter og avslutter søtt.",
+          "Nudlene er seige, et sted mellom naengmyeon og guksu.",
+          "Bibim-varianten har en ganske sterk, kraftig saus."
+        ],
+        "sv": [
+          "Den långkokta benbuljongen doftar örter och slutar sött.",
+          "Nudlarna är sega, någonstans mellan naengmyeon och guksu.",
+          "Bibimvarianten har en ganska het, kraftig sås."
+        ],
+        "fi": [
+          "Pitkään keitetty luuliemi tuoksuu yrteiltä ja päättyy makeaan.",
+          "Nuudelit ovat sitkeitä, jotain naengmyeonin ja guksun väliltä.",
+          "Bibim-versiossa on varsin tulinen ja voimakas kastike."
         ]
       },
       "signature": {
         "ko": "밀면",
-        "en": "Milmyeon"
+        "en": "Milmyeon",
+        "ja": "ミルミョン",
+        "zh-Hans": "小麦冷面",
+        "zh-Hant": "小麥冷麵",
+        "th": "มิลมยอน",
+        "vi": "Milmyeon",
+        "id": "Milmyeon",
+        "es": "Milmyeon",
+        "fr": "Milmyeon",
+        "it": "Milmyeon",
+        "pt-BR": "Milmyeon",
+        "de": "Milmyeon",
+        "ru": "Мильмён",
+        "cs": "Milmyeon",
+        "pl": "Milmyeon",
+        "el": "Μιλμιόν",
+        "tr": "Milmyeon",
+        "nl": "Milmyeon",
+        "da": "Milmyeon",
+        "nb": "Milmyeon",
+        "sv": "Milmyeon",
+        "fi": "Milmyeon"
       },
       "sources": [
         "https://polle.com/place/4nZIU7/%EC%B6%98%ED%95%98%EC%B6%94%EB%8F%99%EB%B0%80%EB%A9%B4",
@@ -295,7 +1282,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -306,7 +1314,28 @@
       },
       "cuisine": {
         "ko": "어묵",
-        "en": "Fish cake (eomuk)"
+        "en": "Fish cake (eomuk)",
+        "ja": "オムク（練り物）",
+        "zh-Hans": "鱼糕",
+        "zh-Hant": "魚板",
+        "th": "ลูกชิ้นปลาเกาหลี (ออมุก)",
+        "vi": "Chả cá (eomuk)",
+        "id": "Fish cake (eomuk)",
+        "es": "Pasta de pescado (eomuk)",
+        "fr": "Pâté de poisson (eomuk)",
+        "it": "Pasta di pesce (eomuk)",
+        "pt-BR": "Bolinho de peixe (eomuk)",
+        "de": "Fischkuchen (Eomuk)",
+        "ru": "Рыбные котлетки (омук)",
+        "cs": "Rybí plátky (eomuk)",
+        "pl": "Pasta rybna (eomuk)",
+        "el": "Ψαροκεφτέδες (όμουκ)",
+        "tr": "Balık köftesi (eomuk)",
+        "nl": "Viskoekjes (eomuk)",
+        "da": "Fiskekager (eomuk)",
+        "nb": "Fiskekaker (eomuk)",
+        "sv": "Fiskkakor (eomuk)",
+        "fi": "Kalakakut (eomuk)"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "부산 영도구 태종로99번길 36",
@@ -327,11 +1356,137 @@
           "Fresh-fried fish-cake croquettes are crisp outside and chewy inside.",
           "The fish cake itself is bouncy and firm.",
           "Fillings reach the ends, and the chili fish cake is mildly spicy."
+        ],
+        "ja": [
+          "揚げたての練り物コロッケは外がサクッと、中はもちっとしている。",
+          "練り物そのものがぷりっと引き締まった歯ごたえ。",
+          "具が端まで詰まっていて、唐辛子入りの練り物はほんのり辛い。"
+        ],
+        "zh-Hans": [
+          "刚炸好的鱼糕可乐饼外脆内韧。",
+          "鱼糕本身弹牙紧实。",
+          "馅料一直塞到两端，辣椒鱼糕微辣。"
+        ],
+        "zh-Hant": [
+          "剛炸好的魚板可樂餅外脆內Q。",
+          "魚板本身彈牙紮實。",
+          "內餡一直塞到兩端，辣椒魚板微辣。"
+        ],
+        "th": [
+          "โครเกตต์ลูกชิ้นปลาทอดใหม่ๆ กรอบนอกเหนียวนุ่มใน",
+          "ตัวลูกชิ้นปลาเด้งและแน่น",
+          "ไส้แน่นถึงปลาย ส่วนลูกชิ้นปลาพริกเผ็ดเล็กน้อย"
+        ],
+        "vi": [
+          "Croquette chả cá vừa chiên giòn bên ngoài, dai bên trong.",
+          "Bản thân chả cá dai giòn và chắc.",
+          "Nhân đầy tới tận hai đầu, chả cá ớt hơi cay."
+        ],
+        "id": [
+          "Kroket fish cake yang baru digoreng renyah di luar dan kenyal di dalam.",
+          "Fish cake-nya sendiri kenyal dan padat.",
+          "Isiannya penuh sampai ujung, dan fish cake cabainya sedikit pedas."
+        ],
+        "es": [
+          "Las croquetas de pasta de pescado, recién fritas, son crujientes por fuera y elásticas por dentro.",
+          "La pasta de pescado en sí es firme y rebota al morder.",
+          "El relleno llega hasta los extremos, y la de chile pica un poco."
+        ],
+        "fr": [
+          "Les croquettes de pâté de poisson, frites minute, sont croustillantes dehors et élastiques dedans.",
+          "Le pâté de poisson lui-même est rebondi et ferme.",
+          "La garniture va jusqu'aux extrémités, et la version au piment est légèrement relevée."
+        ],
+        "it": [
+          "Le crocchette di pasta di pesce appena fritte sono croccanti fuori e gommose dentro.",
+          "La pasta di pesce in sé è elastica e soda.",
+          "Il ripieno arriva fino alle estremità, e quella al peperoncino è leggermente piccante."
+        ],
+        "pt-BR": [
+          "Os croquetes de massa de peixe, recém-fritos, são crocantes por fora e elásticos por dentro.",
+          "A massa de peixe em si é firme e elástica.",
+          "O recheio vai até as pontas, e a de pimenta é levemente picante."
+        ],
+        "de": [
+          "Frisch frittierte Fischkuchen-Kroketten sind außen knusprig und innen elastisch.",
+          "Der Fischkuchen selbst ist federnd und fest.",
+          "Die Füllung reicht bis an die Enden, und der Chili-Fischkuchen ist leicht scharf."
+        ],
+        "ru": [
+          "Только что обжаренные крокеты из рыбной массы хрустящие снаружи и упругие внутри.",
+          "Сама рыбная масса пружинистая и плотная.",
+          "Начинка доходит до самых краёв, а омук с перцем слегка острый."
+        ],
+        "cs": [
+          "Čerstvě smažené krokety z rybí hmoty jsou zvenku křupavé a uvnitř žvýkavé.",
+          "Samotná rybí hmota je pružná a pevná.",
+          "Náplň sahá až do krajů a eomuk s chilli je mírně pálivý."
+        ],
+        "pl": [
+          "Świeżo usmażone krokiety z pasty rybnej są chrupiące z zewnątrz i sprężyste w środku.",
+          "Sama pasta rybna jest jędrna i zwarta.",
+          "Nadzienie sięga do samych końców, a eomuk z chili jest lekko pikantny."
+        ],
+        "el": [
+          "Οι φρεσκοτηγανισμένες κροκέτες από πάστα ψαριού είναι τραγανές απ' έξω και μαστιχωτές μέσα.",
+          "Η ίδια η πάστα ψαριού είναι ελαστική και σφιχτή.",
+          "Η γέμιση φτάνει ως τις άκρες και το όμουκ με πιπεριά είναι ελαφρώς καυτερό."
+        ],
+        "tr": [
+          "Yeni kızarmış balık hamuru kroketleri dışı çıtır, içi çiğnemelik.",
+          "Balık hamurunun kendisi esnek ve sıkı.",
+          "İç harç uçlara kadar dolu, biberli eomuk hafif acı."
+        ],
+        "nl": [
+          "Vers gefrituurde viskoekkroketten zijn knapperig vanbuiten en stevig vanbinnen.",
+          "Het viskoekje zelf is veerkrachtig en vast.",
+          "De vulling loopt door tot in de uiteinden en de eomuk met chili is licht pittig."
+        ],
+        "da": [
+          "Nystegte fiskekagekroketter er sprøde udenpå og seje indeni.",
+          "Selve fiskekagen er spændstig og fast.",
+          "Fyldet når helt ud i enderne, og chili-eomuk er let stærk."
+        ],
+        "nb": [
+          "Nystekte fiskekakekroketter er sprø utenpå og seige inni.",
+          "Selve fiskekaken er spenstig og fast.",
+          "Fyllet når helt ut i endene, og chili-eomuk er litt sterk."
+        ],
+        "sv": [
+          "Nyfriterade fiskkakskroketter är krispiga utanpå och sega inuti.",
+          "Själva fiskkakan är spänstig och fast.",
+          "Fyllningen når ända ut i ändarna, och chili-eomuk är lätt stark."
+        ],
+        "fi": [
+          "Juuri paistetut kalakakkukroketit ovat ulkoa rapeita ja sisältä sitkeitä.",
+          "Itse kalakakku on joustava ja kiinteä.",
+          "Täyte ulottuu päihin asti, ja chili-eomuk on hieman tulinen."
         ]
       },
       "signature": {
         "ko": "어묵고로케",
-        "en": "Fish-cake croquette"
+        "en": "Fish-cake croquette",
+        "ja": "オムクコロッケ",
+        "zh-Hans": "鱼糕可乐饼",
+        "zh-Hant": "魚板可樂餅",
+        "th": "โครเกตต์ลูกชิ้นปลา",
+        "vi": "Croquette chả cá",
+        "id": "Kroket fish cake",
+        "es": "Croqueta de pasta de pescado",
+        "fr": "Croquette de pâté de poisson",
+        "it": "Crocchetta di pasta di pesce",
+        "pt-BR": "Croquete de massa de peixe",
+        "de": "Fischkuchen-Krokette",
+        "ru": "Крокеты из рыбной массы",
+        "cs": "Krokety z rybí hmoty",
+        "pl": "Krokiety z pasty rybnej",
+        "el": "Κροκέτες από πάστα ψαριού",
+        "tr": "Balık hamurundan kroket",
+        "nl": "Viskoekkroketten",
+        "da": "Fiskekagekroketter",
+        "nb": "Fiskekakekroketter",
+        "sv": "Fiskkakskroketter",
+        "fi": "Kalakakkukroketit"
       },
       "sources": [
         "https://www.elle.co.kr/article/1896062",
@@ -340,7 +1495,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -351,7 +1527,28 @@
       },
       "cuisine": {
         "ko": "낙곱새",
-        "en": "Nakgopsae (octopus, tripe and shrimp stew)"
+        "en": "Nakgopsae (octopus, tripe and shrimp stew)",
+        "ja": "ナッコプセ（テナガダコ・ホルモン・エビの鍋）",
+        "zh-Hans": "章鱼肥肠虾火锅",
+        "zh-Hant": "章魚肥腸蝦鍋",
+        "th": "นักกบแซ (หม้อหมึกสาย ไส้วัว และกุ้ง)",
+        "vi": "Nakgopsae (lẩu bạch tuộc, lòng bò và tôm)",
+        "id": "Nakgopsae (rebusan gurita, usus, dan udang)",
+        "es": "Nakgopsae (guiso de pulpito, tripas y gambas)",
+        "fr": "Nakgopsae (ragoût de poulpe, tripes et crevettes)",
+        "it": "Nakgopsae (stufato di polpo, trippa e gamberi)",
+        "pt-BR": "Nakgopsae (cozido de polvo, tripas e camarão)",
+        "de": "Nakgopsae (Eintopf mit Krake, Kutteln und Garnelen)",
+        "ru": "Наккопсэ (рагу из осьминога, требухи и креветок)",
+        "cs": "Nakgopsae (dušená chobotnice, dršťky a krevety)",
+        "pl": "Nakgopsae (gulasz z ośmiornicy, flaków i krewetek)",
+        "el": "Νακκοπσέ (στιφάδο με χταπόδι, πατσά και γαρίδες)",
+        "tr": "Nakgopsae (ahtapot, işkembe ve karidesli güveç)",
+        "nl": "Nakgopsae (stoofpot van octopus, pens en garnalen)",
+        "da": "Nakgopsae (gryde med blæksprutte, kallun og rejer)",
+        "nb": "Nakgopsae (gryte med blekksprut, vom og reker)",
+        "sv": "Nakgopsae (gryta med bläckfisk, komage och räkor)",
+        "fi": "Nakgopsae (mustekala-, vatsa- ja katkarapupata)"
       },
       "symbol": "frying.pan.fill",
       "address": "부산 중구 중구로30번길 21-1",
@@ -372,11 +1569,137 @@
           "A sweet-spicy sauce blends deeply with the savoriness of seafood and tripe.",
           "Tripe fat makes it nutty, though some find it greasy.",
           "For its red color, the heat is only moderate."
+        ],
+        "ja": [
+          "甘辛いタレに、海鮮とホルモンの旨みが濃く溶け合う。",
+          "ホルモンの脂がしみて香ばしいが、脂っこいという声もある。",
+          "色のわりに辛さは中くらい。"
+        ],
+        "zh-Hans": [
+          "甜辣酱汁与海鲜、牛小肠的鲜味浓浓地融在一起。",
+          "小肠的油脂渗进去，香是香，也有人觉得腻。",
+          "看着红，辣度其实只是中等。"
+        ],
+        "zh-Hant": [
+          "甜辣醬汁與海鮮、牛小腸的鮮味濃濃地融在一起。",
+          "小腸的油脂滲進去，香是香，也有人覺得膩。",
+          "看著紅，辣度其實只是中等。"
+        ],
+        "th": [
+          "ซอสหวานเผ็ดผสานกับความกลมกล่อมของซีฟู้ดและไส้วัวอย่างเข้มข้น",
+          "มันจากไส้ซึมเข้าไปจนหอมมัน แต่บางคนว่าเลี่ยน",
+          "เทียบกับสีแดงแล้ว ความเผ็ดอยู่แค่ระดับกลาง"
+        ],
+        "vi": [
+          "Nước sốt ngọt cay hòa quyện đậm đà với vị ngọt của hải sản và lòng bò.",
+          "Mỡ lòng thấm vào nên béo bùi, dù có người thấy ngấy.",
+          "So với màu đỏ, độ cay chỉ ở mức vừa."
+        ],
+        "id": [
+          "Saus manis pedas menyatu pekat dengan gurihnya seafood dan usus sapi.",
+          "Lemak usus membuatnya gurih, meski ada yang merasa terlalu berminyak.",
+          "Untuk warnanya yang merah, pedasnya hanya sedang."
+        ],
+        "es": [
+          "Una salsa dulce y picante se funde a fondo con el sabor del marisco y las tripas.",
+          "La grasa de las tripas le da un toque sabroso, aunque a algunos les resulta grasiento.",
+          "Para lo rojo que es, el picante es solo moderado."
+        ],
+        "fr": [
+          "Une sauce sucrée-pimentée se mêle intimement aux saveurs des fruits de mer et des tripes.",
+          "Le gras des tripes lui donne un goût noisette, même si certains le trouvent gras.",
+          "Malgré sa couleur rouge, le piquant reste modéré."
+        ],
+        "it": [
+          "Una salsa dolce e piccante si fonde intensamente con il sapore dei frutti di mare e della trippa.",
+          "Il grasso della trippa lo rende saporito, anche se ad alcuni risulta unto.",
+          "Per quanto sia rosso, il piccante è solo moderato."
+        ],
+        "pt-BR": [
+          "Um molho agridoce e picante se mistura intensamente ao sabor dos frutos do mar e das tripas.",
+          "A gordura das tripas dá um gosto amendoado, embora alguns achem gorduroso.",
+          "Para a cor vermelha que tem, a ardência é só moderada."
+        ],
+        "de": [
+          "Eine süß-scharfe Sauce verbindet sich intensiv mit dem Geschmack von Meeresfrüchten und Kutteln.",
+          "Das Kuttelfett macht es nussig, manche finden es aber fettig.",
+          "Für die rote Farbe ist die Schärfe nur mäßig."
+        ],
+        "ru": [
+          "Остро-сладкий соус глубоко сливается с вкусом морепродуктов и требухи.",
+          "Жир требухи придаёт ореховый вкус, хотя некоторым кажется слишком жирным.",
+          "При таком красном цвете острота лишь средняя."
+        ],
+        "cs": [
+          "Sladko-pálivá omáčka se hluboce spojuje s chutí mořských plodů a dršťek.",
+          "Tuk z dršťek dodává oříškovou chuť, někomu ale připadá mastné.",
+          "Na svou červenou barvu je pálivost jen střední."
+        ],
+        "pl": [
+          "Słodko-pikantny sos głęboko łączy się ze smakiem owoców morza i flaków.",
+          "Tłuszcz z flaków daje orzechowy smak, choć niektórym wydaje się zbyt tłusty.",
+          "Jak na czerwony kolor ostrość jest tylko umiarkowana."
+        ],
+        "el": [
+          "Η γλυκόκαυτη σάλτσα δένει βαθιά με τη γεύση των θαλασσινών και του πατσά.",
+          "Το λίπος του πατσά δίνει γεύση ξηρών καρπών, αν και σε μερικούς φαίνεται λαδερό.",
+          "Για το κόκκινο χρώμα του, η κάψα είναι μόνο μέτρια."
+        ],
+        "tr": [
+          "Tatlı acı sos, deniz ürünleri ve işkembenin lezzetiyle derinden kaynaşıyor.",
+          "İşkembenin yağı fındıksı bir tat veriyor, ama bazılarına yağlı geliyor.",
+          "Kırmızı rengine göre acılığı yalnızca orta."
+        ],
+        "nl": [
+          "Een zoet-pittige saus mengt zich diep met de smaak van zeevruchten en pens.",
+          "Het vet van de pens geeft een nootachtige smaak, al vinden sommigen het vettig.",
+          "Voor die rode kleur is de pittigheid maar gemiddeld."
+        ],
+        "da": [
+          "En sødstærk sauce smelter dybt sammen med smagen af skaldyr og kallun.",
+          "Fedtet fra kallunen giver en nøddeagtig smag, selv om nogle synes, det er fedtet.",
+          "Til den røde farve at være er styrken kun middel."
+        ],
+        "nb": [
+          "En søtsterk saus smelter dypt sammen med smaken av sjømat og vom.",
+          "Fettet fra vommen gir en nøtteaktig smak, selv om noen synes det blir fettete.",
+          "Til den røde fargen å være er styrken bare middels."
+        ],
+        "sv": [
+          "En sötstark sås smälter djupt samman med smaken av skaldjur och komage.",
+          "Fettet från komagen ger en nötig smak, även om vissa tycker att det blir flottigt.",
+          "Med tanke på den röda färgen är hettan bara medel."
+        ],
+        "fi": [
+          "Makean tulinen kastike sulautuu syvästi äyriäisten ja vatsan makuun.",
+          "Vatsan rasva tuo pähkinäistä makua, vaikka jotkut pitävät sitä rasvaisena.",
+          "Punaiseen väriinsä nähden tulisuus on vain keskitasoa."
         ]
       },
       "signature": {
         "ko": "낙곱새볶음",
-        "en": "Nakgopsae"
+        "en": "Nakgopsae",
+        "ja": "ナッコプセ炒め",
+        "zh-Hans": "炒章鱼肥肠虾",
+        "zh-Hant": "炒章魚肥腸蝦",
+        "th": "นักกบแซผัด",
+        "vi": "Nakgopsae xào",
+        "id": "Nakgopsae tumis",
+        "es": "Nakgopsae salteado",
+        "fr": "Nakgopsae sauté",
+        "it": "Nakgopsae saltato",
+        "pt-BR": "Nakgopsae salteado",
+        "de": "Gebratenes Nakgopsae",
+        "ru": "Наккопсэ",
+        "cs": "Nakgopsae",
+        "pl": "Nakgopsae",
+        "el": "Νακκοπσέ",
+        "tr": "Nakgopsae",
+        "nl": "Nakgopsae",
+        "da": "Nakgopsae",
+        "nb": "Nakgopsae",
+        "sv": "Nakgopsae",
+        "fi": "Nakgopsae"
       },
       "sources": [
         "https://www.ktriptips.com/kor/food/2609623",
@@ -385,7 +1708,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -396,7 +1740,28 @@
       },
       "cuisine": {
         "ko": "낙곱새",
-        "en": "Nakgopsae (octopus, tripe and shrimp stew)"
+        "en": "Nakgopsae (octopus, tripe and shrimp stew)",
+        "ja": "ナッコプセ（テナガダコ・ホルモン・エビの鍋）",
+        "zh-Hans": "章鱼肥肠虾火锅",
+        "zh-Hant": "章魚肥腸蝦鍋",
+        "th": "นักกบแซ (หม้อหมึกสาย ไส้วัว และกุ้ง)",
+        "vi": "Nakgopsae (lẩu bạch tuộc, lòng bò và tôm)",
+        "id": "Nakgopsae (rebusan gurita, usus, dan udang)",
+        "es": "Nakgopsae (guiso de pulpito, tripas y gambas)",
+        "fr": "Nakgopsae (ragoût de poulpe, tripes et crevettes)",
+        "it": "Nakgopsae (stufato di polpo, trippa e gamberi)",
+        "pt-BR": "Nakgopsae (cozido de polvo, tripas e camarão)",
+        "de": "Nakgopsae (Eintopf mit Krake, Kutteln und Garnelen)",
+        "ru": "Наккопсэ (рагу из осьминога, требухи и креветок)",
+        "cs": "Nakgopsae (dušená chobotnice, dršťky a krevety)",
+        "pl": "Nakgopsae (gulasz z ośmiornicy, flaków i krewetek)",
+        "el": "Νακκοπσέ (στιφάδο με χταπόδι, πατσά και γαρίδες)",
+        "tr": "Nakgopsae (ahtapot, işkembe ve karidesli güveç)",
+        "nl": "Nakgopsae (stoofpot van octopus, pens en garnalen)",
+        "da": "Nakgopsae (gryde med blæksprutte, kallun og rejer)",
+        "nb": "Nakgopsae (gryte med blekksprut, vom og reker)",
+        "sv": "Nakgopsae (gryta med bläckfisk, komage och räkor)",
+        "fi": "Nakgopsae (mustekala-, vatsa- ja katkarapupata)"
       },
       "symbol": "frying.pan.fill",
       "address": "부산 동래구 명륜로94번길 37",
@@ -417,11 +1782,137 @@
           "It is milder and less spicy than other nakgopsae places.",
           "The sauce carries noticeable sweetness.",
           "It thickens as it reduces, so the final fried rice tastes intense."
+        ],
+        "ja": [
+          "ほかのナッコプセの店よりまろやかで、辛さは控えめ。",
+          "タレに甘みがかなりある。",
+          "煮詰めるほどタレが濃くなり、締めのポックンパまで味が深まる。"
+        ],
+        "zh-Hans": [
+          "比别家章鱼肥肠虾温和，辣度较低。",
+          "酱汁甜味相当明显。",
+          "越煮越浓，到最后的炒饭味道更加浓重。"
+        ],
+        "zh-Hant": [
+          "比別家章魚肥腸蝦溫和，辣度較低。",
+          "醬汁甜味相當明顯。",
+          "越煮越濃，到最後的炒飯味道更加濃重。"
+        ],
+        "th": [
+          "อ่อนและเผ็ดน้อยกว่าร้านนักกบแซอื่น",
+          "ซอสมีความหวานค่อนข้างชัด",
+          "ยิ่งเคี่ยวซอสยิ่งข้น ข้าวผัดตอนท้ายจึงรสเข้มขึ้น"
+        ],
+        "vi": [
+          "Êm và ít cay hơn các quán nakgopsae khác.",
+          "Nước sốt có vị ngọt khá rõ.",
+          "Càng rim sốt càng đặc, nên món cơm rang cuối cùng đậm vị."
+        ],
+        "id": [
+          "Lebih lembut dan kurang pedas dibanding kedai nakgopsae lain.",
+          "Sausnya cukup terasa manis.",
+          "Makin lama dimasak sausnya makin kental, jadi nasi goreng penutupnya terasa pekat."
+        ],
+        "es": [
+          "Es más suave y menos picante que en otras casas de nakgopsae.",
+          "La salsa tiene un dulzor notable.",
+          "Se espesa al reducirse, así que el arroz salteado del final sale intenso."
+        ],
+        "fr": [
+          "Plus doux et moins piquant que dans les autres adresses de nakgopsae.",
+          "La sauce a une douceur marquée.",
+          "Elle épaissit en réduisant, si bien que le riz sauté final est très corsé."
+        ],
+        "it": [
+          "È più delicato e meno piccante rispetto ad altri locali di nakgopsae.",
+          "La salsa ha una dolcezza evidente.",
+          "Si addensa restringendosi, così il riso saltato finale ha un gusto intenso."
+        ],
+        "pt-BR": [
+          "É mais suave e menos picante que em outras casas de nakgopsae.",
+          "O molho tem uma doçura marcante.",
+          "Ele engrossa ao reduzir, então o arroz frito do final fica intenso."
+        ],
+        "de": [
+          "Milder und weniger scharf als in anderen Nakgopsae-Lokalen.",
+          "Die Sauce hat eine deutliche Süße.",
+          "Beim Einkochen wird sie dicker, sodass der Bratreis am Ende intensiv schmeckt."
+        ],
+        "ru": [
+          "Мягче и менее остро, чем в других заведениях с наккопсэ.",
+          "В соусе заметная сладость.",
+          "Соус густеет по мере уваривания, поэтому жареный рис в конце получается очень насыщенным."
+        ],
+        "cs": [
+          "Je jemnější a méně pálivé než v jiných podnicích s nakgopsae.",
+          "Omáčka má znatelnou sladkost.",
+          "Jak se vyvařuje, houstne, takže smažená rýže na konec chutná velmi výrazně."
+        ],
+        "pl": [
+          "Jest łagodniejsze i mniej ostre niż w innych lokalach z nakgopsae.",
+          "Sos ma wyraźną słodycz.",
+          "Gęstnieje w miarę redukcji, więc smażony ryż na koniec ma bardzo intensywny smak."
+        ],
+        "el": [
+          "Είναι πιο ήπιο και λιγότερο καυτερό από άλλα μαγαζιά με νακκοπσέ.",
+          "Η σάλτσα έχει αισθητή γλύκα.",
+          "Όσο δένει, πήζει, και το τηγανητό ρύζι στο τέλος βγαίνει πολύ έντονο."
+        ],
+        "tr": [
+          "Diğer nakgopsae dükkânlarından daha yumuşak ve daha az acı.",
+          "Sosta belirgin bir tatlılık var.",
+          "Piştikçe koyulaşıyor, bu yüzden sondaki kavrulmuş pilav çok yoğun oluyor."
+        ],
+        "nl": [
+          "Milder en minder pittig dan bij andere nakgopsaezaken.",
+          "De saus heeft een duidelijke zoetheid.",
+          "Hij dikt in naarmate hij inkookt, dus de gebakken rijst aan het eind smaakt heel intens."
+        ],
+        "da": [
+          "Den er mildere og mindre stærk end andre nakgopsae-steder.",
+          "Saucen har en tydelig sødme.",
+          "Den tykner, mens den koger ind, så den stegte ris til sidst smager meget intenst."
+        ],
+        "nb": [
+          "Den er mildere og mindre sterk enn andre nakgopsae-steder.",
+          "Sausen har en tydelig sødme.",
+          "Den tykner mens den koker inn, så den stekte risen til slutt smaker svært intenst."
+        ],
+        "sv": [
+          "Den är mildare och mindre stark än på andra nakgopsaeställen.",
+          "Såsen har en tydlig sötma.",
+          "Den tjocknar när den kokar ihop, så det stekta riset på slutet smakar mycket intensivt."
+        ],
+        "fi": [
+          "Se on miedompaa ja vähemmän tulista kuin muissa nakgopsae-paikoissa.",
+          "Kastikkeessa on selvää makeutta.",
+          "Kastike sakenee keittyessään, joten lopuksi paistettu riisi maistuu hyvin voimakkaalta."
         ]
       },
       "signature": {
         "ko": "낙곱새",
-        "en": "Nakgopsae"
+        "en": "Nakgopsae",
+        "ja": "ナッコプセ",
+        "zh-Hans": "章鱼肥肠虾",
+        "zh-Hant": "章魚肥腸蝦",
+        "th": "นักกบแซ",
+        "vi": "Nakgopsae",
+        "id": "Nakgopsae",
+        "es": "Nakgopsae",
+        "fr": "Nakgopsae",
+        "it": "Nakgopsae",
+        "pt-BR": "Nakgopsae",
+        "de": "Nakgopsae",
+        "ru": "Наккопсэ",
+        "cs": "Nakgopsae",
+        "pl": "Nakgopsae",
+        "el": "Νακκοπσέ",
+        "tr": "Nakgopsae",
+        "nl": "Nakgopsae",
+        "da": "Nakgopsae",
+        "nb": "Nakgopsae",
+        "sv": "Nakgopsae",
+        "fi": "Nakgopsae"
       },
       "sources": [
         "https://info.koreacharts.com/tour/2784320/contents.html",
@@ -430,7 +1921,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -441,7 +1953,28 @@
       },
       "cuisine": {
         "ko": "씨앗호떡",
-        "en": "Seed-filled hotteok (sweet pancake)"
+        "en": "Seed-filled hotteok (sweet pancake)",
+        "ja": "シアッホットク（ナッツ入りの甘いおやき）",
+        "zh-Hans": "坚果糖饼（韩式甜煎饼）",
+        "zh-Hant": "堅果糖餅（韓式甜煎餅）",
+        "th": "ฮอตต็อกไส้ธัญพืช (แพนเค้กหวาน)",
+        "vi": "Hotteok nhân hạt (bánh rán ngọt)",
+        "id": "Hotteok isi biji-bijian (panekuk manis)",
+        "es": "Hotteok relleno de semillas (tortita dulce)",
+        "fr": "Hotteok aux graines (crêpe sucrée)",
+        "it": "Hotteok ai semi (frittella dolce)",
+        "pt-BR": "Hotteok com sementes (panqueca doce)",
+        "de": "Hotteok mit Kernen (süßer Pfannkuchen)",
+        "ru": "Хотток с семечками (сладкая лепёшка)",
+        "cs": "Hotteok se semínky (sladká placka)",
+        "pl": "Hotteok z ziarnami (słodki placek)",
+        "el": "Χοτόκ με σπόρους (γλυκιά τηγανίτα)",
+        "tr": "Çekirdekli hotteok (tatlı gözleme)",
+        "nl": "Hotteok met zaden (zoete pannenkoek)",
+        "da": "Hotteok med kerner (sød pandekage)",
+        "nb": "Hotteok med frø (søt pannekake)",
+        "sv": "Hotteok med frön (söt pannkaka)",
+        "fi": "Siemenillä täytetty hotteok (makea pannukakku)"
       },
       "symbol": "birthday.cake",
       "address": "부산 중구 비프광장로 36 일대 (노점)",
@@ -466,11 +1999,137 @@
           "Shallow-fried, it is crisp outside and chewy like rice cake inside.",
           "Brown-sugar syrup mixed with sunflower seeds, pumpkin seeds and peanuts is nutty and sweet.",
           "A hint of cinnamon, and it is rich and filling from the oil."
+        ],
+        "ja": [
+          "油で揚げ焼きにするので、外はカリッと、中は餅のようにもっちり。",
+          "黒糖シロップにひまわりの種・かぼちゃの種・ピーナッツが混ざり、香ばしく甘い。",
+          "シナモンがほんのり香り、油が多めで食べごたえがある。"
+        ],
+        "zh-Hans": [
+          "用油半煎半炸，外皮酥脆，内里像年糕一样软糯。",
+          "红糖糖浆里拌着葵花籽、南瓜子和花生，香甜。",
+          "带一点肉桂香，偏油，很顶饱。"
+        ],
+        "zh-Hant": [
+          "用油半煎半炸，外皮酥脆，內裡像年糕一樣Q軟。",
+          "黑糖糖漿裡拌著葵花籽、南瓜子和花生，香甜。",
+          "帶一點肉桂香，偏油，很有飽足感。"
+        ],
+        "th": [
+          "ทอดในน้ำมันแบบกึ่งจี่ ด้านนอกกรอบ ด้านในหนึบเหมือนต็อก",
+          "น้ำเชื่อมน้ำตาลทรายแดงผสมเมล็ดทานตะวัน เมล็ดฟักทอง และถั่วลิสง หอมมันและหวาน",
+          "มีกลิ่นอบเชยเล็กน้อย และค่อนข้างมันจึงอิ่มท้อง"
+        ],
+        "vi": [
+          "Áp chảo nhiều dầu nên vỏ ngoài giòn, bên trong dẻo như bánh gạo.",
+          "Siro đường nâu trộn hạt hướng dương, hạt bí và đậu phộng, bùi và ngọt.",
+          "Thoảng chút quế, khá nhiều dầu nên ăn rất no."
+        ],
+        "id": [
+          "Digoreng dengan sedikit minyak, renyah di luar dan kenyal seperti tteok di dalam.",
+          "Sirup gula merah bercampur biji bunga matahari, biji labu, dan kacang tanah, gurih dan manis.",
+          "Ada sedikit aroma kayu manis, dan karena cukup berminyak, rasanya mengenyangkan."
+        ],
+        "es": [
+          "Frito en poco aceite, queda crujiente por fuera y elástico como un pastel de arroz por dentro.",
+          "El almíbar de azúcar moreno con pipas de girasol, pipas de calabaza y cacahuetes es dulce y tostado.",
+          "Lleva un toque de canela y, por el aceite, es contundente."
+        ],
+        "fr": [
+          "Poêlé dans l'huile, il est croustillant dehors et moelleux comme un gâteau de riz dedans.",
+          "Le sirop de sucre brun aux graines de tournesol, graines de courge et cacahuètes est sucré et grillé.",
+          "Une pointe de cannelle, et l'huile le rend riche et nourrissant."
+        ],
+        "it": [
+          "Fritto in poco olio, è croccante fuori e gommoso come un tortino di riso dentro.",
+          "Lo sciroppo di zucchero di canna con semi di girasole, semi di zucca e arachidi è dolce e tostato.",
+          "Un accenno di cannella, e l'olio lo rende ricco e sostanzioso."
+        ],
+        "pt-BR": [
+          "Frito em pouco óleo, fica crocante por fora e puxa-puxa como bolinho de arroz por dentro.",
+          "A calda de açúcar mascavo com sementes de girassol, de abóbora e amendoim é doce e tostada.",
+          "Tem um toque de canela e, pelo óleo, é bem pesado e sustenta."
+        ],
+        "de": [
+          "In Öl ausgebacken, ist er außen knusprig und innen zäh wie Reiskuchen.",
+          "Brauner Zuckersirup mit Sonnenblumenkernen, Kürbiskernen und Erdnüssen schmeckt nussig und süß.",
+          "Ein Hauch Zimt, und durch das Öl ist er gehaltvoll und sättigend."
+        ],
+        "ru": [
+          "Обжаренный в масле, он хрустит снаружи, а внутри тянется, как рисовый пирожок.",
+          "Сироп из тёмного сахара с семечками подсолнечника, тыквы и арахисом сладкий и орехово-насыщенный.",
+          "Слегка чувствуется корица, а от масла лепёшка сытная."
+        ],
+        "cs": [
+          "Smažený na troše oleje je zvenku křupavý a uvnitř vláčný jako rýžový koláček.",
+          "Sirup z hnědého cukru se slunečnicovými a dýňovými semínky a arašídy je oříškově sladký.",
+          "Lehce voní skořicí a díky oleji je sytý."
+        ],
+        "pl": [
+          "Smażony na płytkim oleju jest chrupiący z zewnątrz, a w środku ciągnący jak ciastko ryżowe.",
+          "Syrop z brązowego cukru z pestkami słonecznika, dyni i orzeszkami ziemnymi jest orzechowo słodki.",
+          "Czuć lekką nutę cynamonu, a dzięki olejowi jest sycący."
+        ],
+        "el": [
+          "Ψήνεται σε λίγο λάδι και είναι τραγανό απ' έξω και μαστιχωτό μέσα σαν κέικ ρυζιού.",
+          "Το σιρόπι από καστανή ζάχαρη με ηλιόσπορους, κολοκυθόσπορους και φιστίκια είναι γλυκό με γεύση ξηρών καρπών.",
+          "Έχει μια υποψία κανέλας και, λόγω του λαδιού, είναι πλούσιο και χορταστικό."
+        ],
+        "tr": [
+          "Az yağda kızartıldığı için dışı çıtır, içi pirinç keki gibi çiğnemelik.",
+          "Esmer şeker şurubuna karışan ay çekirdeği, kabak çekirdeği ve yer fıstığı fındıksı bir tatlılık veriyor.",
+          "Hafif tarçın kokusu var, yağdan dolayı da doyurucu."
+        ],
+        "nl": [
+          "In een laagje olie gebakken is hij knapperig vanbuiten en taai als rijstcake vanbinnen.",
+          "Siroop van bruine suiker met zonnebloempitten, pompoenpitten en pinda's is nootachtig zoet.",
+          "Er zit een vleugje kaneel in en door de olie is hij vol en vullend."
+        ],
+        "da": [
+          "Stegt i lidt olie er den sprød udenpå og sej som riskage indeni.",
+          "Sirup af brun farin med solsikkekerner, græskarkerner og jordnødder er nøddeagtigt sød.",
+          "Der er et strejf af kanel, og olien gør den mættende."
+        ],
+        "nb": [
+          "Stekt i litt olje er den sprø utenpå og seig som riskake inni.",
+          "Sirup av brunt sukker med solsikkefrø, gresskarkjerner og peanøtter er nøtteaktig søt.",
+          "Det er et snev av kanel, og oljen gjør den mettende."
+        ],
+        "sv": [
+          "Stekt i lite olja är den krispig utanpå och seg som riskaka inuti.",
+          "Sirap av farinsocker med solrosfrön, pumpafrön och jordnötter är nötigt söt.",
+          "Det finns en aning kanel, och oljan gör den mättande."
+        ],
+        "fi": [
+          "Pienessä öljymäärässä paistettuna se on ulkoa rapea ja sisältä sitkeä kuin riisikakku.",
+          "Fariinisokerisiirappi auringonkukansiementen, kurpitsansiementen ja maapähkinöiden kanssa on pähkinäisen makea.",
+          "Siinä on ripaus kanelia, ja öljyn ansiosta se on täyttävä."
         ]
       },
       "signature": {
         "ko": "씨앗호떡",
-        "en": "Ssiat hotteok"
+        "en": "Ssiat hotteok",
+        "ja": "シアッホットク",
+        "zh-Hans": "坚果糖饼",
+        "zh-Hant": "堅果糖餅",
+        "th": "ฮอตต็อกไส้ธัญพืช",
+        "vi": "Hotteok nhân hạt",
+        "id": "Ssiat hotteok",
+        "es": "Ssiat hotteok",
+        "fr": "Ssiat hotteok",
+        "it": "Ssiat hotteok",
+        "pt-BR": "Ssiat hotteok",
+        "de": "Ssiat-Hotteok",
+        "ru": "Сиат-хотток",
+        "cs": "Ssiat hotteok",
+        "pl": "Ssiat hotteok",
+        "el": "Σιάτ χοτόκ",
+        "tr": "Ssiat hotteok",
+        "nl": "Ssiat hotteok",
+        "da": "Ssiat hotteok",
+        "nb": "Ssiat hotteok",
+        "sv": "Ssiat hotteok",
+        "fi": "Ssiat hotteok"
       },
       "sources": [
         "https://world.nol.com/en/content/pois/fb534b55-4d76-4127-a684-ae21345678fd",
@@ -480,7 +2139,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -491,7 +2171,28 @@
       },
       "cuisine": {
         "ko": "완당 (노포)",
-        "en": "Wandang (thin-skin wonton soup, since 1948)"
+        "en": "Wandang (thin-skin wonton soup, since 1948)",
+        "ja": "ワンダン（薄皮ワンタンスープ、1948年創業）",
+        "zh-Hans": "薄皮馄饨汤（老店，1948年起）",
+        "zh-Hant": "薄皮餛飩湯（老店，1948年起）",
+        "th": "วันดัง (ซุปเกี๊ยวแผ่นบาง ตั้งแต่ปี 1948)",
+        "vi": "Wandang (súp hoành thánh vỏ mỏng, từ năm 1948)",
+        "id": "Wandang (sup pangsit kulit tipis, sejak 1948)",
+        "es": "Wandang (sopa de wantán de masa fina, desde 1948)",
+        "fr": "Wandang (soupe de wontons à pâte fine, depuis 1948)",
+        "it": "Wandang (zuppa di wonton a sfoglia sottile, dal 1948)",
+        "pt-BR": "Wandang (sopa de wonton de massa fina, desde 1948)",
+        "de": "Wandang (Wan-Tan-Suppe mit dünnem Teig, seit 1948)",
+        "ru": "Вандан (суп с тонкими вонтонами, с 1948 года)",
+        "cs": "Wandang (polévka s tenkými wontony, od roku 1948)",
+        "pl": "Wandang (zupa z cienkimi wontonami, od 1948 roku)",
+        "el": "Βαντάνγκ (σούπα με λεπτά γουόντον, από το 1948)",
+        "tr": "Wandang (ince hamurlu wonton çorbası, 1948'den beri)",
+        "nl": "Wandang (soep met dunne wontons, sinds 1948)",
+        "da": "Wandang (suppe med tynde wontons, siden 1948)",
+        "nb": "Wandang (suppe med tynne wontons, siden 1948)",
+        "sv": "Wandang (soppa med tunna wontons, sedan 1948)",
+        "fi": "Wandang (ohutkuorinen wonton-keitto, vuodesta 1948)"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "부산 중구 비프광장로 31 지하 1층",
@@ -515,11 +2216,137 @@
           "The wonton skins are so thin they dissolve softly in the mouth.",
           "Anchovy and kelp stock makes a clear, clean broth.",
           "Opinions on seasoning split between too salty and too plain."
+        ],
+        "ja": [
+          "ワンタンの皮がとても薄く、口の中でやわらかくほどける。",
+          "煮干しと昆布でとったスープは澄んですっきりしている。",
+          "味付けは、しょっぱいという声と物足りないという声に分かれる。"
+        ],
+        "zh-Hans": [
+          "馄饨皮极薄，入口柔软化开。",
+          "鳀鱼和海带熬的汤清澈爽口。",
+          "咸淡评价两极，有人嫌咸，有人嫌淡。"
+        ],
+        "zh-Hant": [
+          "餛飩皮極薄，入口柔軟化開。",
+          "鯷魚和昆布熬的湯清澈爽口。",
+          "鹹淡評價兩極，有人嫌鹹，有人嫌淡。"
+        ],
+        "th": [
+          "แผ่นเกี๊ยวบางมากจนละลายนุ่มในปาก",
+          "น้ำซุปจากปลากะตักและสาหร่ายคมบุใสและสดชื่น",
+          "เรื่องรสชาติความเห็นแตกเป็นสองฝั่ง ว่าเค็มไปกับจืดไป"
+        ],
+        "vi": [
+          "Vỏ hoành thánh mỏng đến mức tan mềm trong miệng.",
+          "Nước dùng cá cơm và tảo bẹ trong và thanh.",
+          "Về độ mặn, ý kiến chia đôi: người chê mặn, người chê nhạt."
+        ],
+        "id": [
+          "Kulit pangsitnya sangat tipis hingga lumer lembut di mulut.",
+          "Kaldu ikan teri dan rumput laut kombu terasa bening dan segar.",
+          "Pendapat soal rasa terbelah antara terlalu asin dan terlalu hambar."
+        ],
+        "es": [
+          "La masa del wantán es tan fina que se deshace suavemente en la boca.",
+          "El caldo de anchoas y kombu es claro y limpio.",
+          "Sobre la sal, las opiniones se dividen entre demasiado salado y demasiado soso."
+        ],
+        "fr": [
+          "La pâte des wontons est si fine qu'elle fond doucement en bouche.",
+          "Le bouillon d'anchois et de kombu est clair et net.",
+          "Les avis sur l'assaisonnement se partagent entre trop salé et trop fade."
+        ],
+        "it": [
+          "La sfoglia dei wonton è così sottile che si scioglie morbida in bocca.",
+          "Il brodo di acciughe e kombu è limpido e pulito.",
+          "Sulla sapidità i pareri si dividono tra troppo salato e troppo insipido."
+        ],
+        "pt-BR": [
+          "A massa do wonton é tão fina que se desfaz suave na boca.",
+          "O caldo de anchova e kombu é claro e limpo.",
+          "Sobre o sal, as opiniões se dividem entre salgado demais e sem graça."
+        ],
+        "de": [
+          "Die Wan-Tan-Teigblätter sind so dünn, dass sie sanft im Mund zergehen.",
+          "Die Brühe aus Sardellen und Kombu ist klar und sauber.",
+          "Bei der Würze gehen die Meinungen auseinander: zu salzig oder zu fade."
+        ],
+        "ru": [
+          "Тесто вонтонов такое тонкое, что мягко тает во рту.",
+          "Бульон на анчоусах и ламинарии прозрачный и чистый на вкус.",
+          "Мнения о соли расходятся: одним слишком солёно, другим пресно."
+        ],
+        "cs": [
+          "Těsto wontonů je tak tenké, že se v ústech jemně rozplyne.",
+          "Vývar z ančoviček a kombu je čirý a čistý.",
+          "Názory na slanost se dělí na příliš slané a příliš mdlé."
+        ],
+        "pl": [
+          "Ciasto wontonów jest tak cienkie, że miękko rozpływa się w ustach.",
+          "Wywar z anchois i kombu jest klarowny i czysty w smaku.",
+          "Opinie o doprawieniu dzielą się na zbyt słone i zbyt mdłe."
+        ],
+        "el": [
+          "Το φύλλο των γουόντον είναι τόσο λεπτό που λιώνει απαλά στο στόμα.",
+          "Ο ζωμός από αντζούγιες και φύκι κόμπου είναι διαυγής και καθαρός.",
+          "Οι γνώμες για το αλάτι διχάζονται ανάμεσα σε πολύ αλμυρό και πολύ άνοστο."
+        ],
+        "tr": [
+          "Wonton hamuru o kadar ince ki ağızda yumuşakça eriyor.",
+          "Hamsi ve kombu suyu berrak ve temiz.",
+          "Tuzu konusunda görüşler fazla tuzlu ve fazla yavan diye ikiye ayrılıyor."
+        ],
+        "nl": [
+          "Het deeg van de wontons is zo dun dat het zacht smelt in de mond.",
+          "Bouillon van ansjovis en kombu is helder en schoon.",
+          "Over het zout zijn de meningen verdeeld tussen te zout en te flauw."
+        ],
+        "da": [
+          "Wontondejen er så tynd, at den opløses blødt i munden.",
+          "Bouillon af ansjoser og kombu er klar og ren.",
+          "Meningerne om saltet deler sig mellem for salt og for flad."
+        ],
+        "nb": [
+          "Wontondeigen er så tynn at den løser seg mykt opp i munnen.",
+          "Kraft av ansjos og kombu er klar og ren.",
+          "Meningene om saltet deler seg mellom for salt og for blass."
+        ],
+        "sv": [
+          "Wontondegen är så tunn att den löses upp mjukt i munnen.",
+          "Buljong på ansjovis och kombu är klar och ren.",
+          "Åsikterna om saltet går isär mellan för salt och för blekt."
+        ],
+        "fi": [
+          "Wontonien kuori on niin ohut, että se sulaa pehmeästi suussa.",
+          "Sardelli-kombuliemi on kirkas ja puhdas.",
+          "Suolasta mielipiteet jakautuvat liian suolaiseen ja liian mauttomaan."
         ]
       },
       "signature": {
         "ko": "완당",
-        "en": "Wandang"
+        "en": "Wandang",
+        "ja": "ワンダン",
+        "zh-Hans": "薄皮馄饨",
+        "zh-Hant": "薄皮餛飩",
+        "th": "วันดัง",
+        "vi": "Wandang",
+        "id": "Wandang",
+        "es": "Wandang",
+        "fr": "Wandang",
+        "it": "Wandang",
+        "pt-BR": "Wandang",
+        "de": "Wandang",
+        "ru": "Вандан",
+        "cs": "Wandang",
+        "pl": "Wandang",
+        "el": "Βαντάνγκ",
+        "tr": "Wandang",
+        "nl": "Wandang",
+        "da": "Wandang",
+        "nb": "Wandang",
+        "sv": "Wandang",
+        "fi": "Wandang"
       },
       "sources": [
         "https://polle.com/place/1vQL1p/18%EB%B2%88%20%EC%99%84%EB%8B%B9%EC%A7%91",
@@ -529,7 +2356,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -540,7 +2388,28 @@
       },
       "cuisine": {
         "ko": "소갈비 구이 (미쉐린 셀렉티드)",
-        "en": "Beef short rib BBQ (Michelin Selected)"
+        "en": "Beef short rib BBQ (Michelin Selected)",
+        "ja": "牛カルビ焼き（ミシュラン セレクテッド）",
+        "zh-Hans": "烤牛排骨（米其林入选）",
+        "zh-Hant": "烤牛排骨（米其林入選）",
+        "th": "ซี่โครงวัวย่าง (มิชลินซีเล็กเต็ด)",
+        "vi": "Sườn bò nướng (Michelin Selected)",
+        "id": "Iga sapi panggang (Michelin Selected)",
+        "es": "Costilla de vaca a la parrilla (Michelin Selected)",
+        "fr": "Côtes de bœuf grillées (Michelin Selected)",
+        "it": "Costine di manzo alla griglia (Michelin Selected)",
+        "pt-BR": "Costela bovina na grelha (Michelin Selected)",
+        "de": "Gegrillte Rinderrippe (Michelin Selected)",
+        "ru": "Жареные говяжьи рёбрышки (Michelin Selected)",
+        "cs": "Grilovaná hovězí žebra (Michelin Selected)",
+        "pl": "Grillowane żeberka wołowe (Michelin Selected)",
+        "el": "Μοσχαρίσια παϊδάκια στη σχάρα (Michelin Selected)",
+        "tr": "Izgara dana kaburga (Michelin Selected)",
+        "nl": "Gegrilde runderribben (Michelin Selected)",
+        "da": "Grillede oksekødsribben (Michelin Selected)",
+        "nb": "Grillede storferibbe (Michelin Selected)",
+        "sv": "Grillade nötrevben (Michelin Selected)",
+        "fi": "Grillatut naudan ribsit (Michelin Selected)"
       },
       "symbol": "flame.fill",
       "address": "부산 해운대구 해운대해변로 333 1층",
@@ -565,11 +2434,137 @@
           "The marinated ribs are gently sweet, never overdone.",
           "The meat is chewy yet juicy, with moderate marbling.",
           "Unmarinated ribs are meltingly tender, though some find them mild."
+        ],
+        "ja": [
+          "味付けカルビはほんのり甘く、くどくない。",
+          "肉は弾力がありながら肉汁が多く、サシもほどよい。",
+          "生カルビはとろけるように柔らかいが、味が淡いという声もある。"
+        ],
+        "zh-Hans": [
+          "调味排骨甜得含蓄，不会过头。",
+          "肉有嚼劲又多汁，油花适中。",
+          "原味排骨软嫩入口即化，但也有人觉得味道偏淡。"
+        ],
+        "zh-Hant": [
+          "調味排骨甜得含蓄，不會過頭。",
+          "肉有嚼勁又多汁，油花適中。",
+          "原味排骨軟嫩入口即化，但也有人覺得味道偏淡。"
+        ],
+        "th": [
+          "ซี่โครงหมักหวานละมุน ไม่มากเกินไป",
+          "เนื้อหนึบแต่ฉ่ำ ไขมันแทรกพอดี",
+          "ซี่โครงไม่หมักนุ่มละลายในปาก แต่บางคนว่ารสอ่อน"
+        ],
+        "vi": [
+          "Sườn ướp ngọt nhẹ nhàng, không quá đà.",
+          "Thịt dai mà nhiều nước, vân mỡ vừa phải.",
+          "Sườn không ướp mềm tan, dù có người thấy vị nhạt."
+        ],
+        "id": [
+          "Iga bumbunya manis lembut, tidak berlebihan.",
+          "Dagingnya kenyal tapi juicy, dengan marbling yang pas.",
+          "Iga tanpa bumbu empuk meleleh, meski ada yang merasa rasanya ringan."
+        ],
+        "es": [
+          "Las costillas marinadas son de un dulzor sutil, sin pasarse.",
+          "La carne tiene mordida y mucho jugo, con un veteado moderado.",
+          "Las costillas sin marinar se deshacen de tiernas, aunque a algunos les saben suaves."
+        ],
+        "fr": [
+          "Les côtes marinées sont doucement sucrées, sans excès.",
+          "La viande a de la mâche et beaucoup de jus, avec un persillage modéré.",
+          "Les côtes nature sont fondantes, même si certains les trouvent peu goûteuses."
+        ],
+        "it": [
+          "Le costine marinate sono delicatamente dolci, mai eccessive.",
+          "La carne è consistente ma succosa, con una marezzatura moderata.",
+          "Le costine non marinate sono tenerissime, anche se ad alcuni sembrano poco saporite."
+        ],
+        "pt-BR": [
+          "A costela marinada é levemente adocicada, sem exagero.",
+          "A carne é firme e suculenta, com marmoreio moderado.",
+          "A costela sem marinada derrete de tão macia, embora alguns a achem sem graça."
+        ],
+        "de": [
+          "Die marinierten Rippen sind dezent süß, nie übertrieben.",
+          "Das Fleisch hat Biss und ist doch saftig, mit mäßiger Marmorierung.",
+          "Die unmarinierten Rippen sind butterzart, manche finden sie aber mild."
+        ],
+        "ru": [
+          "Маринованные рёбрышки мягко сладкие, без перебора.",
+          "Мясо упругое, но сочное, с умеренной мраморностью.",
+          "Рёбрышки без маринада тают во рту, хотя некоторым кажутся пресноватыми."
+        ],
+        "cs": [
+          "Marinovaná žebra jsou jemně sladká, nikdy přeslazená.",
+          "Maso je žvýkavé, a přesto šťavnaté, s mírným mramorováním.",
+          "Nemarinovaná žebra jsou tak měkká, že se rozplývají, někomu ale připadají mdlá."
+        ],
+        "pl": [
+          "Marynowane żeberka są delikatnie słodkie, nigdy przesadnie.",
+          "Mięso jest sprężyste, a zarazem soczyste, z umiarkowanym marmurkiem.",
+          "Żeberka bez marynaty rozpływają się w ustach, choć niektórym wydają się mdłe."
+        ],
+        "el": [
+          "Τα μαριναρισμένα παϊδάκια είναι διακριτικά γλυκά, ποτέ υπερβολικά.",
+          "Το κρέας είναι μαστιχωτό αλλά ζουμερό, με μέτριο μαρμάρισμα.",
+          "Τα παϊδάκια χωρίς μαρινάδα λιώνουν στο στόμα, αν και σε μερικούς φαίνονται άνοστα."
+        ],
+        "tr": [
+          "Marine kaburga hafifçe tatlı, asla abartılı değil.",
+          "Et çiğnemelik ama sulu, mermerlenmesi orta.",
+          "Marinesiz kaburga eriyecek kadar yumuşak, ama bazılarına hafif geliyor."
+        ],
+        "nl": [
+          "De gemarineerde ribben zijn zacht zoet, nooit overdreven.",
+          "Het vlees is stevig maar sappig, met een gematigde marmering.",
+          "Ongemarineerde ribben zijn smeltend mals, al vinden sommigen ze flauw."
+        ],
+        "da": [
+          "De marinerede ribben er blidt søde, aldrig for meget.",
+          "Kødet er fast, men saftigt, med moderat marmorering.",
+          "Umarinerede ribben er smeltende møre, selv om nogle synes, de er milde."
+        ],
+        "nb": [
+          "De marinerte ribbene er mildt søte, aldri for mye.",
+          "Kjøttet er fast, men saftig, med moderat marmorering.",
+          "Umarinerte ribbe er smeltende møre, selv om noen synes de er milde."
+        ],
+        "sv": [
+          "De marinerade revbenen är milt söta, aldrig för mycket.",
+          "Köttet är fast men saftigt, med måttlig marmorering.",
+          "Omarinerade revben är smältande möra, även om vissa tycker att de är milda."
+        ],
+        "fi": [
+          "Marinoidut ribsit ovat lempeän makeita, eivät koskaan liikaa.",
+          "Liha on napakkaa mutta mehukasta, ja marmoroituminen on maltillista.",
+          "Marinoimattomat ribsit ovat sulavan mureita, vaikka jotkut pitävät niitä mietoina."
         ]
       },
       "signature": {
         "ko": "양념갈비",
-        "en": "Marinated beef short rib"
+        "en": "Marinated beef short rib",
+        "ja": "ヤンニョムカルビ（味付け牛カルビ）",
+        "zh-Hans": "调味牛排骨",
+        "zh-Hant": "調味牛排骨",
+        "th": "ซี่โครงวัวหมัก",
+        "vi": "Sườn bò ướp",
+        "id": "Iga sapi berbumbu",
+        "es": "Costilla de vaca marinada",
+        "fr": "Côtes de bœuf marinées",
+        "it": "Costine di manzo marinate",
+        "pt-BR": "Costela bovina marinada",
+        "de": "Marinierte Rinderrippe",
+        "ru": "Маринованные говяжьи рёбрышки",
+        "cs": "Marinovaná hovězí žebra",
+        "pl": "Marynowane żeberka wołowe",
+        "el": "Μαριναρισμένα μοσχαρίσια παϊδάκια",
+        "tr": "Marine dana kaburga",
+        "nl": "Gemarineerde runderribben",
+        "da": "Marinerede oksekødsribben",
+        "nb": "Marinerte storferibbe",
+        "sv": "Marinerade nötrevben",
+        "fi": "Marinoidut naudan ribsit"
       },
       "sources": [
         "https://guide.michelin.com/en/busan-region/busan_1025838/restaurant/haeundae-rib-barbecue-restaurant",
@@ -579,7 +2574,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -590,7 +2606,28 @@
       },
       "cuisine": {
         "ko": "복국 (미쉐린 셀렉티드)",
-        "en": "Pufferfish soup (Michelin Selected)"
+        "en": "Pufferfish soup (Michelin Selected)",
+        "ja": "フグスープ（ミシュラン セレクテッド）",
+        "zh-Hans": "河豚汤（米其林入选）",
+        "zh-Hant": "河豚湯（米其林入選）",
+        "th": "ซุปปลาปักเป้า (มิชลินซีเล็กเต็ด)",
+        "vi": "Canh cá nóc (Michelin Selected)",
+        "id": "Sup ikan buntal (Michelin Selected)",
+        "es": "Sopa de pez globo (Michelin Selected)",
+        "fr": "Soupe de fugu (Michelin Selected)",
+        "it": "Zuppa di pesce palla (Michelin Selected)",
+        "pt-BR": "Sopa de baiacu (Michelin Selected)",
+        "de": "Kugelfischsuppe (Michelin Selected)",
+        "ru": "Суп из рыбы фугу (Michelin Selected)",
+        "cs": "Polévka z ryby fugu (Michelin Selected)",
+        "pl": "Zupa z ryby fugu (Michelin Selected)",
+        "el": "Σούπα με ψάρι φούγκου (Michelin Selected)",
+        "tr": "Balon balığı çorbası (Michelin Selected)",
+        "nl": "Kogelvissoep (Michelin Selected)",
+        "da": "Kuglefisksuppe (Michelin Selected)",
+        "nb": "Kulefisksuppe (Michelin Selected)",
+        "sv": "Blåsfisksoppa (Michelin Selected)",
+        "fi": "Pallokalakeitto (Michelin Selected)"
       },
       "symbol": "fish.fill",
       "address": "부산 해운대구 중동1로43번길 23",
@@ -613,11 +2650,137 @@
           "The broth is clear, light and refreshing, a classic hangover soup.",
           "Pufferfish flesh is bouncy and chewy.",
           "With so little punch, many add a splash of vinegar."
+        ],
+        "ja": [
+          "スープは澄んであっさりし、すっきりした酔い覚ましスープの味。",
+          "フグの身はぷりっと弾力のある歯ごたえ。",
+          "刺激が少ないので、酢を少し垂らして食べる人が多い。"
+        ],
+        "zh-Hans": [
+          "汤清淡爽口，是经典的解酒汤味道。",
+          "河豚肉弹牙有嚼劲。",
+          "味道不刺激，很多人会滴一点醋再吃。"
+        ],
+        "zh-Hant": [
+          "湯清淡爽口，是經典的解酒湯味道。",
+          "河豚肉彈牙有嚼勁。",
+          "味道不刺激，很多人會滴一點醋再吃。"
+        ],
+        "th": [
+          "น้ำซุปใส จืดสะอาด และสดชื่นแบบซุปแก้แฮงก์",
+          "เนื้อปลาปักเป้าเด้งและหนึบ",
+          "รสไม่จัด หลายคนจึงหยดน้ำส้มสายชูเล็กน้อย"
+        ],
+        "vi": [
+          "Nước dùng trong, thanh và mát, đúng vị canh giải rượu.",
+          "Thịt cá nóc dai giòn.",
+          "Vì vị khá nhẹ nên nhiều người nhỏ thêm chút giấm."
+        ],
+        "id": [
+          "Kuahnya bening, ringan, dan segar, khas sup pereda mabuk.",
+          "Daging ikan bunteknya kenyal dan padat.",
+          "Karena rasanya kalem, banyak yang menambahkan sedikit cuka."
+        ],
+        "es": [
+          "El caldo es claro, ligero y refrescante, la clásica sopa para la resaca.",
+          "La carne del pez globo es firme y elástica.",
+          "Como apenas tiene intensidad, muchos le añaden un chorrito de vinagre."
+        ],
+        "fr": [
+          "Le bouillon est clair, léger et rafraîchissant, la soupe anti-gueule de bois par excellence.",
+          "La chair du fugu est ferme et élastique.",
+          "Comme elle a peu de mordant, beaucoup ajoutent un trait de vinaigre."
+        ],
+        "it": [
+          "Il brodo è limpido, leggero e rinfrescante, la classica zuppa contro i postumi.",
+          "La carne del pesce palla è soda ed elastica.",
+          "Essendo poco incisiva, molti aggiungono un goccio di aceto."
+        ],
+        "pt-BR": [
+          "O caldo é claro, leve e refrescante, a clássica sopa contra ressaca.",
+          "A carne do baiacu é firme e elástica.",
+          "Como tem pouca intensidade, muitos acrescentam um fio de vinagre."
+        ],
+        "de": [
+          "Die Brühe ist klar, leicht und erfrischend, eine klassische Katersuppe.",
+          "Das Kugelfischfleisch ist federnd und bissfest.",
+          "Weil sie so zurückhaltend ist, geben viele einen Schuss Essig dazu."
+        ],
+        "ru": [
+          "Бульон прозрачный, лёгкий и освежающий, классический суп от похмелья.",
+          "Мясо фугу упругое и плотное.",
+          "Вкус спокойный, поэтому многие добавляют немного уксуса."
+        ],
+        "cs": [
+          "Vývar je čirý, lehký a osvěžující, klasická polévka na kocovinu.",
+          "Maso fugu je pružné a žvýkavé.",
+          "Chuť je tak umírněná, že si mnozí přidají trochu octa."
+        ],
+        "pl": [
+          "Wywar jest klarowny, lekki i orzeźwiający, klasyczna zupa na kaca.",
+          "Mięso fugu jest jędrne i sprężyste.",
+          "Smak jest tak spokojny, że wielu dolewa odrobinę octu."
+        ],
+        "el": [
+          "Ο ζωμός είναι διαυγής, ελαφρύς και δροσιστικός, η κλασική σούπα για μετά το ποτό.",
+          "Η σάρκα του φούγκου είναι ελαστική και μαστιχωτή.",
+          "Η γεύση είναι τόσο ήπια που πολλοί προσθέτουν λίγο ξίδι."
+        ],
+        "tr": [
+          "Suyu berrak, hafif ve ferahlatıcı; klasik bir akşamdan kalma çorbası.",
+          "Balon balığının eti esnek ve çiğnemelik.",
+          "Tadı o kadar sakin ki birçok kişi biraz sirke ekliyor."
+        ],
+        "nl": [
+          "De bouillon is helder, licht en verfrissend, een klassieke katersoep.",
+          "Het vlees van de kogelvis is veerkrachtig en stevig.",
+          "Omdat de smaak zo ingetogen is, doen velen er een scheutje azijn bij."
+        ],
+        "da": [
+          "Bouillonen er klar, let og forfriskende, en klassisk tømmermændssuppe.",
+          "Kuglefiskens kød er spændstigt og fast.",
+          "Smagen er så afdæmpet, at mange tilsætter et skvæt eddike."
+        ],
+        "nb": [
+          "Kraften er klar, lett og forfriskende, en klassisk bakfyllsuppe.",
+          "Kjøttet av kulefisken er spenstig og fast.",
+          "Smaken er så dempet at mange har i en skvett eddik."
+        ],
+        "sv": [
+          "Buljongen är klar, lätt och uppfriskande, en klassisk bakfyllesoppa.",
+          "Blåsfiskens kött är spänstigt och fast.",
+          "Smaken är så dämpad att många tillsätter en skvätt ättika."
+        ],
+        "fi": [
+          "Liemi on kirkas, kevyt ja raikas, klassinen krapulakeitto.",
+          "Pallokalan liha on joustavaa ja sitkeää.",
+          "Maku on niin hillitty, että moni lisää lorauksen etikkaa."
         ]
       },
       "signature": {
         "ko": "은복국 지리",
-        "en": "Clear pufferfish soup (jiri)"
+        "en": "Clear pufferfish soup (jiri)",
+        "ja": "ギンフグのちり",
+        "zh-Hans": "清汤银河豚",
+        "zh-Hant": "清湯銀河豚",
+        "th": "ซุปใสปลาปักเป้าเงิน (จีรี)",
+        "vi": "Canh cá nóc bạc nấu trong (jiri)",
+        "id": "Sup bening ikan buntal (jiri)",
+        "es": "Sopa clara de pez globo (jiri)",
+        "fr": "Soupe claire de fugu (jiri)",
+        "it": "Zuppa chiara di pesce palla (jiri)",
+        "pt-BR": "Sopa clara de baiacu (jiri)",
+        "de": "Klare Kugelfischsuppe (Jiri)",
+        "ru": "Прозрачный суп из фугу (чири)",
+        "cs": "Čirá polévka z fugu (jiri)",
+        "pl": "Klarowna zupa z fugu (jiri)",
+        "el": "Διαυγής σούπα φούγκου (τζίρι)",
+        "tr": "Berrak balon balığı çorbası (jiri)",
+        "nl": "Heldere kogelvissoep (jiri)",
+        "da": "Klar kuglefisksuppe (jiri)",
+        "nb": "Klar kulefisksuppe (jiri)",
+        "sv": "Klar blåsfisksoppa (jiri)",
+        "fi": "Kirkas pallokalakeitto (jiri)"
       },
       "sources": [
         "https://guide.michelin.com/th/th/busan-region/busan_1025838/restaurant/kumsu-bokguk",
@@ -626,7 +2789,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -637,7 +2821,28 @@
       },
       "cuisine": {
         "ko": "중국식 만두 (노포)",
-        "en": "Chinese dumplings (since 1951)"
+        "en": "Chinese dumplings (since 1951)",
+        "ja": "中国式餃子（1951年創業の老舗）",
+        "zh-Hans": "中式饺子（老店，1951年起）",
+        "zh-Hant": "中式餃子（老店，1951年起）",
+        "th": "เกี๊ยวจีน (ร้านเก่าแก่ ตั้งแต่ปี 1951)",
+        "vi": "Sủi cảo Trung Hoa (từ năm 1951)",
+        "id": "Pangsit Tionghoa (sejak 1951)",
+        "es": "Empanadillas chinas (desde 1951)",
+        "fr": "Raviolis chinois (depuis 1951)",
+        "it": "Ravioli cinesi (dal 1951)",
+        "pt-BR": "Dumplings chineses (desde 1951)",
+        "de": "Chinesische Teigtaschen (seit 1951)",
+        "ru": "Китайские пельмени (с 1951 года)",
+        "cs": "Čínské knedlíčky (od roku 1951)",
+        "pl": "Chińskie pierożki (od 1951 roku)",
+        "el": "Κινέζικα ντάμπλινγκ (από το 1951)",
+        "tr": "Çin mantısı (1951'den beri)",
+        "nl": "Chinese dumplings (sinds 1951)",
+        "da": "Kinesiske dumplings (siden 1951)",
+        "nb": "Kinesiske dumplings (siden 1951)",
+        "sv": "Kinesiska dumplings (sedan 1951)",
+        "fi": "Kiinalaiset nyytit (vuodesta 1951)"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "부산 동구 대영로243번길 62",
@@ -658,11 +2863,137 @@
           "The pan-fried dumplings have a very crisp skin.",
           "Fillings are moist and juicy, yet the meat tastes clean rather than heavy.",
           "Chive and ginger come through gently, and steamed dumpling skins are thick and chewy."
+        ],
+        "ja": [
+          "焼き餃子は皮がとてもパリッと焼き上がる。",
+          "餡はしっとりと肉汁があるが、肉の味はあっさりめ。",
+          "ニラとショウガがほのかに香り、蒸し餃子の皮は厚めでもちもち。"
+        ],
+        "zh-Hans": [
+          "煎饺的皮煎得非常酥脆。",
+          "馅料湿润有汁，肉味却偏清淡。",
+          "韭菜和姜味淡淡的，蒸饺皮厚而有嚼劲。"
+        ],
+        "zh-Hant": [
+          "煎餃的皮煎得非常酥脆。",
+          "餡料濕潤有汁，肉味卻偏清淡。",
+          "韭菜和薑味淡淡的，蒸餃皮厚而Q。"
+        ],
+        "th": [
+          "เกี๊ยวทอดแป้งกรอบมาก",
+          "ไส้ชุ่มฉ่ำมีน้ำ แต่รสเนื้อค่อนข้างเบา",
+          "กลิ่นกุยช่ายและขิงอ่อนๆ ส่วนแป้งเกี๊ยวนึ่งหนาและหนึบ"
+        ],
+        "vi": [
+          "Há cảo áp chảo có vỏ rất giòn.",
+          "Nhân ẩm và mọng nước, nhưng vị thịt khá thanh.",
+          "Hẹ và gừng thoang thoảng, vỏ há cảo hấp dày và dai."
+        ],
+        "id": [
+          "Pangsit gorengnya punya kulit yang sangat renyah.",
+          "Isiannya lembap dan berair, tapi rasa dagingnya ringan.",
+          "Aroma kucai dan jahe terasa samar, dan kulit pangsit kukusnya tebal dan kenyal."
+        ],
+        "es": [
+          "Las empanadillas a la plancha tienen una masa muy crujiente.",
+          "El relleno es jugoso, pero la carne sabe limpia más que pesada.",
+          "El cebollino chino y el jengibre se notan con suavidad, y las empanadillas al vapor tienen la masa gruesa y elástica."
+        ],
+        "fr": [
+          "Les raviolis poêlés ont une pâte très croustillante.",
+          "La farce est moelleuse et juteuse, mais la viande a un goût net plutôt que lourd.",
+          "Ciboulette chinoise et gingembre se devinent, et la pâte des raviolis vapeur est épaisse et élastique."
+        ],
+        "it": [
+          "I ravioli alla piastra hanno una sfoglia molto croccante.",
+          "Il ripieno è umido e succoso, ma la carne ha un gusto pulito più che pesante.",
+          "Erba cipollina cinese e zenzero si avvertono appena, e la sfoglia dei ravioli al vapore è spessa e gommosa."
+        ],
+        "pt-BR": [
+          "Os guiozas na chapa têm massa bem crocante.",
+          "O recheio é úmido e suculento, mas a carne tem sabor limpo, não pesado.",
+          "Cebolinha-chinesa e gengibre aparecem de leve, e a massa dos guiozas no vapor é grossa e elástica."
+        ],
+        "de": [
+          "Die gebratenen Teigtaschen haben eine sehr knusprige Hülle.",
+          "Die Füllung ist saftig, das Fleisch schmeckt aber eher klar als schwer.",
+          "Schnittknoblauch und Ingwer sind dezent, und der Teig der gedämpften Teigtaschen ist dick und elastisch."
+        ],
+        "ru": [
+          "У жареных пельменей очень хрустящее тесто.",
+          "Начинка влажная и сочная, но мясо на вкус чистое, а не тяжёлое.",
+          "Лук-резанец и имбирь чувствуются мягко, а у паровых пельменей тесто толстое и упругое."
+        ],
+        "cs": [
+          "Smažené knedlíčky mají velmi křupavé těsto.",
+          "Náplň je vláčná a šťavnatá, maso ale chutná čistě, ne těžce.",
+          "Pažitka a zázvor jsou cítit jemně a těsto knedlíčků v páře je silné a žvýkavé."
+        ],
+        "pl": [
+          "Smażone pierożki mają bardzo chrupiące ciasto.",
+          "Farsz jest wilgotny i soczysty, ale mięso smakuje czysto, nie ciężko.",
+          "Szczypior i imbir są wyczuwalne delikatnie, a pierożki z pary mają grube, sprężyste ciasto."
+        ],
+        "el": [
+          "Τα τηγανητά ντάμπλινγκ έχουν πολύ τραγανό φύλλο.",
+          "Η γέμιση είναι υγρή και ζουμερή, αλλά το κρέας έχει καθαρή, όχι βαριά γεύση.",
+          "Το σχοινόπρασο και η πιπερόριζα έρχονται απαλά, και τα ντάμπλινγκ στον ατμό έχουν χοντρό, μαστιχωτό φύλλο."
+        ],
+        "tr": [
+          "Kızarmış mantıların hamuru çok çıtır.",
+          "İç harç nemli ve sulu, ama et ağır değil temiz bir tat veriyor.",
+          "Frenk soğanı ve zencefil hafifçe hissediliyor, buharda mantının hamuru ise kalın ve çiğnemelik."
+        ],
+        "nl": [
+          "De gebakken dumplings hebben een heel knapperig velletje.",
+          "De vulling is vochtig en sappig, maar het vlees smaakt schoon in plaats van zwaar.",
+          "Bieslook en gember komen zacht door en de gestoomde dumplings hebben een dik, stevig velletje."
+        ],
+        "da": [
+          "De stegte dumplings har en meget sprød dej.",
+          "Fyldet er saftigt, men kødet smager rent frem for tungt.",
+          "Purløg og ingefær træder blidt frem, og de dampede dumplings har en tyk, sej dej."
+        ],
+        "nb": [
+          "De stekte dumplingene har en svært sprø deig.",
+          "Fyllet er saftig, men kjøttet smaker rent heller enn tungt.",
+          "Gressløk og ingefær kommer mildt frem, og de dampede dumplingene har en tykk, seig deig."
+        ],
+        "sv": [
+          "De stekta dumplingsen har ett mycket krispigt skal.",
+          "Fyllningen är saftig, men köttet smakar rent snarare än tungt.",
+          "Gräslök och ingefära kommer fram milt, och de ångkokta dumplingsen har ett tjockt, segt skal."
+        ],
+        "fi": [
+          "Paistettujen nyyttien kuori on hyvin rapea.",
+          "Täyte on mehevä, mutta liha maistuu puhtaalta eikä raskaalta.",
+          "Ruohosipuli ja inkivääri tuntuvat hennosti, ja höyrytettyjen nyyttien kuori on paksu ja sitkeä."
         ]
       },
       "signature": {
         "ko": "군만두",
-        "en": "Pan-fried dumplings"
+        "en": "Pan-fried dumplings",
+        "ja": "焼き餃子",
+        "zh-Hans": "煎饺",
+        "zh-Hant": "煎餃",
+        "th": "เกี๊ยวทอด",
+        "vi": "Há cảo áp chảo",
+        "id": "Pangsit goreng",
+        "es": "Empanadillas a la plancha",
+        "fr": "Raviolis poêlés",
+        "it": "Ravioli alla piastra",
+        "pt-BR": "Guiozas na chapa",
+        "de": "Gebratene Teigtaschen",
+        "ru": "Жареные пельмени",
+        "cs": "Smažené knedlíčky",
+        "pl": "Smażone pierożki",
+        "el": "Τηγανητά ντάμπλινγκ",
+        "tr": "Kızarmış mantı",
+        "nl": "Gebakken dumplings",
+        "da": "Stegte dumplings",
+        "nb": "Stekte dumplings",
+        "sv": "Stekta dumplings",
+        "fi": "Paistetut nyytit"
       },
       "sources": [
         "https://polle.com/place/2OtkpD/%EC%8B%A0%EB%B0%9C%EC%9B%90",
@@ -671,7 +3002,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -682,7 +3034,28 @@
       },
       "cuisine": {
         "ko": "광둥식 중식 (미쉐린 셀렉티드)",
-        "en": "Cantonese (Michelin Selected)"
+        "en": "Cantonese (Michelin Selected)",
+        "ja": "広東料理（ミシュラン セレクテッド）",
+        "zh-Hans": "粤菜（米其林入选）",
+        "zh-Hant": "粵菜（米其林入選）",
+        "th": "อาหารจีนกวางตุ้ง (มิชลินซีเล็กเต็ด)",
+        "vi": "Ẩm thực Quảng Đông (Michelin Selected)",
+        "id": "Kanton (Michelin Selected)",
+        "es": "Cantonesa (Michelin Selected)",
+        "fr": "Cantonais (Michelin Selected)",
+        "it": "Cantonese (Michelin Selected)",
+        "pt-BR": "Cantonesa (Michelin Selected)",
+        "de": "Kantonesisch (Michelin Selected)",
+        "ru": "Кантонская кухня (Michelin Selected)",
+        "cs": "Kantonská kuchyně (Michelin Selected)",
+        "pl": "Kuchnia kantońska (Michelin Selected)",
+        "el": "Καντονέζικη κουζίνα (Michelin Selected)",
+        "tr": "Kanton mutfağı (Michelin Selected)",
+        "nl": "Kantonees (Michelin Selected)",
+        "da": "Kantonesisk (Michelin Selected)",
+        "nb": "Kantonesisk (Michelin Selected)",
+        "sv": "Kantonesiskt (Michelin Selected)",
+        "fi": "Kantonilainen keittiö (Michelin Selected)"
       },
       "symbol": "fork.knife",
       "address": "부산 해운대구 달맞이길 30 시그니엘 부산 5층",
@@ -703,11 +3076,137 @@
           "Honey-glazed char siu and duck are sweet and glossy.",
           "Roast meats have crisp skin over tender flesh.",
           "Dim sum with XO sauce and dried scallop carries deep umami."
+        ],
+        "ja": [
+          "ハチミツを塗って焼いたチャーシューとダックは甘く、つややか。",
+          "焼き物は皮がパリッと、身は柔らかい。",
+          "XO醤や干し貝柱を使った点心は旨みが深い。"
+        ],
+        "zh-Hans": [
+          "抹蜜烤制的叉烧和烧鸭甜而油亮。",
+          "烧味皮脆肉嫩。",
+          "用XO酱和干贝做的点心鲜味浓厚。"
+        ],
+        "zh-Hant": [
+          "抹蜜烤製的叉燒和燒鴨甜而油亮。",
+          "燒味皮脆肉嫩。",
+          "用XO醬和干貝做的點心鮮味濃厚。"
+        ],
+        "th": [
+          "หมูแดงและเป็ดที่ทาน้ำผึ้งแล้วย่างหวานและเงาวาว",
+          "เนื้อย่างหนังกรอบ เนื้อในนุ่ม",
+          "ติ่มซำที่ใช้ซอส XO และหอยเชลล์แห้งให้รสอูมามิลึก"
+        ],
+        "vi": [
+          "Xá xíu và vịt quét mật ong nướng ngọt và bóng.",
+          "Các món quay da giòn, thịt mềm.",
+          "Dim sum dùng sốt XO và sò điệp khô có vị umami sâu."
+        ],
+        "id": [
+          "Char siu dan bebek yang diolesi madu lalu dipanggang terasa manis dan mengilap.",
+          "Daging panggangnya berkulit renyah dengan daging empuk.",
+          "Dim sum dengan saus XO dan scallop kering punya umami yang dalam."
+        ],
+        "es": [
+          "El char siu y el pato glaseados con miel son dulces y brillantes.",
+          "Los asados tienen la piel crujiente y la carne tierna.",
+          "El dim sum con salsa XO y vieira seca tiene un umami profundo."
+        ],
+        "fr": [
+          "Le char siu et le canard laqués au miel sont sucrés et brillants.",
+          "Les viandes rôties ont la peau croustillante et la chair tendre.",
+          "Les dim sum à la sauce XO et aux pétoncles séchés ont un umami profond."
+        ],
+        "it": [
+          "Char siu e anatra glassati al miele sono dolci e lucidi.",
+          "Gli arrosti hanno pelle croccante e carne tenera.",
+          "I dim sum con salsa XO e capesante essiccate hanno un umami profondo."
+        ],
+        "pt-BR": [
+          "O char siu e o pato pincelados com mel são doces e brilhantes.",
+          "As carnes assadas têm pele crocante e carne macia.",
+          "O dim sum com molho XO e vieira seca tem umami profundo."
+        ],
+        "de": [
+          "Mit Honig glasiertes Char Siu und Ente sind süß und glänzend.",
+          "Das Bratfleisch hat knusprige Haut über zartem Fleisch.",
+          "Dim Sum mit XO-Sauce und getrockneten Jakobsmuscheln hat tiefes Umami."
+        ],
+        "ru": [
+          "Чашао и утка в медовой глазури сладкие и блестящие.",
+          "У жареного мяса хрустящая корочка и нежная мякоть.",
+          "Димсамы с соусом XO и сушёными гребешками дают глубокий вкус умами."
+        ],
+        "cs": [
+          "Char siu a kachna s medovou glazurou jsou sladké a lesklé.",
+          "Pečené maso má křupavou kůrčičku a měkké maso.",
+          "Dim sum s omáčkou XO a sušenými hřebenatkami má hlubokou chuť umami."
+        ],
+        "pl": [
+          "Char siu i kaczka w miodowej glazurze są słodkie i błyszczące.",
+          "Pieczone mięsa mają chrupiącą skórkę i miękkie wnętrze.",
+          "Dim sum z sosem XO i suszonymi przegrzebkami mają głęboki smak umami."
+        ],
+        "el": [
+          "Το τσα σίου και η πάπια με γλάσο μελιού είναι γλυκά και γυαλιστερά.",
+          "Τα ψητά κρέατα έχουν τραγανή πέτσα και τρυφερή σάρκα.",
+          "Τα ντιμ σαμ με σάλτσα XO και αποξηραμένα χτένια έχουν βαθιά ουμάμι γεύση."
+        ],
+        "tr": [
+          "Ballı char siu ve ördek tatlı ve parlak.",
+          "Kızarmış etlerin derisi çıtır, eti yumuşak.",
+          "XO sos ve kurutulmuş deniz tarağıyla yapılan dim sum derin bir umami taşıyor."
+        ],
+        "nl": [
+          "Char siu en eend met honingglazuur zijn zoet en glanzend.",
+          "Geroosterd vlees heeft een krokant velletje en mals vlees.",
+          "Dim sum met XO-saus en gedroogde sint-jakobsschelpen heeft een diepe umami."
+        ],
+        "da": [
+          "Honningglaseret char siu og and er søde og blanke.",
+          "Det ristede kød har sprødt skind og mørt kød.",
+          "Dim sum med XO-sauce og tørrede kammuslinger har en dyb umami."
+        ],
+        "nb": [
+          "Honningglasert char siu og and er søte og blanke.",
+          "Det stekte kjøttet har sprø svor og mørt kjøtt.",
+          "Dim sum med XO-saus og tørkede kamskjell har en dyp umami."
+        ],
+        "sv": [
+          "Honungsglaserad char siu och anka är söta och blanka.",
+          "Det rostade köttet har krispigt skinn och mört kött.",
+          "Dim sum med XO-sås och torkade pilgrimsmusslor har en djup umami."
+        ],
+        "fi": [
+          "Hunajalla lasitettu char siu ja ankka ovat makeita ja kiiltäviä.",
+          "Paahdetussa lihassa on rapea nahka ja murea liha.",
+          "XO-kastikkeella ja kuivatuilla kampasimpukoilla tehdyissä dim sumeissa on syvä umami."
         ]
       },
       "signature": {
         "ko": "꿀 소스 차슈",
-        "en": "Honey-glazed char siu"
+        "en": "Honey-glazed char siu",
+        "ja": "ハチミツソースのチャーシュー",
+        "zh-Hans": "蜜汁叉烧",
+        "zh-Hant": "蜜汁叉燒",
+        "th": "หมูแดงซอสน้ำผึ้ง",
+        "vi": "Xá xíu sốt mật ong",
+        "id": "Char siu saus madu",
+        "es": "Char siu glaseado con miel",
+        "fr": "Char siu laqué au miel",
+        "it": "Char siu glassato al miele",
+        "pt-BR": "Char siu glaceado com mel",
+        "de": "Honigglasiertes Char Siu",
+        "ru": "Чашао в медовой глазури",
+        "cs": "Char siu s medovou glazurou",
+        "pl": "Char siu w miodowej glazurze",
+        "el": "Τσα σίου με γλάσο μελιού",
+        "tr": "Ballı char siu",
+        "nl": "Char siu met honingglazuur",
+        "da": "Honningglaseret char siu",
+        "nb": "Honningglasert char siu",
+        "sv": "Honungsglaserad char siu",
+        "fi": "Hunajalla lasitettu char siu"
       },
       "sources": [
         "https://guide.michelin.com/rs/en/busan-region/busan_1025838/restaurant/chaoran",
@@ -716,7 +3215,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -727,7 +3247,28 @@
       },
       "cuisine": {
         "ko": "일식 가이세키 코스 (미쉐린 1스타)",
-        "en": "Japanese kaiseki (Michelin 1 star)"
+        "en": "Japanese kaiseki (Michelin 1 star)",
+        "ja": "日本料理の懐石コース（ミシュラン一つ星）",
+        "zh-Hans": "日式怀石料理（米其林一星）",
+        "zh-Hant": "日式懷石料理（米其林一星）",
+        "th": "ไคเซกิญี่ปุ่น (มิชลิน 1 ดาว)",
+        "vi": "Kaiseki Nhật (Michelin 1 sao)",
+        "id": "Kaiseki Jepang (Michelin 1 bintang)",
+        "es": "Kaiseki japonés (1 estrella Michelin)",
+        "fr": "Kaiseki japonais (1 étoile Michelin)",
+        "it": "Kaiseki giapponese (1 stella Michelin)",
+        "pt-BR": "Kaiseki japonês (1 estrela Michelin)",
+        "de": "Japanisches Kaiseki (1 Michelin-Stern)",
+        "ru": "Японский кайсэки (одна звезда Мишлен)",
+        "cs": "Japonské kaiseki (1 hvězda Michelin)",
+        "pl": "Japońskie kaiseki (1 gwiazdka Michelin)",
+        "el": "Ιαπωνικό καϊσέκι (1 αστέρι Michelin)",
+        "tr": "Japon kaiseki (1 Michelin yıldızı)",
+        "nl": "Japanse kaiseki (1 Michelinster)",
+        "da": "Japansk kaiseki (1 Michelin-stjerne)",
+        "nb": "Japansk kaiseki (1 Michelin-stjerne)",
+        "sv": "Japansk kaiseki (1 Michelinstjärna)",
+        "fi": "Japanilainen kaiseki (1 Michelin-tähti)"
       },
       "symbol": "fish.fill",
       "address": "부산 해운대구 구남로 21 리인뷰2 상가 3층 311호",
@@ -748,11 +3289,137 @@
           "Seasonal Busan seafood is handled delicately with restrained flavors.",
           "Freshness and season lead rather than seasoning.",
           "Charcoal-grilled tilefish and crisp sweetfish skin add a quiet smokiness."
+        ],
+        "ja": [
+          "釜山の旬の魚介を使い、味は繊細で抑制が効いている。",
+          "味付けより素材の鮮度と季節感が前に出る。",
+          "炭火で焼いたアマダイと、パリッとした鮎の皮からほのかな炭の香りがする。"
+        ],
+        "zh-Hans": [
+          "用釜山当季海鲜，味道细腻克制。",
+          "比起调味，食材的新鲜与时令感更为突出。",
+          "炭烤方头鱼和酥脆的香鱼皮带着淡淡的炭火香。"
+        ],
+        "zh-Hant": [
+          "用釜山當季海鮮，味道細膩克制。",
+          "比起調味，食材的新鮮與時令感更為突出。",
+          "炭烤馬頭魚和酥脆的香魚皮帶著淡淡的炭火香。"
+        ],
+        "th": [
+          "ใช้อาหารทะเลตามฤดูกาลของปูซาน รสละเอียดอ่อนและพอดี",
+          "ความสดและความเป็นฤดูกาลของวัตถุดิบมาก่อนเครื่องปรุง",
+          "ปลาไทล์ย่างถ่านและหนังปลาอายุกรอบให้กลิ่นควันอ่อนๆ"
+        ],
+        "vi": [
+          "Dùng hải sản theo mùa của Busan, vị tinh tế và tiết chế.",
+          "Độ tươi và hơi thở mùa của nguyên liệu được đặt trước gia vị.",
+          "Cá đổng quéo nướng than và da cá ayu giòn mang chút mùi khói nhẹ."
+        ],
+        "id": [
+          "Memakai seafood musiman Busan, rasanya halus dan tertahan.",
+          "Kesegaran dan nuansa musim bahan lebih menonjol daripada bumbu.",
+          "Ikan tilefish bakar arang dan kulit ikan ayu yang renyah memberi aroma asap yang lembut."
+        ],
+        "es": [
+          "El marisco de temporada de Busan se trata con delicadeza y sabores contenidos.",
+          "La frescura y la estación mandan más que el aliño.",
+          "El blanquillo a la brasa y la piel crujiente del ayu aportan un ahumado discreto."
+        ],
+        "fr": [
+          "Les produits de la mer de saison de Busan sont travaillés avec délicatesse et retenue.",
+          "La fraîcheur et la saison passent avant l'assaisonnement.",
+          "Le tile au charbon de bois et la peau croustillante de l'ayu apportent un fumé discret."
+        ],
+        "it": [
+          "I frutti di mare di stagione di Busan sono trattati con delicatezza e sapori misurati.",
+          "Freschezza e stagionalità vengono prima del condimento.",
+          "Il pesce tegola alla brace e la pelle croccante dell'ayu aggiungono un affumicato discreto."
+        ],
+        "pt-BR": [
+          "Os frutos do mar da estação de Busan são tratados com delicadeza e sabores contidos.",
+          "O frescor e a estação vêm antes do tempero.",
+          "O peixe-batata na brasa e a pele crocante do ayu trazem um defumado discreto."
+        ],
+        "de": [
+          "Saisonale Meeresfrüchte aus Busan werden fein und zurückhaltend zubereitet.",
+          "Frische und Saison stehen vor der Würze.",
+          "Über Holzkohle gegrillter Ziegelbarsch und knusprige Ayu-Haut bringen ein dezentes Raucharoma."
+        ],
+        "ru": [
+          "Сезонные пусанские морепродукты готовят деликатно, со сдержанным вкусом.",
+          "На первом месте свежесть и сезон, а не приправы.",
+          "Кафельник на углях и хрустящая кожа аю добавляют лёгкую дымность."
+        ],
+        "cs": [
+          "Sezónní pusanské plody moře jsou zpracované jemně a s umírněnou chutí.",
+          "Před kořením mají přednost čerstvost a sezóna.",
+          "Vlasočnice z dřevěného uhlí a křupavá kůže ryby ayu dodávají tichý kouřový tón."
+        ],
+        "pl": [
+          "Sezonowe owoce morza z Pusan są traktowane delikatnie, ze stonowanym smakiem.",
+          "Na pierwszym planie są świeżość i sezon, nie przyprawy.",
+          "Płytecznik z grilla na węglu drzewnym i chrupiąca skóra ayu dodają subtelnej nuty dymu."
+        ],
+        "el": [
+          "Τα εποχικά θαλασσινά του Πουσάν δουλεύονται με λεπτότητα και συγκρατημένες γεύσεις.",
+          "Μπροστά μπαίνουν η φρεσκάδα και η εποχή, όχι τα καρυκεύματα.",
+          "Το κεραμιδόψαρο στα κάρβουνα και η τραγανή πέτσα του άιου προσθέτουν ήσυχη καπνιστή νότα."
+        ],
+        "tr": [
+          "Busan'ın mevsimlik deniz ürünleri ölçülü tatlarla incelikle işleniyor.",
+          "Baharattan çok tazelik ve mevsim öne çıkıyor.",
+          "Kömür ateşinde kiremit balığı ve çıtır ayu derisi sakin bir is kokusu katıyor."
+        ],
+        "nl": [
+          "Seizoensgebonden zeevruchten uit Busan worden fijnzinnig bereid, met ingetogen smaken.",
+          "Versheid en seizoen staan voorop, niet de kruiding.",
+          "Op houtskool gegrilde tegelvis en krokante huid van ayu geven een stille rokerigheid."
+        ],
+        "da": [
+          "Busans skaldyr og fisk i sæson behandles nænsomt med afdæmpede smage.",
+          "Friskhed og sæson kommer før krydring.",
+          "Tilefisk grillet over trækul og sprødt ayu-skind giver en stille røgsmag."
+        ],
+        "nb": [
+          "Busans sjømat i sesong behandles varsomt med avdempede smaker.",
+          "Friskhet og sesong kommer foran krydring.",
+          "Tilefisk grillet over trekull og sprøtt ayu-skinn gir en stille røyksmak."
+        ],
+        "sv": [
+          "Busans skaldjur och fisk i säsong hanteras varsamt med återhållsamma smaker.",
+          "Färskhet och säsong går före kryddning.",
+          "Tilefisk grillad över träkol och krispigt ayuskinn ger en stilla rökighet."
+        ],
+        "fi": [
+          "Busanin sesongin kalat ja äyriäiset käsitellään hienovaraisesti, ja maut ovat hillittyjä.",
+          "Tuoreus ja sesonki ovat etusijalla, eivät mausteet.",
+          "Hiilillä grillattu tiilikala ja rapea ayun nahka tuovat hiljaisen savuisuuden."
         ]
       },
       "signature": {
         "ko": "옥돔 옥수수 솥밥",
-        "en": "Tilefish and corn rice"
+        "en": "Tilefish and corn rice",
+        "ja": "アマダイとトウモロコシの土鍋ご飯",
+        "zh-Hans": "方头鱼玉米砂锅饭",
+        "zh-Hant": "馬頭魚玉米砂鍋飯",
+        "th": "ข้าวหม้อดินปลาไทล์กับข้าวโพด",
+        "vi": "Cơm niêu cá đổng quéo và bắp",
+        "id": "Nasi kastrol tilefish dan jagung",
+        "es": "Arroz en olla con blanquillo y maíz",
+        "fr": "Riz en cocotte au tile et au maïs",
+        "it": "Riso in pentola con pesce tegola e mais",
+        "pt-BR": "Arroz na panela com peixe-batata e milho",
+        "de": "Topfreis mit Ziegelbarsch und Mais",
+        "ru": "Рис с кафельником и кукурузой",
+        "cs": "Rýže s vlasočnicí a kukuřicí",
+        "pl": "Ryż z płytecznikiem i kukurydzą",
+        "el": "Ρύζι με κεραμιδόψαρο και καλαμπόκι",
+        "tr": "Kiremit balıklı ve mısırlı pilav",
+        "nl": "Rijst met tegelvis en mais",
+        "da": "Ris med tilefisk og majs",
+        "nb": "Ris med tilefisk og mais",
+        "sv": "Ris med tilefisk och majs",
+        "fi": "Tiilikalaa ja maissia riisin kera"
       },
       "sources": [
         "https://guide.michelin.com/en/busan-region/busan_1025838/restaurant/mori",
@@ -762,7 +3429,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -773,7 +3461,28 @@
       },
       "cuisine": {
         "ko": "양곱창 구이 (노포)",
-        "en": "Grilled beef tripe and intestines"
+        "en": "Grilled beef tripe and intestines",
+        "ja": "ミノ・ホルモン焼き（老舗）",
+        "zh-Hans": "烤牛肚肥肠（老店）",
+        "zh-Hant": "烤牛肚肥腸（老店）",
+        "th": "ผ้าขี้ริ้วและไส้วัวย่าง (ร้านเก่าแก่)",
+        "vi": "Lòng bò nướng (quán lâu đời)",
+        "id": "Babat dan usus sapi bakar (kedai lawas)",
+        "es": "Callos y tripas de vaca a la brasa (casa clásica)",
+        "fr": "Tripes et intestins de bœuf grillés (maison historique)",
+        "it": "Trippa e intestini di manzo alla brace (locale storico)",
+        "pt-BR": "Bucho e tripas bovinas na brasa (casa tradicional)",
+        "de": "Gegrillter Rindermagen und Därme (Traditionslokal)",
+        "ru": "Жареные говяжьи рубец и кишки",
+        "cs": "Grilované hovězí dršťky a střívka",
+        "pl": "Grillowane wołowe flaki i jelita",
+        "el": "Ψητός μοσχαρίσιος πατσάς και έντερα",
+        "tr": "Izgara dana işkembe ve bağırsak",
+        "nl": "Gegrilde runderpens en -darmen",
+        "da": "Grillet oksemave og tarme",
+        "nb": "Grillet storfevom og tarmer",
+        "sv": "Grillad nötvom och tarm",
+        "fi": "Grillattu naudan vatsa ja suolet"
       },
       "symbol": "flame.fill",
       "address": "부산 중구 자갈치로23번길 6 1층",
@@ -798,11 +3507,137 @@
           "Grilled right over charcoal, it picks up strong smoke and char.",
           "The fatty intestines are nutty with no off-smell.",
           "Garlic sauce and marinade add savoriness, and dressed lettuce cuts the grease."
+        ],
+        "ja": [
+          "炭火で直接焼くので、煙と炭の香りが強くしみる。",
+          "脂の多いホルモンは香ばしく、臭みがない。",
+          "ニンニクソースとタレが旨みを足し、サンチュの和え物が脂っこさを抑える。"
+        ],
+        "zh-Hans": [
+          "直接在炭火上烤，烟熏和炭火香很重。",
+          "油脂丰富的肥肠香而不腥。",
+          "蒜酱和调味汁增添鲜味，凉拌生菜解腻。"
+        ],
+        "zh-Hant": [
+          "直接在炭火上烤，煙燻和炭火香很重。",
+          "油脂豐富的肥腸香而不腥。",
+          "蒜醬和調味汁增添鮮味，涼拌生菜解膩。"
+        ],
+        "th": [
+          "ย่างบนเตาถ่านโดยตรง กลิ่นควันและไฟจึงติดแรง",
+          "ไส้ที่มีไขมันหอมมันและไม่มีกลิ่นคาว",
+          "ซอสกระเทียมและซอสหมักเพิ่มความกลมกล่อม ผักกาดหอมยำช่วยตัดเลี่ยน"
+        ],
+        "vi": [
+          "Nướng thẳng trên than nên thấm đậm mùi khói và lửa.",
+          "Lòng nhiều mỡ béo bùi, không hôi.",
+          "Sốt tỏi và gia vị tăng vị ngon, rau xà lách trộn giúp bớt ngấy."
+        ],
+        "id": [
+          "Dipanggang langsung di atas arang, sehingga aroma asap dan bakarnya kuat.",
+          "Usus yang berlemak terasa gurih tanpa bau amis.",
+          "Saus bawang putih dan bumbu menambah gurih, dan selada berbumbu menetralkan rasa berminyak."
+        ],
+        "es": [
+          "Se asa directamente sobre carbón, así que toma un fuerte sabor a humo y brasa.",
+          "Las tripas, grasas, saben tostadas y sin olores extraños.",
+          "La salsa de ajo y el adobo suman sabor, y la ensalada de lechuga corta la grasa."
+        ],
+        "fr": [
+          "Grillés directement sur le charbon, ils prennent un fort goût de fumée et de braise.",
+          "Les intestins, gras, ont un goût de noisette sans odeur désagréable.",
+          "La sauce à l'ail et la marinade ajoutent de la saveur, et la salade de laitue assaisonnée coupe le gras."
+        ],
+        "it": [
+          "Cotti direttamente sulla brace, prendono un forte sapore di fumo e di fuoco.",
+          "Gli intestini grassi sono saporiti e senza odori sgradevoli.",
+          "La salsa all'aglio e la marinatura aggiungono sapidità, e l'insalata di lattuga condita sgrassa."
+        ],
+        "pt-BR": [
+          "Assados direto na brasa, pegam um forte sabor de fumaça e carvão.",
+          "As tripas gordas têm sabor amendoado e nenhum cheiro forte.",
+          "O molho de alho e o tempero acrescentam sabor, e a salada de alface temperada corta a gordura."
+        ],
+        "de": [
+          "Direkt über Holzkohle gegrillt, nehmen sie kräftige Rauch- und Röstaromen an.",
+          "Die fetten Därme sind nussig und ohne Fehlgeruch.",
+          "Knoblauchsauce und Marinade bringen Würze, und angemachter Salat nimmt das Fett."
+        ],
+        "ru": [
+          "Их жарят прямо на углях, поэтому они сильно пропитываются дымом и вкусом огня.",
+          "Жирные кишки отдают орехом и не имеют постороннего запаха.",
+          "Чесночный соус и маринад добавляют насыщенности, а заправленный салат-латук снимает жирность."
+        ],
+        "cs": [
+          "Griluje se přímo nad dřevěným uhlím, takže maso nasákne kouř a chuť ohně.",
+          "Tučná střívka jsou oříšková a bez pachuti.",
+          "Česneková omáčka a marináda přidávají chuť a ochucený salát snímá mastnotu."
+        ],
+        "pl": [
+          "Grillowane prosto nad węglem drzewnym mocno nabierają dymu i smaku ognia.",
+          "Tłuste jelita są orzechowe i bez obcego zapachu.",
+          "Sos czosnkowy i marynata dodają smaku, a doprawiona sałata przełamuje tłustość."
+        ],
+        "el": [
+          "Ψήνονται απευθείας στα κάρβουνα και παίρνουν έντονο καπνό και γεύση φωτιάς.",
+          "Τα λιπαρά έντερα έχουν γεύση ξηρών καρπών, χωρίς βαριά μυρωδιά.",
+          "Η σάλτσα σκόρδου και η μαρινάδα προσθέτουν νοστιμιά, και το καρυκευμένο μαρούλι κόβει το λίπος."
+        ],
+        "tr": [
+          "Doğrudan kömür ateşinde pişirildiği için yoğun is ve ateş kokusu alıyor.",
+          "Yağlı bağırsaklar fındıksı ve ağır kokusuz.",
+          "Sarımsak sosu ve marine lezzeti artırıyor, soslu marul da yağlılığı kesiyor."
+        ],
+        "nl": [
+          "Direct boven houtskool gegrild krijgt het een sterke rook- en vuursmaak.",
+          "De vette darmen zijn nootachtig zonder bijsmaak.",
+          "Knoflooksaus en marinade geven extra hartigheid en aangemaakte sla breekt het vet."
+        ],
+        "da": [
+          "Grillet direkte over trækul får det en kraftig smag af røg og ild.",
+          "De fede tarme er nøddeagtige uden bismag.",
+          "Hvidløgssauce og marinade giver ekstra smag, og vendt salat skærer igennem fedmen."
+        ],
+        "nb": [
+          "Grillet rett over trekull får det en kraftig smak av røyk og ild.",
+          "De fete tarmene er nøtteaktige uten bismak.",
+          "Hvitløkssaus og marinade gir ekstra smak, og vendt salat skjærer gjennom fettet."
+        ],
+        "sv": [
+          "Grillat direkt över träkol får det en kraftig smak av rök och eld.",
+          "De feta tarmarna är nötiga utan bismak.",
+          "Vitlökssås och marinad ger extra smak, och dressad sallad skär igenom flottigheten."
+        ],
+        "fi": [
+          "Suoraan hiilillä grillattuna siihen tarttuu voimakas savun ja tulen maku.",
+          "Rasvaiset suolet ovat pähkinäisiä ilman sivumakua.",
+          "Valkosipulikastike ja marinadi tuovat lisää makua, ja maustettu salaatti leikkaa rasvaisuutta."
         ]
       },
       "signature": {
         "ko": "양곱창 소금구이",
-        "en": "Salt-grilled beef tripe and intestines"
+        "en": "Salt-grilled beef tripe and intestines",
+        "ja": "ミノ・ホルモンの塩焼き",
+        "zh-Hans": "盐烤牛肚肥肠",
+        "zh-Hant": "鹽烤牛肚肥腸",
+        "th": "ผ้าขี้ริ้วและไส้วัวย่างเกลือ",
+        "vi": "Dạ dày và lòng bò nướng muối",
+        "id": "Babat dan usus sapi bakar garam",
+        "es": "Callos y tripas de vaca a la sal",
+        "fr": "Tripes et intestins de bœuf grillés au sel",
+        "it": "Trippa e intestini di manzo al sale",
+        "pt-BR": "Bucho e tripas bovinas no sal",
+        "de": "Rindermagen und Därme mit Salz gegrillt",
+        "ru": "Говяжьи рубец и кишки на гриле с солью",
+        "cs": "Hovězí dršťky a střívka grilované se solí",
+        "pl": "Wołowe flaki i jelita grillowane z solą",
+        "el": "Μοσχαρίσιος πατσάς και έντερα στη σχάρα με αλάτι",
+        "tr": "Tuzla ızgara dana işkembe ve bağırsak",
+        "nl": "Met zout gegrilde runderpens en -darmen",
+        "da": "Saltgrillet oksemave og tarme",
+        "nb": "Saltgrillet storfevom og tarmer",
+        "sv": "Saltgrillad nötvom och tarm",
+        "fi": "Suolalla grillattu naudan vatsa ja suolet"
       },
       "sources": [
         "https://polle.com/place/4aNEOD/%EB%B0%B1%ED%99%94%20%EC%96%91%EA%B3%B1%EC%B0%BD",
@@ -811,7 +3646,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -822,7 +3678,28 @@
       },
       "cuisine": {
         "ko": "피자",
-        "en": "Pizza"
+        "en": "Pizza",
+        "ja": "ピザ",
+        "zh-Hans": "披萨",
+        "zh-Hant": "披薩",
+        "th": "พิซซ่า",
+        "vi": "Pizza",
+        "id": "Piza",
+        "es": "Pizza",
+        "fr": "Pizza",
+        "it": "Pizza",
+        "pt-BR": "Pizza",
+        "de": "Pizza",
+        "ru": "Пицца",
+        "cs": "Pizza",
+        "pl": "Pizza",
+        "el": "Πίτσα",
+        "tr": "Pizza",
+        "nl": "Pizza",
+        "da": "Pizza",
+        "nb": "Pizza",
+        "sv": "Pizza",
+        "fi": "Pizza"
       },
       "symbol": "fork.knife",
       "address": "부산 중구 광복중앙로 31 2층",
@@ -843,11 +3720,137 @@
           "Cheese is piled on generously and stretches long.",
           "It runs salty, and some say saltier than before.",
           "The thick crust makes even one slice filling."
+        ],
+        "ja": [
+          "チーズをとてもたっぷりのせ、長く伸びる。",
+          "塩気は強めで、以前よりしょっぱくなったという声もある。",
+          "クラストが厚く、一切れでもお腹にたまる。"
+        ],
+        "zh-Hans": [
+          "芝士铺得非常多，能拉出长长的丝。",
+          "口味偏咸，也有人说比以前更咸了。",
+          "饼边厚实，一块就很顶饱。"
+        ],
+        "zh-Hant": [
+          "起司鋪得非常多，能拉出長長的絲。",
+          "口味偏鹹，也有人說比以前更鹹了。",
+          "餅皮厚實，一片就很有飽足感。"
+        ],
+        "th": [
+          "ใส่ชีสมาเต็มที่และยืดได้ยาว",
+          "รสค่อนข้างเค็ม และบางคนว่าเค็มกว่าเมื่อก่อน",
+          "ขอบแป้งหนา แค่ชิ้นเดียวก็อิ่ม"
+        ],
+        "vi": [
+          "Phô mai phủ rất nhiều và kéo sợi dài.",
+          "Vị khá mặn, có người nói mặn hơn trước.",
+          "Đế viền dày nên chỉ một miếng cũng no."
+        ],
+        "id": [
+          "Kejunya ditabur sangat banyak dan meleleh memanjang.",
+          "Rasanya cenderung asin, dan ada yang bilang lebih asin dari dulu.",
+          "Pinggirannya tebal, jadi satu potong saja sudah mengenyangkan."
+        ],
+        "es": [
+          "El queso va en abundancia y se estira largo.",
+          "Tira a salado, y algunos dicen que más que antes.",
+          "El borde es grueso, así que una porción ya llena."
+        ],
+        "fr": [
+          "Le fromage est généreux et file longuement.",
+          "Elle est plutôt salée, plus qu'avant selon certains.",
+          "La croûte épaisse rend une seule part déjà copieuse."
+        ],
+        "it": [
+          "Il formaggio è abbondante e fa lunghi fili.",
+          "Tende al salato, e secondo alcuni più di prima.",
+          "Il cornicione spesso rende saziante anche una sola fetta."
+        ],
+        "pt-BR": [
+          "O queijo vem em quantidade generosa e estica longe.",
+          "Puxa para o salgado, e há quem diga que está mais salgada que antes.",
+          "A borda grossa faz uma fatia só já encher."
+        ],
+        "de": [
+          "Der Käse ist großzügig aufgelegt und zieht lange Fäden.",
+          "Sie ist eher salzig, manche sagen salziger als früher.",
+          "Der dicke Rand macht schon ein Stück sättigend."
+        ],
+        "ru": [
+          "Сыра кладут щедро, и он тянется длинными нитями.",
+          "Пицца солоноватая, и некоторые говорят, что стала солонее, чем раньше.",
+          "Толстый бортик делает сытным даже один кусок."
+        ],
+        "cs": [
+          "Sýra je štědře a táhne se do dlouhých vláken.",
+          "Je spíš slaná a někdo říká, že slanější než dřív.",
+          "Silný okraj zasytí i jediný kousek."
+        ],
+        "pl": [
+          "Sera jest naprawdę dużo i ciągnie się długimi nitkami.",
+          "Jest raczej słona, a niektórzy mówią, że bardziej niż kiedyś.",
+          "Gruby brzeg sprawia, że nawet jeden kawałek syci."
+        ],
+        "el": [
+          "Το τυρί μπαίνει άφθονο και τεντώνεται σε μακριές κλωστές.",
+          "Είναι μάλλον αλμυρή, και μερικοί λένε πιο αλμυρή από πριν.",
+          "Η χοντρή κόρα κάνει χορταστικό ακόμη και ένα κομμάτι."
+        ],
+        "tr": [
+          "Peynir bol bol konuyor ve uzun uzun uzuyor.",
+          "Tuzlu sayılır, bazıları eskisinden daha tuzlu olduğunu söylüyor.",
+          "Kalın kenarı sayesinde tek dilim bile doyuruyor."
+        ],
+        "nl": [
+          "De kaas ligt er royaal op en trekt lange draden.",
+          "Hij is aan de zoute kant, en sommigen zeggen zouter dan vroeger.",
+          "Door de dikke korst vult zelfs één punt al."
+        ],
+        "da": [
+          "Osten lægges rigeligt på og trækker lange tråde.",
+          "Den er til den salte side, og nogle siger saltere end før.",
+          "Den tykke kant gør, at selv ét stykke mætter."
+        ],
+        "nb": [
+          "Osten legges rikelig på og trekker lange tråder.",
+          "Den er på den salte siden, og noen sier saltere enn før.",
+          "Den tykke kanten gjør at selv ett stykke metter."
+        ],
+        "sv": [
+          "Osten läggs på generöst och drar långa trådar.",
+          "Den är på den salta sidan, och vissa säger saltare än förr.",
+          "Den tjocka kanten gör att även en bit mättar."
+        ],
+        "fi": [
+          "Juustoa on runsaasti, ja se venyy pitkiksi rihmoiksi.",
+          "Se on suolaisen puolella, ja jotkut sanovat sen olevan suolaisempi kuin ennen.",
+          "Paksun reunan vuoksi jo yksi pala täyttää."
         ]
       },
       "signature": {
         "ko": "이재모 크러스트",
-        "en": "Lee Jae-mo cheese-crust pizza"
+        "en": "Lee Jae-mo cheese-crust pizza",
+        "ja": "イ・ジェモ クラスト（チーズクラストピザ）",
+        "zh-Hans": "李在模芝士饼边披萨",
+        "zh-Hant": "李在模起司餅邊披薩",
+        "th": "พิซซ่าขอบชีสอีแจโม",
+        "vi": "Pizza viền phô mai Lee Jae-mo",
+        "id": "Piza pinggiran keju Lee Jae-mo",
+        "es": "Pizza con borde de queso Lee Jae-mo",
+        "fr": "Pizza à croûte fromagère Lee Jae-mo",
+        "it": "Pizza con bordo al formaggio Lee Jae-mo",
+        "pt-BR": "Pizza de borda recheada de queijo Lee Jae-mo",
+        "de": "Lee-Jae-mo-Pizza mit Käserand",
+        "ru": "Пицца Lee Jae-mo с сырным бортиком",
+        "cs": "Pizza Lee Jae-mo se sýrovým okrajem",
+        "pl": "Pizza Lee Jae-mo z serowym brzegiem",
+        "el": "Πίτσα Lee Jae-mo με κόρα τυριού",
+        "tr": "Lee Jae-mo peynirli kenar pizza",
+        "nl": "Lee Jae-mo-pizza met kaaskorst",
+        "da": "Lee Jae-mo-pizza med ostekant",
+        "nb": "Lee Jae-mo-pizza med ostekant",
+        "sv": "Lee Jae-mo-pizza med ostkant",
+        "fi": "Lee Jae-mo -juustoreunapizza"
       },
       "sources": [
         "https://polle.com/place/2yeb7Z/%EC%9D%B4%EC%9E%AC%EB%AA%A8%20%ED%94%BC%EC%9E%90",
@@ -856,7 +3859,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -867,7 +3891,28 @@
       },
       "cuisine": {
         "ko": "스페셜티 커피",
-        "en": "Specialty coffee"
+        "en": "Specialty coffee",
+        "ja": "スペシャルティコーヒー",
+        "zh-Hans": "精品咖啡",
+        "zh-Hant": "精品咖啡",
+        "th": "สเปเชียลตี้คอฟฟี่",
+        "vi": "Cà phê đặc sản",
+        "id": "Kopi spesialti",
+        "es": "Café de especialidad",
+        "fr": "Café de spécialité",
+        "it": "Caffè specialty",
+        "pt-BR": "Café especial",
+        "de": "Spezialitätenkaffee",
+        "ru": "Спешелти-кофе",
+        "cs": "Výběrová káva",
+        "pl": "Kawa speciality",
+        "el": "Καφές specialty",
+        "tr": "Nitelikli kahve",
+        "nl": "Specialty coffee",
+        "da": "Specialkaffe",
+        "nb": "Spesialkaffe",
+        "sv": "Specialkaffe",
+        "fi": "Erikoiskahvi"
       },
       "symbol": "cup.and.saucer.fill",
       "address": "부산 금정구 오시게로 20 1층",
@@ -892,11 +3937,137 @@
           "Fruity acidity like white peach or citrus lingers pleasantly.",
           "A clean sweetness follows.",
           "Acidity and strength are well balanced, and the house blend leans toward heavy chocolate."
+        ],
+        "ja": [
+          "白桃や柑橘のようなフルーティーな酸味が心地よく残る。",
+          "すっきりした甘みが後から続く。",
+          "酸味とコクのバランスがよく、ブレンドは重めのチョコレート寄り。"
+        ],
+        "zh-Hans": [
+          "白桃、柑橘般的果酸舒服地留在口中。",
+          "随后是干净的甜感。",
+          "酸度与浓度平衡得好，拼配豆偏厚重的巧克力风味。"
+        ],
+        "zh-Hant": [
+          "白桃、柑橘般的果酸舒服地留在口中。",
+          "隨後是乾淨的甜感。",
+          "酸度與濃度平衡得好，配方豆偏厚重的巧克力風味。"
+        ],
+        "th": [
+          "ความเปรี้ยวแบบผลไม้อย่างพีชขาวหรือส้มติดลิ้นอย่างน่าพอใจ",
+          "ตามด้วยความหวานที่สะอาด",
+          "ความเปรี้ยวกับความเข้มสมดุลดี ส่วนเบลนด์ออกไปทางช็อกโกแลตหนักแน่น"
+        ],
+        "vi": [
+          "Vị chua trái cây như đào trắng hay cam quýt đọng lại dễ chịu.",
+          "Tiếp theo là vị ngọt sạch.",
+          "Độ chua và độ đậm cân bằng tốt, còn blend thiên về vị sô-cô-la đậm."
+        ],
+        "id": [
+          "Keasaman buah seperti persik putih atau jeruk tertinggal dengan menyenangkan.",
+          "Disusul rasa manis yang bersih.",
+          "Keasaman dan kepekatannya seimbang, dan blend-nya condong ke cokelat yang berat."
+        ],
+        "es": [
+          "Una acidez frutal, como de melocotón blanco o cítricos, persiste agradablemente.",
+          "Le sigue un dulzor limpio.",
+          "Acidez y cuerpo están bien equilibrados, y la mezcla de la casa tira hacia un chocolate intenso."
+        ],
+        "fr": [
+          "Une acidité fruitée, pêche blanche ou agrumes, persiste agréablement.",
+          "Une douceur nette suit.",
+          "Acidité et intensité sont bien équilibrées, et l'assemblage maison tire vers un chocolat corsé."
+        ],
+        "it": [
+          "Un'acidità fruttata, di pesca bianca o agrumi, persiste piacevolmente.",
+          "Segue una dolcezza pulita.",
+          "Acidità e corpo sono ben bilanciati, e la miscela della casa tende a un cioccolato intenso."
+        ],
+        "pt-BR": [
+          "Uma acidez frutada, de pêssego branco ou cítricos, permanece de forma agradável.",
+          "Em seguida vem uma doçura limpa.",
+          "Acidez e corpo são bem equilibrados, e o blend da casa puxa para um chocolate intenso."
+        ],
+        "de": [
+          "Eine fruchtige Säure wie von weißem Pfirsich oder Zitrus klingt angenehm nach.",
+          "Eine klare Süße folgt.",
+          "Säure und Stärke sind gut ausbalanciert, und die Hausmischung geht in Richtung kräftiger Schokolade."
+        ],
+        "ru": [
+          "Фруктовая кислинка, как у белого персика или цитрусов, приятно держится.",
+          "Следом идёт чистая сладость.",
+          "Кислотность и крепость хорошо сбалансированы, а фирменный бленд тяготеет к плотному шоколаду."
+        ],
+        "cs": [
+          "Ovocná kyselost jako bílá broskev nebo citrusy příjemně doznívá.",
+          "Následuje čistá sladkost.",
+          "Kyselost a síla jsou dobře vyvážené a domácí směs se kloní k těžké čokoládě."
+        ],
+        "pl": [
+          "Owocowa kwasowość jak biała brzoskwinia czy cytrusy przyjemnie się utrzymuje.",
+          "Potem przychodzi czysta słodycz.",
+          "Kwasowość i moc są dobrze zrównoważone, a firmowa mieszanka idzie w stronę ciężkiej czekolady."
+        ],
+        "el": [
+          "Η φρουτώδης οξύτητα, σαν λευκό ροδάκινο ή εσπεριδοειδή, μένει ευχάριστα.",
+          "Ακολουθεί καθαρή γλύκα.",
+          "Οξύτητα και ένταση είναι καλά ισορροπημένες, και το χαρμάνι του μαγαζιού γέρνει προς βαριά σοκολάτα."
+        ],
+        "tr": [
+          "Beyaz şeftali ya da narenciye gibi meyvemsi asidite hoş biçimde kalıyor.",
+          "Ardından temiz bir tatlılık geliyor.",
+          "Asidite ve yoğunluk iyi dengelenmiş, dükkânın harmanı ise ağır çikolataya yakın."
+        ],
+        "nl": [
+          "Fruitige zuren als witte perzik of citrus blijven prettig hangen.",
+          "Daarna volgt een schone zoetheid.",
+          "Zuren en sterkte zijn goed in balans, en de huismelange neigt naar zware chocolade."
+        ],
+        "da": [
+          "Frugtig syre som hvid fersken eller citrus bliver behageligt hængende.",
+          "Derefter følger en ren sødme.",
+          "Syre og styrke er godt afbalanceret, og husets blanding går mod tung chokolade."
+        ],
+        "nb": [
+          "Fruktig syre som hvit fersken eller sitrus blir behagelig hengende.",
+          "Deretter følger en ren sødme.",
+          "Syre og styrke er godt balansert, og husets blanding går mot tung sjokolade."
+        ],
+        "sv": [
+          "Fruktig syra som vit persika eller citrus dröjer sig behagligt kvar.",
+          "Därefter följer en ren sötma.",
+          "Syra och styrka är väl balanserade, och husets blandning lutar mot tung choklad."
+        ],
+        "fi": [
+          "Hedelmäinen happamuus, kuin valkoinen persikka tai sitrus, viipyy miellyttävästi.",
+          "Sen perään tulee puhdas makeus.",
+          "Happamuus ja vahvuus ovat hyvin tasapainossa, ja talon sekoitus kallistuu raskaaseen suklaaseen."
         ]
       },
       "signature": {
         "ko": "핸드드립 싱글 오리진",
-        "en": "Hand-drip single origin"
+        "en": "Hand-drip single origin",
+        "ja": "ハンドドリップのシングルオリジン",
+        "zh-Hans": "手冲单一产区",
+        "zh-Hant": "手沖單一產區",
+        "th": "ซิงเกิลออริจินดริปมือ",
+        "vi": "Single origin pha tay",
+        "id": "Single origin seduh manual",
+        "es": "Origen único filtrado a mano",
+        "fr": "Origine unique en filtre à la main",
+        "it": "Monorigine filtrato a mano",
+        "pt-BR": "Origem única coado à mão",
+        "de": "Handgebrühter Single Origin",
+        "ru": "Моносорт ручной заварки",
+        "cs": "Ručně překapávaná single origin",
+        "pl": "Single origin z ręcznego zaparzania",
+        "el": "Καφές μίας προέλευσης, φίλτρο στο χέρι",
+        "tr": "Elle demlenmiş tek köken kahve",
+        "nl": "Handgefilterde single origin",
+        "da": "Håndbrygget single origin",
+        "nb": "Håndbrygget single origin",
+        "sv": "Handbryggt single origin",
+        "fi": "Käsin suodatettu single origin"
       },
       "sources": [
         "https://polle.com/place/524ncu/%EB%AA%A8%EB%AA%A8%EC%8A%A4%20%EC%BB%A4%ED%94%BC",
@@ -907,7 +4078,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     },
     {
@@ -918,7 +4110,28 @@
       },
       "cuisine": {
         "ko": "냉채족발",
-        "en": "Cold jokbal with mustard (naengchae jokbal)"
+        "en": "Cold jokbal with mustard (naengchae jokbal)",
+        "ja": "ネンチェチョッパル（からしソースの冷製豚足）",
+        "zh-Hans": "芥末凉拌猪蹄",
+        "zh-Hant": "芥末涼拌豬腳",
+        "th": "จกบัลเย็นซอสมัสตาร์ด (แนงแชจกบัล)",
+        "vi": "Jokbal lạnh trộn mù tạt (naengchae jokbal)",
+        "id": "Jokbal dingin dengan mustar (naengchae jokbal)",
+        "es": "Jokbal frío con mostaza (naengchae jokbal)",
+        "fr": "Jokbal froid à la moutarde (naengchae jokbal)",
+        "it": "Jokbal freddo con senape (naengchae jokbal)",
+        "pt-BR": "Jokbal frio com mostarda (naengchae jokbal)",
+        "de": "Kaltes Jokbal mit Senf (Naengchae-Jokbal)",
+        "ru": "Холодный чокпаль с горчицей (нэнчхэ чокпаль)",
+        "cs": "Studené jokbal s hořčicí (naengchae jokbal)",
+        "pl": "Zimne jokbal z musztardą (naengchae jokbal)",
+        "el": "Κρύο τσόκμπαλ με μουστάρδα (νενγκτσέ τσόκμπαλ)",
+        "tr": "Hardallı soğuk jokbal (naengchae jokbal)",
+        "nl": "Koude jokbal met mosterd (naengchae jokbal)",
+        "da": "Kold jokbal med sennep (naengchae jokbal)",
+        "nb": "Kald jokbal med sennep (naengchae jokbal)",
+        "sv": "Kall jokbal med senap (naengchae jokbal)",
+        "fi": "Kylmä jokbal sinapin kera (naengchae jokbal)"
       },
       "symbol": "snowflake",
       "address": "부산 중구 광복로 13-1 1층",
@@ -943,11 +4156,137 @@
           "The mustard sauce is sweet-sour with a sharp nasal kick.",
           "Thinly sliced, chilled trotters eat fresh and light.",
           "Chewy jellyfish and crisp cucumber layer the texture."
+        ],
+        "ja": [
+          "からしソースは甘酸っぱく、鼻にツンと抜ける。",
+          "チョッパルを薄く切って冷たく出すので、さっぱり食べられる。",
+          "クラゲはコリコリ、キュウリはシャキッとして食感が重なる。"
+        ],
+        "zh-Hans": [
+          "芥末酱酸甜，冲鼻。",
+          "猪蹄切得很薄、冰凉上桌，吃起来清爽。",
+          "海蜇有嚼劲，黄瓜爽脆，口感层层叠加。"
+        ],
+        "zh-Hant": [
+          "芥末醬酸甜，嗆鼻。",
+          "豬腳切得很薄、冰涼上桌，吃起來清爽。",
+          "海蜇有嚼勁，小黃瓜爽脆，口感層層疊加。"
+        ],
+        "th": [
+          "ซอสมัสตาร์ดเปรี้ยวหวานและฉุนขึ้นจมูก",
+          "หั่นขาหมูบางๆ เสิร์ฟเย็น กินแล้วสดชื่น",
+          "แมงกะพรุนหนึบ แตงกวากรอบ เนื้อสัมผัสซ้อนกัน"
+        ],
+        "vi": [
+          "Sốt mù tạt chua ngọt và xộc lên mũi.",
+          "Chân giò thái mỏng, dọn lạnh nên ăn tươi mát.",
+          "Sứa dai giòn và dưa leo giòn tạo nhiều lớp kết cấu."
+        ],
+        "id": [
+          "Saus mustarnya asam manis dengan sengatan tajam ke hidung.",
+          "Kaki babi diiris tipis dan disajikan dingin, jadi terasa segar dan ringan.",
+          "Ubur-ubur yang kenyal dan mentimun yang renyah melapisi teksturnya."
+        ],
+        "es": [
+          "La salsa de mostaza es agridulce y pica en la nariz.",
+          "Las manitas, en lonchas finas y frías, resultan frescas y ligeras.",
+          "La medusa elástica y el pepino crujiente superponen texturas."
+        ],
+        "fr": [
+          "La sauce moutarde est aigre-douce et monte au nez.",
+          "Finement tranchés et servis froids, les pieds de porc se mangent frais et légers.",
+          "La méduse élastique et le concombre croquant superposent les textures."
+        ],
+        "it": [
+          "La salsa di senape è agrodolce e pizzica il naso.",
+          "Gli zampetti, tagliati sottili e serviti freddi, risultano freschi e leggeri.",
+          "Medusa gommosa e cetriolo croccante sovrappongono le consistenze."
+        ],
+        "pt-BR": [
+          "O molho de mostarda é agridoce e sobe pelo nariz.",
+          "O pé de porco, em fatias finas e servido gelado, fica fresco e leve.",
+          "A água-viva elástica e o pepino crocante sobrepõem texturas."
+        ],
+        "de": [
+          "Die Senfsauce ist süß-sauer und steigt scharf in die Nase.",
+          "Dünn geschnitten und kalt serviert, essen sich die Schweinefüße frisch und leicht.",
+          "Elastische Qualle und knackige Gurke schichten die Texturen."
+        ],
+        "ru": [
+          "Горчичный соус кисло-сладкий и резко бьёт в нос.",
+          "Тонко нарезанные охлаждённые свиные ножки едятся свежо и легко.",
+          "Упругая медуза и хрустящий огурец создают слои текстуры."
+        ],
+        "cs": [
+          "Hořčičná omáčka je sladkokyselá a ostře udeří do nosu.",
+          "Tence nakrájené vychlazené vepřové nožičky chutnají svěže a lehce.",
+          "Žvýkavá medúza a křupavá okurka vrství texturu."
+        ],
+        "pl": [
+          "Sos musztardowy jest słodko-kwaśny i ostro uderza w nos.",
+          "Cienko krojone, schłodzone nóżki wieprzowe są świeże i lekkie.",
+          "Sprężysta meduza i chrupiący ogórek nakładają się w teksturze."
+        ],
+        "el": [
+          "Η σάλτσα μουστάρδας είναι γλυκόξινη και τσιμπάει απότομα τη μύτη.",
+          "Τα λεπτοκομμένα, παγωμένα χοιρινά ποδαράκια τρώγονται φρέσκα και ελαφριά.",
+          "Η μαστιχωτή μέδουσα και το τραγανό αγγούρι δίνουν στρώσεις υφής."
+        ],
+        "tr": [
+          "Hardal sosu tatlı ekşi ve burna keskin vuruyor.",
+          "İnce dilimlenmiş soğuk domuz paçası taze ve hafif yeniyor.",
+          "Çiğnemelik denizanası ve çıtır salatalık katman katman doku veriyor."
+        ],
+        "nl": [
+          "De mosterdsaus is zoetzuur en prikt scherp in de neus.",
+          "Dun gesneden, gekoelde varkenspootjes eten fris en licht.",
+          "Taaie kwal en knapperige komkommer stapelen de texturen."
+        ],
+        "da": [
+          "Sennepssaucen er sødsur og stikker skarpt i næsen.",
+          "Tyndt skårne, afkølede grisetæer spises friske og lette.",
+          "Sej vandmand og sprød agurk lægger teksturer oven på hinanden."
+        ],
+        "nb": [
+          "Sennepssausen er søtsur og stikker skarpt i nesen.",
+          "Tynt skårne, avkjølte griseføtter spises friske og lette.",
+          "Seig manet og sprø agurk legger teksturer oppå hverandre."
+        ],
+        "sv": [
+          "Senapssåsen är sötsur och sticker skarpt i näsan.",
+          "Tunt skivade, kylda grisfötter äts fräscha och lätta.",
+          "Seg manet och krispig gurka lägger texturer i lager."
+        ],
+        "fi": [
+          "Sinappikastike on makeanhapan ja pistää terävästi nenään.",
+          "Ohueksi viipaloidut, jäähdytetyt porsaansorkat maistuvat raikkailta ja kevyiltä.",
+          "Sitkeä meduusa ja rapea kurkku tuovat kerroksellisen suutuntuman."
         ]
       },
       "signature": {
         "ko": "냉채족발",
-        "en": "Naengchae jokbal"
+        "en": "Naengchae jokbal",
+        "ja": "ネンチェチョッパル",
+        "zh-Hans": "芥末凉拌猪蹄",
+        "zh-Hant": "芥末涼拌豬腳",
+        "th": "แนงแชจกบัล",
+        "vi": "Naengchae jokbal",
+        "id": "Naengchae jokbal",
+        "es": "Naengchae jokbal",
+        "fr": "Naengchae jokbal",
+        "it": "Naengchae jokbal",
+        "pt-BR": "Naengchae jokbal",
+        "de": "Naengchae-Jokbal",
+        "ru": "Нэнчхэ чокпаль",
+        "cs": "Naengchae jokbal",
+        "pl": "Naengchae jokbal",
+        "el": "Νενγκτσέ τσόκμπαλ",
+        "tr": "Naengchae jokbal",
+        "nl": "Naengchae jokbal",
+        "da": "Naengchae jokbal",
+        "nb": "Naengchae jokbal",
+        "sv": "Naengchae jokbal",
+        "fi": "Naengchae jokbal"
       },
       "sources": [
         "https://world.nol.com/en/content/pois/0645f9ef-7481-4433-b1c5-511761b119d0",
@@ -957,7 +4296,28 @@
       "language": "ko",
       "city": {
         "ko": "부산",
-        "en": "Busan"
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
       }
     }
   ]

@@ -13,12 +13,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "つけ麺・ラーメン",
         "en": "Tsukemen and ramen",
-        "ko": "츠케멘 · 라멘"
+        "ko": "츠케멘 · 라멘",
+        "zh-Hans": "蘸面·拉面",
+        "zh-Hant": "沾麵・拉麵",
+        "th": "สึเกะเมงและราเมง",
+        "vi": "Tsukemen và ramen",
+        "id": "Tsukemen dan ramen",
+        "es": "Tsukemen y ramen",
+        "fr": "Tsukemen et ramen",
+        "it": "Tsukemen e ramen",
+        "pt-BR": "Tsukemen e ramen",
+        "de": "Tsukemen und Ramen",
+        "ru": "Цукэмэн и рамэн",
+        "cs": "Tsukemen a ramen",
+        "pl": "Tsukemen i ramen",
+        "el": "Τσουκεμέν και ράμεν",
+        "tr": "Tsukemen ve ramen",
+        "nl": "Tsukemen en ramen",
+        "da": "Tsukemen og ramen",
+        "nb": "Tsukemen og ramen",
+        "sv": "Tsukemen och ramen",
+        "fi": "Tsukemen ja ramen"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "東京都葛飾区東新小岩1-4-17",
@@ -42,12 +82,137 @@
           "A chicken paitan layered with fish and shellfish makes a thick, intense dipping broth.",
           "For all that density, the finish is not heavy and it stays easy to eat.",
           "Thick whole-wheat noodles are smooth and springy."
+        ],
+        "ja": [
+          "鶏白湯に魚介と甲殻類を重ね、つけ汁は濃厚でとろみがある。",
+          "濃さのわりに後味は重くなく、最後まで食べられる。",
+          "全粒粉を混ぜた太麺は、なめらかでもちもちとした歯ごたえ。"
+        ],
+        "zh-Hans": [
+          "鸡白汤叠加鱼介和甲壳类，蘸汁浓郁黏稠。",
+          "虽然浓，回味却不腻，能一直吃到最后。",
+          "掺了全麦的粗面顺滑有弹性。"
+        ],
+        "zh-Hant": [
+          "雞白湯疊加魚介和甲殼類，沾汁濃郁濃稠。",
+          "雖然濃，回味卻不膩，能一直吃到最後。",
+          "摻了全麥的粗麵滑順有彈性。"
+        ],
+        "th": [
+          "ซุปไก่ข้นซ้อนด้วยปลาและสัตว์เปลือกแข็ง น้ำจิ้มจึงเข้มข้นและข้นหนืด",
+          "แม้จะเข้มข้น แต่รสท้ายไม่หนัก กินได้จนหมด",
+          "เส้นใหญ่ผสมโฮลวีตลื่นและเด้ง"
+        ],
+        "vi": [
+          "Nước chấm từ súp gà paitan chồng thêm cá và giáp xác nên đậm và sánh.",
+          "Dù đậm, hậu vị không nặng nên ăn được đến cuối.",
+          "Sợi mì to trộn bột nguyên cám trơn mượt và dai."
+        ],
+        "id": [
+          "Kaldu paitan ayam yang dilapis ikan dan krustasea menghasilkan kuah celup yang pekat dan kental.",
+          "Meski pekat, akhir rasanya tidak berat sehingga enak sampai habis.",
+          "Mi tebal dengan campuran gandum utuh terasa licin dan kenyal."
+        ],
+        "es": [
+          "Un paitan de pollo con capas de pescado y marisco da un caldo para mojar espeso e intenso.",
+          "Pese a su densidad, el final no es pesado y se come hasta el último bocado.",
+          "Los fideos gruesos con trigo integral son lisos y elásticos."
+        ],
+        "fr": [
+          "Un paitan de poulet enrichi de poisson et de crustacés donne un bouillon à tremper épais et intense.",
+          "Malgré cette densité, la finale n'est pas lourde et on le mange jusqu'au bout.",
+          "Les grosses nouilles au blé complet sont lisses et élastiques."
+        ],
+        "it": [
+          "Un paitan di pollo stratificato con pesce e crostacei dà un brodo da intingere denso e intenso.",
+          "Nonostante la densità, il finale non è pesante e si mangia fino in fondo.",
+          "I noodles spessi con farina integrale sono lisci ed elastici."
+        ],
+        "pt-BR": [
+          "Um paitan de frango com camadas de peixe e crustáceos resulta num caldo de molhar espesso e intenso.",
+          "Apesar da densidade, o final não pesa e dá para comer até o fim.",
+          "O macarrão grosso com trigo integral é liso e elástico."
+        ],
+        "de": [
+          "Ein Hühner-Paitan mit Fisch und Krustentieren ergibt eine dicke, intensive Dip-Brühe.",
+          "Trotz der Dichte ist der Abgang nicht schwer, man isst gern bis zum Ende.",
+          "Dicke Vollkornnudeln sind glatt und federnd."
+        ],
+        "ru": [
+          "Куриный пайтан с рыбой и моллюсками даёт густой, насыщенный бульон для макания.",
+          "При такой плотности послевкусие не тяжёлое, и есть легко.",
+          "Толстая лапша из цельнозерновой муки гладкая и упругая."
+        ],
+        "cs": [
+          "Kuřecí paitan vrstvený s rybami a měkkýši dává hustý, intenzivní vývar k namáčení.",
+          "Přes tu hustotu není dochuť těžká a jí se snadno.",
+          "Silné celozrnné nudle jsou hladké a pružné."
+        ],
+        "pl": [
+          "Kurczakowy paitan z rybami i skorupiakami daje gęsty, intensywny wywar do maczania.",
+          "Mimo tej gęstości finisz nie jest ciężki i je się łatwo.",
+          "Gruby makaron pełnoziarnisty jest gładki i sprężysty."
+        ],
+        "el": [
+          "Ένα κοτόπαϊταν με ψάρια και οστρακοειδή δίνει πηχτό, έντονο ζωμό για βούτηγμα.",
+          "Παρά την πυκνότητα, η επίγευση δεν είναι βαριά και τρώγεται εύκολα.",
+          "Τα χοντρά νουντλς ολικής άλεσης είναι λεία και ελαστικά."
+        ],
+        "tr": [
+          "Balık ve kabuklularla katmanlanan tavuk paitan, koyu ve yoğun bir batırma suyu veriyor.",
+          "Bu yoğunluğa rağmen bitişi ağır değil, rahat yeniyor.",
+          "Kalın tam buğday erişteler pürüzsüz ve esnek."
+        ],
+        "nl": [
+          "Een kippenpaitan gelaagd met vis en schaaldieren geeft een dikke, intense dipbouillon.",
+          "Ondanks die dichtheid is de afdronk niet zwaar en blijft het makkelijk eten.",
+          "Dikke volkorennoedels zijn glad en veerkrachtig."
+        ],
+        "da": [
+          "En kyllinge-paitan i lag med fisk og skaldyr giver en tyk, intens dyppebouillon.",
+          "Trods tætheden er eftersmagen ikke tung, og den er let at spise.",
+          "Tykke fuldkornsnudler er glatte og spændstige."
+        ],
+        "nb": [
+          "En kylling-paitan i lag med fisk og skalldyr gir en tykk, intens dyppekraft.",
+          "Til tross for tettheten er ettersmaken ikke tung, og den er lett å spise.",
+          "Tykke fullkornsnudler er glatte og spenstige."
+        ],
+        "sv": [
+          "En kycklingpaitan i lager med fisk och skaldjur ger en tjock, intensiv doppbuljong.",
+          "Trots tätheten är eftersmaken inte tung och den är lätt att äta.",
+          "Tjocka fullkornsnudlar är släta och spänstiga."
+        ],
+        "fi": [
+          "Kanapaitan, johon on kerrostettu kalaa ja äyriäisiä, antaa paksun ja voimakkaan dippiliemen.",
+          "Tiheydestään huolimatta jälkimaku ei ole raskas, ja sitä on helppo syödä.",
+          "Paksut täysjyvänuudelit ovat sileitä ja joustavia."
         ]
       },
       "signature": {
         "ja": "特製濃厚魚介つけ麺",
         "en": "Special rich seafood tsukemen",
-        "ko": "특제 농후 어패류 츠케멘"
+        "ko": "특제 농후 어패류 츠케멘",
+        "zh-Hans": "特制浓厚鱼介蘸面",
+        "zh-Hant": "特製濃厚魚介沾麵",
+        "th": "สึเกะเมงซุปปลาเข้มข้นสูตรพิเศษ",
+        "vi": "Tsukemen hải sản đậm đặc đặc biệt",
+        "id": "Tsukemen seafood kental spesial",
+        "es": "Tsukemen especial de marisco concentrado",
+        "fr": "Tsukemen spécial aux fruits de mer, version riche",
+        "it": "Tsukemen speciale ai frutti di mare, versione ricca",
+        "pt-BR": "Tsukemen especial de frutos do mar encorpado",
+        "de": "Spezial-Tsukemen mit kräftiger Meeresfrüchtebrühe",
+        "ru": "Фирменный насыщенный цукэмэн на рыбно-моллюсковом бульоне",
+        "cs": "Speciální sytý tsukemen s rybím a mořským vývarem",
+        "pl": "Specjalny gęsty tsukemen na wywarze rybnym",
+        "el": "Ειδικό πλούσιο τσουκεμέν με ζωμό ψαριών και οστρακοειδών",
+        "tr": "Özel yoğun deniz ürünlü tsukemen",
+        "nl": "Speciale volle tsukemen met vis en schaaldieren",
+        "da": "Speciel fyldig tsukemen med fisk og skaldyr",
+        "nb": "Spesiell fyldig tsukemen med fisk og skalldyr",
+        "sv": "Special fyllig tsukemen med fisk och skaldjur",
+        "fi": "Erikoinen täyteläinen tsukemen kala- ja äyriäisliemellä"
       },
       "sources": [
         "https://www.gltjp.com/ja/directory/item/10222/",
@@ -66,12 +231,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "つけ麺",
         "en": "Tsukemen",
-        "ko": "츠케멘"
+        "ko": "츠케멘",
+        "zh-Hans": "蘸面",
+        "zh-Hant": "沾麵",
+        "th": "สึเกะเมง",
+        "vi": "Tsukemen",
+        "id": "Tsukemen",
+        "es": "Tsukemen",
+        "fr": "Tsukemen",
+        "it": "Tsukemen",
+        "pt-BR": "Tsukemen",
+        "de": "Tsukemen",
+        "ru": "Цукэмэн",
+        "cs": "Tsukemen",
+        "pl": "Tsukemen",
+        "el": "Τσουκεμέν",
+        "tr": "Tsukemen",
+        "nl": "Tsukemen",
+        "da": "Tsukemen",
+        "nb": "Tsukemen",
+        "sv": "Tsukemen",
+        "fi": "Tsukemen"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "東京都渋谷区代々木2-14-3 北斗第一ビル",
@@ -95,12 +300,137 @@
           "Chicken and fish stocks combine into a thick, creamy dipping broth.",
           "A topping of fish powder layers on strong bonito and sardine aroma.",
           "The heavy broth clings generously to the medium-thick noodles."
+        ],
+        "ja": [
+          "鶏ガラと魚介のだしを合わせたつけ汁は、クリームのようにとろりとしている。",
+          "上にかけた魚粉のおかげで、カツオや煮干しの香りが幾重にも濃く立ちのぼる。",
+          "濃いつけ汁が中太麺にたっぷり絡む。"
+        ],
+        "zh-Hans": [
+          "鸡骨与鱼高汤调和的蘸汁像奶油一样浓稠。",
+          "上面撒的鱼粉让鲣鱼和沙丁鱼的香气层层浓郁地冒出来。",
+          "浓汤满满地裹在中粗面上。"
+        ],
+        "zh-Hant": [
+          "雞骨與魚高湯調和的沾汁像奶油一樣濃稠。",
+          "上面撒的魚粉讓鰹魚和沙丁魚的香氣層層濃郁地冒出來。",
+          "濃湯滿滿地裹在中粗麵上。"
+        ],
+        "th": [
+          "น้ำจิ้มจากน้ำซุปไก่ผสมน้ำซุปปลาข้นเหมือนครีม",
+          "ผงปลาที่โรยด้านบนทำให้กลิ่นปลาโอและปลาซาร์ดีนลอยขึ้นมาอย่างเข้มข้นหลายชั้น",
+          "น้ำจิ้มข้นๆ เกาะเส้นขนาดกลางเต็มที่"
+        ],
+        "vi": [
+          "Nước chấm kết hợp nước dùng gà và cá sánh như kem.",
+          "Lớp bột cá rắc bên trên làm dậy hương cá ngừ khô và cá mòi đậm nhiều tầng.",
+          "Nước chấm đặc bám thật nhiều vào sợi mì vừa."
+        ],
+        "id": [
+          "Kaldu ayam dan ikan berpadu menjadi kuah celup yang kental seperti krim.",
+          "Taburan bubuk ikan di atasnya memunculkan aroma cakalang dan sarden yang berlapis dan kuat.",
+          "Kuah yang pekat menempel banyak di mi berukuran sedang."
+        ],
+        "es": [
+          "Los caldos de pollo y pescado se unen en una salsa para mojar espesa y cremosa.",
+          "El pescado en polvo espolvoreado encima suma capas de aroma intenso a bonito y sardina.",
+          "El caldo denso se adhiere generosamente a los fideos de grosor medio."
+        ],
+        "fr": [
+          "Bouillons de poulet et de poisson s'unissent en un bouillon à tremper épais et crémeux.",
+          "La poudre de poisson parsemée dessus ajoute des couches d'arômes puissants de bonite et de sardine.",
+          "Le bouillon dense nappe généreusement les nouilles de grosseur moyenne."
+        ],
+        "it": [
+          "Brodi di pollo e di pesce si uniscono in un brodo da intingere denso e cremoso.",
+          "La polvere di pesce in superficie aggiunge strati di aroma intenso di bonito e sardina.",
+          "Il brodo denso avvolge generosamente i noodles di spessore medio."
+        ],
+        "pt-BR": [
+          "Caldos de frango e de peixe se unem num caldo de molhar espesso e cremoso.",
+          "O pó de peixe por cima acrescenta camadas de aroma intenso de bonito e sardinha.",
+          "O caldo denso gruda com fartura no macarrão de espessura média."
+        ],
+        "de": [
+          "Hühner- und Fischfond verbinden sich zu einer dicken, cremigen Dip-Brühe.",
+          "Darüber gestreutes Fischpulver legt kräftige Aromen von Bonito und Sardine in Schichten darauf.",
+          "Die schwere Brühe haftet reichlich an den mitteldicken Nudeln."
+        ],
+        "ru": [
+          "Куриный и рыбный бульоны вместе дают густой, сливочный бульон для макания.",
+          "Посыпка из рыбного порошка добавляет сильный аромат бонито и сардин.",
+          "Тяжёлый бульон щедро обволакивает лапшу средней толщины."
+        ],
+        "cs": [
+          "Kuřecí a rybí vývar dohromady tvoří hustý, krémový vývar k namáčení.",
+          "Posyp z rybího prášku přidává silné aroma bonita a sardinek.",
+          "Těžký vývar štědře obaluje středně silné nudle."
+        ],
+        "pl": [
+          "Wywar z kurczaka i ryb razem tworzy gęsty, kremowy sos do maczania.",
+          "Posypka z proszku rybnego dokłada mocny aromat bonito i sardynek.",
+          "Ciężki wywar obficie oblepia makaron średniej grubości."
+        ],
+        "el": [
+          "Ζωμοί κότας και ψαριού μαζί δίνουν πηχτό, κρεμώδη ζωμό για βούτηγμα.",
+          "Η σκόνη ψαριού από πάνω προσθέτει έντονο άρωμα μπονίτο και σαρδέλας.",
+          "Ο βαρύς ζωμός αγκαλιάζει γενναιόδωρα τα μεσαίου πάχους νουντλς."
+        ],
+        "tr": [
+          "Tavuk ve balık suları birleşip koyu, kremamsı bir batırma suyu oluşturuyor.",
+          "Üstüne serpilen balık tozu güçlü bir palamut ve sardalya kokusu katıyor.",
+          "Ağır su, orta kalınlıktaki eriştelere bolca yapışıyor."
+        ],
+        "nl": [
+          "Kippen- en visbouillon samen vormen een dikke, romige dipbouillon.",
+          "Een topping van vispoeder voegt een sterk aroma van bonito en sardine toe.",
+          "De zware bouillon blijft royaal aan de middeldikke noedels hangen."
+        ],
+        "da": [
+          "Kylling- og fiskefond giver tilsammen en tyk, cremet dyppebouillon.",
+          "Et drys fiskepulver lægger en kraftig duft af bonito og sardin oveni.",
+          "Den tunge bouillon klæber rigeligt til de mellemtykke nudler."
+        ],
+        "nb": [
+          "Kylling- og fiskekraft gir sammen en tykk, kremet dyppekraft.",
+          "Et dryss fiskepulver legger på en kraftig duft av bonito og sardin.",
+          "Den tunge kraften fester seg rikelig til de middels tykke nudlene."
+        ],
+        "sv": [
+          "Kyckling- och fiskbuljong ger tillsammans en tjock, krämig doppbuljong.",
+          "Ett strö av fiskpulver lägger på en kraftig doft av bonito och sardin.",
+          "Den tunga buljongen fäster generöst vid de medeltjocka nudlarna."
+        ],
+        "fi": [
+          "Kana- ja kalaliemi yhdessä tekevät paksun, kermaisen dippiliemen.",
+          "Pinnalle ripoteltu kalajauhe tuo voimakkaan bonito- ja sardiinituoksun.",
+          "Raskas liemi tarttuu runsaasti keskipaksuihin nuudeleihin."
         ]
       },
       "signature": {
         "ja": "つけ麺",
         "en": "Tsukemen",
-        "ko": "츠케멘"
+        "ko": "츠케멘",
+        "zh-Hans": "蘸面",
+        "zh-Hant": "沾麵",
+        "th": "สึเกะเมง",
+        "vi": "Tsukemen",
+        "id": "Tsukemen",
+        "es": "Tsukemen",
+        "fr": "Tsukemen",
+        "it": "Tsukemen",
+        "pt-BR": "Tsukemen",
+        "de": "Tsukemen",
+        "ru": "Цукэмэн",
+        "cs": "Tsukemen",
+        "pl": "Tsukemen",
+        "el": "Τσουκεμέν",
+        "tr": "Tsukemen",
+        "nl": "Tsukemen",
+        "da": "Tsukemen",
+        "nb": "Tsukemen",
+        "sv": "Tsukemen",
+        "fi": "Tsukemen"
       },
       "sources": [
         "https://www.timeout.com/tokyo/restaurants/fu-unji",
@@ -120,12 +450,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "柚子塩らーめん",
         "en": "Yuzu shio ramen",
-        "ko": "유자 시오 라멘"
+        "ko": "유자 시오 라멘",
+        "zh-Hans": "柚子盐拉面",
+        "zh-Hant": "柚子鹽拉麵",
+        "th": "ราเมงชิโอะยูสุ",
+        "vi": "Ramen muối yuzu",
+        "id": "Ramen shio yuzu",
+        "es": "Ramen shio con yuzu",
+        "fr": "Ramen shio au yuzu",
+        "it": "Ramen shio allo yuzu",
+        "pt-BR": "Ramen shio com yuzu",
+        "de": "Yuzu-Shio-Ramen",
+        "ru": "Сио-рамэн с юдзу",
+        "cs": "Šio ramen s yuzu",
+        "pl": "Shio ramen z yuzu",
+        "el": "Σίο ράμεν με γιούζου",
+        "tr": "Yuzulu shio ramen",
+        "nl": "Shio-ramen met yuzu",
+        "da": "Shio-ramen med yuzu",
+        "nb": "Shio-ramen med yuzu",
+        "sv": "Shio-ramen med yuzu",
+        "fi": "Yuzulla maustettu shio-ramen"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "東京都渋谷区恵比寿1-1-7 117ビル1F",
@@ -149,12 +519,137 @@
           "A clear golden broth of chicken and seafood is light yet dense with umami.",
           "Yuzu acidity and fragrance freshen the salt seasoning.",
           "Thin whole-wheat noodles slip down lightly with the broth."
+        ],
+        "ja": [
+          "鶏と魚介でとった澄んだ黄金色のスープは軽やかだが、旨みはぎっしり。",
+          "柚子の酸味と香りが塩味をさわやかにまとめる。",
+          "全粒粉を混ぜた細麺で、スープと一緒に軽く喉を通る。"
+        ],
+        "zh-Hans": [
+          "鸡肉和海鲜熬出的金黄清汤轻盈，鲜味却很饱满。",
+          "柚子的酸香让盐味变得清爽。",
+          "掺全麦的细面和汤一起轻快入口。"
+        ],
+        "zh-Hant": [
+          "雞肉和海鮮熬出的金黃清湯輕盈，鮮味卻很飽滿。",
+          "柚子的酸香讓鹽味變得清爽。",
+          "摻全麥的細麵和湯一起輕快入口。"
+        ],
+        "th": [
+          "น้ำซุปใสสีทองจากไก่และอาหารทะเลเบาแต่อูมามิแน่น",
+          "ความเปรี้ยวและกลิ่นของยูสุช่วยให้รสเกลือสดชื่น",
+          "เส้นเล็กผสมโฮลวีตไหลลงคอได้เบาๆ พร้อมน้ำซุป"
+        ],
+        "vi": [
+          "Nước dùng trong màu vàng óng từ gà và hải sản nhẹ nhưng dày vị umami.",
+          "Vị chua và hương yuzu làm vị muối thêm tươi mát.",
+          "Sợi mì mảnh trộn bột nguyên cám trôi nhẹ cùng nước dùng."
+        ],
+        "id": [
+          "Kaldu bening keemasan dari ayam dan seafood terasa ringan tapi padat umami.",
+          "Asam dan aroma yuzu menyegarkan rasa garamnya.",
+          "Mi tipis dengan campuran gandum utuh meluncur ringan bersama kuahnya."
+        ],
+        "es": [
+          "Un caldo claro y dorado de pollo y marisco es ligero pero denso en umami.",
+          "La acidez y el aroma del yuzu refrescan el toque salino.",
+          "Los fideos finos con trigo integral pasan ligeros con el caldo."
+        ],
+        "fr": [
+          "Un bouillon clair et doré de poulet et de fruits de mer, léger mais dense en umami.",
+          "L'acidité et le parfum du yuzu rafraîchissent l'assaisonnement au sel.",
+          "De fines nouilles au blé complet glissent légèrement avec le bouillon."
+        ],
+        "it": [
+          "Un brodo limpido e dorato di pollo e frutti di mare, leggero ma ricco di umami.",
+          "L'acidità e il profumo dello yuzu rinfrescano la sapidità del sale.",
+          "I noodles sottili con farina integrale scivolano leggeri con il brodo."
+        ],
+        "pt-BR": [
+          "Um caldo claro e dourado de frango e frutos do mar, leve mas denso em umami.",
+          "A acidez e o perfume do yuzu refrescam o tempero de sal.",
+          "O macarrão fino com trigo integral desce leve com o caldo."
+        ],
+        "de": [
+          "Eine klare, goldene Brühe aus Huhn und Meeresfrüchten ist leicht und doch dicht an Umami.",
+          "Säure und Duft von Yuzu machen die Salzwürze frisch.",
+          "Dünne Vollkornnudeln gleiten mit der Brühe leicht hinunter."
+        ],
+        "ru": [
+          "Прозрачный золотистый бульон из курицы и морепродуктов лёгкий, но плотный по умами.",
+          "Кислинка и аромат юдзу освежают солевую основу.",
+          "Тонкая цельнозерновая лапша легко уходит вместе с бульоном."
+        ],
+        "cs": [
+          "Čirý zlatý vývar z kuřete a mořských plodů je lehký, a přitom plný umami.",
+          "Kyselost a vůně yuzu osvěžují slané dochucení.",
+          "Tenké celozrnné nudle lehce kloužou s vývarem."
+        ],
+        "pl": [
+          "Klarowny złoty wywar z kurczaka i owoców morza jest lekki, a jednocześnie gęsty od umami.",
+          "Kwasowość i aromat yuzu odświeżają słone doprawienie.",
+          "Cienki makaron pełnoziarnisty lekko wpada razem z wywarem."
+        ],
+        "el": [
+          "Ο διαυγής χρυσαφένιος ζωμός από κότα και θαλασσινά είναι ελαφρύς αλλά γεμάτος ουμάμι.",
+          "Η οξύτητα και το άρωμα του γιούζου φρεσκάρουν το αλάτι.",
+          "Τα λεπτά νουντλς ολικής άλεσης γλιστρούν ελαφριά μαζί με τον ζωμό."
+        ],
+        "tr": [
+          "Tavuk ve deniz ürünlerinden berrak altın rengi su hafif ama umamisi yoğun.",
+          "Yuzunun ekşiliği ve kokusu tuzlu tadı ferahlatıyor.",
+          "İnce tam buğday erişteler suyla birlikte hafifçe kayıp gidiyor."
+        ],
+        "nl": [
+          "Een heldere gouden bouillon van kip en zeevruchten is licht maar vol umami.",
+          "Zuren en geur van yuzu maken de zoutsmaak fris.",
+          "Dunne volkorennoedels glijden licht naar binnen met de bouillon."
+        ],
+        "da": [
+          "En klar, gylden bouillon af kylling og skaldyr er let, men tæt med umami.",
+          "Yuzuens syre og duft friskner saltsmagen op.",
+          "Tynde fuldkornsnudler glider let ned med bouillonen."
+        ],
+        "nb": [
+          "En klar, gyllen kraft av kylling og sjømat er lett, men tett med umami.",
+          "Yuzuens syre og duft frisker opp saltsmaken.",
+          "Tynne fullkornsnudler glir lett ned med kraften."
+        ],
+        "sv": [
+          "En klar, gyllene buljong på kyckling och skaldjur är lätt men tät med umami.",
+          "Yuzuns syra och doft friskar upp saltsmaken.",
+          "Tunna fullkornsnudlar glider lätt ner med buljongen."
+        ],
+        "fi": [
+          "Kanasta ja äyriäisistä keitetty kirkas, kullankeltainen liemi on kevyt mutta umamiltaan tiivis.",
+          "Yuzun happamuus ja tuoksu raikastavat suolaista makua.",
+          "Ohuet täysjyvänuudelit liukuvat kevyesti alas liemen mukana."
         ]
       },
       "signature": {
         "ja": "柚子塩らーめん",
         "en": "Yuzu shio ramen",
-        "ko": "유자 시오 라멘"
+        "ko": "유자 시오 라멘",
+        "zh-Hans": "柚子盐拉面",
+        "zh-Hant": "柚子鹽拉麵",
+        "th": "ราเมงชิโอะยูสุ",
+        "vi": "Ramen muối yuzu",
+        "id": "Ramen shio yuzu",
+        "es": "Ramen shio con yuzu",
+        "fr": "Ramen shio au yuzu",
+        "it": "Ramen shio allo yuzu",
+        "pt-BR": "Ramen shio com yuzu",
+        "de": "Yuzu-Shio-Ramen",
+        "ru": "Сио-рамэн с юдзу",
+        "cs": "Šio ramen s yuzu",
+        "pl": "Shio ramen z yuzu",
+        "el": "Σίο ράμεν με γιούζου",
+        "tr": "Yuzulu shio ramen",
+        "nl": "Shio-ramen met yuzu",
+        "da": "Shio-ramen med yuzu",
+        "nb": "Shio-ramen med yuzu",
+        "sv": "Shio-ramen med yuzu",
+        "fi": "Yuzulla maustettu shio-ramen"
       },
       "sources": [
         "https://www.timeout.com/tokyo/restaurants/afuri-ebisu",
@@ -173,12 +668,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "寿司（おまかせ）",
         "en": "Sushi omakase",
-        "ko": "스시 오마카세"
+        "ko": "스시 오마카세",
+        "zh-Hans": "寿司（主厨发办）",
+        "zh-Hant": "壽司（無菜單料理）",
+        "th": "ซูชิโอมากาเสะ",
+        "vi": "Sushi omakase",
+        "id": "Sushi omakase",
+        "es": "Sushi omakase",
+        "fr": "Sushi omakase",
+        "it": "Sushi omakase",
+        "pt-BR": "Sushi omakase",
+        "de": "Sushi-Omakase",
+        "ru": "Суши омакасе",
+        "cs": "Sushi omakase",
+        "pl": "Sushi omakase",
+        "el": "Σούσι ομακάσε",
+        "tr": "Suşi omakase",
+        "nl": "Sushi-omakase",
+        "da": "Sushi-omakase",
+        "nb": "Sushi-omakase",
+        "sv": "Sushi-omakase",
+        "fi": "Sushi-omakase"
       },
       "symbol": "fish.fill",
       "address": "東京都中央区銀座4-2-15 塚本総業ビルB1F",
@@ -203,12 +738,137 @@
           "The rice is served at body temperature with distinctly strong vinegar and salt.",
           "Tuna is aged around ten days for deep umami, brushed with a generous glaze of nikiri or tsume.",
           "Wasabi is clearly present, so the whole sequence feels sharp and forceful."
+        ],
+        "ja": [
+          "シャリは人肌の温かさで出し、酢と塩がはっきりと強い。",
+          "マグロは十日ほど寝かせて旨みが深く、煮切りやツメをしっかり塗る。",
+          "ワサビもはっきり感じるほど効かせ、全体の印象がくっきりと力強い。"
+        ],
+        "zh-Hans": [
+          "醋饭以接近体温的温度上桌，醋和盐味明显偏重。",
+          "金枪鱼熟成十天左右，鲜味深厚，刷上浓浓的煮切酱油或甜酱。",
+          "山葵也放得能清楚尝到，整体印象鲜明有力。"
+        ],
+        "zh-Hant": [
+          "醋飯以接近體溫的溫度上桌，醋和鹽味明顯偏重。",
+          "鮪魚熟成十天左右，鮮味深厚，刷上濃濃的煮切醬油或甜醬。",
+          "山葵也放得能清楚嚐到，整體印象鮮明有力。"
+        ],
+        "th": [
+          "ข้าวซูชิเสิร์ฟอุ่นเท่าอุณหภูมิร่างกาย รสน้ำส้มสายชูและเกลือชัดและแรง",
+          "ปลาทูน่าบ่มราวสิบวันจนอูมามิลึก และทานิกิริหรือสึเมะมาอย่างเข้มข้น",
+          "วาซาบิก็ใส่จนรู้สึกได้ชัด ภาพรวมจึงคมชัดและหนักแน่น"
+        ],
+        "vi": [
+          "Cơm sushi được dọn ấm bằng nhiệt độ cơ thể, vị giấm và muối rõ và mạnh.",
+          "Cá ngừ ủ khoảng mười ngày nên umami sâu, được quét nikiri hoặc tsume thật đậm.",
+          "Wasabi cũng cho đủ để cảm nhận rõ, nên tổng thể sắc nét và mạnh mẽ."
+        ],
+        "id": [
+          "Nasi sushinya disajikan hangat seperti suhu tubuh, dengan rasa cuka dan garam yang jelas kuat.",
+          "Tuna diperam sekitar sepuluh hari hingga umaminya dalam, lalu diolesi nikiri atau tsume dengan tebal.",
+          "Wasabi pun terasa jelas, sehingga keseluruhan hidangan terasa tegas dan bertenaga."
+        ],
+        "es": [
+          "El arroz se sirve a temperatura corporal, con un vinagre y una sal claramente marcados.",
+          "El atún se madura unos diez días para un umami profundo y se pincela generosamente con nikiri o tsume.",
+          "El wasabi se nota con claridad, así que toda la secuencia resulta nítida y contundente."
+        ],
+        "fr": [
+          "Le riz est servi à température du corps, avec un vinaigre et un sel nettement prononcés.",
+          "Le thon est maturé une dizaine de jours pour un umami profond, puis généreusement badigeonné de nikiri ou de tsume.",
+          "Le wasabi est bien présent, si bien que l'ensemble paraît net et puissant."
+        ],
+        "it": [
+          "Il riso è servito a temperatura corporea, con aceto e sale nettamente decisi.",
+          "Il tonno è frollato una decina di giorni per un umami profondo e spennellato generosamente con nikiri o tsume.",
+          "Il wasabi si sente chiaramente, così l'intera sequenza risulta netta e incisiva."
+        ],
+        "pt-BR": [
+          "O arroz é servido à temperatura do corpo, com vinagre e sal bem marcantes.",
+          "O atum é maturado cerca de dez dias para um umami profundo e pincelado com generosidade de nikiri ou tsume.",
+          "O wasabi aparece com clareza, então a sequência toda soa nítida e potente."
+        ],
+        "de": [
+          "Der Reis kommt körperwarm auf den Tisch, mit deutlich kräftigem Essig und Salz.",
+          "Thunfisch reift etwa zehn Tage für tiefes Umami und wird großzügig mit Nikiri oder Tsume bestrichen.",
+          "Auch Wasabi ist klar zu spüren, sodass die ganze Folge scharf konturiert und kraftvoll wirkt."
+        ],
+        "ru": [
+          "Рис подают температуры тела, с отчётливо сильным уксусом и солью.",
+          "Тунца выдерживают около десяти дней ради глубокого умами и щедро смазывают никири или цумэ.",
+          "Васаби чувствуется явно, поэтому вся подача кажется резкой и мощной."
+        ],
+        "cs": [
+          "Rýže se podává teplá na teplotu těla a s výrazně silným octem a solí.",
+          "Tuňák zraje asi deset dní pro hlubokou umami chuť a štědře se potírá nikiri nebo tsume.",
+          "Wasabi je jasně cítit, takže celý sled působí ostře a důrazně."
+        ],
+        "pl": [
+          "Ryż podaje się w temperaturze ciała, z wyraźnie mocnym octem i solą.",
+          "Tuńczyk dojrzewa około dziesięciu dni dla głębokiego umami i jest hojnie smarowany nikiri lub tsume.",
+          "Wasabi jest wyraźnie wyczuwalne, więc cała sekwencja wydaje się ostra i mocna."
+        ],
+        "el": [
+          "Το ρύζι σερβίρεται σε θερμοκρασία σώματος, με καθαρά έντονο ξίδι και αλάτι.",
+          "Ο τόνος ωριμάζει περίπου δέκα μέρες για βαθύ ουμάμι και αλείφεται γενναιόδωρα με νικίρι ή τσούμε.",
+          "Το γουασάμπι φαίνεται καθαρά, έτσι όλη η σειρά μοιάζει αιχμηρή και δυναμική."
+        ],
+        "tr": [
+          "Pirinç vücut sıcaklığında, belirgin biçimde güçlü sirke ve tuzla geliyor.",
+          "Ton balığı derin umami için on gün kadar dinlendiriliyor ve bolca nikiri ya da tsume sürülüyor.",
+          "Vasabi açıkça hissediliyor, bu yüzden bütün sıra keskin ve güçlü bir izlenim bırakıyor."
+        ],
+        "nl": [
+          "De rijst wordt op lichaamstemperatuur geserveerd, met duidelijk sterke azijn en zout.",
+          "Tonijn rijpt zo'n tien dagen voor een diepe umami en wordt royaal bestreken met nikiri of tsume.",
+          "Wasabi is duidelijk aanwezig, dus de hele reeks voelt scherp en krachtig."
+        ],
+        "da": [
+          "Risen serveres ved kropstemperatur med tydeligt kraftig eddike og salt.",
+          "Tun modnes omkring ti dage for dyb umami og pensles rigeligt med nikiri eller tsume.",
+          "Wasabi mærkes tydeligt, så hele forløbet føles skarpt og kraftfuldt."
+        ],
+        "nb": [
+          "Risen serveres i kroppstemperatur med tydelig kraftig eddik og salt.",
+          "Tunfisk modnes rundt ti dager for dyp umami og pensles rikelig med nikiri eller tsume.",
+          "Wasabi merkes tydelig, så hele forløpet føles skarpt og kraftfullt."
+        ],
+        "sv": [
+          "Riset serveras i kroppstemperatur med tydligt kraftig ättika och salt.",
+          "Tonfisk mognas omkring tio dagar för djup umami och penslas generöst med nikiri eller tsume.",
+          "Wasabin märks tydligt, så hela serien känns skarp och kraftfull."
+        ],
+        "fi": [
+          "Riisi tarjoillaan ruumiinlämpöisenä, ja etikka ja suola maistuvat selvästi voimakkaina.",
+          "Tonnikalaa kypsytetään noin kymmenen päivää syvän umamin vuoksi, ja sitä sivellään runsaasti nikirillä tai tsumella.",
+          "Wasabi tuntuu selvästi, joten koko sarja tuntuu terävältä ja voimakkaalta."
         ]
       },
       "signature": {
         "ja": "おまかせ握り",
         "en": "Omakase nigiri",
-        "ko": "오마카세 니기리"
+        "ko": "오마카세 니기리",
+        "zh-Hans": "主厨发办握寿司",
+        "zh-Hant": "無菜單握壽司",
+        "th": "นิกิริโอมากาเสะ",
+        "vi": "Nigiri omakase",
+        "id": "Nigiri omakase",
+        "es": "Nigiri omakase",
+        "fr": "Nigiri omakase",
+        "it": "Nigiri omakase",
+        "pt-BR": "Nigiri omakase",
+        "de": "Omakase-Nigiri",
+        "ru": "Нигири омакасе",
+        "cs": "Nigiri omakase",
+        "pl": "Nigiri omakase",
+        "el": "Νιγκίρι ομακάσε",
+        "tr": "Omakase nigiri",
+        "nl": "Omakase-nigiri",
+        "da": "Omakase-nigiri",
+        "nb": "Omakase-nigiri",
+        "sv": "Omakase-nigiri",
+        "fi": "Omakase-nigiri"
       },
       "sources": [
         "https://www.sushi-jiro.jp/en",
@@ -228,12 +888,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "寿司",
         "en": "Sushi",
-        "ko": "스시"
+        "ko": "스시",
+        "zh-Hans": "寿司",
+        "zh-Hant": "壽司",
+        "th": "ซูชิ",
+        "vi": "Sushi",
+        "id": "Sushi",
+        "es": "Sushi",
+        "fr": "Sushi",
+        "it": "Sushi",
+        "pt-BR": "Sushi",
+        "de": "Sushi",
+        "ru": "Суши",
+        "cs": "Sushi",
+        "pl": "Sushi",
+        "el": "Σούσι",
+        "tr": "Suşi",
+        "nl": "Sushi",
+        "da": "Sushi",
+        "nb": "Sushi",
+        "sv": "Sushi",
+        "fi": "Sushi"
       },
       "symbol": "fish.fill",
       "address": "東京都渋谷区道玄坂1-12-3 渋谷マークシティ イーストモール4F",
@@ -258,12 +958,137 @@
           "Fresh fish is cut in large slices, and reviewers keep calling it generous for the price.",
           "The rice is mildly seasoned and loosely pressed.",
           "Wasabi is used only enough to support the fish."
+        ],
+        "ja": [
+          "新鮮なネタを大きく切っていて、値段のわりにたっぷりという声が繰り返される。",
+          "シャリは味付けがやさしく、ふんわり握られている。",
+          "ワサビはネタの味を支える程度にだけ使う。"
+        ],
+        "zh-Hans": [
+          "新鲜的鱼切得很大块，评价里反复说以这个价格算很实在。",
+          "醋饭调味温和，捏得松软。",
+          "山葵只放到衬托鱼味的程度。"
+        ],
+        "zh-Hant": [
+          "新鮮的魚切得很大塊，評價裡反覆說以這個價格算很實在。",
+          "醋飯調味溫和，捏得鬆軟。",
+          "山葵只放到襯托魚味的程度。"
+        ],
+        "th": [
+          "ปลาสดหั่นชิ้นใหญ่ รีวิวพูดซ้ำๆ ว่าคุ้มค่าเมื่อเทียบกับราคา",
+          "ข้าวปรุงรสอ่อนและปั้นอย่างหลวมนุ่ม",
+          "ใส่วาซาบิแค่พอช่วยส่งรสปลา"
+        ],
+        "vi": [
+          "Cá tươi được cắt lát to, đánh giá liên tục khen là nhiều so với giá.",
+          "Cơm nêm nhẹ và nắm tơi xốp.",
+          "Wasabi chỉ cho vừa đủ để tôn vị cá."
+        ],
+        "id": [
+          "Ikan segar dipotong besar-besar, dan ulasan berulang kali menyebutnya murah hati untuk harganya.",
+          "Nasinya berbumbu lembut dan dikepal longgar.",
+          "Wasabi hanya dipakai secukupnya untuk menopang rasa ikan."
+        ],
+        "es": [
+          "El pescado fresco se corta en piezas grandes, y las reseñas repiten que es generoso para el precio.",
+          "El arroz está aliñado con suavidad y prensado sin apretar.",
+          "El wasabi se usa solo lo justo para acompañar el pescado."
+        ],
+        "fr": [
+          "Le poisson frais est coupé en grandes tranches, et les avis répètent que c'est généreux pour le prix.",
+          "Le riz est assaisonné avec douceur et façonné sans serrer.",
+          "Le wasabi est dosé juste assez pour soutenir le poisson."
+        ],
+        "it": [
+          "Il pesce fresco è tagliato in fette grandi, e le recensioni ripetono che è generoso per il prezzo.",
+          "Il riso è condito con delicatezza e pressato in modo morbido.",
+          "Il wasabi è usato solo quanto basta a sostenere il pesce."
+        ],
+        "pt-BR": [
+          "O peixe fresco é cortado em fatias grandes, e as avaliações repetem que é generoso pelo preço.",
+          "O arroz tem tempero suave e é moldado sem apertar.",
+          "O wasabi é usado só o bastante para sustentar o peixe."
+        ],
+        "de": [
+          "Frischer Fisch wird in große Scheiben geschnitten, und Bewertungen nennen es immer wieder großzügig für den Preis.",
+          "Der Reis ist mild gewürzt und locker geformt.",
+          "Wasabi wird nur so viel verwendet, dass er den Fisch unterstützt."
+        ],
+        "ru": [
+          "Свежую рыбу режут крупными ломтями, и в отзывах постоянно называют её щедрой для такой цены.",
+          "Рис мягко приправлен и слеплен неплотно.",
+          "Васаби кладут ровно столько, чтобы поддержать рыбу."
+        ],
+        "cs": [
+          "Čerstvá ryba se krájí na velké plátky a recenze ji opakovaně označují za štědrou na danou cenu.",
+          "Rýže je jemně dochucená a volně tvarovaná.",
+          "Wasabi je jen tolik, aby rybu podpořilo."
+        ],
+        "pl": [
+          "Świeżą rybę kroi się w duże plastry, a recenzje wciąż nazywają ją hojną jak na tę cenę.",
+          "Ryż jest łagodnie doprawiony i luźno formowany.",
+          "Wasabi jest tyle, ile trzeba, by wesprzeć rybę."
+        ],
+        "el": [
+          "Το φρέσκο ψάρι κόβεται σε μεγάλες φέτες, και οι κριτικές το λένε ξανά και ξανά γενναιόδωρο για την τιμή.",
+          "Το ρύζι είναι ήπια καρυκευμένο και χαλαρά πλασμένο.",
+          "Το γουασάμπι μπαίνει μόνο όσο χρειάζεται για να στηρίξει το ψάρι."
+        ],
+        "tr": [
+          "Taze balık iri dilimler hâlinde kesiliyor, yorumlar da fiyatına göre cömert olduğunu tekrar tekrar söylüyor.",
+          "Pirinç hafif tatlandırılmış ve gevşek sıkıştırılmış.",
+          "Vasabi yalnızca balığı destekleyecek kadar konuyor."
+        ],
+        "nl": [
+          "Verse vis wordt in grote plakken gesneden, en recensenten noemen het steeds royaal voor de prijs.",
+          "De rijst is mild gekruid en losjes gevormd.",
+          "Wasabi wordt alleen gebruikt om de vis te ondersteunen."
+        ],
+        "da": [
+          "Frisk fisk skæres i store skiver, og anmeldere kalder det igen og igen gavmildt til prisen.",
+          "Risen er mildt krydret og løst formet.",
+          "Wasabi bruges kun nok til at støtte fisken."
+        ],
+        "nb": [
+          "Fersk fisk skjæres i store skiver, og anmeldere kaller det igjen og igjen raust for prisen.",
+          "Risen er mildt krydret og løst formet.",
+          "Wasabi brukes bare nok til å støtte fisken."
+        ],
+        "sv": [
+          "Färsk fisk skärs i stora skivor, och recensenter kallar det gång på gång generöst för priset.",
+          "Riset är milt kryddat och löst format.",
+          "Wasabi används bara så mycket som behövs för att stötta fisken."
+        ],
+        "fi": [
+          "Tuore kala leikataan isoiksi viipaleiksi, ja arvioissa sitä kutsutaan yhä uudelleen hintaansa nähden runsaaksi.",
+          "Riisi on miedosti maustettu ja löyhästi puristettu.",
+          "Wasabia käytetään vain sen verran, että se tukee kalaa."
         ]
       },
       "signature": {
         "ja": "穴子一本握り",
         "en": "Whole conger eel nigiri",
-        "ko": "붕장어 통째 니기리"
+        "ko": "붕장어 통째 니기리",
+        "zh-Hans": "整条星鳗握寿司",
+        "zh-Hant": "整條星鰻握壽司",
+        "th": "นิกิริปลาไหลทะเลทั้งตัว",
+        "vi": "Nigiri lươn biển nguyên con",
+        "id": "Nigiri belut laut utuh",
+        "es": "Nigiri de congrio entero",
+        "fr": "Nigiri de congre entier",
+        "it": "Nigiri di grongo intero",
+        "pt-BR": "Nigiri de congro inteiro",
+        "de": "Nigiri mit ganzem Meeraal",
+        "ru": "Нигири с целым морским угрём",
+        "cs": "Nigiri s celým úhořem anago",
+        "pl": "Nigiri z całym węgorzem anago",
+        "el": "Νιγκίρι με ολόκληρο χέλι θάλασσας",
+        "tr": "Bütün deniz yılanbalığı nigiri",
+        "nl": "Nigiri met een hele zeepaling",
+        "da": "Nigiri med hel havål",
+        "nb": "Nigiri med hel havål",
+        "sv": "Nigiri med hel havsål",
+        "fi": "Nigiri kokonaisesta meriankeriaasta"
       },
       "sources": [
         "https://www.hotpepper.jp/strJ000103539/",
@@ -282,12 +1107,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "天ぷら",
         "en": "Tempura",
-        "ko": "덴푸라"
+        "ko": "덴푸라",
+        "zh-Hans": "天妇罗",
+        "zh-Hant": "天婦羅",
+        "th": "เทมปุระ",
+        "vi": "Tempura",
+        "id": "Tempura",
+        "es": "Tempura",
+        "fr": "Tempura",
+        "it": "Tempura",
+        "pt-BR": "Tempura",
+        "de": "Tempura",
+        "ru": "Тэмпура",
+        "cs": "Tempura",
+        "pl": "Tempura",
+        "el": "Τεμπούρα",
+        "tr": "Tempura",
+        "nl": "Tempura",
+        "da": "Tempura",
+        "nb": "Tempura",
+        "sv": "Tempura",
+        "fi": "Tempura"
       },
       "symbol": "frying.pan.fill",
       "address": "東京都中央区銀座5-5-13 坂口ビル9F",
@@ -308,12 +1173,137 @@
           "The batter is thin and light, tasting as if it took on almost no oil.",
           "Ingredients steam inside the coating, so the natural sweetness of sweet potato and carrot comes through.",
           "A gentle sesame-oil aroma lingers."
+        ],
+        "ja": [
+          "衣が薄く軽く、油をほとんど吸っていないように感じる。",
+          "素材が衣の中で蒸されるように火が通り、さつまいもやにんじんの甘みがそのまま生きる。",
+          "ごま油の香りがほのかに残る。"
+        ],
+        "zh-Hans": [
+          "面衣薄而轻，吃起来几乎没吸油。",
+          "食材在面衣里像被蒸熟一样，红薯和胡萝卜的甜味原样保留。",
+          "芝麻油的香气淡淡留存。"
+        ],
+        "zh-Hant": [
+          "麵衣薄而輕，吃起來幾乎沒吸油。",
+          "食材在麵衣裡像被蒸熟一樣，地瓜和紅蘿蔔的甜味原樣保留。",
+          "麻油的香氣淡淡留存。"
+        ],
+        "th": [
+          "แป้งบางและเบา รู้สึกเหมือนแทบไม่อมน้ำมัน",
+          "วัตถุดิบสุกเหมือนถูกนึ่งอยู่ในแป้ง ความหวานของมันเทศและแครอทจึงยังคงอยู่",
+          "กลิ่นน้ำมันงาหอมอ่อนๆ ติดค้าง"
+        ],
+        "vi": [
+          "Lớp bột mỏng và nhẹ, như thể gần như không ngấm dầu.",
+          "Nguyên liệu chín như được hấp bên trong lớp bột, nên vị ngọt của khoai lang và cà rốt vẫn nguyên vẹn.",
+          "Hương dầu mè thoang thoảng đọng lại."
+        ],
+        "id": [
+          "Balutan tepungnya tipis dan ringan, seolah hampir tidak menyerap minyak.",
+          "Bahan matang seperti dikukus di dalam balutan, sehingga manis alami ubi dan wortel tetap terasa.",
+          "Aroma minyak wijen tertinggal samar."
+        ],
+        "es": [
+          "El rebozado es fino y ligero, como si apenas absorbiera aceite.",
+          "Los ingredientes se cuecen al vapor dentro del rebozado, así que el dulzor del boniato y la zanahoria se mantiene intacto.",
+          "Queda un suave aroma a aceite de sésamo."
+        ],
+        "fr": [
+          "La pâte est fine et légère, comme si elle n'avait presque pas absorbé d'huile.",
+          "Les ingrédients cuisent comme à la vapeur dans leur enrobage, et la douceur de la patate douce et de la carotte ressort intacte.",
+          "Un léger parfum d'huile de sésame persiste."
+        ],
+        "it": [
+          "La pastella è sottile e leggera, come se non avesse assorbito quasi olio.",
+          "Gli ingredienti cuociono come al vapore dentro la pastella, così la dolcezza di patata dolce e carota resta intatta.",
+          "Rimane un lieve profumo di olio di sesamo."
+        ],
+        "pt-BR": [
+          "A massa é fina e leve, como se quase não tivesse absorvido óleo.",
+          "Os ingredientes cozinham como no vapor dentro da massa, então a doçura da batata-doce e da cenoura aparece intacta.",
+          "Fica um leve aroma de óleo de gergelim."
+        ],
+        "de": [
+          "Der Teig ist dünn und leicht, als hätte er kaum Öl aufgenommen.",
+          "Die Zutaten garen in der Hülle wie gedämpft, sodass die Süße von Süßkartoffel und Karotte unverfälscht bleibt.",
+          "Ein sanfter Duft von Sesamöl bleibt zurück."
+        ],
+        "ru": [
+          "Кляр тонкий и лёгкий, будто почти не впитал масла.",
+          "Продукты томятся внутри кляра, поэтому естественная сладость батата и моркови раскрывается.",
+          "Остаётся мягкий аромат кунжутного масла."
+        ],
+        "cs": [
+          "Těstíčko je tenké a lehké, jako by skoro nenasálo olej.",
+          "Suroviny se v obalu dusí, takže vynikne přirozená sladkost batátů a mrkve.",
+          "Zůstává jemná vůně sezamového oleje."
+        ],
+        "pl": [
+          "Ciasto jest cienkie i lekkie, jakby prawie nie wchłonęło oleju.",
+          "Składniki dochodzą w cieście jak na parze, więc naturalna słodycz batata i marchwi wychodzi na wierzch.",
+          "Zostaje delikatny aromat oleju sezamowego."
+        ],
+        "el": [
+          "Το κουρκούτι είναι λεπτό και ελαφρύ, σαν να μην τράβηξε σχεδόν καθόλου λάδι.",
+          "Τα υλικά μαγειρεύονται στον ατμό μέσα στο κουρκούτι, έτσι βγαίνει η φυσική γλύκα της γλυκοπατάτας και του καρότου.",
+          "Μένει ένα απαλό άρωμα σησαμέλαιου."
+        ],
+        "tr": [
+          "Hamuru ince ve hafif, sanki neredeyse hiç yağ çekmemiş gibi.",
+          "Malzemeler hamurun içinde buharda pişer gibi piştiği için tatlı patates ve havucun doğal tatlılığı ortaya çıkıyor.",
+          "Hafif bir susam yağı kokusu kalıyor."
+        ],
+        "nl": [
+          "Het beslag is dun en licht en smaakt alsof het nauwelijks olie heeft opgenomen.",
+          "Ingrediënten garen in het beslag als het ware in stoom, dus de natuurlijke zoetheid van zoete aardappel en wortel komt door.",
+          "Er blijft een zacht aroma van sesamolie hangen."
+        ],
+        "da": [
+          "Dejen er tynd og let og smager, som om den næsten ikke har suget olie.",
+          "Råvarerne dampes inde i dejen, så den naturlige sødme fra sød kartoffel og gulerod kommer frem.",
+          "En blid duft af sesamolie bliver hængende."
+        ],
+        "nb": [
+          "Røren er tynn og lett og smaker som om den nesten ikke har trukket olje.",
+          "Råvarene dampes inne i røren, så den naturlige sødmen i søtpotet og gulrot kommer frem.",
+          "En mild duft av sesamolje blir hengende."
+        ],
+        "sv": [
+          "Smeten är tunn och lätt och smakar som om den knappt har sugit åt sig olja.",
+          "Råvarorna ångas inne i smeten, så den naturliga sötman i sötpotatis och morot kommer fram.",
+          "En mild doft av sesamolja dröjer sig kvar."
+        ],
+        "fi": [
+          "Taikina on ohut ja kevyt, ja se maistuu kuin se ei olisi imenyt juuri lainkaan öljyä.",
+          "Raaka-aineet höyrystyvät taikinan sisällä, joten bataatin ja porkkanan luontainen makeus pääsee esiin.",
+          "Hento seesamiöljyn tuoksu jää viipymään."
         ]
       },
       "signature": {
         "ja": "さつまいもの天ぷら",
         "en": "Sweet potato tempura",
-        "ko": "고구마 튀김"
+        "ko": "고구마 튀김",
+        "zh-Hans": "红薯天妇罗",
+        "zh-Hant": "地瓜天婦羅",
+        "th": "เทมปุระมันเทศ",
+        "vi": "Tempura khoai lang",
+        "id": "Tempura ubi jalar",
+        "es": "Tempura de boniato",
+        "fr": "Tempura de patate douce",
+        "it": "Tempura di patata dolce",
+        "pt-BR": "Tempura de batata-doce",
+        "de": "Süßkartoffel-Tempura",
+        "ru": "Тэмпура из батата",
+        "cs": "Tempura z batátů",
+        "pl": "Tempura z batata",
+        "el": "Τεμπούρα γλυκοπατάτας",
+        "tr": "Tatlı patates tempurası",
+        "nl": "Tempura van zoete aardappel",
+        "da": "Tempura af sød kartoffel",
+        "nb": "Tempura av søtpotet",
+        "sv": "Tempura på sötpotatis",
+        "fi": "Bataattitempura"
       },
       "sources": [
         "https://guide.michelin.com/jp/en/tokyo-region/tokyo/restaurant/tempura-kondo",
@@ -332,12 +1322,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "天丼",
         "en": "Tendon (tempura rice bowl)",
-        "ko": "텐동 (튀김 덮밥)"
+        "ko": "텐동 (튀김 덮밥)",
+        "zh-Hans": "天妇罗盖饭",
+        "zh-Hant": "天丼（天婦羅丼飯）",
+        "th": "เท็นด้ง (ข้าวหน้าเทมปุระ)",
+        "vi": "Tendon (cơm tempura)",
+        "id": "Tendon (nasi tempura)",
+        "es": "Tendon (bol de arroz con tempura)",
+        "fr": "Tendon (bol de riz à la tempura)",
+        "it": "Tendon (ciotola di riso con tempura)",
+        "pt-BR": "Tendon (tigela de arroz com tempura)",
+        "de": "Tendon (Reisschale mit Tempura)",
+        "ru": "Тэндон (рис с тэмпурой)",
+        "cs": "Tendon (rýžová miska s tempurou)",
+        "pl": "Tendon (miska ryżu z tempurą)",
+        "el": "Τεντόν (μπολ ρυζιού με τεμπούρα)",
+        "tr": "Tendon (tempuralı pilav kâsesi)",
+        "nl": "Tendon (rijstkom met tempura)",
+        "da": "Tendon (risskål med tempura)",
+        "nb": "Tendon (risbolle med tempura)",
+        "sv": "Tendon (risskål med tempura)",
+        "fi": "Tendon (riisikulho tempuran kera)"
       },
       "symbol": "frying.pan.fill",
       "address": "東京都中央区日本橋室町1-11-15",
@@ -358,12 +1388,137 @@
           "Crisp tempura is piled high, making a large, filling bowl.",
           "Breaking the soft-boiled egg tempura lets the yolk run into the rice for extra richness.",
           "A poured tare makes it an easy, rice-friendly bowl."
+        ],
+        "ja": [
+          "サクサクの天ぷらを山のように積み、量が多くて食べごたえがある。",
+          "半熟卵の天ぷらを割ると黄身がご飯に混ざり、コクが増す。",
+          "タレをかけ回して、ご飯が進む丼の味に仕上がる。"
+        ],
+        "zh-Hans": [
+          "酥脆的天妇罗堆成小山，分量大、很顶饱。",
+          "戳破半熟蛋天妇罗，蛋黄流进饭里，更添香浓。",
+          "浇上酱汁，是很下饭的盖饭味道。"
+        ],
+        "zh-Hant": [
+          "酥脆的天婦羅堆成小山，份量大、很有飽足感。",
+          "戳破半熟蛋天婦羅，蛋黃流進飯裡，更添香濃。",
+          "淋上醬汁，是很下飯的丼飯味道。"
+        ],
+        "th": [
+          "เทมปุระกรอบๆ วางสูงเป็นภูเขา ปริมาณเยอะและอิ่ม",
+          "เมื่อเจาะเทมปุระไข่ยางมะตูม ไข่แดงจะไหลลงข้าวเพิ่มความมัน",
+          "ราดซอสทาเระ ได้รสข้าวหน้าที่กินกับข้าวได้เพลิน"
+        ],
+        "vi": [
+          "Tempura giòn được xếp cao như núi, phần ăn lớn và no bụng.",
+          "Phá quả trứng lòng đào chiên tempura, lòng đỏ chảy vào cơm thêm béo ngậy.",
+          "Rưới sốt tare nên thành bát cơm rất đưa cơm."
+        ],
+        "id": [
+          "Tempura renyah ditumpuk tinggi seperti gunung, porsinya besar dan mengenyangkan.",
+          "Saat tempura telur setengah matang dipecah, kuningnya meleleh ke nasi dan menambah gurih.",
+          "Saus tare yang dituang membuatnya jadi semangkuk nasi yang gampang dilahap."
+        ],
+        "es": [
+          "La tempura crujiente se apila como una montaña, en un bol grande y contundente.",
+          "Al romper la tempura de huevo poco hecho, la yema se mezcla con el arroz y lo enriquece.",
+          "La salsa tare vertida por encima lo convierte en un bol de arroz que se come solo."
+        ],
+        "fr": [
+          "La tempura croustillante est empilée en montagne, pour un bol copieux et nourrissant.",
+          "En crevant l'œuf mollet en tempura, le jaune coule dans le riz et ajoute de la richesse.",
+          "La sauce tare versée dessus en fait un bol de riz qui se mange tout seul."
+        ],
+        "it": [
+          "La tempura croccante è impilata come una montagna, in una ciotola abbondante e saziante.",
+          "Rompendo la tempura di uovo morbido, il tuorlo cola nel riso e aggiunge ricchezza.",
+          "La salsa tare versata sopra ne fa una ciotola di riso che si mangia volentieri."
+        ],
+        "pt-BR": [
+          "A tempura crocante vem empilhada como uma montanha, numa tigela grande e farta.",
+          "Ao romper a tempura de ovo mole, a gema escorre no arroz e deixa tudo mais rico.",
+          "O molho tare por cima faz dela uma tigela de arroz que desce fácil."
+        ],
+        "de": [
+          "Knusprige Tempura wird bergweise gestapelt, eine große, sättigende Schale.",
+          "Bricht man das Tempura-Ei mit weichem Kern auf, läuft das Eigelb in den Reis und macht ihn reichhaltiger.",
+          "Übergossene Tare macht daraus eine Reisschale, die leicht hinuntergeht."
+        ],
+        "ru": [
+          "Хрустящую тэмпуру кладут горкой, и порция получается большой и сытной.",
+          "Если разломить тэмпуру из яйца всмятку, желток стекает в рис и добавляет насыщенности.",
+          "Политый соус тарэ делает миску простой и очень подходящей к рису."
+        ],
+        "cs": [
+          "Křupavá tempura je navršená vysoko, takže miska je velká a sytá.",
+          "Když rozlomíte tempuru z vejce naměkko, žloutek steče do rýže a přidá na plnosti.",
+          "Přelitá omáčka tare dělá z misky snadné jídlo, které se k rýži hodí."
+        ],
+        "pl": [
+          "Chrupiąca tempura jest ułożona wysoko, więc miska jest duża i sycąca.",
+          "Po rozbiciu tempury z jajka na miękko żółtko spływa do ryżu i dodaje bogactwa.",
+          "Polany sos tare sprawia, że to prosta miska, która świetnie pasuje do ryżu."
+        ],
+        "el": [
+          "Η τραγανή τεμπούρα στοιβάζεται ψηλά, κάνοντας ένα μεγάλο, χορταστικό μπολ.",
+          "Όταν σπάσεις την τεμπούρα από μελάτο αυγό, ο κρόκος κυλά στο ρύζι και το κάνει πιο πλούσιο.",
+          "Η σάλτσα τάρε από πάνω το κάνει ένα απλό μπολ που ταιριάζει πολύ με το ρύζι."
+        ],
+        "tr": [
+          "Çıtır tempura yüksek bir yığın hâlinde konuyor, kâse büyük ve doyurucu.",
+          "Rafadan yumurta tempurasını kırınca sarısı pilava akıyor ve zenginlik katıyor.",
+          "Üstüne dökülen tare sosu kâseyi pilavla çok iyi giden, kolay bir yemek yapıyor."
+        ],
+        "nl": [
+          "Knapperige tempura ligt hoog opgestapeld, dus het is een grote, vullende kom.",
+          "Breek je de tempura van zachtgekookt ei, dan loopt de dooier door de rijst en wordt het voller.",
+          "De overgegoten tare maakt er een makkelijke kom van die goed bij rijst past."
+        ],
+        "da": [
+          "Sprød tempura stables højt, så skålen er stor og mættende.",
+          "Når man bryder tempuraen af blødkogt æg, løber blommen ned i risen og giver fylde.",
+          "Den overhældte tare gør det til en nem skål, der passer godt til ris."
+        ],
+        "nb": [
+          "Sprø tempura stables høyt, så bollen er stor og mettende.",
+          "Når man bryter tempuraen av bløtkokt egg, renner plommen ned i risen og gir fylde.",
+          "Den overhelte taren gjør det til en enkel bolle som passer godt til ris."
+        ],
+        "sv": [
+          "Krispig tempura staplas högt, så skålen blir stor och mättande.",
+          "När man bryter tempuran av löskokt ägg rinner gulan ner i riset och ger fyllighet.",
+          "Den påhällda taren gör det till en enkel skål som passar bra till ris."
+        ],
+        "fi": [
+          "Rapea tempura kasataan korkeaksi, joten kulho on suuri ja täyttävä.",
+          "Kun puolikypsän kananmunan tempuran rikkoo, keltuainen valuu riisiin ja tuo täyteläisyyttä.",
+          "Päälle kaadettu tare tekee siitä helpon kulhon, joka sopii hyvin riisin kanssa."
         ]
       },
       "signature": {
         "ja": "江戸前天丼",
         "en": "Edomae tendon",
-        "ko": "에도마에 텐동"
+        "ko": "에도마에 텐동",
+        "zh-Hans": "江户前天妇罗盖饭",
+        "zh-Hant": "江戶前天丼",
+        "th": "เท็นด้งสไตล์เอโดะมาเอะ",
+        "vi": "Tendon kiểu Edomae",
+        "id": "Tendon Edomae",
+        "es": "Tendon al estilo Edomae",
+        "fr": "Tendon façon Edomae",
+        "it": "Tendon in stile Edomae",
+        "pt-BR": "Tendon estilo Edomae",
+        "de": "Tendon nach Edomae-Art",
+        "ru": "Тэндон в стиле эдомаэ",
+        "cs": "Tendon ve stylu edomae",
+        "pl": "Tendon w stylu edomae",
+        "el": "Τεντόν σε στιλ εντομαέ",
+        "tr": "Edomae usulü tendon",
+        "nl": "Tendon in edomae-stijl",
+        "da": "Tendon i edomae-stil",
+        "nb": "Tendon i edomae-stil",
+        "sv": "Tendon i edomae-stil",
+        "fi": "Edomae-tyylinen tendon"
       },
       "sources": [
         "https://www.timeout.com/tokyo/restaurants/kaneko-hannosuke",
@@ -382,12 +1537,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "蕎麦",
         "en": "Soba",
-        "ko": "소바"
+        "ko": "소바",
+        "zh-Hans": "荞麦面",
+        "zh-Hant": "蕎麥麵",
+        "th": "โซบะ",
+        "vi": "Soba",
+        "id": "Soba",
+        "es": "Soba",
+        "fr": "Soba",
+        "it": "Soba",
+        "pt-BR": "Soba",
+        "de": "Soba",
+        "ru": "Соба",
+        "cs": "Soba",
+        "pl": "Soba",
+        "el": "Σόμπα",
+        "tr": "Soba",
+        "nl": "Soba",
+        "da": "Soba",
+        "nb": "Soba",
+        "sv": "Soba",
+        "fi": "Soba"
       },
       "symbol": "leaf.fill",
       "address": "東京都千代田区神田淡路町2-10",
@@ -411,12 +1606,137 @@
           "The noodles are faintly green, thin and smooth, between firm and soft.",
           "The dipping sauce is concentrated, strong in both soy and sweetness.",
           "The duck broth carries deep, meaty savoriness."
+        ],
+        "ja": [
+          "麺はほんのり緑がかった細打ちで、硬さと柔らかさの間のなめらかさ。",
+          "つゆは濃く煮詰められ、醤油の味と甘みがどちらも強い。",
+          "鴨のつゆは肉の旨みが濃く出ている。"
+        ],
+        "zh-Hans": [
+          "面条微微泛绿，细而顺滑，软硬适中。",
+          "蘸汁熬得浓，酱油味和甜味都很重。",
+          "鸭肉蘸汁里肉的鲜味浓浓地熬了出来。"
+        ],
+        "zh-Hant": [
+          "麵條微微泛綠，細而滑順，軟硬適中。",
+          "沾汁熬得濃，醬油味和甜味都很重。",
+          "鴨肉沾汁裡肉的鮮味濃濃地熬了出來。"
+        ],
+        "th": [
+          "เส้นสีเขียวอ่อนๆ เส้นเล็กและลื่น อยู่ระหว่างแน่นกับนุ่ม",
+          "น้ำจิ้มเคี่ยวจนเข้มข้น ทั้งรสโชยุและความหวานแรง",
+          "น้ำซุปเป็ดได้รสอูมามิของเนื้อออกมาเข้มข้น"
+        ],
+        "vi": [
+          "Sợi mì hơi ánh xanh, mảnh và trơn, nằm giữa chắc và mềm.",
+          "Nước chấm cô đặc, vị xì dầu và vị ngọt đều mạnh.",
+          "Nước dùng vịt đậm vị thịt."
+        ],
+        "id": [
+          "Minya agak kehijauan, tipis dan licin, di antara kenyal dan lembut.",
+          "Saus celupnya pekat, kuat baik rasa kecap maupun manisnya.",
+          "Kuah bebeknya membawa gurih daging yang dalam."
+        ],
+        "es": [
+          "Los fideos, ligeramente verdosos, son finos y lisos, entre firmes y tiernos.",
+          "La salsa para mojar está concentrada, fuerte tanto en soja como en dulzor.",
+          "El caldo de pato tiene un sabor cárnico profundo."
+        ],
+        "fr": [
+          "Les nouilles, légèrement verdâtres, sont fines et lisses, entre fermes et tendres.",
+          "La sauce à tremper est concentrée, marquée à la fois par le soja et le sucré.",
+          "Le bouillon de canard a une saveur de viande profonde."
+        ],
+        "it": [
+          "I noodles, leggermente verdi, sono sottili e lisci, tra il sodo e il morbido.",
+          "La salsa per intingere è concentrata, decisa sia nella soia sia nella dolcezza.",
+          "Il brodo d'anatra ha un sapore di carne profondo."
+        ],
+        "pt-BR": [
+          "O macarrão, levemente esverdeado, é fino e liso, entre firme e macio.",
+          "O molho de mergulhar é concentrado, forte tanto no shoyu quanto no doce.",
+          "O caldo de pato tem um sabor de carne profundo."
+        ],
+        "de": [
+          "Die Nudeln sind leicht grünlich, dünn und glatt, zwischen fest und weich.",
+          "Die Dip-Sauce ist konzentriert, kräftig in Sojasauce wie in Süße.",
+          "Die Entenbrühe hat einen tiefen, fleischigen Geschmack."
+        ],
+        "ru": [
+          "Лапша слегка зеленоватая, тонкая и гладкая, нечто среднее между упругой и мягкой.",
+          "Соус для макания концентрированный, с сильным вкусом соевого соуса и сладостью.",
+          "Утиный бульон несёт глубокий мясной вкус."
+        ],
+        "cs": [
+          "Nudle jsou lehce nazelenalé, tenké a hladké, něco mezi pevnými a měkkými.",
+          "Omáčka k namáčení je koncentrovaná, se silnou chutí sójové omáčky i sladkosti.",
+          "Kachní vývar má hlubokou masovou chuť."
+        ],
+        "pl": [
+          "Makaron jest lekko zielonkawy, cienki i gładki, coś między jędrnym a miękkim.",
+          "Sos do maczania jest skoncentrowany, mocny zarówno w sosie sojowym, jak i słodyczy.",
+          "Wywar z kaczki ma głęboki, mięsny smak."
+        ],
+        "el": [
+          "Τα νουντλς είναι ελαφρώς πρασινωπά, λεπτά και λεία, ανάμεσα σε σφιχτά και μαλακά.",
+          "Η σάλτσα για βούτηγμα είναι συμπυκνωμένη, έντονη και σε σόγια και σε γλύκα.",
+          "Ο ζωμός πάπιας έχει βαθιά, κρεατένια νοστιμιά."
+        ],
+        "tr": [
+          "Erişteler hafif yeşilimsi, ince ve pürüzsüz; sertle yumuşak arasında.",
+          "Batırma sosu koyu; hem soya sosu hem tatlılık güçlü.",
+          "Ördek suyu derin, etli bir lezzet taşıyor."
+        ],
+        "nl": [
+          "De noedels zijn licht groenig, dun en glad, tussen stevig en zacht in.",
+          "De dipsaus is geconcentreerd, sterk in zowel sojasaus als zoetheid.",
+          "De eendenbouillon heeft een diepe, vlezige hartigheid."
+        ],
+        "da": [
+          "Nudlerne er let grønlige, tynde og glatte, mellem faste og bløde.",
+          "Dyppesaucen er koncentreret, kraftig i både soja og sødme.",
+          "Andebouillonen har en dyb, kødfuld smag."
+        ],
+        "nb": [
+          "Nudlene er svakt grønnlige, tynne og glatte, mellom faste og myke.",
+          "Dyppesausen er konsentrert, kraftig i både soya og sødme.",
+          "Andekraften har en dyp, kjøttfull smak."
+        ],
+        "sv": [
+          "Nudlarna är svagt grönaktiga, tunna och släta, mellan fasta och mjuka.",
+          "Doppsåsen är koncentrerad, kraftig i både soja och sötma.",
+          "Ankbuljongen har en djup, köttig smak."
+        ],
+        "fi": [
+          "Nuudelit ovat hieman vihertäviä, ohuita ja sileitä, napakan ja pehmeän väliltä.",
+          "Dippikastike on tiivis ja voimakas sekä soijan että makeuden osalta.",
+          "Ankkaliemessä on syvä, lihaisa maku."
         ]
       },
       "signature": {
         "ja": "せいろうそば",
         "en": "Seiro soba",
-        "ko": "세이로 소바"
+        "ko": "세이로 소바",
+        "zh-Hans": "蒸笼荞麦面",
+        "zh-Hant": "蒸籠蕎麥麵",
+        "th": "เซย์โระโซบะ",
+        "vi": "Seiro soba",
+        "id": "Seiro soba",
+        "es": "Seiro soba",
+        "fr": "Seiro soba",
+        "it": "Seiro soba",
+        "pt-BR": "Seiro soba",
+        "de": "Seiro-Soba",
+        "ru": "Сэйро-соба",
+        "cs": "Seiro soba",
+        "pl": "Seiro soba",
+        "el": "Σεϊρό σόμπα",
+        "tr": "Seiro soba",
+        "nl": "Seiro-soba",
+        "da": "Seiro-soba",
+        "nb": "Seiro-soba",
+        "sv": "Seiro-soba",
+        "fi": "Seiro-soba"
       },
       "sources": [
         "https://www.yabusoba.net/",
@@ -436,12 +1756,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "蕎麦",
         "en": "Soba",
-        "ko": "소바"
+        "ko": "소바",
+        "zh-Hans": "荞麦面",
+        "zh-Hant": "蕎麥麵",
+        "th": "โซบะ",
+        "vi": "Soba",
+        "id": "Soba",
+        "es": "Soba",
+        "fr": "Soba",
+        "it": "Soba",
+        "pt-BR": "Soba",
+        "de": "Soba",
+        "ru": "Соба",
+        "cs": "Soba",
+        "pl": "Soba",
+        "el": "Σόμπα",
+        "tr": "Soba",
+        "nl": "Soba",
+        "da": "Soba",
+        "nb": "Soba",
+        "sv": "Soba",
+        "fi": "Soba"
       },
       "symbol": "leaf.fill",
       "address": "東京都千代田区神田須田町1-13",
@@ -465,12 +1825,137 @@
           "Hand-cut noodles are springy and slide down easily.",
           "The dipping sauce is dark and slightly strong, built on bonito.",
           "Tempura soba with a large prawn is often praised for its crisp fry."
+        ],
+        "ja": [
+          "手打ちの麺は弾力のある歯ごたえで、喉ごしがいい。",
+          "つゆは色が濃く、味はやや強めで、カツオの香りが中心。",
+          "大きな海老天をのせたそばも、衣がサクッとしているという声が多い。"
+        ],
+        "zh-Hans": [
+          "手打面条有弹性，顺滑好入喉。",
+          "蘸汁颜色深，味道略重，以鲣鱼香为主。",
+          "放着大只炸虾的荞麦面也常被称赞炸衣酥脆。"
+        ],
+        "zh-Hant": [
+          "手打麵條有彈性，滑順好入喉。",
+          "沾汁顏色深，味道略重，以鰹魚香為主。",
+          "放著大隻炸蝦的蕎麥麵也常被稱讚炸衣酥脆。"
+        ],
+        "th": [
+          "เส้นนวดมือเด้งและไหลลงคอง่าย",
+          "น้ำจิ้มสีเข้ม รสค่อนข้างจัด มีกลิ่นปลาโอเป็นหลัก",
+          "โซบะเทมปุระกุ้งตัวใหญ่ก็ได้รับคำชมบ่อยว่าแป้งกรอบ"
+        ],
+        "vi": [
+          "Sợi mì cắt tay dai và trôi xuống dễ dàng.",
+          "Nước chấm màu sẫm, vị hơi đậm, chủ đạo là hương cá ngừ khô.",
+          "Soba tempura với con tôm lớn cũng hay được khen lớp chiên giòn."
+        ],
+        "id": [
+          "Mi buatan tangan terasa kenyal dan mudah ditelan.",
+          "Saus celupnya gelap dan agak kuat, berpusat pada aroma cakalang.",
+          "Soba tempura dengan udang besar juga sering dipuji karena gorengannya renyah."
+        ],
+        "es": [
+          "Los fideos cortados a mano son elásticos y se deslizan con facilidad.",
+          "La salsa para mojar es oscura y algo fuerte, con base de bonito.",
+          "La soba con tempura de langostino grande recibe muchos elogios por su fritura crujiente."
+        ],
+        "fr": [
+          "Les nouilles coupées à la main sont élastiques et glissent facilement.",
+          "La sauce à tremper est foncée et un peu forte, bâtie sur la bonite.",
+          "La soba à la tempura de grosse crevette est souvent saluée pour sa friture croustillante."
+        ],
+        "it": [
+          "I noodles tagliati a mano sono elastici e scivolano giù con facilità.",
+          "La salsa per intingere è scura e un po' decisa, a base di bonito.",
+          "La soba con tempura di gambero grande è spesso lodata per la frittura croccante."
+        ],
+        "pt-BR": [
+          "O macarrão cortado à mão é elástico e desce com facilidade.",
+          "O molho de mergulhar é escuro e um pouco forte, com base de bonito.",
+          "A soba com tempura de camarão grande é muito elogiada pela fritura crocante."
+        ],
+        "de": [
+          "Handgeschnittene Nudeln sind elastisch und gleiten leicht hinunter.",
+          "Die Dip-Sauce ist dunkel und etwas kräftig, aufgebaut auf Bonito.",
+          "Tempura-Soba mit großer Garnele wird oft für den knusprigen Ausbackteig gelobt."
+        ],
+        "ru": [
+          "Лапша ручной нарезки упругая и легко проскальзывает.",
+          "Соус для макания тёмный и немного крепкий, на основе бонито.",
+          "Собу с тэмпурой из крупной креветки часто хвалят за хрустящую жарку."
+        ],
+        "cs": [
+          "Ručně krájené nudle jsou pružné a snadno kloužou.",
+          "Omáčka k namáčení je tmavá a trochu silná, postavená na bonitu.",
+          "Sobu s tempurou z velké krevety často chválí za křupavé osmažení."
+        ],
+        "pl": [
+          "Ręcznie krojony makaron jest sprężysty i łatwo wpada.",
+          "Sos do maczania jest ciemny i nieco mocny, oparty na bonito.",
+          "Sobę z tempurą z dużej krewetki często chwali się za chrupiące smażenie."
+        ],
+        "el": [
+          "Τα κομμένα στο χέρι νουντλς είναι ελαστικά και γλιστρούν εύκολα.",
+          "Η σάλτσα για βούτηγμα είναι σκούρα και λίγο έντονη, με βάση το μπονίτο.",
+          "Η σόμπα με τεμπούρα από μεγάλη γαρίδα επαινείται συχνά για το τραγανό τηγάνισμα."
+        ],
+        "tr": [
+          "Elle kesilen erişteler esnek ve kolayca kayıyor.",
+          "Batırma sosu koyu renkli ve biraz sert, palamut temelli.",
+          "İri karides tempuralı soba da çıtır kızartmasıyla sık sık övülüyor."
+        ],
+        "nl": [
+          "Met de hand gesneden noedels zijn veerkrachtig en glijden makkelijk naar binnen.",
+          "De dipsaus is donker en wat sterk, op basis van bonito.",
+          "Soba met tempura van een grote garnaal wordt vaak geprezen om het knapperige frituren."
+        ],
+        "da": [
+          "Håndskårne nudler er spændstige og glider let ned.",
+          "Dyppesaucen er mørk og lidt kraftig, bygget på bonito.",
+          "Soba med tempura af en stor reje roses ofte for den sprøde stegning."
+        ],
+        "nb": [
+          "Håndskårne nudler er spenstige og glir lett ned.",
+          "Dyppesausen er mørk og litt kraftig, bygd på bonito.",
+          "Soba med tempura av en stor reke får ofte ros for den sprø stekingen."
+        ],
+        "sv": [
+          "Handskurna nudlar är spänstiga och glider lätt ner.",
+          "Doppsåsen är mörk och lite kraftig, byggd på bonito.",
+          "Soba med tempura av en stor räka får ofta beröm för den krispiga friteringen."
+        ],
+        "fi": [
+          "Käsin leikatut nuudelit ovat joustavia ja liukuvat helposti alas.",
+          "Dippikastike on tumma ja hieman voimakas, bonitoon pohjautuva.",
+          "Isolla katkaraputempuralla tarjottua sobaa kehutaan usein rapeasta paistosta."
         ]
       },
       "signature": {
         "ja": "もりそば",
         "en": "Mori soba",
-        "ko": "모리소바"
+        "ko": "모리소바",
+        "zh-Hans": "笊篱荞麦面",
+        "zh-Hant": "竹篩蕎麥麵",
+        "th": "โมริโซบะ",
+        "vi": "Mori soba",
+        "id": "Mori soba",
+        "es": "Mori soba",
+        "fr": "Mori soba",
+        "it": "Mori soba",
+        "pt-BR": "Mori soba",
+        "de": "Mori-Soba",
+        "ru": "Мори-соба",
+        "cs": "Mori soba",
+        "pl": "Mori soba",
+        "el": "Μόρι σόμπα",
+        "tr": "Mori soba",
+        "nl": "Mori-soba",
+        "da": "Mori-soba",
+        "nb": "Mori-soba",
+        "sv": "Mori-soba",
+        "fi": "Mori-soba"
       },
       "sources": [
         "https://visit-chiyoda.tokyo/app/spot/detail/359",
@@ -490,12 +1975,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "とんかつ",
         "en": "Tonkatsu",
-        "ko": "돈카츠"
+        "ko": "돈카츠",
+        "zh-Hans": "炸猪排",
+        "zh-Hant": "炸豬排",
+        "th": "ทงคัตสึ",
+        "vi": "Tonkatsu",
+        "id": "Tonkatsu",
+        "es": "Tonkatsu",
+        "fr": "Tonkatsu",
+        "it": "Tonkatsu",
+        "pt-BR": "Tonkatsu",
+        "de": "Tonkatsu",
+        "ru": "Тонкацу",
+        "cs": "Tonkacu",
+        "pl": "Tonkatsu",
+        "el": "Τονκάτσου",
+        "tr": "Tonkatsu",
+        "nl": "Tonkatsu",
+        "da": "Tonkatsu",
+        "nb": "Tonkatsu",
+        "sv": "Tonkatsu",
+        "fi": "Tonkatsu"
       },
       "symbol": "frying.pan.fill",
       "address": "東京都杉並区成田東4-33-9",
@@ -520,12 +2045,137 @@
           "Fried at a low temperature, the coating stays pale and crisp without greasiness.",
           "Cooked just to a blush of pink, the pork is very tender and moist.",
           "The fat is light enough that many suggest salt rather than sauce."
+        ],
+        "ja": [
+          "低温で揚げるので衣は白く、油っぽくなくサクッとしている。",
+          "断面がうっすらピンク色になる程度に火を入れ、肉はとても柔らかくしっとり。",
+          "脂が重くないので、ソースより塩で食べるのを勧める声が多い。"
+        ],
+        "zh-Hans": [
+          "低温油炸，面衣洁白，酥脆而不油腻。",
+          "只炸到切面泛着淡粉色，肉质非常软嫩多汁。",
+          "脂肪不厚重，很多人建议蘸盐而不是酱汁。"
+        ],
+        "zh-Hant": [
+          "低溫油炸，麵衣潔白，酥脆而不油膩。",
+          "只炸到切面泛著淡粉色，肉質非常軟嫩多汁。",
+          "脂肪不厚重，很多人建議沾鹽而不是醬汁。"
+        ],
+        "th": [
+          "ทอดที่อุณหภูมิต่ำ แป้งจึงขาวและกรอบโดยไม่อมน้ำมัน",
+          "ทอดให้สุกแค่พอมีสีชมพูอ่อนที่หน้าตัด เนื้อจึงนุ่มและชุ่มฉ่ำมาก",
+          "ไขมันไม่หนัก หลายคนจึงแนะนำให้จิ้มเกลือมากกว่าซอส"
+        ],
+        "vi": [
+          "Chiên ở nhiệt độ thấp nên lớp áo trắng, giòn mà không ngấy dầu.",
+          "Chỉ chín tới khi mặt cắt còn ửng hồng, thịt rất mềm và mọng.",
+          "Mỡ không nặng nên nhiều người khuyên chấm muối thay vì sốt."
+        ],
+        "id": [
+          "Digoreng pada suhu rendah, balutannya tetap pucat dan renyah tanpa berminyak.",
+          "Dimasak hanya sampai irisannya merah muda tipis, dagingnya sangat empuk dan lembap.",
+          "Lemaknya ringan, jadi banyak yang menyarankan garam ketimbang saus."
+        ],
+        "es": [
+          "Frito a baja temperatura, el rebozado queda pálido y crujiente, sin grasa.",
+          "Cocinado justo hasta un toque rosado, el cerdo queda muy tierno y jugoso.",
+          "La grasa es tan ligera que muchos recomiendan sal en lugar de salsa."
+        ],
+        "fr": [
+          "Frit à basse température, l'enrobage reste pâle et croustillant, sans gras.",
+          "Cuit juste jusqu'à un rosé léger, le porc est très tendre et moelleux.",
+          "Le gras est assez léger pour que beaucoup conseillent le sel plutôt que la sauce."
+        ],
+        "it": [
+          "Fritto a bassa temperatura, l'impanatura resta chiara e croccante senza untuosità.",
+          "Cotto appena fino a un velo di rosa, il maiale è tenerissimo e succoso.",
+          "Il grasso è così leggero che molti consigliano il sale anziché la salsa."
+        ],
+        "pt-BR": [
+          "Frito em temperatura baixa, o empanado fica claro e crocante, sem gordura.",
+          "Cozido só até um tom rosado, o porco fica muito macio e suculento.",
+          "A gordura é leve o bastante para muitos sugerirem sal em vez de molho."
+        ],
+        "de": [
+          "Bei niedriger Temperatur frittiert, bleibt die Panade hell und knusprig ohne Fettigkeit.",
+          "Nur bis zu einem Hauch Rosa gegart, ist das Schweinefleisch sehr zart und saftig.",
+          "Das Fett ist so leicht, dass viele Salz statt Sauce empfehlen."
+        ],
+        "ru": [
+          "Обжаренная при низкой температуре панировка остаётся светлой и хрустящей, без жирности.",
+          "Свинина приготовлена лишь до розоватого оттенка, поэтому очень нежная и сочная.",
+          "Жир такой лёгкий, что многие советуют есть с солью, а не с соусом."
+        ],
+        "cs": [
+          "Smažený při nízké teplotě zůstává obal světlý a křupavý, bez mastnoty.",
+          "Vepřové je propečené jen do růžova, takže je velmi měkké a šťavnaté.",
+          "Tuk je tak lehký, že mnozí doporučují sůl místo omáčky."
+        ],
+        "pl": [
+          "Smażona w niskiej temperaturze panierka pozostaje jasna i chrupiąca, bez tłustości.",
+          "Wieprzowina jest dopieczona tylko do różowości, więc jest bardzo miękka i soczysta.",
+          "Tłuszcz jest tak lekki, że wielu poleca sól zamiast sosu."
+        ],
+        "el": [
+          "Τηγανισμένη σε χαμηλή θερμοκρασία, η κρούστα μένει ανοιχτόχρωμη και τραγανή, χωρίς λιπαρότητα.",
+          "Το χοιρινό ψήνεται μόνο ως ένα ροζ τόνο, έτσι είναι πολύ τρυφερό και ζουμερό.",
+          "Το λίπος είναι τόσο ελαφρύ που πολλοί προτείνουν αλάτι αντί για σάλτσα."
+        ],
+        "tr": [
+          "Düşük ısıda kızartıldığı için kaplaması açık renkli ve yağsız biçimde çıtır kalıyor.",
+          "Domuz eti yalnızca hafif pembe kalacak kadar pişirildiğinden çok yumuşak ve nemli.",
+          "Yağı o kadar hafif ki birçok kişi sos yerine tuzla yemeyi öneriyor."
+        ],
+        "nl": [
+          "Op lage temperatuur gefrituurd blijft de korst licht van kleur en knapperig, zonder vettigheid.",
+          "Het varkensvlees is maar net tot roze gegaard, dus heel mals en sappig.",
+          "Het vet is zo licht dat velen zout aanraden in plaats van saus."
+        ],
+        "da": [
+          "Stegt ved lav temperatur forbliver paneringen lys og sprød uden fedtethed.",
+          "Svinekødet er kun tilberedt til en rosa tone, så det er meget mørt og saftigt.",
+          "Fedtet er så let, at mange anbefaler salt frem for sauce."
+        ],
+        "nb": [
+          "Stekt på lav temperatur holder paneringen seg lys og sprø uten fettethet.",
+          "Svinekjøttet er bare tilberedt til en rosa tone, så det er svært mørt og saftig.",
+          "Fettet er så lett at mange anbefaler salt framfor saus."
+        ],
+        "sv": [
+          "Friterat på låg temperatur förblir paneringen ljus och krispig utan flottighet.",
+          "Fläsket är bara tillagat till en rosa ton, så det är mycket mört och saftigt.",
+          "Fettet är så lätt att många rekommenderar salt i stället för sås."
+        ],
+        "fi": [
+          "Matalassa lämpötilassa paistettuna kuorrute pysyy vaaleana ja rapeana ilman rasvaisuutta.",
+          "Porsas kypsennetään vain vaaleanpunaiseksi, joten se on hyvin mureaa ja mehevää.",
+          "Rasva on niin kevyttä, että moni suosittelee suolaa kastikkeen sijaan."
         ]
       },
       "signature": {
         "ja": "シャ豚ブリアン",
         "en": "Sha-ton-briand (thick pork tenderloin cutlet)",
-        "ko": "샤톤브리앙 (두툼한 안심 카츠)"
+        "ko": "샤톤브리앙 (두툼한 안심 카츠)",
+        "zh-Hans": "夏多布里昂猪排（厚切里脊）",
+        "zh-Hant": "夏多布里昂豬排（厚切腰內肉）",
+        "th": "ชาตงบรีอองต์ (ทงคัตสึสันในหมูชิ้นหนา)",
+        "vi": "Sha-ton-briand (cốt lết thăn heo dày)",
+        "id": "Sha-ton-briand (katsu has dalam babi tebal)",
+        "es": "Sha-ton-briand (filete de solomillo de cerdo grueso)",
+        "fr": "Sha-ton-briand (filet mignon de porc pané épais)",
+        "it": "Sha-ton-briand (cotoletta spessa di filetto di maiale)",
+        "pt-BR": "Sha-ton-briand (filé-mignon suíno empanado grosso)",
+        "de": "Sha-ton-briand (dickes Schweinefilet-Schnitzel)",
+        "ru": "Ша-тон-бриан (толстая котлета из свиной вырезки)",
+        "cs": "Sha-ton-briand (silný řízek z vepřové panenky)",
+        "pl": "Sha-ton-briand (gruby kotlet z polędwiczki wieprzowej)",
+        "el": "Σα-τον-μπριάν (χοντρή κοτολέτα από χοιρινό φιλέτο)",
+        "tr": "Sha-ton-briand (kalın domuz bonfile kotlet)",
+        "nl": "Sha-ton-briand (dikke kotelet van varkenshaas)",
+        "da": "Sha-ton-briand (tyk kotelet af svinemørbrad)",
+        "nb": "Sha-ton-briand (tykk kotelett av svinefilet)",
+        "sv": "Sha-ton-briand (tjock kotlett av fläskfilé)",
+        "fi": "Sha-ton-briand (paksu porsaanfileeleike)"
       },
       "sources": [
         "https://retty.me/restaurant/100001492554/",
@@ -544,12 +2194,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "とんかつ（カツレツ）",
         "en": "Tonkatsu (katsuretsu)",
-        "ko": "돈카츠 (가쓰레쓰)"
+        "ko": "돈카츠 (가쓰레쓰)",
+        "zh-Hans": "炸猪排（日式炸肉排）",
+        "zh-Hant": "炸豬排（日式炸肉排）",
+        "th": "ทงคัตสึ (คัตสึเร็ตสึ)",
+        "vi": "Tonkatsu (katsuretsu)",
+        "id": "Tonkatsu (katsuretsu)",
+        "es": "Tonkatsu (katsuretsu)",
+        "fr": "Tonkatsu (katsuretsu)",
+        "it": "Tonkatsu (katsuretsu)",
+        "pt-BR": "Tonkatsu (katsuretsu)",
+        "de": "Tonkatsu (Katsuretsu)",
+        "ru": "Тонкацу (кацурэцу)",
+        "cs": "Tonkacu (kacureccu)",
+        "pl": "Tonkatsu (katsuretsu)",
+        "el": "Τονκάτσου (κατσουρέτσου)",
+        "tr": "Tonkatsu (katsuretsu)",
+        "nl": "Tonkatsu (katsuretsu)",
+        "da": "Tonkatsu (katsuretsu)",
+        "nb": "Tonkatsu (katsuretsu)",
+        "sv": "Tonkatsu (katsuretsu)",
+        "fi": "Tonkatsu (katsuretsu)"
       },
       "symbol": "frying.pan.fill",
       "address": "東京都台東区上野3-23-3",
@@ -574,12 +2264,137 @@
           "The loin is trimmed of all fat, leaving lean meat as tender as fillet.",
           "It is fried slowly from a low temperature in lard rendered from that fat, so the coating is thin and light.",
           "It eats clean rather than greasy, with a clear taste of lean pork."
+        ],
+        "ja": [
+          "ロースの脂身をすべて取り除き、ヒレのように赤身だけが残ってとても柔らかい。",
+          "その脂身から取ったラードで低温からじっくり揚げ、衣は薄く軽い。",
+          "脂っこさがなくあっさりしていて、赤身の味がはっきりしている。"
+        ],
+        "zh-Hans": [
+          "把里脊的肥肉全部剔除，只留下像菲力一样的瘦肉，非常软嫩。",
+          "用剔下的肥肉炼成的猪油，从低温开始慢慢炸，面衣薄而轻。",
+          "毫无油腻感，清爽，瘦肉的味道鲜明。"
+        ],
+        "zh-Hant": [
+          "把里肌的肥肉全部剔除，只留下像腰內肉一樣的瘦肉，非常軟嫩。",
+          "用剔下的肥肉煉成的豬油，從低溫開始慢慢炸，麵衣薄而輕。",
+          "毫無油膩感，清爽，瘦肉的味道鮮明。"
+        ],
+        "th": [
+          "ตัดมันออกจากสันนอกจนหมด เหลือแต่เนื้อแดงที่นุ่มเหมือนสันใน",
+          "ทอดช้าๆ เริ่มจากอุณหภูมิต่ำในน้ำมันหมูที่เจียวจากมันส่วนนั้น แป้งจึงบางและเบา",
+          "ไม่เลี่ยน กินแล้วเบา และได้รสเนื้อแดงชัดเจน"
+        ],
+        "vi": [
+          "Thăn lưng được lọc hết mỡ, chỉ còn phần nạc mềm như thăn chuột.",
+          "Chiên chậm từ nhiệt độ thấp trong mỡ heo thắng từ chính phần mỡ đó, nên lớp áo mỏng và nhẹ.",
+          "Ăn thanh chứ không ngấy, vị thịt nạc rõ ràng."
+        ],
+        "id": [
+          "Has luar dibersihkan dari semua lemaknya, menyisakan daging merah yang empuk seperti has dalam.",
+          "Digoreng perlahan dari suhu rendah dalam lard dari lemak tersebut, sehingga balutannya tipis dan ringan.",
+          "Rasanya bersih, tidak berminyak, dengan rasa daging tanpa lemak yang jelas."
+        ],
+        "es": [
+          "El lomo se limpia de toda su grasa y queda solo carne magra, tierna como un solomillo.",
+          "Se fríe despacio, empezando a baja temperatura, en la manteca obtenida de esa grasa, así que el rebozado es fino y ligero.",
+          "Resulta limpio y nada grasiento, con un claro sabor a cerdo magro."
+        ],
+        "fr": [
+          "La longe est débarrassée de tout son gras, ne laissant qu'une viande maigre tendre comme un filet.",
+          "Elle est frite lentement, en partant d'une basse température, dans le saindoux tiré de ce gras, d'où un enrobage fin et léger.",
+          "Elle se mange nette plutôt que grasse, avec un goût franc de porc maigre."
+        ],
+        "it": [
+          "La lombata è privata di tutto il grasso, lasciando carne magra tenera come un filetto.",
+          "È fritta lentamente partendo da bassa temperatura nello strutto ricavato da quel grasso, così l'impanatura è sottile e leggera.",
+          "Risulta pulita e non unta, con un chiaro sapore di maiale magro."
+        ],
+        "pt-BR": [
+          "O lombo é limpo de toda a gordura, restando só carne magra, macia como filé-mignon.",
+          "É frito devagar, a partir de temperatura baixa, na banha tirada dessa gordura, por isso o empanado é fino e leve.",
+          "Fica limpo em vez de gorduroso, com sabor nítido de porco magro."
+        ],
+        "de": [
+          "Der Rücken wird von allem Fett befreit, übrig bleibt mageres Fleisch, zart wie Filet.",
+          "Es wird langsam ab niedriger Temperatur in Schmalz aus eben diesem Fett ausgebacken, daher ist die Panade dünn und leicht.",
+          "Es schmeckt klar statt fettig, mit deutlichem Geschmack von magerem Schweinefleisch."
+        ],
+        "ru": [
+          "С корейки срезают весь жир, остаётся постное мясо, нежное, как вырезка.",
+          "Её медленно жарят, начиная с низкой температуры, на смальце, вытопленном из этого жира, поэтому панировка тонкая и лёгкая.",
+          "Есть её легко, без жирности, с чистым вкусом постной свинины."
+        ],
+        "cs": [
+          "Z kotlety se odřízne všechen tuk a zůstane libové maso měkké jako panenka.",
+          "Smaží se pomalu od nízké teploty na sádle z toho tuku, takže obal je tenký a lehký.",
+          "Jí se čistě, ne mastně, s jasnou chutí libového vepřového."
+        ],
+        "pl": [
+          "Ze schabu usuwa się cały tłuszcz, zostaje chude mięso miękkie jak polędwica.",
+          "Smaży się go powoli od niskiej temperatury na smalcu wytopionym z tego tłuszczu, więc panierka jest cienka i lekka.",
+          "Je się go czysto, bez tłustości, z wyraźnym smakiem chudej wieprzowiny."
+        ],
+        "el": [
+          "Από το καρέ αφαιρείται όλο το λίπος και μένει άπαχο κρέας τρυφερό σαν φιλέτο.",
+          "Τηγανίζεται αργά, ξεκινώντας από χαμηλή θερμοκρασία, σε λαρδί από αυτό το λίπος, έτσι η κρούστα είναι λεπτή και ελαφριά.",
+          "Τρώγεται καθαρά, όχι λαδερά, με ξεκάθαρη γεύση άπαχου χοιρινού."
+        ],
+        "tr": [
+          "Pirzolanın bütün yağı alınıyor, geriye bonfile kadar yumuşak yağsız et kalıyor.",
+          "Bu yağdan eritilen domuz yağında düşük ısıdan başlayarak yavaşça kızartıldığı için kaplaması ince ve hafif.",
+          "Yağlı değil temiz yeniyor, yağsız domuz etinin tadı net."
+        ],
+        "nl": [
+          "Van de karbonade wordt al het vet verwijderd, zodat er mager vlees overblijft dat zo mals is als haas.",
+          "Het wordt langzaam vanaf lage temperatuur gefrituurd in reuzel van dat vet, dus de korst is dun en licht.",
+          "Het eet schoon in plaats van vettig, met een duidelijke smaak van mager varkensvlees."
+        ],
+        "da": [
+          "Al fedt skæres af kammen, så der kun er magert kød tilbage, mørt som mørbrad.",
+          "Det steges langsomt fra lav temperatur i svinefedt fra netop det fedt, så paneringen er tynd og let.",
+          "Det spises rent frem for fedtet, med en klar smag af magert svinekød."
+        ],
+        "nb": [
+          "Alt fett skjæres av svinekammen, så bare magert kjøtt blir igjen, mørt som indrefilet.",
+          "Det stekes sakte fra lav temperatur i smult av nettopp det fettet, så paneringen er tynn og lett.",
+          "Det spises rent heller enn fett, med en klar smak av magert svinekjøtt."
+        ],
+        "sv": [
+          "Allt fett skärs bort från karrén så att bara magert kött blir kvar, mört som filé.",
+          "Det friteras långsamt från låg temperatur i ister från just det fettet, så paneringen är tunn och lätt.",
+          "Det äts rent snarare än flottigt, med en klar smak av magert fläsk."
+        ],
+        "fi": [
+          "Porsaan selästä poistetaan kaikki rasva, ja jäljelle jää vähärasvainen liha, joka on mureaa kuin filee.",
+          "Se paistetaan hitaasti matalasta lämpötilasta alkaen tuosta rasvasta sulatetussa laardissa, joten kuorrute on ohut ja kevyt.",
+          "Se maistuu puhtaalta eikä rasvaiselta, ja vähärasvaisen porsaan maku on selkeä."
         ]
       },
       "signature": {
         "ja": "カツレツ",
         "en": "Katsuretsu (pork cutlet)",
-        "ko": "가쓰레쓰 (돈카츠)"
+        "ko": "가쓰레쓰 (돈카츠)",
+        "zh-Hans": "日式炸肉排",
+        "zh-Hant": "日式炸肉排",
+        "th": "คัตสึเร็ตสึ (หมูชุบเกล็ดขนมปังทอด)",
+        "vi": "Katsuretsu (cốt lết heo)",
+        "id": "Katsuretsu (kotelet babi)",
+        "es": "Katsuretsu (chuleta de cerdo empanada)",
+        "fr": "Katsuretsu (côtelette de porc panée)",
+        "it": "Katsuretsu (cotoletta di maiale)",
+        "pt-BR": "Katsuretsu (costeleta de porco empanada)",
+        "de": "Katsuretsu (paniertes Schweinekotelett)",
+        "ru": "Кацурэцу (свиная котлета)",
+        "cs": "Kacureccu (vepřový řízek)",
+        "pl": "Katsuretsu (kotlet wieprzowy)",
+        "el": "Κατσουρέτσου (χοιρινή κοτολέτα)",
+        "tr": "Katsuretsu (domuz kotlet)",
+        "nl": "Katsuretsu (varkenskotelet)",
+        "da": "Katsuretsu (svinekotelet)",
+        "nb": "Katsuretsu (svinekotelett)",
+        "sv": "Katsuretsu (fläskkotlett)",
+        "fi": "Katsuretsu (porsaanleike)"
       },
       "sources": [
         "https://tabelog.com/en/tokyo/A1311/A131101/13003587/",
@@ -598,12 +2413,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "焼き鳥（おまかせ）",
         "en": "Yakitori omakase",
-        "ko": "야키토리 오마카세"
+        "ko": "야키토리 오마카세",
+        "zh-Hans": "烤鸡串（主厨发办）",
+        "zh-Hant": "串燒（無菜單料理）",
+        "th": "ยากิโทริโอมากาเสะ",
+        "vi": "Yakitori omakase",
+        "id": "Yakitori omakase",
+        "es": "Yakitori omakase",
+        "fr": "Yakitori omakase",
+        "it": "Yakitori omakase",
+        "pt-BR": "Yakitori omakase",
+        "de": "Yakitori-Omakase",
+        "ru": "Якитори омакасе",
+        "cs": "Jakitori omakase",
+        "pl": "Yakitori omakase",
+        "el": "Γιακιτόρι ομακάσε",
+        "tr": "Yakitori omakase",
+        "nl": "Yakitori-omakase",
+        "da": "Yakitori-omakase",
+        "nb": "Yakitori-omakase",
+        "sv": "Yakitori-omakase",
+        "fi": "Yakitori-omakase"
       },
       "symbol": "flame.fill",
       "address": "東京都品川区上大崎2-14-12",
@@ -628,12 +2483,137 @@
           "Skewers are seared quickly over very hot charcoal, so they stay juicy.",
           "The liver has no gaminess and melts like butter.",
           "Reviews agree each cut is cooked to exactly the right point, keeping its texture."
+        ],
+        "ja": [
+          "とても強い炭火で短時間で焼くので、串ごとに肉汁がたっぷり残る。",
+          "レバーは臭みがなく、バターのようにとろける。",
+          "部位ごとに焼き加減を正確に合わせ、食感が生きているという声で一致している。"
+        ],
+        "zh-Hans": [
+          "在极旺的炭火上快速烤制，每串都保留大量肉汁。",
+          "鸡肝毫无腥味，像黄油一样化开。",
+          "评价一致认为每个部位的火候都恰到好处，口感鲜活。"
+        ],
+        "zh-Hant": [
+          "在極旺的炭火上快速烤製，每串都保留大量肉汁。",
+          "雞肝毫無腥味，像奶油一樣化開。",
+          "評價一致認為每個部位的火候都恰到好處，口感鮮活。"
+        ],
+        "th": [
+          "ย่างสั้นๆ บนถ่านที่ร้อนจัด ไม้ไหนๆ ก็ยังฉ่ำ",
+          "ตับไม่มีกลิ่นคาวและละลายเหมือนเนย",
+          "รีวิวเห็นตรงกันว่าแต่ละส่วนย่างได้พอดีเป๊ะ เนื้อสัมผัสยังคงอยู่"
+        ],
+        "vi": [
+          "Xiên được nướng nhanh trên than rất nóng nên vẫn giữ nhiều nước.",
+          "Gan không tanh và tan như bơ.",
+          "Đánh giá đều đồng ý mỗi phần được nướng đúng độ, giữ nguyên kết cấu."
+        ],
+        "id": [
+          "Tusukan dibakar sebentar di atas arang yang sangat panas, sehingga tetap juicy.",
+          "Hatinya tidak amis dan meleleh seperti mentega.",
+          "Ulasan sepakat setiap bagian dimasak tepat pada titiknya, teksturnya tetap terjaga."
+        ],
+        "es": [
+          "Las brochetas se marcan rápido sobre carbón muy caliente, así que quedan jugosas.",
+          "El hígado no tiene ningún regusto fuerte y se funde como mantequilla.",
+          "Las reseñas coinciden en que cada pieza está en su punto exacto y conserva su textura."
+        ],
+        "fr": [
+          "Les brochettes sont saisies rapidement sur un charbon très chaud et restent juteuses.",
+          "Le foie n'a aucun goût fort et fond comme du beurre.",
+          "Les avis s'accordent : chaque morceau est cuit au point exact et garde sa texture."
+        ],
+        "it": [
+          "Gli spiedini sono scottati rapidamente su carbone molto caldo, così restano succosi.",
+          "Il fegato non ha odori forti e si scioglie come burro.",
+          "Le recensioni concordano che ogni taglio è cotto al punto giusto e conserva la sua consistenza."
+        ],
+        "pt-BR": [
+          "Os espetos são selados rápido em carvão muito quente, por isso ficam suculentos.",
+          "O fígado não tem gosto forte e derrete como manteiga.",
+          "As avaliações concordam que cada corte está no ponto exato e mantém a textura."
+        ],
+        "de": [
+          "Die Spieße werden kurz über sehr heißer Holzkohle gegrillt und bleiben saftig.",
+          "Die Leber hat keinen strengen Geschmack und zergeht wie Butter.",
+          "Bewertungen sind sich einig, dass jedes Stück genau auf den Punkt gegart ist und seine Textur behält."
+        ],
+        "ru": [
+          "Шашлычки быстро обжаривают на очень горячих углях, поэтому они остаются сочными.",
+          "Печень без постороннего привкуса и тает, как масло.",
+          "Отзывы сходятся в том, что каждая часть приготовлена точно в нужный момент и сохраняет текстуру."
+        ],
+        "cs": [
+          "Špízy se krátce opékají nad velmi horkým uhlím, takže zůstávají šťavnaté.",
+          "Játra nemají pachuť a rozplývají se jako máslo.",
+          "Recenze se shodují, že každý kus je upečený přesně tak akorát a drží si texturu."
+        ],
+        "pl": [
+          "Szaszłyki opieka się krótko nad bardzo gorącym węglem, więc zostają soczyste.",
+          "Wątróbka nie ma obcego posmaku i rozpływa się jak masło.",
+          "Recenzje zgodnie mówią, że każda część jest upieczona dokładnie w punkt i zachowuje teksturę."
+        ],
+        "el": [
+          "Τα σουβλάκια ψήνονται γρήγορα σε πολύ καυτά κάρβουνα, έτσι μένουν ζουμερά.",
+          "Το συκώτι δεν έχει βαριά γεύση και λιώνει σαν βούτυρο.",
+          "Οι κριτικές συμφωνούν ότι κάθε κομμάτι ψήνεται ακριβώς όσο πρέπει και κρατά την υφή του."
+        ],
+        "tr": [
+          "Şişler çok kızgın kömürde kısa sürede pişirildiği için sulu kalıyor.",
+          "Ciğerin ağır kokusu yok ve tereyağı gibi eriyor.",
+          "Yorumlar her parçanın tam kıvamında pişirildiği ve dokusunu koruduğu konusunda hemfikir."
+        ],
+        "nl": [
+          "Spiesjes worden kort boven heel hete houtskool geschroeid, dus ze blijven sappig.",
+          "De lever heeft geen bijsmaak en smelt als boter.",
+          "Recensies zijn het erover eens dat elk deel precies goed gegaard is en zijn textuur houdt."
+        ],
+        "da": [
+          "Spyddene svitses hurtigt over meget varmt trækul, så de forbliver saftige.",
+          "Leveren har ingen bismag og smelter som smør.",
+          "Anmeldelserne er enige om, at hver udskæring er tilberedt præcis rigtigt og bevarer sin tekstur."
+        ],
+        "nb": [
+          "Spydene svies raskt over svært varmt trekull, så de holder seg saftige.",
+          "Leveren har ingen bismak og smelter som smør.",
+          "Anmeldelsene er enige om at hver del er tilberedt nøyaktig riktig og beholder teksturen."
+        ],
+        "sv": [
+          "Spetten bryns snabbt över mycket het träkol, så de förblir saftiga.",
+          "Levern har ingen bismak och smälter som smör.",
+          "Recensionerna är eniga om att varje del är tillagad precis rätt och behåller sin textur."
+        ],
+        "fi": [
+          "Vartaat ruskistetaan nopeasti hyvin kuumilla hiilillä, joten ne pysyvät mehukkaina.",
+          "Maksassa ei ole sivumakua, ja se sulaa kuin voi.",
+          "Arvioissa ollaan yhtä mieltä siitä, että jokainen pala on kypsennetty juuri oikeaan pisteeseen ja säilyttää rakenteensa."
         ]
       },
       "signature": {
         "ja": "おまかせ（レバー・砂肝・もも）",
         "en": "Omakase with liver, gizzard and thigh",
-        "ko": "오마카세 (간·모래집·넓적다리)"
+        "ko": "오마카세 (간·모래집·넓적다리)",
+        "zh-Hans": "主厨发办（鸡肝、鸡胗、鸡腿肉）",
+        "zh-Hant": "無菜單（雞肝、雞胗、雞腿肉）",
+        "th": "โอมากาเสะ (ตับ กึ๋น และสะโพก)",
+        "vi": "Omakase (gan, mề và đùi)",
+        "id": "Omakase (hati, ampela, dan paha)",
+        "es": "Omakase con hígado, molleja y muslo",
+        "fr": "Omakase avec foie, gésier et cuisse",
+        "it": "Omakase con fegato, ventriglio e coscia",
+        "pt-BR": "Omakase com fígado, moela e sobrecoxa",
+        "de": "Omakase mit Leber, Magen und Schenkel",
+        "ru": "Омакасе с печенью, желудками и бедром",
+        "cs": "Omakase s játry, žaludky a stehnem",
+        "pl": "Omakase z wątróbką, żołądkami i udkiem",
+        "el": "Ομακάσε με συκώτι, στομαχάκια και μπούτι",
+        "tr": "Ciğer, taşlık ve butla omakase",
+        "nl": "Omakase met lever, maagjes en dij",
+        "da": "Omakase med lever, kråse og lår",
+        "nb": "Omakase med lever, kråse og lår",
+        "sv": "Omakase med lever, krås och lår",
+        "fi": "Omakase maksalla, kivipiiralla ja reidellä"
       },
       "sources": [
         "https://www.timeout.com/tokyo/news/the-michelin-starred-torishiki-in-meguro-is-one-of-tokyos-best-yakitori-restaurants-122221",
@@ -652,12 +2632,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "うなぎ",
         "en": "Unagi (eel)",
-        "ko": "장어"
+        "ko": "장어",
+        "zh-Hans": "鳗鱼",
+        "zh-Hant": "鰻魚",
+        "th": "ปลาไหลญี่ปุ่น (อุนางิ)",
+        "vi": "Lươn Nhật (unagi)",
+        "id": "Unagi (belut)",
+        "es": "Unagi (anguila)",
+        "fr": "Unagi (anguille)",
+        "it": "Unagi (anguilla)",
+        "pt-BR": "Unagi (enguia)",
+        "de": "Unagi (Aal)",
+        "ru": "Унаги (угорь)",
+        "cs": "Unagi (úhoř)",
+        "pl": "Unagi (węgorz)",
+        "el": "Ουνάγκι (χέλι)",
+        "tr": "Unagi (yılanbalığı)",
+        "nl": "Unagi (paling)",
+        "da": "Unagi (ål)",
+        "nb": "Unagi (ål)",
+        "sv": "Unagi (ål)",
+        "fi": "Unagi (ankerias)"
       },
       "symbol": "flame.fill",
       "address": "東京都港区東麻布1-5-4",
@@ -682,12 +2702,137 @@
           "Edo-style, the eel is steamed to render fat before grilling, so it is light and very tender.",
           "The tare leans on soy aroma rather than sweetness, with a fragrant grilled finish.",
           "The unseasoned shirayaki shows the plain, clean taste of the eel itself."
+        ],
+        "ja": [
+          "江戸前式にまず蒸して脂を落としてから焼くので、あっさりしてとても柔らかい。",
+          "タレは甘さより醤油の香りが先に立ち、焼くときにしみた香りがいい。",
+          "タレを付けずに焼く白焼きは、うなぎ本来の味だけをすっきりと味わえる。"
+        ],
+        "zh-Hans": [
+          "按江户做法先蒸去油脂再烤，清爽且非常软嫩。",
+          "酱汁不以甜为主，酱油香在前，烤制时渗入的香气很好。",
+          "不刷酱汁的白烧只呈现鳗鱼本身干净的味道。"
+        ],
+        "zh-Hant": [
+          "按江戶做法先蒸去油脂再烤，清爽且非常軟嫩。",
+          "醬汁不以甜為主，醬油香在前，烤製時滲入的香氣很好。",
+          "不刷醬汁的白燒只呈現鰻魚本身乾淨的味道。"
+        ],
+        "th": [
+          "แบบเอโดะ นึ่งก่อนเพื่อให้มันออกแล้วจึงย่าง เนื้อจึงเบาและนุ่มมาก",
+          "ซอสทาเระเน้นกลิ่นโชยุมากกว่าความหวาน และกลิ่นที่ซึมเข้าตอนย่างหอมดี",
+          "ชิรายากิที่ย่างโดยไม่ทาซอสให้รสปลาไหลแท้ๆ อย่างสะอาด"
+        ],
+        "vi": [
+          "Theo kiểu Edo, lươn được hấp trước cho ra mỡ rồi mới nướng, nên thanh và rất mềm.",
+          "Sốt tare nghiêng về hương xì dầu hơn là ngọt, mùi thơm thấm vào khi nướng rất dễ chịu.",
+          "Shirayaki nướng không sốt cho thấy vị nguyên bản thanh sạch của lươn."
+        ],
+        "id": [
+          "Ala Edo, belut dikukus dulu untuk meluruhkan lemak sebelum dibakar, jadi ringan dan sangat lembut.",
+          "Saus tare lebih menonjolkan aroma kecap daripada manis, dengan wangi bakar yang meresap.",
+          "Shirayaki tanpa bumbu menampilkan rasa asli belut yang bersih."
+        ],
+        "es": [
+          "Al estilo Edo, la anguila se cuece al vapor para soltar grasa antes de asarla, así que queda ligera y muy tierna.",
+          "La salsa tare apuesta más por el aroma a soja que por el dulzor, con un final tostado fragante.",
+          "El shirayaki, asado sin salsa, muestra el sabor limpio y puro de la anguila."
+        ],
+        "fr": [
+          "À la mode d'Edo, l'anguille est d'abord cuite à la vapeur pour en ôter le gras, puis grillée : elle est légère et très tendre.",
+          "La sauce tare mise sur l'arôme de soja plutôt que sur le sucré, avec une finale grillée parfumée.",
+          "Le shirayaki, grillé sans sauce, révèle le goût net de l'anguille elle-même."
+        ],
+        "it": [
+          "Alla maniera di Edo, l'anguilla è cotta prima al vapore per sciogliere il grasso e poi grigliata, così è leggera e tenerissima.",
+          "La salsa tare punta più sull'aroma di soia che sulla dolcezza, con un finale grigliato profumato.",
+          "Lo shirayaki, grigliato senza salsa, mostra il gusto pulito dell'anguilla stessa."
+        ],
+        "pt-BR": [
+          "No estilo Edo, a enguia é cozida no vapor para soltar a gordura antes de ir à grelha, por isso fica leve e muito macia.",
+          "O molho tare puxa mais para o aroma de shoyu do que para o doce, com um final grelhado perfumado.",
+          "O shirayaki, grelhado sem molho, mostra o sabor limpo da própria enguia."
+        ],
+        "de": [
+          "Nach Edo-Art wird der Aal zuerst gedämpft, um Fett auszulösen, und dann gegrillt, daher ist er leicht und sehr zart.",
+          "Die Tare setzt eher auf Sojaduft als auf Süße, mit einem duftenden Grillaroma.",
+          "Das ungewürzte Shirayaki zeigt den klaren, reinen Geschmack des Aals selbst."
+        ],
+        "ru": [
+          "По-эдосски угря сначала готовят на пару, чтобы вытопить жир, а потом жарят, поэтому он лёгкий и очень нежный.",
+          "В соусе тарэ на первом плане аромат соевого соуса, а не сладость, с ароматным привкусом гриля.",
+          "Сираяки без соуса показывает простой чистый вкус самого угря."
+        ],
+        "cs": [
+          "Podle edského stylu se úhoř nejdřív napaří, aby pustil tuk, a pak griluje, takže je lehký a velmi měkký.",
+          "Omáčka tare stojí víc na vůni sójové omáčky než na sladkosti a má vonný grilovaný závěr.",
+          "Nedochucené širajaki ukazuje prostou, čistou chuť samotného úhoře."
+        ],
+        "pl": [
+          "W stylu edo węgorza najpierw gotuje się na parze, by wytopić tłuszcz, a potem grilluje, więc jest lekki i bardzo miękki.",
+          "Sos tare stawia bardziej na aromat sosu sojowego niż na słodycz, z aromatycznym grillowym finiszem.",
+          "Niedoprawione shirayaki pokazuje prosty, czysty smak samego węgorza."
+        ],
+        "el": [
+          "Στο στιλ του Έντο, το χέλι πρώτα αχνίζεται για να φύγει το λίπος και μετά ψήνεται, έτσι είναι ελαφρύ και πολύ τρυφερό.",
+          "Η σάλτσα τάρε στηρίζεται στο άρωμα της σόγιας περισσότερο από τη γλύκα, με αρωματικό ψητό φινίρισμα.",
+          "Το σιραγιάκι χωρίς σάλτσα δείχνει την απλή, καθαρή γεύση του ίδιου του χελιού."
+        ],
+        "tr": [
+          "Edo usulü yılanbalığı önce yağı alınsın diye buharda pişirilip sonra ızgara yapılıyor, bu yüzden hafif ve çok yumuşak.",
+          "Tare sosu tatlılıktan çok soya sosu kokusuna dayanıyor, ızgaranın güzel kokusuyla bitiyor.",
+          "Sossuz shirayaki yılanbalığının yalın, temiz tadını gösteriyor."
+        ],
+        "nl": [
+          "Op Edo-wijze wordt de paling eerst gestoomd om vet kwijt te raken en daarna gegrild, dus hij is licht en heel mals.",
+          "De tare leunt meer op sojageur dan op zoetheid, met een geurige gegrilde afdronk.",
+          "De ongekruide shirayaki toont de pure, schone smaak van de paling zelf."
+        ],
+        "da": [
+          "På Edo-maner dampes ålen først for at smelte fedtet ud og grilles derefter, så den er let og meget mør.",
+          "Taren læner sig mere op ad sojaduft end sødme, med en duftende grillet afslutning.",
+          "Den ukrydrede shirayaki viser ålens egen rene, enkle smag."
+        ],
+        "nb": [
+          "På Edo-vis dampes ålen først for å smelte ut fett og grilles deretter, så den er lett og svært mør.",
+          "Taren lener seg mer på soyaduft enn sødme, med en duftende grillet avslutning.",
+          "Den ukrydrede shirayakien viser ålens egen rene, enkle smak."
+        ],
+        "sv": [
+          "På Edo-vis ångas ålen först för att fettet ska smälta ut och grillas sedan, så den är lätt och mycket mör.",
+          "Taren lutar mer åt sojadoft än sötma, med en doftande grillad avslutning.",
+          "Den okryddade shirayakin visar ålens egen rena, enkla smak."
+        ],
+        "fi": [
+          "Edon tapaan ankerias höyrytetään ensin rasvan sulattamiseksi ja grillataan sitten, joten se on kevyt ja hyvin murea.",
+          "Tare nojaa enemmän soijan tuoksuun kuin makeuteen, ja grillaus jättää tuoksuvan lopun.",
+          "Maustamaton shirayaki tuo esiin ankeriaan oman yksinkertaisen, puhtaan maun."
         ]
       },
       "signature": {
         "ja": "うな重",
         "en": "Unaju",
-        "ko": "우나주"
+        "ko": "우나주",
+        "zh-Hans": "鳗鱼重箱饭",
+        "zh-Hant": "鰻魚重箱飯",
+        "th": "อุนะจู",
+        "vi": "Unaju",
+        "id": "Unaju",
+        "es": "Unaju",
+        "fr": "Unaju",
+        "it": "Unaju",
+        "pt-BR": "Unaju",
+        "de": "Unaju",
+        "ru": "Унадзю",
+        "cs": "Unadžú",
+        "pl": "Unajū",
+        "el": "Ουνατζού",
+        "tr": "Unajū",
+        "nl": "Unaju",
+        "da": "Unaju",
+        "nb": "Unaju",
+        "sv": "Unaju",
+        "fi": "Unajū"
       },
       "sources": [
         "https://guide.michelin.com/hk/en/tokyo-region/tokyo/restaurant/nodaiwa-azabu-Iikura-honten-1194124",
@@ -705,12 +2850,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "うなぎ",
         "en": "Unagi (eel)",
-        "ko": "장어"
+        "ko": "장어",
+        "zh-Hans": "鳗鱼",
+        "zh-Hant": "鰻魚",
+        "th": "ปลาไหลญี่ปุ่น (อุนางิ)",
+        "vi": "Lươn Nhật (unagi)",
+        "id": "Unagi (belut)",
+        "es": "Unagi (anguila)",
+        "fr": "Unagi (anguille)",
+        "it": "Unagi (anguilla)",
+        "pt-BR": "Unagi (enguia)",
+        "de": "Unagi (Aal)",
+        "ru": "Унаги (угорь)",
+        "cs": "Unagi (úhoř)",
+        "pl": "Unagi (węgorz)",
+        "el": "Ουνάγκι (χέλι)",
+        "tr": "Unagi (yılanbalığı)",
+        "nl": "Unagi (paling)",
+        "da": "Unagi (ål)",
+        "nb": "Unagi (ål)",
+        "sv": "Unagi (ål)",
+        "fi": "Unagi (ankerias)"
       },
       "symbol": "flame.fill",
       "address": "東京都荒川区南千住5-33-1",
@@ -735,12 +2920,137 @@
           "Eel is prepared after you order, so the wait is long, but it is soft enough to melt.",
           "It is rich with fat yet the finish never feels heavy.",
           "The tare coats it with a glossy sheen, and the shirayaki is clean with no muddy taste."
+        ],
+        "ja": [
+          "注文を受けてからさばいて焼くので待ち時間は長いが、身は口の中でとろけるほど柔らかい。",
+          "脂がたっぷりで濃厚なのに、後味は重くない。",
+          "タレはつややかに絡み、白焼きは泥臭さがなくすっきりしている。"
+        ],
+        "zh-Hans": [
+          "接单后才宰杀烤制，等待时间长，但鱼肉软到入口即化。",
+          "油脂丰富浓郁，回味却不腻。",
+          "酱汁油亮地裹在鱼身上，白烧干净没有土腥味。"
+        ],
+        "zh-Hant": [
+          "接單後才宰殺烤製，等待時間長，但魚肉軟到入口即化。",
+          "油脂豐富濃郁，回味卻不膩。",
+          "醬汁油亮地裹在魚身上，白燒乾淨沒有土腥味。"
+        ],
+        "th": [
+          "ปลาไหลจะเตรียมหลังสั่ง จึงต้องรอนาน แต่เนื้อนุ่มจนละลายในปาก",
+          "มันเยอะและเข้มข้น แต่รสท้ายไม่หนักเลย",
+          "ซอสทาเระเคลือบเงาวาว ส่วนชิรายากิสะอาดไม่มีกลิ่นโคลน"
+        ],
+        "vi": [
+          "Lươn chỉ được làm sau khi gọi món nên phải chờ lâu, nhưng thịt mềm tan trong miệng.",
+          "Nhiều mỡ và đậm đà mà hậu vị không hề nặng.",
+          "Sốt tare phủ bóng loáng, còn shirayaki sạch vị, không mùi bùn."
+        ],
+        "id": [
+          "Belut baru disiapkan setelah dipesan, jadi menunggunya lama, tapi dagingnya lembut sampai lumer.",
+          "Kaya lemak dan pekat, namun akhir rasanya tidak pernah berat.",
+          "Saus tare melapisinya dengan kilap, dan shirayaki-nya bersih tanpa bau lumpur."
+        ],
+        "es": [
+          "La anguila se prepara después de pedir, así que la espera es larga, pero queda tan tierna que se deshace.",
+          "Es rica en grasa y aun así el final nunca resulta pesado.",
+          "La tare la cubre con un brillo lustroso, y el shirayaki es limpio, sin sabor a fango."
+        ],
+        "fr": [
+          "L'anguille est préparée après la commande, d'où une longue attente, mais elle est si tendre qu'elle fond.",
+          "Elle est riche en gras sans que la finale paraisse jamais lourde.",
+          "La tare la nappe d'un glaçage brillant, et le shirayaki est net, sans goût de vase."
+        ],
+        "it": [
+          "L'anguilla è preparata dopo l'ordine, quindi l'attesa è lunga, ma è così morbida da sciogliersi.",
+          "È ricca di grasso eppure il finale non risulta mai pesante.",
+          "La tare la avvolge con una glassatura lucida, e lo shirayaki è pulito, senza sapore di fango."
+        ],
+        "pt-BR": [
+          "A enguia é preparada depois do pedido, então a espera é longa, mas ela fica tão macia que derrete.",
+          "É rica em gordura e mesmo assim o final nunca pesa.",
+          "O tare a cobre com um brilho lustroso, e o shirayaki é limpo, sem gosto de barro."
+        ],
+        "de": [
+          "Der Aal wird erst nach der Bestellung zubereitet, daher wartet man lange, doch er ist so zart, dass er zergeht.",
+          "Er ist fettreich und trotzdem nie schwer im Abgang.",
+          "Die Tare überzieht ihn mit glänzendem Lack, und das Shirayaki ist sauber, ohne schlammigen Beigeschmack."
+        ],
+        "ru": [
+          "Угря разделывают после заказа, поэтому ждать долго, но он такой мягкий, что тает.",
+          "Он богат жиром, но послевкусие никогда не кажется тяжёлым.",
+          "Соус тарэ покрывает его блестящей глазурью, а сираяки чистый, без тинного привкуса."
+        ],
+        "cs": [
+          "Úhoř se připravuje až po objednání, takže se dlouho čeká, ale je tak měkký, že se rozplývá.",
+          "Je bohatý na tuk, a přesto dochuť nikdy není těžká.",
+          "Omáčka tare ho pokryje lesklou glazurou a širajaki je čisté, bez bahnité pachuti."
+        ],
+        "pl": [
+          "Węgorza przygotowuje się po złożeniu zamówienia, więc czeka się długo, ale jest tak miękki, że się rozpływa.",
+          "Jest bogaty w tłuszcz, a mimo to finisz nigdy nie jest ciężki.",
+          "Sos tare pokrywa go błyszczącą glazurą, a shirayaki jest czyste, bez mulistego posmaku."
+        ],
+        "el": [
+          "Το χέλι ετοιμάζεται αφού παραγγείλεις, οπότε η αναμονή είναι μεγάλη, αλλά είναι τόσο μαλακό που λιώνει.",
+          "Είναι πλούσιο σε λίπος, αλλά η επίγευση δεν είναι ποτέ βαριά.",
+          "Η σάλτσα τάρε το ντύνει με γυαλιστερό γλάσο, και το σιραγιάκι είναι καθαρό, χωρίς γεύση λάσπης."
+        ],
+        "tr": [
+          "Yılanbalığı sipariş verildikten sonra hazırlandığı için bekleme uzun, ama eriyecek kadar yumuşak.",
+          "Yağı bol olmasına rağmen bitişi hiç ağır gelmiyor.",
+          "Tare sosu onu parlak bir sırla kaplıyor, shirayaki ise çamur tadı olmadan temiz."
+        ],
+        "nl": [
+          "De paling wordt pas na je bestelling bereid, dus je wacht lang, maar hij is zo zacht dat hij smelt.",
+          "Hij is rijk aan vet, maar de afdronk voelt nooit zwaar.",
+          "De tare bedekt hem met een glanzend laagje en de shirayaki is schoon, zonder modderige smaak."
+        ],
+        "da": [
+          "Ålen tilberedes først efter bestilling, så ventetiden er lang, men den er så blød, at den smelter.",
+          "Den er rig på fedt, men eftersmagen føles aldrig tung.",
+          "Taren dækker den med en blank glasur, og shirayakien er ren uden mudret smag."
+        ],
+        "nb": [
+          "Ålen tilberedes først etter bestilling, så ventetiden er lang, men den er så myk at den smelter.",
+          "Den er rik på fett, men ettersmaken føles aldri tung.",
+          "Taren dekker den med en blank glasur, og shirayakien er ren uten gjørmesmak."
+        ],
+        "sv": [
+          "Ålen tillagas först efter beställning, så väntan är lång, men den är så mjuk att den smälter.",
+          "Den är rik på fett, men eftersmaken känns aldrig tung.",
+          "Taren täcker den med en blank glasyr, och shirayakin är ren utan dyig smak."
+        ],
+        "fi": [
+          "Ankerias valmistetaan vasta tilauksen jälkeen, joten odotus on pitkä, mutta se on niin pehmeää, että se sulaa.",
+          "Se on rasvaista, mutta jälkimaku ei tunnu koskaan raskaalta.",
+          "Tare peittää sen kiiltävällä lasitteella, ja shirayaki on puhdas ilman mutaista makua."
         ]
       },
       "signature": {
         "ja": "うな重",
         "en": "Unaju",
-        "ko": "우나주"
+        "ko": "우나주",
+        "zh-Hans": "鳗鱼重箱饭",
+        "zh-Hant": "鰻魚重箱飯",
+        "th": "อุนะจู",
+        "vi": "Unaju",
+        "id": "Unaju",
+        "es": "Unaju",
+        "fr": "Unaju",
+        "it": "Unaju",
+        "pt-BR": "Unaju",
+        "de": "Unaju",
+        "ru": "Унадзю",
+        "cs": "Unadžú",
+        "pl": "Unajū",
+        "el": "Ουνατζού",
+        "tr": "Unajū",
+        "nl": "Unaju",
+        "da": "Unaju",
+        "nb": "Unaju",
+        "sv": "Unaju",
+        "fi": "Unajū"
       },
       "sources": [
         "https://justhungry.com/node/1289",
@@ -759,12 +3069,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "喫茶店（ネルドリップ）",
         "en": "Kissaten (flannel-drip coffee)",
-        "ko": "킷사텐 (융드립 커피)"
+        "ko": "킷사텐 (융드립 커피)",
+        "zh-Hans": "老派咖啡馆（法兰绒滤泡）",
+        "zh-Hant": "日式喫茶店（法蘭絨濾泡）",
+        "th": "คิสซะเต็ง (กาแฟดริปผ้าฟลานเนล)",
+        "vi": "Kissaten (cà phê lọc vải flannel)",
+        "id": "Kissaten (kopi saring flanel)",
+        "es": "Kissaten (café filtrado en franela)",
+        "fr": "Kissaten (café filtré à la flanelle)",
+        "it": "Kissaten (caffè filtrato con flanella)",
+        "pt-BR": "Kissaten (café coado na flanela)",
+        "de": "Kissaten (Flanellfilter-Kaffee)",
+        "ru": "Киссатэн (кофе через фланелевый фильтр)",
+        "cs": "Kissaten (káva překapávaná přes flanel)",
+        "pl": "Kissaten (kawa z filtra flanelowego)",
+        "el": "Κισατέν (καφές με φανελένιο φίλτρο)",
+        "tr": "Kissaten (flanel filtre kahve)",
+        "nl": "Kissaten (koffie uit flanellen filter)",
+        "da": "Kissaten (kaffe brygget gennem flonelsfilter)",
+        "nb": "Kissaten (kaffe brygget gjennom flanellfilter)",
+        "sv": "Kissaten (kaffe bryggt genom flanellfilter)",
+        "fi": "Kissaten (flanellisuodatettu kahvi)"
       },
       "symbol": "cup.and.saucer.fill",
       "address": "東京都中央区銀座8-10-15 SBMビル1F",
@@ -789,12 +3139,137 @@
           "Slow flannel drip gives a clean cup with no off-notes.",
           "Long-aged green beans bring low acidity and a calm, mellow flavor.",
           "The Blanc et Noir layers chilled sweetened coffee under rich evaporated milk, tasting almost like caramel."
+        ],
+        "ja": [
+          "ネルでゆっくり淹れるので、雑味がなくすっきりしている。",
+          "長く寝かせた生豆を使い、酸味は低く落ち着いた風味。",
+          "ブラン・エ・ノワールは冷やした甘いコーヒーに濃いエバミルクを浮かべ、キャラメルのように甘い。"
+        ],
+        "zh-Hans": [
+          "用法兰绒慢慢滤出，干净没有杂味。",
+          "使用长期陈放的生豆，酸度低，风味沉稳。",
+          "黑白琥珀是在冰过的甜咖啡上浮一层浓郁的淡奶，甜得像焦糖。"
+        ],
+        "zh-Hant": [
+          "用法蘭絨慢慢濾出，乾淨沒有雜味。",
+          "使用長期陳放的生豆，酸度低，風味沉穩。",
+          "黑白琥珀是在冰過的甜咖啡上浮一層濃郁的奶水，甜得像焦糖。"
+        ],
+        "th": [
+          "ดริปผ้าฟลานเนลช้าๆ จึงสะอาดไม่มีรสแปลกปลอม",
+          "ใช้สารกาแฟที่บ่มเก็บไว้นาน ความเปรี้ยวต่ำและรสนุ่มสงบ",
+          "บลองค์ เอ นัวร์ คือกาแฟหวานแช่เย็นที่โปะนมข้นจืดเข้มข้น หวานเกือบเหมือนคาราเมล"
+        ],
+        "vi": [
+          "Pha chậm qua phin vải flannel nên ly cà phê sạch, không tạp vị.",
+          "Dùng hạt nhân ủ lâu năm nên độ chua thấp, hương vị êm và trầm.",
+          "Blanc et Noir là cà phê ngọt ướp lạnh phủ lớp sữa không đường cô đặc béo, ngọt gần như caramel."
+        ],
+        "id": [
+          "Diseduh perlahan dengan saringan kain flanel, hasilnya bersih tanpa rasa sampingan.",
+          "Biji hijau yang disimpan lama memberi keasaman rendah dan rasa yang kalem.",
+          "Blanc et Noir menumpuk susu evaporasi kental di atas kopi manis dingin, rasanya hampir seperti karamel."
+        ],
+        "es": [
+          "El filtrado lento en tela de franela da una taza limpia, sin notas extrañas.",
+          "Los granos verdes envejecidos durante años aportan baja acidez y un sabor sereno y suave.",
+          "El Blanc et Noir pone leche evaporada espesa sobre café dulce y frío, y sabe casi a caramelo."
+        ],
+        "fr": [
+          "L'extraction lente au filtre en flanelle donne une tasse nette, sans fausse note.",
+          "Des grains verts longuement vieillis apportent une faible acidité et un goût calme et rond.",
+          "Le Blanc et Noir pose un lait concentré non sucré bien épais sur un café sucré glacé, presque comme du caramel."
+        ],
+        "it": [
+          "L'estrazione lenta con filtro di flanella dà una tazza pulita, senza note estranee.",
+          "Chicchi verdi invecchiati a lungo danno bassa acidità e un gusto calmo e morbido.",
+          "Il Blanc et Noir stratifica latte evaporato denso su caffè dolce freddo, e sa quasi di caramello."
+        ],
+        "pt-BR": [
+          "O preparo lento no coador de flanela dá uma xícara limpa, sem notas estranhas.",
+          "Grãos verdes envelhecidos por muito tempo trazem acidez baixa e sabor calmo e suave.",
+          "O Blanc et Noir põe leite evaporado espesso sobre café doce gelado, com gosto quase de caramelo."
+        ],
+        "de": [
+          "Langsames Filtern durch Flanell ergibt eine saubere Tasse ohne Fehlnoten.",
+          "Lange gelagerte Rohbohnen bringen wenig Säure und einen ruhigen, milden Geschmack.",
+          "Der Blanc et Noir schichtet dicke Kondensmilch auf gekühlten, gesüßten Kaffee und schmeckt fast wie Karamell."
+        ],
+        "ru": [
+          "Медленная заварка через фланель даёт чистую чашку без посторонних нот.",
+          "Долго выдержанные зелёные зёрна дают низкую кислотность и спокойный, мягкий вкус.",
+          "В блан э нуар охлаждённый сладкий кофе покрыт густым сгущённым молоком, и вкус почти карамельный."
+        ],
+        "cs": [
+          "Pomalé překapávání přes flanel dává čistý šálek bez rušivých tónů.",
+          "Dlouho skladovaná zelená zrna přinášejí nízkou kyselost a klidnou, jemnou chuť.",
+          "Blanc et Noir vrství vychlazenou slazenou kávu pod hustým zahuštěným mlékem a chutná skoro jako karamel."
+        ],
+        "pl": [
+          "Powolne parzenie przez flanelę daje czystą filiżankę bez obcych nut.",
+          "Długo leżakowane zielone ziarna dają niską kwasowość i spokojny, łagodny smak.",
+          "Blanc et Noir to schłodzona słodzona kawa pod warstwą gęstego mleka zagęszczonego, smakująca niemal jak karmel."
+        ],
+        "el": [
+          "Η αργή εκχύλιση μέσα από φανέλα δίνει καθαρό φλιτζάνι χωρίς ξένες νότες.",
+          "Οι πράσινοι κόκκοι που παλαιώνουν πολύ καιρό δίνουν χαμηλή οξύτητα και ήρεμη, στρογγυλή γεύση.",
+          "Το Blanc et Noir βάζει κρύο ζαχαρωμένο καφέ κάτω από πηχτό εβαπορέ γάλα και θυμίζει σχεδόν καραμέλα."
+        ],
+        "tr": [
+          "Flanelden yavaş demleme, istenmeyen tatlar olmadan temiz bir fincan veriyor.",
+          "Uzun süre bekletilmiş yeşil çekirdekler düşük asidite ve sakin, yumuşak bir tat getiriyor.",
+          "Blanc et Noir, soğutulmuş şekerli kahvenin üstüne yoğun kondanse süt koyuyor ve tadı neredeyse karamel gibi."
+        ],
+        "nl": [
+          "Langzaam filteren door flanel geeft een schoon kopje zonder bijsmaken.",
+          "Lang gerijpte groene bonen zorgen voor lage zuren en een rustige, zachte smaak.",
+          "De Blanc et Noir legt gekoelde gezoete koffie onder dikke koffiemelk en smaakt bijna als karamel."
+        ],
+        "da": [
+          "Langsom brygning gennem flonel giver en ren kop uden bismag.",
+          "Længe lagrede grønne bønner giver lav syre og en rolig, blød smag.",
+          "Blanc et Noir lægger afkølet sødet kaffe under tyk kondenseret mælk og smager næsten som karamel."
+        ],
+        "nb": [
+          "Langsom brygging gjennom flanell gir en ren kopp uten bismak.",
+          "Lenge lagrede grønne bønner gir lav syre og en rolig, myk smak.",
+          "Blanc et Noir legger avkjølt søtet kaffe under tykk kondensert melk og smaker nesten som karamell."
+        ],
+        "sv": [
+          "Långsam bryggning genom flanell ger en ren kopp utan bismaker.",
+          "Länge lagrade gröna bönor ger låg syra och en lugn, mjuk smak.",
+          "Blanc et Noir lägger kylt sötat kaffe under tjock kondenserad mjölk och smakar nästan som kola."
+        ],
+        "fi": [
+          "Hidas suodatus flanellin läpi antaa puhtaan kupillisen ilman sivumakuja.",
+          "Pitkään varastoidut vihreät pavut tuovat matalan happamuuden ja rauhallisen, pehmeän maun.",
+          "Blanc et Noir kerrostaa jäähdytetyn makeutetun kahvin paksun kondensoidun maidon alle, ja se maistuu lähes kinuskilta."
         ]
       },
       "signature": {
         "ja": "ブラン・エ・ノワール（琥珀の女王）",
         "en": "Blanc et Noir (Queen Amber)",
-        "ko": "블랑 에 누아르"
+        "ko": "블랑 에 누아르",
+        "zh-Hans": "黑白琥珀（琥珀女王）",
+        "zh-Hant": "黑白琥珀（琥珀女王）",
+        "th": "บลองค์ เอ นัวร์ (ราชินีอำพัน)",
+        "vi": "Blanc et Noir (Nữ hoàng hổ phách)",
+        "id": "Blanc et Noir (Ratu Amber)",
+        "es": "Blanc et Noir (Reina Ámbar)",
+        "fr": "Blanc et Noir (Reine Ambre)",
+        "it": "Blanc et Noir (Regina Ambra)",
+        "pt-BR": "Blanc et Noir (Rainha Âmbar)",
+        "de": "Blanc et Noir (Bernsteinkönigin)",
+        "ru": "Блан э нуар (Королева янтаря)",
+        "cs": "Blanc et Noir (Jantarová královna)",
+        "pl": "Blanc et Noir (Królowa Bursztynu)",
+        "el": "Blanc et Noir (Βασίλισσα του Κεχριμπαριού)",
+        "tr": "Blanc et Noir (Kehribar Kraliçesi)",
+        "nl": "Blanc et Noir (Koningin van Amber)",
+        "da": "Blanc et Noir (Ravdronningen)",
+        "nb": "Blanc et Noir (Ravdronningen)",
+        "sv": "Blanc et Noir (Bärnstensdrottningen)",
+        "fi": "Blanc et Noir (Meripihkakuningatar)"
       },
       "sources": [
         "https://tabelog.com/en/tokyo/A1301/A130103/13002564/",
@@ -814,12 +3289,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "喫茶店（ハンドドリップ）",
         "en": "Kissaten (hand-drip coffee)",
-        "ko": "킷사텐 (핸드드립 커피)"
+        "ko": "킷사텐 (핸드드립 커피)",
+        "zh-Hans": "老派咖啡馆（手冲）",
+        "zh-Hant": "日式喫茶店（手沖）",
+        "th": "คิสซะเต็ง (กาแฟดริปมือ)",
+        "vi": "Kissaten (cà phê pha tay)",
+        "id": "Kissaten (kopi seduh manual)",
+        "es": "Kissaten (café filtrado a mano)",
+        "fr": "Kissaten (café filtré à la main)",
+        "it": "Kissaten (caffè filtrato a mano)",
+        "pt-BR": "Kissaten (café coado à mão)",
+        "de": "Kissaten (handgebrühter Kaffee)",
+        "ru": "Киссатэн (кофе ручной заварки)",
+        "cs": "Kissaten (ručně překapávaná káva)",
+        "pl": "Kissaten (kawa z ręcznego przelewu)",
+        "el": "Κισατέν (καφές φίλτρου στο χέρι)",
+        "tr": "Kissaten (elle demleme kahve)",
+        "nl": "Kissaten (handgefilterde koffie)",
+        "da": "Kissaten (håndbrygget kaffe)",
+        "nb": "Kissaten (håndbrygget kaffe)",
+        "sv": "Kissaten (handbryggt kaffe)",
+        "fi": "Kissaten (käsin suodatettu kahvi)"
       },
       "symbol": "cup.and.saucer.fill",
       "address": "東京都渋谷区渋谷1-15-19 二葉ビル2F",
@@ -844,12 +3359,137 @@
           "Deeply roasted beans give a heavy, powerful body.",
           "Bitterness leads and acidity stays low.",
           "Strong as it is, the cup is clean and finishes clear."
+        ],
+        "ja": [
+          "深煎りの豆で、ボディがどっしりと力強い。",
+          "苦味が前に立ち、酸味は低め。",
+          "濃いのに雑味がなく、後味はクリアに切れる。"
+        ],
+        "zh-Hans": [
+          "深烘豆子，醇厚有力。",
+          "苦味在前，酸度偏低。",
+          "虽然浓，却没有杂味，收尾干净利落。"
+        ],
+        "zh-Hant": [
+          "深焙豆子，醇厚有力。",
+          "苦味在前，酸度偏低。",
+          "雖然濃，卻沒有雜味，收尾乾淨俐落。"
+        ],
+        "th": [
+          "เมล็ดคั่วเข้ม บอดี้หนักแน่นและทรงพลัง",
+          "ความขมนำ ความเปรี้ยวต่ำ",
+          "แม้เข้มแต่ไม่มีรสแปลกปลอม และจบรสอย่างใส"
+        ],
+        "vi": [
+          "Hạt rang đậm cho body dày và mạnh.",
+          "Vị đắng dẫn đầu, độ chua thấp.",
+          "Dù đậm nhưng sạch vị, hậu vị trong trẻo."
+        ],
+        "id": [
+          "Biji sangrai gelap memberi body yang berat dan bertenaga.",
+          "Pahitnya menonjol dan keasamannya rendah.",
+          "Meski pekat, rasanya bersih dan akhirnya jernih."
+        ],
+        "es": [
+          "El tueste oscuro da un cuerpo denso y potente.",
+          "Manda el amargor y la acidez se mantiene baja.",
+          "Aun siendo intenso, el café es limpio y termina claro."
+        ],
+        "fr": [
+          "Une torréfaction poussée donne un corps dense et puissant.",
+          "L'amertume domine et l'acidité reste basse.",
+          "Aussi corsé soit-il, le café est net et finit clair."
+        ],
+        "it": [
+          "La tostatura scura dà un corpo pieno e potente.",
+          "Domina l'amaro e l'acidità resta bassa.",
+          "Pur essendo intenso, è pulito e chiude limpido."
+        ],
+        "pt-BR": [
+          "A torra escura dá um corpo denso e potente.",
+          "O amargor lidera e a acidez fica baixa.",
+          "Mesmo forte, o café é limpo e termina claro."
+        ],
+        "de": [
+          "Dunkel geröstete Bohnen geben einen schweren, kraftvollen Körper.",
+          "Die Bitterkeit führt, die Säure bleibt niedrig.",
+          "So kräftig er ist, die Tasse ist sauber und endet klar."
+        ],
+        "ru": [
+          "Зёрна глубокой обжарки дают тяжёлое, мощное тело.",
+          "На первом месте горечь, кислотность низкая.",
+          "При всей крепости чашка чистая и заканчивается ясно."
+        ],
+        "cs": [
+          "Hluboce pražená zrna dávají těžké, silné tělo.",
+          "Vede hořkost a kyselost zůstává nízko.",
+          "I když je silná, šálek je čistý a končí jasně."
+        ],
+        "pl": [
+          "Głęboko palone ziarna dają ciężkie, mocne body.",
+          "Prowadzi goryczka, a kwasowość pozostaje niska.",
+          "Mimo mocy filiżanka jest czysta i kończy się klarownie."
+        ],
+        "el": [
+          "Οι βαθιά καβουρδισμένοι κόκκοι δίνουν βαρύ, δυνατό σώμα.",
+          "Μπροστά είναι η πίκρα και η οξύτητα μένει χαμηλή.",
+          "Όσο δυνατός κι αν είναι, το φλιτζάνι είναι καθαρό και κλείνει διαυγές."
+        ],
+        "tr": [
+          "Koyu kavrulmuş çekirdekler ağır, güçlü bir gövde veriyor.",
+          "Önde acılık var, asidite düşük kalıyor.",
+          "Bu kadar sert olmasına rağmen fincan temiz ve net bitiyor."
+        ],
+        "nl": [
+          "Donker gebrande bonen geven een zware, krachtige body.",
+          "Bitterheid voert de boventoon en de zuren blijven laag.",
+          "Hoe sterk ook, het kopje is schoon en eindigt helder."
+        ],
+        "da": [
+          "Mørkristede bønner giver en tung, kraftfuld fylde.",
+          "Bitterheden fører, og syren holder sig lav.",
+          "Selv om den er stærk, er koppen ren og slutter klart."
+        ],
+        "nb": [
+          "Mørkbrente bønner gir en tung, kraftfull fylde.",
+          "Bitterheten leder, og syren holder seg lav.",
+          "Selv om den er sterk, er koppen ren og avslutter klart."
+        ],
+        "sv": [
+          "Mörkrostade bönor ger en tung, kraftfull kropp.",
+          "Beskan leder och syran håller sig låg.",
+          "Trots styrkan är koppen ren och slutar klart."
+        ],
+        "fi": [
+          "Tummiksi paahdetut pavut antavat raskaan, voimakkaan täyteläisyyden.",
+          "Katkeruus johtaa ja happamuus pysyy matalana.",
+          "Vahvuudestaan huolimatta kupillinen on puhdas ja päättyy kirkkaasti."
         ]
       },
       "signature": {
         "ja": "羽當オリジナルブレンド",
         "en": "Hatou original blend",
-        "ko": "하토우 오리지널 블렌드"
+        "ko": "하토우 오리지널 블렌드",
+        "zh-Hans": "羽當原创拼配",
+        "zh-Hant": "羽當原創配方",
+        "th": "ฮาโตะออริจินัลเบลนด์",
+        "vi": "Hatou original blend",
+        "id": "Hatou original blend",
+        "es": "Mezcla original de Hatou",
+        "fr": "Mélange original Hatou",
+        "it": "Miscela originale Hatou",
+        "pt-BR": "Blend original Hatou",
+        "de": "Hatou Original Blend",
+        "ru": "Фирменный бленд Hatou",
+        "cs": "Hatou original blend",
+        "pl": "Firmowa mieszanka Hatou",
+        "el": "Το αυθεντικό χαρμάνι του Hatou",
+        "tr": "Hatou'nun özel harmanı",
+        "nl": "Hatou-huismelange",
+        "da": "Hatous egen blanding",
+        "nb": "Hatous egen blanding",
+        "sv": "Hatous egen blandning",
+        "fi": "Hatoun oma sekoitus"
       },
       "sources": [
         "https://tabelog.com/en/tokyo/A1303/A130301/13001169/",
@@ -868,12 +3508,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "たい焼き",
         "en": "Taiyaki",
-        "ko": "다이야키 (붕어빵)"
+        "ko": "다이야키 (붕어빵)",
+        "zh-Hans": "鲷鱼烧",
+        "zh-Hant": "鯛魚燒",
+        "th": "ไทยากิ",
+        "vi": "Taiyaki",
+        "id": "Taiyaki",
+        "es": "Taiyaki",
+        "fr": "Taiyaki",
+        "it": "Taiyaki",
+        "pt-BR": "Taiyaki",
+        "de": "Taiyaki",
+        "ru": "Тайяки",
+        "cs": "Taiyaki",
+        "pl": "Taiyaki",
+        "el": "Ταϊγιάκι",
+        "tr": "Taiyaki",
+        "nl": "Taiyaki",
+        "da": "Taiyaki",
+        "nb": "Taiyaki",
+        "sv": "Taiyaki",
+        "fi": "Taiyaki"
       },
       "symbol": "birthday.cake",
       "address": "東京都港区麻布十番1-8-14",
@@ -897,12 +3577,137 @@
           "Baked one at a time in single molds, the shell is thin, crisp and toasty.",
           "The red bean filling is restrained in sweetness, with a faint salty backbone.",
           "Bean paste fills it right to the tail."
+        ],
+        "ja": [
+          "一匹ずつ型で焼く一丁焼きで、皮は薄くパリッと香ばしい。",
+          "あんこは甘さを抑え、ほんのりした塩気が支えている。",
+          "しっぽの先まであんこがぎっしり詰まっている。"
+        ],
+        "zh-Hans": [
+          "用单模一条一条烤，外皮薄脆焦香。",
+          "红豆馅甜度克制，带一丝咸味托底。",
+          "红豆馅一直塞满到鱼尾。"
+        ],
+        "zh-Hant": [
+          "用單模一隻一隻烤，外皮薄脆焦香。",
+          "紅豆餡甜度克制，帶一絲鹹味托底。",
+          "紅豆餡一直塞滿到魚尾。"
+        ],
+        "th": [
+          "อบทีละตัวในพิมพ์เดี่ยว เปลือกบาง กรอบ และหอม",
+          "ไส้ถั่วแดงหวานน้อย มีความเค็มเล็กน้อยรองรับ",
+          "ไส้ถั่วแดงแน่นไปจนถึงปลายหาง"
+        ],
+        "vi": [
+          "Nướng từng con trong khuôn riêng, vỏ mỏng, giòn và thơm.",
+          "Nhân đậu đỏ ngọt vừa phải, có chút mặn nhẹ làm nền.",
+          "Nhân đậu đầy tới tận chóp đuôi."
+        ],
+        "id": [
+          "Dipanggang satu per satu dalam cetakan tunggal, kulitnya tipis, renyah, dan harum.",
+          "Isian kacang merahnya tidak terlalu manis, ditopang sedikit rasa asin.",
+          "Pasta kacang merah mengisi penuh sampai ke ujung ekor."
+        ],
+        "es": [
+          "Se hornean de uno en uno en moldes individuales, con una corteza fina, crujiente y tostada.",
+          "El relleno de judía roja es comedido en dulzor, con un leve fondo salado.",
+          "La pasta de judía llega hasta la punta de la cola."
+        ],
+        "fr": [
+          "Cuits un par un dans des moules individuels, ils ont une coque fine, croustillante et grillée.",
+          "La pâte de haricots rouges est peu sucrée, soutenue par une pointe de sel.",
+          "La garniture remplit le poisson jusqu'au bout de la queue."
+        ],
+        "it": [
+          "Cotti uno alla volta in stampi singoli, hanno un guscio sottile, croccante e tostato.",
+          "Il ripieno di fagioli rossi è contenuto nella dolcezza, con un lieve fondo salato.",
+          "La pasta di fagioli arriva fino alla punta della coda."
+        ],
+        "pt-BR": [
+          "Assados um a um em formas individuais, têm casca fina, crocante e tostada.",
+          "O recheio de feijão-azuki é contido no doce, com um leve fundo salgado.",
+          "A pasta de feijão vai até a ponta do rabo."
+        ],
+        "de": [
+          "Einzeln in eigenen Formen gebacken, ist die Hülle dünn, knusprig und geröstet.",
+          "Die Rote-Bohnen-Füllung ist zurückhaltend süß, getragen von einem Hauch Salz.",
+          "Die Bohnenpaste reicht bis in die Schwanzspitze."
+        ],
+        "ru": [
+          "Каждую выпекают по одной в отдельной форме, поэтому корочка тонкая, хрустящая и поджаристая.",
+          "Начинка из красной фасоли сдержанно сладкая, с лёгкой солоноватой основой.",
+          "Пасты из фасоли полно до самого хвоста."
+        ],
+        "cs": [
+          "Peče se po jednom v samostatných formách, takže skořápka je tenká, křupavá a opečená.",
+          "Náplň z červených fazolí je střídmě sladká s jemným slaným podtónem.",
+          "Fazolová pasta sahá až do ocasu."
+        ],
+        "pl": [
+          "Pieczone pojedynczo w osobnych formach mają cienką, chrupiącą i przypieczoną skórkę.",
+          "Nadzienie z czerwonej fasoli jest powściągliwie słodkie, z lekką słoną nutą w tle.",
+          "Pasta fasolowa wypełnia je aż po ogon."
+        ],
+        "el": [
+          "Ψήνονται ένα ένα σε ξεχωριστά καλούπια, έτσι το κέλυφος είναι λεπτό, τραγανό και καψαλισμένο.",
+          "Η γέμιση από κόκκινα φασόλια είναι συγκρατημένα γλυκιά, με διακριτική αλμυρή βάση.",
+          "Η πάστα φασολιών γεμίζει το ψάρι ως την ουρά."
+        ],
+        "tr": [
+          "Tek tek ayrı kalıplarda pişirildiği için kabuğu ince, çıtır ve kızarmış.",
+          "Kırmızı fasulye dolgusu ölçülü tatlı, arkasında hafif bir tuzluluk var.",
+          "Fasulye ezmesi kuyruğun ucuna kadar dolu."
+        ],
+        "nl": [
+          "Ze worden een voor een in losse vormen gebakken, dus de korst is dun, knapperig en geroosterd.",
+          "De vulling van rode bonen is ingetogen zoet, met een licht zilte ondergrond.",
+          "De bonenpasta zit tot in de staart."
+        ],
+        "da": [
+          "De bages én ad gangen i enkeltforme, så skallen er tynd, sprød og ristet.",
+          "Fyldet af røde bønner er behersket sødt med en svag salt bund.",
+          "Bønnepastaen fylder helt ud i halen."
+        ],
+        "nb": [
+          "De stekes én og én i egne former, så skallet er tynt, sprøtt og ristet.",
+          "Fyllet av røde bønner er behersket søtt med en svak salt bunn.",
+          "Bønnepastaen fyller helt ut i halen."
+        ],
+        "sv": [
+          "De gräddas en och en i egna formar, så skalet är tunt, krispigt och rostat.",
+          "Fyllningen av röda bönor är återhållsamt söt med en svag salt botten.",
+          "Bönpastan fyller ända ut i stjärten."
+        ],
+        "fi": [
+          "Ne paistetaan yksi kerrallaan omissa muoteissaan, joten kuori on ohut, rapea ja paahteinen.",
+          "Punapaputäyte on hillitysti makea, ja taustalla on hento suolaisuus.",
+          "Papumassaa on pyrstöön asti."
         ]
       },
       "signature": {
         "ja": "たい焼き",
         "en": "Taiyaki",
-        "ko": "다이야키"
+        "ko": "다이야키",
+        "zh-Hans": "鲷鱼烧",
+        "zh-Hant": "鯛魚燒",
+        "th": "ไทยากิ",
+        "vi": "Taiyaki",
+        "id": "Taiyaki",
+        "es": "Taiyaki",
+        "fr": "Taiyaki",
+        "it": "Taiyaki",
+        "pt-BR": "Taiyaki",
+        "de": "Taiyaki",
+        "ru": "Тайяки",
+        "cs": "Taiyaki",
+        "pl": "Taiyaki",
+        "el": "Ταϊγιάκι",
+        "tr": "Taiyaki",
+        "nl": "Taiyaki",
+        "da": "Taiyaki",
+        "nb": "Taiyaki",
+        "sv": "Taiyaki",
+        "fi": "Taiyaki"
       },
       "sources": [
         "https://tabelog.com/en/tokyo/A1307/A130702/13002775/",
@@ -921,12 +3726,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "甘味処",
         "en": "Japanese sweets parlor (kanmidokoro)",
-        "ko": "일본 전통 디저트 (간미도코로)"
+        "ko": "일본 전통 디저트 (간미도코로)",
+        "zh-Hans": "日式甜品店",
+        "zh-Hant": "日式甜品店（甘味處）",
+        "th": "ร้านขนมหวานญี่ปุ่น (คันมิโดโกโระ)",
+        "vi": "Tiệm đồ ngọt Nhật (kanmidokoro)",
+        "id": "Kedai manisan Jepang (kanmidokoro)",
+        "es": "Casa de dulces japoneses (kanmidokoro)",
+        "fr": "Salon de douceurs japonaises (kanmidokoro)",
+        "it": "Sala di dolci giapponesi (kanmidokoro)",
+        "pt-BR": "Casa de doces japoneses (kanmidokoro)",
+        "de": "Japanische Süßwarenstube (Kanmidokoro)",
+        "ru": "Японская кондитерская (канмидокоро)",
+        "cs": "Japonská cukrárna (kanmidokoro)",
+        "pl": "Japońska cukiernia (kanmidokoro)",
+        "el": "Ιαπωνικό ζαχαροπλαστείο (καμιντοκόρο)",
+        "tr": "Japon tatlıcısı (kanmidokoro)",
+        "nl": "Japanse zoetwarenzaak (kanmidokoro)",
+        "da": "Japansk konditori (kanmidokoro)",
+        "nb": "Japansk konditori (kanmidokoro)",
+        "sv": "Japanskt konditori (kanmidokoro)",
+        "fi": "Japanilainen makeiskahvila (kanmidokoro)"
       },
       "symbol": "birthday.cake",
       "address": "東京都千代田区神田須田町1-19",
@@ -950,12 +3795,137 @@
           "The smooth red bean paste has a soft, rounded sweetness.",
           "The fried manju is crisp outside, fluffy inside, with a light sesame-oil aroma.",
           "Though fried, it is not heavy and the sweetness ends cleanly."
+        ],
+        "ja": [
+          "こしあんはなめらかで、甘みがまろやかに広がる。",
+          "揚げまんじゅうは外がカリッと、中の生地はふんわりして、ごま油がほのかに香る。",
+          "揚げてあるのに重くなく、甘みがすっきりと終わる。"
+        ],
+        "zh-Hans": [
+          "细腻的豆沙顺滑，甜味圆润地散开。",
+          "炸馒头外皮酥脆，内里面团松软，带淡淡芝麻油香。",
+          "虽是油炸却不腻，甜味收得干净。"
+        ],
+        "zh-Hant": [
+          "細緻的豆沙滑順，甜味圓潤地散開。",
+          "炸饅頭外皮酥脆，內裡麵團鬆軟，帶淡淡麻油香。",
+          "雖是油炸卻不膩，甜味收得乾淨。"
+        ],
+        "th": [
+          "ถั่วแดงกวนละเอียดเนียนลื่น ความหวานกลมกล่อม",
+          "มันจูทอดกรอบนอก แป้งด้านในฟู และมีกลิ่นน้ำมันงาอ่อนๆ",
+          "แม้จะทอดแต่ไม่หนัก ความหวานจบอย่างสะอาด"
+        ],
+        "vi": [
+          "Nhân đậu đỏ nghiền mịn trơn mượt, vị ngọt lan tỏa tròn trịa.",
+          "Manju chiên giòn bên ngoài, phần bột bên trong xốp, thoảng mùi dầu mè.",
+          "Dù chiên mà không nặng, vị ngọt kết thúc gọn gàng."
+        ],
+        "id": [
+          "Pasta kacang merah halusnya lembut dengan manis yang bulat.",
+          "Manju gorengnya renyah di luar, adonan di dalam empuk, dengan aroma minyak wijen yang ringan.",
+          "Meski digoreng, tidak berat dan manisnya berakhir bersih."
+        ],
+        "es": [
+          "La pasta fina de judía roja es suave, con un dulzor redondo.",
+          "El manju frito es crujiente por fuera y esponjoso por dentro, con un ligero aroma a aceite de sésamo.",
+          "Aunque es frito, no resulta pesado y el dulzor termina limpio."
+        ],
+        "fr": [
+          "La purée lisse de haricots rouges a une douceur ronde et tendre.",
+          "Le manju frit est croustillant dehors, moelleux dedans, avec un léger parfum d'huile de sésame.",
+          "Bien que frit, il n'est pas lourd et la douceur finit net."
+        ],
+        "it": [
+          "La pasta liscia di fagioli rossi ha una dolcezza morbida e rotonda.",
+          "Il manju fritto è croccante fuori e soffice dentro, con un leggero profumo di olio di sesamo.",
+          "Pur essendo fritto, non è pesante e la dolcezza chiude pulita."
+        ],
+        "pt-BR": [
+          "A pasta lisa de feijão-azuki tem uma doçura suave e redonda.",
+          "O manju frito é crocante por fora e fofo por dentro, com leve aroma de óleo de gergelim.",
+          "Mesmo frito, não pesa e a doçura termina limpa."
+        ],
+        "de": [
+          "Die glatte Rote-Bohnen-Paste hat eine weiche, runde Süße.",
+          "Das frittierte Manju ist außen knusprig, innen fluffig, mit leichtem Sesamölduft.",
+          "Obwohl frittiert, ist es nicht schwer, und die Süße endet sauber."
+        ],
+        "ru": [
+          "Гладкая паста из красной фасоли мягкая и округло сладкая.",
+          "Жареный мандзю хрустящий снаружи и пышный внутри, с лёгким ароматом кунжутного масла.",
+          "Хоть он и жареный, он не тяжёлый, а сладость заканчивается чисто."
+        ],
+        "cs": [
+          "Hladká pasta z červených fazolí má měkkou, kulatou sladkost.",
+          "Smažené manjú je zvenku křupavé, uvnitř nadýchané a lehce voní sezamovým olejem.",
+          "Ač je smažené, není těžké a sladkost končí čistě."
+        ],
+        "pl": [
+          "Gładka pasta z czerwonej fasoli ma miękką, okrągłą słodycz.",
+          "Smażone manjū jest chrupiące z zewnątrz, puszyste w środku, z lekkim aromatem oleju sezamowego.",
+          "Choć smażone, nie jest ciężkie, a słodycz kończy się czysto."
+        ],
+        "el": [
+          "Η λεία πάστα από κόκκινα φασόλια έχει απαλή, στρογγυλή γλύκα.",
+          "Το τηγανητό μαντζού είναι τραγανό απ' έξω, αφράτο μέσα, με ελαφρύ άρωμα σησαμέλαιου.",
+          "Αν και τηγανητό, δεν είναι βαρύ και η γλύκα κλείνει καθαρά."
+        ],
+        "tr": [
+          "Pürüzsüz kırmızı fasulye ezmesi yumuşak, yuvarlak bir tatlılığa sahip.",
+          "Kızarmış manju dışı çıtır, içi kabarık, hafif susam yağı kokulu.",
+          "Kızarmış olsa da ağır değil, tatlılığı temiz bitiyor."
+        ],
+        "nl": [
+          "De gladde rodebonenpasta heeft een zachte, ronde zoetheid.",
+          "De gefrituurde manju is knapperig vanbuiten, luchtig vanbinnen, met een licht aroma van sesamolie.",
+          "Hoewel gefrituurd is hij niet zwaar en eindigt de zoetheid schoon."
+        ],
+        "da": [
+          "Den glatte rødbønnepasta har en blød, rund sødme.",
+          "Den friturestegte manju er sprød udenpå, luftig indeni og dufter let af sesamolie.",
+          "Selv om den er friturestegt, er den ikke tung, og sødmen slutter rent."
+        ],
+        "nb": [
+          "Den glatte rødbønnepastaen har en myk, rund sødme.",
+          "Den frityrstekte manjuen er sprø utenpå, luftig inni og dufter lett av sesamolje.",
+          "Selv om den er frityrstekt, er den ikke tung, og sødmen avslutter rent."
+        ],
+        "sv": [
+          "Den släta rödbönspastan har en mjuk, rund sötma.",
+          "Den friterade manjun är krispig utanpå, luftig inuti och doftar lätt av sesamolja.",
+          "Trots att den är friterad är den inte tung, och sötman slutar rent."
+        ],
+        "fi": [
+          "Sileässä punapaputahnassa on pehmeä, pyöreä makeus.",
+          "Friteerattu manju on ulkoa rapea, sisältä kuohkea ja tuoksuu kevyesti seesamiöljyltä.",
+          "Vaikka se on friteerattu, se ei ole raskas, ja makeus päättyy puhtaasti."
         ]
       },
       "signature": {
         "ja": "揚げまんじゅう",
         "en": "Fried manju",
-        "ko": "아게만주 (튀김 만주)"
+        "ko": "아게만주 (튀김 만주)",
+        "zh-Hans": "炸馒头",
+        "zh-Hant": "炸饅頭",
+        "th": "มันจูทอด",
+        "vi": "Manju chiên",
+        "id": "Manju goreng",
+        "es": "Manju frito",
+        "fr": "Manju frit",
+        "it": "Manju fritto",
+        "pt-BR": "Manju frito",
+        "de": "Frittiertes Manju",
+        "ru": "Жареный мандзю",
+        "cs": "Smažené manjú",
+        "pl": "Smażone manjū",
+        "el": "Τηγανητό μαντζού",
+        "tr": "Kızarmış manju",
+        "nl": "Gefrituurde manju",
+        "da": "Friturestegt manju",
+        "nb": "Frityrstekt manju",
+        "sv": "Friterad manju",
+        "fi": "Friteerattu manju"
       },
       "sources": [
         "https://retty.me/restaurant/100000031129/",
@@ -974,12 +3944,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "居酒屋（牛にこみ）",
         "en": "Izakaya (beef offal stew)",
-        "ko": "이자카야 (소 내장 조림)"
+        "ko": "이자카야 (소 내장 조림)",
+        "zh-Hans": "居酒屋（炖牛杂）",
+        "zh-Hant": "居酒屋（燉牛雜）",
+        "th": "อิซากายะ (สตูเครื่องในวัว)",
+        "vi": "Izakaya (lòng bò hầm)",
+        "id": "Izakaya (rebusan jeroan sapi)",
+        "es": "Izakaya (guiso de casquería de vaca)",
+        "fr": "Izakaya (ragoût d'abats de bœuf)",
+        "it": "Izakaya (stufato di frattaglie di manzo)",
+        "pt-BR": "Izakaya (cozido de miúdos bovinos)",
+        "de": "Izakaya (Rinderinnereien-Eintopf)",
+        "ru": "Идзакая (рагу из говяжьих субпродуктов)",
+        "cs": "Izakaya (dušené hovězí droby)",
+        "pl": "Izakaya (gulasz z podrobów wołowych)",
+        "el": "Ιζακάγια (στιφάδο από μοσχαρίσια εντόσθια)",
+        "tr": "Izakaya (dana sakatat yahnisi)",
+        "nl": "Izakaya (stoofpot van rundvleesorgaanvlees)",
+        "da": "Izakaya (gryde med okseindmad)",
+        "nb": "Izakaya (gryte med storfeinnmat)",
+        "sv": "Izakaya (gryta på nötinälvor)",
+        "fi": "Izakaya (naudan sisäelinpata)"
       },
       "symbol": "wineglass.fill",
       "address": "東京都中央区月島3-15-12",
@@ -1004,12 +4014,137 @@
           "Several cuts of beef offal are simmered until falling apart, melting with no off-smell.",
           "The miso broth is rich and salty, made for drinking.",
           "Shichimi and white scallion add a sharp lift to the richness."
+        ],
+        "ja": [
+          "いろいろな部位の牛モツをとろとろになるまで長く煮込み、臭みなくとろける。",
+          "味噌の煮汁は濃くて塩気があり、酒がすすむ。",
+          "七味と白ネギをのせ、濃い味にぴりっとした刺激を添える。"
+        ],
+        "zh-Hans": [
+          "多个部位的牛杂炖到软烂，入口即化毫无腥味。",
+          "味噌汤汁浓郁偏咸，很下酒。",
+          "撒上七味粉和白葱，为浓厚的味道添一份辛香。"
+        ],
+        "zh-Hant": [
+          "多個部位的牛雜燉到軟爛，入口即化毫無腥味。",
+          "味噌湯汁濃郁偏鹹，很下酒。",
+          "撒上七味粉和白蔥，為濃厚的味道添一份辛香。"
+        ],
+        "th": [
+          "เครื่องในวัวหลายส่วนตุ๋นนานจนเปื่อยยุ่ย ละลายในปากโดยไม่มีกลิ่นคาว",
+          "น้ำซุปมิโซะเข้มข้นและเค็ม ชวนให้ดื่ม",
+          "โรยชิจิมิและต้นหอมญี่ปุ่นส่วนขาว เพิ่มความเผ็ดซ่าให้รสเข้มข้น"
+        ],
+        "vi": [
+          "Nhiều phần lòng bò được hầm lâu đến mềm nhừ, tan trong miệng mà không hôi.",
+          "Nước hầm miso đậm và mặn, rất hợp để nhâm nhi rượu.",
+          "Rắc shichimi và hành trắng làm vị đậm thêm phần cay nồng."
+        ],
+        "id": [
+          "Beberapa bagian jeroan sapi direbus lama hingga lumer, tanpa bau amis.",
+          "Kuah misonya pekat dan asin, cocok untuk teman minum.",
+          "Shichimi dan daun bawang putih menambah sengatan pada rasa yang kaya."
+        ],
+        "es": [
+          "Varias piezas de casquería de vaca se guisan hasta deshacerse, y se funden sin olores fuertes.",
+          "El caldo de miso es intenso y salado, ideal para beber.",
+          "El shichimi y la cebolleta blanca dan un punto picante a tanta intensidad."
+        ],
+        "fr": [
+          "Plusieurs abats de bœuf mijotent jusqu'à se défaire et fondent sans odeur forte.",
+          "Le bouillon au miso est riche et salé, fait pour accompagner un verre.",
+          "Le shichimi et le blanc de ciboule relèvent la richesse d'une pointe piquante."
+        ],
+        "it": [
+          "Diversi tagli di frattaglie di manzo cuociono finché si sfaldano, e si sciolgono senza odori sgradevoli.",
+          "Il brodo al miso è intenso e salato, fatto per accompagnare il bere.",
+          "Shichimi e cipollotto bianco aggiungono una nota pungente alla ricchezza."
+        ],
+        "pt-BR": [
+          "Vários cortes de miúdos bovinos são cozidos até desmanchar e derretem sem cheiro forte.",
+          "O caldo de missô é intenso e salgado, feito para acompanhar a bebida.",
+          "Shichimi e cebolinha branca trazem um toque picante à riqueza do prato."
+        ],
+        "de": [
+          "Verschiedene Stücke Rinderinnereien schmoren, bis sie zerfallen, und zergehen ohne Fehlgeruch.",
+          "Die Misobrühe ist kräftig und salzig, wie gemacht zum Trinken.",
+          "Shichimi und weiße Frühlingszwiebel geben der Fülle eine scharfe Note."
+        ],
+        "ru": [
+          "Разные говяжьи субпродукты томят до мягкости, они тают и не имеют постороннего запаха.",
+          "Бульон на мисо насыщенный и солёный, как раз под выпивку.",
+          "Ситими и белый лук добавляют остроты к насыщенному вкусу."
+        ],
+        "cs": [
+          "Několik druhů hovězích drobů se dusí do úplné měkkosti, rozplývají se a nemají pachuť.",
+          "Vývar s miso je sytý a slaný, jako stvořený k pití.",
+          "Šičimi a bílá cibulka dodávají výrazné chuti ostrý tón."
+        ],
+        "pl": [
+          "Kilka rodzajów podrobów wołowych dusi się do miękkości, rozpływają się i nie mają obcego zapachu.",
+          "Wywar z miso jest esencjonalny i słony, wprost stworzony do alkoholu.",
+          "Shichimi i biała dymka dodają ostrości bogatemu smakowi."
+        ],
+        "el": [
+          "Διάφορα μοσχαρίσια εντόσθια σιγοβράζουν μέχρι να διαλυθούν, λιώνουν χωρίς βαριά μυρωδιά.",
+          "Ο ζωμός μίσο είναι πλούσιος και αλμυρός, φτιαγμένος για ποτό.",
+          "Το σιτσίμι και το λευκό κρεμμυδάκι δίνουν αιχμηρή φρεσκάδα στην πλούσια γεύση."
+        ],
+        "tr": [
+          "Farklı dana sakatatları dağılana kadar pişiriliyor, ağır koku olmadan eriyor.",
+          "Miso suyu yoğun ve tuzlu, tam içkiye göre.",
+          "Shichimi ve beyaz yeşil soğan yoğun tada keskin bir canlılık katıyor."
+        ],
+        "nl": [
+          "Verschillende delen rundvleesorgaanvlees sudderen tot ze uit elkaar vallen en smelten zonder bijsmaak.",
+          "De misobouillon is vol en zout, gemaakt om bij te drinken.",
+          "Shichimi en witte lente-ui geven de volle smaak een scherpe frisheid."
+        ],
+        "da": [
+          "Flere slags okseindmad simrer, til de falder fra hinanden og smelter uden bismag.",
+          "Misobouillonen er fyldig og salt, lavet til at drikke til.",
+          "Shichimi og hvide forårsløg giver den fyldige smag et skarpt løft."
+        ],
+        "nb": [
+          "Flere slags storfeinnmat småkoker til de faller fra hverandre og smelter uten bismak.",
+          "Misokraften er fyldig og salt, laget for å drikke til.",
+          "Shichimi og hvit vårløk gir den fyldige smaken et skarpt løft."
+        ],
+        "sv": [
+          "Flera sorters nötinälvor puttrar tills de faller isär och smälter utan bismak.",
+          "Misobuljongen är fyllig och salt, gjord för att dricka till.",
+          "Shichimi och vit salladslök ger den fylliga smaken en skarp lyftning."
+        ],
+        "fi": [
+          "Useita naudan sisäelimiä haudutetaan, kunnes ne hajoavat ja sulavat ilman sivumakua.",
+          "Misoliemi on täyteläinen ja suolainen, juuri juoman seuraksi tehty.",
+          "Shichimi ja valkoinen kevätsipuli tuovat täyteläiseen makuun terävää raikkautta."
         ]
       },
       "signature": {
         "ja": "牛にこみ",
         "en": "Gyu-nikomi (beef offal stew)",
-        "ko": "규니코미 (소 내장 조림)"
+        "ko": "규니코미 (소 내장 조림)",
+        "zh-Hans": "炖牛杂",
+        "zh-Hant": "燉牛雜",
+        "th": "กิวนิโคมิ (สตูเครื่องในวัว)",
+        "vi": "Gyu-nikomi (lòng bò hầm)",
+        "id": "Gyu-nikomi (rebusan jeroan sapi)",
+        "es": "Gyu-nikomi (guiso de casquería de vaca)",
+        "fr": "Gyu-nikomi (ragoût d'abats de bœuf)",
+        "it": "Gyu-nikomi (stufato di frattaglie di manzo)",
+        "pt-BR": "Gyu-nikomi (cozido de miúdos bovinos)",
+        "de": "Gyu-Nikomi (Rinderinnereien-Eintopf)",
+        "ru": "Гю-никоми (рагу из говяжьих субпродуктов)",
+        "cs": "Gjú nikomi (dušené hovězí droby)",
+        "pl": "Gyū-nikomi (gulasz z podrobów wołowych)",
+        "el": "Γκιου-νικόμι (στιφάδο από μοσχαρίσια εντόσθια)",
+        "tr": "Gyū-nikomi (dana sakatat yahnisi)",
+        "nl": "Gyu-nikomi (stoofpot van rundvleesorgaanvlees)",
+        "da": "Gyu-nikomi (gryde med okseindmad)",
+        "nb": "Gyu-nikomi (gryte med storfeinnmat)",
+        "sv": "Gyu-nikomi (gryta på nötinälvor)",
+        "fi": "Gyū-nikomi (naudan sisäelinpata)"
       },
       "sources": [
         "https://tabelog.com/en/tokyo/A1313/A131302/13002239/",
@@ -1029,12 +4164,52 @@
       "city": {
         "ja": "東京",
         "en": "Tokyo",
-        "ko": "도쿄"
+        "ko": "도쿄",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio"
       },
       "cuisine": {
         "ja": "居酒屋（老舗）",
         "en": "Historic izakaya",
-        "ko": "이자카야 (노포)"
+        "ko": "이자카야 (노포)",
+        "zh-Hans": "居酒屋（老店）",
+        "zh-Hant": "居酒屋（老店）",
+        "th": "อิซากายะเก่าแก่",
+        "vi": "Izakaya lâu đời",
+        "id": "Izakaya bersejarah",
+        "es": "Izakaya histórica",
+        "fr": "Izakaya historique",
+        "it": "Izakaya storica",
+        "pt-BR": "Izakaya histórica",
+        "de": "Historisches Izakaya",
+        "ru": "Старинная идзакая",
+        "cs": "Historická izakaya",
+        "pl": "Zabytkowa izakaya",
+        "el": "Ιστορική ιζακάγια",
+        "tr": "Tarihî izakaya",
+        "nl": "Historische izakaya",
+        "da": "Historisk izakaya",
+        "nb": "Historisk izakaya",
+        "sv": "Historisk izakaya",
+        "fi": "Historiallinen izakaya"
       },
       "symbol": "wineglass.fill",
       "address": "東京都台東区根岸3-6-23-18",
@@ -1055,12 +4230,137 @@
           "Tofu simmered in chicken-giblet broth is gentle but soaked with savory depth.",
           "Miso oden carries a sweet, thick miso with a note of yuzu.",
           "The warmed sake runs dry, which suits the mild dishes."
+        ],
+        "ja": [
+          "鶏モツ鍋の煮汁で煮た豆腐は、やさしいのに旨みが深くしみている。",
+          "味噌おでんは甘く濃い味噌に柚子が香る。",
+          "燗酒は辛口なので、穏やかな肴とよく合う。"
+        ],
+        "zh-Hans": [
+          "用鸡杂锅汤汁炖的豆腐口味温和，却吸饱了浓浓鲜味。",
+          "味噌关东煮是甜而浓的味噌，带着柚子香。",
+          "温过的清酒偏辛口，和清淡的下酒菜很搭。"
+        ],
+        "zh-Hant": [
+          "用雞雜鍋湯汁燉的豆腐口味溫和，卻吸飽了濃濃鮮味。",
+          "味噌關東煮是甜而濃的味噌，帶著柚子香。",
+          "溫過的清酒偏辛口，和清淡的下酒菜很搭。"
+        ],
+        "th": [
+          "เต้าหู้ที่เคี่ยวในน้ำซุปเครื่องในไก่รสอ่อนโยนแต่ซึมรสกลมกล่อมลึก",
+          "โอเด้งมิโซะใช้มิโซะหวานข้นที่มีกลิ่นยูสุ",
+          "สาเกอุ่นรสค่อนข้างดราย จึงเข้ากับกับแกล้มรสอ่อน"
+        ],
+        "vi": [
+          "Đậu phụ hầm trong nước lẩu lòng gà nhẹ nhàng mà thấm vị đậm sâu.",
+          "Oden miso có miso ngọt, đặc kèm hương yuzu.",
+          "Rượu sake hâm nóng có vị khá khô, hợp với các món nhắm vị nhẹ."
+        ],
+        "id": [
+          "Tahu yang direbus dalam kuah jeroan ayam terasa lembut tapi meresap gurih yang dalam.",
+          "Oden miso memakai miso manis dan kental dengan aroma yuzu.",
+          "Sake hangatnya cenderung kering, cocok dengan hidangan yang ringan."
+        ],
+        "es": [
+          "El tofu guisado en caldo de menudillos de pollo es suave pero va empapado de sabor profundo.",
+          "El oden de miso lleva un miso dulce y espeso con un toque de yuzu.",
+          "El sake caliente es seco, lo que encaja con los platos suaves."
+        ],
+        "fr": [
+          "Le tofu mijoté dans un bouillon d'abats de poulet est doux mais imprégné d'une saveur profonde.",
+          "L'oden au miso porte un miso sucré et épais relevé d'une note de yuzu.",
+          "Le saké chaud est sec, ce qui convient aux plats délicats."
+        ],
+        "it": [
+          "Il tofu cotto nel brodo di frattaglie di pollo è delicato ma impregnato di sapore profondo.",
+          "L'oden al miso ha un miso dolce e denso con una nota di yuzu.",
+          "Il sake caldo è secco, e si sposa bene con i piatti delicati."
+        ],
+        "pt-BR": [
+          "O tofu cozido no caldo de miúdos de frango é suave, mas encharcado de sabor profundo.",
+          "O oden de missô leva um missô doce e espesso com toque de yuzu.",
+          "O saquê quente é seco, o que combina com os pratos suaves."
+        ],
+        "de": [
+          "In Hühnerinnereien-Brühe geschmorter Tofu ist sanft und doch tief durchzogen von Würze.",
+          "Miso-Oden hat ein süßes, dickes Miso mit einer Note Yuzu.",
+          "Der warme Sake ist trocken und passt gut zu den milden Gerichten."
+        ],
+        "ru": [
+          "Тофу, тушённый в бульоне из куриных потрохов, нежный, но пропитан глубоким вкусом.",
+          "В мисо-одэне сладкое густое мисо с ноткой юдзу.",
+          "Подогретое сакэ сухое и хорошо подходит к мягким закускам."
+        ],
+        "cs": [
+          "Tofu dušené ve vývaru z kuřecích drobů je jemné, ale nasáklé hlubokou chutí.",
+          "Miso oden má sladké husté miso s tónem yuzu.",
+          "Ohřáté saké je suché, a proto se hodí k jemným pokrmům."
+        ],
+        "pl": [
+          "Tofu duszone w wywarze z podrobów drobiowych jest łagodne, ale przesiąknięte głębokim smakiem.",
+          "Oden z miso ma słodkie, gęste miso z nutą yuzu.",
+          "Podgrzewane sake jest wytrawne, więc pasuje do łagodnych przekąsek."
+        ],
+        "el": [
+          "Το τόφου σιγοβρασμένο σε ζωμό από εντόσθια κοτόπουλου είναι ήπιο αλλά ποτισμένο με βαθιά νοστιμιά.",
+          "Το όντεν με μίσο έχει γλυκό, πηχτό μίσο με νότα γιούζου.",
+          "Το ζεστό σάκε είναι ξηρό και ταιριάζει με τα ήπια πιάτα."
+        ],
+        "tr": [
+          "Tavuk sakatatı suyunda pişen tofu yumuşak ama derin bir lezzete bulanmış.",
+          "Miso oden, yuzu notalı tatlı ve koyu bir miso taşıyor.",
+          "Ilık sake sek, bu yüzden hafif mezelerle iyi gidiyor."
+        ],
+        "nl": [
+          "Tofu gestoofd in bouillon van kippenorgaanvlees is zacht maar doortrokken van diepe hartigheid.",
+          "Miso-oden heeft een zoete, dikke miso met een toets van yuzu.",
+          "De warme sake is droog en past goed bij de milde gerechten."
+        ],
+        "da": [
+          "Tofu simret i bouillon af kyllingeindmad er mild, men gennemtrængt af dyb smag.",
+          "Miso-oden har en sød, tyk miso med et strejf af yuzu.",
+          "Den varme sake er tør og passer godt til de milde retter."
+        ],
+        "nb": [
+          "Tofu småkokt i kraft av kyllinginnmat er mild, men gjennomtrukket av dyp smak.",
+          "Miso-oden har en søt, tykk miso med et snev av yuzu.",
+          "Den varme saken er tørr og passer godt til de milde rettene."
+        ],
+        "sv": [
+          "Tofu puttrad i buljong på kycklinginälvor är mild men genomdränkt av djup smak.",
+          "Miso-oden har en söt, tjock miso med en ton av yuzu.",
+          "Den varma saken är torr och passar bra till de milda rätterna."
+        ],
+        "fi": [
+          "Kanan sisäelinliemessä haudutettu tofu on mietoa mutta syvän maun läpikotaisin imenyttä.",
+          "Miso-odenissa on makea, paksu miso, jossa on yuzun vivahde.",
+          "Lämmin sake on kuivaa ja sopii mietojen ruokien kanssa."
         ]
       },
       "signature": {
         "ja": "煮奴",
         "en": "Niyakko (tofu simmered in giblet broth)",
-        "ko": "니야코 (닭 내장 국물에 조린 두부)"
+        "ko": "니야코 (닭 내장 국물에 조린 두부)",
+        "zh-Hans": "鸡杂汤炖豆腐",
+        "zh-Hant": "雞雜湯燉豆腐",
+        "th": "นิยักโกะ (เต้าหู้เคี่ยวในน้ำซุปเครื่องในไก่)",
+        "vi": "Niyakko (đậu phụ hầm nước lòng gà)",
+        "id": "Niyakko (tahu rebus kuah jeroan ayam)",
+        "es": "Niyakko (tofu guisado en caldo de menudillos)",
+        "fr": "Niyakko (tofu mijoté dans un bouillon d'abats)",
+        "it": "Niyakko (tofu cotto nel brodo di frattaglie)",
+        "pt-BR": "Niyakko (tofu cozido no caldo de miúdos)",
+        "de": "Niyakko (in Innereienbrühe geschmorter Tofu)",
+        "ru": "Нияко (тофу, тушённый в бульоне из куриных потрохов)",
+        "cs": "Nijakko (tofu dušené ve vývaru z kuřecích drobů)",
+        "pl": "Niyakko (tofu duszone w wywarze z podrobów drobiowych)",
+        "el": "Νιγιάκο (τόφου σιγοβρασμένο σε ζωμό από εντόσθια κοτόπουλου)",
+        "tr": "Niyakko (tavuk sakatatı suyunda pişmiş tofu)",
+        "nl": "Niyakko (tofu gestoofd in bouillon van kippenorgaanvlees)",
+        "da": "Niyakko (tofu simret i bouillon af kyllingeindmad)",
+        "nb": "Niyakko (tofu småkokt i kraft av kyllinginnmat)",
+        "sv": "Niyakko (tofu puttrad i buljong på kycklinginälvor)",
+        "fi": "Niyakko (kanan sisäelinliemessä haudutettu tofu)"
       },
       "sources": [
         "https://tabelog.com/en/tokyo/A1311/A131104/13003743/",
