@@ -18,9 +18,18 @@ struct FamousPlace: Codable, Identifiable, Hashable {
         init(from decoder: Decoder) throws { values = try decoder.singleValueContainer().decode([String: String].self) }
         func encode(to encoder: Encoder) throws { var c = encoder.singleValueContainer(); try c.encode(values) }
         var localized: String { FamousPlace.pick(values) ?? "" }
+        /// 그 집 현지 언어를 쓰는 사람에게는 현지 표기, 아니면 영어(로마자) — 남의 나라 글자로 이름을 보이지 않는다.
+        func display(localLanguage: String?) -> String {
+            let me = FamousPlace.appLanguage
+            if let localLanguage, localLanguage == me, let local = values[me] { return local }
+            return values["en"] ?? localized
+        }
     }
 
     let id: String
+    /// 그 집 현지 언어(앱 로케일 코드: ko · ja · fr …).
+    let language: String?
+    let city: Text?
     let name: Text
     let cuisine: Text
     let symbol: String
@@ -37,6 +46,10 @@ struct FamousPlace: Codable, Identifiable, Hashable {
     let sources: [String]
 
     var taste: TastePoint { TastePoint(depth: depth, kick: kick) }
+    var displayName: String { name.display(localLanguage: language) }
+    var cityName: String? { city?.localized }
+    /// 같은 도시인지 가를 때 쓰는 이름.
+    var cityKey: String { city?.values["en"] ?? id.components(separatedBy: "-").first ?? id }
     var localizedNotes: [String] { Self.pick(notes) ?? [] }
     var tasteFamily: TasteFamily? { TasteFamily(rawValue: family) }
     struct AxisValue: Hashable {
@@ -50,9 +63,15 @@ struct FamousPlace: Codable, Identifiable, Hashable {
     }
     var sourceURLs: [URL] { sources.compactMap(URL.init(string:)) }
 
+    /// 앱이 지금 보이는 언어(zh-Hans · pt-BR 처럼 앱 로케일 코드). 영국 영어는 영어로 친다.
+    static let appLanguage: String = {
+        let code = Bundle.main.preferredLocalizations.first ?? "en"
+        return code == "en-GB" ? "en" : code
+    }()
+
     private static func pick<Value>(_ values: [String: Value]) -> Value? {
-        let code = Locale.current.language.languageCode?.identifier ?? "en"
-        return values[code] ?? values["en"] ?? values.values.first
+        let base = appLanguage.components(separatedBy: "-").first ?? appLanguage
+        return values[appLanguage] ?? values[base] ?? values["en"] ?? values.values.first
     }
 }
 
@@ -72,5 +91,11 @@ enum FamousPlaces {
     /// 내 입맛과 가까운 집부터.
     static func nearest(to me: TastePoint) -> [FamousPlace] {
         all.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
+    }
+
+    /// 가까운 집부터, 한 도시에서 하나씩 — 처음 보여 줄 때 한 나라에 몰리지 않게.
+    static func nearest(to me: TastePoint, distinctCities count: Int) -> [FamousPlace] {
+        var seen = Set<String>()
+        return nearest(to: me).filter { seen.insert($0.cityKey).inserted }.prefix(count).map { $0 }
     }
 }

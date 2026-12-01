@@ -1,0 +1,2437 @@
+{
+  "city": "world",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "newyork-katzs-delicatessen",
+      "language": "en",
+      "name": {
+        "en": "Katz's Delicatessen",
+        "ko": "카츠 델리카트슨"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕"
+      },
+      "cuisine": {
+        "en": "Jewish deli (pastrami)",
+        "ko": "유대식 델리 (파스트라미)"
+      },
+      "symbol": "fork.knife",
+      "address": "205 E Houston St, New York, NY 10002",
+      "latitude": 40.7223431,
+      "longitude": -73.987353,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.5,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "오래 염장하고 훈연한 파스트라미라 짭짤하고 향신료 향이 진하다.",
+          "살코기와 기름진 부위가 섞여 결대로 부드럽게 풀리고 육즙이 많다.",
+          "새콤하고 아삭한 피클과 머스터드가 묵직함을 끊어 준다."
+        ],
+        "en": [
+          "Long-cured, smoked pastrami is salty and deeply spiced.",
+          "Lean and fatty brisket together pull apart tenderly and stay very juicy.",
+          "Sour, crunchy pickles and mustard cut through the heaviness."
+        ]
+      },
+      "signature": {
+        "en": "Pastrami on rye",
+        "ko": "호밀빵 파스트라미 샌드위치"
+      },
+      "sources": [
+        "https://www.timeout.com/newyork/restaurants/katzs-delicatessen",
+        "https://www.yahoo.com/news/ate-nycs-most-famous-sandwich-162121079.html",
+        "https://www.6sqft.com/best-pastrami-spots-in-nyc/"
+      ]
+    },
+    {
+      "id": "newyork-le-bernardin",
+      "language": "en",
+      "name": {
+        "en": "Le Bernardin",
+        "ko": "르 베르나르댕"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕"
+      },
+      "cuisine": {
+        "en": "French seafood (Michelin 3 stars)",
+        "ko": "프렌치 해산물 (미쉐린 3스타)"
+      },
+      "symbol": "fish.fill",
+      "address": "155 W 51st St, New York, NY 10019",
+      "latitude": 40.7613945,
+      "longitude": -73.981691,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "생선은 날것에 가깝거나 살짝만 익혀 맛이 깨끗하고 담백하다.",
+          "성게·버터·푸아그라 같은 소스가 곁에서 부드러운 풍미를 더한다.",
+          "간은 절제돼 있고 시트러스·폰즈 같은 산미로 가볍게 마무리한다."
+        ],
+        "en": [
+          "Fish is served almost raw or barely cooked, so it tastes clean and delicate.",
+          "Sauces of uni, butter or foie gras add soft richness alongside.",
+          "Seasoning is restrained, finished lightly with citrus or ponzu acidity."
+        ]
+      },
+      "signature": {
+        "en": "Pounded yellowfin tuna with foie gras",
+        "ko": "푸아그라를 올린 얇게 편 참치"
+      },
+      "sources": [
+        "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-bernardin",
+        "https://www.theinfatuation.com/new-york/reviews/le-bernardin"
+      ]
+    },
+    {
+      "id": "london-poppies-fish-and-chips",
+      "language": "en",
+      "name": {
+        "en": "Poppies Fish & Chips (Spitalfields)",
+        "ko": "포피스 피시 앤 칩스 (스피탈필즈)"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던"
+      },
+      "cuisine": {
+        "en": "Fish and chips",
+        "ko": "피시 앤 칩스"
+      },
+      "symbol": "fish.fill",
+      "address": "6-8 Hanbury St, London E1 6QR",
+      "latitude": 51.5203791,
+      "longitude": -0.0644495,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "주문하면 바로 튀겨 튀김옷이 얇고 바삭하며 느끼하지 않다.",
+          "대구 살은 촉촉하고 신선해 담백한 맛이 살아 있다.",
+          "몰트 식초와 으깬 완두콩이 기름진 맛에 산미와 고소함을 더한다."
+        ],
+        "en": [
+          "Fried to order, the batter is thin, crisp and not greasy.",
+          "The cod is moist and fresh, keeping a clean flavor.",
+          "Malt vinegar and mushy peas add tang and earthiness against the fry."
+        ]
+      },
+      "signature": {
+        "en": "Cod and chips with mushy peas",
+        "ko": "대구 피시 앤 칩스와 으깬 완두콩"
+      },
+      "sources": [
+        "https://theinfatuation.com/london/reviews/poppies-fish-chips",
+        "https://www.hungryonion.org/t/london-fish-and-chips-from-poppies-spitalfields/14192",
+        "https://globetotting.com/poppies-fish-and-chips-london-review/"
+      ]
+    },
+    {
+      "id": "london-st-john",
+      "language": "en",
+      "name": {
+        "en": "St. JOHN (Smithfield)",
+        "ko": "세인트 존 (스미스필드)"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던"
+      },
+      "cuisine": {
+        "en": "British nose-to-tail (Michelin star)",
+        "ko": "영국식 노즈 투 테일 (미쉐린 1스타)"
+      },
+      "symbol": "fork.knife",
+      "address": "26 St John Street, London EC1M 4AY",
+      "latitude": 51.5204809,
+      "longitude": -0.1012748,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "골수·간·혀 같은 내장 부위를 써서 맛이 진하고 묵직하다.",
+          "장식 없이 투박하게 내지만 간은 섬세하게 맞춘다.",
+          "홀스래디시 같은 매운 곁들임이 기름진 맛을 깔끔하게 정리한다."
+        ],
+        "en": [
+          "Bone marrow, liver and tongue give gutsy, heavy flavors.",
+          "Plating is plain, but seasoning is handled with care.",
+          "Sharp sides like horseradish clean up the richness."
+        ]
+      },
+      "signature": {
+        "en": "Roast bone marrow",
+        "ko": "구운 소 골수"
+      },
+      "sources": [
+        "https://guide.michelin.com/gb/en/greater-london/london/restaurant/st-john",
+        "https://www.timeout.com/london/restaurants/st-john"
+      ]
+    },
+    {
+      "id": "paris-bouillon-chartier",
+      "language": "fr",
+      "name": {
+        "fr": "Bouillon Chartier Grands Boulevards",
+        "en": "Bouillon Chartier",
+        "ko": "부이용 샤르티에"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리"
+      },
+      "cuisine": {
+        "fr": "Cuisine traditionnelle française (bouillon)",
+        "en": "Traditional French bouillon",
+        "ko": "프랑스 가정식 (부이용)"
+      },
+      "symbol": "fork.knife",
+      "address": "7 rue du Faubourg Montmartre, 75009 Paris",
+      "latitude": 48.8719356,
+      "longitude": 2.3430137,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "꾸밈없는 프랑스 가정식이라 간이 무난하고 익숙하다.",
+          "달걀 마요는 마요네즈가 되직하고 머스터드가 살짝 톡 쏜다.",
+          "오래 익힌 고기는 부드럽고 비네그레트·후추 소스가 맛을 세운다."
+        ],
+        "en": [
+          "Plain French home cooking with familiar, middle-of-the-road seasoning.",
+          "The egg mayo has a thick mayonnaise with a light mustard bite.",
+          "Slow-cooked meats are tender, lifted by vinaigrette or pepper sauce."
+        ]
+      },
+      "signature": {
+        "fr": "Œuf mayonnaise",
+        "en": "Egg mayonnaise",
+        "ko": "달걀 마요네즈"
+      },
+      "sources": [
+        "https://www.yonder.fr/les-tops/restaurants/meilleurs-bouillons-paris",
+        "https://www.lesrestos.com/critiques/tous-les-gouts/passionnement/article/bouillon-chartier-75009",
+        "https://www.timeout.fr/paris/restaurant/bouillon-chartier",
+        "https://en.wikipedia.org/wiki/Chez_Chartier"
+      ]
+    },
+    {
+      "id": "paris-septime",
+      "language": "fr",
+      "name": {
+        "fr": "Septime",
+        "en": "Septime",
+        "ko": "셉팀"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리"
+      },
+      "cuisine": {
+        "fr": "Cuisine moderne, menu surprise",
+        "en": "Modern French tasting menu",
+        "ko": "모던 프렌치 코스"
+      },
+      "symbol": "leaf.fill",
+      "address": "80 rue de Charonne, 75011 Paris",
+      "latitude": 48.8536026,
+      "longitude": 2.3809558,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "채소가 중심이라 제철 재료 맛이 또렷하고 가볍다.",
+          "간은 분명하게 하되 꾸밈없이 직선적이다.",
+          "버터·골수의 고소함에 베리 산미나 훈연 향을 얹어 균형을 맞춘다."
+        ],
+        "en": [
+          "Vegetable-led cooking keeps seasonal flavors clear and light.",
+          "Seasoning is confident but direct and unfussy.",
+          "Butter or marrow richness is balanced with berry acidity or smoky accents."
+        ]
+      },
+      "signature": {
+        "fr": "Menu surprise de saison",
+        "en": "Seasonal surprise menu",
+        "ko": "제철 서프라이즈 코스"
+      },
+      "sources": [
+        "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
+        "https://www.the50.com/the-list/septime.html",
+        "https://www.timeout.com/paris/en/restaurants/septime"
+      ]
+    },
+    {
+      "id": "madrid-sobrino-de-botin",
+      "language": "es",
+      "name": {
+        "es": "Sobrino de Botín",
+        "en": "Sobrino de Botín",
+        "ko": "소브리노 데 보틴"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드"
+      },
+      "cuisine": {
+        "es": "Asados castellanos",
+        "en": "Castilian roasts",
+        "ko": "카스티야식 화덕 구이"
+      },
+      "symbol": "flame.fill",
+      "address": "Calle de Cuchilleros, 17, 28005 Madrid",
+      "latitude": 40.4141745,
+      "longitude": -3.707981,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "doneness": 5.0,
+        "fat": 4.0,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "장작 화덕에서 오래 구운 새끼돼지는 껍질이 바삭하고 속살이 촉촉하다.",
+          "고기는 칼 없이 찢어질 만큼 부드럽고 일반 돼지고기보다 가볍다.",
+          "구운 육즙을 끼얹어 내 간은 순하고 고기 맛이 중심이다."
+        ],
+        "en": [
+          "Suckling pig slow-roasted in a wood oven has crisp skin and juicy flesh.",
+          "The meat pulls apart without a knife and tastes lighter than regular pork.",
+          "Roasting juices are spooned over, so seasoning stays mild and meat-forward."
+        ]
+      },
+      "signature": {
+        "es": "Cochinillo asado",
+        "en": "Roast suckling pig",
+        "ko": "새끼돼지 통구이 (코치니요)"
+      },
+      "sources": [
+        "https://ca.news.yahoo.com/ate-oldest-operating-restaurant-planet-130100284.html",
+        "https://www.directoalpaladar.com/viajes/restaurante-antiguo-mundo-esta-madrid-esto-que-se-come-esto-que-cuesta"
+      ]
+    },
+    {
+      "id": "madrid-casa-lucio",
+      "language": "es",
+      "name": {
+        "es": "Casa Lucio",
+        "en": "Casa Lucio",
+        "ko": "카사 루시오"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드"
+      },
+      "cuisine": {
+        "es": "Cocina castellana tradicional",
+        "en": "Traditional Castilian",
+        "ko": "카스티야 전통 요리"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Calle Cava Baja, 35, 28005 Madrid",
+      "latitude": 40.4120917,
+      "longitude": -3.7096742,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "달걀프라이를 감자 위에서 깨뜨려 노른자가 감자에 고루 스민다.",
+          "감자는 낮은 온도에서 천천히 익혀 부드럽고 고소하다.",
+          "하몽을 곁들이면 짭짤한 맛이 더해지고 나머지 요리도 묵직한 가정식이다."
+        ],
+        "en": [
+          "Fried eggs are broken over the potatoes so the yolk soaks through.",
+          "Potatoes are cooked slowly at low heat, soft and nutty.",
+          "Ham on top adds saltiness, and the rest of the menu is hearty home cooking."
+        ]
+      },
+      "signature": {
+        "es": "Huevos estrellados",
+        "en": "Broken eggs over potatoes",
+        "ko": "우에보스 에스트레야도스 (감자 위 달걀)"
+      },
+      "sources": [
+        "https://www.elespanol.com/cocinillas/reportajes-gastronomicos/20260625/bar-toda-vida-martinez-almeida-cliente-habitual-huevos-patatas-famosos-mundo/1003744298762_0.html",
+        "https://www.madridcitytourism.com/en/points-of-interest/casa-lucio",
+        "https://www.frommers.com/destinations/madrid/restaurants/casa-lucio",
+        "https://www.hola.com/cocina/noticias/20250609836440/mejores-huevos-fritos-con-patatas/"
+      ]
+    },
+    {
+      "id": "rome-roscioli",
+      "language": "it",
+      "name": {
+        "it": "Roscioli Salumeria con Cucina",
+        "en": "Roscioli",
+        "ko": "로숄리"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마"
+      },
+      "cuisine": {
+        "it": "Cucina romana e salumeria",
+        "en": "Roman pasta and deli",
+        "ko": "로마 파스타 · 살루메리아"
+      },
+      "symbol": "fork.knife",
+      "address": "Via dei Giubbonari 21, 00186 Roma",
+      "latitude": 41.89422,
+      "longitude": 12.4742602,
+      "family": "noodle",
+      "depth": 4.5,
+      "kick": 3.5,
+      "axes": {
+        "broth": 4.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "크림 없이 달걀과 치즈로 만든 소스가 진하고 매끈하다.",
+          "페코리노의 짠맛과 여러 후추의 알싸함이 또렷하게 올라온다.",
+          "겉은 바삭하고 속은 부드러운 관찰레가 고소한 기름 맛을 더한다."
+        ],
+        "en": [
+          "Made with egg and cheese, no cream, the sauce is rich and silky.",
+          "Salty pecorino and a mix of peppers come through sharply.",
+          "Guanciale, crisp outside and soft inside, adds savory fat."
+        ]
+      },
+      "signature": {
+        "it": "Spaghettone alla carbonara",
+        "en": "Carbonara",
+        "ko": "카르보나라"
+      },
+      "sources": [
+        "https://guide.michelin.com/it/it/lazio/roma/ristorante/roscioli",
+        "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "https://www.theinfatuation.com/rome/reviews/roscioli"
+      ]
+    },
+    {
+      "id": "rome-armando-al-pantheon",
+      "language": "it",
+      "name": {
+        "it": "Armando al Pantheon",
+        "en": "Armando al Pantheon",
+        "ko": "아르만도 알 판테온"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마"
+      },
+      "cuisine": {
+        "it": "Trattoria romana",
+        "en": "Roman trattoria",
+        "ko": "로마식 트라토리아"
+      },
+      "symbol": "fork.knife",
+      "address": "Salita de' Crescenzi 31, 00186 Roma",
+      "latitude": 41.8990605,
+      "longitude": 12.476199,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "관찰레로 만든 소스라 고기 맛이 진하고 짭짤하다.",
+          "굵게 부순 볶은 후추와 넉넉한 페코리노가 맛을 세게 잡는다.",
+          "파스타에 바삭한 관찰레 조각이 붙어 씹는 재미가 있다."
+        ],
+        "en": [
+          "Guanciale-based sauces taste meaty, deep and salty.",
+          "Toasted, coarsely crushed pepper and plenty of pecorino give a firm punch.",
+          "Crisp guanciale bits cling to the pasta for texture."
+        ]
+      },
+      "signature": {
+        "it": "Rigatoni all'amatriciana",
+        "en": "Rigatoni amatriciana",
+        "ko": "리가토니 아마트리치아나"
+      },
+      "sources": [
+        "https://theinfatuation.com/rome/reviews/armando-al-pantheon",
+        "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "https://guide.michelin.com/ch/it/lazio/roma/ristorante/da-armando-al-pantheon",
+        "https://visitrome.com/rome/restaurants/armando-al-pantheon"
+      ]
+    },
+    {
+      "id": "berlin-konnopkes-imbiss",
+      "language": "de",
+      "name": {
+        "de": "Konnopke's Imbiß",
+        "en": "Konnopke's Imbiss",
+        "ko": "코놉케스 임비스"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린"
+      },
+      "cuisine": {
+        "de": "Currywurst-Imbiss",
+        "en": "Currywurst stand",
+        "ko": "커리부어스트 노점"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Schönhauser Allee 44b, 10435 Berlin",
+      "latitude": 52.5404746,
+      "longitude": 13.412219,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.5,
+        "meatiness": 2.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "껍질 없는 소시지를 돼지기름에 구워 겉은 고소하고 속은 부드럽다.",
+          "집안 비법 토마토소스는 달고 과일 향이 나는 쪽이다.",
+          "커리 가루가 단맛을 받쳐 주고 매운 정도는 골라서 올릴 수 있다."
+        ],
+        "en": [
+          "Skinless sausage fried in lard is savory outside and soft inside.",
+          "The family tomato sauce leans sweet and fruity.",
+          "Curry powder balances the sweetness, with heat you can choose."
+        ]
+      },
+      "signature": {
+        "de": "Currywurst ohne Darm",
+        "en": "Skinless currywurst",
+        "ko": "껍질 없는 커리부어스트"
+      },
+      "sources": [
+        "https://www.berliner-zeitung.de/article/bei-konnopkes-an-der-eberswalder-schmeckt-berlin-noch-wie-frueher-2360190",
+        "https://www.berliner-kurier.de/berlin/95-jahre-konnopkes-hier-schreibt-berlin-wurst-geschichte-li.2360274",
+        "https://www.top10berlin.de/de/cat/essen-267/currywurstbuden-414/konnopkes-imbiss-69"
+      ]
+    },
+    {
+      "id": "berlin-tim-raue",
+      "language": "de",
+      "name": {
+        "de": "Tim Raue",
+        "en": "Tim Raue",
+        "ko": "팀 라우에"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린"
+      },
+      "cuisine": {
+        "de": "Europäisch-asiatisches Menü",
+        "en": "Asian-inspired tasting menu (Michelin 2 stars)",
+        "ko": "아시안 퓨전 코스 (미쉐린 2스타)"
+      },
+      "symbol": "fork.knife",
+      "address": "Rudi-Dutschke-Straße 26, 10969 Berlin",
+      "latitude": 52.506979,
+      "longitude": 13.3915317,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "아시아 요리처럼 단맛·신맛·매운맛을 한 접시에 강하게 겹친다.",
+          "와사비와 미소 같은 재료로 맛이 힘차고 또렷하다.",
+          "밥·면·빵 없이 내 재료 맛이 앞에 선다."
+        ],
+        "en": [
+          "Like Asian cooking, sweet, sour and spicy are layered boldly on one plate.",
+          "Wasabi and miso make the flavors forceful and distinct.",
+          "No rice, noodles or bread, so the main ingredients stay up front."
+        ]
+      },
+      "signature": {
+        "de": "Wasabi Kaisergranat",
+        "en": "Wasabi langoustine",
+        "ko": "와사비 랑구스틴"
+      },
+      "sources": [
+        "https://guide.michelin.com/de/de/berlin-region/berlin/restaurant/tim-raue",
+        "https://www.visitberlin.de/en/restaurant-tim-raue",
+        "https://www.timeout.com/berlin/restaurants/tim-raue"
+      ]
+    },
+    {
+      "id": "tokyo-sushi-dai",
+      "language": "ja",
+      "name": {
+        "ja": "寿司大",
+        "en": "Sushi Dai",
+        "ko": "스시다이"
+      },
+      "city": {
+        "en": "Tokyo",
+        "ko": "도쿄",
+        "ja": "東京"
+      },
+      "cuisine": {
+        "ja": "寿司（おまかせ）",
+        "en": "Sushi omakase",
+        "ko": "스시 오마카세"
+      },
+      "symbol": "fish.fill",
+      "address": "東京都江東区豊洲6-5-1 東京都中央卸売市場豊洲市場内6街区 水産仲卸売場棟3F",
+      "latitude": 35.64448,
+      "longitude": 139.78209,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "aging": 1.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "시장 안 가게라 생선이 갓 들어온 맛이고 살에 은은한 단맛이 돈다.",
+          "오토로와 성게는 크림처럼 녹고, 조개와 살아 있는 새우는 아삭하게 씹힌다.",
+          "밥은 향이 좋고 살짝 쫀득해 생선 맛을 앞에 세운다."
+        ],
+        "en": [
+          "Being inside the market, the fish tastes just-landed with a gentle sweetness in the flesh.",
+          "Otoro and uni melt like cream, while clam and live prawn bring a crisp bite.",
+          "The rice is fragrant and slightly chewy, letting the fish lead."
+        ]
+      },
+      "signature": {
+        "ja": "おまかせセット（大トロ・金目鯛ほか）",
+        "en": "Omakase set with otoro and kinmedai",
+        "ko": "오마카세 세트 (오토로·금눈돔)"
+      },
+      "sources": [
+        "https://www.gltjp.com/en/directory/item/17059/",
+        "https://www.gltjp.com/ja/directory/item/17059/",
+        "https://middleclass.sg/treats/sushi-dai-tokyo/"
+      ]
+    },
+    {
+      "id": "tokyo-den",
+      "language": "ja",
+      "name": {
+        "ja": "傳",
+        "en": "Den",
+        "ko": "덴"
+      },
+      "city": {
+        "en": "Tokyo",
+        "ko": "도쿄",
+        "ja": "東京"
+      },
+      "cuisine": {
+        "ja": "創作日本料理（コース）",
+        "en": "Creative Japanese tasting menu",
+        "ko": "창작 일식 코스"
+      },
+      "symbol": "fork.knife",
+      "address": "東京都渋谷区神宮前2-3-18 建築家会館 B1F",
+      "latitude": 35.67321,
+      "longitude": 139.712697,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "가이세키 틀에 장난기를 얹었지만 맛의 바탕은 제철 재료와 은근한 감칠맛이다.",
+          "푸아그라 모나카처럼 진한 기름진 맛을 과일 잼과 절임의 새콤함으로 끊어 준다.",
+          "채소 샐러드는 튀기고 절이고 데친 조각마다 식감과 간이 달라 지루하지 않다."
+        ],
+        "en": [
+          "Kaiseki with a playful streak, but the base is seasonal produce and quiet umami.",
+          "Rich bites like the foie gras monaka are cut by fruit jam and the tang of pickles.",
+          "The vegetable salad changes texture and seasoning piece by piece: fried, pickled, boiled."
+        ]
+      },
+      "signature": {
+        "ja": "デンタッキー（手羽先の詰め物揚げ）",
+        "en": "Dentucky Fried Chicken (stuffed wing)",
+        "ko": "덴터키 프라이드치킨 (속을 채운 닭날개)"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/den",
+        "https://www.the50.com/asia/en/the-list/den.html",
+        "https://www.timeout.com/tokyo/restaurants/den"
+      ]
+    },
+    {
+      "id": "osaka-kushikatsu-daruma-shinsekai",
+      "language": "ja",
+      "name": {
+        "ja": "元祖串かつ だるま 新世界総本店",
+        "en": "Kushikatsu Daruma Shinsekai Main Store",
+        "ko": "쿠시카츠 다루마 신세카이 총본점"
+      },
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪"
+      },
+      "cuisine": {
+        "ja": "串かつ",
+        "en": "Kushikatsu (fried skewers)",
+        "ko": "쿠시카츠 (꼬치 튀김)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "大阪府大阪市浪速区恵美須東2-3-9",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "고운 빵가루 튀김옷이 얇고 바삭해 기름지게 남지 않는다.",
+          "공용 소스는 우스터 같은 새콤짭짤함에 단맛이 살짝 붙어 한 번만 찍어도 맛이 산다.",
+          "무한 제공 양배추가 튀김의 기름기를 씻어 내 균형을 맞춘다."
+        ],
+        "en": [
+          "Fine panko makes a thin, crisp coat that doesn't leave things greasy.",
+          "The shared sauce is tangy and salty like Worcestershire with a touch of sweetness, so one dip is enough.",
+          "Free raw cabbage rinses away the frying oil and keeps the balance."
+        ]
+      },
+      "signature": {
+        "ja": "元祖串かつ（牛）",
+        "en": "Original beef kushikatsu",
+        "ko": "원조 소고기 쿠시카츠"
+      },
+      "sources": [
+        "https://www.gltjp.com/en/directory/item/11883",
+        "https://www.migrationology.com/kushikatsu-daruma-osaka/",
+        "https://gltjp.com/en/article/item/11970"
+      ]
+    },
+    {
+      "id": "osaka-okonomiyaki-mizuno",
+      "language": "ja",
+      "name": {
+        "ja": "お好み焼 美津の",
+        "en": "Okonomiyaki Mizuno",
+        "ko": "오코노미야키 미즈노"
+      },
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪"
+      },
+      "cuisine": {
+        "ja": "お好み焼き",
+        "en": "Okonomiyaki",
+        "ko": "오코노미야키"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "大阪府大阪市中央区道頓堀1-4-15",
+      "latitude": 34.66839,
+      "longitude": 135.50323,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "마를 갈아 넣은 반죽이라 겉은 철판에서 바삭하고 속은 폭신하게 부푼다.",
+          "돼지고기와 오징어·새우·가리비 같은 해산물이 고소한 감칠맛을 겹겹이 쌓는다.",
+          "달큰한 소스와 마요네즈, 가쓰오부시가 짭짤하게 마무리하지만 반죽 자체는 무겁지 않다."
+        ],
+        "en": [
+          "Grated mountain yam in the batter keeps the outside crisp from the griddle and the inside airy.",
+          "Pork with squid, prawn and scallop stack up layers of savory flavor.",
+          "Sweet sauce, mayo and bonito finish it salty, yet the batter itself stays light."
+        ]
+      },
+      "signature": {
+        "ja": "山芋焼・美津の焼",
+        "en": "Yamaimo-yaki and Mizuno-yaki",
+        "ko": "야마이모야키·미즈노야키"
+      },
+      "sources": [
+        "https://explore.osaka/food/okonomiyaki-mizuno/",
+        "https://concreteplayground.com/osaka/restaurants/okonomiyaki-mizuno",
+        "https://ordinarypatrons.com/2020/03/30/okonomiyaki-mizuno-osaka-review/"
+      ]
+    },
+    {
+      "id": "shanghai-jia-jia-tang-bao",
+      "language": "zh-Hans",
+      "name": {
+        "zh-Hans": "佳家汤包",
+        "en": "Jia Jia Tang Bao",
+        "ko": "자자탕바오"
+      },
+      "city": {
+        "en": "Shanghai",
+        "ko": "상하이",
+        "zh-Hans": "上海"
+      },
+      "cuisine": {
+        "zh-Hans": "小笼汤包",
+        "en": "Xiaolongbao soup dumplings",
+        "ko": "샤오룽바오"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "上海市黄浦区黄河路127号",
+      "latitude": 31.23628,
+      "longitude": 121.46647,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "피가 얇지만 질겨서 젓가락으로 들어도 터지지 않고 뜨거운 국물을 가둔다.",
+          "돼지고기 소는 담백하고 순한 편이라 자극 없이 고기 맛이 깔끔하다.",
+          "게살·게장을 섞은 것은 게 향이 진하게 터져 순한 기본 맛에 무게를 더한다."
+        ],
+        "en": [
+          "The skin is thin yet strong, holding the hot soup even when lifted by chopsticks.",
+          "The pork filling is mild and clean, with plain meaty flavor and no sharp seasoning.",
+          "The crab versions burst with deep crab flavor, adding weight to the gentle base."
+        ]
+      },
+      "signature": {
+        "zh-Hans": "纯蟹粉汤包",
+        "en": "Pure crab soup dumplings",
+        "ko": "게살 탕바오"
+      },
+      "sources": [
+        "https://www.smartshanghai.com/venue/22056/jia_jia_tang_bao_Huanghe_lu",
+        "https://tinyurbankitchen.com/jia-jia-tang-bao-shanghai-china/",
+        "https://www.afar.com/places/jia-jia-tang-bao-shanghai",
+        "https://www.hungryonion.org/t/shanghai-jia-jia-tang-bao-xiao-long-bao-specialist/45567"
+      ]
+    },
+    {
+      "id": "shanghai-lao-zheng-xing",
+      "language": "zh-Hans",
+      "name": {
+        "zh-Hans": "老正兴菜馆",
+        "en": "Lao Zheng Xing",
+        "ko": "라오정싱"
+      },
+      "city": {
+        "en": "Shanghai",
+        "ko": "상하이",
+        "zh-Hans": "上海"
+      },
+      "cuisine": {
+        "zh-Hans": "本帮菜",
+        "en": "Shanghainese (Benbang)",
+        "ko": "상하이 본방 요리"
+      },
+      "symbol": "fish.fill",
+      "address": "上海市黄浦区福州路556号",
+      "latitude": 31.23513,
+      "longitude": 121.47564,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "간장과 설탕을 함께 쓰는 상하이식이라 달고 짭짤한 맛이 진하게 배어 있다.",
+          "민물새우 볶음은 껍질이 바삭하고 살이 탱글하며 짭조름한 단맛이 돈다.",
+          "술지게미 소스 조기처럼 가볍게 새콤한 요리가 무거운 맛 사이를 풀어 준다."
+        ],
+        "en": [
+          "Shanghai-style cooking with soy and sugar together leaves a deep sweet-savory glaze.",
+          "The fried river shrimp have crisp shells, bouncy flesh and a briny sweetness.",
+          "Lighter, mildly sour dishes like yellow croaker in wine-lees sauce ease the richer ones."
+        ]
+      },
+      "signature": {
+        "zh-Hans": "油爆虾",
+        "en": "Oil-fried river shrimp",
+        "ko": "유바오샤 (민물새우 볶음)"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/lao-zheng-xing-huangpu",
+        "https://m.thepaper.cn/baijiahao_16056464"
+      ]
+    },
+    {
+      "id": "taipei-fu-hang-soy-milk",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "阜杭豆漿",
+        "en": "Fu Hang Soy Milk",
+        "ko": "푸항더우장"
+      },
+      "city": {
+        "en": "Taipei",
+        "ko": "타이베이",
+        "zh-Hant": "臺北"
+      },
+      "cuisine": {
+        "zh-Hant": "台式早餐",
+        "en": "Taiwanese breakfast",
+        "ko": "대만식 아침"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "台北市中正區忠孝東路一段108號2樓（華山市場）",
+      "latitude": 25.04421,
+      "longitude": 121.52477,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "화덕에 구운 두툼한 빵은 겉이 바삭하고 깨와 숯 향이 나며 속은 폭신하다.",
+          "짠 더우장은 식초가 들어가 순두부처럼 몽글해지고, 말린 새우와 짜차이가 짭짤한 감칠맛을 준다.",
+          "단 더우장은 콩 맛이 진하고 고소해 기름진 빵과 짝이 맞는다."
+        ],
+        "en": [
+          "The oven-baked thick flatbread is crisp with sesame and charcoal notes, soft inside.",
+          "Savory soy milk curdles like soft tofu with vinegar, while dried shrimp and pickled mustard add salty umami.",
+          "Sweet soy milk is rich and beany, a good match for the toasty bread."
+        ]
+      },
+      "signature": {
+        "zh-Hant": "厚餅夾蛋",
+        "en": "Thick flatbread with egg",
+        "ko": "허우빙자단 (두꺼운 빵 달걀 샌드)"
+      },
+      "sources": [
+        "https://supertaste.tvbs.com.tw/review/319260",
+        "https://wefuntaiwan.com/?p=6879"
+      ]
+    },
+    {
+      "id": "taipei-din-tai-fung-xinyi-road",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "鼎泰豐 信義路",
+        "en": "Din Tai Fung (Xinyi Road)",
+        "ko": "딘타이펑 신이로점"
+      },
+      "city": {
+        "en": "Taipei",
+        "ko": "타이베이",
+        "zh-Hant": "臺北"
+      },
+      "cuisine": {
+        "zh-Hant": "滬菜・小籠包",
+        "en": "Shanghainese, xiaolongbao",
+        "ko": "상하이 요리·샤오룽바오"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "台北市大安區信義路二段277號",
+      "latitude": 25.03384,
+      "longitude": 121.53206,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "18번 주름 잡은 피가 아주 얇은데도 국물을 넉넉히 품는다.",
+          "돼지고기와 간장, 술로 맛을 낸 국물은 깔끔하고 순해 고기 맛이 또렷하다.",
+          "생강채와 식초를 곁들이면 새콤함이 기름기를 걷어 내고 맛을 정리한다."
+        ],
+        "en": [
+          "The 18-pleat skin is very thin yet still holds plenty of soup.",
+          "The pork, soy and rice-wine soup is clean and gentle, letting the meat come through.",
+          "Ginger and vinegar add a sour edge that lifts the richness."
+        ]
+      },
+      "signature": {
+        "zh-Hant": "小籠包",
+        "en": "Xiaolongbao",
+        "ko": "샤오룽바오"
+      },
+      "sources": [
+        "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/din-tai-fung-xinyi-road",
+        "https://guide.michelin.com/tw/en/article/dining-out/5-michelin-listed-restaurants-for-xiao-long-bao-in-taipei",
+        "https://andyhayler.com/restaurant/din-tai-fung-xinyi",
+        "https://supertaste.tvbs.com.tw/esg/360513"
+      ]
+    },
+    {
+      "id": "bangkok-jay-fai",
+      "language": "th",
+      "name": {
+        "th": "ร้านเจ๊ไฝ",
+        "en": "Jay Fai",
+        "ko": "제이파이"
+      },
+      "city": {
+        "en": "Bangkok",
+        "ko": "방콕",
+        "th": "กรุงเทพมหานคร"
+      },
+      "cuisine": {
+        "th": "สตรีทฟู้ด อาหารไทย",
+        "en": "Thai street food",
+        "ko": "태국 길거리 음식"
+      },
+      "symbol": "flame.fill",
+      "address": "327 ถนนมหาไชย แขวงสำราญราษฎร์ เขตพระนคร กรุงเทพมหานคร 10200",
+      "latitude": 13.75257,
+      "longitude": 100.5047,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "숯불 웍에서 한 접시씩 볶아 면과 달걀에 불향이 짙게 붙는다.",
+          "게살 오믈렛은 겉이 노릇하고 속은 큼직한 게살이 가득해 단맛이 풍성하다.",
+          "드렁큰 누들과 똠얌은 생고추와 허브로 맵고 시게 치고 들어온다."
+        ],
+        "en": [
+          "Each plate is wok-fried over charcoal, leaving a deep smoky char on noodles and egg.",
+          "The crab omelette is golden outside and packed with big, sweet lumps of crab.",
+          "Drunken noodles and tom yum hit hard with fresh chili, herbs and sourness."
+        ]
+      },
+      "signature": {
+        "th": "ไข่เจียวปู",
+        "en": "Crab omelette",
+        "ko": "게살 오믈렛"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-fai",
+        "https://guide.michelin.com/th/en/article/people/the-must-try-dishes-at-jay-fai",
+        "https://www.timeout.com/bangkok/restaurants/jay-fai"
+      ]
+    },
+    {
+      "id": "bangkok-thipsamai",
+      "language": "th",
+      "name": {
+        "th": "ทิพย์สมัย ผัดไทยประตูผี",
+        "en": "Thipsamai Pad Thai Pratu Phi",
+        "ko": "팁사마이 팟타이"
+      },
+      "city": {
+        "en": "Bangkok",
+        "ko": "방콕",
+        "th": "กรุงเทพมหานคร"
+      },
+      "cuisine": {
+        "th": "ผัดไทย",
+        "en": "Pad thai",
+        "ko": "팟타이"
+      },
+      "symbol": "flame.fill",
+      "address": "313-315 ถนนมหาไชย แขวงสำราญราษฎร์ เขตพระนคร กรุงเทพมหานคร (ตรงข้ามวัดเทพธิดาราม)",
+      "latitude": 13.75276,
+      "longitude": 100.50482,
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "단맛이 먼저 오고 짠맛과 신맛이 뒤따라 맞물리는 팟타이다.",
+          "숯불에 볶아 캐러멜처럼 그을린 향이 돌고, 새우 기름 버전은 고소함이 더 진하다.",
+          "얇은 달걀로 감싼 촉촉한 짠 면이라 테이블 양념으로 신맛을 더해 균형을 맞춘다."
+        ],
+        "en": [
+          "Sweetness leads, then salt and sour follow and lock together.",
+          "Charcoal frying gives a caramelized, slightly burnt aroma; the shrimp-oil version is richer.",
+          "Moist chan noodles come wrapped in thin egg, with table condiments to add more sourness."
+        ]
+      },
+      "signature": {
+        "th": "ผัดไทยมันกุ้งห่อไข่",
+        "en": "Pad thai with shrimp oil wrapped in egg",
+        "ko": "새우기름 달걀말이 팟타이"
+      },
+      "sources": [
+        "https://thestandard.co/thipsamai-pad-thai/",
+        "https://www.sanook.com/travel/1402757/",
+        "https://www.wongnai.com/restaurants/2239ot"
+      ]
+    },
+    {
+      "id": "hanoi-bun-cha-huong-lien",
+      "language": "vi",
+      "name": {
+        "vi": "Bún Chả Hương Liên",
+        "en": "Bun Cha Huong Lien",
+        "ko": "분짜 흐엉리엔"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội"
+      },
+      "cuisine": {
+        "vi": "Bún chả",
+        "en": "Bun cha (grilled pork with noodles)",
+        "ko": "분짜"
+      },
+      "symbol": "flame.fill",
+      "address": "24 Lê Văn Hưu, Hai Bà Trưng, Hà Nội",
+      "latitude": 21.01805,
+      "longitude": 105.85388,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 4.5,
+        "fat": 3.5,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "숯불에 구운 떡갈비와 삼겹살에서 연기 향과 살짝 캐러멜 같은 단맛이 난다.",
+          "찍어 먹는 국물은 가볍고 은근히 달며 피시소스와 식초가 새콤짭짤하게 받친다.",
+          "생허브와 차가운 쌀국수가 고기의 기름기를 산뜻하게 덜어 준다."
+        ],
+        "en": [
+          "Charcoal-grilled patties and pork belly bring smoke and a light caramelized sweetness.",
+          "The dipping broth is light and gently sweet, with fish sauce and vinegar for tang.",
+          "Fresh herbs and cold rice noodles lighten the pork fat."
+        ]
+      },
+      "signature": {
+        "vi": "Combo Obama (bún chả, nem hải sản, bia Hà Nội)",
+        "en": "Obama combo (bun cha, seafood roll, Hanoi beer)",
+        "ko": "오바마 콤보 (분짜·해산물 넴·하노이 맥주)"
+      },
+      "sources": [
+        "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien",
+        "https://danielfooddiary.com/2025/12/11/bunchahuonglien/",
+        "https://joinpearl.co/restaurants/hanoi/bun-cha-huong-lien-hai-ba-trung"
+      ]
+    },
+    {
+      "id": "hanoi-pho-gia-truyen-bat-dan",
+      "language": "vi",
+      "name": {
+        "vi": "Phở Gia Truyền Bát Đàn",
+        "en": "Pho Gia Truyen Bat Dan",
+        "ko": "퍼 자쭈옌 밧단"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội"
+      },
+      "cuisine": {
+        "vi": "Phở bò",
+        "en": "Beef pho",
+        "ko": "소고기 쌀국수"
+      },
+      "symbol": "mug.fill",
+      "address": "49 Bát Đàn, Hoàn Kiếm, Hà Nội",
+      "latitude": 21.03364,
+      "longitude": 105.84638,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 3.0,
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "소뼈를 오래 고아 국물이 맑고 조미료 없이 뼈와 피시소스에서 나온 단맛이 은은하다.",
+          "쌀국수는 퍼지지 않고 살짝 쫄깃하게 씹힌다.",
+          "얇게 썬 생고기, 양지, 차돌을 고를 수 있고 꽈이를 적셔 먹으면 고소함이 더해진다."
+        ],
+        "en": [
+          "Long-simmered beef bones give a clear broth with a soft sweetness from bones and fish sauce, no MSG.",
+          "The rice noodles hold their shape with a gentle chew.",
+          "Choose rare beef, flank or brisket, and dunk quay crullers for extra richness."
+        ]
+      },
+      "signature": {
+        "vi": "Phở tái nạm",
+        "en": "Pho with rare beef and flank",
+        "ko": "퍼 따이남 (생고기·양지 쌀국수)"
+      },
+      "sources": [
+        "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+        "https://mia.vn/cam-nang-du-lich/pho-bat-dan-pho-gia-truyen-100-nam-tuoi-tai-ha-noi-2638"
+      ]
+    },
+    {
+      "id": "moscow-cafe-pushkin",
+      "language": "ru",
+      "name": {
+        "ru": "Кафе «Пушкинъ»",
+        "en": "Café Pushkin",
+        "ko": "카페 푸시킨"
+      },
+      "city": {
+        "en": "Moscow",
+        "ko": "모스크바",
+        "ru": "Москва"
+      },
+      "cuisine": {
+        "ru": "Классическая русская кухня",
+        "en": "Classic Russian cuisine",
+        "ko": "러시아 정통 요리"
+      },
+      "symbol": "fork.knife",
+      "address": "Тверской бульвар, 26А, Москва",
+      "latitude": 55.7634115,
+      "longitude": 37.6046705,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "펠메니는 통통하고 즙이 많으며 버섯 국물과 걸쭉한 사워크림이 더해져 묵직하다.",
+          "포자르스키 커틀릿은 크림과 화이트와인을 넣은 버섯 소스, 마늘·타임 감자와 나와 버터리하고 든든하다.",
+          "디저트 쪽은 랴젠카 아이스크림처럼 은은한 산미로 무거운 식사를 정리한다."
+        ],
+        "en": [
+          "Pelmeni are plump and juicy, made heavier by mushroom broth and thick sour cream.",
+          "The Pozharsky cutlet comes with a cream-and-white-wine mushroom sauce and garlic-thyme potatoes, buttery and filling.",
+          "Desserts such as ryazhenka ice cream close the heavy meal with a gentle tartness."
+        ]
+      },
+      "signature": {
+        "ru": "Пожарская котлета",
+        "en": "Pozharsky cutlet",
+        "ko": "포자르스키 커틀릿"
+      },
+      "sources": [
+        "https://style.rbc.ru/impressions/571791009a7947760a920d48",
+        "https://snob.ru/food/istoriya-kafe-pushkin-arhitekturnyj-skandal-vysokaya-kuhnya-i-pozhar/",
+        "https://t-j.ru/rekomenduiu-pushkin-v-moskve/"
+      ]
+    },
+    {
+      "id": "moscow-white-rabbit",
+      "language": "ru",
+      "name": {
+        "ru": "White Rabbit (Белый кролик)",
+        "en": "White Rabbit",
+        "ko": "화이트 래빗"
+      },
+      "city": {
+        "en": "Moscow",
+        "ko": "모스크바",
+        "ru": "Москва"
+      },
+      "cuisine": {
+        "ru": "Современная русская кухня, дегустационное меню",
+        "en": "Modern Russian tasting menu",
+        "ko": "모던 러시아 코스"
+      },
+      "symbol": "fork.knife",
+      "address": "Смоленская площадь, 3, Смоленский пассаж, 16 этаж, Москва",
+      "latitude": 55.7474711,
+      "longitude": 37.5812532,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "러시아 식재료를 쓰되 소렐·구스베리 같은 신맛으로 대구 스튜나 간 요리의 기름짐을 끊어 준다.",
+          "장작 화덕에 구운 양배추 파이와 캐비아, 훈연 바비큐에서 스모키함과 짭짤한 바다맛이 겹친다.",
+          "코코넛으로 만든 '살로'나 튀긴 헤이즐넛을 얹은 사워크림처럼 단짠을 섞는 장난스러운 접시가 많다."
+        ],
+        "en": [
+          "Russian ingredients are paired with sour accents like sorrel and gooseberry that cut rich cod stew or liver.",
+          "A wood-oven cabbage pie with caviar and a smoky barbecue course layer smoke with briny depth.",
+          "Playful plates such as coconut 'salo' or sour cream with fried hazelnuts mix sweet and salty."
+        ]
+      },
+      "signature": {
+        "ru": "Борщ с карасём",
+        "en": "Borscht with crucian carp",
+        "ko": "붕어 보르시"
+      },
+      "sources": [
+        "https://www.arabnews.com/food-health/mukhin-plays-moscows-mad-hatter-at-white-rabbit-1448401",
+        "https://msk1.ru/text/culture/2026/11/15/76733276/"
+      ]
+    },
+    {
+      "id": "prague-lokal-dlouhaaa",
+      "language": "cs",
+      "name": {
+        "cs": "Lokál Dlouhááá",
+        "en": "Lokál Dlouhááá",
+        "ko": "로칼 들로우하"
+      },
+      "city": {
+        "en": "Prague",
+        "ko": "프라하",
+        "cs": "Praha"
+      },
+      "cuisine": {
+        "cs": "Česká hospodská kuchyně",
+        "en": "Czech pub food",
+        "ko": "체코 펍 요리"
+      },
+      "symbol": "mug.fill",
+      "address": "Dlouhá 33, 110 00 Praha 1 – Staré Město",
+      "latitude": 50.0906955,
+      "longitude": 14.4257576,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "체코 가정식 그대로의 든든한 맛이고, 슈니첼은 버터에 튀겨 돼지기름 버전보다 가볍고 빵가루가 산뜻하다.",
+          "타르타르는 피클 때문에 새콤달콤하고 양념이 세서 고기 맛을 덮을 만큼 톡 쏜다.",
+          "탱크에서 바로 따르는 비살균 필스너는 탄산이 순하고 거품을 두껍게 올려 부드럽다."
+        ],
+        "en": [
+          "Hearty home-style Czech cooking; the schnitzel is fried in butter, lighter than lard versions, with fresh crumbs.",
+          "The tartare is tart-sweet from pickles and seasoned hard enough to overshadow the meat.",
+          "Unpasteurized Pilsner poured straight from the tank has soft carbonation and a thick, creamy head."
+        ]
+      },
+      "signature": {
+        "cs": "Svíčková na smetaně",
+        "en": "Svíčková (beef in cream sauce)",
+        "ko": "스비치코바 (크림 소스 소고기)"
+      },
+      "sources": [
+        "https://www.expats.cz/czech-news/article/lokal",
+        "https://english.radio.cz/node/8577004",
+        "https://prague.eu/en/objevujte/lokal-dlouhaaa"
+      ]
+    },
+    {
+      "id": "prague-field",
+      "language": "cs",
+      "name": {
+        "cs": "Field",
+        "en": "Field",
+        "ko": "필드"
+      },
+      "city": {
+        "en": "Prague",
+        "ko": "프라하",
+        "cs": "Praha"
+      },
+      "cuisine": {
+        "cs": "Moderní česká kuchyně, degustační menu",
+        "en": "Modern Czech tasting menu",
+        "ko": "모던 체코 코스"
+      },
+      "symbol": "fork.knife",
+      "address": "U Milosrdných 12, 110 00 Praha 1",
+      "latitude": 50.0918645,
+      "longitude": 14.4220871,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "제철 체코 식재료를 쓰는 창의적인 코스로, 맛의 균형이 잘 잡혀 있다.",
+          "골수·와규 기름을 얹은 송아지나 타마리 글레이즈를 바른 불에 구운 오리 심장처럼 진하고 감칠맛 나는 접시가 중심이다.",
+          "테이블에서 플람베하거나 연기를 피워 향을 입히고, 디저트는 숲 열매로 가볍게 마무리한다."
+        ],
+        "en": [
+          "A creative tasting menu built on seasonal Czech produce, with well-balanced flavors.",
+          "Rich, savory plates lead, such as veal with bone marrow and Wagyu tallow or fire-grilled duck hearts in tamari glaze.",
+          "Tableside flambéing and smoke add aroma, and desserts finish light with forest berries."
+        ]
+      },
+      "signature": {
+        "cs": "Raci, kaviár, smetana, Noilly Prat",
+        "en": "Crayfish, caviar, cream, Noilly Prat",
+        "ko": "가재·캐비아·크림·누아이 프라"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/prague/prague/restaurant/field",
+        "https://www.jidlonacestach.cz/en/field-restaurant-prague-2/",
+        "https://www.timeout.com/prague/restaurants/field"
+      ]
+    },
+    {
+      "id": "warsaw-bar-prasowy",
+      "language": "pl",
+      "name": {
+        "pl": "Bar Mleczny Prasowy",
+        "en": "Bar Prasowy (milk bar)",
+        "ko": "바르 프라소비"
+      },
+      "city": {
+        "en": "Warsaw",
+        "ko": "바르샤바",
+        "pl": "Warszawa"
+      },
+      "cuisine": {
+        "pl": "Bar mleczny, kuchnia polska",
+        "en": "Polish milk bar",
+        "ko": "폴란드 밀크바 가정식"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "ul. Marszałkowska 10/16, 00-590 Warszawa",
+      "latitude": 52.2157962,
+      "longitude": 21.0205925,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "꾸밈없는 집밥 맛으로, 간이 약해 심심하게 느끼는 사람도 있다.",
+          "차가운 수프는 간은 맞지만 단맛이 꽤 돌고, 팬케이크는 바삭하다 못해 눌을 만큼 기름에 지진다.",
+          "감자 덤플링 같은 반죽 음식은 할머니 손맛처럼 부드럽고 순하다."
+        ],
+        "en": [
+          "Plain home cooking with light seasoning that some find bland.",
+          "The cold soup is properly seasoned but noticeably sweet, and pancakes are fried until crisp, sometimes scorched.",
+          "Dough dishes like potato dumplings are soft and mild, like a grandmother's cooking."
+        ]
+      },
+      "signature": {
+        "pl": "Pierogi ruskie",
+        "en": "Pierogi ruskie (potato-cheese dumplings)",
+        "ko": "피에로기 루스키"
+      },
+      "sources": [
+        "https://warsawinsider.pl/prasowy/",
+        "https://warsawfoodie.blogspot.com/2025/01/prasowy-bar-mleczny-marszakowska-1016.html",
+        "https://www.expatolife.com/milk-bars/comment-page-1/"
+      ]
+    },
+    {
+      "id": "warsaw-rozbrat-20",
+      "language": "pl",
+      "name": {
+        "pl": "Rozbrat 20",
+        "en": "Rozbrat 20",
+        "ko": "로즈브라트 20"
+      },
+      "city": {
+        "en": "Warsaw",
+        "ko": "바르샤바",
+        "pl": "Warszawa"
+      },
+      "cuisine": {
+        "pl": "Nowoczesna kuchnia polska",
+        "en": "Modern Polish cuisine",
+        "ko": "모던 폴란드 요리"
+      },
+      "symbol": "fork.knife",
+      "address": "ul. Rozbrat 20, 00-447 Warszawa",
+      "latitude": 52.2242187,
+      "longitude": 21.0350918,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "남은 빵으로 우린 콘소메처럼 깊고 진한 국물 맛이 바탕에 있다.",
+          "랑구스틴에 콜라비와 다시마를 맞춰 맑은 감칠맛을 살리고, 마마이트 버터가 짭짤한 풍미를 더한다.",
+          "버섯과 커피를 합친 디저트처럼 흙내음과 쌉쌀함을 단맛에 섞는 조합이 특징이다."
+        ],
+        "en": [
+          "A deep, concentrated broth like the consommé made from unused bread sits at the base.",
+          "Langoustine with kohlrabi and kombu brings clean umami, while Marmite butter adds a salty savoriness.",
+          "Pairings like a mushroom-and-coffee dessert blend earthiness and bitterness into sweetness."
+        ]
+      },
+      "signature": {
+        "pl": "Konsomé z chleba",
+        "en": "Bread consommé",
+        "ko": "빵 콘소메"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/masovia/warsaw/restaurant/rozbrat-20",
+        "https://guide.michelin.com/en/article/dining-out/rozbrat-20-the-warsaw-star-s-quest-for-excellence",
+        "https://indagare.com/restaurant/rozbrat-20"
+      ]
+    },
+    {
+      "id": "athens-kostas",
+      "language": "el",
+      "name": {
+        "el": "Κώστας",
+        "en": "Kostas (Agia Irini)",
+        "ko": "코스타스 수블라키"
+      },
+      "city": {
+        "en": "Athens",
+        "ko": "아테네",
+        "el": "Αθήνα"
+      },
+      "cuisine": {
+        "el": "Σουβλάκι",
+        "en": "Souvlaki",
+        "ko": "수블라키"
+      },
+      "symbol": "flame.fill",
+      "address": "Πλατεία Αγίας Ειρήνης 2, Αθήνα",
+      "latitude": null,
+      "longitude": null,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 3.5,
+      "axes": {
+        "fat": 2.5,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "양념하지 않은 돼지 다리살 꼬치와 향신료를 아낀 소고기 패티라 고기 맛이 담백하고 정직하다.",
+          "비법 빨간 소스가 맵싸하면서 살짝 달고, 끝에 약한 화끈함이 남는다.",
+          "그때 썬 토마토, 양파, 파슬리와 살짝 구운 폭신한 피타가 맛을 가볍게 받친다."
+        ],
+        "en": [
+          "Unmarinated pork-leg skewers and lightly spiced beef patties give a clean, honest meat flavor.",
+          "The secret red sauce is spicy with a hint of sweetness and leaves a mild burn.",
+          "Freshly sliced tomato, onion, parsley and a lightly toasted, fluffy pita keep it light."
+        ]
+      },
+      "signature": {
+        "el": "Σουβλάκι με κόκκινη σάλτσα",
+        "en": "Pork souvlaki with red sauce",
+        "ko": "빨간 소스 돼지고기 수블라키"
+      },
+      "sources": [
+        "https://www.tovima.com/food/inside-kostas-athens-legendary-souvlaki-shop-since-1946/",
+        "https://www.touchscreentravels.com/apps/athens-best/28511/kosta",
+        "https://www.thisisathens.org/restaurants/kostas-agias-irinis"
+      ]
+    },
+    {
+      "id": "athens-diporto",
+      "language": "el",
+      "name": {
+        "el": "Δίπορτο",
+        "en": "Diporto",
+        "ko": "디포르토"
+      },
+      "city": {
+        "en": "Athens",
+        "ko": "아테네",
+        "el": "Αθήνα"
+      },
+      "cuisine": {
+        "el": "Παραδοσιακό κουτούκι",
+        "en": "Traditional basement taverna",
+        "ko": "그리스 지하 선술집 가정식"
+      },
+      "symbol": "wineglass.fill",
+      "address": "Σωκράτους 9 & Θεάτρου, 105 52 Αθήνα",
+      "latitude": 37.9807336,
+      "longitude": 23.7258352,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "메뉴 없이 그날 만든 몇 가지만 내는 소박한 요리로, 올리브유를 넉넉히 두르고 간을 확실히 한다.",
+          "병아리콩·콩 요리는 부드럽고 고소하며, 정어리는 레몬과 오레가노로 산뜻하게 굽는다.",
+          "매운 페페론치니를 얹은 샐러드와 송진 향의 탁한 레치나가 기름진 맛을 씻어 준다."
+        ],
+        "en": [
+          "No menu, just a few dishes cooked that day, generously oiled and firmly salted.",
+          "Chickpea and bean dishes are soft and nutty, and sardines are grilled bright with lemon and oregano.",
+          "A salad with hot pepperoncini and cloudy, pine-scented retsina wash the oil away."
+        ]
+      },
+      "signature": {
+        "el": "Ρεβιθάδα",
+        "en": "Chickpea soup",
+        "ko": "병아리콩 수프"
+      },
+      "sources": [
+        "https://seasonedtraveller.com/places/athens-worst-kept-secret-underground-restaurant-diporto",
+        "https://sg.news.yahoo.com/tiny-taverna-athens-inspired-londons-160005012.html",
+        "https://mesprestiges.com/en/athens/places/diporto-athens",
+        "https://www.greekgastronomyguide.gr/en/item/taverna-to-diporto-athens/"
+      ]
+    },
+    {
+      "id": "istanbul-karakoy-gulluoglu",
+      "language": "tr",
+      "name": {
+        "tr": "Karaköy Güllüoğlu",
+        "en": "Karaköy Güllüoğlu",
+        "ko": "카라쾨이 귈뤼오울루"
+      },
+      "city": {
+        "en": "Istanbul",
+        "ko": "이스탄불",
+        "tr": "İstanbul"
+      },
+      "cuisine": {
+        "tr": "Baklava",
+        "en": "Baklava",
+        "ko": "바클라바"
+      },
+      "symbol": "birthday.cake.fill",
+      "address": "Kemankeş Karamustafa Paşa Mah. Kemankeş Cad. No:67, Karaköy, Beyoğlu/İstanbul",
+      "latitude": 41.0248853,
+      "longitude": 28.9809581,
+      "family": "sweet",
+      "depth": 3.5,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 4.5,
+        "heaviness": 3.5,
+        "acidity": 1.0
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "얇은 반죽 겹이 바삭하고, 버터와 시럽으로 윤기가 돌 만큼 촉촉하다.",
+          "선명한 초록 피스타치오가 고소함을 또렷하게 채운다.",
+          "시럽이 진해서 달게 느끼는 사람이 많아 차와 함께 몇 조각씩 먹기 좋다."
+        ],
+        "en": [
+          "Thin layers stay crisp while butter and syrup leave them glossy and moist.",
+          "Bright green pistachio fills it with a clear, nutty richness.",
+          "The syrup is intense and many find it very sweet, so a few pieces with tea is ideal."
+        ]
+      },
+      "signature": {
+        "tr": "Fıstıklı baklava",
+        "en": "Pistachio baklava",
+        "ko": "피스타치오 바클라바"
+      },
+      "sources": [
+        "https://www.tripexpert.com/istanbul/restaurants/karakoy-gulluoglu",
+        "https://yemek.com/avrupa-yakasinda-en-iyi-baklava-nerede-yenir/"
+      ]
+    },
+    {
+      "id": "istanbul-ciya-sofrasi",
+      "language": "tr",
+      "name": {
+        "tr": "Çiya Sofrası",
+        "en": "Çiya Sofrası",
+        "ko": "치야 소프라스"
+      },
+      "city": {
+        "en": "Istanbul",
+        "ko": "이스탄불",
+        "tr": "İstanbul"
+      },
+      "cuisine": {
+        "tr": "Anadolu yöresel mutfağı",
+        "en": "Regional Anatolian cuisine",
+        "ko": "아나톨리아 향토 요리"
+      },
+      "symbol": "leaf.fill",
+      "address": "Caferağa Mah. Güneşlibahçe Sok. No:43, Kadıköy, İstanbul",
+      "latitude": 40.9893469,
+      "longitude": 29.0244294,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "지역에서 가져온 낯선 허브와 곡물을 써서 향이 다채롭고 계절마다 맛이 바뀐다.",
+          "석류 당밀을 넣은 가지·렌틸 스튜나 새콤한 수프, 피클이 많아 신맛이 자주 등장한다.",
+          "요거트와 민트가 상큼하게 받치고, 디저트는 견과를 채운 설탕절임 채소처럼 진하게 달다."
+        ],
+        "en": [
+          "Unfamiliar regional herbs and grains make the flavors varied, and the menu shifts with the seasons.",
+          "Sourness appears often, from the pomegranate-molasses eggplant-lentil stew to tart soups and pickles.",
+          "Yogurt and mint add freshness, while desserts like nut-stuffed candied vegetables are intensely sweet."
+        ]
+      },
+      "signature": {
+        "tr": "Mualle",
+        "en": "Mualle (eggplant-lentil stew with pomegranate molasses)",
+        "ko": "무알레 (석류 당밀 가지·렌틸 스튜)"
+      },
+      "sources": [
+        "https://www.timeout.com/istanbul/restaurants/ciya-sofrasi",
+        "https://katieparla.com/ciya-sofrasi/",
+        "https://www.yonder.fr/cityguides/istanbul/restaurants/ciya-sofrasy"
+      ]
+    },
+    {
+      "id": "saopaulo-bar-do-mane",
+      "language": "pt-BR",
+      "name": {
+        "pt-BR": "Bar do Mané",
+        "en": "Bar do Mané",
+        "ko": "바 두 마네"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo"
+      },
+      "cuisine": {
+        "pt-BR": "Sanduíche de mortadela",
+        "en": "Mortadella sandwich",
+        "ko": "모르타델라 샌드위치"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Rua da Cantareira, 306 – Rua E, Box 14 (Mercado Municipal), Centro, São Paulo – SP",
+      "latitude": -23.5414872,
+      "longitude": -46.6295999,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {
+        "fat": 4.5,
+        "meatiness": 4.0
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "얇게 썬 모르타델라를 300~400g 쌓아 올려 빵 밖으로 넘칠 만큼 푸짐하다.",
+          "녹인 치즈가 기름진 맛을 더해 몇 입 만에 짠맛이 강하게 올라온다.",
+          "갓 구운 프렌치 빵이 받치고, 매운 머스터드를 곁들이면 짠맛이 정리된다."
+        ],
+        "en": [
+          "Some 300 to 400 g of thin-sliced mortadella is piled until it spills out of the bread.",
+          "Melted cheese adds fat, and the saltiness builds quickly after a few bites.",
+          "Fresh pão francês holds it together, and spicy mustard helps cut the salt."
+        ]
+      },
+      "signature": {
+        "pt-BR": "Sanduíche de mortadela",
+        "en": "Mortadella sandwich",
+        "ko": "모르타델라 샌드위치"
+      },
+      "sources": [
+        "https://saopaulosecreto.com/bar-do-mane-sanduiche-de-mortadela/",
+        "https://baressp.com.br/bares/bar-do-mane-mercado-municipal-de-sao-paulo",
+        "https://www.tudogostoso.com.br/noticias/o-pao-com-mortadela-mais-famoso-do-brasil-fica-pronto-em-minutos-e-e-meu-sanduiche-favorito-a21730.htm",
+        "https://wanderlog.com/place/details/2427127/bar-do-mané"
+      ]
+    },
+    {
+      "id": "saopaulo-a-casa-do-porco",
+      "language": "pt-BR",
+      "name": {
+        "pt-BR": "A Casa do Porco",
+        "en": "A Casa do Porco",
+        "ko": "아 카자 두 포르쿠"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo"
+      },
+      "cuisine": {
+        "pt-BR": "Cozinha de porco brasileira",
+        "en": "Brazilian pork cuisine",
+        "ko": "브라질 돼지고기 요리"
+      },
+      "symbol": "flame.fill",
+      "address": "Rua Araújo, 124, Centro, São Paulo – SP, 01220-020",
+      "latitude": -23.544946,
+      "longitude": -46.64463,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "직접 기른 돼지를 머리부터 꼬리까지 써서 돼지고기 풍미가 진하게 깔린다.",
+          "대표 메뉴 포르쿠 산제는 여섯 시간 넘게 천천히 구워 깊고 묵직하다.",
+          "칠리·코코넛밀크를 더한 숙성 돼지고기 타르타르, 시소를 넣은 생돼지고기 테마키가 맵고 상큼하게 균형을 잡는다."
+        ],
+        "en": [
+          "Home-raised pigs are used nose to tail, so a strong pork flavor runs through everything.",
+          "The signature Porco San Zé is slow-roasted for six hours or more, deep and heavy.",
+          "Aged pork tartare with chili and coconut milk and a raw-pork temaki with shiso add heat and freshness for balance."
+        ]
+      },
+      "signature": {
+        "pt-BR": "Porco San Zé",
+        "en": "Porco San Zé (slow-roasted pork)",
+        "ko": "포르쿠 산제 (통돼지 구이)"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/a-casa-do-porco",
+        "https://www.the50.com/the-list/21-30/a-casa-do-porco.html"
+      ]
+    },
+    {
+      "id": "copenhagen-schonnemann",
+      "language": "da",
+      "name": {
+        "da": "Restaurant Schønnemann",
+        "en": "Schønnemann",
+        "ko": "쇠네만"
+      },
+      "city": {
+        "en": "Copenhagen",
+        "ko": "코펜하겐",
+        "da": "København"
+      },
+      "cuisine": {
+        "da": "Smørrebrød og sild",
+        "en": "Danish smørrebrød and herring",
+        "ko": "덴마크 오픈 샌드위치·청어"
+      },
+      "symbol": "fish.fill",
+      "address": "Hauser Plads 16, 1127 København K",
+      "latitude": 55.682815,
+      "longitude": 12.576023,
+      "family": "seafood",
+      "depth": 3.5,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "식초·향신료에 절인 청어가 중심이라 새콤짭짤한 맛이 앞에 선다.",
+          "카레·후추·머스터드처럼 절임마다 양념이 달라 고르는 재미가 있다.",
+          "크렘 프레슈·삶은 달걀·호밀빵이 짠맛과 산미를 부드럽게 눌러 준다."
+        ],
+        "en": [
+          "Herring cured in vinegar and spices leads, so tangy and salty notes come first.",
+          "Each cure, from curry to pepper to mustard, brings its own seasoning.",
+          "Crème fraîche, soft egg and rye bread soften the salt and acidity."
+        ]
+      },
+      "signature": {
+        "da": "Karrysild og dagens sildetallerken",
+        "en": "Curry herring and the daily herring plate",
+        "ko": "카레 청어·오늘의 청어 모둠"
+      },
+      "sources": [
+        "https://www.restaurantschonnemann.dk/en/menukort/herring/",
+        "https://andershusa.com/?p=59539",
+        "https://concreteplayground.com/copenhagen/restaurants/schonnemann/amp"
+      ]
+    },
+    {
+      "id": "copenhagen-kodbyens-fiskebar",
+      "language": "da",
+      "name": {
+        "da": "Kødbyens Fiskebar",
+        "en": "Kødbyens Fiskebar",
+        "ko": "쾨드뷔엔스 피스케바"
+      },
+      "city": {
+        "en": "Copenhagen",
+        "ko": "코펜하겐",
+        "da": "København"
+      },
+      "cuisine": {
+        "da": "Fisk og skaldyr",
+        "en": "Nordic seafood",
+        "ko": "북유럽 해산물"
+      },
+      "symbol": "fish.fill",
+      "address": "Flæsketorvet 100, 1711 København V",
+      "latitude": 55.6679589,
+      "longitude": 12.5594649,
+      "family": "seafood",
+      "depth": 2.5,
+      "kick": 2.5,
+      "axes": {
+        "aging": 1.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "그날 잡힌 생선을 날것이나 짧게 익혀 내서 살이 탱탱하고 맛이 깨끗하다.",
+          "사이다·허브·레몬 같은 가벼운 산미로 간을 해 해산물 맛을 가리지 않는다.",
+          "버터에 구운 생선이나 버터 소스가 담백한 접시 사이에 고소함을 더한다."
+        ],
+        "en": [
+          "The day's catch is served raw or lightly cooked, so flesh stays springy and clean.",
+          "Light acidity from cider, herbs and lemon seasons without masking the seafood.",
+          "Butter-seared fish and butter sauces add richness between the cleaner plates."
+        ]
+      },
+      "signature": {
+        "da": "Limfjordsmuslinger i cider",
+        "en": "Limfjord mussels steamed in cider",
+        "ko": "사이다로 찐 림피오르 홍합"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/capital-region/kobenhavn/restaurant/kodbyens-fiskebar",
+        "https://idealmagazine.co.uk/restaurant-review-kodbyens-fiskebar-copenhagen",
+        "https://foodle.pro/stuffbeneats/meals/copenhagen/koedbyens-fiskebar-1/47996"
+      ]
+    },
+    {
+      "id": "helsinki-sea-horse",
+      "language": "fi",
+      "name": {
+        "fi": "Ravintola Sea Horse",
+        "en": "Sea Horse",
+        "ko": "시 호스"
+      },
+      "city": {
+        "en": "Helsinki",
+        "ko": "헬싱키",
+        "fi": "Helsinki"
+      },
+      "cuisine": {
+        "fi": "Suomalainen kotiruoka",
+        "en": "Classic Finnish home cooking",
+        "ko": "핀란드 가정식"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Kapteeninkatu 11, 00140 Helsinki",
+      "latitude": 60.1587642,
+      "longitude": 24.9465562,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "튀긴 발트해 청어는 겉이 바삭하고 속이 촉촉하며 간이 꽤 세다.",
+          "버터 맛 매시와 새콤한 오이 피클이 짠맛과 기름기를 덜어 준다.",
+          "곁들이는 요리들도 그레이비와 크림을 넉넉히 쓴 묵직한 옛날식 맛이다."
+        ],
+        "en": [
+          "Fried Baltic herring is crisp outside, moist inside and fairly well salted.",
+          "Buttery mash and sour pickled cucumber ease the salt and oil.",
+          "The other classics lean on gravy and cream for a hearty, old-school richness."
+        ]
+      },
+      "signature": {
+        "fi": "Paistetut silakat",
+        "en": "Pan-fried Baltic herring",
+        "ko": "발트해 청어 튀김"
+      },
+      "sources": [
+        "https://www.seahorse.fi/en/our-menu/",
+        "https://www.timeout.com/helsinki/restaurants/sea-horse"
+      ]
+    },
+    {
+      "id": "helsinki-palace",
+      "language": "fi",
+      "name": {
+        "fi": "Ravintola Palace",
+        "en": "Palace",
+        "ko": "팰리스"
+      },
+      "city": {
+        "en": "Helsinki",
+        "ko": "헬싱키",
+        "fi": "Helsinki"
+      },
+      "cuisine": {
+        "fi": "Moderni maistelumenu",
+        "en": "Modern tasting menu",
+        "ko": "모던 코스"
+      },
+      "symbol": "fork.knife",
+      "address": "Eteläranta 10, 00130 Helsinki",
+      "latitude": 60.1653036,
+      "longitude": 24.9523857,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "버터 소스와 캐비아, 진한 육수를 아낌없이 써서 전체적으로 풍성하다.",
+          "폰즈·레몬·베르쥐 같은 산미를 사이사이 넣어 무거움을 끊어 준다.",
+          "단맛 디저트에도 소금을 더해 짠맛과 크림의 균형을 맞춘다."
+        ],
+        "en": [
+          "Butter sauces, caviar and deep broths make the menu rich overall.",
+          "Ponzu, lemon and verjus are slotted in to cut through the weight.",
+          "Even desserts get salt to balance the cream and sweetness."
+        ]
+      },
+      "signature": {
+        "fi": "Kuningasrapu, voikastike ja kaviaari",
+        "en": "King crab with butter sauce and caviar",
+        "ko": "버터 소스 킹크랩과 캐비아"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/uusimaa/helsinki/restaurant/palace",
+        "https://andershusa.com/review-palace-helsinki-finlands-only-two-michelin-starred-restaurant/"
+      ]
+    },
+    {
+      "id": "oslo-engebret-cafe",
+      "language": "nb",
+      "name": {
+        "nb": "Engebret Café",
+        "en": "Engebret Café",
+        "ko": "엥에브레트 카페"
+      },
+      "city": {
+        "en": "Oslo",
+        "ko": "오슬로",
+        "nb": "Oslo"
+      },
+      "cuisine": {
+        "nb": "Tradisjonell norsk mat",
+        "en": "Traditional Norwegian",
+        "ko": "노르웨이 전통 요리"
+      },
+      "symbol": "fork.knife",
+      "address": "Bankplassen 1, 0151 Oslo",
+      "latitude": 59.908921,
+      "longitude": 10.742097,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "순록 요리는 야생 고기 특유의 진하고 쇠맛 도는 향이 또렷하다.",
+          "가을·겨울엔 잿물에 절인 대구 루테피스크가 나와 부드럽고 슴슴한 맛을 낸다.",
+          "꾸밈없는 옛날식 조리라 간이 다소 짜게 느껴진다는 평도 있다."
+        ],
+        "en": [
+          "Reindeer dishes carry a deep, gamey, slightly iron-tinged flavor.",
+          "In autumn and winter, lye-cured lutefisk arrives soft and mild.",
+          "Cooking is plain and old-fashioned, and some find it on the salty side."
+        ]
+      },
+      "signature": {
+        "nb": "Reinsdyr og lutefisk (sesong)",
+        "en": "Reindeer, and lutefisk in season",
+        "ko": "순록 요리·제철 루테피스크"
+      },
+      "sources": [
+        "https://www.engebret-cafe.no/",
+        "https://engebret-cafe.no/seasons-at-engebret",
+        "https://en.wikipedia.org/wiki/Engebret_Caf%C3%A9",
+        "https://trustburn.com/reviews/engebret-caf"
+      ]
+    },
+    {
+      "id": "oslo-maaemo",
+      "language": "nb",
+      "name": {
+        "nb": "Maaemo",
+        "en": "Maaemo",
+        "ko": "마에모"
+      },
+      "city": {
+        "en": "Oslo",
+        "ko": "오슬로",
+        "nb": "Oslo"
+      },
+      "cuisine": {
+        "nb": "Nyskapende nordisk smaksmeny",
+        "en": "Creative Nordic tasting menu",
+        "ko": "노르딕 코스"
+      },
+      "symbol": "fork.knife",
+      "address": "Dronning Eufemias gate 23, 0194 Oslo",
+      "latitude": 59.9075293,
+      "longitude": 10.7586363,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "발효 소스와 훈연 향을 노르웨이 재료에 입혀 감칠맛이 깊다.",
+          "시큼한 사워크림 죽에 자두 식초를 더하는 식으로 산미를 또렷하게 쓴다.",
+          "랑구스틴 같은 해산물은 불 향을 살짝 입혀 단맛을 끌어낸다."
+        ],
+        "en": [
+          "Fermented sauces and smoke layered on Norwegian produce give deep savoriness.",
+          "Acidity is used boldly, as in sour-cream porridge with plum vinegar.",
+          "Shellfish such as langoustine gets a touch of fire to draw out its sweetness."
+        ]
+      },
+      "signature": {
+        "nb": "Rømmegrøt med røkt reinsdyrhjerte",
+        "en": "Sour-cream porridge with smoked reindeer heart",
+        "ko": "훈제 순록 심장을 올린 사워크림 죽"
+      },
+      "sources": [
+        "https://guide.michelin.com/tr/en/oslo-region/oslo/restaurant/maaemo-1194933",
+        "https://foodle.pro/neilachef/meals/oslo/maaemo-1/8481",
+        "https://foodle.pro/neilachef/meals/oslo/maaemo-1/68187"
+      ]
+    },
+    {
+      "id": "stockholm-pelikan",
+      "language": "sv",
+      "name": {
+        "sv": "Pelikan",
+        "en": "Pelikan",
+        "ko": "펠리칸"
+      },
+      "city": {
+        "en": "Stockholm",
+        "ko": "스톡홀름",
+        "sv": "Stockholm"
+      },
+      "cuisine": {
+        "sv": "Svensk husmanskost",
+        "en": "Swedish home cooking",
+        "ko": "스웨덴 가정식"
+      },
+      "symbol": "fork.knife",
+      "address": "Blekingegatan 40, 116 62 Stockholm",
+      "latitude": 59.3105695,
+      "longitude": 18.0761722,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "손으로 빚은 미트볼은 촘촘하고 꽤 짭짤하다.",
+          "크림 그레이비는 살짝 달고 진득해 버터 맛 매시와 잘 붙는다.",
+          "달콤한 링곤베리와 오이 피클이 짠맛과 기름기를 정리해 준다."
+        ],
+        "en": [
+          "Hand-rolled meatballs are dense and fairly salty.",
+          "The cream gravy is slightly sweet and sticky, clinging to buttery mash.",
+          "Sweet lingonberries and pickled cucumber tidy up the salt and fat."
+        ]
+      },
+      "signature": {
+        "sv": "Köttbullar med gräddsås och lingon",
+        "en": "Swedish meatballs with cream sauce and lingonberries",
+        "ko": "크림소스 미트볼과 링곤베리"
+      },
+      "sources": [
+        "https://www.migrationology.com/swedish-food-restaurant-pelikan/",
+        "https://www.timeout.com/stockholm/restaurants/best-stockholm-restaurants-for-meatballs",
+        "https://www.visitstockholm.com/o/pelikan"
+      ]
+    },
+    {
+      "id": "stockholm-ekstedt",
+      "language": "sv",
+      "name": {
+        "sv": "Ekstedt",
+        "en": "Ekstedt",
+        "ko": "엑스테드"
+      },
+      "city": {
+        "en": "Stockholm",
+        "ko": "스톡홀름",
+        "sv": "Stockholm"
+      },
+      "cuisine": {
+        "sv": "Nordisk mat över öppen eld",
+        "en": "Nordic open-fire cooking",
+        "ko": "장작불 노르딕 코스"
+      },
+      "symbol": "flame.fill",
+      "address": "Humlegårdsgatan 17, 114 46 Stockholm",
+      "latitude": 59.3367688,
+      "longitude": 18.0747963,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "전기 없이 장작불·화덕으로만 익혀 모든 접시에 연기 향이 짙게 밴다.",
+          "자작나무·건초·노간주로 불 향을 바꿔 가며 재료마다 다른 훈연을 입힌다.",
+          "순록·오리 같은 진한 고기에 비트·허브 소스를 더해 묵직함을 덜어 낸다."
+        ],
+        "en": [
+          "Everything is cooked over wood fire with no electricity, so smoke runs through every plate.",
+          "Birch, hay and juniper vary the smoke from one ingredient to the next.",
+          "Rich meats like reindeer and duck are lifted with beetroot and herb sauces."
+        ]
+      },
+      "signature": {
+        "sv": "Enrökt rensadel med rödbetssås",
+        "en": "Juniper-smoked reindeer saddle with beetroot sauce",
+        "ko": "노간주 훈연 순록 등심과 비트 소스"
+      },
+      "sources": [
+        "https://guide.michelin.com/se/en/stockholm-region/stockholm/restaurant/ekstedt",
+        "https://www.timeout.com/stockholm/restaurants/ekstedt",
+        "https://www.stockholm-spirit.com/guides/michelin-stockholm-overview/"
+      ]
+    },
+    {
+      "id": "amsterdam-winkel-43",
+      "language": "nl",
+      "name": {
+        "nl": "Café Winkel 43",
+        "en": "Winkel 43",
+        "ko": "빙컬 43"
+      },
+      "city": {
+        "en": "Amsterdam",
+        "ko": "암스테르담",
+        "nl": "Amsterdam"
+      },
+      "cuisine": {
+        "nl": "Appeltaart en café",
+        "en": "Dutch apple pie café",
+        "ko": "네덜란드 사과파이 카페"
+      },
+      "symbol": "birthday.cake.fill",
+      "address": "Noordermarkt 43, 1015 NA Amsterdam",
+      "latitude": 52.379084,
+      "longitude": 4.886234,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.0,
+        "heaviness": 3.5,
+        "acidity": 2.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "두툼한 크러스트는 바삭하면서도 촉촉하게 부서져 크럼블에 가깝다.",
+          "사과 속은 달면서도 새콤해 지나치게 달지 않고 계피가 은은하다.",
+          "살짝만 단 생크림을 듬뿍 얹어 묵직한 한 조각을 가볍게 받쳐 준다."
+        ],
+        "en": [
+          "The thick crust is crisp yet moist and crumbles almost like a crumble.",
+          "The apple filling is sweet with a sour edge, never cloying, with gentle cinnamon.",
+          "A big cloud of lightly sweetened cream lightens the hefty slice."
+        ]
+      },
+      "signature": {
+        "nl": "Appeltaart met slagroom",
+        "en": "Apple pie with whipped cream",
+        "ko": "생크림 곁들인 사과파이"
+      },
+      "sources": [
+        "https://wanderlog.com/place/details/82064/café-winkel-43",
+        "https://foodnouveau.com/?p=3079",
+        "https://mesprestiges.com/en/amsterdam/places/winkel-43",
+        "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/best-appeltaart-in-amsterdam"
+      ]
+    },
+    {
+      "id": "amsterdam-de-kas",
+      "language": "nl",
+      "name": {
+        "nl": "Restaurant De Kas",
+        "en": "De Kas",
+        "ko": "더 카스"
+      },
+      "city": {
+        "en": "Amsterdam",
+        "ko": "암스테르담",
+        "nl": "Amsterdam"
+      },
+      "cuisine": {
+        "nl": "Biologisch kasmenu",
+        "en": "Greenhouse farm-to-table menu",
+        "ko": "온실 채소 코스"
+      },
+      "symbol": "leaf.fill",
+      "address": "Kamerlingh Onneslaan 3, 1097 DE Amsterdam",
+      "latitude": 52.3522847,
+      "longitude": 4.9302753,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "아침에 딴 채소가 주인공이라 재료 맛이 선명하고 가볍다.",
+          "단맛과 신맛을 맞추는 솜씨가 돋보이고 소스는 은은하게 받친다.",
+          "버터밀크·염소치즈 크림 같은 부드러운 소스로 고소함을 더한다."
+        ],
+        "en": [
+          "Vegetables picked that morning lead, so flavors are vivid and light.",
+          "Sweet and sour are balanced deftly, with subtle sauces in support.",
+          "Soft sauces like buttermilk or goat's cheese cream add a mellow richness."
+        ]
+      },
+      "signature": {
+        "nl": "Seizoensmenu uit eigen kas",
+        "en": "Seasonal menu from its own greenhouse",
+        "ko": "자체 온실 제철 코스"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/noord-holland/amsterdam/restaurant/de-kas",
+        "https://theinfatuation.com/amsterdam/reviews/de-kas",
+        "https://www.happycow.net/reviews/de-kas-amsterdam-10629"
+      ]
+    },
+    {
+      "id": "ubud-babi-guling-ibu-oka",
+      "language": "id",
+      "name": {
+        "id": "Warung Babi Guling Ibu Oka",
+        "en": "Babi Guling Ibu Oka",
+        "ko": "바비굴링 이부 오카"
+      },
+      "city": {
+        "en": "Ubud (Bali)",
+        "ko": "우붓 (발리)",
+        "id": "Ubud"
+      },
+      "cuisine": {
+        "id": "Babi guling Bali",
+        "en": "Balinese suckling pig",
+        "ko": "발리식 통돼지 구이"
+      },
+      "symbol": "flame.fill",
+      "address": "Jl. Tegal Sari No.2, Ubud, Kabupaten Gianyar, Bali 80571",
+      "latitude": -8.505766,
+      "longitude": 115.264316,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {
+        "doneness": 5.0,
+        "fat": 4.5,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "통으로 구운 돼지 껍질은 바삭하게 부서지고 살은 촉촉하다.",
+          "발리 양념 바세 게낙의 흙내 나는 향신료 맛이 고기에 배어 있다.",
+          "생고추 삼발 마타가 꽤 매워 기름진 맛을 날카롭게 끊어 준다."
+        ],
+        "en": [
+          "The roasted skin shatters crisply while the meat stays moist.",
+          "Earthy Balinese spice paste, base genap, seasons the pork throughout.",
+          "Raw-chili sambal matah is properly hot and cuts sharply through the fat."
+        ]
+      },
+      "signature": {
+        "id": "Nasi babi guling spesial",
+        "en": "Special babi guling rice plate",
+        "ko": "바비굴링 스페셜 정식"
+      },
+      "sources": [
+        "https://eatbook.sg/warung-babi-guling-ibu-oka-3/amp/",
+        "https://wanderlog.com/place/details/25096"
+      ]
+    },
+    {
+      "id": "ubud-locavore-nxt",
+      "language": "id",
+      "name": {
+        "id": "Locavore NXT",
+        "en": "Locavore NXT",
+        "ko": "로카보어 넥스트"
+      },
+      "city": {
+        "en": "Ubud (Bali)",
+        "ko": "우붓 (발리)",
+        "id": "Ubud"
+      },
+      "cuisine": {
+        "id": "Menu degustasi hiper-lokal Indonesia",
+        "en": "Hyper-local Indonesian tasting menu",
+        "ko": "인도네시아 로컬 코스"
+      },
+      "symbol": "leaf.fill",
+      "address": "Jl. A.A. Gede Rai Gang Pura Panti Bija, Lodtunduh, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571",
+      "latitude": -8.5423219,
+      "longitude": 115.2571855,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "발효한 버섯·과일·토마토를 곳곳에 써서 시큼하고 깊은 감칠맛이 난다.",
+          "패션프루트·타마린드 같은 열대 산미가 해산물을 밝게 끌어올린다.",
+          "육두구·파파야 씨 같은 현지 향신료로 매운맛 대신 향의 자극을 준다."
+        ],
+        "en": [
+          "Fermented mushrooms, fruit and tomato show up throughout, giving sour, deep savoriness.",
+          "Tropical acidity from passion fruit and tamarind brightens the seafood.",
+          "Local spices like nutmeg and papaya seed give aromatic punch rather than heat."
+        ]
+      },
+      "signature": {
+        "id": "Menu degustasi \"The Source\"",
+        "en": "\"The Source\" tasting menu",
+        "ko": "'더 소스' 테이스팅 코스"
+      },
+      "sources": [
+        "https://www.the50.com/asia/en/the-list/Locavore-NXT.html",
+        "https://www.wantedonline.co.za/food-and-drink/2026-07-17-a-return-to-source/"
+      ]
+    }
+  ]
+}

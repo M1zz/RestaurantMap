@@ -83,6 +83,7 @@
 		BCD42C458D49EBB6323B677B /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 456D6B249D1FA6B6D46886F4 /* AppShortcuts.xcstrings */; };
 		C93E5F5772FAF70B11EC6C92 /* SharedPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED711A3999613C6142918F5C /* SharedPlace.swift */; };
 		D1A63D049DC7808581DAAE8D /* ExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 717C2BEEA19F5ECCD9618005 /* ExternalLink.swift */; };
+		E40B0C9067E139ACB85546E6 /* famous-world.json in Resources */ = {isa = PBXBuildFile; fileRef = BC310E8DFBF2CA8873305D2D /* famous-world.json */; };
 		EF58C461041A18D03924B4D3 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = EA31E41C51A96BFB1501A4EF /* LeeoKit */; };
 		F293570884E886C7E11B3E84 /* SharedPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED711A3999613C6142918F5C /* SharedPlace.swift */; };
 		F3FEC8CF47B74E084FAE9776 /* RestaurantMapRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5D58AA1008E7DFAC23E8AB /* RestaurantMapRoadmap.swift */; };
@@ -197,6 +198,7 @@
 		ACD344414C33E6D2075E459E /* VisitScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitScore.swift; sourceTree = "<group>"; };
 		B977C4A1892E3F937F4819DE /* famous-seoul.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "famous-seoul.json"; sourceTree = "<group>"; };
 		BAA38B4F848311E044C1489D /* HeroImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMap/Views/Components/HeroImageView.swift; sourceTree = "<group>"; };
+		BC310E8DFBF2CA8873305D2D /* famous-world.json */ = {isa = PBXFileReference; includeInIndex = 1; path = "famous-world.json"; sourceTree = "<group>"; };
 		C8ABC7E8763FC9F4985C2D7E /* PlatformModifiers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlatformModifiers.swift; sourceTree = "<group>"; };
 		D8049614B201675E306A8E09 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMap/Views/Components/CameraView.swift; sourceTree = "<group>"; };
 		DA318A16A955B6601BA9E6F8 /* RestaurantIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RestaurantIntents.swift; sourceTree = "<group>"; };
@@ -401,6 +403,7 @@
 			isa = PBXGroup;
 			children = (
 				B977C4A1892E3F937F4819DE /* famous-seoul.json */,
+				BC310E8DFBF2CA8873305D2D /* famous-world.json */,
 			);
 			name = FamousPlaces;
 			path = FamousPlaces;
@@ -575,6 +578,7 @@
 				BCD42C458D49EBB6323B677B /* AppShortcuts.xcstrings in Resources */,
 				1AF0C1A0B2C3D4E5F6A7B8C9 /* InfoPlist.xcstrings in Resources */,
 				5E7097DAE01A8891CD459277 /* famous-seoul.json in Resources */,
+				E40B0C9067E139ACB85546E6 /* famous-world.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

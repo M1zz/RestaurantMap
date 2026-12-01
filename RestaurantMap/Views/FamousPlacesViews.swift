@@ -66,8 +66,9 @@ struct FamousPlaceRow: View {
                 .frame(width: 32)
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {
-                Text(verbatim: place.name.localized).font(.subheadline.weight(.semibold))
-                Text(verbatim: place.cuisine.localized).font(.caption).foregroundStyle(.secondary)
+                Text(verbatim: place.displayName).font(.subheadline.weight(.semibold))
+                Text(verbatim: [place.cuisine.localized, place.cityName].compactMap { $0 }.joined(separator: " · "))
+                    .font(.caption).foregroundStyle(.secondary)
                 if let first = place.localizedNotes.first {
                     Text(verbatim: first).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
@@ -123,7 +124,7 @@ struct FamousPlaceSheet: View {
                     Text("공개된 평을 여러 곳 읽고 맛의 특징만 새로 정리했어요.", comment: "Footer: how famous restaurant notes were made")
                 }
             }
-            .navigationTitle(Text(verbatim: place.name.localized))
+            .navigationTitle(Text(verbatim: place.displayName))
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("닫기") { dismiss() }
@@ -142,7 +143,7 @@ struct FamousPlaceSheet: View {
 
     /// 자료에 좌표가 없으면 이름과 주소로 지도에서 찾아 담는다. 못 찾으면 담지 않는다(0,0 에 찍히면 안 된다).
     private func addToWishlist() async {
-        let name = place.name.localized
+        let name = place.displayName
         guard !restaurants.contains(where: { !$0.isGone && $0.name == name }) else {
             notice = String(localized: "이미 내 목록에 있는 가게예요.")
             return
@@ -176,7 +177,7 @@ struct FamousPlaceSheet: View {
             if known.isMappable { return known }
         }
         let request = MKLocalSearch.Request()
-        request.naturalLanguageQuery = "\(place.name.values["ko"] ?? place.name.localized) \(place.address)"
+        request.naturalLanguageQuery = "\(place.name.values[place.language ?? "en"] ?? place.displayName) \(place.address)"
         let item = try? await MKLocalSearch(request: request).start().mapItems.first
         return item?.placemark.coordinate
     }
