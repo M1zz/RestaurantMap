@@ -1,3 +1,136 @@
+<!-- leeo-readme:v1 -->
+<div align="center">
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/a4/52/2aa45292-44b9-0979-cae6-39aa0b243441/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" width="120" alt="인생 맛집 아이콘">
+
+# 인생 맛집 · Insaeng Matjip
+
+**별점과 순위로 남기는 미식 지도**
+
+*Rate, rank and map your meals*
+
+<a href="https://apps.apple.com/kr/app/id6755934548"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
+&nbsp;&nbsp;<a href="https://m1zz.github.io/RestaurantMap/"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
+
+iPhone
+
+<img src="docs/screenshots/marketing/ko/01-map.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-list.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-detail.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-taste-review.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-profile.png" width="150" alt="스크린샷">
+
+</div>
+
+## 소개
+
+다녀온 식당을 지도에 남기고, 갈 때마다 맛을 기록하세요.  
+인생 맛집은 내가 직접 고른 맛집만 모아 두는 나만의 맛집 지도입니다.  
+기록은 내 기기에만 남는 나만의 맛집 일기이고, 후기는 원할 때만 모두에게 올립니다.
+
+#### 지도에 모으는 맛집
+
+- 식당을 검색하거나 지도에서 위치를 골라 저장합니다. 저장한 곳은 지도에 방문 도장으로 표시되고, 갈 때마다 도장이 차오릅니다.
+
+#### 가본 곳, 가볼 곳, 단골
+
+- 다녀온 식당과 가 보고 싶은 식당을 나눠 관리합니다. 같은 집을 네 번 가면 단골, 반년 넘게 꾸준히 가면 인생 맛집으로 앱이 인정하고, 단골집마다 왜 계속 가는지 나만 보는 한마디를 남깁니다.
+
+#### 미식 기준과 맛 기록
+
+- 방문마다 재료, 조리, 조화, 개성으로 얼마나 잘 만들었는지 적고, 진하기와 자극으로 어떤 맛이었는지 남깁니다. 고기, 생선, 면, 디저트와 커피, 술은 굽기, 숙성, 국물, 단맛, 바디처럼 그 음식에 맞는 맛 항목이 더 나옵니다. Plus에서는 음식 종류를 직접 추가할 수 있습니다.
+
+#### 갈 때마다 쌓이는 방문 기록
+
+- 방문 날짜, 별점, 먹은 메뉴, 사진, 메모를 남기면 식당마다 방문 횟수와 평균 별점이 차곡차곡 쌓입니다. 메뉴를 등록해 두면 대표 메뉴와 가격도 한눈에 보이고, Plus에서는 미식 기준 총평을 봅니다.
+
+#### 나의 맛 지도
+
+- 다녀온 집이 진하기와 자극 두 축의 지도 위에 찍히고, 별을 많이 준 집 쪽으로 끌리는 기록의 나와 내가 생각하는 나를 견줘 봅니다. Plus에서는 무엇에 별을 많이 주는지, 고기와 생선과 면은 어느 쪽으로 먹는지 기록에서 찾아 드립니다.
+
+#### 다녀온 뒤 기록 알림
+
+- Pro에서는 저장한 식당에 머물다 나오면 40분 뒤 방문 기록을 남기라고 알려 줍니다. 위치 권한을 허용했을 때만 동작합니다.
+
+#### iCloud 백업
+
+- 기록은 기기에 저장되고, Pro에서는 원할 때 내 iCloud에 백업하고 복구할 수 있습니다.
+
+#### 무료, Plus, Pro
+
+- 가본 곳과 가볼 곳을 합쳐 식당 30곳까지 무료로 저장하고, 지도 검색과 위치 직접 고르기, 방문 기록, 미식 기준과 맛 기록, 단골 인정과 맛 지도, 길찾기와 전화, 식당과 방문 기록 CSV 내보내기를 쓸 수 있습니다. 30곳이 넘는 기록도 언제든 보고 고치고 지울 수 있습니다.
+- Plus는 식당 무제한 저장, 음식 종류 직접 추가, 미식 기준 총평, 기록이 말하는 취향, 단골 카드 꾸며 내보내기를 엽니다.
+- Pro는 Plus의 모든 기능에 다녀온 뒤 기록 알림과 iCloud 백업을 더합니다.
+- Plus와 Pro는 주간, 월간, 연간 구독 또는 한 번 결제하는 평생 이용 중에 고를 수 있습니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신되며, App Store 계정 설정에서 관리하고 해지할 수 있습니다.
+- 이전에 앱을 구입하신 분은 추가 결제 없이 Pro를 평생 쓸 수 있습니다.
+- 광고와 회원가입이 없고, 기록은 기기에 저장됩니다.
+
+#### 구독 안내
+
+- 인생 맛집 Plus와 Pro 구독은 자동 갱신 구독입니다. 갱신일 24시간 전까지 해지하지 않으면 Apple 계정으로 자동 결제되며, 설정의 구독 관리에서 언제든 해지할 수 있습니다.
+- 이용약관(EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- 개인정보처리방침: https://m1zz.github.io/RestaurantMap/privacy.html
+
+## English
+
+<details>
+<summary><b>Insaeng Matjip: Food Map</b> — Rate, rank and map your meals</summary>
+
+Pin the places you have eaten and note how each meal tasted, every time you go.  
+Insaeng Matjip is your own food map, made only of the restaurants you chose.  
+It is a private food diary that stays on your device. Share a review with others only if you want to.
+
+#### A map of your favorite places
+
+- Search for a restaurant or pick a spot on the map to save it. Saved places show up on the map as visit stamps that fill in a little more each time you go.
+
+- Visited, Want to Go, and your regulars
+- Keep restaurants you have tried and restaurants you want to try in separate lists. Go to the same place on four different days and the app counts you as a regular; keep going for over six months and it becomes a lifelong favorite. For each regular spot, write a private note on why you keep going back.
+
+- Gourmet criteria and taste notes
+- For every visit, rate how well the food was made on ingredients, technique, harmony, and character, and note how it tasted on richness and kick. Meat, fish, noodles, desserts and coffee, and drinks get extra notes that fit them, like doneness, aging, broth, sweetness, and body. With Plus you can add food types of your own.
+
+- A visit log that grows with every trip
+- Save the date, rating, dishes, photos, and notes for each visit. Every restaurant builds up its visit count and average rating. Add menu items to see signature dishes and prices at a glance, and with Plus see a summary of your gourmet criteria.
+
+#### Your taste map
+
+- The places you have been sit on a map of richness and kick. Compare where your records put you, pulled toward the places you rated highest, with where you think you are. With Plus, your records show what earns your stars and how you like your meat, fish, and noodles.
+
+#### After-visit reminders
+
+- With Pro, we remind you to log a visit 40 minutes after you leave a saved restaurant. This works only if you allow location access.
+
+#### Backup to iCloud
+
+- Your records stay on your device, and with Pro you can back up to and restore from your own iCloud whenever you like.
+
+#### Free, Plus, and Pro
+
+- For free, you can save up to 30 restaurants, Visited and Want to Go combined, and use map search, pick a spot yourself, visit logs, gourmet criteria and taste notes, regulars and your taste map, directions and calling, and CSV export of your restaurants and visits. Anything past 30 places can always be viewed, edited, and deleted.
+- Plus unlocks unlimited restaurants, your own food types, the gourmet criteria summary, what your records say about your taste, and designed regular cards to share.
+- Pro includes everything in Plus, plus after-visit reminders and iCloud backup.
+- Plus and Pro are available as a weekly, monthly, or yearly subscription, or as a one-time lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period, and you can manage or cancel them in your App Store account settings.
+- If you already bought the app, you keep Pro for life at no extra cost.
+- No ads, no sign-up, and your records stay on your device.
+
+#### Subscriptions
+
+- Insaeng Matjip Plus and Pro subscriptions renew automatically. Payment is charged to your Apple Account, and a subscription renews unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in Settings.
+- Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- Privacy Policy: https://m1zz.github.io/RestaurantMap/en/privacy.html
+
+</details>
+
+## 만든 방식
+
+- iOS · Swift · SwiftUI
+- 지원: iPhone
+- 소개 페이지: https://m1zz.github.io/RestaurantMap/
+- App Store: https://apps.apple.com/kr/app/id6755934548
+
+## 개발 노트
+
+<details>
+<summary>이전 README · 개발 기록</summary>
+
+<!-- leeo-readme:old -->
 # 식당 지도 앱 (RestaurantMap)
 
 MapKit을 활용한 식당 정보 관리 iOS 앱입니다.
@@ -130,3 +263,10 @@ RestaurantMap/
 ## 라이선스
 
 MIT License
+<!-- /leeo-readme:old -->
+
+</details>
+
+---
+
+<p align="center">만든 사람 <a href="https://github.com/M1zz">Leeo</a> · 다른 앱도 보러 오세요</p>
