@@ -233,8 +233,10 @@ private struct WelcomePractice: View {
             .opacity(me == nil ? 0 : 1)
             .disabled(me == nil)
         }
+        #if !os(visionOS)   // Vision Pro 에는 촉각이 없다 — visionOS 2 에서는 이 API 가 없어 빌드가 깨진다
         .sensoryFeedback(.selection, trigger: me)
         .sensoryFeedback(.impact(weight: .light), trigger: revealed)
+        #endif
     }
 
     /// 한 칸 단위로 맞춰 남긴다 — 취향 탭의 '내가 생각하는 나'와 같은 눈금(1~5).
