@@ -22,6 +22,14 @@ struct RestaurantDetailView: View {
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
     @State private var composingReview = false
+    /// Apple 지도에서 찾은 이 가게 — 영업시간 · 전화가 든 장소 카드를 띄운다. 못 찾았으면 nil.
+    @State private var place: MKMapItem?
+    /// 가게를 찾았나. nil 이면 아직 찾는 중.
+    @State private var placeFound: Bool?
+    /// 장소 카드를 띄운 것.
+    @State private var shownPlace: MKMapItem?
+    /// 식당이 있는 나라 — 어느 지도 앱을 내밀지.
+    @State private var area: PlaceHours.Area = .unknown
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "RestaurantDetail")
 
@@ -213,6 +221,21 @@ struct RestaurantDetailView: View {
                     }
                 }
 
+                // 식당을 넣을 때 적은 메모. 저장만 되고 어디에도 보이지 않던 것을 되살린다(사용자 의견 "备注看不了", 2026-12-02).
+                // 가볼 곳 · 별점 없이 넣은 가본 곳은 첫 방문이 생기지 않아, 메모가 이 칸에만 있다.
+                if isEditing || !restaurant.notes.isEmpty {
+                    Section("식당 메모") {
+                        if isEditing {
+                            TextEditor(text: $restaurant.notes)
+                                .accessibilityLabel(Text("식당 메모"))
+                                .frame(minHeight: 100)
+                        } else {
+                            Text(restaurant.notes)
+                                .textSelection(.enabled)
+                        }
+                    }
+                }
+
                 Section("위치") {
                     // 지도에 찍을 수 없는 좌표(가져온 파일 · 옛 백업)면 지도를 그리지 않는다 — 잘못된 영역은 예외로 죽는다
                     if restaurant.coordinate.isMappable {
@@ -235,6 +258,8 @@ struct RestaurantDetailView: View {
                         .listRowInsets(EdgeInsets())
                     }
 
+                    hoursRow
+
                     Button {
                         openInAppleMaps()
                     } label: {
@@ -247,25 +272,57 @@ struct RestaurantDetailView: View {
                         }
                     }
 
-                    Button {
-                        openInKakaoMap()
-                    } label: {
-                        HStack {
-                            Text("🗺️")
-                            Text("카카오맵에서 열기")
-                            Spacer()
-                            Image(systemName: "arrow.up.right.square")
+                    // 그 나라 사람들이 쓰는 지도 앱 — 영업시간 · 리뷰가 거기 다 있다. 나라를 모르면 모두.
+                    if area == .korea || area == .unknown {
+                        Button {
+                            openInKakaoMap()
+                        } label: {
+                            HStack {
+                                Text("🗺️")
+                                Text("카카오맵에서 열기")
+                                Spacer()
+                                Image(systemName: "arrow.up.right.square")
+                            }
+                        }
+
+                        Button {
+                            openInNaverMap()
+                        } label: {
+                            HStack {
+                                Text("🧭")
+                                Text("네이버맵에서 열기")
+                                Spacer()
+                                Image(systemName: "arrow.up.right.square")
+                            }
                         }
                     }
 
-                    Button {
-                        openInNaverMap()
-                    } label: {
-                        HStack {
-                            Text("🧭")
-                            Text("네이버맵에서 열기")
-                            Spacer()
-                            Image(systemName: "arrow.up.right.square")
+                    if area == .mainlandChina || area == .unknown {
+                        Button {
+                            PlaceHours.openInAmap(name: restaurant.name, coordinate: restaurant.coordinate)
+                        } label: {
+                            HStack {
+                                Image(systemName: "map.circle")
+                                    .foregroundStyle(.blue)
+                                Text("고더 지도(高德地图)에서 열기")
+                                Spacer()
+                                Image(systemName: "arrow.up.right.square")
+                            }
+                        }
+                    }
+
+                    if area == .elsewhere || area == .unknown {
+                        Button {
+                            PlaceHours.openInGoogleMaps(name: restaurant.name, address: restaurant.address,
+                                                        coordinate: restaurant.coordinate)
+                        } label: {
+                            HStack {
+                                Image(systemName: "globe")
+                                    .foregroundStyle(.blue)
+                                Text("Google 지도에서 열기")
+                                Spacer()
+                                Image(systemName: "arrow.up.right.square")
+                            }
                         }
                     }
                 }
@@ -308,6 +365,9 @@ struct RestaurantDetailView: View {
             }
             .paywall(for: $paywallFeature)
             .sheet(isPresented: $composingReview) { ReviewComposeView(restaurant: restaurant) }
+            .mapItemDetailSheet(item: $shownPlace)
+            // 이름 · 자리가 바뀌면(편집) 다시 찾는다.
+            .task(id: "\(restaurant.name)|\(restaurant.latitude)|\(restaurant.longitude)") { await lookUpPlace() }
             .sheet(isPresented: $showingAddVisit) {
                 AddVisitView(restaurant: restaurant)
             }
@@ -334,6 +394,51 @@ struct RestaurantDetailView: View {
             modelContext.delete(visits[index])
         }
         modelContext.saveNow()
+    }
+
+    /// 영업시간 줄 — 찾는 동안은 돌고, 찾으면 장소 카드, 못 찾으면 다른 지도에서 보라고 한 줄.
+    @ViewBuilder
+    private var hoursRow: some View {
+        if restaurant.coordinate.isMappable {
+            Button {
+                shownPlace = place
+            } label: {
+                HStack {
+                    Image(systemName: "clock")
+                        .foregroundStyle(.blue)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("영업시간 보기")
+                        if placeFound == false {
+                            Text("Apple 지도에서 이 가게를 찾지 못했어요. 아래 지도 앱에서 확인해 보세요.")
+                                .font(.body)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                    Spacer()
+                    if placeFound == nil {
+                        ProgressView()
+                    } else if placeFound == true {
+                        Image(systemName: "chevron.right")
+                            .foregroundStyle(.tertiary)
+                    }
+                }
+            }
+            .disabled(place == nil)
+        }
+    }
+
+    /// Apple 지도에서 이 가게를 찾고, 식당이 있는 나라를 알아 둔다.
+    private func lookUpPlace() async {
+        let name = restaurant.name
+        let coordinate = restaurant.coordinate
+        placeFound = nil
+        async let found = PlaceHours.find(name: name, at: coordinate)
+        async let where_ = PlaceHours.area(of: coordinate)
+        let (item, area) = await (found, where_)
+        guard !Task.isCancelled else { return }
+        place = item
+        placeFound = item != nil
+        self.area = area
     }
 
     private func openInAppleMaps() {
