@@ -41,13 +41,14 @@ private struct ShareInboxReceiver: ViewModifier {
         let saved = (try? modelContext.fetch(FetchDescriptor<Restaurant>())) ?? []
         var count = saved.count
         var done: [SharedPlace] = []
-
+        var addedNew = false
         for place in inbox {
             if let existing = saved.first(where: { $0.isSame(as: place) }) {
                 if existing.sourceLink.isEmpty { existing.sourceLink = place.link }
             } else if purchases.canAddRestaurant(having: count) {
                 modelContext.insert(Restaurant(shared: place))
                 count += 1
+                addedNew = true
             } else {
                 continue
             }
@@ -55,6 +56,7 @@ private struct ShareInboxReceiver: ViewModifier {
         }
 
         modelContext.saveNow()
+        if addedNew { RestaurantEvents.saved(from: .share) }
         ShareInbox.remove(done)
         if done.count < inbox.count, !askedToUpgrade {
             askedToUpgrade = true

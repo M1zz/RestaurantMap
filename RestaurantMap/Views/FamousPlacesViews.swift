@@ -164,6 +164,7 @@ struct FamousPlaceSheet: View {
         modelContext.insert(restaurant)
         do {
             try modelContext.save()
+            RestaurantEvents.saved(from: .famous)
             notice = String(localized: "가볼 곳에 담았어요.")
         } catch {
             modelContext.delete(restaurant)

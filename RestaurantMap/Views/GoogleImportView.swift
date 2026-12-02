@@ -240,6 +240,7 @@ struct GoogleImportView: View {
             try modelContext.save()
             // 위치가 없어 건너뛴 곳은 세지 않는다 — 실제로 저장한 식당 수
             savedCount = restaurantCount
+            if restaurantCount > 0 { RestaurantEvents.saved(from: .google) }
         } catch {
             for model in inserted.reversed() { modelContext.delete(model) }
             failure = error.localizedDescription

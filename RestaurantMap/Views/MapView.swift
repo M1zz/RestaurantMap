@@ -1396,6 +1396,7 @@ struct QuickSaveButton: View {
         do {
             try modelContext.save()
             justSaved = true
+            RestaurantEvents.saved(from: .map)
         } catch {
             // 이번에 넣은 것만 걷어 낸다 (rollback 은 다른 화면의 고침까지 버린다)
             modelContext.delete(restaurant)

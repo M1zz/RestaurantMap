@@ -413,6 +413,7 @@ struct AddRestaurantView: View {
             saveFailed = true
             return
         }
+        RestaurantEvents.saved(from: .manual)
         dismiss()
     }
 }

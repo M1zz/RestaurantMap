@@ -478,7 +478,7 @@ struct PhotoImportView: View {
 
             do {
                 try modelContext.save()
-                if inserted.contains(where: { $0 is Restaurant }) { counts.restaurants += 1 }
+                if inserted.contains(where: { $0 is Restaurant }) { counts.restaurants += 1; RestaurantEvents.saved(from: .photos) }
                 if inserted.contains(where: { $0 is Visit }) { counts.visits += 1 }
                 counts.photos += added
             } catch {

@@ -1,0 +1,22 @@
+//
+//  RestaurantEvents.swift
+//  인생 맛집
+//
+//  식당을 처음 담은 순간을 사용 통계에 남긴다 — 허브가 "받은 사람 중 몇이 실제로 써 봤나" 를 이것으로 센다.
+//  어디서 담았는지(`restaurant_saved:<경로>`)도 함께 — 허브는 ":" 앞으로 묶어 세고 갈래는 따로 보인다.
+//
+//  ⚠️ 저장(save)이 성공한 뒤에만 부른다. 실패해서 걷어 낸 식당은 세지 않는다.
+//
+
+import LeeoKit
+
+enum RestaurantEvents {
+
+    enum Source: String {
+        case manual, map, famous, share, photos, google
+    }
+
+    static func saved(from source: Source) {
+        LeeoAnalyticsCenter.track(.custom(name: "restaurant_saved:\(source.rawValue)", parameters: [:]))
+    }
+}
