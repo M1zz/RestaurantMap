@@ -7,147 +7,195 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### 앱스토어 (한국어)
 
-이제 맥에서도 쓸 수 있어요
-아이폰에 남긴 기록이 맥에도 그대로 보여요
-넓은 화면에서 지도와 목록을 나란히 봐요
+식당 영업시간을 바로 볼 수 있어요
+식당 메모가 다시 보여요
+입맛이 비슷한 유명 식당을 만나요
+처음 쓰는 분을 위한 안내가 생겼어요
+맥에서도 쓸 수 있어요
 
 ### 앱스토어 (English)
 
+See a restaurant's opening hours
+Restaurant notes are visible again
+Meet famous spots that match your taste
+A new first-run guide for newcomers
 Now available on Mac
-Your iPhone records show up on your Mac too
-See the map and your list side by side
 
 ### 앱스토어 (en-GB)
 
+See a restaurant's opening hours
+Restaurant notes are visible again
+Meet famous spots that match your taste
+A new first-run guide for newcomers
 Now available on Mac
-Your iPhone records appear on your Mac as well
-See the map and your list side by side
 
 ### 앱스토어 (日本語)
 
+お店の営業時間をすぐに確認できます
+お店のメモがまた表示されます
+好みの近い有名店に出会えます
+はじめての方向けの案内ができました
 Macでも使えるようになりました
-iPhoneの記録がそのままMacにも表示されます
-広い画面で地図とリストを並べて見られます
 
 ### 앱스토어 (简体中文)
 
-现在 Mac 上也能用了
-iPhone 上的记录会同步显示在 Mac 上
-在大屏幕上并排查看地图和列表
+可直接查看餐厅营业时间
+餐厅备注恢复显示
+遇见口味相近的知名餐厅
+新增首次使用引导
+现已支持 Mac
 
 ### 앱스토어 (繁體中文)
 
-現在 Mac 上也能使用了
-iPhone 上的紀錄會同步顯示在 Mac 上
-在大螢幕上並排查看地圖和清單
+可直接查看餐廳營業時間
+餐廳備註恢復顯示
+遇見口味相近的知名餐廳
+新增首次使用引導
+現已支援 Mac
 
 ### 앱스토어 (Русский)
 
-Теперь доступно на Mac
-Записи с iPhone появятся и на Mac
-Карта и список рядом на большом экране
+Часы работы ресторана сразу на экране
+Заметки о ресторане снова видны
+Известные места на ваш вкус
+Появилось знакомство для новичков
+Теперь и на Mac
 
 ### 앱스토어 (Español)
 
-Ya disponible en Mac
-Tus registros del iPhone también aparecen en el Mac
-Ve el mapa y tu lista uno al lado del otro
+Consulta el horario del restaurante
+Las notas del restaurante ya se ven
+Descubre sitios famosos de tu gusto
+Nueva guía inicial para quien empieza
+Ahora también en Mac
 
 ### 앱스토어 (Deutsch)
 
-Jetzt auch für den Mac
-Deine iPhone-Einträge erscheinen auch auf dem Mac
-Karte und Liste nebeneinander sehen
+Öffnungszeiten des Restaurants sehen
+Restaurantnotizen sind wieder sichtbar
+Bekannte Lokale nach deinem Geschmack
+Neue Einführung für den ersten Start
+Jetzt auch auf dem Mac
 
 ### 앱스토어 (Français)
 
-Désormais disponible sur Mac
-Vos notes de l’iPhone apparaissent aussi sur le Mac
-La carte et votre liste côte à côte
+Consultez les horaires du restaurant
+Les notes du restaurant sont de retour
+Des adresses connues à votre goût
+Un nouveau guide pour bien débuter
+Disponible aussi sur Mac
 
 ### 앱스토어 (Italiano)
 
-Ora disponibile anche su Mac
-I tuoi ricordi dell’iPhone compaiono anche sul Mac
-Mappa ed elenco fianco a fianco
+Vedi subito gli orari del ristorante
+Le note del ristorante sono di nuovo lì
+Scopri locali famosi di tuo gusto
+Una nuova guida per chi inizia
+Ora anche su Mac
 
 ### 앱스토어 (pt-BR)
 
-Agora disponível no Mac
-Seus registros do iPhone aparecem também no Mac
-Veja o mapa e a lista lado a lado
+Veja o horário do restaurante na hora
+As notas do restaurante voltaram
+Conheça lugares famosos do seu gosto
+Novo guia inicial para quem começa
+Agora também no Mac
 
 ### 앱스토어 (ไทย)
 
-ใช้งานบน Mac ได้แล้ว
-บันทึกจาก iPhone แสดงบน Mac ด้วย
-ดูแผนที่กับรายการคู่กันบนจอใหญ่
+ดูเวลาเปิดปิดของร้านได้ทันที
+โน้ตของร้านกลับมาแสดงแล้ว
+พบร้านดังที่ตรงกับรสชาติของคุณ
+มีคำแนะนำสำหรับผู้ใช้ใหม่
+ใช้บน Mac ได้แล้ว
 
 ### 앱스토어 (Tiếng Việt)
 
+Xem ngay giờ mở cửa của quán
+Ghi chú về quán đã hiển thị lại
+Gặp quán nổi tiếng hợp khẩu vị
+Có hướng dẫn cho người mới dùng
 Giờ đã có trên Mac
-Ghi chép trên iPhone hiện cả trên Mac
-Xem bản đồ và danh sách cạnh nhau
 
 ### 앱스토어 (Čeština)
 
-Nově k dispozici i na Macu
-Záznamy z iPhonu uvidíte i na Macu
-Mapa a seznam vedle sebe
+Otevírací dobu restaurace vidíte hned
+Poznámky k restauraci jsou zpět
+Známé podniky podle vaší chuti
+Nový průvodce pro první spuštění
+Nově také na Macu
 
 ### 앱스토어 (Dansk)
 
+Se restaurantens åbningstider straks
+Restaurantnoter vises igen
+Mød kendte steder efter din smag
+Ny introduktion til førstegangsbrugere
 Nu også på Mac
-Dine noter fra iPhone vises også på din Mac
-Se kortet og listen side om side
 
 ### 앱스토어 (Ελληνικά)
 
-Τώρα διαθέσιμο και σε Mac
-Οι καταγραφές του iPhone εμφανίζονται και στο Mac
-Χάρτης και λίστα δίπλα δίπλα
+Δες αμέσως το ωράριο του εστιατορίου
+Οι σημειώσεις εμφανίζονται ξανά
+Γνωστά μέρη που ταιριάζουν στη γεύση σου
+Νέος οδηγός για την πρώτη φορά
+Τώρα και σε Mac
 
 ### 앱스토어 (Suomi)
 
-Nyt myös Macille
-iPhonen merkinnät näkyvät myös Macissa
-Kartta ja lista rinnakkain
+Näe ravintolan aukioloajat heti
+Ravintolan muistiinpanot näkyvät taas
+Löydä makuusi sopivia tunnettuja
+Uusi opastus ensikertalaisille
+Nyt myös Macilla
 
 ### 앱스토어 (Indonesia)
 
+Lihat jam buka restoran langsung
+Catatan restoran tampil kembali
+Temukan tempat terkenal sesuai seleramu
+Panduan baru untuk pengguna pertama
 Kini tersedia di Mac
-Catatan dari iPhone juga tampil di Mac
-Lihat peta dan daftar berdampingan
 
 ### 앱스토어 (Norsk bokmål)
 
+Se restaurantens åpningstider straks
+Restaurantnotater vises igjen
+Møt kjente steder etter din smak
+Ny innføring for førstegangsbrukere
 Nå også på Mac
-Notatene fra iPhone vises også på Mac
-Se kartet og listen side om side
 
 ### 앱스토어 (Nederlands)
 
+Bekijk direct de openingstijden
+Restaurantnotities zijn weer zichtbaar
+Ontdek bekende zaken naar jouw smaak
+Nieuwe uitleg voor wie net begint
 Nu ook op de Mac
-Je iPhone-notities verschijnen ook op je Mac
-Kaart en lijst naast elkaar
 
 ### 앱스토어 (Polski)
 
+Sprawdź od razu godziny otwarcia
+Notatki o restauracji znów są widoczne
+Poznaj znane miejsca w Twoim guście
+Nowy przewodnik na pierwsze uruchomienie
 Teraz także na Macu
-Wpisy z iPhone’a widać też na Macu
-Mapa i lista obok siebie
 
 ### 앱스토어 (Svenska)
 
+Se restaurangens öppettider direkt
+Restauranganteckningar syns igen
+Hitta kända ställen i din smak
+Ny introduktion för nya användare
 Nu även på Mac
-Dina anteckningar från iPhone syns även på Mac
-Se kartan och listan sida vid sida
 
 ### 앱스토어 (Türkçe)
 
-Artık Mac’te de var
-iPhone’daki kayıtların Mac’te de görünür
-Haritayı ve listeyi yan yana gör
+Restoranın çalışma saatlerini hemen gör
+Restoran notları yeniden görünüyor
+Damak zevkine uyan ünlü mekânlarla tanış
+İlk kez kullananlar için yeni rehber
+Artık Mac'te de var
 
 ## 2026.49.1
 
