@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""유명 식당 JSON 검사 — RestaurantMap/Resources/FamousPlaces/famous-*.json
+
+앱(FamousPlace.swift)이 읽는 꼴과 맞는지, 24개 언어(en-GB 는 en 으로 침)가 다 있는지,
+식당 id · 같은 집이 파일끼리 겹치지 않는지 본다. 문제가 있으면 0 아닌 값으로 끝난다.
+
+    python3 scripts/validate_famous.py
+"""
+import glob
+import json
+import math
+import os
+import sys
+
+ROOT = os.path.join(os.path.dirname(__file__), "..", "RestaurantMap", "Resources", "FamousPlaces")
+LANGS = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "th", "vi", "id", "es", "fr", "it", "pt-BR",
+         "de", "ru", "cs", "pl", "el", "tr", "nl", "da", "nb", "sv", "fi"]
+FAMILY_AXES = {
+    "basic": set(),
+    "meat": {"doneness", "fat", "meatiness"},
+    "seafood": {"aging", "wasabi", "riceSeasoning"},
+    "noodle": {"noodleBite", "broth"},
+    "sweet": {"sweetness", "heaviness", "acidity"},
+    "drink": {"body", "dryness", "drinkAcidity"},
+}
+REQUIRED = ["id", "language", "name", "city", "cuisine", "symbol", "address", "family",
+            "depth", "kick", "confidence", "notes", "signature", "sources"]
+
+errors = []
+warnings = []
+
+
+def err(where, msg):
+    errors.append(f"{where}: {msg}")
+
+
+def full_text(where, field, value):
+    if not isinstance(value, dict):
+        return err(where, f"{field} 가 언어별 글이 아님")
+    missing = [l for l in LANGS if not str(value.get(l, "")).strip()]
+    if missing:
+        err(where, f"{field} 언어 빠짐: {', '.join(missing)}")
+
+
+def scale(where, field, v):
+    if not isinstance(v, (int, float)) or math.isnan(v) or not 1 <= v <= 5:
+        err(where, f"{field} 가 1~5 사이 숫자가 아님: {v!r}")
+
+
+ids, keys = {}, {}
+files = sorted(glob.glob(os.path.join(ROOT, "famous-*.json")))
+total = 0
+for path in files:
+    fname = os.path.basename(path)
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        err(fname, f"JSON 을 읽지 못함: {e}")
+        continue
+    places = data.get("places")
+    if not isinstance(places, list) or not places:
+        err(fname, "places 가 비었거나 없음")
+        continue
+    for p in places:
+        total += 1
+        pid = p.get("id", "?")
+        where = f"{fname} {pid}"
+        for k in REQUIRED:
+            if k not in p:
+                err(where, f"{k} 없음")
+        if pid in ids:
+            err(where, f"id 가 {ids[pid]} 와 겹침")
+        ids[pid] = fname
+        name = p.get("name") or {}
+        if not name.get("en"):
+            err(where, "name.en 없음")
+        lang = p.get("language")
+        if lang and lang in LANGS and lang != "en" and not name.get(lang):
+            err(where, f"현지 언어({lang}) 이름 없음")
+        key = ((name.get("en") or "").strip().lower(), ((p.get("city") or {}).get("en") or "").strip().lower())
+        if key in keys:
+            err(where, f"같은 집이 {keys[key]} 에 이미 있음")
+        keys[key] = where
+        full_text(where, "city", p.get("city"))
+        full_text(where, "cuisine", p.get("cuisine"))
+        full_text(where, "signature", p.get("signature"))
+        notes = p.get("notes") or {}
+        for l in LANGS:
+            n = notes.get(l)
+            if not isinstance(n, list) or not (2 <= len(n) <= 4) or not all(str(x).strip() for x in n):
+                err(where, f"notes.{l} 가 2~4 문장이 아님")
+        if isinstance(notes.get("ko"), list) and isinstance(notes.get("en"), list) and len(notes["ko"]) != len(notes["en"]):
+            err(where, "notes 문장 수가 언어마다 다름")
+        fam = p.get("family")
+        if fam not in FAMILY_AXES:
+            err(where, f"family 가 {sorted(FAMILY_AXES)} 중 하나가 아님: {fam!r}")
+        scale(where, "depth", p.get("depth"))
+        scale(where, "kick", p.get("kick"))
+        for ax, v in (p.get("axes") or {}).items():
+            if fam in FAMILY_AXES and ax not in FAMILY_AXES[fam]:
+                err(where, f"axes.{ax} 는 {fam} 계열 축이 아님")
+            scale(where, f"axes.{ax}", v)
+        if p.get("confidence") not in ("high", "medium", "low"):
+            err(where, f"confidence 가 high · medium · low 가 아님: {p.get('confidence')!r}")
+        srcs = p.get("sources") or []
+        if not srcs or not all(str(s).startswith(("https://", "http://")) for s in srcs):
+            err(where, "sources 가 웹 링크가 아니거나 비었음")
+        elif len(srcs) < 2:
+            warnings.append(f"{where}: 출처가 하나뿐")
+        lat, lon = p.get("latitude"), p.get("longitude")
+        if (lat is None) != (lon is None):
+            err(where, "위도 · 경도 중 하나만 있음")
+        if lat is not None and not (-90 <= lat <= 90 and -180 <= lon <= 180 and (lat, lon) != (0, 0)):
+            err(where, f"좌표가 이상함: {lat}, {lon}")
+        if not str(p.get("symbol", "")).strip():
+            err(where, "symbol 없음")
+
+for w in warnings:
+    print("△", w)
+for e in errors:
+    print("✗", e)
+print(f"{len(files)}개 파일 · {total}곳 · 문제 {len(errors)}개 · 살펴볼 것 {len(warnings)}개")
+sys.exit(1 if errors else 0)
