@@ -779,6 +779,200 @@
         "https://serai.jp/tour/63507/2",
         "https://tabelog.com/en/okinawa/A4701/A470101/47000418/dtlrvwlst/"
       ]
+    },
+    {
+      "id": "naha-george-restaurant",
+      "language": "ja",
+      "name": {
+        "ja": "ジョージレストラン",
+        "en": "George Restaurant",
+        "ko": "조지 레스토랑"
+      },
+      "city": {
+        "ko": "나하",
+        "en": "Naha",
+        "ja": "那覇",
+        "zh-Hans": "那霸",
+        "zh-Hant": "那霸",
+        "th": "นาฮะ",
+        "vi": "Naha",
+        "id": "Naha",
+        "es": "Naha",
+        "fr": "Naha",
+        "it": "Naha",
+        "pt-BR": "Naha",
+        "de": "Naha",
+        "ru": "Наха",
+        "cs": "Naha",
+        "pl": "Naha",
+        "el": "Νάχα",
+        "tr": "Naha",
+        "nl": "Naha",
+        "da": "Naha",
+        "nb": "Naha",
+        "sv": "Naha",
+        "fi": "Naha"
+      },
+      "cuisine": {
+        "ko": "스테이크 · 양식",
+        "en": "Steak and Western diner food",
+        "ja": "ステーキ・洋食",
+        "zh-Hans": "牛排与西餐",
+        "zh-Hant": "牛排與西餐",
+        "th": "สเต๊กและอาหารตะวันตก",
+        "vi": "Bít tết và món Âu",
+        "id": "Steik dan masakan Barat",
+        "es": "Carnes y comida occidental",
+        "fr": "Steaks et cuisine occidentale",
+        "it": "Bistecche e cucina occidentale",
+        "pt-BR": "Bifes e comida ocidental",
+        "de": "Steaks und westliche Küche",
+        "ru": "Стейки и западная кухня",
+        "cs": "Steaky a západní kuchyně",
+        "pl": "Steki i kuchnia zachodnia",
+        "el": "Μπριζόλες και δυτική κουζίνα",
+        "tr": "Biftek ve Batı mutfağı",
+        "nl": "Steaks en westerse gerechten",
+        "da": "Bøffer og vestlig mad",
+        "nb": "Biffer og vestlig mat",
+        "sv": "Stekar och västerländsk mat",
+        "fi": "Pihvit ja länsimainen ruoka"
+      },
+      "symbol": "flame.fill",
+      "address": "沖縄県那覇市辻2-1-9",
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "fat": 2.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "안심은 붉은 살코기다운 감칠맛이 있고 칼로 쉽게 잘릴 만큼 부드럽다.",
+          "돈가스는 노릇하게 튀겨 바삭한 튀김옷 속 돼지고기에 감칠맛과 단맛이 있다."
+        ],
+        "en": [
+          "The tenderloin has the savoriness of lean red meat and is tender enough to cut easily with a knife.",
+          "The tonkatsu is fried golden, with a crisp coating around pork that is savory and sweet."
+        ],
+        "ja": [
+          "テンダーロインは赤身ならではのうま味があり、ナイフでスッと切れるほどやわらかい。",
+          "トンカツはこんがり揚がり、サクサクの衣の中の豚肉にうま味と甘みがある。"
+        ],
+        "zh-Hans": [
+          "菲力有红肉特有的鲜味，嫩到刀一切就开。",
+          "炸猪排炸得金黄，酥脆面衣里的猪肉鲜甜。"
+        ],
+        "zh-Hant": [
+          "菲力有紅肉特有的鮮味，嫩到刀一切就開。",
+          "炸豬排炸得金黃，酥脆麵衣裡的豬肉鮮甜。"
+        ],
+        "th": [
+          "เนื้อสันในมีรสอร่อยแบบเนื้อแดง และนุ่มจนใช้มีดหั่นได้ง่าย",
+          "หมูทอดทอดจนเหลือง แป้งกรอบ เนื้อหมูข้างในอร่อยและหวาน"
+        ],
+        "vi": [
+          "Thăn bò có vị ngon đặc trưng của thịt nạc và mềm đến mức dao cắt nhẹ là đứt.",
+          "Tonkatsu chiên vàng, lớp vỏ giòn bọc thịt heo ngọt và đậm vị."
+        ],
+        "id": [
+          "Has dalamnya gurih khas daging merah dan cukup empuk untuk dipotong mudah dengan pisau.",
+          "Tonkatsu digoreng keemasan, balutan renyahnya membungkus daging babi yang gurih dan manis."
+        ],
+        "es": [
+          "El solomillo tiene el sabor de la carne roja magra y es tan tierno que el cuchillo lo corta sin esfuerzo.",
+          "El tonkatsu sale dorado, con un rebozado crujiente y un cerdo sabroso y dulce."
+        ],
+        "fr": [
+          "Le filet a le goût de la viande rouge maigre et se coupe sans effort au couteau.",
+          "Le tonkatsu est frit bien doré, une panure croustillante autour d'un porc savoureux et doux."
+        ],
+        "it": [
+          "Il filetto ha il sapore della carne rossa magra ed è così tenero che il coltello lo taglia senza sforzo.",
+          "Il tonkatsu è fritto dorato, con una panatura croccante attorno a un maiale saporito e dolce."
+        ],
+        "pt-BR": [
+          "O filé tem o sabor da carne vermelha magra e é macio a ponto de a faca cortar sem esforço.",
+          "O tonkatsu é frito até dourar, com empanado crocante e carne de porco saborosa e adocicada."
+        ],
+        "de": [
+          "Das Filet hat den Geschmack von magerem rotem Fleisch und lässt sich mühelos mit dem Messer schneiden.",
+          "Das Tonkatsu ist goldbraun frittiert, die knusprige Panade umhüllt würziges, süßliches Schweinefleisch."
+        ],
+        "ru": [
+          "Вырезка со вкусом постного красного мяса, такая мягкая, что легко режется ножом.",
+          "Тонкацу обжарен до золотистого цвета, под хрустящей панировкой — сочная, сладковатая свинина."
+        ],
+        "cs": [
+          "Svíčková má chuť libového červeného masa a nůž jí projde snadno.",
+          "Tonkacu je osmažené dozlatova, křupavá strouhanka obaluje chutné, nasládlé vepřové."
+        ],
+        "pl": [
+          "Polędwica ma smak chudego czerwonego mięsa i łatwo kroi się nożem.",
+          "Tonkatsu jest usmażone na złoto, chrupiąca panierka otula smaczną, słodkawą wieprzowinę."
+        ],
+        "el": [
+          "Το φιλέτο έχει τη γεύση του άπαχου κόκκινου κρέατος και κόβεται εύκολα με το μαχαίρι.",
+          "Το τονκάτσου τηγανίζεται χρυσαφένιο, με τραγανή κρούστα γύρω από νόστιμο, γλυκό χοιρινό."
+        ],
+        "tr": [
+          "Bonfile yağsız kırmızı etin lezzetini taşır ve bıçakla kolayca kesilecek kadar yumuşaktır.",
+          "Tonkatsu altın rengi kızartılır; çıtır kaplamanın içindeki domuz eti lezzetli ve tatlıdır."
+        ],
+        "nl": [
+          "De ossenhaas heeft de smaak van mager rood vlees en is zo mals dat het mes er moeiteloos doorheen gaat.",
+          "De tonkatsu is goudbruin gefrituurd, met een krokant korstje rond hartig, zoetig varkensvlees."
+        ],
+        "da": [
+          "Mørbraden har smagen af magert rødt kød og er så mør, at kniven glider let igennem.",
+          "Tonkatsuen er gyldenstegt med en sprød skorpe om velsmagende, sødligt svinekød."
+        ],
+        "nb": [
+          "Indrefileten har smaken av magert rødt kjøtt og er så mør at kniven går lett gjennom.",
+          "Tonkatsuen er gyllenstekt med en sprø skorpe rundt smakfullt, søtlig svinekjøtt."
+        ],
+        "sv": [
+          "Filén har smaken av magert rött kött och är så mör att kniven glider lätt igenom.",
+          "Tonkatsun är gyllene friterad, med ett krispigt skal runt smakrikt, sötaktigt fläskkött."
+        ],
+        "fi": [
+          "Sisäfilee maistuu vähärasvaiselta punaiselta lihalta ja on niin mureaa, että veitsi menee helposti läpi.",
+          "Tonkatsu on paistettu kullanruskeaksi, ja rapea kuori ympäröi maukasta, makeahkoa porsaanlihaa."
+        ]
+      },
+      "signature": {
+        "ko": "안심 스테이크",
+        "en": "Tenderloin steak",
+        "ja": "テンダーロイン",
+        "zh-Hans": "菲力牛排",
+        "zh-Hant": "菲力牛排",
+        "th": "สเต๊กเทนเดอร์ลอยน์",
+        "vi": "Bít tết thăn",
+        "id": "Steik tenderloin",
+        "es": "Solomillo",
+        "fr": "Steak de filet",
+        "it": "Bistecca di filetto",
+        "pt-BR": "Filé mignon",
+        "de": "Tenderloin-Steak",
+        "ru": "Стейк из вырезки",
+        "cs": "Steak ze svíčkové",
+        "pl": "Stek z polędwicy",
+        "el": "Μπριζόλα φιλέτο",
+        "tr": "Bonfile biftek",
+        "nl": "Tenderloin-steak",
+        "da": "Mørbradbøf",
+        "nb": "Indrefiletbiff",
+        "sv": "Oxfilé",
+        "fi": "Sisäfileepihvi"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/16182",
+        "https://ryukyushimpo.jp/style/gourmet/entry-1021652.html",
+        "https://ryukyushimpo.jp/style/gourmet/entry-1266962.html",
+        "https://tabelog.com/en/okinawa/A4701/A470101/47001677/dtlrvwlst/"
+      ]
     }
   ]
 }
