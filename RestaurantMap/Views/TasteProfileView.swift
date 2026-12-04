@@ -60,6 +60,11 @@ struct TasteProfileView: View {
                          selfPoint: profile.flatMap { p in p.selfDepth.flatMap { d in p.selfKick.map { (d, $0) } } },
                          onOpen: { opened = $0 })
                 .aspectRatio(1, contentMode: .fit)
+                #if os(visionOS)
+                // 창이 가로로 넓다 — 폭을 다 쓰면 정사각형 지도가 창보다 길어져 윗부분만 보인다.
+                .frame(maxWidth: 460)
+                .frame(maxWidth: .infinity)
+                #endif
                 .listRowInsets(EdgeInsets(top: 12, leading: 12, bottom: 12, trailing: 12))
             HStack(spacing: 16) {
                 legend { VisitStamp(days: 4, level: .regular, size: 16) } text: { Text("다녀온 집") }

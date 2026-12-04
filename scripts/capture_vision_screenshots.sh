@@ -24,7 +24,7 @@ locale_of() {
   esac
 }
 t() { perl -e 'alarm shift; exec @ARGV' "$@"; }
-launch() { t 60 xcrun simctl launch "$DEV" $BID -screenshotScene "$2" -AppleLanguages "($1)" -AppleLocale "$(locale_of "$1")" >/dev/null; }
+launch() { t 60 xcrun simctl launch "$DEV" $BID -screenshotScene "$2" -AppleLanguages "($1)" -AppleLocale "$(locale_of "$1")" -LeeoSaleOff YES >/dev/null; }
 shot() { # 언어 출력파일 장면
   lang="$1"; out="$2"; scene="$3"
   t 30 xcrun simctl terminate "$DEV" $BID >/dev/null 2>&1 || true
@@ -40,6 +40,8 @@ shot() { # 언어 출력파일 장면
 t 120 xcrun simctl install "$DEV" "$APP"
 # 위치 권한 창이 장면을 가리지 않게 미리 허락해 둔다.
 xcrun simctl privacy "$DEV" grant location $BID >/dev/null 2>&1 || true
+# 위치가 없으면 지도의 위치 단추가 계속 돈다 — 예시 식당 근처(성수)로 정해 둔다.
+xcrun simctl location "$DEV" set 37.5440,127.0510 >/dev/null 2>&1 || true
 # 부팅 뒤 첫 실행은 시뮬레이터가 Apple 계정 로그인 창을 띄운다(계정이 없어서). 한 번 띄웠다 끄면 그 뒤로는 뜨지 않는다.
 launch ko map || true
 sleep "$WAIT"
