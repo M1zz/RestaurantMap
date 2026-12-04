@@ -1,0 +1,827 @@
+{
+  "city": "daejeon",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 36.3505508,
+    "longitude": 127.3849608
+  },
+  "places": [
+    {
+      "id": "daejeon-sungsimdang",
+      "language": "ko",
+      "name": {
+        "en": "Sungsimdang",
+        "ko": "성심당"
+      },
+      "city": {
+        "ko": "대전",
+        "en": "Daejeon",
+        "ja": "大田",
+        "zh-Hans": "大田",
+        "zh-Hant": "大田",
+        "th": "แทจอน",
+        "vi": "Daejeon",
+        "id": "Daejeon",
+        "es": "Daejeon",
+        "fr": "Daejeon",
+        "it": "Daejeon",
+        "pt-BR": "Daejeon",
+        "de": "Daejeon",
+        "ru": "Тэджон",
+        "cs": "Tedžon",
+        "pl": "Daejeon",
+        "el": "Τεγιόν",
+        "tr": "Daejeon",
+        "nl": "Daejeon",
+        "da": "Daejeon",
+        "nb": "Daejeon",
+        "sv": "Daejeon",
+        "fi": "Daejeon"
+      },
+      "cuisine": {
+        "ko": "빵집",
+        "en": "Bakery",
+        "ja": "ベーカリー",
+        "zh-Hans": "面包店",
+        "zh-Hant": "麵包店",
+        "th": "ร้านเบเกอรี่",
+        "vi": "Tiệm bánh mì",
+        "id": "Toko roti",
+        "es": "Panadería",
+        "fr": "Boulangerie",
+        "it": "Panetteria",
+        "pt-BR": "Padaria",
+        "de": "Bäckerei",
+        "ru": "Пекарня",
+        "cs": "Pekárna",
+        "pl": "Piekarnia",
+        "el": "Αρτοποιείο",
+        "tr": "Fırın",
+        "nl": "Bakkerij",
+        "da": "Bageri",
+        "nb": "Bakeri",
+        "sv": "Bageri",
+        "fi": "Leipomo"
+      },
+      "symbol": "birthday.cake",
+      "address": "대전광역시 중구 대종로480번길 15 (은행동)",
+      "latitude": 36.3277303,
+      "longitude": 127.4272865,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 3.5
+      },
+      "confidence": "low",
+      "signature": {
+        "ko": "튀김소보로",
+        "en": "Twigim soboro (fried streusel bun with red bean)",
+        "ja": "揚げソボロパン（あんこ入り）",
+        "zh-Hans": "油炸酥粒红豆面包",
+        "zh-Hant": "油炸酥粒紅豆麵包",
+        "th": "ทวีกิมโซโบโร (ขนมปังโซโบโรไส้ถั่วแดงทอด)",
+        "vi": "Twigim soboro (bánh soboro nhân đậu đỏ chiên)",
+        "id": "Twigim soboro (roti soboro isi kacang merah goreng)",
+        "es": "Twigim soboro (bollo soboro de judía roja frito)",
+        "fr": "Twigim soboro (brioche soboro à la pâte de haricot rouge, frite)",
+        "it": "Twigim soboro (panino soboro ai fagioli rossi, fritto)",
+        "pt-BR": "Twigim soboro (pão soboro de feijão vermelho frito)",
+        "de": "Twigim-Soboro (frittiertes Streuselbrötchen mit roter Bohnenpaste)",
+        "ru": "Твигим соборо (жареная булочка-штрейзель с красной фасолью)",
+        "cs": "Twigim soboro (smažená drobenková bulka s červenými fazolemi)",
+        "pl": "Twigim soboro (smażona bułka z kruszonką i pastą z czerwonej fasoli)",
+        "el": "Τουίγκιμ σομπόρο (τηγανητό ψωμάκι με κόκκινα φασόλια)",
+        "tr": "Twigim soboro (kırmızı fasulyeli kızarmış kıtır çörek)",
+        "nl": "Twigim soboro (gefrituurd kruimelbroodje met rodebonenpasta)",
+        "da": "Twigim soboro (friturestegt crumblebolle med røde bønner)",
+        "nb": "Twigim soboro (frityrstekt smuldrebolle med røde bønner)",
+        "sv": "Twigim soboro (friterad smulbulle med röda bönor)",
+        "fi": "Twigim soboro (friteerattu murupulla punapapu­täytteellä)"
+      },
+      "notes": {
+        "ko": [
+          "튀김소보로는 소보로빵에 단팥을 듬뿍 넣고 도넛처럼 튀긴 빵이다.",
+          "16시간 천연 발효한 빵을 비롯해 400여 가지 빵을 만든다."
+        ],
+        "en": [
+          "The twigim soboro is a streusel bun generously filled with sweet red bean paste and fried like a doughnut.",
+          "The bakery makes some 400 kinds of bread, including loaves naturally fermented for 16 hours."
+        ],
+        "ja": [
+          "揚げソボロパンは、ソボロパンにあんこをたっぷり入れてドーナツのように揚げたパンだ。",
+          "16時間天然発酵させたパンをはじめ、約400種類のパンを作っている。"
+        ],
+        "zh-Hans": [
+          "油炸酥粒面包是在酥粒面包里塞满红豆馅，再像甜甜圈一样油炸而成。",
+          "店里制作约400种面包，其中包括经16小时天然发酵的面包。"
+        ],
+        "zh-Hant": [
+          "油炸酥粒麵包是在酥粒麵包裡塞滿紅豆餡，再像甜甜圈一樣油炸而成。",
+          "店裡製作約400種麵包，其中包括經16小時天然發酵的麵包。"
+        ],
+        "th": [
+          "ทวีกิมโซโบโรคือขนมปังโซโบโรใส่ไส้ถั่วแดงหวานเต็มอิ่ม แล้วนำไปทอดแบบโดนัท",
+          "ร้านทำขนมปังราว 400 ชนิด รวมถึงขนมปังที่หมักตามธรรมชาติ 16 ชั่วโมง"
+        ],
+        "vi": [
+          "Twigim soboro là bánh soboro nhồi nhiều nhân đậu đỏ ngọt rồi chiên như bánh donut.",
+          "Tiệm làm khoảng 400 loại bánh, trong đó có bánh lên men tự nhiên 16 tiếng."
+        ],
+        "id": [
+          "Twigim soboro adalah roti soboro berisi banyak pasta kacang merah manis yang digoreng seperti donat.",
+          "Toko ini membuat sekitar 400 jenis roti, termasuk roti yang difermentasi alami selama 16 jam."
+        ],
+        "es": [
+          "El twigim soboro es un bollo soboro relleno generosamente de pasta dulce de judía roja y frito como un dónut.",
+          "La panadería elabora unas 400 clases de pan, entre ellas panes de fermentación natural de 16 horas."
+        ],
+        "fr": [
+          "Le twigim soboro est un pain soboro généreusement fourré de pâte de haricot rouge sucrée, puis frit comme un beignet.",
+          "La boulangerie fabrique quelque 400 sortes de pains, dont des pains à fermentation naturelle de 16 heures."
+        ],
+        "it": [
+          "Il twigim soboro è un panino soboro farcito abbondantemente di pasta dolce di fagioli rossi e fritto come una ciambella.",
+          "La panetteria produce circa 400 tipi di pane, tra cui pani a fermentazione naturale di 16 ore."
+        ],
+        "pt-BR": [
+          "O twigim soboro é um pão soboro recheado com bastante pasta doce de feijão vermelho e frito como um donut.",
+          "A padaria faz cerca de 400 tipos de pão, incluindo pães de fermentação natural de 16 horas."
+        ],
+        "de": [
+          "Das Twigim-Soboro ist ein Streuselbrötchen, reichlich mit süßer roter Bohnenpaste gefüllt und wie ein Donut frittiert.",
+          "Die Bäckerei backt rund 400 Brotsorten, darunter 16 Stunden natürlich fermentierte Brote."
+        ],
+        "ru": [
+          "Твигим соборо — булочка соборо, щедро начинённая сладкой пастой из красной фасоли и обжаренная во фритюре, как пончик.",
+          "Пекарня делает около 400 видов хлеба, в том числе хлеб на естественной закваске с 16-часовой ферментацией."
+        ],
+        "cs": [
+          "Twigim soboro je drobenková bulka bohatě plněná sladkou pastou z červených fazolí a smažená jako kobliha.",
+          "Pekárna peče asi 400 druhů pečiva, včetně chleba přirozeně kynutého 16 hodin."
+        ],
+        "pl": [
+          "Twigim soboro to bułka z kruszonką obficie nadziewana słodką pastą z czerwonej fasoli i smażona jak pączek.",
+          "Piekarnia wypieka około 400 rodzajów pieczywa, w tym chleby naturalnie fermentowane przez 16 godzin."
+        ],
+        "el": [
+          "Το τουίγκιμ σομπόρο είναι ψωμάκι σομπόρο γεμάτο γλυκιά πάστα κόκκινων φασολιών, τηγανισμένο σαν ντόνατ.",
+          "Το αρτοποιείο φτιάχνει περίπου 400 είδη ψωμιού, ανάμεσά τους ψωμιά με φυσική ζύμωση 16 ωρών."
+        ],
+        "tr": [
+          "Twigim soboro, bolca tatlı kırmızı fasulye ezmesiyle doldurulup donut gibi kızartılan bir kıtır çörektir.",
+          "Fırın, 16 saat doğal mayalanan ekmekler dahil yaklaşık 400 çeşit ekmek yapıyor."
+        ],
+        "nl": [
+          "De twigim soboro is een kruimelbroodje, rijkelijk gevuld met zoete rodebonenpasta en gefrituurd als een donut.",
+          "De bakkerij maakt zo'n 400 soorten brood, waaronder brood dat 16 uur natuurlijk fermenteert."
+        ],
+        "da": [
+          "Twigim soboro er en crumblebolle fyldt godt op med sød rødbønnepasta og friturestegt som en doughnut.",
+          "Bageriet laver omkring 400 slags brød, blandt andet brød med 16 timers naturlig hævning."
+        ],
+        "nb": [
+          "Twigim soboro er en smuldrebolle fylt rikelig med søt rødbønnepasta og frityrstekt som en smultring.",
+          "Bakeriet lager rundt 400 slags brød, blant annet brød med 16 timers naturlig heving."
+        ],
+        "sv": [
+          "Twigim soboro är en smulbulle rikligt fylld med söt rödbönspasta och friterad som en munk.",
+          "Bageriet bakar omkring 400 sorters bröd, bland annat bröd som jäst naturligt i 16 timmar."
+        ],
+        "fi": [
+          "Twigim soboro on murupulla, joka täytetään runsaalla makealla punapaputahnalla ja friteerataan kuin munkki.",
+          "Leipomo valmistaa noin 400 leipälajia, muun muassa 16 tuntia luonnollisesti hapatettuja leipiä."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/1796079",
+        "https://v.daum.net/v/20260507050345789",
+        "https://seoul.co.kr/news/plan/founder-secret-notebook/2026/07/06/20260706500063"
+      ]
+    },
+    {
+      "id": "daejeon-sindo-kalguksu",
+      "language": "ko",
+      "name": {
+        "en": "Sindo Kalguksu",
+        "ko": "신도칼국수"
+      },
+      "city": {
+        "ko": "대전",
+        "en": "Daejeon",
+        "ja": "大田",
+        "zh-Hans": "大田",
+        "zh-Hant": "大田",
+        "th": "แทจอน",
+        "vi": "Daejeon",
+        "id": "Daejeon",
+        "es": "Daejeon",
+        "fr": "Daejeon",
+        "it": "Daejeon",
+        "pt-BR": "Daejeon",
+        "de": "Daejeon",
+        "ru": "Тэджон",
+        "cs": "Tedžon",
+        "pl": "Daejeon",
+        "el": "Τεγιόν",
+        "tr": "Daejeon",
+        "nl": "Daejeon",
+        "da": "Daejeon",
+        "nb": "Daejeon",
+        "sv": "Daejeon",
+        "fi": "Daejeon"
+      },
+      "cuisine": {
+        "ko": "칼국수",
+        "en": "Kalguksu (knife-cut noodle soup)",
+        "ja": "カルグクス（韓国式手打ちうどん）",
+        "zh-Hans": "刀切面",
+        "zh-Hant": "刀切麵",
+        "th": "คัลกุกซู (บะหมี่ตัดมือในน้ำซุป)",
+        "vi": "Kalguksu (mì cắt bằng dao)",
+        "id": "Kalguksu (mi potong pisau)",
+        "es": "Kalguksu (fideos cortados a cuchillo en caldo)",
+        "fr": "Kalguksu (nouilles coupées au couteau en bouillon)",
+        "it": "Kalguksu (noodle tagliati a coltello in brodo)",
+        "pt-BR": "Kalguksu (macarrão cortado à faca no caldo)",
+        "de": "Kalguksu (handgeschnittene Nudeln in Brühe)",
+        "ru": "Кальгуксу (лапша, нарезанная ножом, в бульоне)",
+        "cs": "Kalguksu (nožem krájené nudle ve vývaru)",
+        "pl": "Kalguksu (krojony nożem makaron w bulionie)",
+        "el": "Καλγκούκσου (κομμένα με το μαχαίρι νουντλς σε ζωμό)",
+        "tr": "Kalguksu (bıçakla kesilmiş erişte çorbası)",
+        "nl": "Kalguksu (met het mes gesneden noedels in bouillon)",
+        "da": "Kalguksu (knivskårne nudler i bouillon)",
+        "nb": "Kalguksu (knivskårne nudler i buljong)",
+        "sv": "Kalguksu (knivskurna nudlar i buljong)",
+        "fi": "Kalguksu (veitsellä leikatut nuudelit liemessä)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "대전광역시 동구 대전로825번길 11",
+      "latitude": 36.3326424,
+      "longitude": 127.4309415,
+      "family": "noodle",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "broth": 3.5,
+        "noodleBite": 3.5
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "칼국수",
+        "en": "Kalguksu",
+        "ja": "カルグクス",
+        "zh-Hans": "刀切面",
+        "zh-Hant": "刀切麵",
+        "th": "คัลกุกซู",
+        "vi": "Kalguksu",
+        "id": "Kalguksu",
+        "es": "Kalguksu",
+        "fr": "Kalguksu",
+        "it": "Kalguksu",
+        "pt-BR": "Kalguksu",
+        "de": "Kalguksu",
+        "ru": "Кальгуксу",
+        "cs": "Kalguksu",
+        "pl": "Kalguksu",
+        "el": "Καλγκούκσου",
+        "tr": "Kalguksu",
+        "nl": "Kalguksu",
+        "da": "Kalguksu",
+        "nb": "Kalguksu",
+        "sv": "Kalguksu",
+        "fi": "Kalguksu"
+      },
+      "notes": {
+        "ko": [
+          "사골과 멸치로 우린 국물에 들깻가루를 풀어 고소한 맛이 난다.",
+          "국물은 뽀얗고 걸쭉하다.",
+          "면발은 쫄깃하다."
+        ],
+        "en": [
+          "Perilla seed powder is stirred into a broth of beef bones and anchovies, giving it a nutty flavour.",
+          "The broth is milky and thick.",
+          "The noodles are chewy."
+        ],
+        "ja": [
+          "牛骨と煮干しでとったスープにエゴマの粉を溶き入れ、香ばしい味がする。",
+          "スープは白く濁ってとろみがある。",
+          "麺はもちもちしている。"
+        ],
+        "zh-Hans": [
+          "在牛骨和鳀鱼熬成的汤里拌入紫苏籽粉，味道香浓。",
+          "汤色乳白，口感浓稠。",
+          "面条筋道有嚼劲。"
+        ],
+        "zh-Hant": [
+          "在牛骨和鯷魚熬成的湯裡拌入紫蘇籽粉，味道香濃。",
+          "湯色乳白，口感濃稠。",
+          "麵條Q彈有嚼勁。"
+        ],
+        "th": [
+          "ใส่ผงเมล็ดงาขี้ม่อนลงในน้ำซุปกระดูกวัวและปลาแอนโชวี่ ให้รสหอมมัน",
+          "น้ำซุปขาวขุ่นและข้น",
+          "เส้นเหนียวนุ่ม"
+        ],
+        "vi": [
+          "Bột hạt tía tô được khuấy vào nước dùng xương bò và cá cơm, tạo vị bùi thơm.",
+          "Nước dùng trắng đục và sánh.",
+          "Sợi mì dai."
+        ],
+        "id": [
+          "Bubuk biji perilla diaduk ke dalam kaldu tulang sapi dan ikan teri sehingga rasanya gurih.",
+          "Kuahnya putih susu dan kental.",
+          "Minya kenyal."
+        ],
+        "es": [
+          "Se añade polvo de semilla de perilla a un caldo de hueso de res y anchoas, que gana un sabor a frutos secos.",
+          "El caldo es blanquecino y espeso.",
+          "Los fideos son elásticos."
+        ],
+        "fr": [
+          "De la poudre de graines de périlla est délayée dans un bouillon d'os de bœuf et d'anchois, au goût de noisette.",
+          "Le bouillon est laiteux et épais.",
+          "Les nouilles sont élastiques."
+        ],
+        "it": [
+          "Nel brodo di ossa di manzo e acciughe si scioglie polvere di semi di perilla, che dà un gusto di frutta secca.",
+          "Il brodo è lattiginoso e denso.",
+          "I noodle sono gommosi al punto giusto."
+        ],
+        "pt-BR": [
+          "Pó de semente de perila é misturado a um caldo de osso bovino e anchova, com sabor de castanha.",
+          "O caldo é leitoso e espesso.",
+          "O macarrão é elástico."
+        ],
+        "de": [
+          "In die Brühe aus Rinderknochen und Sardellen wird Perillasamenpulver gerührt, was ihr ein nussiges Aroma gibt.",
+          "Die Brühe ist milchig und dickflüssig.",
+          "Die Nudeln sind bissfest und elastisch."
+        ],
+        "ru": [
+          "В бульон из говяжьих костей и анчоусов добавляют молотые семена периллы, и он приобретает ореховый вкус.",
+          "Бульон молочно-белый и густой.",
+          "Лапша упругая."
+        ],
+        "cs": [
+          "Do vývaru z hovězích kostí a ančoviček se vmíchá prášek ze semínek perily, který mu dodá oříškovou chuť.",
+          "Vývar je mléčně bílý a hustý.",
+          "Nudle jsou pružné."
+        ],
+        "pl": [
+          "Do bulionu z kości wołowych i sardeli dodaje się mielone nasiona perilli, co nadaje mu orzechowy smak.",
+          "Bulion jest mleczny i gęsty.",
+          "Makaron jest sprężysty."
+        ],
+        "el": [
+          "Στον ζωμό από κόκαλα βοδινού και αντζούγιες ανακατεύεται σκόνη σπόρων περίλας, που του δίνει γεύση ξηρών καρπών.",
+          "Ο ζωμός είναι γαλακτερός και πηχτός.",
+          "Τα νουντλς είναι ελαστικά."
+        ],
+        "tr": [
+          "Sığır kemiği ve hamsiden yapılan suya perilla tohumu tozu karıştırılır; çorba fındıksı bir tat kazanır.",
+          "Çorba süt beyazı ve koyudur.",
+          "Erişteler esnek ve dişe gelir."
+        ],
+        "nl": [
+          "Door de bouillon van runderbotten en ansjovis wordt perillazaadpoeder geroerd, wat een nootachtige smaak geeft.",
+          "De bouillon is melkachtig en dik.",
+          "De noedels zijn stevig en veerkrachtig."
+        ],
+        "da": [
+          "Perillafrøpulver røres i en bouillon af oksekødsknogler og ansjoser, så den får en nøddeagtig smag.",
+          "Bouillonen er mælkehvid og tyk.",
+          "Nudlerne er seje og fjedrende."
+        ],
+        "nb": [
+          "Perillafrøpulver røres inn i en buljong av oksebein og ansjos, som gir en nøtteaktig smak.",
+          "Buljongen er melkehvit og tykk.",
+          "Nudlene er seige og spenstige."
+        ],
+        "sv": [
+          "Perillafröpulver rörs ner i en buljong på nötben och ansjovis, vilket ger en nötig smak.",
+          "Buljongen är mjölkvit och tjock.",
+          "Nudlarna är sega och spänstiga."
+        ],
+        "fi": [
+          "Naudanluista ja sardellista keitettyyn liemeen sekoitetaan perillansiemenjauhetta, mikä antaa pähkinäisen maun.",
+          "Liemi on maitomaisen vaalea ja paksu.",
+          "Nuudelit ovat sitkeän joustavia."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/1914224",
+        "https://www.harpersbazaar.co.kr/article/61147",
+        "https://weekly.khan.co.kr/article/201903181412031"
+      ]
+    },
+    {
+      "id": "daejeon-sutgol-won-naengmyeon",
+      "language": "ko",
+      "name": {
+        "en": "Sutgol Won Naengmyeon",
+        "ko": "숯골원냉면"
+      },
+      "city": {
+        "ko": "대전",
+        "en": "Daejeon",
+        "ja": "大田",
+        "zh-Hans": "大田",
+        "zh-Hant": "大田",
+        "th": "แทจอน",
+        "vi": "Daejeon",
+        "id": "Daejeon",
+        "es": "Daejeon",
+        "fr": "Daejeon",
+        "it": "Daejeon",
+        "pt-BR": "Daejeon",
+        "de": "Daejeon",
+        "ru": "Тэджон",
+        "cs": "Tedžon",
+        "pl": "Daejeon",
+        "el": "Τεγιόν",
+        "tr": "Daejeon",
+        "nl": "Daejeon",
+        "da": "Daejeon",
+        "nb": "Daejeon",
+        "sv": "Daejeon",
+        "fi": "Daejeon"
+      },
+      "cuisine": {
+        "ko": "평양냉면",
+        "en": "Pyongyang-style naengmyeon (cold noodles)",
+        "ja": "平壌冷麺",
+        "zh-Hans": "平壤冷面",
+        "zh-Hant": "平壤冷麵",
+        "th": "แนงมย็อนแบบเปียงยาง",
+        "vi": "Mì lạnh kiểu Bình Nhưỡng",
+        "id": "Naengmyeon gaya Pyongyang",
+        "es": "Naengmyeon al estilo de Pyongyang",
+        "fr": "Naengmyeon à la mode de Pyongyang",
+        "it": "Naengmyeon in stile Pyongyang",
+        "pt-BR": "Naengmyeon no estilo de Pyongyang",
+        "de": "Naengmyeon nach Pjöngjang-Art",
+        "ru": "Пхеньянский нэнмён",
+        "cs": "Naengmjon na pchjongjangský způsob",
+        "pl": "Naengmyeon w stylu Pjongjangu",
+        "el": "Νάενγκμιον αλά Πιονγκγιάνγκ",
+        "tr": "Pyongyang usulü naengmyeon",
+        "nl": "Naengmyeon op Pyongyang-wijze",
+        "da": "Naengmyeon på Pyongyang-maner",
+        "nb": "Naengmyeon på Pyongyang-vis",
+        "sv": "Naengmyeon på Pyongyang-vis",
+        "fi": "Pjongjangin tapainen naengmyeon"
+      },
+      "symbol": "snowflake",
+      "address": "대전광역시 유성구 신성로84번길 18 (신성동)",
+      "latitude": 36.3901538,
+      "longitude": 127.3503052,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 1.0,
+      "axes": {
+        "broth": 2.0,
+        "noodleBite": 2.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "물냉면",
+        "en": "Mul-naengmyeon (cold noodles in broth)",
+        "ja": "水冷麺",
+        "zh-Hans": "水冷面",
+        "zh-Hant": "水冷麵",
+        "th": "มุลแนงมย็อน (บะหมี่เย็นในน้ำซุป)",
+        "vi": "Mì lạnh nước (mul-naengmyeon)",
+        "id": "Mul-naengmyeon (mi dingin berkuah)",
+        "es": "Mul-naengmyeon (fideos fríos en caldo)",
+        "fr": "Mul-naengmyeon (nouilles froides en bouillon)",
+        "it": "Mul-naengmyeon (noodle freddi in brodo)",
+        "pt-BR": "Mul-naengmyeon (macarrão frio no caldo)",
+        "de": "Mul-Naengmyeon (kalte Nudeln in Brühe)",
+        "ru": "Мульнэнмён (холодная лапша в бульоне)",
+        "cs": "Mul-naengmjon (studené nudle ve vývaru)",
+        "pl": "Mul-naengmyeon (zimny makaron w bulionie)",
+        "el": "Μουλ-νάενγκμιον (κρύα νουντλς σε ζωμό)",
+        "tr": "Mul-naengmyeon (et suyunda soğuk erişte)",
+        "nl": "Mul-naengmyeon (koude noedels in bouillon)",
+        "da": "Mul-naengmyeon (kolde nudler i bouillon)",
+        "nb": "Mul-naengmyeon (kalde nudler i buljong)",
+        "sv": "Mul-naengmyeon (kalla nudlar i buljong)",
+        "fi": "Mul-naengmyeon (kylmät nuudelit liemessä)"
+      },
+      "notes": {
+        "ko": [
+          "육수는 닭 국물과 동치미로 맛을 낸다.",
+          "메밀면은 입술로도 끊길 만큼 부드러우면서 탄력이 있다.",
+          "냉면 육수는 담백하고 구수하다."
+        ],
+        "en": [
+          "The broth is seasoned with chicken stock and dongchimi (radish water kimchi).",
+          "The buckwheat noodles are soft enough to bite through with your lips, yet springy.",
+          "The broth is clean-tasting and savoury."
+        ],
+        "ja": [
+          "スープは鶏の出汁とトンチミ（大根の水キムチ）で味をつける。",
+          "そば粉の麺は唇でも切れるほど柔らかいが、弾力もある。",
+          "冷麺のスープはあっさりして香ばしい。"
+        ],
+        "zh-Hans": [
+          "汤底用鸡汤和萝卜水泡菜调味。",
+          "荞麦面软到用嘴唇就能抿断，同时又有弹性。",
+          "冷面汤清淡而醇香。"
+        ],
+        "zh-Hant": [
+          "湯底用雞湯和蘿蔔水泡菜調味。",
+          "蕎麥麵軟到用嘴唇就能抿斷，同時又有彈性。",
+          "冷麵湯清淡而醇香。"
+        ],
+        "th": [
+          "น้ำซุปปรุงรสด้วยน้ำซุปไก่และทงชีมี (กิมจิน้ำหัวไชเท้า)",
+          "เส้นบักวีตนุ่มจนใช้ริมฝีปากกัดขาดได้ แต่ยังมีความเด้ง",
+          "น้ำซุปแนงมย็อนรสอ่อนละมุนและหอมกลมกล่อม"
+        ],
+        "vi": [
+          "Nước dùng được nêm bằng nước gà và dongchimi (kim chi củ cải nước).",
+          "Sợi mì kiều mạch mềm đến mức cắn đứt bằng môi, nhưng vẫn có độ đàn hồi.",
+          "Nước dùng mì lạnh thanh và đậm đà bùi bùi."
+        ],
+        "id": [
+          "Kuahnya dibumbui kaldu ayam dan dongchimi (kimchi lobak berkuah).",
+          "Mi sobanya cukup lembut untuk diputus dengan bibir, tetapi tetap kenyal.",
+          "Kuah naengmyeon terasa ringan dan gurih."
+        ],
+        "es": [
+          "El caldo se sazona con caldo de pollo y dongchimi (kimchi de rábano en salmuera).",
+          "Los fideos de alforfón son tan tiernos que se cortan con los labios, pero tienen elasticidad.",
+          "El caldo es ligero y sabroso."
+        ],
+        "fr": [
+          "Le bouillon est assaisonné de bouillon de poulet et de dongchimi (kimchi de radis en saumure).",
+          "Les nouilles de sarrasin sont si tendres qu'on les coupe avec les lèvres, tout en restant élastiques.",
+          "Le bouillon est léger et savoureux."
+        ],
+        "it": [
+          "Il brodo è insaporito con brodo di pollo e dongchimi (kimchi di ravanello in salamoia).",
+          "I noodle di grano saraceno sono così teneri da spezzarsi con le labbra, ma restano elastici.",
+          "Il brodo è leggero e saporito."
+        ],
+        "pt-BR": [
+          "O caldo é temperado com caldo de frango e dongchimi (kimchi de rabanete em salmoura).",
+          "O macarrão de trigo-sarraceno é tão macio que se parte com os lábios, mas tem elasticidade.",
+          "O caldo é leve e saboroso."
+        ],
+        "de": [
+          "Die Brühe wird mit Hühnerbrühe und Dongchimi (Rettich-Wasserkimchi) abgeschmeckt.",
+          "Die Buchweizennudeln sind so zart, dass man sie mit den Lippen durchtrennen kann, und doch elastisch.",
+          "Die Brühe schmeckt mild und würzig."
+        ],
+        "ru": [
+          "Бульон заправляют куриным бульоном и тончхими (водяным кимчи из редьки).",
+          "Гречневая лапша настолько нежная, что её можно перекусить губами, но при этом упругая.",
+          "Бульон для нэнмёна лёгкий и насыщенный."
+        ],
+        "cs": [
+          "Vývar se dochucuje kuřecím vývarem a tongčchimi (ředkvičkové kimčchi v nálevu).",
+          "Pohankové nudle jsou tak měkké, že je lze překousnout rty, a přesto pružné.",
+          "Vývar je lehký a plný chuti."
+        ],
+        "pl": [
+          "Bulion doprawia się wywarem z kurczaka i dongchimi (kimchi z rzodkwi w zalewie).",
+          "Gryczany makaron jest tak miękki, że da się go przerwać wargami, a jednocześnie sprężysty.",
+          "Bulion jest delikatny i aromatyczny."
+        ],
+        "el": [
+          "Ο ζωμός νοστιμίζεται με ζωμό κοτόπουλου και ντονγκτσίμι (κίμτσι ραπανιού σε άλμη).",
+          "Τα νουντλς φαγόπυρου είναι τόσο μαλακά που κόβονται με τα χείλη, αλλά παραμένουν ελαστικά.",
+          "Ο ζωμός είναι ελαφρύς και γευστικός."
+        ],
+        "tr": [
+          "Et suyu, tavuk suyu ve dongchimi (sulu turp kimçisi) ile tatlandırılır.",
+          "Karabuğday erişteleri dudakla koparılacak kadar yumuşak, ama yine de esnektir.",
+          "Naengmyeon suyu hafif ve lezzetlidir."
+        ],
+        "nl": [
+          "De bouillon wordt op smaak gebracht met kippenbouillon en dongchimi (radijs-waterkimchi).",
+          "De boekweitnoedels zijn zo zacht dat je ze met je lippen doorbijt, maar toch veerkrachtig.",
+          "De bouillon is licht en hartig."
+        ],
+        "da": [
+          "Bouillonen smages til med hønsebouillon og dongchimi (vandkimchi af ræddike).",
+          "Boghvedenudlerne er så bløde, at man kan bide dem over med læberne, men stadig fjedrende.",
+          "Bouillonen er let og fyldig i smagen."
+        ],
+        "nb": [
+          "Buljongen smakes til med kyllingkraft og dongchimi (vannkimchi av reddik).",
+          "Bokhvetenudlene er så myke at man kan bite dem av med leppene, men likevel spenstige.",
+          "Buljongen er lett og fyldig."
+        ],
+        "sv": [
+          "Buljongen smaksätts med kycklingbuljong och dongchimi (vattenkimchi på rättika).",
+          "Bovetenudlarna är så mjuka att man kan bita av dem med läpparna, men ändå spänstiga.",
+          "Buljongen är lätt och smakrik."
+        ],
+        "fi": [
+          "Liemi maustetaan kanaliemellä ja dongchimilla (retiisistä tehty vesikimchi).",
+          "Tattarinuudelit ovat niin pehmeitä, että ne katkeavat huulilla, mutta silti joustavia.",
+          "Liemi on keveä ja täyteläisen makuinen."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2735301",
+        "https://www.nocutnews.co.kr/news/4625765"
+      ]
+    },
+    {
+      "id": "daejeon-hanbat-sikdang",
+      "language": "ko",
+      "name": {
+        "en": "Hanbat Sikdang",
+        "ko": "한밭식당"
+      },
+      "city": {
+        "ko": "대전",
+        "en": "Daejeon",
+        "ja": "大田",
+        "zh-Hans": "大田",
+        "zh-Hant": "大田",
+        "th": "แทจอน",
+        "vi": "Daejeon",
+        "id": "Daejeon",
+        "es": "Daejeon",
+        "fr": "Daejeon",
+        "it": "Daejeon",
+        "pt-BR": "Daejeon",
+        "de": "Daejeon",
+        "ru": "Тэджон",
+        "cs": "Tedžon",
+        "pl": "Daejeon",
+        "el": "Τεγιόν",
+        "tr": "Daejeon",
+        "nl": "Daejeon",
+        "da": "Daejeon",
+        "nb": "Daejeon",
+        "sv": "Daejeon",
+        "fi": "Daejeon"
+      },
+      "cuisine": {
+        "ko": "설렁탕 · 곰탕",
+        "en": "Seolleongtang & gomtang (beef bone soups)",
+        "ja": "ソルロンタン・コムタン（牛骨スープ）",
+        "zh-Hans": "雪浓汤・牛骨汤",
+        "zh-Hant": "雪濃湯・牛骨湯",
+        "th": "ซอลลองทังและกมทัง (ซุปกระดูกวัว)",
+        "vi": "Seolleongtang và gomtang (canh xương bò)",
+        "id": "Seolleongtang dan gomtang (sup tulang sapi)",
+        "es": "Seolleongtang y gomtang (sopas de hueso de res)",
+        "fr": "Seolleongtang et gomtang (soupes d'os de bœuf)",
+        "it": "Seolleongtang e gomtang (zuppe di ossa di manzo)",
+        "pt-BR": "Seolleongtang e gomtang (sopas de osso bovino)",
+        "de": "Seolleongtang und Gomtang (Rinderknochensuppen)",
+        "ru": "Сольлонтан и комтан (супы на говяжьих костях)",
+        "cs": "Solleongtang a gomtang (polévky z hovězích kostí)",
+        "pl": "Seolleongtang i gomtang (zupy na kościach wołowych)",
+        "el": "Σολλονγκτάνγκ και γκομτάνγκ (σούπες από κόκαλα βοδινού)",
+        "tr": "Seolleongtang ve gomtang (sığır kemiği çorbaları)",
+        "nl": "Seolleongtang en gomtang (soepen van runderbotten)",
+        "da": "Seolleongtang og gomtang (supper af oksekødsknogler)",
+        "nb": "Seolleongtang og gomtang (supper av oksebein)",
+        "sv": "Seolleongtang och gomtang (soppor på nötben)",
+        "fi": "Seolleongtang ja gomtang (naudanluukeitot)"
+      },
+      "symbol": "fork.knife",
+      "address": "대전광역시 동구 태전로 3 (중동)",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "소한마리탕",
+        "en": "Sohanmari-tang (rich beef bone soup with assorted cuts)",
+        "ja": "ソハンマリタン（牛の部位盛り合わせの濃厚牛骨スープ）",
+        "zh-Hans": "全牛汤",
+        "zh-Hant": "全牛湯",
+        "th": "โซฮันมารีทัง (ซุปกระดูกวัวเข้มข้นใส่เนื้อหลายส่วน)",
+        "vi": "Sohanmari-tang (canh xương bò đậm với nhiều phần thịt)",
+        "id": "Sohanmari-tang (sup tulang sapi kental dengan aneka potongan)",
+        "es": "Sohanmari-tang (sopa espesa de hueso de res con varios cortes)",
+        "fr": "Sohanmari-tang (soupe riche d'os de bœuf aux morceaux variés)",
+        "it": "Sohanmari-tang (zuppa ricca di ossa di manzo con tagli misti)",
+        "pt-BR": "Sohanmari-tang (sopa encorpada de osso bovino com vários cortes)",
+        "de": "Sohanmari-tang (kräftige Rinderknochensuppe mit verschiedenen Stücken)",
+        "ru": "Сохханмари-тхан (густой суп на говяжьих костях с разными частями туши)",
+        "cs": "Sohanmari-tang (sytá polévka z hovězích kostí s různými díly masa)",
+        "pl": "Sohanmari-tang (treściwa zupa na kościach wołowych z różnymi kawałkami)",
+        "el": "Σοχανμαρί-τανγκ (πλούσια σούπα από κόκαλα βοδινού με διάφορα κομμάτια)",
+        "tr": "Sohanmari-tang (çeşitli etli yoğun sığır kemiği çorbası)",
+        "nl": "Sohanmari-tang (stevige runderbottensoep met diverse delen)",
+        "da": "Sohanmari-tang (fyldig suppe af oksekødsknogler med forskellige udskæringer)",
+        "nb": "Sohanmari-tang (fyldig suppe av oksebein med ulike stykker)",
+        "sv": "Sohanmari-tang (mustig soppa på nötben med olika styckdetaljer)",
+        "fi": "Sohanmari-tang (täyteläinen naudanluukeitto eri paloilla)"
+      },
+      "notes": {
+        "ko": [
+          "국물은 소뼈를 다섯 시간 넘게 고아 낸다.",
+          "머릿고기와 사태살이 듬뿍 들어가고 국물 맛이 진하다."
+        ],
+        "en": [
+          "The broth is simmered from beef bones for more than five hours.",
+          "It comes loaded with head meat and shank, and the broth tastes rich."
+        ],
+        "ja": [
+          "スープは牛骨を5時間以上煮込んでとる。",
+          "頭肉とすね肉がたっぷり入り、スープの味が濃い。"
+        ],
+        "zh-Hans": [
+          "汤用牛骨熬煮五个多小时。",
+          "放入大量牛头肉和牛腱，汤味浓厚。"
+        ],
+        "zh-Hant": [
+          "湯用牛骨熬煮五個多小時。",
+          "放入大量牛頭肉和牛腱，湯味濃厚。"
+        ],
+        "th": [
+          "น้ำซุปเคี่ยวจากกระดูกวัวนานกว่าห้าชั่วโมง",
+          "ใส่เนื้อหัววัวและเนื้อน่องมาเต็มชาม น้ำซุปรสเข้มข้น"
+        ],
+        "vi": [
+          "Nước dùng được ninh từ xương bò hơn năm tiếng.",
+          "Có nhiều thịt đầu bò và bắp bò, nước dùng đậm vị."
+        ],
+        "id": [
+          "Kuahnya dimasak dari tulang sapi selama lebih dari lima jam.",
+          "Berisi banyak daging kepala dan sengkel, dengan kuah yang pekat."
+        ],
+        "es": [
+          "El caldo se cuece con huesos de res durante más de cinco horas.",
+          "Lleva abundante carne de cabeza y morcillo, y el caldo tiene un sabor intenso."
+        ],
+        "fr": [
+          "Le bouillon mijote plus de cinq heures avec des os de bœuf.",
+          "Il est garni en abondance de viande de tête et de jarret, et le bouillon a un goût riche."
+        ],
+        "it": [
+          "Il brodo cuoce con ossa di manzo per oltre cinque ore.",
+          "È ricco di carne di testa e muscolo, e il brodo ha un sapore intenso."
+        ],
+        "pt-BR": [
+          "O caldo é cozido com ossos bovinos por mais de cinco horas.",
+          "Vem com bastante carne de cabeça e músculo, e o caldo tem sabor intenso."
+        ],
+        "de": [
+          "Die Brühe wird über fünf Stunden aus Rinderknochen gekocht.",
+          "Sie ist reichlich mit Kopffleisch und Wade belegt, und die Brühe schmeckt kräftig."
+        ],
+        "ru": [
+          "Бульон варят из говяжьих костей более пяти часов.",
+          "В нём много мяса с головы и голяшки, а вкус бульона насыщенный."
+        ],
+        "cs": [
+          "Vývar se vaří z hovězích kostí déle než pět hodin.",
+          "Je v něm hodně masa z hlavy a kližky a vývar chutná sytě."
+        ],
+        "pl": [
+          "Bulion gotuje się na kościach wołowych ponad pięć godzin.",
+          "Jest w nim dużo mięsa z głowy i pręgi, a bulion ma intensywny smak."
+        ],
+        "el": [
+          "Ο ζωμός σιγοβράζει με κόκαλα βοδινού πάνω από πέντε ώρες.",
+          "Έχει άφθονο κρέας κεφαλής και κότσι, και ο ζωμός έχει έντονη γεύση."
+        ],
+        "tr": [
+          "Çorbanın suyu sığır kemiklerinden beş saatten uzun kaynatılır.",
+          "Bol miktarda kelle eti ve incik içerir; suyu yoğun lezzetlidir."
+        ],
+        "nl": [
+          "De bouillon trekt meer dan vijf uur van runderbotten.",
+          "Er zit volop kopvlees en schenkel in, en de bouillon smaakt vol."
+        ],
+        "da": [
+          "Bouillonen koges af oksekødsknogler i over fem timer.",
+          "Den er fyldt med hovedkød og skank, og bouillonen smager kraftigt."
+        ],
+        "nb": [
+          "Buljongen kokes av oksebein i over fem timer.",
+          "Den er full av hodekjøtt og skank, og buljongen smaker kraftig."
+        ],
+        "sv": [
+          "Buljongen kokas på nötben i över fem timmar.",
+          "Den är full av huvudkött och lägg, och buljongen smakar mustigt."
+        ],
+        "fi": [
+          "Liemi keitetään naudanluista yli viisi tuntia.",
+          "Siinä on runsaasti päälihaa ja potkaa, ja liemen maku on vahva."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2582629",
+        "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=190282"
+      ]
+    }
+  ]
+}
