@@ -1,6 +1,10 @@
 {
   "city": "sao-paulo",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": -23.5505,
+    "longitude": -46.6333
+  },
   "places": [
     {
       "id": "saopaulo-bar-do-mane",
@@ -436,6 +440,1043 @@
       "sources": [
         "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/a-casa-do-porco",
         "https://www.the50.com/the-list/21-30/a-casa-do-porco.html"
+      ]
+    },
+    {
+      "id": "sao-paulo-ponto-chic",
+      "language": "pt-BR",
+      "name": {
+        "en": "Ponto Chic",
+        "pt-BR": "Ponto Chic",
+        "ko": "폰투 시키"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "바우루 샌드위치",
+        "en": "Bauru sandwich",
+        "ja": "バウルー・サンドイッチ",
+        "zh-Hans": "包鲁三明治",
+        "zh-Hant": "包魯三明治",
+        "th": "แซนด์วิชบาวรู",
+        "vi": "Bánh mì kẹp Bauru",
+        "id": "Roti lapis bauru",
+        "es": "Sándwich bauru",
+        "fr": "Sandwich bauru",
+        "it": "Panino bauru",
+        "pt-BR": "Sanduíche bauru",
+        "de": "Bauru-Sandwich",
+        "ru": "Сэндвич бауру",
+        "cs": "Sendvič bauru",
+        "pl": "Kanapka bauru",
+        "el": "Σάντουιτς μπαουρού",
+        "tr": "Bauru sandviçi",
+        "nl": "Bauru-broodje",
+        "da": "Bauru-sandwich",
+        "nb": "Bauru-sandwich",
+        "sv": "Bauru-smörgås",
+        "fi": "Bauru-voileipä"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Largo do Paissandu, 27 – Centro, São Paulo – SP",
+      "latitude": null,
+      "longitude": null,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "프랑스빵에 얇게 썬 로스트비프와 둥글게 썬 토마토, 오이 피클을 넣는다.",
+          "중탕으로 녹인 네 가지 치즈를 섞어 써서 치즈가 넘쳐흐른다.",
+          "토마토와 피클의 산미가 즙과 새콤한 맛을 더한다."
+        ],
+        "en": [
+          "Thin slices of roast beef, tomato rounds and pickled cucumber go into a pão francês roll.",
+          "A blend of four cheeses melted in a bain-marie makes it ooze with cheese.",
+          "The acidity of the tomato and pickles adds juice and a tart note."
+        ],
+        "ja": [
+          "パン・フランセースに薄切りのローストビーフ、輪切りのトマト、キュウリのピクルスを挟む。",
+          "湯煎で溶かした4種のチーズを合わせて使い、チーズがあふれ出る。",
+          "トマトとピクルスの酸味が水気と爽やかな酸っぱさを添える。"
+        ],
+        "zh-Hans": [
+          "法式小面包里夹着薄切烤牛肉、番茄圆片和腌黄瓜。",
+          "用隔水融化的四种奶酪混合而成，奶酪满溢而出。",
+          "番茄和腌黄瓜的酸味带来汁水和一丝酸爽。"
+        ],
+        "zh-Hant": [
+          "法式小麵包裡夾著薄切烤牛肉、番茄圓片和醃黃瓜。",
+          "用隔水融化的四種起司混合而成，起司滿溢而出。",
+          "番茄和醃黃瓜的酸味帶來汁水和一絲酸爽。"
+        ],
+        "th": [
+          "ใส่โรสต์บีฟหั่นบาง มะเขือเทศหั่นแว่น และแตงกวาดองในขนมปังเปาฟรานเซส",
+          "ใช้ชีสสี่ชนิดที่ละลายด้วยการตุ๋นน้ำร้อน ชีสจึงเยิ้มล้นออกมา",
+          "ความเปรี้ยวของมะเขือเทศและผักดองช่วยเพิ่มความฉ่ำและรสเปรี้ยวอ่อน ๆ"
+        ],
+        "vi": [
+          "Bánh pão francês kẹp thịt bò nướng thái mỏng, cà chua cắt lát tròn và dưa leo muối.",
+          "Hỗn hợp bốn loại phô mai đun chảy cách thủy khiến phô mai tràn ra.",
+          "Vị chua của cà chua và dưa muối thêm độ mọng nước và chút chua nhẹ."
+        ],
+        "id": [
+          "Irisan tipis daging sapi panggang, tomat bulat, dan acar timun diselipkan dalam roti pão francês.",
+          "Campuran empat keju yang dilelehkan dengan tim membuat kejunya meleleh keluar.",
+          "Asam dari tomat dan acar menambah rasa berair dan sentuhan masam."
+        ],
+        "es": [
+          "En un pan francés van finas lonchas de rosbif, rodajas de tomate y pepinillo encurtido.",
+          "Una mezcla de cuatro quesos fundidos al baño maría hace que rebose queso.",
+          "La acidez del tomate y los encurtidos aporta jugo y un toque ácido."
+        ],
+        "fr": [
+          "Un petit pain pão francês garni de fines tranches de rosbif, de rondelles de tomate et de cornichon.",
+          "Un mélange de quatre fromages fondus au bain-marie le fait déborder de fromage.",
+          "L'acidité de la tomate et des cornichons apporte du jus et une note acidulée."
+        ],
+        "it": [
+          "Nel pão francês vanno fettine sottili di roast beef, rondelle di pomodoro e cetriolo sottaceto.",
+          "Un misto di quattro formaggi fusi a bagnomaria lo fa traboccare di formaggio.",
+          "L'acidità di pomodoro e sottaceti aggiunge succosità e una nota aspra."
+        ],
+        "pt-BR": [
+          "No pão francês vão finas fatias de rosbife, tomate em rodelas e pepino em conserva.",
+          "Uma mistura de quatro queijos fundidos em banho-maria faz o queijo transbordar.",
+          "A acidez do tomate e do picles traz suculência e um toque azedinho."
+        ],
+        "de": [
+          "In ein Pão-francês-Brötchen kommen dünne Scheiben Roastbeef, Tomatenscheiben und eingelegte Gurke.",
+          "Eine Mischung aus vier im Wasserbad geschmolzenen Käsesorten lässt den Käse herausquellen.",
+          "Die Säure von Tomate und Gurke bringt Saft und eine säuerliche Note."
+        ],
+        "ru": [
+          "В булочку пан-франсес кладут тонко нарезанный ростбиф, кружки помидора и маринованный огурец.",
+          "Смесь четырёх сыров, растопленных на водяной бане, буквально вытекает из сэндвича.",
+          "Кислинка помидора и маринада добавляет сочности и лёгкой терпкости."
+        ],
+        "cs": [
+          "Do housky pão francês přijdou tenké plátky roastbeefu, kolečka rajčete a nakládaná okurka.",
+          "Směs čtyř sýrů rozpuštěných ve vodní lázni z něj doslova vytéká.",
+          "Kyselost rajčete a okurky dodává šťávu a nakyslý tón."
+        ],
+        "pl": [
+          "W bułce pão francês są cienkie plastry rostbefu, plasterki pomidora i marynowany ogórek.",
+          "Mieszanka czterech serów roztopionych w kąpieli wodnej sprawia, że ser się wylewa.",
+          "Kwasowość pomidora i pikli dodaje soczystości i kwaśnej nuty."
+        ],
+        "el": [
+          "Σε ψωμάκι pão francês μπαίνουν λεπτές φέτες ροσμπίφ, ροδέλες ντομάτας και τουρσί αγγουράκι.",
+          "Ένα μείγμα από τέσσερα τυριά λιωμένα σε μπεν μαρί το κάνει να ξεχειλίζει από τυρί.",
+          "Η οξύτητα της ντομάτας και του τουρσιού προσθέτει ζουμί και μια ξινή νότα."
+        ],
+        "tr": [
+          "Pão francês ekmeğinin içine ince dilim rosto, halka domates ve salatalık turşusu konur.",
+          "Benmaride eritilmiş dört peynirin karışımı peynirin taşmasını sağlar.",
+          "Domates ve turşunun ekşiliği suluk ve hafif bir ekşilik katar."
+        ],
+        "nl": [
+          "In een pão francês-broodje gaan dunne plakjes rosbief, tomatenschijfjes en augurk.",
+          "Een mengsel van vier au bain-marie gesmolten kazen laat de kaas eruit lopen.",
+          "Het zuur van tomaat en augurk geeft sap en een frisse zure toets."
+        ],
+        "da": [
+          "I en pão francês-bolle kommer tynde skiver roastbeef, tomatskiver og syltet agurk.",
+          "En blanding af fire oste smeltet i vandbad får osten til at flyde ud.",
+          "Syren fra tomat og pickles giver saft og en syrlig tone."
+        ],
+        "nb": [
+          "I en pão francês-rundstykke legges tynne skiver roastbiff, tomatskiver og sylteagurk.",
+          "En blanding av fire oster smeltet i vannbad får osten til å renne over.",
+          "Syren fra tomat og sylteagurk gir saft og en syrlig tone."
+        ],
+        "sv": [
+          "I ett pão francês-bröd läggs tunna skivor rostbiff, tomatskivor och inlagd gurka.",
+          "En blandning av fyra ostar smälta i vattenbad får osten att välla ut.",
+          "Syran från tomat och pickles ger saftighet och en syrlig ton."
+        ],
+        "fi": [
+          "Pão francês -sämpylään tulee ohuita paahtopaistiviipaleita, tomaattiviipaleita ja suolakurkkua.",
+          "Vesihauteessa sulatettu neljän juuston seos saa juuston valumaan yli.",
+          "Tomaatin ja suolakurkun happamuus tuo mehukkuutta ja kirpeän sävyn."
+        ]
+      },
+      "signature": {
+        "ko": "바우루",
+        "en": "Bauru",
+        "ja": "バウルー",
+        "zh-Hans": "包鲁三明治",
+        "zh-Hant": "包魯三明治",
+        "th": "บาวรู",
+        "vi": "Bauru",
+        "id": "Bauru",
+        "es": "Bauru",
+        "fr": "Bauru",
+        "it": "Bauru",
+        "pt-BR": "Bauru",
+        "de": "Bauru",
+        "ru": "Бауру",
+        "cs": "Bauru",
+        "pl": "Bauru",
+        "el": "Μπαουρού",
+        "tr": "Bauru",
+        "nl": "Bauru",
+        "da": "Bauru",
+        "nb": "Bauru",
+        "sv": "Bauru",
+        "fi": "Bauru"
+      },
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/restaurantes-e-bares-cl%C3%A1ssicos-e-nost%C3%A1lgicos-em-sp-para-ter-experi%C3%AAncia-raiz-no-patrim%C3%B4nio-%C3%A0-mesa",
+        "https://www.thedailymeal.com/sandwich-week-ponto-chics-bauru",
+        "https://prefeitura.sp.gov.br/web/cultura/w/confira-os-estabelecimentos-que-participam-do-patrim%C3%B4nio-%C3%A0-mesa"
+      ]
+    },
+    {
+      "id": "sao-paulo-casteloes",
+      "language": "pt-BR",
+      "name": {
+        "en": "Cantina Castelões",
+        "pt-BR": "Cantina e Pizzaria Castelões",
+        "ko": "칸치나 카스텔로이스"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "피자 · 칸치나",
+        "en": "Pizza · cantina",
+        "ja": "ピザ・カンティーナ",
+        "zh-Hans": "披萨 · 意式小馆",
+        "zh-Hant": "披薩 · 義式小館",
+        "th": "พิซซ่า · กันตินา",
+        "vi": "Pizza · quán cantina",
+        "id": "Piza · kantina",
+        "es": "Pizza · cantina",
+        "fr": "Pizza · cantina",
+        "it": "Pizza · cantina",
+        "pt-BR": "Pizza · cantina",
+        "de": "Pizza · Cantina",
+        "ru": "Пицца · кантина",
+        "cs": "Pizza · cantina",
+        "pl": "Pizza · cantina",
+        "el": "Πίτσα · καντίνα",
+        "tr": "Pizza · kantin",
+        "nl": "Pizza · cantina",
+        "da": "Pizza · cantina",
+        "nb": "Pizza · cantina",
+        "sv": "Pizza · cantina",
+        "fi": "Pizza · cantina"
+      },
+      "symbol": "fork.knife",
+      "address": "Rua Jairo Góis, 126 – Brás, São Paulo – SP",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "특별히 고른 모차렐라 위에 신선한 토마토소스를 얹는다.",
+          "소스는 단맛이 살짝 돌고 신맛이 낮다.",
+          "가게에서 직접 만든 칼라브레사 소시지가 매콤함과 회향 향을 더한다."
+        ],
+        "en": [
+          "Fresh tomato sauce goes over a specially selected mozzarella.",
+          "The sauce has a touch of sweetness and low acidity.",
+          "House-made calabresa sausage adds a spicy, fennel-like note."
+        ],
+        "ja": [
+          "厳選したモッツァレラの上にフレッシュなトマトソースをかける。",
+          "ソースはほのかに甘く、酸味が低い。",
+          "自家製のカラブレーザ・ソーセージがピリッとした辛さとフェンネルの香りを添える。"
+        ],
+        "zh-Hans": [
+          "精选马苏里拉奶酪上浇上新鲜番茄酱。",
+          "酱汁带一丝甜味，酸度低。",
+          "店里自制的卡拉布雷萨香肠带来微辣和茴香的香气。"
+        ],
+        "zh-Hant": [
+          "精選莫札瑞拉起司上淋上新鮮番茄醬。",
+          "醬汁帶一絲甜味，酸度低。",
+          "店裡自製的卡拉布雷薩香腸帶來微辣和茴香的香氣。"
+        ],
+        "th": [
+          "ราดซอสมะเขือเทศสดบนมอสซาเรลลาคัดพิเศษ",
+          "ซอสมีความหวานเล็กน้อยและเปรี้ยวต่ำ",
+          "ไส้กรอกคาลาเบรซาทำเองในร้านเพิ่มความเผ็ดและกลิ่นยี่หร่าฝรั่ง"
+        ],
+        "vi": [
+          "Sốt cà chua tươi được rưới lên lớp mozzarella tuyển chọn.",
+          "Sốt có chút ngọt và độ chua thấp.",
+          "Xúc xích calabresa nhà làm thêm vị cay nhẹ và mùi thì là."
+        ],
+        "id": [
+          "Saus tomat segar dituang di atas mozzarella pilihan.",
+          "Sausnya sedikit manis dan rendah asam.",
+          "Sosis calabresa buatan sendiri menambah sentuhan pedas dan aroma adas."
+        ],
+        "es": [
+          "La salsa de tomate fresco va sobre una mozzarella especial seleccionada.",
+          "La salsa tiene un toque dulce y poca acidez.",
+          "La calabresa de elaboración propia aporta un toque picante y de hinojo."
+        ],
+        "fr": [
+          "La sauce tomate fraîche est posée sur une mozzarella spécialement sélectionnée.",
+          "La sauce a une pointe de douceur et peu d'acidité.",
+          "La calabresa maison ajoute une touche piquante et anisée de fenouil."
+        ],
+        "it": [
+          "La salsa di pomodoro fresco va sopra una mozzarella speciale selezionata.",
+          "La salsa ha un tocco di dolcezza e bassa acidità.",
+          "La calabresa fatta in casa aggiunge una nota piccante e di finocchio."
+        ],
+        "pt-BR": [
+          "O molho de tomate fresco vai sobre uma mussarela especial e selecionada.",
+          "O molho tem um toque de doçura e baixa acidez.",
+          "A calabresa de fabricação própria traz um toque picante e de erva-doce."
+        ],
+        "de": [
+          "Frische Tomatensauce kommt auf einen besonders ausgewählten Mozzarella.",
+          "Die Sauce hat einen Hauch Süße und wenig Säure.",
+          "Die hausgemachte Calabresa-Wurst bringt Schärfe und eine Fenchelnote."
+        ],
+        "ru": [
+          "Свежий томатный соус кладут поверх отборной моцареллы.",
+          "Соус слегка сладкий, с низкой кислотностью.",
+          "Домашняя колбаса калабреза добавляет остроты и ноту фенхеля."
+        ],
+        "cs": [
+          "Čerstvá rajčatová omáčka jde na speciálně vybranou mozzarellu.",
+          "Omáčka má nádech sladkosti a nízkou kyselost.",
+          "Domácí klobása calabresa přidává pikantnost a tón fenyklu."
+        ],
+        "pl": [
+          "Świeży sos pomidorowy trafia na specjalnie wybraną mozzarellę.",
+          "Sos ma nutę słodyczy i niską kwasowość.",
+          "Domowa kiełbasa calabresa dodaje pikantności i nuty kopru włoskiego."
+        ],
+        "el": [
+          "Φρέσκια σάλτσα ντομάτας μπαίνει πάνω σε ειδικά επιλεγμένη μοτσαρέλα.",
+          "Η σάλτσα έχει μια νότα γλύκας και χαμηλή οξύτητα.",
+          "Το σπιτικό λουκάνικο καλαμπρέζα προσθέτει πικάντικη νότα και άρωμα μάραθου."
+        ],
+        "tr": [
+          "Özel seçilmiş mozzarellanın üzerine taze domates sosu konur.",
+          "Sosta hafif bir tatlılık ve düşük asitlik vardır.",
+          "Evde yapılan calabresa sucuğu acımsı bir dokunuş ve rezene kokusu katar."
+        ],
+        "nl": [
+          "Verse tomatensaus komt op een speciaal geselecteerde mozzarella.",
+          "De saus heeft een vleugje zoetheid en weinig zuur.",
+          "Zelfgemaakte calabresa-worst geeft een pittige toets en een vleugje venkel."
+        ],
+        "da": [
+          "Frisk tomatsauce kommer oven på en særligt udvalgt mozzarella.",
+          "Saucen har et strejf af sødme og lav syre.",
+          "Hjemmelavet calabresa-pølse giver et stærkt strejf og en note af fennikel."
+        ],
+        "nb": [
+          "Fersk tomatsaus legges over en spesielt utvalgt mozzarella.",
+          "Sausen har et snev av sødme og lav syre.",
+          "Hjemmelaget calabresa-pølse gir et sterkt preg og en tone av fennikel."
+        ],
+        "sv": [
+          "Färsk tomatsås läggs över en särskilt utvald mozzarella.",
+          "Såsen har en antydan av sötma och låg syra.",
+          "Hemgjord calabresa-korv ger en het ton och en touch av fänkål."
+        ],
+        "fi": [
+          "Tuore tomaattikastike tulee erikseen valitun mozzarellan päälle.",
+          "Kastikkeessa on hento makeus ja vähän happamuutta.",
+          "Talon oma calabresa-makkara tuo tulisuutta ja fenkolin vivahteen."
+        ]
+      },
+      "signature": {
+        "ko": "카스텔로이스 피자 (모차렐라 · 칼라브레사)",
+        "en": "Castelões pizza (mozzarella, calabresa)",
+        "ja": "カステロンイス・ピザ（モッツァレラ・カラブレーザ）",
+        "zh-Hans": "卡斯特洛伊斯披萨（马苏里拉、卡拉布雷萨香肠）",
+        "zh-Hant": "卡斯特洛伊斯披薩（莫札瑞拉、卡拉布雷薩香腸）",
+        "th": "พิซซ่าคาสเตลอยส์ (มอสซาเรลลา · คาลาเบรซา)",
+        "vi": "Pizza Castelões (mozzarella, calabresa)",
+        "id": "Piza Castelões (mozzarella, calabresa)",
+        "es": "Pizza Castelões (mozzarella, calabresa)",
+        "fr": "Pizza Castelões (mozzarella, calabresa)",
+        "it": "Pizza Castelões (mozzarella, calabresa)",
+        "pt-BR": "Pizza Castelões (mussarela e calabresa)",
+        "de": "Pizza Castelões (Mozzarella, Calabresa)",
+        "ru": "Пицца «Кастелойнс» (моцарелла, калабреза)",
+        "cs": "Pizza Castelões (mozzarella, calabresa)",
+        "pl": "Pizza Castelões (mozzarella, calabresa)",
+        "el": "Πίτσα Castelões (μοτσαρέλα, καλαμπρέζα)",
+        "tr": "Castelões pizza (mozzarella, calabresa)",
+        "nl": "Pizza Castelões (mozzarella, calabresa)",
+        "da": "Pizza Castelões (mozzarella, calabresa)",
+        "nb": "Pizza Castelões (mozzarella, calabresa)",
+        "sv": "Pizza Castelões (mozzarella, calabresa)",
+        "fi": "Castelões-pizza (mozzarella, calabresa)"
+      },
+      "sources": [
+        "https://prefeitura.sp.gov.br/web/cultura/w/restaurantes-e-bares-cl%C3%A1ssicos-e-nost%C3%A1lgicos-em-sp-para-ter-experi%C3%AAncia-raiz-no-patrim%C3%B4nio-%C3%A0-mesa",
+        "https://catracalivre.com.br/viagem-livre/pizzaria-mais-antiga-do-brasil/",
+        "https://prefeitura.sp.gov.br/web/cultura/w/confira-os-estabelecimentos-que-participam-do-patrim%C3%B4nio-%C3%A0-mesa"
+      ]
+    },
+    {
+      "id": "sao-paulo-pizzaria-bruno",
+      "language": "pt-BR",
+      "name": {
+        "en": "Pizzaria Bruno",
+        "pt-BR": "Pizzaria Bruno",
+        "ko": "피자리아 브루누"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "피자",
+        "en": "Pizza",
+        "ja": "ピザ",
+        "zh-Hans": "披萨",
+        "zh-Hant": "披薩",
+        "th": "พิซซ่า",
+        "vi": "Pizza",
+        "id": "Piza",
+        "es": "Pizza",
+        "fr": "Pizza",
+        "it": "Pizza",
+        "pt-BR": "Pizza",
+        "de": "Pizza",
+        "ru": "Пицца",
+        "cs": "Pizza",
+        "pl": "Pizza",
+        "el": "Πίτσα",
+        "tr": "Pizza",
+        "nl": "Pizza",
+        "da": "Pizza",
+        "nb": "Pizza",
+        "sv": "Pizza",
+        "fi": "Pizza"
+      },
+      "symbol": "fork.knife",
+      "address": "Largo da Matriz de Nossa Senhora do Ó, 87 – Freguesia do Ó, São Paulo – SP",
+      "latitude": -23.5019857,
+      "longitude": -46.6984898,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "얇게 편 반죽을 석쇠에 올려 장작 화덕의 아래 불로 구워 바삭하다.",
+          "버섯에 카투피리 크림치즈를 덮은 '샴피리'처럼 이 집만의 피자가 여럿이다."
+        ],
+        "en": [
+          "The thin dough is stretched onto a grill in the wood oven so the fire from below crisps it.",
+          "It has its own house pizzas, such as the Champiry: seasoned mushrooms under catupiry cream cheese."
+        ],
+        "ja": [
+          "薄く伸ばした生地を網にのせ、薪窯の下からの火で焼いてパリッとさせる。",
+          "味付けしたマッシュルームをカトゥピリ・クリームチーズで覆う「シャンピリ」など、店独自のピザが多い。"
+        ],
+        "zh-Hans": [
+          "薄饼皮放在烤架上，用柴火炉下方的火烤得酥脆。",
+          "有不少本店独有的口味，比如用卡图皮利奶油奶酪覆盖调味蘑菇的“Champiry”。"
+        ],
+        "zh-Hant": [
+          "薄餅皮放在烤架上，用柴火爐下方的火烤得酥脆。",
+          "有不少本店獨有的口味，例如用卡圖皮利奶油起司覆蓋調味蘑菇的「Champiry」。"
+        ],
+        "th": [
+          "แป้งบางวางบนตะแกรงในเตาฟืน ให้ไฟจากด้านล่างอบจนกรอบ",
+          "มีพิซซ่าสูตรเฉพาะของร้านหลายแบบ เช่น 'ชัมปิรี' เห็ดปรุงรสคลุมด้วยครีมชีสกาตูปีรี"
+        ],
+        "vi": [
+          "Đế bánh mỏng được đặt trên vỉ nướng trong lò củi để lửa từ bên dưới nướng giòn.",
+          "Quán có nhiều vị riêng, như Champiry: nấm tẩm ướp phủ phô mai kem catupiry."
+        ],
+        "id": [
+          "Adonan tipis diletakkan di atas panggangan dalam tungku kayu sehingga api dari bawah membuatnya renyah.",
+          "Ada piza khas rumah seperti Champiry: jamur berbumbu ditutup keju krim catupiry."
+        ],
+        "es": [
+          "La masa fina se estira sobre una parrilla en el horno de leña para que el fuego de abajo la deje crujiente.",
+          "Tiene pizzas propias, como la Champiry: champiñones sazonados cubiertos de requesón catupiry."
+        ],
+        "fr": [
+          "La pâte fine est étalée sur une grille dans le four à bois pour que le feu du dessous la rende croustillante.",
+          "La maison a ses propres pizzas, comme la Champiry : champignons assaisonnés nappés de fromage frais catupiry."
+        ],
+        "it": [
+          "L'impasto sottile viene steso su una griglia nel forno a legna, così il fuoco da sotto lo rende croccante.",
+          "Ha pizze proprie, come la Champiry: funghi conditi coperti di formaggio cremoso catupiry."
+        ],
+        "pt-BR": [
+          "A massa fina é esticada sobre uma grelha no forno a lenha, e o fogo de baixo a deixa crocante.",
+          "Tem sabores próprios, como a Champiry: champignon temperado coberto com requeijão tipo catupiry."
+        ],
+        "de": [
+          "Der dünne Teig wird im Holzofen auf einen Rost gelegt, damit ihn das Feuer von unten knusprig backt.",
+          "Es gibt hauseigene Pizzen wie die Champiry: gewürzte Champignons unter Catupiry-Frischkäse."
+        ],
+        "ru": [
+          "Тонкое тесто кладут на решётку в дровяной печи, и огонь снизу делает его хрустящим.",
+          "Есть фирменные пиццы, например «Шампири»: приправленные шампиньоны под сливочным сыром катупири."
+        ],
+        "cs": [
+          "Tenké těsto se klade na rošt v peci na dřevo, aby ho oheň zespodu upekl dokřupava.",
+          "Má vlastní pizzy, třeba Champiry: kořeněné žampiony pod krémovým sýrem catupiry."
+        ],
+        "pl": [
+          "Cienkie ciasto kładzie się na ruszcie w piecu opalanym drewnem, by ogień od spodu zrobił je chrupiącym.",
+          "Ma własne pizze, jak Champiry: przyprawione pieczarki pod kremowym serkiem catupiry."
+        ],
+        "el": [
+          "Η λεπτή ζύμη απλώνεται σε σχάρα στον ξυλόφουρνο, ώστε η φωτιά από κάτω να την κάνει τραγανή.",
+          "Έχει δικές της πίτσες, όπως η Champiry: καρυκευμένα μανιτάρια κάτω από κρεμώδες τυρί catupiry."
+        ],
+        "tr": [
+          "İnce hamur odun fırınında ızgaranın üzerine konur ve alttan gelen ateş onu çıtır yapar.",
+          "Champiry gibi kendine özgü pizzaları vardır: catupiry krem peyniriyle kaplı baharatlı mantar."
+        ],
+        "nl": [
+          "Het dunne deeg gaat op een rooster in de houtoven, zodat het vuur van onderen het knapperig bakt.",
+          "Er zijn eigen pizza's, zoals de Champiry: gekruide champignons onder catupiry-roomkaas."
+        ],
+        "da": [
+          "Den tynde dej lægges på en rist i brændeovnen, så ilden nedefra gør den sprød.",
+          "Der er husets egne pizzaer som Champiry: krydrede champignoner under catupiry-flødeost."
+        ],
+        "nb": [
+          "Den tynne deigen legges på en rist i vedovnen, så ilden nedenfra gjør den sprø.",
+          "Huset har egne pizzaer som Champiry: krydrede sjampinjonger under catupiry-kremost."
+        ],
+        "sv": [
+          "Den tunna degen läggs på ett galler i vedugnen så att elden underifrån gör den krispig.",
+          "Huset har egna pizzor som Champiry: kryddade champinjoner under catupiry-färskost."
+        ],
+        "fi": [
+          "Ohut taikina asetetaan puu-uunissa ritilälle, jolloin alta tuleva tuli paistaa sen rapeaksi.",
+          "Talolla on omia pizzoja, kuten Champiry: maustettuja herkkusieniä catupiry-tuorejuuston alla."
+        ]
+      },
+      "signature": {
+        "ko": "새우 피자",
+        "en": "Shrimp pizza",
+        "ja": "エビのピザ",
+        "zh-Hans": "鲜虾披萨",
+        "zh-Hant": "鮮蝦披薩",
+        "th": "พิซซ่ากุ้ง",
+        "vi": "Pizza tôm",
+        "id": "Piza udang",
+        "es": "Pizza de camarones",
+        "fr": "Pizza aux crevettes",
+        "it": "Pizza ai gamberi",
+        "pt-BR": "Pizza de camarão",
+        "de": "Garnelenpizza",
+        "ru": "Пицца с креветками",
+        "cs": "Pizza s krevetami",
+        "pl": "Pizza z krewetkami",
+        "el": "Πίτσα με γαρίδες",
+        "tr": "Karidesli pizza",
+        "nl": "Garnalenpizza",
+        "da": "Rejepizza",
+        "nb": "Rekepizza",
+        "sv": "Räkpizza",
+        "fi": "Katkarapupizza"
+      },
+      "sources": [
+        "https://prefeitura.sp.gov.br/documents/d/cultura/fichas_selo_de_valor_cultural__pizzaria-bruno",
+        "https://prefeitura.sp.gov.br/web/cultura/w/restaurantes-e-bares-cl%C3%A1ssicos-e-nost%C3%A1lgicos-em-sp-para-ter-experi%C3%AAncia-raiz-no-patrim%C3%B4nio-%C3%A0-mesa",
+        "https://prefeitura.sp.gov.br/web/cultura/w/confira-os-estabelecimentos-que-participam-do-patrim%C3%B4nio-%C3%A0-mesa"
+      ]
+    },
+    {
+      "id": "sao-paulo-jardim-de-napoli",
+      "language": "pt-BR",
+      "name": {
+        "en": "Jardim de Napoli",
+        "pt-BR": "Jardim de Napoli",
+        "ko": "자르딩 지 나폴리"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "이탈리아 칸치나",
+        "en": "Italian cantina",
+        "ja": "イタリアン・カンティーナ",
+        "zh-Hans": "意式小馆",
+        "zh-Hant": "義式小館",
+        "th": "กันตินาอิตาเลียน",
+        "vi": "Quán cantina Ý",
+        "id": "Kantina Italia",
+        "es": "Cantina italiana",
+        "fr": "Cantine italienne",
+        "it": "Cantina italiana",
+        "pt-BR": "Cantina italiana",
+        "de": "Italienische Cantina",
+        "ru": "Итальянская кантина",
+        "cs": "Italská cantina",
+        "pl": "Włoska cantina",
+        "el": "Ιταλική καντίνα",
+        "tr": "İtalyan kantini",
+        "nl": "Italiaanse cantina",
+        "da": "Italiensk cantina",
+        "nb": "Italiensk cantina",
+        "sv": "Italiensk cantina",
+        "fi": "Italialainen cantina"
+      },
+      "symbol": "fork.knife",
+      "address": "Rua Martinico Prado, 463 – Vila Buarque, São Paulo – SP",
+      "latitude": -23.5427101,
+      "longitude": -46.6555462,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "fat": 3.5,
+        "meatiness": 4.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "폴페토네는 고기를 둥글넓적하게 빚어 치즈를 채우고 빵가루를 입혀 튀긴다.",
+          "토마토소스를 곁들여 낸다."
+        ],
+        "en": [
+          "The polpettone is a disc of meat stuffed with cheese, breaded and fried.",
+          "It is served with tomato sauce."
+        ],
+        "ja": [
+          "ポルペットーネは肉を円盤状にしてチーズを詰め、衣をつけて揚げる。",
+          "トマトソースを添えて出す。"
+        ],
+        "zh-Hans": [
+          "Polpettone是把肉做成圆饼，填入奶酪，裹上面包糠油炸。",
+          "配番茄酱上桌。"
+        ],
+        "zh-Hant": [
+          "Polpettone是把肉做成圓餅，填入起司，裹上麵包粉油炸。",
+          "配番茄醬上桌。"
+        ],
+        "th": [
+          "โพลเปตโตเนคือเนื้อปั้นเป็นแผ่นกลม สอดไส้ชีส ชุบเกล็ดขนมปังแล้วทอด",
+          "เสิร์ฟพร้อมซอสมะเขือเทศ"
+        ],
+        "vi": [
+          "Polpettone là miếng thịt tròn dẹt nhồi phô mai, tẩm bột chiên xù rồi rán.",
+          "Món được dọn kèm sốt cà chua."
+        ],
+        "id": [
+          "Polpettone adalah cakram daging berisi keju, dibalut tepung roti lalu digoreng.",
+          "Disajikan dengan saus tomat."
+        ],
+        "es": [
+          "El polpettone es un disco de carne relleno de queso, empanado y frito.",
+          "Se sirve con salsa de tomate."
+        ],
+        "fr": [
+          "Le polpettone est un disque de viande farci de fromage, pané puis frit.",
+          "Il est servi avec une sauce tomate."
+        ],
+        "it": [
+          "Il polpettone è un disco di carne ripieno di formaggio, impanato e fritto.",
+          "Viene servito con salsa di pomodoro."
+        ],
+        "pt-BR": [
+          "O polpettone é um disco de carne empanado, recheado com queijo e frito.",
+          "É servido com molho de tomate."
+        ],
+        "de": [
+          "Das Polpettone ist eine mit Käse gefüllte, panierte und frittierte Fleischscheibe.",
+          "Dazu gibt es Tomatensauce."
+        ],
+        "ru": [
+          "Польпеттоне — диск из мяса с сырной начинкой, в панировке и обжаренный.",
+          "Подают с томатным соусом."
+        ],
+        "cs": [
+          "Polpettone je masový disk plněný sýrem, obalený a smažený.",
+          "Podává se s rajčatovou omáčkou."
+        ],
+        "pl": [
+          "Polpettone to krążek mięsa nadziewany serem, panierowany i smażony.",
+          "Podaje się go z sosem pomidorowym."
+        ],
+        "el": [
+          "Το πολπετόνε είναι δίσκος κρέατος γεμιστός με τυρί, πανέ και τηγανητός.",
+          "Σερβίρεται με σάλτσα ντομάτας."
+        ],
+        "tr": [
+          "Polpettone, içi peynirle doldurulup galeta ununa bulanan ve kızartılan yassı bir et diskidir.",
+          "Domates sosuyla servis edilir."
+        ],
+        "nl": [
+          "De polpettone is een schijf vlees gevuld met kaas, gepaneerd en gefrituurd.",
+          "Hij wordt geserveerd met tomatensaus."
+        ],
+        "da": [
+          "Polpettone er en skive kød fyldt med ost, paneret og stegt.",
+          "Den serveres med tomatsauce."
+        ],
+        "nb": [
+          "Polpettone er en skive kjøtt fylt med ost, panert og stekt.",
+          "Den serveres med tomatsaus."
+        ],
+        "sv": [
+          "Polpettone är en köttskiva fylld med ost, panerad och friterad.",
+          "Den serveras med tomatsås."
+        ],
+        "fi": [
+          "Polpettone on juustolla täytetty, leivitetty ja paistettu lihakiekko.",
+          "Se tarjoillaan tomaattikastikkeen kanssa."
+        ]
+      },
+      "signature": {
+        "ko": "치즈를 채운 폴페토네",
+        "en": "Cheese-stuffed polpettone",
+        "ja": "チーズ入りポルペットーネ",
+        "zh-Hans": "奶酪夹心肉饼（Polpettone）",
+        "zh-Hant": "起司夾心肉餅（Polpettone）",
+        "th": "โพลเปตโตเนไส้ชีส",
+        "vi": "Polpettone nhồi phô mai",
+        "id": "Polpettone isi keju",
+        "es": "Polpettone relleno de queso",
+        "fr": "Polpettone farci au fromage",
+        "it": "Polpettone ripieno di formaggio",
+        "pt-BR": "Polpettone recheado",
+        "de": "Mit Käse gefülltes Polpettone",
+        "ru": "Польпеттоне с сыром",
+        "cs": "Polpettone plněné sýrem",
+        "pl": "Polpettone z serem",
+        "el": "Πολπετόνε γεμιστό με τυρί",
+        "tr": "Peynir dolgulu polpettone",
+        "nl": "Polpettone gevuld met kaas",
+        "da": "Ostefyldt polpettone",
+        "nb": "Ostefylt polpettone",
+        "sv": "Ostfylld polpettone",
+        "fi": "Juustotäytteinen polpettone"
+      },
+      "sources": [
+        "https://prefeitura.sp.gov.br/documents/d/cultura/fichas_selo_de_valor_cultural__jardim-de-napoli",
+        "https://prefeitura.sp.gov.br/web/cultura/w/restaurantes-e-bares-cl%C3%A1ssicos-e-nost%C3%A1lgicos-em-sp-para-ter-experi%C3%AAncia-raiz-no-patrim%C3%B4nio-%C3%A0-mesa",
+        "https://prefeitura.sp.gov.br/web/cultura/w/confira-os-estabelecimentos-que-participam-do-patrim%C3%B4nio-%C3%A0-mesa"
+      ]
+    },
+    {
+      "id": "sao-paulo-mocoto",
+      "language": "pt-BR",
+      "name": {
+        "en": "Mocotó",
+        "pt-BR": "Mocotó",
+        "ko": "모코토"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "브라질 북동부 요리",
+        "en": "Northeastern Brazilian",
+        "ja": "ブラジル北東部料理",
+        "zh-Hans": "巴西东北菜",
+        "zh-Hant": "巴西東北菜",
+        "th": "อาหารบราซิลภาคตะวันออกเฉียงเหนือ",
+        "vi": "Món Đông Bắc Brazil",
+        "id": "Masakan Brasil timur laut",
+        "es": "Cocina del nordeste brasileño",
+        "fr": "Cuisine du Nordeste brésilien",
+        "it": "Cucina del nord-est brasiliano",
+        "pt-BR": "Cozinha nordestina",
+        "de": "Nordostbrasilianische Küche",
+        "ru": "Кухня северо-востока Бразилии",
+        "cs": "Severovýchodní brazilská kuchyně",
+        "pl": "Kuchnia północno-wschodniej Brazylii",
+        "el": "Κουζίνα βορειοανατολικής Βραζιλίας",
+        "tr": "Kuzeydoğu Brezilya mutfağı",
+        "nl": "Noordoost-Braziliaanse keuken",
+        "da": "Nordøstbrasiliansk køkken",
+        "nb": "Nordøstbrasiliansk kjøkken",
+        "sv": "Nordostbrasiliansk mat",
+        "fi": "Koillis-Brasilian keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "Avenida Nossa Senhora do Loreto, 1100 – Vila Medeiros, São Paulo – SP",
+      "latitude": -23.4867214,
+      "longitude": -46.5815741,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "meatiness": 4.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "햇볕에 말린 소고기 카르니 지 소우를 통마늘 한 통과 작은 고추를 곁들여 낸다.",
+          "돼지껍질 튀김 토헤즈무도 가게에서 직접 만든다.",
+          "직접 만든 아이스크림에는 정제하지 않은 사탕수수즙을 굳힌 하파두라 조각이 박혀 있다."
+        ],
+        "en": [
+          "Carne de sol, sun-cured beef, comes with a whole head of garlic and small chillies on the side.",
+          "The torresmo, pork scratchings, is made in-house.",
+          "The house ice cream is studded with pieces of rapadura, a solid block of unrefined sugarcane juice."
+        ],
+        "ja": [
+          "天日で干した牛肉カルネ・ジ・ソルに、ニンニク丸ごと一個と小さな唐辛子を添える。",
+          "豚皮の揚げ物トヘズモも店で手作りする。",
+          "自家製アイスクリームには、未精製のサトウキビ汁を固めたハパドゥーラのかけらが入っている。"
+        ],
+        "zh-Hans": [
+          "日晒牛肉（carne de sol）配一整头大蒜和小辣椒上桌。",
+          "炸猪皮（torresmo）也是店里自制的。",
+          "自制冰淇淋里嵌着用未精制甘蔗汁凝成的拉帕杜拉糖块。"
+        ],
+        "zh-Hant": [
+          "日曬牛肉（carne de sol）配一整顆大蒜和小辣椒上桌。",
+          "炸豬皮（torresmo）也是店裡自製的。",
+          "自製冰淇淋裡嵌著用未精製甘蔗汁凝成的拉帕杜拉糖塊。"
+        ],
+        "th": [
+          "การ์เนจีโซล เนื้อวัวตากแดด เสิร์ฟพร้อมกระเทียมทั้งหัวและพริกเม็ดเล็ก",
+          "โตเฮซมู หนังหมูทอด ก็ทำเองในร้าน",
+          "ไอศกรีมทำเองมีชิ้นราปาดูรา น้ำอ้อยดิบที่เคี่ยวจนแข็ง ฝังอยู่"
+        ],
+        "vi": [
+          "Carne de sol, thịt bò phơi nắng, được dọn kèm cả củ tỏi và ớt nhỏ.",
+          "Torresmo, da heo chiên, cũng do quán tự làm.",
+          "Kem nhà làm có những miếng rapadura, nước mía thô cô đặc thành khối."
+        ],
+        "id": [
+          "Carne de sol, daging sapi yang dijemur, disajikan dengan satu bonggol bawang putih utuh dan cabai kecil.",
+          "Torresmo, kerupuk kulit babi, dibuat sendiri.",
+          "Es krim buatan sendiri bertabur potongan rapadura, gula padat dari sari tebu yang tidak dimurnikan."
+        ],
+        "es": [
+          "La carne de sol, carne de res curada al sol, llega con una cabeza entera de ajo y guindillas pequeñas.",
+          "El torresmo, chicharrón de cerdo, se hace en casa.",
+          "El helado casero lleva trozos de rapadura, un bloque de jugo de caña sin refinar."
+        ],
+        "fr": [
+          "La carne de sol, bœuf séché au soleil, arrive avec une tête d'ail entière et de petits piments.",
+          "Le torresmo, couenne de porc frite, est fait maison.",
+          "La glace maison est parsemée de morceaux de rapadura, un bloc de jus de canne non raffiné."
+        ],
+        "it": [
+          "La carne de sol, manzo essiccato al sole, arriva con una testa d'aglio intera e piccoli peperoncini.",
+          "Il torresmo, cotenna di maiale fritta, è fatto in casa.",
+          "Il gelato della casa è punteggiato di pezzi di rapadura, un blocco di succo di canna non raffinato."
+        ],
+        "pt-BR": [
+          "A carne de sol vem com uma cabeça de alho inteira e pimentinhas ao lado.",
+          "O torresmo é feito na casa.",
+          "O sorvete caseiro leva pedaços de rapadura."
+        ],
+        "de": [
+          "Carne de sol, sonnengetrocknetes Rind, kommt mit einer ganzen Knoblauchknolle und kleinen Chilis.",
+          "Der Torresmo, frittierte Schweineschwarte, wird im Haus gemacht.",
+          "Das hausgemachte Eis ist mit Stücken Rapadura durchsetzt, festem Block aus unraffiniertem Zuckerrohrsaft."
+        ],
+        "ru": [
+          "Карне-ди-сол, вяленую на солнце говядину, подают с целой головкой чеснока и маленькими перчиками.",
+          "Торрезму, свиные шкварки, делают сами.",
+          "В домашнем мороженом попадаются кусочки рападуры — застывшего нерафинированного тростникового сока."
+        ],
+        "cs": [
+          "Carne de sol, na slunci sušené hovězí, přichází s celou hlavičkou česneku a malými papričkami.",
+          "Torresmo, smažené vepřové škvarky, si dělají sami.",
+          "Domácí zmrzlina je posetá kousky rapadury, ztuhlé nerafinované šťávy z cukrové třtiny."
+        ],
+        "pl": [
+          "Carne de sol, suszona na słońcu wołowina, podawana jest z całą główką czosnku i małymi papryczkami.",
+          "Torresmo, skwarki z wieprzowej skóry, robi się na miejscu.",
+          "Domowe lody mają kawałki rapadury, zestalonego nierafinowanego soku z trzciny."
+        ],
+        "el": [
+          "Η carne de sol, μοσχάρι αποξηραμένο στον ήλιο, έρχεται με ένα ολόκληρο κεφάλι σκόρδο και μικρές πιπεριές.",
+          "Το torresmo, τηγανητή πέτσα χοιρινού, φτιάχνεται στο μαγαζί.",
+          "Το σπιτικό παγωτό έχει κομμάτια ραπαντούρα, στερεοποιημένο ακατέργαστο χυμό ζαχαροκάλαμου."
+        ],
+        "tr": [
+          "Güneşte kurutulmuş sığır eti carne de sol, bütün bir baş sarımsak ve küçük biberlerle gelir.",
+          "Domuz derisi kızartması torresmo burada yapılır.",
+          "Ev yapımı dondurmada, rafine edilmemiş şeker kamışı suyundan katılaştırılan rapadura parçaları vardır."
+        ],
+        "nl": [
+          "Carne de sol, in de zon gedroogd rundvlees, komt met een hele bol knoflook en kleine pepertjes.",
+          "De torresmo, gefrituurd varkenszwoerd, wordt zelf gemaakt.",
+          "Het huisgemaakte ijs zit vol stukjes rapadura, gestold ongeraffineerd suikerrietsap."
+        ],
+        "da": [
+          "Carne de sol, soltørret oksekød, kommer med et helt hvidløgshoved og små chilier.",
+          "Torresmo, sprøde flæskesvær, laves i huset.",
+          "Husets is er fyldt med stykker af rapadura, størknet uraffineret sukkerrørssaft."
+        ],
+        "nb": [
+          "Carne de sol, soltørket storfekjøtt, kommer med et helt hvitløkshode og små chilier.",
+          "Torresmo, sprø svineskinn, lages på huset.",
+          "Husets is har biter av rapadura, stivnet uraffinert sukkerrørsaft."
+        ],
+        "sv": [
+          "Carne de sol, soltorkat nötkött, serveras med ett helt vitlökshuvud och små chilifrukter.",
+          "Torresmo, friterat fläsksvål, görs på plats.",
+          "Husets glass är späckad med bitar av rapadura, stelnad oraffinerad sockerrörsjuice."
+        ],
+        "fi": [
+          "Auringossa kuivattu naudanliha carne de sol tarjoillaan kokonaisen valkosipulin ja pienten chilien kera.",
+          "Porsaankamararouhe torresmo tehdään talossa.",
+          "Talon jäätelössä on paloja rapaduraa, jähmettynyttä puhdistamatonta sokeriruokomehua."
+        ]
+      },
+      "signature": {
+        "ko": "카르니 지 소우 (햇볕에 말린 소고기)",
+        "en": "Carne de sol (sun-cured beef)",
+        "ja": "カルネ・ジ・ソル（天日干し牛肉）",
+        "zh-Hans": "日晒牛肉（Carne de sol）",
+        "zh-Hant": "日曬牛肉（Carne de sol）",
+        "th": "การ์เนจีโซล (เนื้อวัวตากแดด)",
+        "vi": "Carne de sol (thịt bò phơi nắng)",
+        "id": "Carne de sol (daging sapi jemur)",
+        "es": "Carne de sol (carne curada al sol)",
+        "fr": "Carne de sol (bœuf séché au soleil)",
+        "it": "Carne de sol (manzo essiccato al sole)",
+        "pt-BR": "Carne de sol",
+        "de": "Carne de sol (sonnengetrocknetes Rind)",
+        "ru": "Карне-ди-сол (вяленая говядина)",
+        "cs": "Carne de sol (na slunci sušené hovězí)",
+        "pl": "Carne de sol (wołowina suszona na słońcu)",
+        "el": "Carne de sol (μοσχάρι αποξηραμένο στον ήλιο)",
+        "tr": "Carne de sol (güneşte kurutulmuş sığır eti)",
+        "nl": "Carne de sol (in de zon gedroogd rundvlees)",
+        "da": "Carne de sol (soltørret oksekød)",
+        "nb": "Carne de sol (soltørket storfe)",
+        "sv": "Carne de sol (soltorkat nötkött)",
+        "fi": "Carne de sol (auringossa kuivattu naudanliha)"
+      },
+      "sources": [
+        "https://gb.guiadasemana.com.br/sao-paulo/en/restaurants/venues/369/mocoto",
+        "https://www.the50.com/discovery/Establishments/Brazil/S%C3%A3o-Paulo/Mocot%C3%B3.html",
+        "https://exame.com/casual/guia-michelin-2026-selecao-tem-38-restaurantes-em-sp-e-oito-no-rio/"
       ]
     }
   ]
