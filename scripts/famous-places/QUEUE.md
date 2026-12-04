@@ -20,7 +20,7 @@
 - [x] 전주 (jeonju) — 2026-12-04 · 7곳
 - [x] 대구 (daegu) — 2026-12-04 · 5곳
 - [x] 광주 (gwangju) — 2026-12-04 · 3곳
-- [ ] 인천 (incheon)
+- [x] 인천 (incheon) — 2026-12-04 · 5곳
 - [ ] 대전 (daejeon)
 - [ ] 강릉 (gangneung)
 - [ ] 경주 (gyeongju)
