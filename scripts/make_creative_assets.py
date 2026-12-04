@@ -87,24 +87,24 @@ HEADER = {
     "tr": ("Insaeng", "Yalnızca gerçekten iyi yerler<br>haritanda"),
 }
 
-# ⚠️ 바탕 · 글자색은 앱 아이콘(크림빛 지도 위 빨간 차양 식당 · 빨간 핀)에서 왔다.
+# ⚠️ 바탕 · 글자색은 앱의 colorset(Paper 한지색 · Ink · SubInk · Stamp 붉은 인주 · Star 노란 별)에서 왔다.
 BASE_CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }
 html,body { width:%(W)dpx; height:%(H)dpx; overflow:hidden; }
-body { background:#FBEBD7; position:relative;
+body { background:#FAF6EE; position:relative;
   font-family:"SF Pro Display", -apple-system, "Hiragino Sans", "PingFang SC", sans-serif; }
 body:lang(ko) { font-family:"SF Pro Display", "Apple SD Gothic Neo", sans-serif; }
 body:lang(zh-Hant) { font-family:"SF Pro Display", "PingFang TC", sans-serif; }
 body:lang(ja) { font-family:"SF Pro Display", "Hiragino Sans", sans-serif; }
 .grid { position:absolute; inset:0; opacity:.55;
-  background-image:linear-gradient(115deg, transparent 48%%, #F3D9BB 48%%, #F3D9BB 52%%, transparent 52%%),
-                   linear-gradient(25deg, transparent 47%%, #F3D9BB 47%%, #F3D9BB 53%%, transparent 53%%);
+  background-image:linear-gradient(115deg, transparent 48%%, #EFE6D4 48%%, #EFE6D4 52%%, transparent 52%%),
+                   linear-gradient(25deg, transparent 47%%, #EFE6D4 47%%, #EFE6D4 53%%, transparent 53%%);
   background-size:900px 700px, 1100px 800px; }
 .glow { position:absolute; border-radius:50%%; filter:blur(160px); pointer-events:none; }
 .text { position:absolute; display:flex; flex-direction:column; justify-content:center; }
-.eyebrow { font-weight:800; color:#D9482B; letter-spacing:-0.01em; line-height:1.15; }
-.headline { font-weight:900; color:#2A2420; letter-spacing:-0.03em; line-height:1.12; text-wrap:balance; }
-.sub { font-weight:600; color:#7A6656; letter-spacing:-0.01em; line-height:1.35; text-wrap:balance; }
+.eyebrow { font-weight:800; color:#C8321E; letter-spacing:-0.01em; line-height:1.15; }
+.headline { font-weight:900; color:#1F1A17; letter-spacing:-0.03em; line-height:1.12; text-wrap:balance; }
+.sub { font-weight:600; color:#6E645C; letter-spacing:-0.01em; line-height:1.35; text-wrap:balance; }
 /* 한국어는 낱말 중간에서 끊지 않는다. */
 :lang(ko) .headline, :lang(ko) .sub, :lang(ko) .eyebrow { word-break:keep-all; }
 .phone { position:absolute; background:#231d19; border:6px solid #4a3d33; padding:40px; border-radius:190px;
@@ -147,11 +147,11 @@ def phone(img, left, top, width, rotate=0):
             f'transform:rotate({rotate}deg)"><img src="{img}"></div>')
 
 
-def pin(x, y, w, color="#E0532F", rot=0):
+def pin(x, y, w, color="#C8321E", rot=0):
     """아이콘의 빨간 지도 핀. 안전 영역 바깥 장식이라 잘려도 된다."""
     return (f'<svg class="pin" style="left:{x}px;top:{y}px;width:{w}px;transform:rotate({rot}deg)" viewBox="0 0 100 130">'
-            f'<path d="M50 4C25 4 6 23 6 47c0 32 44 76 44 76s44-44 44-76C94 23 75 4 50 4z" fill="{color}" stroke="#2A2420" stroke-width="5"/>'
-            f'<circle cx="50" cy="46" r="16" fill="#FBEBD7" stroke="#2A2420" stroke-width="5"/></svg>')
+            f'<path d="M50 4C25 4 6 23 6 47c0 32 44 76 44 76s44-44 44-76C94 23 75 4 50 4z" fill="{color}" stroke="#1F1A17" stroke-width="5"/>'
+            f'<circle cx="50" cy="46" r="16" fill="#FAF6EE" stroke="#1F1A17" stroke-width="5"/></svg>')
 
 
 def search_html(lang):
@@ -163,7 +163,7 @@ def search_html(lang):
     ph_w = 1040
     ph_left = l + col + int(sw * 0.04)
     img = (RAW / lang / "01-map.png").as_uri()
-    pins = pin(300, 260, 200, rot=-10) + pin(1500, 1980, 170, "#F2A93B", 8) + pin(3420, 1900, 220, rot=12)
+    pins = pin(300, 260, 200, rot=-10) + pin(1500, 1980, 170, "#F5B83D", 8) + pin(3420, 1900, 220, rot=12)
     return f"""
 <div class="grid"></div>
 <div class="glow" style="left:{ph_left - 300}px;top:500px;width:1700px;height:1700px;background:rgba(255,255,255,.55)"></div>
@@ -183,7 +183,7 @@ def header_html(lang):
     icon = ICON.as_uri()
     left_img = (RAW / lang / "02-list.png").as_uri()
     right_img = (RAW / lang / "01-map.png").as_uri()
-    pins = pin(1040, 1240, 150, "#F2A93B", -8) + pin(2700, 1250, 170, rot=10) + pin(80, 120, 160, rot=-12) + pin(3620, 90, 170, "#F2A93B", 10)
+    pins = pin(1040, 1240, 150, "#F5B83D", -8) + pin(2700, 1250, 170, rot=10) + pin(80, 120, 160, rot=-12) + pin(3620, 90, 170, "#F5B83D", 10)
     return f"""
 <div class="grid"></div>
 <div class="glow" style="left:{l - 200}px;top:{t - 400}px;width:{sw + 400}px;height:{sh + 800}px;background:rgba(255,255,255,.6)"></div>

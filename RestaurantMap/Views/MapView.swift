@@ -422,6 +422,7 @@ struct MapView: View {
                 switch ScreenshotScene.current {
                 case .mapcard where newDesign: picked = restaurants.rankedRegulars().first
                 case .settings: showSettings = true
+                case .visit: stamping = restaurants.rankedRegulars().first
                 default: break
                 }
             }

@@ -33,10 +33,18 @@ struct AddVisitView: View {
         self.restaurant = restaurant
         showsRestaurant = handoffDate != nil
         _visitDate = State(initialValue: handoffDate ?? Date())
+        #if DEBUG
+        // 스크린샷 장면: 맛을 적어 둔 모습으로 연다
+        if ScreenshotScene.current == .visit {
+            _rating = State(initialValue: 5)
+            _tastes = State(initialValue: [.depth: 4, .kick: 2, .doneness: 2, .fat: 4, .meatiness: 5])
+        }
+        #endif
     }
 
     var body: some View {
         NavigationStack {
+            ScrollViewReader { proxy in
             Form {
                 Section("방문 정보") {
                     if showsRestaurant {
@@ -64,6 +72,7 @@ struct AddVisitView: View {
                 VisitScoreSection(score: $score, stars: rating)
                 GourmetInputSection(values: $gourmet)
                 TasteInputSection(family: restaurant.tasteFamily, values: $tastes)
+                    .id("taste")
 
                 // 메뉴 입력 섹션 (필수)
                 Section {
@@ -151,6 +160,14 @@ struct AddVisitView: View {
                         .frame(minHeight: 100)
                 }
 
+            }
+            #if DEBUG
+            .task {
+                guard ScreenshotScene.current == .visit else { return }
+                try? await Task.sleep(for: .seconds(1))
+                proxy.scrollTo("taste", anchor: .top)
+            }
+            #endif
             }
             #if !os(visionOS)
             .scrollDismissesKeyboard(.interactively)

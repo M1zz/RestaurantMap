@@ -31,8 +31,8 @@ SHOTS = [
 ]
 
 # 색은 헤더·검색 결과 그림(make_creative_assets.py)과 맞춘다.
-THEME = dict(bg="#FBEBD7", ink="#2A2420", sub="#7A6656", dark_bg="#2A2420", dark_ink="#FBEBD7",
-             dark_sub="#C9B29C", frame="#2A2420", rim="#5a4a3e", glow="rgba(217,72,43,.30)")
+THEME = dict(bg="#FAF6EE", ink="#1F1A17", sub="#6E645C", dark_bg="#2D1F1A", dark_ink="#FAF6EE",
+             dark_sub="#C9BBAA", frame="#1F1A17", rim="#5a4a3e", glow="rgba(200,50,30,.30)")
 
 BASE_CSS = """
 * { margin:0; padding:0; box-sizing:border-box; }

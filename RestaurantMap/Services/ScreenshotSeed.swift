@@ -10,6 +10,8 @@ enum ScreenshotScene: String {
     case map, list, detail, taste, reviews
     /// 디자인 확인용: 지도에서 식당을 고른 카드 · 설정 · 요금제
     case mapcard, settings, paywall
+    /// 스토어 그림 4번: 방문 기록에 맛을 적는 모습 (→ scripts/capture_iphone_screenshots.sh)
+    case visit
 
     static var current: ScreenshotScene? {
         UserDefaults.standard.string(forKey: "screenshotScene").flatMap(Self.init(rawValue:))
@@ -17,7 +19,7 @@ enum ScreenshotScene: String {
 
     var tab: Int {
         switch self {
-        case .map, .mapcard, .settings, .paywall: 0
+        case .map, .mapcard, .settings, .paywall, .visit: 0
         // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
         // 새 디자인을 켜지 않았으면 단골 후기는 제 탭에 있다
         case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
