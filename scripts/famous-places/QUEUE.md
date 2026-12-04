@@ -24,7 +24,7 @@
 - [x] 대전 (daejeon) — 2026-12-04 · 4곳
 - [x] 강릉 (gangneung) — 2026-12-04 · 4곳
 - [x] 경주 (gyeongju) — 2026-12-04 · 3곳
-- [ ] 속초 (sokcho)
+- [x] 속초 (sokcho) — 2026-12-04 · 3곳
 - [ ] 통영 (tongyeong)
 - [ ] 여수 (yeosu)
 - [ ] 춘천 (chuncheon)
