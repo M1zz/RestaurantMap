@@ -15,7 +15,7 @@
 
 - [x] 홍콩 (hong-kong) — 2026-12-04 · 1곳 (다시 걸러 8곳 뺌)
 - [x] 마카오 (macau) — 2026-12-04 · 2곳 (다시 걸러 10곳 뺌)
-- [ ] 홍콩 다시 (hong-kong) — `research/vet-hong-kong.json` 에 확인된 연혁 · 주소 · 출처 · 고친 글(ko · en)이 있다. 맛 설명이 출처와 달라 뺀 7곳(Tim Ho Wan 삼수이포 · Kam's Roast Goose · Yat Lok · Kau Kee · Kung Wo · Kam Wah · Australia Dairy Company)을 출처에 있는 말만으로 다시 써서 `famous-hong-kong.json` 에 더하고, 그 뒤 새 집을 더 찾는다. Mido Cafe(맛보다 인테리어로 이름남)는 넣지 않는다. Australia Dairy Company 는 영업 확인을 한 번 더
+- [x] 홍콩 다시 (hong-kong) — `research/vet-hong-kong.json` 에 확인된 연혁 · 주소 · 출처 · 고친 글(ko · en)이 있다. 맛 설명이 출처와 달라 뺀 7곳(Tim Ho Wan 삼수이포 · Kam's Roast Goose · Yat Lok · Kau Kee · Kung Wo · Kam Wah · Australia Dairy Company)을 출처에 있는 말만으로 다시 써서 `famous-hong-kong.json` 에 더하고, 그 뒤 새 집을 더 찾는다. Mido Cafe(맛보다 인테리어로 이름남)는 넣지 않는다. Australia Dairy Company 는 영업 확인을 한 번 더 — 2026-12-04 · 7곳 더함(모두 8곳)
 - [ ] 마카오 다시 (macau) — `research/vet-macau.json` 에 확인된 상호 · 주소 · 출처가 있다. 맛 설명이 지어낸 것이라 뺀 8곳(Wong Chi Kei · Yee Shun · Chan Seng Kei · Kapok · Litoral · O Castiço · Jade Dragon · The Eight)을 출처에 있는 말만으로 다시 써서 `famous-macau.json` 에 더한다. A Vencedora(2024년 운영자 바뀜) · Espaço Lisboa(근거 없음)는 넣지 않는다
 - [ ] 제주 (jeju) — 한국
 - [ ] 오사카 (osaka) — 일본
