@@ -1,0 +1,801 @@
+{
+  "city": "lyon",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 45.7676357,
+    "longitude": 4.8350696
+  },
+  "places": [
+    {
+      "id": "lyon-brasserie-georges",
+      "language": "fr",
+      "name": {
+        "fr": "Brasserie Georges",
+        "en": "Brasserie Georges",
+        "ko": "브라스리 조르주"
+      },
+      "city": {
+        "ko": "리옹",
+        "en": "Lyon",
+        "ja": "リヨン",
+        "zh-Hans": "里昂",
+        "zh-Hant": "里昂",
+        "th": "ลียง",
+        "vi": "Lyon",
+        "id": "Lyon",
+        "es": "Lyon",
+        "fr": "Lyon",
+        "it": "Lione",
+        "pt-BR": "Lyon",
+        "de": "Lyon",
+        "ru": "Лион",
+        "cs": "Lyon",
+        "pl": "Lyon",
+        "el": "Λυών",
+        "tr": "Lyon",
+        "nl": "Lyon",
+        "da": "Lyon",
+        "nb": "Lyon",
+        "sv": "Lyon",
+        "fi": "Lyon"
+      },
+      "cuisine": {
+        "ko": "브라스리(리옹 · 알자스 요리)",
+        "en": "Brasserie (Lyonnais and Alsatian)",
+        "ja": "ブラッスリー(リヨン・アルザス料理)",
+        "zh-Hans": "法式啤酒餐馆（里昂与阿尔萨斯菜）",
+        "zh-Hant": "法式啤酒餐館（里昂與阿爾薩斯菜）",
+        "th": "บราสเซอรี (อาหารลียงและอาลซัส)",
+        "vi": "Brasserie (món Lyon và Alsace)",
+        "id": "Brasserie (masakan Lyon dan Alsace)",
+        "es": "Brasserie (cocina lionesa y alsaciana)",
+        "fr": "Brasserie (cuisine lyonnaise et alsacienne)",
+        "it": "Brasserie (cucina lionese e alsaziana)",
+        "pt-BR": "Brasserie (cozinha lionesa e alsaciana)",
+        "de": "Brasserie (Lyoner und elsässische Küche)",
+        "ru": "Брассери (лионская и эльзасская кухня)",
+        "cs": "Brasserie (lyonská a alsaská kuchyně)",
+        "pl": "Brasserie (kuchnia lyońska i alzacka)",
+        "el": "Μπρασερί (λυονέζικη και αλσατική κουζίνα)",
+        "tr": "Brasserie (Lyon ve Alsas mutfağı)",
+        "nl": "Brasserie (Lyonese en Elzasser keuken)",
+        "da": "Brasserie (lyonnais og alsacisk køkken)",
+        "nb": "Brasserie (lyonsk og alsatisk kjøkken)",
+        "sv": "Brasserie (lyonsk och alsatisk mat)",
+        "fi": "Brasserie (lyonilainen ja elsassilainen keittiö)"
+      },
+      "symbol": "fork.knife",
+      "address": "30 cours de Verdun Perrache, 69002 Lyon",
+      "latitude": 45.7483221,
+      "longitude": 4.8283428,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "강꼬치고기 크넬은 부풀어 통통하고, 30분을 익히는데도 가볍다.",
+          "렌틸 샐러드는 간이 잘 맞는다.",
+          "맥주는 지금도 가게에서 직접 빚는다."
+        ],
+        "en": [
+          "The pike quenelle comes out puffed and plump; it needs 30 minutes of cooking yet stays light.",
+          "The lentil salad is well seasoned.",
+          "The beer is still brewed on the premises."
+        ],
+        "ja": [
+          "カワカマスのクネルはふっくらと膨らみ、30分かけて火を通しても軽い。",
+          "レンズ豆のサラダは味付けがちょうどいい。",
+          "ビールは今も店で醸造している。"
+        ],
+        "zh-Hans": [
+          "梭子鱼丸蓬松饱满，要烹制30分钟，口感依然轻盈。",
+          "扁豆沙拉调味恰到好处。",
+          "啤酒至今仍在店内自酿。"
+        ],
+        "zh-Hant": [
+          "梭子魚丸蓬鬆飽滿，要烹製30分鐘，口感依然輕盈。",
+          "扁豆沙拉調味恰到好處。",
+          "啤酒至今仍在店內自釀。"
+        ],
+        "th": [
+          "เคอแนลปลาไพค์พองฟูอวบอิ่ม ใช้เวลาปรุง 30 นาทีแต่ยังเบา",
+          "สลัดถั่วเลนทิลปรุงรสได้พอดี",
+          "เบียร์ยังคงผลิตเองในร้าน"
+        ],
+        "vi": [
+          "Quenelle cá chó phồng và đầy đặn, mất 30 phút để nấu mà vẫn nhẹ.",
+          "Salad đậu lăng nêm vừa vặn.",
+          "Bia vẫn được ủ ngay tại quán."
+        ],
+        "id": [
+          "Quenelle ikan pike mengembang dan montok, dimasak 30 menit namun tetap ringan.",
+          "Salad lentilnya berbumbu pas.",
+          "Birnya masih diseduh sendiri di tempat."
+        ],
+        "es": [
+          "La quenelle de lucio sale hinchada y rolliza; necesita 30 minutos de cocción y sigue siendo ligera.",
+          "La ensalada de lentejas está bien sazonada.",
+          "La cerveza se sigue elaborando en la casa."
+        ],
+        "fr": [
+          "La quenelle de brochet arrive gonflée et dodue ; elle demande 30 minutes de cuisson et reste légère.",
+          "La salade de lentilles est bien assaisonnée.",
+          "La bière est toujours brassée sur place."
+        ],
+        "it": [
+          "La quenelle di luccio arriva gonfia e paffuta; cuoce 30 minuti e resta leggera.",
+          "L'insalata di lenticchie è condita a puntino.",
+          "La birra viene ancora prodotta sul posto."
+        ],
+        "pt-BR": [
+          "A quenelle de lúcio chega estufada e roliça; leva 30 minutos para cozinhar e continua leve.",
+          "A salada de lentilhas é bem temperada.",
+          "A cerveja ainda é fabricada na casa."
+        ],
+        "de": [
+          "Die Hecht-Quenelle kommt aufgegangen und prall; sie braucht 30 Minuten Garzeit und bleibt leicht.",
+          "Der Linsensalat ist gut abgeschmeckt.",
+          "Das Bier wird noch immer im Haus gebraut."
+        ],
+        "ru": [
+          "Кнель из щуки пышная и пухлая: готовится 30 минут и остаётся лёгкой.",
+          "Салат из чечевицы хорошо приправлен.",
+          "Пиво по-прежнему варят прямо здесь."
+        ],
+        "cs": [
+          "Štiková quenelle je nadýchaná a baculatá; připravuje se 30 minut a zůstává lehká.",
+          "Čočkový salát je dobře dochucený.",
+          "Pivo se stále vaří přímo v podniku."
+        ],
+        "pl": [
+          "Quenelle ze szczupaka jest napuszona i pulchna; przyrządza się ją 30 minut, a pozostaje lekka.",
+          "Sałatka z soczewicy jest dobrze doprawiona.",
+          "Piwo wciąż warzy się na miejscu."
+        ],
+        "el": [
+          "Η κενέλ από λούτσο έρχεται φουσκωτή και αφράτη· θέλει 30 λεπτά μαγείρεμα και μένει ελαφριά.",
+          "Η σαλάτα με φακές είναι σωστά καρυκευμένη.",
+          "Η μπίρα παρασκευάζεται ακόμη επί τόπου."
+        ],
+        "tr": [
+          "Turna balığı quenelle'i kabarık ve dolgun geliyor; 30 dakikada pişiyor ama hafif kalıyor.",
+          "Mercimek salatasının baharatı yerinde.",
+          "Bira hâlâ mekânda üretiliyor."
+        ],
+        "nl": [
+          "De snoekquenelle is gerezen en mollig; hij heeft 30 minuten nodig en blijft licht.",
+          "De linzensalade is goed op smaak gebracht.",
+          "Het bier wordt nog altijd ter plaatse gebrouwen."
+        ],
+        "da": [
+          "Gedde-quenellen er hævet og buttet; den skal have 30 minutter og forbliver let.",
+          "Linsesalaten er godt krydret.",
+          "Øllet brygges stadig på stedet."
+        ],
+        "nb": [
+          "Gjedde-quenellen er hevet og fyldig; den trenger 30 minutter og forblir lett.",
+          "Linsesalaten er godt krydret.",
+          "Ølet brygges fortsatt på stedet."
+        ],
+        "sv": [
+          "Gäddquenellen är uppjäst och fyllig; den tar 30 minuter att tillaga och förblir lätt.",
+          "Linssalladen är välkryddad.",
+          "Ölet bryggs fortfarande på plats."
+        ],
+        "fi": [
+          "Haukiquenelle on kohonnut ja pullea; se kypsyy 30 minuuttia ja pysyy kevyenä.",
+          "Linssisalaatti on hyvin maustettu.",
+          "Olut pruubataan yhä paikan päällä."
+        ]
+      },
+      "signature": {
+        "ko": "슈크루트(알자스식 양배추 절임 요리)",
+        "en": "Choucroute (Alsatian sauerkraut)",
+        "ja": "シュークルート(アルザス風ザワークラウト)",
+        "zh-Hans": "阿尔萨斯酸菜（choucroute）",
+        "zh-Hant": "阿爾薩斯酸菜（choucroute）",
+        "th": "ชูครูต (กะหล่ำปลีดองแบบอาลซัส)",
+        "vi": "Choucroute (dưa cải muối kiểu Alsace)",
+        "id": "Choucroute (kubis asam ala Alsace)",
+        "es": "Choucroute (chucrut alsaciano)",
+        "fr": "Choucroute",
+        "it": "Choucroute (crauti alsaziani)",
+        "pt-BR": "Choucroute (chucrute alsaciano)",
+        "de": "Choucroute (elsässisches Sauerkraut)",
+        "ru": "Шукрут (эльзасская квашеная капуста)",
+        "cs": "Choucroute (alsaské kysané zelí)",
+        "pl": "Choucroute (alzacka kiszona kapusta)",
+        "el": "Σουκρούτ (αλσατικό ξινολάχανο)",
+        "tr": "Choucroute (Alsas usulü lahana turşusu)",
+        "nl": "Choucroute (Elzasser zuurkool)",
+        "da": "Choucroute (alsacisk surkål)",
+        "nb": "Choucroute (alsatisk surkål)",
+        "sv": "Choucroute (alsatisk surkål)",
+        "fi": "Choucroute (elsassilainen hapankaali)"
+      },
+      "sources": [
+        "https://fr.gaultmillau.com/en/restaurants/brasserie-georges",
+        "https://www.gillespudlowski.com/422703/restaurants/lyon-eternelle-brasserie-georges",
+        "https://mesinfos.fr/69000-lyon/pour-son-190e-anniversaire-la-brasserie-georges-sort-le-menu-de-fete-337460.html"
+      ]
+    },
+    {
+      "id": "lyon-la-meuniere",
+      "language": "fr",
+      "name": {
+        "fr": "La Meunière",
+        "en": "La Meunière",
+        "ko": "라 뫼니에르"
+      },
+      "city": {
+        "ko": "리옹",
+        "en": "Lyon",
+        "ja": "リヨン",
+        "zh-Hans": "里昂",
+        "zh-Hant": "里昂",
+        "th": "ลียง",
+        "vi": "Lyon",
+        "id": "Lyon",
+        "es": "Lyon",
+        "fr": "Lyon",
+        "it": "Lione",
+        "pt-BR": "Lyon",
+        "de": "Lyon",
+        "ru": "Лион",
+        "cs": "Lyon",
+        "pl": "Lyon",
+        "el": "Λυών",
+        "tr": "Lyon",
+        "nl": "Lyon",
+        "da": "Lyon",
+        "nb": "Lyon",
+        "sv": "Lyon",
+        "fi": "Lyon"
+      },
+      "cuisine": {
+        "ko": "부숑(리옹 전통 식당)",
+        "en": "Bouchon (Lyonnais bistro)",
+        "ja": "ブション(リヨンの伝統的な食堂)",
+        "zh-Hans": "里昂传统小酒馆（bouchon）",
+        "zh-Hant": "里昂傳統小酒館（bouchon）",
+        "th": "บูชง (ร้านอาหารดั้งเดิมของลียง)",
+        "vi": "Bouchon (quán ăn truyền thống Lyon)",
+        "id": "Bouchon (bistro tradisional Lyon)",
+        "es": "Bouchon (bistró tradicional lionés)",
+        "fr": "Bouchon lyonnais",
+        "it": "Bouchon (trattoria tipica lionese)",
+        "pt-BR": "Bouchon (bistrô tradicional de Lyon)",
+        "de": "Bouchon (traditionelles Lyoner Bistro)",
+        "ru": "Бушон (традиционное лионское бистро)",
+        "cs": "Bouchon (tradiční lyonské bistro)",
+        "pl": "Bouchon (tradycyjne lyońskie bistro)",
+        "el": "Μπουσόν (παραδοσιακό λυονέζικο μπιστρό)",
+        "tr": "Bouchon (geleneksel Lyon bistrosu)",
+        "nl": "Bouchon (traditionele Lyonese bistro)",
+        "da": "Bouchon (traditionel bistro fra Lyon)",
+        "nb": "Bouchon (tradisjonell bistro fra Lyon)",
+        "sv": "Bouchon (traditionell lyonsk bistro)",
+        "fi": "Bouchon (perinteinen lyonilainen bistro)"
+      },
+      "symbol": "fork.knife",
+      "address": "11 rue Neuve, 69001 Lyon",
+      "latitude": 45.7653111,
+      "longitude": 4.8352212,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "달걀 뫼레트는 수란을 알맞게 익혀 깊은 맛의 레드 와인 소스를 두른다.",
+          "그랑 마르니에 수플레는 가볍고 향긋하다."
+        ],
+        "en": [
+          "The oeuf meurette is neatly poached and coated in a deep red-wine sauce.",
+          "The Grand Marnier soufflé is airy and fragrant."
+        ],
+        "ja": [
+          "ウフ・ムーレットはきれいに仕上げたポーチドエッグで、深い赤ワインソースをまとう。",
+          "グラン・マルニエのスフレは軽く香り高い。"
+        ],
+        "zh-Hans": [
+          "红酒酱水波蛋火候正好，裹着浓郁的红酒酱汁。",
+          "柑曼怡舒芙蕾轻盈芳香。"
+        ],
+        "zh-Hant": [
+          "紅酒醬水波蛋火候正好，裹著濃郁的紅酒醬汁。",
+          "柑曼怡舒芙蕾輕盈芳香。"
+        ],
+        "th": [
+          "ไข่เมอแร็ตต์ลวกได้พอดีและเคลือบซอสไวน์แดงรสลึก",
+          "ซูเฟล่กร็องมาร์นิเยเบาโปร่งและหอม"
+        ],
+        "vi": [
+          "Trứng meurette được chần vừa tới, phủ sốt vang đỏ đậm sâu.",
+          "Soufflé Grand Marnier nhẹ xốp và thơm."
+        ],
+        "id": [
+          "Œuf meurette di-poach dengan pas dan dilapisi saus anggur merah yang dalam.",
+          "Soufflé Grand Marnier-nya ringan dan harum."
+        ],
+        "es": [
+          "El huevo en meurette está bien escalfado y bañado en una profunda salsa de vino tinto.",
+          "El suflé de Grand Marnier es aéreo y aromático."
+        ],
+        "fr": [
+          "L'œuf en meurette est poché juste et nappé d'une sauce au vin rouge intense.",
+          "Le soufflé au Grand Marnier est léger et parfumé."
+        ],
+        "it": [
+          "L'uovo alla meurette è in camicia a puntino e avvolto in un'intensa salsa al vino rosso.",
+          "Il soufflé al Grand Marnier è soffice e profumato."
+        ],
+        "pt-BR": [
+          "O ovo meurette vem pochê no ponto e coberto por um molho de vinho tinto profundo.",
+          "O suflê de Grand Marnier é aerado e perfumado."
+        ],
+        "de": [
+          "Das Œuf en meurette ist genau pochiert und von einer tiefen Rotweinsauce umhüllt.",
+          "Das Grand-Marnier-Soufflé ist luftig und duftend."
+        ],
+        "ru": [
+          "Яйцо-пашот «мерет» сварено точно и покрыто насыщенным соусом из красного вина.",
+          "Суфле с «Гран-Марнье» воздушное и ароматное."
+        ],
+        "cs": [
+          "Vejce meurette je přesně ztracené a obalené hlubokou omáčkou z červeného vína.",
+          "Suflé s Grand Marnier je vzdušné a voňavé."
+        ],
+        "pl": [
+          "Jajko w sosie meurette jest idealnie poszetowane i oblane głębokim sosem z czerwonego wina.",
+          "Suflet z Grand Marnier jest puszysty i aromatyczny."
+        ],
+        "el": [
+          "Το αυγό μερέτ είναι ποσέ στο σωστό σημείο και τυλιγμένο σε βαθιά σάλτσα κόκκινου κρασιού.",
+          "Το σουφλέ με Grand Marnier είναι αέρινο και αρωματικό."
+        ],
+        "tr": [
+          "Meurette yumurta tam kıvamında poşe edilmiş, derin bir kırmızı şarap sosuna bulanmış.",
+          "Grand Marnier sufle hafif ve mis kokulu."
+        ],
+        "nl": [
+          "Het œuf en meurette is precies gepocheerd en omhuld met een diepe rodewijnsaus.",
+          "De Grand Marnier-soufflé is luchtig en geurig."
+        ],
+        "da": [
+          "Æg en meurette er præcist pocheret og dækket af en dyb rødvinssauce.",
+          "Grand Marnier-souffléen er luftig og duftende."
+        ],
+        "nb": [
+          "Egg en meurette er presist posjert og dekket av en dyp rødvinssaus.",
+          "Grand Marnier-suffleen er luftig og duftende."
+        ],
+        "sv": [
+          "Ägget en meurette är precist pocherat och täckt av en djup rödvinssås.",
+          "Grand Marnier-suffléen är luftig och doftande."
+        ],
+        "fi": [
+          "Meurette-muna on uppokeitetty täsmälleen ja kuorrutettu syvällä punaviinikastikkeella.",
+          "Grand Marnier -kohokas on ilmava ja tuoksuva."
+        ]
+      },
+      "signature": {
+        "ko": "파테 앙 크루트(반죽에 싸서 구운 고기 파이)",
+        "en": "Pâté en croûte (meat pie in pastry)",
+        "ja": "パテ・アン・クルート(肉のパイ包み)",
+        "zh-Hans": "酥皮肉派（pâté en croûte）",
+        "zh-Hant": "酥皮肉派（pâté en croûte）",
+        "th": "ปาเต็ อ็อง ครูต (พายเนื้อห่อแป้ง)",
+        "vi": "Pâté en croûte (pa-tê bọc vỏ bánh)",
+        "id": "Pâté en croûte (pai daging berkulit pastri)",
+        "es": "Pâté en croûte (paté en costra)",
+        "fr": "Pâté en croûte",
+        "it": "Pâté en croûte (pâté in crosta)",
+        "pt-BR": "Pâté en croûte (patê em massa)",
+        "de": "Pâté en croûte (Pastete im Teigmantel)",
+        "ru": "Паштет в тесте (pâté en croûte)",
+        "cs": "Paštika v těstě (pâté en croûte)",
+        "pl": "Pasztet w cieście (pâté en croûte)",
+        "el": "Πατέ ανκρούτ (πατέ σε ζύμη)",
+        "tr": "Hamur içinde pate (pâté en croûte)",
+        "nl": "Pâté en croûte (pastei in deeg)",
+        "da": "Pâté en croûte (postej i dej)",
+        "nb": "Pâté en croûte (postei i deig)",
+        "sv": "Pâté en croûte (pastej i deg)",
+        "fi": "Pâté en croûte (taikinakuoreen leivottu pasteija)"
+      },
+      "sources": [
+        "https://www.gillespudlowski.com/422966/restaurants/lyon-lart-du-bouchon-selon-olivier-canal",
+        "https://www.nationalgeographic.com/travel/article/lyon-best-bouchons-serving-traditional-french-dishes",
+        "https://fr.gaultmillau.com/en/restaurants/la-meuniere"
+      ]
+    },
+    {
+      "id": "lyon-cafe-comptoir-abel",
+      "language": "fr",
+      "name": {
+        "fr": "Café Comptoir Abel",
+        "en": "Café Comptoir Abel",
+        "ko": "카페 콩투아르 아벨"
+      },
+      "city": {
+        "ko": "리옹",
+        "en": "Lyon",
+        "ja": "リヨン",
+        "zh-Hans": "里昂",
+        "zh-Hant": "里昂",
+        "th": "ลียง",
+        "vi": "Lyon",
+        "id": "Lyon",
+        "es": "Lyon",
+        "fr": "Lyon",
+        "it": "Lione",
+        "pt-BR": "Lyon",
+        "de": "Lyon",
+        "ru": "Лион",
+        "cs": "Lyon",
+        "pl": "Lyon",
+        "el": "Λυών",
+        "tr": "Lyon",
+        "nl": "Lyon",
+        "da": "Lyon",
+        "nb": "Lyon",
+        "sv": "Lyon",
+        "fi": "Lyon"
+      },
+      "cuisine": {
+        "ko": "부숑(리옹 전통 식당)",
+        "en": "Bouchon (Lyonnais bistro)",
+        "ja": "ブション(リヨンの伝統的な食堂)",
+        "zh-Hans": "里昂传统小酒馆（bouchon）",
+        "zh-Hant": "里昂傳統小酒館（bouchon）",
+        "th": "บูชง (ร้านอาหารดั้งเดิมของลียง)",
+        "vi": "Bouchon (quán ăn truyền thống Lyon)",
+        "id": "Bouchon (bistro tradisional Lyon)",
+        "es": "Bouchon (bistró tradicional lionés)",
+        "fr": "Bouchon lyonnais",
+        "it": "Bouchon (trattoria tipica lionese)",
+        "pt-BR": "Bouchon (bistrô tradicional de Lyon)",
+        "de": "Bouchon (traditionelles Lyoner Bistro)",
+        "ru": "Бушон (традиционное лионское бистро)",
+        "cs": "Bouchon (tradiční lyonské bistro)",
+        "pl": "Bouchon (tradycyjne lyońskie bistro)",
+        "el": "Μπουσόν (παραδοσιακό λυονέζικο μπιστρό)",
+        "tr": "Bouchon (geleneksel Lyon bistrosu)",
+        "nl": "Bouchon (traditionele Lyonese bistro)",
+        "da": "Bouchon (traditionel bistro fra Lyon)",
+        "nb": "Bouchon (tradisjonell bistro fra Lyon)",
+        "sv": "Bouchon (traditionell lyonsk bistro)",
+        "fi": "Bouchon (perinteinen lyonilainen bistro)"
+      },
+      "symbol": "fork.knife",
+      "address": "25 rue Guynemer, 69002 Lyon",
+      "latitude": 45.7541351,
+      "longitude": 4.8259121,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "강꼬치고기 크넬은 가볍고 편안한 맛이며, 생선 맛이 세지 않다.",
+          "얇은 사과 타르트는 반죽이 섬세하고 사과가 알맞게 캐러멜화되어 있다."
+        ],
+        "en": [
+          "The pike quenelles are light and comforting, and the fish taste stays gentle.",
+          "The thin apple tart pairs delicate pastry with well-caramelised apples."
+        ],
+        "ja": [
+          "カワカマスのクネルは軽くほっとする味で、魚の風味は強すぎない。",
+          "薄いアップルタルトは生地が繊細で、りんごがほどよくキャラメリゼされている。"
+        ],
+        "zh-Hans": [
+          "梭子鱼丸口感轻盈、令人舒心，鱼味不重。",
+          "薄苹果挞酥皮细腻，苹果焦糖化得恰到好处。"
+        ],
+        "zh-Hant": [
+          "梭子魚丸口感輕盈、令人舒心，魚味不重。",
+          "薄蘋果塔酥皮細膩，蘋果焦糖化得恰到好處。"
+        ],
+        "th": [
+          "เคอแนลปลาไพค์เบาและกินแล้วอุ่นใจ รสปลาไม่แรงเกินไป",
+          "ทาร์ตแอปเปิลแผ่นบางมีแป้งละเอียดอ่อนและแอปเปิลเคี่ยวคาราเมลได้พอดี"
+        ],
+        "vi": [
+          "Quenelle cá chó nhẹ và dễ chịu, vị cá không quá đậm.",
+          "Bánh tart táo mỏng có vỏ bánh tinh tế và táo được caramel hóa vừa phải."
+        ],
+        "id": [
+          "Quenelle ikan pike-nya ringan dan menenangkan, rasa ikannya tidak terlalu kuat.",
+          "Tart apel tipisnya berkulit halus dengan apel yang terkaramelisasi pas."
+        ],
+        "es": [
+          "Las quenelles de lucio son ligeras y reconfortantes, con un sabor a pescado suave.",
+          "La tarta fina de manzana tiene una masa delicada y manzanas bien caramelizadas."
+        ],
+        "fr": [
+          "Les quenelles de brochet sont légères et réconfortantes, au goût de poisson discret.",
+          "La tarte fine aux pommes a une pâte délicate et des pommes bien caramélisées."
+        ],
+        "it": [
+          "Le quenelle di luccio sono leggere e confortanti, con un sapore di pesce delicato.",
+          "La torta sottile di mele ha una pasta delicata e mele ben caramellate."
+        ],
+        "pt-BR": [
+          "As quenelles de lúcio são leves e reconfortantes, com sabor de peixe suave.",
+          "A torta fina de maçã tem massa delicada e maçãs bem caramelizadas."
+        ],
+        "de": [
+          "Die Hecht-Quenelles sind leicht und wohltuend, der Fischgeschmack bleibt zurückhaltend.",
+          "Die dünne Apfeltarte hat einen zarten Teig und schön karamellisierte Äpfel."
+        ],
+        "ru": [
+          "Кнели из щуки лёгкие и уютные, рыбный вкус мягкий.",
+          "Тонкий яблочный тарт — с нежным тестом и хорошо карамелизованными яблоками."
+        ],
+        "cs": [
+          "Štikové quenelles jsou lehké a hřejivé, rybí chuť zůstává jemná.",
+          "Tenký jablečný koláč má jemné těsto a pěkně zkaramelizovaná jablka."
+        ],
+        "pl": [
+          "Quenelles ze szczupaka są lekkie i kojące, smak ryby pozostaje łagodny.",
+          "Cienka tarta jabłkowa ma delikatne ciasto i dobrze skarmelizowane jabłka."
+        ],
+        "el": [
+          "Οι κενέλ από λούτσο είναι ελαφριές και παρηγορητικές, με ήπια γεύση ψαριού.",
+          "Η λεπτή τάρτα μήλου έχει λεπτεπίλεπτη ζύμη και καλά καραμελωμένα μήλα."
+        ],
+        "tr": [
+          "Turna balığı quenelle'leri hafif ve iç ısıtıcı, balık tadı yumuşak.",
+          "İnce elmalı tartın hamuru narin, elmaları güzelce karamelize edilmiş."
+        ],
+        "nl": [
+          "De snoekquenelles zijn licht en troostend, met een milde vissmaak.",
+          "De dunne appeltaart heeft fijn deeg en mooi gekarameliseerde appels."
+        ],
+        "da": [
+          "Gedde-quenellerne er lette og trøstende, og fiskesmagen er mild.",
+          "Den tynde æbletærte har en delikat dej og fint karamelliserede æbler."
+        ],
+        "nb": [
+          "Gjedde-quenellene er lette og trøstende, og fiskesmaken er mild.",
+          "Den tynne epleterten har en delikat deig og fint karamelliserte epler."
+        ],
+        "sv": [
+          "Gäddquenellerna är lätta och tröstande, och fisksmaken är mild.",
+          "Den tunna äppeltårtan har en fin deg och väl karamelliserade äpplen."
+        ],
+        "fi": [
+          "Haukiquenellet ovat kevyitä ja lohdullisia, ja kalan maku pysyy miedonna.",
+          "Ohuessa omenatortussa on hento taikina ja kauniisti karamellisoidut omenat."
+        ]
+      },
+      "signature": {
+        "ko": "강꼬치고기 크넬",
+        "en": "Pike quenelle",
+        "ja": "カワカマスのクネル",
+        "zh-Hans": "梭子鱼丸（quenelle）",
+        "zh-Hant": "梭子魚丸（quenelle）",
+        "th": "เคอแนลปลาไพค์",
+        "vi": "Quenelle cá chó",
+        "id": "Quenelle ikan pike",
+        "es": "Quenelle de lucio",
+        "fr": "Quenelle de brochet",
+        "it": "Quenelle di luccio",
+        "pt-BR": "Quenelle de lúcio",
+        "de": "Hecht-Quenelle",
+        "ru": "Кнель из щуки",
+        "cs": "Štiková quenelle",
+        "pl": "Quenelle ze szczupaka",
+        "el": "Κενέλ από λούτσο",
+        "tr": "Turna balığı quenelle",
+        "nl": "Snoekquenelle",
+        "da": "Gedde-quenelle",
+        "nb": "Gjedde-quenelle",
+        "sv": "Gäddquenelle",
+        "fi": "Haukiquenelle"
+      },
+      "sources": [
+        "https://fr.gaultmillau.com/en/restaurants/cafe-comptoir-abel",
+        "https://www.andyhayler.com/restaurant/comptoir-abel"
+      ]
+    },
+    {
+      "id": "lyon-bernachon",
+      "language": "fr",
+      "name": {
+        "fr": "Bernachon",
+        "en": "Bernachon",
+        "ko": "베르나숑"
+      },
+      "city": {
+        "ko": "리옹",
+        "en": "Lyon",
+        "ja": "リヨン",
+        "zh-Hans": "里昂",
+        "zh-Hant": "里昂",
+        "th": "ลียง",
+        "vi": "Lyon",
+        "id": "Lyon",
+        "es": "Lyon",
+        "fr": "Lyon",
+        "it": "Lione",
+        "pt-BR": "Lyon",
+        "de": "Lyon",
+        "ru": "Лион",
+        "cs": "Lyon",
+        "pl": "Lyon",
+        "el": "Λυών",
+        "tr": "Lyon",
+        "nl": "Lyon",
+        "da": "Lyon",
+        "nb": "Lyon",
+        "sv": "Lyon",
+        "fi": "Lyon"
+      },
+      "cuisine": {
+        "ko": "초콜릿 가게",
+        "en": "Chocolate maker and chocolatier",
+        "ja": "ショコラトリー",
+        "zh-Hans": "巧克力工坊",
+        "zh-Hant": "巧克力工坊",
+        "th": "ร้านช็อกโกแลต",
+        "vi": "Tiệm sô-cô-la",
+        "id": "Toko cokelat",
+        "es": "Chocolatería",
+        "fr": "Chocolatier",
+        "it": "Cioccolateria",
+        "pt-BR": "Chocolateria",
+        "de": "Chocolatier",
+        "ru": "Шоколатье",
+        "cs": "Čokoládovna",
+        "pl": "Czekoladziarnia",
+        "el": "Σοκολατοποιείο",
+        "tr": "Çikolatacı",
+        "nl": "Chocolatier",
+        "da": "Chokolademager",
+        "nb": "Sjokolademaker",
+        "sv": "Chokladmakare",
+        "fi": "Suklaapuoti"
+      },
+      "symbol": "birthday.cake",
+      "address": "42 cours Franklin Roosevelt, 69006 Lyon",
+      "family": "sweet",
+      "depth": 4.0,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.0,
+        "heaviness": 3.0,
+        "acidity": 1.5
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "카카오 콩을 직접 볶고 갈아 판 초콜릿을 만든다.",
+          "'카페' 판 초콜릿은 매끄럽고, 바탕에 에스프레소 맛이 진하게 깔린다."
+        ],
+        "en": [
+          "The house roasts and grinds its own cocoa beans to make its bars.",
+          "The Café bar is smooth, with a strong espresso flavour underneath."
+        ],
+        "ja": [
+          "カカオ豆を自ら焙煎・粉砕して板チョコを作る。",
+          "「カフェ」の板チョコはなめらかで、奥に濃いエスプレッソの風味がある。"
+        ],
+        "zh-Hans": [
+          "自己烘焙、研磨可可豆来制作巧克力板。",
+          "“Café”巧克力板口感顺滑，底味是浓郁的浓缩咖啡香。"
+        ],
+        "zh-Hant": [
+          "自己烘焙、研磨可可豆來製作巧克力磚。",
+          "「Café」巧克力磚口感滑順，底味是濃郁的濃縮咖啡香。"
+        ],
+        "th": [
+          "คั่วและบดเมล็ดโกโก้เองเพื่อทำช็อกโกแลตแท่ง",
+          "ช็อกโกแลตแท่งรส Café เนียนนุ่ม มีรสเอสเปรสโซเข้มอยู่เบื้องหลัง"
+        ],
+        "vi": [
+          "Tiệm tự rang và xay hạt ca cao để làm sô-cô-la thanh.",
+          "Thanh Café mịn, phía sau là vị espresso đậm."
+        ],
+        "id": [
+          "Toko ini menyangrai dan menggiling biji kakaonya sendiri untuk membuat cokelat batangan.",
+          "Batang Café-nya lembut, dengan rasa espresso yang kuat di latar."
+        ],
+        "es": [
+          "La casa tuesta y muele su propio cacao para hacer sus tabletas.",
+          "La tableta Café es suave, con un intenso fondo de espresso."
+        ],
+        "fr": [
+          "La maison torréfie et broie elle-même ses fèves de cacao pour faire ses tablettes.",
+          "La tablette Café est onctueuse, avec un intense arrière-goût d'expresso."
+        ],
+        "it": [
+          "La casa tosta e macina da sé le fave di cacao per fare le tavolette.",
+          "La tavoletta Café è vellutata, con un intenso sottofondo di espresso."
+        ],
+        "pt-BR": [
+          "A casa torra e mói os próprios grãos de cacau para fazer as barras.",
+          "A barra Café é macia, com um intenso fundo de espresso."
+        ],
+        "de": [
+          "Das Haus röstet und mahlt seine Kakaobohnen selbst für die Tafeln.",
+          "Die Tafel Café ist zart, mit kräftigem Espresso im Hintergrund."
+        ],
+        "ru": [
+          "Здесь сами обжаривают и мелют какао-бобы для плиток.",
+          "Плитка «Café» гладкая, с насыщенным вкусом эспрессо на заднем плане."
+        ],
+        "cs": [
+          "Podnik si sám praží a mele kakaové boby na tabulky.",
+          "Tabulka Café je hladká, s výraznou chutí espressa v pozadí."
+        ],
+        "pl": [
+          "Firma sama praży i miele ziarna kakao na tabliczki.",
+          "Tabliczka Café jest gładka, z intensywnym posmakiem espresso w tle."
+        ],
+        "el": [
+          "Το κατάστημα καβουρδίζει και αλέθει μόνο του τους κόκκους κακάο για τις πλάκες.",
+          "Η πλάκα Café είναι βελούδινη, με έντονη γεύση εσπρέσο στο βάθος."
+        ],
+        "tr": [
+          "Dükkân tabletleri için kakao çekirdeklerini kendisi kavurup öğütüyor.",
+          "Café tablet pürüzsüz, arka planda yoğun bir espresso tadı var."
+        ],
+        "nl": [
+          "Het huis brandt en maalt zelf de cacaobonen voor de repen.",
+          "De reep Café is zacht, met een intense espressosmaak op de achtergrond."
+        ],
+        "da": [
+          "Huset rister og maler selv kakaobønnerne til sine plader.",
+          "Café-pladen er glat med en kraftig espressosmag i baggrunden."
+        ],
+        "nb": [
+          "Huset rister og maler selv kakaobønnene til platene.",
+          "Café-platen er glatt, med en kraftig espressosmak i bakgrunnen."
+        ],
+        "sv": [
+          "Huset rostar och maler själv kakaobönorna till kakorna.",
+          "Café-kakan är len, med en kraftig espressosmak i bakgrunden."
+        ],
+        "fi": [
+          "Talo paahtaa ja jauhaa kaakaopapunsa itse levyjä varten.",
+          "Café-levy on samettinen, ja taustalla maistuu voimakas espresso."
+        ]
+      },
+      "signature": {
+        "ko": "팔레 도르(초콜릿 봉봉)",
+        "en": "Palet d'or (chocolate bonbon)",
+        "ja": "パレ・ドール(ボンボンショコラ)",
+        "zh-Hans": "金币巧克力（palet d'or）",
+        "zh-Hant": "金幣巧克力（palet d'or）",
+        "th": "ปาเล ดอร์ (ช็อกโกแลตบงบง)",
+        "vi": "Palet d'or (kẹo sô-cô-la)",
+        "id": "Palet d'or (bonbon cokelat)",
+        "es": "Palet d'or (bombón de chocolate)",
+        "fr": "Palet d'or",
+        "it": "Palet d'or (cioccolatino)",
+        "pt-BR": "Palet d'or (bombom de chocolate)",
+        "de": "Palet d'or (Praline)",
+        "ru": "Пале д'ор (шоколадная конфета)",
+        "cs": "Palet d'or (čokoládový bonbon)",
+        "pl": "Palet d'or (czekoladka)",
+        "el": "Palet d'or (σοκολατάκι)",
+        "tr": "Palet d'or (çikolata bonbon)",
+        "nl": "Palet d'or (bonbon)",
+        "da": "Palet d'or (chokoladekonfekt)",
+        "nb": "Palet d'or (sjokoladekonfekt)",
+        "sv": "Palet d'or (chokladpralin)",
+        "fi": "Palet d'or (suklaakonvehti)"
+      },
+      "sources": [
+        "https://www.davidlebovitz.com/bernachon-chocolate/",
+        "https://fr.gaultmillau.com/en/artisans/bernachon"
+      ]
+    }
+  ]
+}
