@@ -1298,6 +1298,441 @@
         "https://www.turismoroma.it/it/accoglienza/da-enzo-al-29",
         "https://www.timeout.com/rome/restaurants/best-restaurants-in-rome"
       ]
+    },
+    {
+      "id": "rome-pasticceria-regoli",
+      "language": "it",
+      "name": {
+        "it": "Pasticceria Regoli",
+        "en": "Pasticceria Regoli",
+        "ko": "파스티체리아 레골리",
+        "ja": "パスティッチェリア・レゴリ"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "ko": "로마 전통 제과점",
+        "en": "Traditional Roman pastry shop",
+        "ja": "ローマの老舗菓子店",
+        "zh-Hans": "罗马传统甜点店",
+        "zh-Hant": "羅馬傳統甜點店",
+        "th": "ร้านขนมโรมันดั้งเดิม",
+        "vi": "Tiệm bánh ngọt truyền thống Roma",
+        "id": "Toko kue tradisional Roma",
+        "es": "Pastelería romana tradicional",
+        "fr": "Pâtisserie romaine traditionnelle",
+        "it": "Pasticceria romana tradizionale",
+        "pt-BR": "Confeitaria romana tradicional",
+        "de": "Traditionelle römische Konditorei",
+        "ru": "Традиционная римская кондитерская",
+        "cs": "Tradiční římská cukrárna",
+        "pl": "Tradycyjna rzymska cukiernia",
+        "el": "Παραδοσιακό ρωμαϊκό ζαχαροπλαστείο",
+        "tr": "Geleneksel Roma pastanesi",
+        "nl": "Traditionele Romeinse banketbakkerij",
+        "da": "Traditionelt romersk konditori",
+        "nb": "Tradisjonelt romersk konditori",
+        "sv": "Traditionellt romerskt konditori",
+        "fi": "Perinteinen roomalainen konditoria"
+      },
+      "symbol": "birthday.cake",
+      "address": "Via dello Statuto 60, 00185 Roma",
+      "latitude": 41.8948568,
+      "longitude": 12.5009038,
+      "family": "sweet",
+      "depth": 3,
+      "kick": 1,
+      "axes": {
+        "sweetness": 2.5,
+        "heaviness": 3.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "마리토초는 부드럽고 살짝 단 빵을 갈라 휘핑크림을 넉넉히 채운다.",
+          "크림이 빵 반죽 맛을 덮지 않아, 빵과 크림이 균형을 이룬다.",
+          "자바이오네 크림으로 바바 · 카놀리 · 스폴랴텔라를 마무리한다."
+        ],
+        "en": [
+          "The maritozzo is a soft, lightly sweet bun split open and filled with a generous amount of whipped cream.",
+          "The cream does not mask the taste of the dough, keeping bun and cream in balance.",
+          "Zabaglione cream finishes the babà, cannoli and sfogliatelle."
+        ],
+        "ja": [
+          "マリトッツォは柔らかくほんのり甘いパンを割り、ホイップクリームをたっぷり詰める。",
+          "クリームが生地の味を覆わず、パンとクリームの釣り合いが取れている。",
+          "ザバイオーネのクリームでババ、カンノーリ、スフォリアテッラを仕上げる。"
+        ],
+        "zh-Hans": [
+          "maritozzo 是柔软微甜的面包，从中间剖开，填入大量打发奶油。",
+          "奶油不盖过面团本身的味道，面包与奶油相互平衡。",
+          "萨巴雍蛋奶酱用来点缀芭芭、卡诺里卷和千层贝壳酥。"
+        ],
+        "zh-Hant": [
+          "maritozzo 是柔軟微甜的麵包，從中間剖開，填入大量打發鮮奶油。",
+          "鮮奶油不蓋過麵團本身的味道，麵包與奶油相互平衡。",
+          "沙巴雍蛋奶醬用來點綴芭芭、卡諾里捲和千層貝殼酥。"
+        ],
+        "th": [
+          "มาริโตซโซคือขนมปังนุ่มหวานอ่อน ๆ ผ่ากลางแล้วใส่วิปครีมอย่างจุใจ",
+          "ครีมไม่กลบรสของแป้ง ขนมปังกับครีมจึงสมดุลกัน",
+          "ครีมซาบาโยเนใช้แต่งหน้าบาบา คันโนลี และสโฟลยาเตลลา"
+        ],
+        "vi": [
+          "Maritozzo là ổ bánh mềm, ngọt nhẹ, xẻ đôi và nhồi thật nhiều kem tươi đánh bông.",
+          "Kem không lấn át vị bột bánh, giữ cho bánh và kem cân bằng.",
+          "Kem zabaione được dùng để hoàn thiện bánh babà, cannoli và sfogliatella."
+        ],
+        "id": [
+          "Maritozzo adalah roti lembut yang sedikit manis, dibelah dan diisi krim kocok yang melimpah.",
+          "Krimnya tidak menutupi rasa adonan, sehingga roti dan krim seimbang.",
+          "Krim zabaione menjadi sentuhan akhir babà, cannoli, dan sfogliatelle."
+        ],
+        "es": [
+          "El maritozzo es un bollo tierno y ligeramente dulce, abierto y relleno de abundante nata montada.",
+          "La nata no tapa el sabor de la masa, y bollo y crema quedan en equilibrio.",
+          "Una crema de zabaione remata los babás, los cannoli y las sfogliatelle."
+        ],
+        "fr": [
+          "Le maritozzo est une brioche moelleuse, légèrement sucrée, fendue et garnie d'une généreuse crème fouettée.",
+          "La crème ne masque pas le goût de la pâte, brioche et crème restent en équilibre.",
+          "Une crème au sabayon termine les babas, les cannoli et les sfogliatelle."
+        ],
+        "it": [
+          "Il maritozzo è un panino soffice e leggermente dolce, tagliato al centro e riempito di abbondante panna montata.",
+          "La panna non copre il sapore dell'impasto, e panino e panna restano in equilibrio.",
+          "La crema allo zabaione rifinisce babà, cannoli e sfogliatelle."
+        ],
+        "pt-BR": [
+          "O maritozzo é um pão macio e levemente doce, aberto ao meio e recheado com bastante chantili.",
+          "O creme não encobre o sabor da massa, mantendo pão e creme em equilíbrio.",
+          "Um creme de zabaione finaliza os babás, os cannoli e as sfogliatelle."
+        ],
+        "de": [
+          "Der Maritozzo ist ein weiches, leicht süßes Brötchen, aufgeschnitten und großzügig mit Schlagsahne gefüllt.",
+          "Die Sahne überdeckt den Geschmack des Teigs nicht, Brötchen und Sahne bleiben im Gleichgewicht.",
+          "Zabaione-Creme vollendet Babà, Cannoli und Sfogliatelle."
+        ],
+        "ru": [
+          "Маритоццо — мягкая, слегка сладкая булочка, разрезанная и щедро наполненная взбитыми сливками.",
+          "Сливки не заглушают вкус теста, булочка и крем уравновешены.",
+          "Кремом сабайон завершают ромовые бабы, канноли и сфольятелле."
+        ],
+        "cs": [
+          "Maritozzo je měkká, lehce sladká bulka, rozříznutá a štědře plněná šlehačkou.",
+          "Šlehačka nepřebíjí chuť těsta, bulka a krém jsou v rovnováze.",
+          "Krém zabaione dotváří babà, cannoli a sfogliatelle."
+        ],
+        "pl": [
+          "Maritozzo to miękka, lekko słodka bułka, przecięta i hojnie wypełniona bitą śmietaną.",
+          "Śmietana nie zagłusza smaku ciasta, więc bułka i krem są w równowadze.",
+          "Krem zabaglione wieńczy babki, cannoli i sfogliatelle."
+        ],
+        "el": [
+          "Το μαριτότσο είναι μαλακό, ελαφρώς γλυκό ψωμάκι, κομμένο στη μέση και γεμάτο άφθονη σαντιγί.",
+          "Η κρέμα δεν σκεπάζει τη γεύση της ζύμης, ψωμάκι και κρέμα ισορροπούν.",
+          "Κρέμα ζαμπαγιόνε ολοκληρώνει τα μπαμπά, τα κανόλι και τις σφολιατέλες."
+        ],
+        "tr": [
+          "Maritozzo yumuşak, hafif tatlı bir çöreğin ortadan kesilip bolca çırpılmış kremayla doldurulmasıdır.",
+          "Krema hamurun tadını bastırmaz; çörek ve krema dengede kalır.",
+          "Zabaione kreması babà, cannoli ve sfogliatelle'yi tamamlar."
+        ],
+        "nl": [
+          "De maritozzo is een zacht, licht zoet broodje, opengesneden en royaal gevuld met slagroom.",
+          "De room overstemt de smaak van het deeg niet, broodje en room blijven in balans.",
+          "Zabaglionecrème maakt de babà, cannoli en sfogliatelle af."
+        ],
+        "da": [
+          "Maritozzo er en blød, let sød bolle, skåret op og fyldt med rigeligt flødeskum.",
+          "Fløden overdøver ikke dejens smag, så bolle og creme er i balance.",
+          "Zabaionecreme fuldender babà, cannoli og sfogliatelle."
+        ],
+        "nb": [
+          "Maritozzo er en myk, lett søt bolle, delt og fylt med rikelig krem.",
+          "Kremen overdøver ikke smaken av deigen, så bolle og krem er i balanse.",
+          "Zabaionekrem fullfører babà, cannoli og sfogliatelle."
+        ],
+        "sv": [
+          "Maritozzon är en mjuk, lätt söt bulle, delad och fylld med rikligt med vispgrädde.",
+          "Grädden döljer inte degens smak, så bulle och grädde är i balans.",
+          "Zabaionekräm fulländar babà, cannoli och sfogliatelle."
+        ],
+        "fi": [
+          "Maritozzo on pehmeä, kevyesti makea pulla, joka halkaistaan ja täytetään runsaalla kermavaahdolla.",
+          "Kerma ei peitä taikinan makua, joten pulla ja kerma ovat tasapainossa.",
+          "Zabaione-kreemi viimeistelee babàt, cannolit ja sfogliatellet."
+        ]
+      },
+      "signature": {
+        "ko": "마리토초 콘 라 판나",
+        "en": "Maritozzo con la panna",
+        "ja": "マリトッツォ・コン・ラ・パンナ",
+        "zh-Hans": "奶油夹心面包（maritozzo）",
+        "zh-Hant": "奶油夾心麵包（maritozzo）",
+        "th": "มาริโตซโซไส้วิปครีม",
+        "vi": "Bánh maritozzo kem tươi",
+        "id": "Maritozzo isi krim",
+        "es": "Maritozzo con nata",
+        "fr": "Maritozzo à la crème",
+        "it": "Maritozzo con la panna",
+        "pt-BR": "Maritozzo com chantili",
+        "de": "Maritozzo mit Sahne",
+        "ru": "Маритоццо со сливками",
+        "cs": "Maritozzo se šlehačkou",
+        "pl": "Maritozzo z bitą śmietaną",
+        "el": "Μαριτότσο με σαντιγί",
+        "tr": "Kremalı maritozzo",
+        "nl": "Maritozzo met slagroom",
+        "da": "Maritozzo med flødeskum",
+        "nb": "Maritozzo med krem",
+        "sv": "Maritozzo med grädde",
+        "fi": "Maritozzo kermavaahdolla"
+      },
+      "sources": [
+        "https://travel.thewom.it/italia/lazio/roma/morbido-leggendario-e-pieno-di-panna.html",
+        "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7",
+        "https://www.theinfatuation.com/rome/reviews/pasticceria-regoli"
+      ]
+    },
+    {
+      "id": "rome-alle-carrette",
+      "language": "it",
+      "name": {
+        "it": "Alle Carrette",
+        "en": "Alle Carrette",
+        "ko": "알레 카레테",
+        "ja": "アッレ・カッレッテ"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "ko": "로마식 얇은 피자",
+        "en": "Roman thin-crust pizza",
+        "ja": "ローマ風薄焼きピッツァ",
+        "zh-Hans": "罗马薄底披萨",
+        "zh-Hant": "羅馬薄餅披薩",
+        "th": "พิซซาแป้งบางแบบโรมัน",
+        "vi": "Pizza đế mỏng kiểu Roma",
+        "id": "Pizza tipis ala Roma",
+        "es": "Pizza romana fina",
+        "fr": "Pizza romaine à pâte fine",
+        "it": "Pizza romana sottile",
+        "pt-BR": "Pizza romana de massa fina",
+        "de": "Dünne römische Pizza",
+        "ru": "Тонкая римская пицца",
+        "cs": "Tenká římská pizza",
+        "pl": "Cienka pizza rzymska",
+        "el": "Λεπτή ρωμαϊκή πίτσα",
+        "tr": "İnce hamurlu Roma pizzası",
+        "nl": "Dunne Romeinse pizza",
+        "da": "Tynd romersk pizza",
+        "nb": "Tynn romersk pizza",
+        "sv": "Tunn romersk pizza",
+        "fi": "Ohutpohjainen roomalainen pizza"
+      },
+      "symbol": "flame.fill",
+      "address": "Via della Madonna dei Monti 95, 00184 Roma",
+      "latitude": 41.893964,
+      "longitude": 12.4887171,
+      "family": "basic",
+      "depth": 3,
+      "kick": 3,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "얇고 바삭하며 가장자리가 그을린 전형적인 로마 피자에, 재료는 몇 가지만 올린다.",
+          "아기 아티초크 튀김이 특히 손꼽힌다.",
+          "수플리(쌀 크로켓)와 올리베 아스콜라네(다진 고기를 채운 올리브 튀김)도 좋은 평을 받는다."
+        ],
+        "en": [
+          "The pizza is classic Roman: thin and crisp with charred edges and only a few toppings.",
+          "The fried baby artichokes are singled out.",
+          "The supplì (fried rice balls) and olive ascolane (fried olives stuffed with minced meat) are also highly rated."
+        ],
+        "ja": [
+          "薄くてパリッとし縁が焦げた典型的なローマのピッツァで、具は数種類だけ。",
+          "小さなアーティチョークのフライが特に評判。",
+          "スップリ（ライスコロッケ）とオリーヴェ・アスコラーネ（ひき肉詰めオリーブのフライ）も評価が高い。"
+        ],
+        "zh-Hans": [
+          "典型的罗马披萨，薄而脆，边缘焦黑，配料只有几样。",
+          "炸小洋蓟尤其受推崇。",
+          "炸饭团（supplì）和阿斯科利炸橄榄（填肉末的炸橄榄）也评价很高。"
+        ],
+        "zh-Hant": [
+          "典型的羅馬披薩，薄而脆，邊緣焦黑，配料只有幾樣。",
+          "炸小朝鮮薊尤其受推崇。",
+          "炸飯糰（supplì）和阿斯科利炸橄欖（填肉末的炸橄欖）也評價很高。"
+        ],
+        "th": [
+          "พิซซาโรมันแบบคลาสสิก บางกรอบ ขอบไหม้เกรียม ใส่หน้าเพียงไม่กี่อย่าง",
+          "อาร์ติโชกอ่อนทอดได้รับคำชมเป็นพิเศษ",
+          "ซุปปลี (ข้าวปั้นทอด) และโอลีเวอัสโกลาเน (มะกอกยัดไส้เนื้อสับทอด) ก็ได้รับคำชมสูง"
+        ],
+        "vi": [
+          "Pizza kiểu Roma cổ điển: mỏng, giòn, mép cháy xém và chỉ có vài loại nhân.",
+          "Món atisô non chiên được khen nhiều nhất.",
+          "Supplì (cơm viên chiên) và olive ascolane (ô liu nhồi thịt băm chiên) cũng được đánh giá cao."
+        ],
+        "id": [
+          "Pizzanya khas Roma: tipis dan renyah dengan pinggiran gosong serta hanya sedikit topping.",
+          "Artichoke muda goreng paling dipuji.",
+          "Supplì (bola nasi goreng) dan olive ascolane (zaitun isi daging cincang goreng) juga dinilai tinggi."
+        ],
+        "es": [
+          "La pizza es romana clásica: fina y crujiente, con bordes tostados y pocos ingredientes.",
+          "Destacan las alcachofitas fritas.",
+          "Los supplì (croquetas de arroz) y las olive ascolane (aceitunas rellenas de carne y fritas) también están muy valorados."
+        ],
+        "fr": [
+          "La pizza est romaine classique : fine et croustillante, aux bords noircis, avec peu de garniture.",
+          "Les petits artichauts frits sont particulièrement salués.",
+          "Les supplì (boulettes de riz frites) et les olive ascolane (olives farcies de viande hachée et frites) sont aussi très appréciés."
+        ],
+        "it": [
+          "La pizza è romana classica: sottile e croccante, con i bordi abbrustoliti e pochi ingredienti.",
+          "Spiccano i carciofini fritti.",
+          "Anche supplì e olive ascolane sono tra i più apprezzati."
+        ],
+        "pt-BR": [
+          "A pizza é romana clássica: fina e crocante, com bordas tostadas e poucos ingredientes.",
+          "As alcachofrinhas fritas são as mais elogiadas.",
+          "Os supplì (bolinhos de arroz) e as olive ascolane (azeitonas recheadas de carne e fritas) também são muito bem avaliados."
+        ],
+        "de": [
+          "Die Pizza ist klassisch römisch: dünn und knusprig, mit angekohlten Rändern und wenigen Zutaten.",
+          "Die frittierten jungen Artischocken werden besonders hervorgehoben.",
+          "Auch Supplì (frittierte Reisbällchen) und Olive ascolane (mit Hackfleisch gefüllte, frittierte Oliven) werden hoch gelobt."
+        ],
+        "ru": [
+          "Пицца классическая римская: тонкая и хрустящая, с подгоревшими краями и немногими начинками.",
+          "Особо выделяют жареные молодые артишоки.",
+          "Суппли (жареные рисовые шарики) и оливы асколане (жареные оливки с мясным фаршем) тоже высоко ценят."
+        ],
+        "cs": [
+          "Pizza je klasicky římská: tenká a křupavá, s opečenými okraji a jen pár přísadami.",
+          "Vyzdvihují se smažené mladé artyčoky.",
+          "Vysoce hodnocené jsou i supplì (smažené rýžové kuličky) a olive ascolane (smažené olivy plněné mletým masem)."
+        ],
+        "pl": [
+          "Pizza jest klasycznie rzymska: cienka i chrupiąca, z przypalonymi brzegami i nielicznymi dodatkami.",
+          "Szczególnie chwalone są smażone młode karczochy.",
+          "Wysoko ocenia się też supplì (smażone kulki ryżowe) i olive ascolane (smażone oliwki nadziewane mięsem)."
+        ],
+        "el": [
+          "Η πίτσα είναι κλασική ρωμαϊκή: λεπτή και τραγανή, με καψαλισμένες άκρες και λίγα υλικά.",
+          "Ξεχωρίζουν οι τηγανητές μικρές αγκινάρες.",
+          "Τα σούπλι (τηγανητές μπάλες ρυζιού) και οι ελιές ασκολάνε (τηγανητές ελιές γεμιστές με κιμά) επαινούνται επίσης."
+        ],
+        "tr": [
+          "Pizza klasik Roma usulü: ince ve çıtır, kenarları kararmış ve az malzemeli.",
+          "Kızarmış bebek enginarlar özellikle öne çıkıyor.",
+          "Supplì (kızarmış pirinç topları) ve olive ascolane (kıymayla doldurulup kızartılmış zeytin) da çok beğeniliyor."
+        ],
+        "nl": [
+          "De pizza is klassiek Romeins: dun en krokant, met geblakerde randen en maar een paar ingrediënten.",
+          "De gefrituurde jonge artisjokken worden het meest geprezen.",
+          "Ook de supplì (gefrituurde rijstballetjes) en olive ascolane (gefrituurde olijven met gehakt) worden hoog gewaardeerd."
+        ],
+        "da": [
+          "Pizzaen er klassisk romersk: tynd og sprød med svedne kanter og kun få ingredienser.",
+          "De friturestegte små artiskokker fremhæves især.",
+          "Supplì (friterede risboller) og olive ascolane (friterede oliven fyldt med hakket kød) får også ros."
+        ],
+        "nb": [
+          "Pizzaen er klassisk romersk: tynn og sprø med svidde kanter og bare noen få ingredienser.",
+          "De frityrstekte små artisjokkene fremheves særlig.",
+          "Supplì (frityrstekte risboller) og olive ascolane (frityrstekte oliven fylt med kjøttdeig) får også mye skryt."
+        ],
+        "sv": [
+          "Pizzan är klassiskt romersk: tunn och krispig med svedda kanter och bara några få ingredienser.",
+          "De friterade små kronärtskockorna lyfts särskilt fram.",
+          "Supplì (friterade risbollar) och olive ascolane (friterade oliver fyllda med köttfärs) får också höga betyg."
+        ],
+        "fi": [
+          "Pizza on klassisesti roomalainen: ohut ja rapea, reunat hiiltyneet ja täytteitä vain muutama.",
+          "Friteeratut pienet artisokat nostetaan erityisesti esiin.",
+          "Myös supplì (friteeratut riisipallot) ja olive ascolane (jauhelihalla täytetyt friteeratut oliivit) saavat kiitosta."
+        ]
+      },
+      "signature": {
+        "ko": "피자 디아볼라",
+        "en": "Pizza diavola",
+        "ja": "ピッツァ・ディアボラ",
+        "zh-Hans": "辣味萨拉米披萨",
+        "zh-Hant": "辣味薩拉米披薩",
+        "th": "พิซซาดิอาโวลา",
+        "vi": "Pizza diavola",
+        "id": "Pizza diavola",
+        "es": "Pizza diavola",
+        "fr": "Pizza diavola",
+        "it": "Pizza diavola",
+        "pt-BR": "Pizza diavola",
+        "de": "Pizza Diavola",
+        "ru": "Пицца дьявола",
+        "cs": "Pizza diavola",
+        "pl": "Pizza diavola",
+        "el": "Πίτσα ντιάβολα",
+        "tr": "Diavola pizza",
+        "nl": "Pizza diavola",
+        "da": "Pizza diavola",
+        "nb": "Pizza diavola",
+        "sv": "Pizza diavola",
+        "fi": "Pizza diavola"
+      },
+      "sources": [
+        "https://www.timeout.com/rome/restaurants/alle-carrette",
+        "https://www.timeout.com/rome/restaurants/best-pizza-in-rome",
+        "https://wantedinrome.com/yellowpage/alle-carrette.html"
+      ]
     }
   ]
 }
