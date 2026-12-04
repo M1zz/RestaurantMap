@@ -793,6 +793,415 @@
         "https://www.kanazawa-kankoukyoukai.or.jp/article/detail_490.html",
         "https://rurubu.jp/andmore/spot/80016661"
       ]
+    },
+    {
+      "id": "kanazawa-restaurant-jiyuken",
+      "language": "ja",
+      "name": {
+        "ja": "レストラン 自由軒",
+        "en": "Restaurant Jiyuken",
+        "ko": "레스토랑 지유켄"
+      },
+      "city": {
+        "ko": "가나자와",
+        "en": "Kanazawa",
+        "ja": "金沢",
+        "zh-Hans": "金泽",
+        "zh-Hant": "金澤",
+        "th": "คานาซาวะ",
+        "vi": "Kanazawa",
+        "id": "Kanazawa",
+        "es": "Kanazawa",
+        "fr": "Kanazawa",
+        "it": "Kanazawa",
+        "pt-BR": "Kanazawa",
+        "de": "Kanazawa",
+        "ru": "Канадзава",
+        "cs": "Kanazawa",
+        "pl": "Kanazawa",
+        "el": "Καναζάβα",
+        "tr": "Kanazawa",
+        "nl": "Kanazawa",
+        "da": "Kanazawa",
+        "nb": "Kanazawa",
+        "sv": "Kanazawa",
+        "fi": "Kanazawa"
+      },
+      "cuisine": {
+        "ko": "경양식",
+        "en": "Yoshoku (Japanese-style Western food)",
+        "ja": "洋食",
+        "zh-Hans": "日式西餐",
+        "zh-Hant": "日式西餐",
+        "th": "อาหารตะวันตกสไตล์ญี่ปุ่น (โยโชกุ)",
+        "vi": "Món Âu kiểu Nhật (yoshoku)",
+        "id": "Masakan Barat ala Jepang (yoshoku)",
+        "es": "Yoshoku (cocina occidental a la japonesa)",
+        "fr": "Yoshoku (cuisine occidentale à la japonaise)",
+        "it": "Yoshoku (cucina occidentale alla giapponese)",
+        "pt-BR": "Yoshoku (comida ocidental à japonesa)",
+        "de": "Yoshoku (westliche Küche auf japanische Art)",
+        "ru": "Ёсёку (западная кухня по-японски)",
+        "cs": "Jóšoku (západní kuchyně po japonsku)",
+        "pl": "Yoshoku (kuchnia zachodnia po japońsku)",
+        "el": "Γιοσόκου (δυτική κουζίνα με ιαπωνικό τρόπο)",
+        "tr": "Yoshoku (Japon usulü Batı yemekleri)",
+        "nl": "Yoshoku (westers eten op Japanse wijze)",
+        "da": "Yoshoku (vestlig mad på japansk vis)",
+        "nb": "Yoshoku (vestlig mat på japansk vis)",
+        "sv": "Yoshoku (västerländsk mat på japanskt vis)",
+        "fi": "Yoshoku (länsimainen ruoka japanilaiseen tapaan)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "石川県金沢市東山1-6-6",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "오므라이스는 간장으로 맛을 낸 밥을 얇게 부친 달걀로 감싼다.",
+          "밥 속에는 달고 짭짤한 소스에 천천히 졸인 소고기와 돼지고기가 들어 있다.",
+          "예부터 내려온 조리법으로 만드는 요리는 모두 옛 맛이 난다."
+        ],
+        "en": [
+          "The omurice wraps soy-sauce-seasoned rice in a thin omelet.",
+          "The rice holds beef and pork slowly simmered in a sweet-savory sauce.",
+          "Dishes made by old-fashioned methods all taste nostalgic."
+        ],
+        "ja": [
+          "オムライスは醤油ベースのごはんを薄焼き卵で包む。",
+          "ごはんには甘辛いソースでじっくり煮込んだ牛肉と豚肉が入る。",
+          "昔ながらの調理法で作る料理は、どれも懐かしい味わい。"
+        ],
+        "zh-Hans": [
+          "蛋包饭用薄蛋皮包着酱油调味的米饭。",
+          "米饭里有用甜咸酱汁慢炖的牛肉和猪肉。",
+          "按老做法烹制的菜都带着怀旧的味道。"
+        ],
+        "zh-Hant": [
+          "蛋包飯用薄蛋皮包著醬油調味的米飯。",
+          "米飯裡有用甜鹹醬汁慢燉的牛肉和豬肉。",
+          "按老做法烹製的菜都帶著懷舊的味道。"
+        ],
+        "th": [
+          "ข้าวห่อไข่ใช้ข้าวปรุงรสโชยุห่อด้วยไข่ทอดแผ่นบาง",
+          "ในข้าวมีเนื้อวัวและหมูที่เคี่ยวช้าๆ ในซอสหวานเค็ม",
+          "อาหารที่ทำด้วยวิธีดั้งเดิมล้วนมีรสชาติชวนคิดถึง"
+        ],
+        "vi": [
+          "Cơm trứng gói cơm nêm xì dầu trong lớp trứng tráng mỏng.",
+          "Trong cơm có thịt bò và thịt heo hầm chậm trong sốt mặn ngọt.",
+          "Các món nấu theo cách xưa đều mang vị hoài niệm."
+        ],
+        "id": [
+          "Omurice-nya membungkus nasi berbumbu kecap asin dengan telur dadar tipis.",
+          "Di dalam nasi ada daging sapi dan babi yang dimasak perlahan dalam saus manis gurih.",
+          "Masakan yang dibuat dengan cara lama semuanya terasa nostalgis."
+        ],
+        "es": [
+          "El omurice envuelve arroz sazonado con soja en una tortilla fina.",
+          "El arroz lleva ternera y cerdo guisados a fuego lento en salsa agridulce salada.",
+          "Los platos hechos a la antigua saben todos a nostalgia."
+        ],
+        "fr": [
+          "L'omurice enveloppe un riz assaisonné à la sauce soja dans une fine omelette.",
+          "Le riz contient du bœuf et du porc mijotés longuement dans une sauce sucrée-salée.",
+          "Les plats préparés à l'ancienne ont tous un goût nostalgique."
+        ],
+        "it": [
+          "L'omurice avvolge riso condito con salsa di soia in una frittata sottile.",
+          "Nel riso ci sono manzo e maiale stufati a lungo in una salsa agrodolce salata.",
+          "I piatti fatti alla vecchia maniera hanno tutti un sapore nostalgico."
+        ],
+        "pt-BR": [
+          "O omurice envolve arroz temperado com shoyu numa omelete fina.",
+          "No arroz há carne bovina e suína cozidas devagar em molho agridoce salgado.",
+          "Os pratos feitos à moda antiga têm todos um sabor nostálgico."
+        ],
+        "de": [
+          "Das Omurice hüllt mit Sojasauce gewürzten Reis in ein dünnes Omelett.",
+          "Im Reis stecken Rind- und Schweinefleisch, langsam in süß-salziger Sauce geschmort.",
+          "Die nach alter Art zubereiteten Gerichte schmecken alle nostalgisch."
+        ],
+        "ru": [
+          "Омурайсу — рис, приправленный соевым соусом, в тонком омлете.",
+          "В рисе — говядина и свинина, долго тушённые в сладко-солёном соусе.",
+          "Блюда по старинным рецептам имеют ностальгический вкус."
+        ],
+        "cs": [
+          "Omurice balí rýži ochucenou sójovou omáčkou do tenké omelety.",
+          "V rýži je hovězí a vepřové pomalu dušené ve sladkoslané omáčce.",
+          "Jídla připravená postaru chutnají nostalgicky."
+        ],
+        "pl": [
+          "Omurice to ryż doprawiony sosem sojowym zawinięty w cienki omlet.",
+          "W ryżu jest wołowina i wieprzowina długo duszone w słodko-słonym sosie.",
+          "Dania robione po staremu mają nostalgiczny smak."
+        ],
+        "el": [
+          "Το ομουράισου τυλίγει ρύζι με σόγια σε λεπτή ομελέτα.",
+          "Μέσα στο ρύζι υπάρχουν μοσχάρι και χοιρινό σιγομαγειρεμένα σε γλυκοαλμυρή σάλτσα.",
+          "Τα πιάτα που γίνονται με τον παλιό τρόπο έχουν όλα νοσταλγική γεύση."
+        ],
+        "tr": [
+          "Omurice, soya soslu pilavı ince bir omlete sarar.",
+          "Pilavın içinde tatlı-tuzlu sosta ağır ağır pişmiş dana ve domuz eti var.",
+          "Eski usulle yapılan yemeklerin hepsinin tadı nostaljik."
+        ],
+        "nl": [
+          "De omurice wikkelt met sojasaus gekruide rijst in een dunne omelet.",
+          "In de rijst zitten rund- en varkensvlees, langzaam gestoofd in zoet-zoute saus.",
+          "Gerechten op de oude manier bereid smaken allemaal nostalgisch."
+        ],
+        "da": [
+          "Omuricen pakker sojakrydret ris ind i en tynd omelet.",
+          "I risen er okse- og svinekød, langtidssimret i sødsalt sauce.",
+          "Retter lavet på gammeldags vis smager alle nostalgisk."
+        ],
+        "nb": [
+          "Omuricen pakker soyakrydret ris inn i en tynn omelett.",
+          "I risen er storfe- og svinekjøtt, langtidskokt i søtsalt saus.",
+          "Retter laget på gammelmåten smaker alle nostalgisk."
+        ],
+        "sv": [
+          "Omuricen sveper sojasmaksatt ris i en tunn omelett.",
+          "I riset finns nöt- och fläskkött, långsamt kokat i sötsalt sås.",
+          "Rätter lagade på gammalt vis smakar alla nostalgiskt."
+        ],
+        "fi": [
+          "Omurice käärii soijalla maustetun riisin ohueen munakkaaseen.",
+          "Riisissä on makeansuolaisessa kastikkeessa hitaasti haudutettua naudan- ja porsaanlihaa.",
+          "Vanhaan tapaan tehdyt ruoat maistuvat kaikki nostalgisilta."
+        ]
+      },
+      "signature": {
+        "ko": "간장 오므라이스",
+        "en": "Soy-sauce omurice",
+        "ja": "醤油ベースのオムライス",
+        "zh-Hans": "酱油风味蛋包饭",
+        "zh-Hant": "醬油風味蛋包飯",
+        "th": "ข้าวห่อไข่รสโชยุ",
+        "vi": "Cơm trứng vị xì dầu",
+        "id": "Omurice rasa kecap asin",
+        "es": "Omurice de soja",
+        "fr": "Omurice à la sauce soja",
+        "it": "Omurice alla salsa di soia",
+        "pt-BR": "Omurice de shoyu",
+        "de": "Sojasaucen-Omurice",
+        "ru": "Омурайсу с соевым соусом",
+        "cs": "Omurice se sójovou omáčkou",
+        "pl": "Omurice z sosem sojowym",
+        "el": "Ομουράισου με σόγια",
+        "tr": "Soya soslu omurice",
+        "nl": "Omurice met sojasaus",
+        "da": "Omurice med sojasauce",
+        "nb": "Omurice med soyasaus",
+        "sv": "Omurice med soja",
+        "fi": "Soijainen omurice"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80016581",
+        "https://tabelog.com/matome/32353/",
+        "https://tabelog.com/en/ishikawa/A1701/A170101/17000065/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kanazawa-morihachi-honten",
+      "language": "ja",
+      "name": {
+        "ja": "加賀藩御用菓子司 森八 本店",
+        "en": "Morihachi Honten",
+        "ko": "모리하치 본점"
+      },
+      "city": {
+        "ko": "가나자와",
+        "en": "Kanazawa",
+        "ja": "金沢",
+        "zh-Hans": "金泽",
+        "zh-Hant": "金澤",
+        "th": "คานาซาวะ",
+        "vi": "Kanazawa",
+        "id": "Kanazawa",
+        "es": "Kanazawa",
+        "fr": "Kanazawa",
+        "it": "Kanazawa",
+        "pt-BR": "Kanazawa",
+        "de": "Kanazawa",
+        "ru": "Канадзава",
+        "cs": "Kanazawa",
+        "pl": "Kanazawa",
+        "el": "Καναζάβα",
+        "tr": "Kanazawa",
+        "nl": "Kanazawa",
+        "da": "Kanazawa",
+        "nb": "Kanazawa",
+        "sv": "Kanazawa",
+        "fi": "Kanazawa"
+      },
+      "cuisine": {
+        "ko": "화과자",
+        "en": "Wagashi (Japanese sweets)",
+        "ja": "和菓子",
+        "zh-Hans": "日式和果子",
+        "zh-Hant": "日式和菓子",
+        "th": "ขนมญี่ปุ่น (วากาชิ)",
+        "vi": "Bánh kẹo Nhật (wagashi)",
+        "id": "Kue tradisional Jepang (wagashi)",
+        "es": "Dulces japoneses (wagashi)",
+        "fr": "Pâtisserie japonaise (wagashi)",
+        "it": "Dolci giapponesi (wagashi)",
+        "pt-BR": "Doces japoneses (wagashi)",
+        "de": "Japanische Süßwaren (Wagashi)",
+        "ru": "Японские сладости (вагаси)",
+        "cs": "Japonské cukrovinky (wagaši)",
+        "pl": "Japońskie słodycze (wagashi)",
+        "el": "Ιαπωνικά γλυκά (βαγκάσι)",
+        "tr": "Japon tatlıları (wagashi)",
+        "nl": "Japanse zoetigheden (wagashi)",
+        "da": "Japanske søde sager (wagashi)",
+        "nb": "Japanske søtsaker (wagashi)",
+        "sv": "Japanska sötsaker (wagashi)",
+        "fi": "Japanilaiset makeiset (wagashi)"
+      },
+      "symbol": "birthday.cake",
+      "address": "石川県金沢市大手町10-15",
+      "latitude": 36.5694453,
+      "longitude": 136.6639107,
+      "family": "sweet",
+      "depth": 2,
+      "kick": 1,
+      "axes": {
+        "sweetness": 3,
+        "heaviness": 1.5,
+        "acidity": 1
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "조세이덴은 도쿠시마 특산 아와 와산본 설탕과 호쿠리쿠 찹쌀가루로 만든 라쿠간이다.",
+          "단맛이 은은하고 맛에 깊이가 있다."
+        ],
+        "en": [
+          "Choseiden is a rakugan made from Awa wasanbon sugar from Tokushima and Hokuriku glutinous rice flour.",
+          "Its sweetness is refined, and the flavor has depth."
+        ],
+        "ja": [
+          "長生殿は徳島特産の阿波和三盆糖と北陸のもち米粉を使った落雁。",
+          "上品な甘さで、深みのある味わい。"
+        ],
+        "zh-Hans": [
+          "长生殿是用德岛特产阿波和三盆糖和北陆糯米粉做的落雁。",
+          "甜味清雅，味道有深度。"
+        ],
+        "zh-Hant": [
+          "長生殿是用德島特產阿波和三盆糖和北陸糯米粉做的落雁。",
+          "甜味清雅，味道有深度。"
+        ],
+        "th": [
+          "โจเซเด็นคือขนมราคุกังทำจากน้ำตาลวาซังบงอาวะของโทคุชิมะและแป้งข้าวเหนียวโฮคุริคุ",
+          "หวานอย่างละมุนและมีรสลึก"
+        ],
+        "vi": [
+          "Choseiden là bánh rakugan làm từ đường wasanbon Awa đặc sản Tokushima và bột nếp Hokuriku.",
+          "Vị ngọt thanh nhã và có chiều sâu."
+        ],
+        "id": [
+          "Choseiden adalah rakugan dari gula wasanbon Awa khas Tokushima dan tepung ketan Hokuriku.",
+          "Manisnya halus dan rasanya dalam."
+        ],
+        "es": [
+          "El Choseiden es un rakugan de azúcar wasanbon de Awa (Tokushima) y harina de arroz glutinoso de Hokuriku.",
+          "Su dulzor es delicado y el sabor tiene profundidad."
+        ],
+        "fr": [
+          "Le Choseiden est un rakugan au sucre wasanbon d'Awa (Tokushima) et à la farine de riz gluant du Hokuriku.",
+          "Sa douceur est délicate et sa saveur profonde."
+        ],
+        "it": [
+          "Il Choseiden è un rakugan con zucchero wasanbon di Awa (Tokushima) e farina di riso glutinoso dello Hokuriku.",
+          "La dolcezza è raffinata e il sapore profondo."
+        ],
+        "pt-BR": [
+          "O Choseiden é um rakugan de açúcar wasanbon de Awa (Tokushima) e farinha de arroz glutinoso de Hokuriku.",
+          "A doçura é delicada e o sabor tem profundidade."
+        ],
+        "de": [
+          "Choseiden ist ein Rakugan aus Awa-Wasanbon-Zucker aus Tokushima und Klebreismehl aus Hokuriku.",
+          "Die Süße ist fein, der Geschmack hat Tiefe."
+        ],
+        "ru": [
+          "Тёсэйдэн — ракуган из сахара васамбон Ава (Токусима) и клейкой рисовой муки Хокурику.",
+          "Сладость утончённая, вкус глубокий."
+        ],
+        "cs": [
+          "Čóseiden je rakugan z cukru wasanbon z Awy (Tokušima) a lepkavé rýžové mouky z Hokuriku.",
+          "Sladkost je jemná a chuť má hloubku."
+        ],
+        "pl": [
+          "Chōseiden to rakugan z cukru wasanbon z Awy (Tokushima) i mąki z kleistego ryżu z Hokuriku.",
+          "Słodycz jest subtelna, a smak głęboki."
+        ],
+        "el": [
+          "Το Τσοσέιντεν είναι ρακουγκάν από ζάχαρη ουασανμπόν Άουα (Τοκουσίμα) και αλεύρι κολλώδους ρυζιού Χοκουρίκου.",
+          "Η γλύκα είναι φίνα και η γεύση έχει βάθος."
+        ],
+        "tr": [
+          "Choseiden, Tokushima'nın Awa wasanbon şekeri ve Hokuriku yapışkan pirinç unuyla yapılan bir rakugan'dır.",
+          "Tatlılığı zarif, lezzeti derindir."
+        ],
+        "nl": [
+          "Choseiden is een rakugan van Awa-wasanbonsuiker uit Tokushima en kleefrijstmeel uit Hokuriku.",
+          "De zoetheid is verfijnd en de smaak heeft diepte."
+        ],
+        "da": [
+          "Choseiden er en rakugan af Awa-wasanbon-sukker fra Tokushima og klæbrismel fra Hokuriku.",
+          "Sødmen er fin, og smagen har dybde."
+        ],
+        "nb": [
+          "Choseiden er en rakugan av Awa-wasanbon-sukker fra Tokushima og klebrismel fra Hokuriku.",
+          "Sødmen er fin, og smaken har dybde."
+        ],
+        "sv": [
+          "Choseiden är en rakugan av Awa-wasanbonsocker från Tokushima och klibbrismjöl från Hokuriku.",
+          "Sötman är fin och smaken har djup."
+        ],
+        "fi": [
+          "Choseiden on rakugan, joka tehdään Tokushiman Awa-wasanbon-sokerista ja Hokurikun tahmeasta riisijauhosta.",
+          "Makeus on hienostunut ja maku syvä."
+        ]
+      },
+      "signature": {
+        "ko": "조세이덴 (라쿠간)",
+        "en": "Choseiden (rakugan pressed sugar sweet)",
+        "ja": "長生殿",
+        "zh-Hans": "长生殿（落雁）",
+        "zh-Hant": "長生殿（落雁）",
+        "th": "โจเซเด็น (ขนมราคุกัง)",
+        "vi": "Choseiden (bánh rakugan)",
+        "id": "Choseiden (rakugan)",
+        "es": "Choseiden (rakugan)",
+        "fr": "Choseiden (rakugan)",
+        "it": "Choseiden (rakugan)",
+        "pt-BR": "Choseiden (rakugan)",
+        "de": "Choseiden (Rakugan)",
+        "ru": "Тёсэйдэн (ракуган)",
+        "cs": "Čóseiden (rakugan)",
+        "pl": "Chōseiden (rakugan)",
+        "el": "Τσοσέιντεν (ρακουγκάν)",
+        "tr": "Choseiden (rakugan)",
+        "nl": "Choseiden (rakugan)",
+        "da": "Choseiden (rakugan)",
+        "nb": "Choseiden (rakugan)",
+        "sv": "Choseiden (rakugan)",
+        "fi": "Choseiden (rakugan)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80016564",
+        "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50898.html",
+        "https://tabelog.com/en/ishikawa/A1701/A170101/17006809/dtlrvwlst/"
+      ]
     }
   ]
 }
