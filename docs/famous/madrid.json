@@ -1,6 +1,10 @@
 {
   "city": "madrid",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 40.4168,
+    "longitude": -3.7038
+  },
   "places": [
     {
       "id": "madrid-sobrino-de-botin",
@@ -434,6 +438,1456 @@
         "https://www.madridcitytourism.com/en/points-of-interest/casa-lucio",
         "https://www.frommers.com/destinations/madrid/restaurants/casa-lucio",
         "https://www.hola.com/cocina/noticias/20250609836440/mejores-huevos-fritos-con-patatas/"
+      ]
+    },
+    {
+      "id": "madrid-chocolateria-san-gines",
+      "language": "es",
+      "name": {
+        "es": "Chocolatería San Ginés",
+        "en": "Chocolatería San Ginés",
+        "ko": "초콜라테리아 산 히네스"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "초콜릿 · 추로스 가게",
+        "en": "Chocolate and churros café",
+        "ja": "チョコラテリア（チョコレートとチュロス）",
+        "zh-Hans": "巧克力吉拿棒店",
+        "zh-Hant": "巧克力吉拿棒店",
+        "th": "ร้านช็อกโกแลตและชูโรส",
+        "vi": "Quán sô-cô-la và churros",
+        "id": "Kedai cokelat dan churros",
+        "es": "Chocolatería",
+        "fr": "Chocolaterie (churros)",
+        "it": "Cioccolateria (churros)",
+        "pt-BR": "Chocolateria (churros)",
+        "de": "Schokoladencafé (Churros)",
+        "ru": "Шоколадная (чуррос)",
+        "cs": "Čokoládovna (churros)",
+        "pl": "Pijalnia czekolady (churros)",
+        "el": "Σοκολατερί (τσούρος)",
+        "tr": "Çikolata ve churros kafesi",
+        "nl": "Chocolaterie (churros)",
+        "da": "Chokoladecafé (churros)",
+        "nb": "Sjokoladekafé (churros)",
+        "sv": "Chokladkafé (churros)",
+        "fi": "Suklaakahvila (churrot)"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "Pasadizo de San Ginés, 5 - Madrid",
+      "latitude": 40.4167707,
+      "longitude": -3.706803,
+      "family": "sweet",
+      "depth": 3.5,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 3.5
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "초콜릿은 진하고 향긋하다.",
+          "마드리드에서 흔한 고리 모양과 달리 이곳 추로스는 곧은 막대 모양이다."
+        ],
+        "en": [
+          "The chocolate is thick and fragrant.",
+          "Unlike the loop-shaped churros common in Madrid, the ones here are straight sticks."
+        ],
+        "ja": [
+          "チョコレートは濃厚で香りがよい。",
+          "マドリードで一般的な輪の形と違い、ここのチュロスはまっすぐな棒状だ。"
+        ],
+        "zh-Hans": [
+          "巧克力浓稠而芳香。",
+          "与马德里常见的环形吉拿棒不同，这里的是笔直的长条。"
+        ],
+        "zh-Hant": [
+          "巧克力濃稠而芳香。",
+          "與馬德里常見的環形吉拿棒不同，這裡的是筆直的長條。"
+        ],
+        "th": [
+          "ช็อกโกแลตข้นและหอม",
+          "ต่างจากชูโรสรูปห่วงที่พบทั่วไปในมาดริด ที่นี่เป็นแท่งตรง"
+        ],
+        "vi": [
+          "Sô-cô-la đặc và thơm.",
+          "Khác với churros hình vòng phổ biến ở Madrid, churros ở đây là thanh thẳng."
+        ],
+        "id": [
+          "Cokelatnya kental dan harum.",
+          "Berbeda dengan churros berbentuk lingkaran yang umum di Madrid, churros di sini berbentuk batang lurus."
+        ],
+        "es": [
+          "El chocolate es denso y aromático.",
+          "A diferencia de los churros en forma de lazo, habituales en Madrid, aquí son rectos."
+        ],
+        "fr": [
+          "Le chocolat est épais et parfumé.",
+          "Contrairement aux churros en boucle courants à Madrid, ceux d'ici sont des bâtons droits."
+        ],
+        "it": [
+          "La cioccolata è densa e profumata.",
+          "A differenza dei churros ad anello diffusi a Madrid, qui sono bastoncini dritti."
+        ],
+        "pt-BR": [
+          "O chocolate é denso e perfumado.",
+          "Ao contrário dos churros em forma de laço comuns em Madri, aqui eles são retos."
+        ],
+        "de": [
+          "Die Schokolade ist dick und duftend.",
+          "Anders als die in Madrid üblichen schleifenförmigen Churros sind sie hier gerade Stangen."
+        ],
+        "ru": [
+          "Шоколад густой и ароматный.",
+          "В отличие от привычных в Мадриде чуррос-петелек, здесь они прямые."
+        ],
+        "cs": [
+          "Čokoláda je hustá a voňavá.",
+          "Na rozdíl od smyčkovitých churros běžných v Madridu jsou zdejší rovné tyčinky."
+        ],
+        "pl": [
+          "Czekolada jest gęsta i aromatyczna.",
+          "W przeciwieństwie do popularnych w Madrycie churros w kształcie pętli, tutaj są proste."
+        ],
+        "el": [
+          "Η σοκολάτα είναι πηχτή και αρωματική.",
+          "Σε αντίθεση με τα συνηθισμένα στη Μαδρίτη τσούρος σε σχήμα θηλιάς, εδώ είναι ίσια ραβδάκια."
+        ],
+        "tr": [
+          "Çikolata koyu kıvamlı ve kokuludur.",
+          "Madrid'de yaygın olan halka biçimli churros'un aksine buradakiler düz çubuktur."
+        ],
+        "nl": [
+          "De chocolade is dik en geurig.",
+          "Anders dan de in Madrid gebruikelijke lusvormige churros zijn ze hier recht."
+        ],
+        "da": [
+          "Chokoladen er tyk og duftende.",
+          "I modsætning til de løkkeformede churros, der er almindelige i Madrid, er de her lige stænger."
+        ],
+        "nb": [
+          "Sjokoladen er tykk og duftende.",
+          "I motsetning til de løkkeformede churrosene som er vanlige i Madrid, er de her rette pinner."
+        ],
+        "sv": [
+          "Chokladen är tjock och doftande.",
+          "Till skillnad från de öglformade churros som är vanliga i Madrid är de här raka pinnar."
+        ],
+        "fi": [
+          "Suklaa on paksua ja tuoksuvaa.",
+          "Toisin kuin Madridissa tavalliset silmukan muotoiset churrot, täällä ne ovat suoria tikkuja."
+        ]
+      },
+      "signature": {
+        "ko": "추로스와 초콜라테",
+        "en": "Churros with hot chocolate",
+        "ja": "チュロスとホットチョコレート",
+        "zh-Hans": "吉拿棒配热巧克力",
+        "zh-Hant": "吉拿棒配熱巧克力",
+        "th": "ชูโรสกับช็อกโกแลตร้อน",
+        "vi": "Churros chấm sô-cô-la nóng",
+        "id": "Churros dengan cokelat panas",
+        "es": "Chocolate con churros",
+        "fr": "Churros et chocolat chaud",
+        "it": "Churros con cioccolata calda",
+        "pt-BR": "Churros com chocolate quente",
+        "de": "Churros mit heißer Schokolade",
+        "ru": "Чуррос с горячим шоколадом",
+        "cs": "Churros s horkou čokoládou",
+        "pl": "Churros z gorącą czekoladą",
+        "el": "Τσούρος με ζεστή σοκολάτα",
+        "tr": "Sıcak çikolatalı churros",
+        "nl": "Churros met warme chocolade",
+        "da": "Churros med varm chokolade",
+        "nb": "Churros med varm sjokolade",
+        "sv": "Churros med varm choklad",
+        "fi": "Churrot ja kuuma suklaa"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/puntos-de-interes/chocolateria-de-san-gines",
+        "https://www.hosteltur.com/madrid-responde/es/churros-chocolate-madrid",
+        "https://www.madridcitytourism.com/editorial/churros-con-chocolate-receta-san-gines-madrid",
+        "https://okdiario.com/coolthelifestyle/lifestyle/churrerias-madrid-churros-porras-chocolaterias-900231/amp"
+      ]
+    },
+    {
+      "id": "madrid-taberna-la-bola",
+      "language": "es",
+      "name": {
+        "es": "Taberna La Bola",
+        "en": "Taberna La Bola",
+        "ko": "타베르나 라 볼라"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "마드리드 전통 선술집 · 코시도",
+        "en": "Traditional Madrid tavern (cocido)",
+        "ja": "マドリードの伝統的な居酒屋（コシード）",
+        "zh-Hans": "马德里传统小酒馆（炖菜）",
+        "zh-Hant": "馬德里傳統小酒館（燉菜）",
+        "th": "ร้านอาหารดั้งเดิมของมาดริด (โกซีโด)",
+        "vi": "Quán rượu truyền thống Madrid (cocido)",
+        "id": "Kedai tradisional Madrid (cocido)",
+        "es": "Taberna castiza (cocido)",
+        "fr": "Taverne madrilène traditionnelle (cocido)",
+        "it": "Taverna tradizionale madrilena (cocido)",
+        "pt-BR": "Taberna tradicional madrilenha (cozido)",
+        "de": "Traditionelle Madrider Taverne (Cocido)",
+        "ru": "Традиционная мадридская таверна (косидо)",
+        "cs": "Tradiční madridská taverna (cocido)",
+        "pl": "Tradycyjna madrycka tawerna (cocido)",
+        "el": "Παραδοσιακή ταβέρνα της Μαδρίτης (κοθίδο)",
+        "tr": "Geleneksel Madrid meyhanesi (cocido)",
+        "nl": "Traditionele Madrileense taverne (cocido)",
+        "da": "Traditionel Madrid-taverna (cocido)",
+        "nb": "Tradisjonell Madrid-taverna (cocido)",
+        "sv": "Traditionell Madridtaverna (cocido)",
+        "fi": "Perinteinen madridilainen taverna (cocido)"
+      },
+      "symbol": "fork.knife",
+      "address": "Calle de la Bola, 5 - Madrid",
+      "latitude": 40.4199972,
+      "longitude": -3.7105112,
+      "family": "basic",
+      "depth": 4.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "사람마다 따로 토기 냄비에 담아 참나무 숯불 위에서 네 시간 동안 약한 불로 끓인다.",
+          "병아리콩 · 송아지 정강이 · 햄 뼈 · 닭 · 초리소가 들어간 묵직한 스튜다.",
+          "국물이 훌륭하고 고기 건더기(프링가)는 부드럽다."
+        ],
+        "en": [
+          "Each portion simmers for four hours in its own clay pot over holm-oak charcoal.",
+          "It is a hefty stew of chickpeas, veal shank, ham bone, chicken and chorizo.",
+          "The broth is excellent and the meats (the pringá) are tender."
+        ],
+        "ja": [
+          "一人分ずつ土鍋に入れ、トキワガシの炭火で四時間とろ火で煮込む。",
+          "ひよこ豆・仔牛のすね肉・ハムの骨・鶏肉・チョリソが入った重厚な煮込みだ。",
+          "スープは見事で、肉の具（プリンガ）は柔らかい。"
+        ],
+        "zh-Hans": [
+          "每份装在单独的陶罐里，放在圣栎木炭上小火炖四个小时。",
+          "这是一道用鹰嘴豆、小牛腱、火腿骨、鸡肉和西班牙辣香肠炖成的厚重炖菜。",
+          "汤头出色，肉料（pringá）软嫩。"
+        ],
+        "zh-Hant": [
+          "每份裝在單獨的陶罐裡，放在聖櫟木炭上小火燉四個小時。",
+          "這是一道用鷹嘴豆、小牛腱、火腿骨、雞肉和西班牙辣香腸燉成的厚重燉菜。",
+          "湯頭出色，肉料（pringá）軟嫩。"
+        ],
+        "th": [
+          "แต่ละที่ตุ๋นในหม้อดินเผาของตัวเองบนถ่านไม้โอ๊กด้วยไฟอ่อนนานสี่ชั่วโมง",
+          "เป็นสตูเข้มข้นที่ใส่ถั่วลูกไก่ หน้าแข้งลูกวัว กระดูกแฮม ไก่ และโชริโซ",
+          "น้ำซุปยอดเยี่ยม และเนื้อสัตว์ (ปริงกา) นุ่ม"
+        ],
+        "vi": [
+          "Mỗi phần được hầm lửa nhỏ bốn tiếng trong nồi đất riêng trên than gỗ sồi.",
+          "Đây là món hầm đậm đà gồm đậu gà, bắp bê, xương giăm bông, gà và chorizo.",
+          "Nước dùng tuyệt hảo và phần thịt (pringá) mềm."
+        ],
+        "id": [
+          "Setiap porsi dimasak perlahan selama empat jam dalam periuk tanah liat sendiri di atas arang kayu ek.",
+          "Ini semur yang mantap berisi buncis, betis sapi muda, tulang ham, ayam, dan chorizo.",
+          "Kuahnya luar biasa dan dagingnya (pringá) empuk."
+        ],
+        "es": [
+          "Cada ración se cocina a fuego lento cuatro horas en su propio puchero de barro sobre carbón de encina.",
+          "Es un guiso contundente de garbanzos, morcillo de ternera, hueso de jamón, pollo y chorizo.",
+          "El caldo es excelente y la pringá, tierna."
+        ],
+        "fr": [
+          "Chaque portion mijote quatre heures dans son propre pot en terre sur du charbon de chêne vert.",
+          "C'est un ragoût copieux de pois chiches, jarret de veau, os de jambon, poulet et chorizo.",
+          "Le bouillon est excellent et les viandes (la pringá) sont tendres."
+        ],
+        "it": [
+          "Ogni porzione cuoce a fuoco lento per quattro ore nella sua pentola di coccio sul carbone di leccio.",
+          "È uno stufato sostanzioso di ceci, stinco di vitello, osso di prosciutto, pollo e chorizo.",
+          "Il brodo è eccellente e le carni (la pringá) sono tenere."
+        ],
+        "pt-BR": [
+          "Cada porção cozinha em fogo baixo por quatro horas em sua própria panela de barro sobre carvão de azinheira.",
+          "É um cozido robusto de grão-de-bico, músculo de vitela, osso de presunto, frango e chouriço.",
+          "O caldo é excelente e as carnes (a pringá) são macias."
+        ],
+        "de": [
+          "Jede Portion gart vier Stunden lang im eigenen Tontopf über Steineichen-Holzkohle.",
+          "Es ist ein kräftiger Eintopf aus Kichererbsen, Kalbshaxe, Schinkenknochen, Huhn und Chorizo.",
+          "Die Brühe ist ausgezeichnet, das Fleisch (die Pringá) zart."
+        ],
+        "ru": [
+          "Каждая порция четыре часа томится в своём глиняном горшке на углях каменного дуба.",
+          "Это сытное рагу из нута, телячьей голяшки, ветчинной кости, курицы и чоризо.",
+          "Бульон превосходный, а мясо (прингá) нежное."
+        ],
+        "cs": [
+          "Každá porce se čtyři hodiny pomalu vaří ve vlastním hliněném hrnci nad uhlím z dubu cesmínovitého.",
+          "Je to vydatný guláš z cizrny, telecí kližky, šunkové kosti, kuřete a choriza.",
+          "Vývar je vynikající a maso (pringá) je měkké."
+        ],
+        "pl": [
+          "Każda porcja gotuje się powoli cztery godziny we własnym glinianym garnku nad węglem z dębu ostrolistnego.",
+          "To sycący gulasz z ciecierzycy, golonki cielęcej, kości szynki, kurczaka i chorizo.",
+          "Bulion jest znakomity, a mięsa (pringá) są delikatne."
+        ],
+        "el": [
+          "Κάθε μερίδα σιγοβράζει τέσσερις ώρες στο δικό της πήλινο σκεύος πάνω σε κάρβουνα αριάς.",
+          "Είναι ένα χορταστικό στιφάδο με ρεβίθια, κότσι μοσχαριού, κόκαλο ζαμπόν, κοτόπουλο και τσορίθο.",
+          "Ο ζωμός είναι εξαιρετικός και τα κρέατα (η πρινγκά) είναι τρυφερά."
+        ],
+        "tr": [
+          "Her porsiyon kendi toprak güvecinde pırnal meşesi kömürü üzerinde dört saat ağır ateşte pişer.",
+          "Nohut, dana incik, jambon kemiği, tavuk ve chorizo ile yapılan doyurucu bir güveçtir.",
+          "Suyu mükemmeldir, etler (pringá) yumuşaktır."
+        ],
+        "nl": [
+          "Elke portie suddert vier uur in een eigen aarden pot boven steeneikenhoutskool.",
+          "Het is een stevige stoofpot van kikkererwten, kalfsschenkel, hambot, kip en chorizo.",
+          "De bouillon is uitstekend en het vlees (de pringá) is mals."
+        ],
+        "da": [
+          "Hver portion simrer fire timer i sin egen lerkrukke over kul af steneg.",
+          "Det er en kraftig gryderet med kikærter, kalveskank, skinkeben, kylling og chorizo.",
+          "Bouillonen er fremragende, og kødet (pringá) er mørt."
+        ],
+        "nb": [
+          "Hver porsjon småkoker i fire timer i sin egen leirgryte over kull av steineik.",
+          "Det er en kraftig gryterett med kikerter, kalveskank, skinkebein, kylling og chorizo.",
+          "Kraften er utmerket, og kjøttet (pringá) er mørt."
+        ],
+        "sv": [
+          "Varje portion sjuder i fyra timmar i sin egen lerkruka över kol av stenek.",
+          "Det är en mäktig gryta med kikärtor, kalvlägg, skinkben, kyckling och chorizo.",
+          "Buljongen är utmärkt och köttet (pringá) är mört."
+        ],
+        "fi": [
+          "Jokainen annos haudutetaan neljä tuntia omassa saviruukussaan rautatammen hiilillä.",
+          "Se on täyttävä pata, jossa on kikherneitä, vasikan potkaa, kinkun luuta, kanaa ja chorizoa.",
+          "Liemi on erinomaista ja lihat (pringá) mureita."
+        ]
+      },
+      "signature": {
+        "ko": "코시도 마드릴레뇨 (토기 냄비 스튜)",
+        "en": "Cocido madrileño in a clay pot",
+        "ja": "コシード・マドリレーニョ（土鍋煮込み）",
+        "zh-Hans": "马德里炖菜（陶罐）",
+        "zh-Hant": "馬德里燉菜（陶罐）",
+        "th": "โกซีโดมาดริเลโญในหม้อดินเผา",
+        "vi": "Cocido madrileño nấu nồi đất",
+        "id": "Cocido madrileño dalam periuk tanah liat",
+        "es": "Cocido madrileño en puchero de barro",
+        "fr": "Cocido madrileño en pot de terre",
+        "it": "Cocido madrileño in pentola di coccio",
+        "pt-BR": "Cocido madrileño em panela de barro",
+        "de": "Cocido madrileño im Tontopf",
+        "ru": "Косидо мадриленьо в глиняном горшке",
+        "cs": "Cocido madrileño v hliněném hrnci",
+        "pl": "Cocido madrileño w glinianym garnku",
+        "el": "Κοθίδο μαδριλένιο σε πήλινο σκεύος",
+        "tr": "Toprak güveçte cocido madrileño",
+        "nl": "Cocido madrileño in een aarden pot",
+        "da": "Cocido madrileño i lerkrukke",
+        "nb": "Cocido madrileño i leirgryte",
+        "sv": "Cocido madrileño i lerkruka",
+        "fi": "Cocido madrileño saviruukussa"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/puntos-de-interes/bola",
+        "https://www.frommers.com/destinations/madrid/restaurants/la-bola-taberna",
+        "https://www.ifema.es/visita-madrid/gastronomia/mejores-restaurantes-comer-cocido-madrid",
+        "https://www.hola.com/cocina/noticias/20260227884116/cocido-madrileno-mejores-restaurantes-madrid/"
+      ]
+    },
+    {
+      "id": "madrid-bodega-de-la-ardosa",
+      "language": "es",
+      "name": {
+        "es": "Bodega de la Ardosa",
+        "en": "Bodega de la Ardosa",
+        "ko": "보데가 데 라 아르도사"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "오래된 타파스 선술집",
+        "en": "Historic tapas tavern",
+        "ja": "老舗タパス酒場",
+        "zh-Hans": "百年小吃酒馆",
+        "zh-Hant": "百年小吃酒館",
+        "th": "ร้านทาปาสเก่าแก่",
+        "vi": "Quán tapas lâu đời",
+        "id": "Kedai tapas bersejarah",
+        "es": "Taberna centenaria",
+        "fr": "Taverne à tapas centenaire",
+        "it": "Taverna di tapas storica",
+        "pt-BR": "Taberna centenária de tapas",
+        "de": "Historische Tapas-Taverne",
+        "ru": "Старинная таверна с тапас",
+        "cs": "Historická tapas taverna",
+        "pl": "Zabytkowa tawerna z tapas",
+        "el": "Ιστορική ταβέρνα με τάπας",
+        "tr": "Tarihi tapas meyhanesi",
+        "nl": "Historische tapastaverne",
+        "da": "Historisk tapastaverna",
+        "nb": "Historisk tapastaverna",
+        "sv": "Historisk tapastaverna",
+        "fi": "Historiallinen tapastaverna"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Calle de Colón, 13 - Madrid",
+      "latitude": 40.4237686,
+      "longitude": -3.7017746,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "토르티야는 촉촉하고 속을 덜 굳혀 낸다.",
+          "손님 주문에 맞춰 하루 내내 계속 새로 부친다."
+        ],
+        "en": [
+          "The tortilla is juicy and only lightly set.",
+          "It is cooked continuously through the day as customers order."
+        ],
+        "ja": [
+          "トルティージャはジューシーで、半熟に仕上げる。",
+          "客の注文に合わせて一日中次々と焼き上げる。"
+        ],
+        "zh-Hans": [
+          "蛋饼多汁，只是微微凝固。",
+          "根据客人点单，全天不断现做。"
+        ],
+        "zh-Hant": [
+          "蛋餅多汁，只是微微凝固。",
+          "依客人點單，全天不斷現做。"
+        ],
+        "th": [
+          "ตอร์ติยาฉ่ำและสุกเพียงเล็กน้อย",
+          "ทำใหม่ต่อเนื่องตลอดวันตามที่ลูกค้าสั่ง"
+        ],
+        "vi": [
+          "Tortilla mọng nước và chỉ hơi đông lại.",
+          "Được làm liên tục suốt ngày theo khách gọi."
+        ],
+        "id": [
+          "Tortillanya juicy dan hanya setengah matang.",
+          "Dibuat terus-menerus sepanjang hari sesuai pesanan pelanggan."
+        ],
+        "es": [
+          "La tortilla es jugosa y poco cuajada.",
+          "Se va haciendo continuamente durante el día, según piden los clientes."
+        ],
+        "fr": [
+          "La tortilla est juteuse et à peine prise.",
+          "Elle est préparée en continu toute la journée, au fil des commandes."
+        ],
+        "it": [
+          "La tortilla è succosa e appena rappresa.",
+          "Viene preparata di continuo durante la giornata, man mano che i clienti ordinano."
+        ],
+        "pt-BR": [
+          "A tortilla é suculenta e pouco firme.",
+          "É feita continuamente ao longo do dia, conforme os clientes pedem."
+        ],
+        "de": [
+          "Die Tortilla ist saftig und nur leicht gestockt.",
+          "Sie wird den ganzen Tag über laufend frisch zubereitet, je nach Bestellung."
+        ],
+        "ru": [
+          "Тортилья сочная и слегка недожаренная внутри.",
+          "Её готовят непрерывно весь день, по мере заказов."
+        ],
+        "cs": [
+          "Tortilla je šťavnatá a jen lehce srazená.",
+          "Připravuje se nepřetržitě celý den podle objednávek hostů."
+        ],
+        "pl": [
+          "Tortilla jest soczysta i ledwie ścięta.",
+          "Przygotowuje się ją bez przerwy przez cały dzień, w miarę zamówień."
+        ],
+        "el": [
+          "Η τορτίγια είναι ζουμερή και ελάχιστα πηγμένη.",
+          "Φτιάχνεται συνεχώς όλη μέρα, όπως παραγγέλνουν οι πελάτες."
+        ],
+        "tr": [
+          "Tortilla sulu ve hafifçe pişmiştir.",
+          "Gün boyu müşteriler sipariş ettikçe sürekli yeniden yapılır."
+        ],
+        "nl": [
+          "De tortilla is sappig en maar licht gestold.",
+          "Hij wordt de hele dag door vers gemaakt, naargelang de bestellingen."
+        ],
+        "da": [
+          "Tortillaen er saftig og kun let stivnet.",
+          "Den laves løbende hele dagen, efterhånden som gæsterne bestiller."
+        ],
+        "nb": [
+          "Tortillaen er saftig og bare lett stivnet.",
+          "Den lages fortløpende hele dagen etter hvert som gjestene bestiller."
+        ],
+        "sv": [
+          "Tortillan är saftig och bara lätt stelnad.",
+          "Den görs kontinuerligt hela dagen allteftersom gästerna beställer."
+        ],
+        "fi": [
+          "Tortilla on mehevä ja vain kevyesti hyytynyt.",
+          "Sitä tehdään jatkuvasti koko päivän asiakkaiden tilausten mukaan."
+        ]
+      },
+      "signature": {
+        "ko": "토르티야 데 파타타스 (감자 오믈렛)",
+        "en": "Tortilla de patatas (potato omelette)",
+        "ja": "トルティージャ・デ・パタタス（スペイン風オムレツ）",
+        "zh-Hans": "西班牙土豆蛋饼",
+        "zh-Hant": "西班牙馬鈴薯蛋餅",
+        "th": "ตอร์ติยาเดปาตาตัส (ออมเล็ตมันฝรั่ง)",
+        "vi": "Tortilla de patatas (trứng tráng khoai tây)",
+        "id": "Tortilla de patatas (omelet kentang)",
+        "es": "Tortilla de patatas",
+        "fr": "Tortilla de patatas (omelette aux pommes de terre)",
+        "it": "Tortilla de patatas (frittata di patate)",
+        "pt-BR": "Tortilla de patatas (omelete de batata)",
+        "de": "Tortilla de patatas (Kartoffelomelett)",
+        "ru": "Тортилья де патáтас (картофельный омлет)",
+        "cs": "Tortilla de patatas (bramborová omeleta)",
+        "pl": "Tortilla de patatas (omlet ziemniaczany)",
+        "el": "Τορτίγια ντε πατάτας (ομελέτα πατάτας)",
+        "tr": "Tortilla de patatas (patatesli omlet)",
+        "nl": "Tortilla de patatas (aardappelomelet)",
+        "da": "Tortilla de patatas (kartoffelomelet)",
+        "nb": "Tortilla de patatas (potetomelett)",
+        "sv": "Tortilla de patatas (potatisomelett)",
+        "fi": "Tortilla de patatas (perunamunakas)"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/puntos-de-interes/bodega-ardosa",
+        "https://www.vozpopuli.com/gastropoli/tortilla-de-patatas-madrid.html",
+        "https://guiadelocio.es/madrid/plan/bodega-de-la-ardosa/",
+        "https://www.theinfatuation.com/madrid/reviews/bodega-la-ardosa"
+      ]
+    },
+    {
+      "id": "madrid-el-riojano",
+      "language": "es",
+      "name": {
+        "es": "El Riojano",
+        "en": "El Riojano",
+        "ko": "엘 리오하노"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "오래된 제과점 · 찻집",
+        "en": "Historic pastry shop and tearoom",
+        "ja": "老舗菓子店・ティーサロン",
+        "zh-Hans": "百年糕点店兼茶室",
+        "zh-Hant": "百年糕點店兼茶室",
+        "th": "ร้านขนมและห้องน้ำชาเก่าแก่",
+        "vi": "Tiệm bánh và phòng trà lâu đời",
+        "id": "Toko kue dan ruang teh bersejarah",
+        "es": "Pastelería centenaria con salón de té",
+        "fr": "Pâtisserie centenaire et salon de thé",
+        "it": "Pasticceria storica con sala da tè",
+        "pt-BR": "Confeitaria centenária com salão de chá",
+        "de": "Historische Konditorei mit Teesalon",
+        "ru": "Старинная кондитерская с чайным салоном",
+        "cs": "Historická cukrárna s čajovnou",
+        "pl": "Zabytkowa cukiernia z herbaciarnią",
+        "el": "Ιστορικό ζαχαροπλαστείο με αίθουσα τσαγιού",
+        "tr": "Tarihi pastane ve çay salonu",
+        "nl": "Historische banketbakkerij met theesalon",
+        "da": "Historisk konditori med tesalon",
+        "nb": "Historisk konditori med tesalong",
+        "sv": "Historiskt konditori med tesalong",
+        "fi": "Historiallinen konditoria ja teehuone"
+      },
+      "symbol": "birthday.cake",
+      "address": "Calle Mayor, 10 - Madrid",
+      "latitude": 40.4164965,
+      "longitude": -3.7059265,
+      "family": "sweet",
+      "depth": 3.5,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 3.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "토리하는 가게 공방에서 따로 굽는 브리오슈 빵으로 만든다.",
+          "속은 레체 프리타(우유 크림 튀김) 같은 식감으로 빵이 흠뻑 젖어 있고 겉은 부드럽다.",
+          "계피와 레몬 껍질 향이 고르게 어우러진다."
+        ],
+        "en": [
+          "The torrijas are made with brioche baked specially in the house workshop.",
+          "Inside it has the texture of leche frita, with the crumb well soaked and a soft crust.",
+          "Cinnamon and lemon peel aromas are evenly balanced."
+        ],
+        "ja": [
+          "トリハは店の工房で特別に焼くブリオッシュで作る。",
+          "中はレチェ・フリータ（牛乳クリームの揚げ菓子）のような食感で、パンはたっぷり浸み、外側は柔らかい。",
+          "シナモンとレモンの皮の香りがバランスよく調和する。"
+        ],
+        "zh-Hans": [
+          "炸面包用店内作坊专门烤制的布里欧修面包制作。",
+          "内里口感如炸牛奶，面包芯吸饱汁液，外皮柔软。",
+          "肉桂与柠檬皮的香气平衡协调。"
+        ],
+        "zh-Hant": [
+          "炸麵包用店內作坊專門烤製的布里歐修麵包製作。",
+          "內裡口感如炸牛奶，麵包芯吸飽汁液，外皮柔軟。",
+          "肉桂與檸檬皮的香氣平衡協調。"
+        ],
+        "th": [
+          "ตอร์ริฆาทำจากขนมปังบริยอชที่อบเป็นพิเศษในครัวของร้าน",
+          "ข้างในมีเนื้อสัมผัสแบบเลเชฟริตา เนื้อขนมปังชุ่มฉ่ำ และเปลือกนุ่ม",
+          "กลิ่นอบเชยและเปลือกมะนาวสมดุลกันดี"
+        ],
+        "vi": [
+          "Torrija được làm từ bánh brioche nướng riêng tại xưởng của tiệm.",
+          "Bên trong có kết cấu như leche frita, ruột bánh thấm đẫm và vỏ mềm.",
+          "Hương quế và vỏ chanh cân bằng hài hòa."
+        ],
+        "id": [
+          "Torrija dibuat dari roti brioche yang dipanggang khusus di dapur toko.",
+          "Bagian dalamnya bertekstur seperti leche frita, remahnya basah meresap dan kulitnya lembut.",
+          "Aroma kayu manis dan kulit lemon seimbang."
+        ],
+        "es": [
+          "Las torrijas se elaboran con pan de brioche preparado especialmente en el obrador.",
+          "Por dentro tienen textura de leche frita, con la miga bien empapada y la corteza blanda.",
+          "Los aromas de canela y cáscara de limón están equilibrados."
+        ],
+        "fr": [
+          "Les torrijas sont faites avec une brioche préparée spécialement dans l'atelier.",
+          "À l'intérieur, une texture de leche frita, la mie bien imbibée et la croûte tendre.",
+          "Les arômes de cannelle et de zeste de citron sont équilibrés."
+        ],
+        "it": [
+          "Le torrijas sono fatte con pan brioche preparato apposta nel laboratorio.",
+          "Dentro hanno la consistenza della leche frita, con la mollica ben inzuppata e la crosta morbida.",
+          "Gli aromi di cannella e scorza di limone sono equilibrati."
+        ],
+        "pt-BR": [
+          "As torrijas são feitas com pão brioche preparado especialmente na oficina da casa.",
+          "Por dentro têm textura de leite frito, com o miolo bem embebido e a casca macia.",
+          "Os aromas de canela e casca de limão são equilibrados."
+        ],
+        "de": [
+          "Die Torrijas werden aus Brioche gemacht, das eigens in der hauseigenen Backstube gebacken wird.",
+          "Innen haben sie die Textur von Leche frita, die Krume gut getränkt, die Kruste weich.",
+          "Die Aromen von Zimt und Zitronenschale sind ausgewogen."
+        ],
+        "ru": [
+          "Торрихи готовят из бриоши, которую специально пекут в собственной мастерской.",
+          "Внутри у них текстура жареного молока (лече фрита): мякиш хорошо пропитан, корочка мягкая.",
+          "Ароматы корицы и лимонной цедры уравновешены."
+        ],
+        "cs": [
+          "Torrijas se dělají z briošky pečené speciálně v domácí dílně.",
+          "Uvnitř mají texturu leche frita, střída je dobře nasáklá a kůrka měkká.",
+          "Vůně skořice a citronové kůry jsou vyvážené."
+        ],
+        "pl": [
+          "Torrijas robi się z brioszki pieczonej specjalnie we własnej pracowni.",
+          "W środku mają konsystencję leche frita, miękisz dobrze nasączony, a skórkę miękką.",
+          "Aromaty cynamonu i skórki cytrynowej są zrównoważone."
+        ],
+        "el": [
+          "Οι τορίχας φτιάχνονται με μπριός που ψήνεται ειδικά στο εργαστήριο του μαγαζιού.",
+          "Μέσα έχουν υφή σαν λέτσε φρίτα, με την ψίχα καλά μουσκεμένη και την κόρα μαλακή.",
+          "Τα αρώματα κανέλας και φλούδας λεμονιού είναι ισορροπημένα."
+        ],
+        "tr": [
+          "Torrija'lar dükkânın atölyesinde özel olarak pişirilen brioche ekmeğiyle yapılır.",
+          "İçi leche frita kıvamındadır; içi iyice ıslanmış, kabuğu yumuşaktır.",
+          "Tarçın ve limon kabuğu aromaları dengelidir."
+        ],
+        "nl": [
+          "De torrijas worden gemaakt van brioche die speciaal in het eigen atelier wordt gebakken.",
+          "Vanbinnen hebben ze de textuur van leche frita, met goed doordrenkt kruim en een zachte korst.",
+          "De aroma's van kaneel en citroenschil zijn in balans."
+        ],
+        "da": [
+          "Torrijas laves af brioche, der bages specielt i husets eget værksted.",
+          "Indeni har de en tekstur som leche frita med gennemvædet krumme og blød skorpe.",
+          "Duften af kanel og citronskal er afbalanceret."
+        ],
+        "nb": [
+          "Torrijas lages av brioche som bakes spesielt i husets eget verksted.",
+          "Inni har de en tekstur som leche frita, med gjennomtrukket smule og myk skorpe.",
+          "Aromaene av kanel og sitronskall er balanserte."
+        ],
+        "sv": [
+          "Torrijas görs av brioche som bakas särskilt i husets egen verkstad.",
+          "Inuti har de en konsistens som leche frita, med genomdränkt inkråm och mjuk skorpa.",
+          "Aromerna av kanel och citronskal är balanserade."
+        ],
+        "fi": [
+          "Torrijat tehdään omassa leipomossa varta vasten leivotusta briossista.",
+          "Sisältä ne ovat kuin leche fritaa: sisus on hyvin imeytynyt ja kuori pehmeä.",
+          "Kanelin ja sitruunankuoren aromit ovat tasapainossa."
+        ]
+      },
+      "signature": {
+        "ko": "토리하",
+        "en": "Torrija (Spanish French toast)",
+        "ja": "トリハ（スペイン風フレンチトースト）",
+        "zh-Hans": "西班牙炸面包（torrija）",
+        "zh-Hant": "西班牙炸麵包（torrija）",
+        "th": "ตอร์ริฆา (เฟรนช์โทสต์สเปน)",
+        "vi": "Torrija (bánh mì nướng kiểu Tây Ban Nha)",
+        "id": "Torrija (roti panggang ala Spanyol)",
+        "es": "Torrijas",
+        "fr": "Torrija (pain perdu espagnol)",
+        "it": "Torrija (pane fritto spagnolo)",
+        "pt-BR": "Torrija (rabanada espanhola)",
+        "de": "Torrija (spanischer Arme Ritter)",
+        "ru": "Торриха (испанские гренки)",
+        "cs": "Torrija (španělský chlebový nákyp)",
+        "pl": "Torrija (hiszpańskie tosty francuskie)",
+        "el": "Τορίχα (ισπανικό αυγόφετο)",
+        "tr": "Torrija (İspanyol usulü yumurtalı ekmek)",
+        "nl": "Torrija (Spaanse wentelteefje)",
+        "da": "Torrija (spansk arme riddere)",
+        "nb": "Torrija (spansk arme riddere)",
+        "sv": "Torrija (spansk fattiga riddare)",
+        "fi": "Torrija (espanjalainen köyhät ritarit)"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/puntos-de-interes/el-riojano",
+        "https://www.huleymantel.com/barras-estrellas/donde-comer/confiteria-riojano-endulzando-madrid-1855-en-pleno-casco-historico_103557_102.html",
+        "https://www.gastroactitud.com/pista/las-mejores-torrijas-de-madrid/"
+      ]
+    },
+    {
+      "id": "madrid-lhardy",
+      "language": "es",
+      "name": {
+        "es": "Lhardy",
+        "en": "Lhardy",
+        "ko": "라르디"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "1839년 문을 연 레스토랑 · 델리",
+        "en": "Historic restaurant and delicatessen (1839)",
+        "ja": "1839年創業のレストラン・デリカテッセン",
+        "zh-Hans": "1839年创立的餐厅兼熟食店",
+        "zh-Hant": "1839年創立的餐廳兼熟食店",
+        "th": "ร้านอาหารและร้านเดลีเก่าแก่ (ค.ศ. 1839)",
+        "vi": "Nhà hàng và cửa hàng đồ ăn lâu đời (1839)",
+        "id": "Restoran dan toko makanan bersejarah (1839)",
+        "es": "Restaurante y tienda histórica (1839)",
+        "fr": "Restaurant et épicerie fine historiques (1839)",
+        "it": "Ristorante e gastronomia storici (1839)",
+        "pt-BR": "Restaurante e delicatéssen históricos (1839)",
+        "de": "Historisches Restaurant mit Feinkostladen (1839)",
+        "ru": "Исторический ресторан и гастроном (1839)",
+        "cs": "Historická restaurace a lahůdkářství (1839)",
+        "pl": "Zabytkowa restauracja i delikatesy (1839)",
+        "el": "Ιστορικό εστιατόριο και ντελικατέσεν (1839)",
+        "tr": "Tarihi restoran ve şarküteri (1839)",
+        "nl": "Historisch restaurant en delicatessenzaak (1839)",
+        "da": "Historisk restaurant og delikatesse (1839)",
+        "nb": "Historisk restaurant og delikatesse (1839)",
+        "sv": "Historisk restaurang och delikatessbutik (1839)",
+        "fi": "Historiallinen ravintola ja herkkukauppa (1839)"
+      },
+      "symbol": "mug.fill",
+      "address": "Carrera de San Jerónimo, 8 - Madrid",
+      "latitude": 40.4166082,
+      "longitude": -3.7013775,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "뜨거운 육수를 오래된 사모바르에서 따라 주며 셰리를 조금 넣을 수 있다.",
+          "가볍고 든든하며 향긋하고 맛이 좋다.",
+          "옛날 육수 맛이 난다."
+        ],
+        "en": [
+          "Hot broth is poured from an antique samovar, with an optional dash of sherry.",
+          "It is light yet nourishing, fragrant and flavourful.",
+          "It tastes like the broths of old."
+        ],
+        "ja": [
+          "熱いスープを古いサモワールから注ぎ、好みでシェリーを少し加える。",
+          "軽やかで滋養があり、香り高く味わい深い。",
+          "昔ながらのスープの味がする。"
+        ],
+        "zh-Hans": [
+          "热汤从古老的茶炊中倒出，可加一点雪利酒。",
+          "清淡而滋补，芳香可口。",
+          "有旧时高汤的味道。"
+        ],
+        "zh-Hant": [
+          "熱湯從古老的茶炊中倒出，可加一點雪莉酒。",
+          "清淡而滋補，芳香可口。",
+          "有舊時高湯的味道。"
+        ],
+        "th": [
+          "น้ำซุปร้อนรินจากซาโมวาร์โบราณ จะเติมเชอร์รีเล็กน้อยก็ได้",
+          "เบาแต่บำรุง หอมและรสดี",
+          "รสชาติเหมือนน้ำซุปสมัยก่อน"
+        ],
+        "vi": [
+          "Nước dùng nóng được rót từ chiếc samovar cổ, có thể thêm chút rượu sherry.",
+          "Nhẹ mà bổ, thơm và đậm vị.",
+          "Có vị như nước dùng ngày xưa."
+        ],
+        "id": [
+          "Kaldu panas dituang dari samovar antik, bisa ditambah sedikit sherry.",
+          "Ringan namun bergizi, harum dan gurih.",
+          "Rasanya seperti kaldu zaman dulu."
+        ],
+        "es": [
+          "El caldo caliente se sirve de un samovar antiguo, con un chorrito de jerez si se quiere.",
+          "Es ligero y nutritivo, fragante y sabroso.",
+          "Sabe a los caldos de antaño."
+        ],
+        "fr": [
+          "Le bouillon chaud est versé d'un samovar ancien, avec un trait de xérès si l'on veut.",
+          "Il est léger et nourrissant, parfumé et savoureux.",
+          "Il a le goût des bouillons d'autrefois."
+        ],
+        "it": [
+          "Il brodo caldo viene versato da un antico samovar, con un goccio di sherry a scelta.",
+          "È leggero e nutriente, profumato e saporito.",
+          "Sa di brodi di una volta."
+        ],
+        "pt-BR": [
+          "O caldo quente é servido de um samovar antigo, com um toque opcional de xerez.",
+          "É leve e nutritivo, perfumado e saboroso.",
+          "Tem sabor de caldo de antigamente."
+        ],
+        "de": [
+          "Die heiße Brühe wird aus einem antiken Samowar gegossen, auf Wunsch mit einem Schuss Sherry.",
+          "Sie ist leicht und nahrhaft, duftend und schmackhaft.",
+          "Sie schmeckt nach den Brühen von früher."
+        ],
+        "ru": [
+          "Горячий бульон наливают из старинного самовара, по желанию с каплей хереса.",
+          "Он лёгкий и питательный, ароматный и вкусный.",
+          "На вкус как бульоны былых времён."
+        ],
+        "cs": [
+          "Horký vývar se nalévá ze starožitného samovaru, podle chuti s kapkou sherry.",
+          "Je lehký a výživný, voňavý a chutný.",
+          "Chutná jako vývary z dávných časů."
+        ],
+        "pl": [
+          "Gorący bulion nalewa się z zabytkowego samowara, z odrobiną sherry do wyboru.",
+          "Jest lekki i pożywny, aromatyczny i smaczny.",
+          "Smakuje jak dawne buliony."
+        ],
+        "el": [
+          "Ο ζεστός ζωμός σερβίρεται από παλιό σαμοβάρι, με λίγο σέρι αν θέλετε.",
+          "Είναι ελαφρύς και θρεπτικός, αρωματικός και νόστιμος.",
+          "Έχει γεύση από ζωμούς άλλων εποχών."
+        ],
+        "tr": [
+          "Sıcak et suyu antika bir semaverden dökülür, isteğe göre biraz şeri eklenir.",
+          "Hafif ama besleyici, kokulu ve lezzetlidir.",
+          "Eski zamanların et sularının tadını verir."
+        ],
+        "nl": [
+          "De hete bouillon wordt uit een antieke samowaar geschonken, desgewenst met een scheutje sherry.",
+          "Hij is licht en voedzaam, geurig en smaakvol.",
+          "Hij smaakt naar bouillons van vroeger."
+        ],
+        "da": [
+          "Den varme bouillon hældes fra en antik samovar, eventuelt med et skvæt sherry.",
+          "Den er let og nærende, duftende og velsmagende.",
+          "Den smager som bouillon fra gamle dage."
+        ],
+        "nb": [
+          "Den varme kraften helles fra en antikk samovar, gjerne med en skvett sherry.",
+          "Den er lett og nærende, duftende og smakfull.",
+          "Den smaker som kraft fra gamle dager."
+        ],
+        "sv": [
+          "Den varma buljongen hälls upp ur en antik samovar, gärna med en skvätt sherry.",
+          "Den är lätt och närande, doftande och smakrik.",
+          "Den smakar som förr i tidens buljonger."
+        ],
+        "fi": [
+          "Kuuma liemi kaadetaan vanhasta samovaarista, halutessa tilkalla sherryä.",
+          "Se on kevyttä mutta ravitsevaa, tuoksuvaa ja maukasta.",
+          "Se maistuu entisajan liemiltä."
+        ]
+      },
+      "signature": {
+        "ko": "사모바르 콘소메",
+        "en": "Consommé from the samovar",
+        "ja": "サモワールのコンソメ",
+        "zh-Hans": "茶炊清汤",
+        "zh-Hant": "茶炊清湯",
+        "th": "คอนซอมเมจากซาโมวาร์",
+        "vi": "Consommé rót từ ấm samovar",
+        "id": "Konsome dari samovar",
+        "es": "Consomé del samovar",
+        "fr": "Consommé du samovar",
+        "it": "Consommé dal samovar",
+        "pt-BR": "Consomê do samovar",
+        "de": "Consommé aus dem Samowar",
+        "ru": "Консоме из самовара",
+        "cs": "Konsomé ze samovaru",
+        "pl": "Consommé z samowaru",
+        "el": "Κονσομέ από το σαμοβάρι",
+        "tr": "Semaverden konsome",
+        "nl": "Consommé uit de samowaar",
+        "da": "Consommé fra samovaren",
+        "nb": "Consommé fra samovaren",
+        "sv": "Consommé från samovaren",
+        "fi": "Konsommee samovaarista"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/en/points-of-interest/lhardy",
+        "https://www.frommers.com/destinations/madrid/restaurants/lhardy",
+        "https://www.directoalpaladar.com/viajes/olvida-cafe-para-llevar-madrid-puedes-tomar-consome-plena-calle-gracias-a-este-historico-restaurante",
+        "https://www.hola.com/cocina/noticias/20260227884116/cocido-madrileno-mejores-restaurantes-madrid/"
+      ]
+    },
+    {
+      "id": "madrid-casa-alberto",
+      "language": "es",
+      "name": {
+        "es": "Casa Alberto",
+        "en": "Casa Alberto",
+        "ko": "카사 알베르토"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "마드리드 전통 선술집",
+        "en": "Traditional Madrid tavern",
+        "ja": "マドリードの伝統的な居酒屋",
+        "zh-Hans": "马德里传统小酒馆",
+        "zh-Hant": "馬德里傳統小酒館",
+        "th": "ร้านอาหารดั้งเดิมของมาดริด",
+        "vi": "Quán rượu truyền thống Madrid",
+        "id": "Kedai tradisional Madrid",
+        "es": "Taberna castiza",
+        "fr": "Taverne madrilène traditionnelle",
+        "it": "Taverna tradizionale madrilena",
+        "pt-BR": "Taberna tradicional madrilenha",
+        "de": "Traditionelle Madrider Taverne",
+        "ru": "Традиционная мадридская таверна",
+        "cs": "Tradiční madridská taverna",
+        "pl": "Tradycyjna madrycka tawerna",
+        "el": "Παραδοσιακή ταβέρνα της Μαδρίτης",
+        "tr": "Geleneksel Madrid meyhanesi",
+        "nl": "Traditionele Madrileense taverne",
+        "da": "Traditionel Madrid-taverna",
+        "nb": "Tradisjonell Madrid-taverna",
+        "sv": "Traditionell Madridtaverna",
+        "fi": "Perinteinen madridilainen taverna"
+      },
+      "symbol": "fork.knife",
+      "address": "Calle de las Huertas, 18 - Madrid",
+      "latitude": 40.4138199,
+      "longitude": -3.7001224,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 5.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "오래 끓여 끈적하게 부드럽고 포크로 살이 풀어진다.",
+          "맛은 소고기와 비슷하지만 더 진하고 감칠맛이 깊다."
+        ],
+        "en": [
+          "Long-cooked and unctuous, it falls apart under the fork.",
+          "It tastes like beef but richer and more savoury."
+        ],
+        "ja": [
+          "長時間煮込まれてとろりと柔らかく、フォークでほぐれる。",
+          "牛肉に似た味だが、より濃厚でうま味が深い。"
+        ],
+        "zh-Hans": [
+          "经长时间炖煮，软糯到用叉子一碰就散开。",
+          "味道类似牛肉，但更浓郁、更鲜香。"
+        ],
+        "zh-Hant": [
+          "經長時間燉煮，軟糯到用叉子一碰就散開。",
+          "味道類似牛肉，但更濃郁、更鮮香。"
+        ],
+        "th": [
+          "ตุ๋นนานจนนุ่มเหนียวหนึบ ใช้ส้อมแตะก็หลุดออก",
+          "รสคล้ายเนื้อวัวแต่เข้มข้นและกลมกล่อมกว่า"
+        ],
+        "vi": [
+          "Hầm lâu nên mềm sánh, chỉ cần dĩa là thịt rời ra.",
+          "Vị giống thịt bò nhưng đậm đà và nhiều umami hơn."
+        ],
+        "id": [
+          "Dimasak lama hingga lembut legit, dagingnya lepas dengan garpu.",
+          "Rasanya mirip daging sapi tetapi lebih kaya dan gurih."
+        ],
+        "es": [
+          "Meloso y de larga cocción, se deshace con el tenedor.",
+          "Sabe parecido a la ternera, pero más intenso y sabroso."
+        ],
+        "fr": [
+          "Longuement mijotée et fondante, elle se défait à la fourchette.",
+          "Le goût rappelle le bœuf, en plus riche et plus savoureux."
+        ],
+        "it": [
+          "Cotta a lungo e morbida, si sfalda con la forchetta.",
+          "Il sapore ricorda il manzo, ma più ricco e saporito."
+        ],
+        "pt-BR": [
+          "Cozido longamente e macio, desmancha com o garfo.",
+          "O sabor lembra carne bovina, porém mais intenso e saboroso."
+        ],
+        "de": [
+          "Lange geschmort und zart, zerfällt er unter der Gabel.",
+          "Er schmeckt ähnlich wie Rindfleisch, aber kräftiger und herzhafter."
+        ],
+        "ru": [
+          "Долго тушёный и нежный, он распадается под вилкой.",
+          "По вкусу похож на говядину, но насыщеннее и пикантнее."
+        ],
+        "cs": [
+          "Dlouho dušený a měkký, rozpadá se pod vidličkou.",
+          "Chutná podobně jako hovězí, ale bohatěji a výrazněji."
+        ],
+        "pl": [
+          "Długo duszony i kleisty, rozpada się pod widelcem.",
+          "Smakuje podobnie do wołowiny, ale jest bogatszy i bardziej wyrazisty."
+        ],
+        "el": [
+          "Μαγειρεμένη πολλή ώρα και βελούδινη, διαλύεται με το πιρούνι.",
+          "Θυμίζει μοσχάρι στη γεύση, αλλά πιο πλούσια και νόστιμη."
+        ],
+        "tr": [
+          "Uzun süre pişirildiği için yumuşacıktır, çatalla dağılır.",
+          "Tadı sığır etine benzer ama daha yoğun ve lezzetlidir."
+        ],
+        "nl": [
+          "Lang gestoofd en smeuïg, valt hij uit elkaar onder de vork.",
+          "Hij smaakt naar rundvlees, maar voller en hartiger."
+        ],
+        "da": [
+          "Langtidskogt og mør, falder den fra hinanden under gaflen.",
+          "Den smager som oksekød, men fyldigere og mere krydret."
+        ],
+        "nb": [
+          "Langtidskokt og mør, faller den fra hverandre under gaffelen.",
+          "Den smaker som storfekjøtt, men fyldigere og mer smaksrik."
+        ],
+        "sv": [
+          "Långkokt och mör, faller den isär under gaffeln.",
+          "Den smakar som nötkött men fylligare och mer smakrik."
+        ],
+        "fi": [
+          "Pitkään haudutettuna se on mehevää ja hajoaa haarukalla.",
+          "Se maistuu naudanlihalta, mutta täyteläisemmältä ja maukkaammalta."
+        ]
+      },
+      "signature": {
+        "ko": "라보 데 토로 (소꼬리 스튜)",
+        "en": "Rabo de toro (stewed oxtail)",
+        "ja": "ラボ・デ・トロ（牛テール煮込み）",
+        "zh-Hans": "炖牛尾",
+        "zh-Hant": "燉牛尾",
+        "th": "ราโบเดโตโร (สตูหางวัว)",
+        "vi": "Rabo de toro (đuôi bò hầm)",
+        "id": "Rabo de toro (semur buntut sapi)",
+        "es": "Rabo de toro estofado",
+        "fr": "Rabo de toro (queue de bœuf mijotée)",
+        "it": "Rabo de toro (coda di bue stufata)",
+        "pt-BR": "Rabo de toro (rabada estufada)",
+        "de": "Rabo de toro (geschmorter Ochsenschwanz)",
+        "ru": "Рабо де торо (тушёный бычий хвост)",
+        "cs": "Rabo de toro (dušený volský ocas)",
+        "pl": "Rabo de toro (duszony ogon wołowy)",
+        "el": "Ράμπο ντε τόρο (μοσχαρίσια ουρά κοκκινιστή)",
+        "tr": "Rabo de toro (sığır kuyruğu yahnisi)",
+        "nl": "Rabo de toro (gestoofde ossenstaart)",
+        "da": "Rabo de toro (braiseret oksehale)",
+        "nb": "Rabo de toro (braisert oksehale)",
+        "sv": "Rabo de toro (bräserad oxsvans)",
+        "fi": "Rabo de toro (haudutettu häränhäntä)"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/en/points-of-interest/casa-alberto",
+        "https://madridnoticia.com/casa-alberto-tradicion-y-modernidad-en-el-corazon-de-madrid/",
+        "https://tribune.net.ph/2026/07/08/no-bull-sampling-authentic-spanish-food-from-madrid-to-barcelona",
+        "https://elperropaco.es/2026/06/23/visita-a-la-taberna-casa-alberto/"
+      ]
+    },
+    {
+      "id": "madrid-malacatin",
+      "language": "es",
+      "name": {
+        "es": "Malacatín",
+        "en": "Malacatín",
+        "ko": "말라카틴"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "ko": "마드리드 전통 선술집 · 코시도",
+        "en": "Traditional Madrid tavern (cocido)",
+        "ja": "マドリードの伝統的な居酒屋（コシード）",
+        "zh-Hans": "马德里传统小酒馆（炖菜）",
+        "zh-Hant": "馬德里傳統小酒館（燉菜）",
+        "th": "ร้านอาหารดั้งเดิมของมาดริด (โกซีโด)",
+        "vi": "Quán rượu truyền thống Madrid (cocido)",
+        "id": "Kedai tradisional Madrid (cocido)",
+        "es": "Taberna castiza (cocido)",
+        "fr": "Taverne madrilène traditionnelle (cocido)",
+        "it": "Taverna tradizionale madrilena (cocido)",
+        "pt-BR": "Taberna tradicional madrilenha (cozido)",
+        "de": "Traditionelle Madrider Taverne (Cocido)",
+        "ru": "Традиционная мадридская таверна (косидо)",
+        "cs": "Tradiční madridská taverna (cocido)",
+        "pl": "Tradycyjna madrycka tawerna (cocido)",
+        "el": "Παραδοσιακή ταβέρνα της Μαδρίτης (κοθίδο)",
+        "tr": "Geleneksel Madrid meyhanesi (cocido)",
+        "nl": "Traditionele Madrileense taverne (cocido)",
+        "da": "Traditionel Madrid-taverna (cocido)",
+        "nb": "Tradisjonell Madrid-taverna (cocido)",
+        "sv": "Traditionell Madridtaverna (cocido)",
+        "fi": "Perinteinen madridilainen taverna (cocido)"
+      },
+      "symbol": "fork.knife",
+      "address": "Calle de la Ruda, 5 - Madrid",
+      "latitude": 40.4103182,
+      "longitude": -3.7076364,
+      "family": "basic",
+      "depth": 5.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "국물은 맛이 힘차고 기름을 아끼지 않는다.",
+          "돼지 족에서 나온 콜라겐으로 국물이 살짝 젤라틴처럼 끈적하고 걸쭉하다.",
+          "카스티야산 병아리콩은 버터처럼 부드럽다."
+        ],
+        "en": [
+          "The broth is powerful and doesn't skimp on fat.",
+          "Collagen from pig's trotters gives the broth a slightly gelatinous, unctuous, thick texture.",
+          "The Castilian chickpeas are buttery."
+        ],
+        "ja": [
+          "スープは力強く、脂を惜しまない。",
+          "豚足のコラーゲンでスープはややゼラチン質で、とろりと濃い。",
+          "カスティーリャ産のひよこ豆はバターのようにまろやか。"
+        ],
+        "zh-Hans": [
+          "汤头浓烈，油脂毫不吝啬。",
+          "猪蹄的胶原蛋白让汤略带胶质，绵稠浓厚。",
+          "卡斯蒂利亚鹰嘴豆口感如黄油般绵软。"
+        ],
+        "zh-Hant": [
+          "湯頭濃烈，油脂毫不吝嗇。",
+          "豬蹄的膠原蛋白讓湯略帶膠質，綿稠濃厚。",
+          "卡斯提亞鷹嘴豆口感如奶油般綿軟。"
+        ],
+        "th": [
+          "น้ำซุปรสเข้มแรงและไม่ประหยัดไขมัน",
+          "คอลลาเจนจากขาหมูทำให้น้ำซุปหนืดคล้ายเจลาตินเล็กน้อยและข้น",
+          "ถั่วลูกไก่จากกัสติยานุ่มมันเหมือนเนย"
+        ],
+        "vi": [
+          "Nước dùng đậm mạnh và không tiếc mỡ.",
+          "Collagen từ chân giò làm nước dùng hơi sánh như gelatin, mượt và đặc.",
+          "Đậu gà xứ Castilla béo mềm như bơ."
+        ],
+        "id": [
+          "Kuahnya kuat dan tidak pelit lemak.",
+          "Kolagen dari kaki babi membuat kuahnya agak kenyal seperti gelatin, legit, dan kental.",
+          "Buncis Kastilia lembut seperti mentega."
+        ],
+        "es": [
+          "El caldo tiene fuerza y no escatima grasa.",
+          "El colágeno de las manitas le da una textura algo gelatinosa, melosa y algo espesa.",
+          "El garbanzo castellano es bien mantecoso."
+        ],
+        "fr": [
+          "Le bouillon est puissant et ne lésine pas sur le gras.",
+          "Le collagène des pieds de porc lui donne une texture un peu gélatineuse, onctueuse et épaisse.",
+          "Les pois chiches castillans sont fondants comme du beurre."
+        ],
+        "it": [
+          "Il brodo è potente e non lesina sul grasso.",
+          "Il collagene dei piedini di maiale gli dà una consistenza un po' gelatinosa, vellutata e densa.",
+          "I ceci castigliani sono burrosi."
+        ],
+        "pt-BR": [
+          "O caldo é potente e não economiza na gordura.",
+          "O colágeno dos pezinhos de porco dá ao caldo uma textura um pouco gelatinosa, untuosa e espessa.",
+          "O grão-de-bico castelhano é amanteigado."
+        ],
+        "de": [
+          "Die Brühe ist kräftig und spart nicht an Fett.",
+          "Kollagen aus Schweinefüßen macht sie leicht gelatinös, sämig und etwas dick.",
+          "Die kastilischen Kichererbsen sind butterzart."
+        ],
+        "ru": [
+          "Бульон мощный и не скупится на жир.",
+          "Коллаген из свиных ножек делает его слегка желеобразным, бархатистым и густым.",
+          "Кастильский нут нежный, как масло."
+        ],
+        "cs": [
+          "Vývar je silný a nešetří tukem.",
+          "Kolagen z vepřových nožiček mu dává lehce želatinovou, krémovou a hustší texturu.",
+          "Kastilská cizrna je máslově jemná."
+        ],
+        "pl": [
+          "Bulion jest mocny i nie skąpi tłuszczu.",
+          "Kolagen z nóżek wieprzowych nadaje mu lekko galaretowatą, aksamitną i gęstą konsystencję.",
+          "Kastylijska ciecierzyca jest maślana."
+        ],
+        "el": [
+          "Ο ζωμός είναι δυνατός και δεν τσιγκουνεύεται στο λίπος.",
+          "Το κολλαγόνο από τα ποδαράκια χοιρινού του δίνει ελαφρώς ζελατινώδη, βελούδινη και πηχτή υφή.",
+          "Τα καστιλιάνικα ρεβίθια είναι βουτυράτα."
+        ],
+        "tr": [
+          "Et suyu güçlüdür ve yağdan esirgemez.",
+          "Domuz paçasından gelen kolajen suya hafif jelatinimsi, kadifemsi ve koyu bir kıvam verir.",
+          "Kastilya nohudu tereyağı gibi yumuşaktır."
+        ],
+        "nl": [
+          "De bouillon is krachtig en bespaart niet op vet.",
+          "Collageen uit varkenspootjes geeft hem een licht gelatineuze, smeuïge en dikke textuur.",
+          "De Castiliaanse kikkererwten zijn boterzacht."
+        ],
+        "da": [
+          "Bouillonen er kraftig og sparer ikke på fedtet.",
+          "Kollagen fra grisetæer giver den en let geléagtig, fyldig og tyk konsistens.",
+          "De castilianske kikærter er smøragtige."
+        ],
+        "nb": [
+          "Kraften er kraftig og sparer ikke på fettet.",
+          "Kollagen fra griselabber gir den en lett geléaktig, fyldig og tykk konsistens.",
+          "De kastiljanske kikertene er smøraktige."
+        ],
+        "sv": [
+          "Buljongen är kraftig och snålar inte med fettet.",
+          "Kollagen från grisfötter ger den en lätt gelatinös, fyllig och tjock konsistens.",
+          "De kastilianska kikärtorna är smöriga."
+        ],
+        "fi": [
+          "Liemi on voimakasta eikä säästele rasvassa.",
+          "Possunsorkkien kollageeni tekee siitä hieman hyytelömäistä, samettista ja paksua.",
+          "Kastilialaiset kikherneet ovat voisen pehmeitä."
+        ]
+      },
+      "signature": {
+        "ko": "코시도 마드릴레뇨",
+        "en": "Cocido madrileño",
+        "ja": "コシード・マドリレーニョ",
+        "zh-Hans": "马德里炖菜",
+        "zh-Hant": "馬德里燉菜",
+        "th": "โกซีโดมาดริเลโญ",
+        "vi": "Cocido madrileño",
+        "id": "Cocido madrileño",
+        "es": "Cocido madrileño",
+        "fr": "Cocido madrileño",
+        "it": "Cocido madrileño",
+        "pt-BR": "Cocido madrileño",
+        "de": "Cocido madrileño",
+        "ru": "Косидо мадриленьо",
+        "cs": "Cocido madrileño",
+        "pl": "Cocido madrileño",
+        "el": "Κοθίδο μαδριλένιο",
+        "tr": "Cocido madrileño",
+        "nl": "Cocido madrileño",
+        "da": "Cocido madrileño",
+        "nb": "Cocido madrileño",
+        "sv": "Cocido madrileño",
+        "fi": "Cocido madrileño"
+      },
+      "sources": [
+        "https://www.madridcitytourism.com/en/points-of-interest/malacatin",
+        "https://www.directoalpaladar.com/viajes/secreto-restaurante-centenario-que-prepara-uno-mejores-cocidos-madrid-esta-dos-ingredientes",
+        "https://www.directoalpaladar.com/viajes/donde-comerse-mejores-cocidos-madrid-capital-clasicos-finos"
       ]
     }
   ]
