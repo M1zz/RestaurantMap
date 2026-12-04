@@ -1,6 +1,10 @@
 {
   "city": "new-york",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 40.7128,
+    "longitude": -74.006
+  },
   "places": [
     {
       "id": "newyork-katzs-delicatessen",
@@ -430,6 +434,864 @@
       "sources": [
         "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-bernardin",
         "https://www.theinfatuation.com/new-york/reviews/le-bernardin"
+      ]
+    },
+    {
+      "id": "new-york-keens-steakhouse",
+      "language": "en",
+      "name": {
+        "en": "Keens Steakhouse",
+        "ko": "킨스 스테이크하우스"
+      },
+      "city": {
+        "ko": "뉴욕",
+        "en": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York"
+      },
+      "cuisine": {
+        "ko": "스테이크하우스 (머튼 찹)",
+        "en": "Steakhouse (mutton chop)",
+        "ja": "ステーキハウス（マトンチョップ）",
+        "zh-Hans": "牛排馆（羊排）",
+        "zh-Hant": "牛排館（羊排）",
+        "th": "สเต๊กเฮาส์ (มัตตันช็อป)",
+        "vi": "Nhà hàng bít tết (sườn cừu)",
+        "id": "Steakhouse (iga kambing)",
+        "es": "Asador de carnes (chuleta de cordero)",
+        "fr": "Steakhouse (côte de mouton)",
+        "it": "Steakhouse (costoletta di montone)",
+        "pt-BR": "Churrascaria americana (costeleta de carneiro)",
+        "de": "Steakhouse (Hammelkotelett)",
+        "ru": "Стейкхаус (бараний чоп)",
+        "cs": "Steakhouse (skopová kotleta)",
+        "pl": "Steakhouse (kotlet barani)",
+        "el": "Στεκχάουζ (παϊδάκι προβάτου)",
+        "tr": "Steakhouse (koyun pirzola)",
+        "nl": "Steakhouse (schapenkotelet)",
+        "da": "Steakhouse (fårekotelet)",
+        "nb": "Steakhouse (fårekotelett)",
+        "sv": "Steakhouse (fårkotlett)",
+        "fi": "Pihviravintola (lammaskyljys)"
+      },
+      "symbol": "flame.fill",
+      "address": "72 W 36th St, New York, NY 10018",
+      "latitude": 40.750773,
+      "longitude": -73.9864091,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "머튼 찹",
+        "en": "Mutton chop",
+        "ja": "マトンチョップ",
+        "zh-Hans": "羊排",
+        "zh-Hant": "羊排",
+        "th": "มัตตันช็อป",
+        "vi": "Sườn cừu nướng (mutton chop)",
+        "id": "Mutton chop (iga kambing)",
+        "es": "Chuleta de cordero (mutton chop)",
+        "fr": "Côte de mouton (mutton chop)",
+        "it": "Costoletta di montone (mutton chop)",
+        "pt-BR": "Costeleta de carneiro (mutton chop)",
+        "de": "Hammelkotelett (Mutton Chop)",
+        "ru": "Бараний чоп",
+        "cs": "Skopová kotleta (mutton chop)",
+        "pl": "Kotlet barani (mutton chop)",
+        "el": "Παϊδάκι προβάτου (mutton chop)",
+        "tr": "Koyun pirzola (mutton chop)",
+        "nl": "Schapenkotelet (mutton chop)",
+        "da": "Fårekotelet (mutton chop)",
+        "nb": "Fårekotelett (mutton chop)",
+        "sv": "Fårkotlett (mutton chop)",
+        "fi": "Lammaskyljys (mutton chop)"
+      },
+      "notes": {
+        "ko": [
+          "두께가 두 인치쯤 되는 마블링 좋은 머튼 찹이 겉은 바삭하게 그을려 나온다.",
+          "뼈 양쪽에 붙은 두툼한 살은 진하고 은근히 누린내가 돈다.",
+          "단 민트 젤리와 볶은 에스카롤이 곁들여 나와 양고기 육즙을 받아 낸다."
+        ],
+        "en": [
+          "The roughly two-inch-thick, well-marbled mutton chop arrives with a crunchy, seared crust.",
+          "The thick flaps of meat on either side of the bone are rich and subtly gamy.",
+          "Sweet mint jelly and sautéed escarole come alongside to soak up the lamby juices."
+        ],
+        "ja": [
+          "厚さ約5センチの霜降りのマトンチョップは、表面がカリッと焼き固められて出てくる。",
+          "骨の両側についた厚い肉は濃厚で、ほのかに野性味がある。",
+          "甘いミントジェリーと炒めたエスカロールが添えられ、ラムの肉汁を受け止める。"
+        ],
+        "zh-Hans": [
+          "约两英寸厚、雪花均匀的羊排上桌时外层煎得焦脆。",
+          "骨头两侧厚厚的肉浓郁，带着淡淡的膻味。",
+          "配上甜薄荷果冻和炒苦苣，吸饱羊肉汁。"
+        ],
+        "zh-Hant": [
+          "約兩英寸厚、油花均勻的羊排上桌時外層煎得焦脆。",
+          "骨頭兩側厚厚的肉濃郁，帶著淡淡的羶味。",
+          "配上甜薄荷果凍和炒苦苣，吸飽羊肉汁。"
+        ],
+        "th": [
+          "มัตตันช็อปหนาราวสองนิ้ว ลายไขมันสวย มาพร้อมผิวนอกที่จี่จนกรอบ",
+          "เนื้อหนาทั้งสองข้างกระดูกเข้มข้น มีกลิ่นสาบอ่อนๆ",
+          "เสิร์ฟคู่เยลลีมินต์หวานและผักเอสคาโรลผัด ที่ช่วยซับน้ำเนื้อแกะ"
+        ],
+        "vi": [
+          "Miếng sườn cừu dày khoảng năm phân, vân mỡ đẹp, được áp chảo giòn bên ngoài.",
+          "Phần thịt dày hai bên xương béo đậm, thoảng mùi gây nhẹ.",
+          "Ăn kèm thạch bạc hà ngọt và rau escarole xào để thấm nước thịt cừu."
+        ],
+        "id": [
+          "Mutton chop setebal sekitar lima senti dengan marbling bagus datang berkulit luar garing hasil dibakar.",
+          "Daging tebal di kedua sisi tulang terasa kaya dengan aroma prengus yang halus.",
+          "Disajikan bersama jeli mint manis dan escarole tumis yang menyerap kaldu dagingnya."
+        ],
+        "es": [
+          "La chuleta, de unos cinco centímetros de grosor y bien veteada, llega con una costra crujiente y sellada.",
+          "Las gruesas lonjas de carne a cada lado del hueso son ricas y sutilmente a caza.",
+          "Se acompaña de jalea dulce de menta y escarola salteada que absorben los jugos del cordero."
+        ],
+        "fr": [
+          "La côte, épaisse d'environ cinq centimètres et bien persillée, arrive avec une croûte saisie et croustillante.",
+          "Les épais pans de viande de part et d'autre de l'os sont riches et subtilement giboyeux.",
+          "Elle est servie avec une gelée de menthe sucrée et de la scarole sautée qui absorbent le jus d'agneau."
+        ],
+        "it": [
+          "La costoletta, spessa circa cinque centimetri e ben marezzata, arriva con una crosta croccante e scottata.",
+          "Le spesse falde di carne ai lati dell'osso sono ricche e leggermente selvatiche.",
+          "Arriva con gelatina di menta dolce e scarola saltata che raccolgono il sugo d'agnello."
+        ],
+        "pt-BR": [
+          "A costeleta, com cerca de cinco centímetros de espessura e bem marmorizada, chega com uma crosta crocante e selada.",
+          "As grossas abas de carne de cada lado do osso são ricas e sutilmente de sabor forte de caça.",
+          "Vem com geleia doce de hortelã e escarola salteada, que absorvem o suco do carneiro."
+        ],
+        "de": [
+          "Das etwa fünf Zentimeter dicke, gut marmorierte Kotelett kommt mit knuspriger, scharf angebratener Kruste.",
+          "Die dicken Fleischlappen links und rechts vom Knochen sind kräftig und dezent wildig.",
+          "Dazu gibt es süßes Minzgelee und gebratene Endivie, die den Lammsaft aufnehmen."
+        ],
+        "ru": [
+          "Чоп толщиной около пяти сантиметров, с хорошей мраморностью, подают с хрустящей обжаренной корочкой.",
+          "Толстые пласты мяса по обе стороны кости насыщенные, с лёгкой дичинкой.",
+          "К нему подают сладкое мятное желе и обжаренный эскариоль, впитывающий бараний сок."
+        ],
+        "cs": [
+          "Asi pět centimetrů silná, dobře prorostlá kotleta přichází s křupavou opečenou kůrkou.",
+          "Silné plátky masa po obou stranách kosti jsou syté a jemně zvěřinové.",
+          "Přikládá se sladké mátové želé a restovaná eskariola, která nasaje jehněčí šťávu."
+        ],
+        "pl": [
+          "Kotlet grubości około pięciu centymetrów, dobrze przerośnięty, ma chrupiącą, przypieczoną skórkę.",
+          "Grube płaty mięsa po obu stronach kości są treściwe i lekko dziczyzną zalatują.",
+          "Podaje się go ze słodką galaretką miętową i smażoną escarolą, która chłonie jagnięce soki."
+        ],
+        "el": [
+          "Το παϊδάκι, πάχους περίπου πέντε εκατοστών και καλά μαρμαρωμένο, έρχεται με τραγανή, καψαλισμένη κρούστα.",
+          "Τα χοντρά κομμάτια κρέατος δεξιά κι αριστερά από το κόκαλο είναι πλούσια, με διακριτική γεύση κυνηγιού.",
+          "Συνοδεύεται από γλυκό ζελέ δυόσμου και σοταρισμένη σκαρόλα που ρουφά τους χυμούς του αρνιού."
+        ],
+        "tr": [
+          "Yaklaşık beş santim kalınlığında, iyi mermerlenmiş pirzola dışı çıtır mühürlenmiş olarak gelir.",
+          "Kemiğin iki yanındaki kalın et dilimleri yoğun ve hafifçe av eti kokuludur.",
+          "Yanında tatlı nane jölesi ve kuzu suyunu emen sotelenmiş eskarol gelir."
+        ],
+        "nl": [
+          "De ongeveer vijf centimeter dikke, mooi doorregen kotelet komt met een knapperige, aangebraden korst.",
+          "De dikke lappen vlees aan weerszijden van het bot zijn vol en subtiel wildachtig.",
+          "Er komt zoete muntgelei en gebakken andijvie bij die het lamsvocht opnemen."
+        ],
+        "da": [
+          "Den omkring fem centimeter tykke, fint marmorerede kotelet kommer med en sprød, brunet skorpe.",
+          "De tykke kødstykker på hver side af benet er fyldige og let vildtagtige.",
+          "Den serveres med sød myntegelé og sauteret escarole, der suger lammesaften op."
+        ],
+        "nb": [
+          "Den omtrent fem centimeter tykke, godt marmorerte koteletten kommer med en sprø, stekt skorpe.",
+          "De tykke kjøttstykkene på hver side av beinet er fyldige og svakt viltaktige.",
+          "Den serveres med søt myntegelé og sautert escarole som suger opp lammesaften."
+        ],
+        "sv": [
+          "Den ungefär fem centimeter tjocka, väl marmorerade kotletten kommer med en krispig, stekt skorpa.",
+          "De tjocka köttbitarna på var sida om benet är fylliga och lätt viltiga.",
+          "Den serveras med söt mintgelé och stekt escarole som suger upp lammsaften."
+        ],
+        "fi": [
+          "Noin viisi senttiä paksu, hyvin marmoroitu kyljys tulee pöytään rapeaksi paistetun kuoren kera.",
+          "Luun molemmin puolin olevat paksut lihapalat ovat täyteläisiä ja hienovaraisesti riistaisia.",
+          "Lisänä tulee makeaa minttuhyytelöä ja paistettua escarolea, jotka imevät lampaan lihaliemen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/keens-steakhouse",
+        "https://www.frommers.com/destinations/new-york-city/restaurants/keens-steakhouse",
+        "https://www.thetakeout.com/2103445/nyc-steakhouse-lincoln-casket-flag-keens/"
+      ]
+    },
+    {
+      "id": "new-york-barney-greengrass",
+      "language": "en",
+      "name": {
+        "en": "Barney Greengrass",
+        "ko": "바니 그린그래스"
+      },
+      "city": {
+        "ko": "뉴욕",
+        "en": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York"
+      },
+      "cuisine": {
+        "ko": "유대식 훈제 생선 가게 (애피타이징)",
+        "en": "Jewish appetizing store (smoked fish)",
+        "ja": "ユダヤ系燻製魚店（アペタイジング）",
+        "zh-Hans": "犹太熏鱼店",
+        "zh-Hant": "猶太燻魚店",
+        "th": "ร้านปลารมควันสไตล์ยิว",
+        "vi": "Tiệm cá hun khói kiểu Do Thái",
+        "id": "Toko ikan asap Yahudi",
+        "es": "Tienda judía de pescado ahumado",
+        "fr": "Épicerie juive de poisson fumé",
+        "it": "Bottega ebraica di pesce affumicato",
+        "pt-BR": "Loja judaica de peixe defumado",
+        "de": "Jüdischer Räucherfischladen",
+        "ru": "Еврейская лавка копчёной рыбы",
+        "cs": "Židovský obchod s uzenými rybami",
+        "pl": "Żydowski sklep z wędzonymi rybami",
+        "el": "Εβραϊκό κατάστημα καπνιστών ψαριών",
+        "tr": "Yahudi füme balık dükkânı",
+        "nl": "Joodse winkel voor gerookte vis",
+        "da": "Jødisk butik med røget fisk",
+        "nb": "Jødisk butikk med røkt fisk",
+        "sv": "Judisk butik för rökt fisk",
+        "fi": "Juutalainen savukalakauppa"
+      },
+      "symbol": "fish.fill",
+      "address": "541 Amsterdam Ave, New York, NY 10024",
+      "latitude": 40.7879651,
+      "longitude": -73.9745536,
+      "family": "seafood",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "aging": 3.5
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "훈제 철갑상어",
+        "en": "Smoked sturgeon",
+        "ja": "燻製チョウザメ",
+        "zh-Hans": "熏鲟鱼",
+        "zh-Hant": "燻鱘魚",
+        "th": "ปลาสเตอร์เจียนรมควัน",
+        "vi": "Cá tầm hun khói",
+        "id": "Ikan sturgeon asap",
+        "es": "Esturión ahumado",
+        "fr": "Esturgeon fumé",
+        "it": "Storione affumicato",
+        "pt-BR": "Esturjão defumado",
+        "de": "Geräucherter Stör",
+        "ru": "Копчёный осётр",
+        "cs": "Uzený jeseter",
+        "pl": "Wędzony jesiotr",
+        "el": "Καπνιστός οξύρρυγχος",
+        "tr": "Füme mersin balığı",
+        "nl": "Gerookte steur",
+        "da": "Røget stør",
+        "nb": "Røkt stør",
+        "sv": "Rökt stör",
+        "fi": "Savustettu sampi"
+      },
+      "notes": {
+        "ko": [
+          "훈제 철갑상어는 매끄럽고 기름지며 결대로 부서진다.",
+          "철갑상어를 달걀 · 양파와 함께 스크램블한 요리는 진하고 훈연 향이 나며 캐러멜화한 양파로 달다.",
+          "화이트피시 샐러드는 훈연 향이 짙고 톡 쏘며, 노바(훈제 연어)는 짭짤하고 진하다."
+        ],
+        "en": [
+          "The smoked sturgeon is silky and fatty, and flakes apart.",
+          "Sturgeon scrambled with eggs and onions is rich, smoky, and sweet from caramelized onions.",
+          "The whitefish salad is extra smoky and pungent, and the nova is salty and rich."
+        ],
+        "ja": [
+          "燻製チョウザメはなめらかで脂がのり、ほろほろとほぐれる。",
+          "チョウザメを卵と玉ねぎで炒めた一皿は濃厚でスモーキー、キャラメル化した玉ねぎで甘い。",
+          "ホワイトフィッシュサラダはスモーキーで癖が強く、ノヴァ（スモークサーモン）は塩気が効いて濃厚。"
+        ],
+        "zh-Hans": [
+          "熏鲟鱼丝滑多脂，一碰就成片散开。",
+          "鲟鱼炒蛋配洋葱浓郁带烟熏味，焦糖化的洋葱让它带甜。",
+          "白鲑鱼沙拉烟熏味重、气味冲，诺瓦熏三文鱼咸而浓郁。"
+        ],
+        "zh-Hant": [
+          "燻鱘魚絲滑多脂，一碰就成片散開。",
+          "鱘魚炒蛋配洋蔥濃郁帶煙燻味，焦糖化的洋蔥讓它帶甜。",
+          "白鮭魚沙拉煙燻味重、氣味衝，諾瓦燻鮭魚鹹而濃郁。"
+        ],
+        "th": [
+          "ปลาสเตอร์เจียนรมควันเนียนนุ่ม มัน และแตกเป็นชั้นๆ",
+          "สเตอร์เจียนผัดไข่กับหัวหอมเข้มข้น หอมควัน และหวานจากหอมใหญ่เคี่ยวจนเป็นคาราเมล",
+          "สลัดปลาไวต์ฟิชกลิ่นควันจัดและฉุน ส่วนแซลมอนรมควันโนวาเค็มและเข้มข้น"
+        ],
+        "vi": [
+          "Cá tầm hun khói mượt, béo và tách thớ dễ dàng.",
+          "Món cá tầm xào trứng với hành đậm đà, thơm khói và ngọt nhờ hành tây thắng đường.",
+          "Salad cá trắng đậm mùi khói và nồng, còn cá hồi hun khói nova mặn và béo."
+        ],
+        "id": [
+          "Sturgeon asapnya lembut, berlemak, dan mudah terurai.",
+          "Sturgeon orak telur dan bawang terasa kaya, berasap, dan manis dari bawang karamel.",
+          "Salad whitefish sangat berasap dan tajam, sedangkan nova (salmon asap) asin dan gurih."
+        ],
+        "es": [
+          "El esturión ahumado es sedoso, graso y se deshace en lascas.",
+          "El esturión revuelto con huevo y cebolla es intenso, ahumado y dulce por la cebolla caramelizada.",
+          "La ensalada de pescado blanco es muy ahumada y penetrante, y el nova (salmón ahumado) es salado e intenso."
+        ],
+        "fr": [
+          "L'esturgeon fumé est soyeux, gras et se défait en flocons.",
+          "L'esturgeon brouillé aux œufs et aux oignons est riche, fumé et doux grâce aux oignons caramélisés.",
+          "La salade de corégone est très fumée et piquante, et le nova (saumon fumé) salé et riche."
+        ],
+        "it": [
+          "Lo storione affumicato è setoso, grasso e si sfalda.",
+          "Lo storione strapazzato con uova e cipolle è ricco, affumicato e dolce per le cipolle caramellate.",
+          "L'insalata di coregone è molto affumicata e pungente, il nova (salmone affumicato) salato e ricco."
+        ],
+        "pt-BR": [
+          "O esturjão defumado é sedoso, gorduroso e se desfaz em lascas.",
+          "O esturjão mexido com ovos e cebola é intenso, defumado e doce pela cebola caramelizada.",
+          "A salada de whitefish é bem defumada e pungente, e o nova (salmão defumado) é salgado e intenso."
+        ],
+        "de": [
+          "Der geräucherte Stör ist seidig, fett und zerfällt in Flocken.",
+          "Stör mit Rührei und Zwiebeln ist reichhaltig, rauchig und süß von karamellisierten Zwiebeln.",
+          "Der Weißfischsalat ist stark rauchig und würzig, der Nova-Lachs salzig und reichhaltig."
+        ],
+        "ru": [
+          "Копчёный осётр шелковистый, жирный и распадается на волокна.",
+          "Осётр, зажаренный с яйцами и луком, насыщенный, дымный и сладкий от карамелизированного лука.",
+          "Салат из сига очень дымный и резкий, а нова (копчёный лосось) солёный и насыщенный."
+        ],
+        "cs": [
+          "Uzený jeseter je hedvábný, tučný a rozpadá se na lupínky.",
+          "Jeseter míchaný s vejci a cibulí je sytý, kouřový a sladký díky karamelizované cibuli.",
+          "Salát z síha je výrazně kouřový a pronikavý, nova (uzený losos) slaná a sytá."
+        ],
+        "pl": [
+          "Wędzony jesiotr jest jedwabisty, tłusty i rozpada się na płatki.",
+          "Jesiotr na jajecznicy z cebulą jest treściwy, dymny i słodki od karmelizowanej cebuli.",
+          "Sałatka z sielawy jest mocno dymna i ostra w zapachu, a nova (wędzony łosoś) słona i treściwa."
+        ],
+        "el": [
+          "Ο καπνιστός οξύρρυγχος είναι μεταξένιος, λιπαρός και ξεφλουδίζει σε νιφάδες.",
+          "Ο οξύρρυγχος ανακατεμένος με αυγά και κρεμμύδια είναι πλούσιος, καπνιστός και γλυκός από τα καραμελωμένα κρεμμύδια.",
+          "Η σαλάτα λευκόψαρου είναι έντονα καπνιστή και δυνατή, ενώ το nova (καπνιστός σολομός) αλμυρό και πλούσιο."
+        ],
+        "tr": [
+          "Füme mersin ipeksi, yağlıdır ve lif lif dağılır.",
+          "Yumurta ve soğanla karıştırılan mersin yoğun, isli ve karamelize soğandan tatlıdır.",
+          "Beyaz balık salatası iyice isli ve keskin, nova (füme somon) tuzlu ve yoğundur."
+        ],
+        "nl": [
+          "De gerookte steur is zijdezacht, vet en valt in schilfers uiteen.",
+          "Steur met roerei en ui is vol, rokerig en zoet door de gekarameliseerde ui.",
+          "De witvissalade is extra rokerig en pittig, de nova (gerookte zalm) zout en vol."
+        ],
+        "da": [
+          "Den røgede stør er silkeblød, fed og falder fra hinanden i flager.",
+          "Stør med røræg og løg er fyldig, røget og sød af karamelliserede løg.",
+          "Hvidfiskesalaten er ekstra røget og skarp, og nova (røget laks) er salt og fyldig."
+        ],
+        "nb": [
+          "Den røkte støren er silkemyk, fet og faller fra hverandre i flak.",
+          "Stør med eggerøre og løk er fyldig, røkt og søt av karamellisert løk.",
+          "Sikssalaten er ekstra røkt og skarp, og nova (røkt laks) er salt og fyldig."
+        ],
+        "sv": [
+          "Den rökta stören är silkeslen, fet och faller isär i flagor.",
+          "Stör med äggröra och lök är fyllig, rökig och söt av karamelliserad lök.",
+          "Sikssalladen är extra rökig och skarp, och nova (rökt lax) är salt och fyllig."
+        ],
+        "fi": [
+          "Savustettu sampi on silkkinen, rasvainen ja hiutaloituu helposti.",
+          "Munien ja sipulin kanssa paistettu sampi on täyteläinen, savuinen ja makea karamellisoidusta sipulista.",
+          "Siikasalaatti on erityisen savuinen ja pistävä, ja nova (savulohi) suolainen ja täyteläinen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/barney-greengrass",
+        "https://www.westsiderag.com/2026/05/12/3-uws-restaurants-earn-a-spot-on-new-york-times-2026-best-nyc-restaurants-list"
+      ]
+    },
+    {
+      "id": "new-york-veselka",
+      "language": "en",
+      "name": {
+        "en": "Veselka",
+        "ko": "베셀카"
+      },
+      "city": {
+        "ko": "뉴욕",
+        "en": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York"
+      },
+      "cuisine": {
+        "ko": "우크라이나 식당",
+        "en": "Ukrainian diner",
+        "ja": "ウクライナ料理ダイナー",
+        "zh-Hans": "乌克兰餐馆",
+        "zh-Hant": "烏克蘭餐館",
+        "th": "ร้านอาหารยูเครน",
+        "vi": "Quán ăn Ukraina",
+        "id": "Restoran Ukraina",
+        "es": "Cafetería ucraniana",
+        "fr": "Diner ukrainien",
+        "it": "Tavola calda ucraina",
+        "pt-BR": "Lanchonete ucraniana",
+        "de": "Ukrainisches Diner",
+        "ru": "Украинская закусочная",
+        "cs": "Ukrajinská jídelna",
+        "pl": "Ukraiński bar",
+        "el": "Ουκρανικό εστιατόριο",
+        "tr": "Ukrayna lokantası",
+        "nl": "Oekraïens eetcafé",
+        "da": "Ukrainsk diner",
+        "nb": "Ukrainsk diner",
+        "sv": "Ukrainsk diner",
+        "fi": "Ukrainalainen ruokala"
+      },
+      "symbol": "fork.knife",
+      "address": "144 2nd Ave, New York, NY 10003",
+      "latitude": 40.7289775,
+      "longitude": -73.9869985,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "피로기",
+        "en": "Pierogi",
+        "ja": "ピエロギ",
+        "zh-Hans": "波兰饺子（pierogi）",
+        "zh-Hant": "波蘭餃子（pierogi）",
+        "th": "เปียโรกี",
+        "vi": "Bánh pierogi",
+        "id": "Pierogi",
+        "es": "Pierogi",
+        "fr": "Pierogi",
+        "it": "Pierogi",
+        "pt-BR": "Pierogi",
+        "de": "Piroggen",
+        "ru": "Вареники (пироги)",
+        "cs": "Pirohy",
+        "pl": "Pierogi",
+        "el": "Πιερόγκι",
+        "tr": "Pierogi (hamur mantısı)",
+        "nl": "Pierogi",
+        "da": "Pierogi",
+        "nb": "Pierogi",
+        "sv": "Pierogi",
+        "fi": "Pierogit"
+      },
+      "notes": {
+        "ko": [
+          "피로기는 속을 가리지 않고 맛있다 — 사워크라우트와 버섯부터 조린 소고기까지.",
+          "버섯 그레이비에 조린 비프 스트로가노프는 진하고 집밥 같다.",
+          "짙은 분홍빛 보르시는 천천히 먹기 어려울 만큼 맛있다."
+        ],
+        "en": [
+          "The pierogi are good whatever the filling, from sauerkraut and mushroom to stewed beef.",
+          "The beef stroganoff, stewed in mushroom gravy, is rich and homey.",
+          "The hot-pink borscht is good enough that it's hard to eat slowly."
+        ],
+        "ja": [
+          "ピエロギは具を問わずおいしい — ザワークラウトとキノコから煮込み牛肉まで。",
+          "キノコのグレイビーで煮込んだビーフストロガノフは濃厚で家庭的。",
+          "鮮やかなピンクのボルシチは、ゆっくり食べるのが難しいほどおいしい。"
+        ],
+        "zh-Hans": [
+          "波兰饺子无论什么馅都好吃，从酸菜蘑菇到炖牛肉。",
+          "用蘑菇肉汁炖的俄式牛肉浓郁又家常。",
+          "艳粉色的罗宋汤好喝到很难慢慢喝。"
+        ],
+        "zh-Hant": [
+          "波蘭餃子無論什麼餡都好吃，從酸菜蘑菇到燉牛肉。",
+          "用蘑菇肉汁燉的俄式牛肉濃郁又家常。",
+          "豔粉色的羅宋湯好喝到很難慢慢喝。"
+        ],
+        "th": [
+          "เปียโรกีอร่อยทุกไส้ ตั้งแต่กะหล่ำดองกับเห็ดไปจนถึงเนื้อตุ๋น",
+          "บีฟสโตรกานอฟตุ๋นในน้ำเกรวีเห็ด รสเข้มข้นแบบอาหารบ้านๆ",
+          "บอร์ชสีชมพูสดอร่อยจนยากจะกินช้าๆ"
+        ],
+        "vi": [
+          "Pierogi nhân nào cũng ngon, từ dưa cải muối với nấm đến bò hầm.",
+          "Bò stroganoff hầm trong nước sốt nấm đậm đà và mang vị cơm nhà.",
+          "Súp borscht hồng rực ngon đến mức khó mà ăn chậm."
+        ],
+        "id": [
+          "Pierogi-nya enak apa pun isinya, dari sauerkraut dan jamur sampai daging sapi rebus.",
+          "Beef stroganoff yang direbus dalam saus jamur terasa kaya dan rumahan.",
+          "Borscht berwarna merah muda terang ini begitu enak sampai sulit dimakan pelan-pelan."
+        ],
+        "es": [
+          "Los pierogi están buenos con cualquier relleno, del chucrut con setas a la ternera guisada.",
+          "El strogonoff de ternera, guisado en salsa de setas, es contundente y casero.",
+          "El borsch rosa intenso está tan bueno que cuesta tomarlo despacio."
+        ],
+        "fr": [
+          "Les pierogi sont bons quelle que soit la farce, de la choucroute aux champignons au bœuf mijoté.",
+          "Le bœuf Stroganoff, mijoté dans une sauce aux champignons, est riche et réconfortant comme à la maison.",
+          "Le bortsch rose vif est si bon qu'il est difficile de le manger lentement."
+        ],
+        "it": [
+          "I pierogi sono buoni con qualsiasi ripieno, dai crauti e funghi al manzo stufato.",
+          "Lo stroganoff di manzo, stufato nel sugo ai funghi, è ricco e casalingo.",
+          "Il borscht rosa acceso è così buono che è difficile mangiarlo piano."
+        ],
+        "pt-BR": [
+          "Os pierogi são bons com qualquer recheio, de chucrute com cogumelos a carne ensopada.",
+          "O strogonoff de carne, cozido em molho de cogumelos, é encorpado e caseiro.",
+          "O borscht rosa-choque é tão bom que é difícil tomá-lo devagar."
+        ],
+        "de": [
+          "Die Piroggen schmecken mit jeder Füllung, von Sauerkraut mit Pilzen bis Schmorrind.",
+          "Das in Pilzsoße geschmorte Bœuf Stroganoff ist reichhaltig und hausgemacht.",
+          "Der knallrosa Borschtsch ist so gut, dass man ihn kaum langsam essen kann."
+        ],
+        "ru": [
+          "Вареники хороши с любой начинкой — от квашеной капусты с грибами до тушёной говядины.",
+          "Бефстроганов, тушённый в грибной подливе, сытный и домашний.",
+          "Ярко-розовый борщ так хорош, что есть его медленно трудно."
+        ],
+        "cs": [
+          "Pirohy jsou dobré s jakoukoli náplní, od kysaného zelí s houbami po dušené hovězí.",
+          "Hovězí stroganov dušený v houbové omáčce je sytý a domácký.",
+          "Křiklavě růžový boršč je tak dobrý, že se těžko jí pomalu."
+        ],
+        "pl": [
+          "Pierogi są dobre z każdym nadzieniem, od kapusty z grzybami po duszoną wołowinę.",
+          "Strogonow duszony w sosie grzybowym jest treściwy i domowy.",
+          "Jaskraworóżowy barszcz jest tak dobry, że trudno jeść go powoli."
+        ],
+        "el": [
+          "Τα πιερόγκι είναι καλά με όποια γέμιση κι αν έχουν, από ξινολάχανο με μανιτάρια ως μοσχάρι κοκκινιστό.",
+          "Το μοσχάρι στρογκανόφ, μαγειρεμένο σε σάλτσα μανιταριών, είναι πλούσιο και σπιτικό.",
+          "Το έντονο ροζ μπορς είναι τόσο καλό που δύσκολα το τρως αργά."
+        ],
+        "tr": [
+          "Pierogi hangi iç olursa olsun lezzetli; lahana turşusu ve mantardan haşlama sığıra kadar.",
+          "Mantar sosunda pişen biftek stroganof yoğun ve ev yemeği gibidir.",
+          "Parlak pembe pancar çorbası öyle lezzetli ki yavaş içmek zor."
+        ],
+        "nl": [
+          "De pierogi zijn goed met elke vulling, van zuurkool met paddenstoelen tot gestoofd rundvlees.",
+          "De in paddenstoelenjus gestoofde stroganoff is vol en huiselijk.",
+          "De knalroze borsjt is zo lekker dat je hem moeilijk langzaam eet."
+        ],
+        "da": [
+          "Pierogierne er gode uanset fyld, fra surkål og svampe til stuvet oksekød.",
+          "Boeuf stroganoff stuvet i svampesovs er fyldig og hjemlig.",
+          "Den knaldlyserøde borsjtj er så god, at den er svær at spise langsomt."
+        ],
+        "nb": [
+          "Pierogiene er gode uansett fyll, fra surkål og sopp til stuet storfekjøtt.",
+          "Biff stroganoff stuet i soppsaus er fyldig og hjemmekoselig.",
+          "Den knallrosa borsjtsjen er så god at den er vanskelig å spise sakte."
+        ],
+        "sv": [
+          "Pierogin är goda oavsett fyllning, från surkål och svamp till grytkokt nötkött.",
+          "Biff Stroganoff kokt i svampsås är fyllig och hemlagad.",
+          "Den knallrosa borsjtjen är så god att den är svår att äta långsamt."
+        ],
+        "fi": [
+          "Pierogit ovat hyviä täytteestä riippumatta, hapankaalista ja sienistä haudutettuun naudanlihaan.",
+          "Sienikastikkeessa haudutettu naudan stroganoff on täyteläinen ja kotoisa.",
+          "Kirkkaanpinkki borssikeitto on niin hyvää, että sitä on vaikea syödä hitaasti."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/veselka",
+        "https://www.timeout.com/newyork/restaurants/veselka"
+      ]
+    },
+    {
+      "id": "new-york-lucali",
+      "language": "en",
+      "name": {
+        "en": "Lucali",
+        "ko": "루칼리"
+      },
+      "city": {
+        "ko": "뉴욕",
+        "en": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York"
+      },
+      "cuisine": {
+        "ko": "피자 (브루클린)",
+        "en": "Pizza (Brooklyn)",
+        "ja": "ピザ（ブルックリン）",
+        "zh-Hans": "披萨（布鲁克林）",
+        "zh-Hant": "披薩（布魯克林）",
+        "th": "พิซซ่า (บรูกลิน)",
+        "vi": "Pizza (Brooklyn)",
+        "id": "Piza (Brooklyn)",
+        "es": "Pizza (Brooklyn)",
+        "fr": "Pizza (Brooklyn)",
+        "it": "Pizza (Brooklyn)",
+        "pt-BR": "Pizza (Brooklyn)",
+        "de": "Pizza (Brooklyn)",
+        "ru": "Пицца (Бруклин)",
+        "cs": "Pizza (Brooklyn)",
+        "pl": "Pizza (Brooklyn)",
+        "el": "Πίτσα (Μπρούκλιν)",
+        "tr": "Pizza (Brooklyn)",
+        "nl": "Pizza (Brooklyn)",
+        "da": "Pizza (Brooklyn)",
+        "nb": "Pizza (Brooklyn)",
+        "sv": "Pizza (Brooklyn)",
+        "fi": "Pizza (Brooklyn)"
+      },
+      "symbol": "flame.fill",
+      "address": "575 Henry St, Brooklyn, NY 11231",
+      "latitude": 40.6818319,
+      "longitude": -74.0003712,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "high",
+      "signature": {
+        "ko": "플레인 피자",
+        "en": "Plain pie",
+        "ja": "プレーンピザ",
+        "zh-Hans": "原味披萨",
+        "zh-Hant": "原味披薩",
+        "th": "พิซซ่าแบบเรียบง่าย",
+        "vi": "Pizza cơ bản",
+        "id": "Piza polos",
+        "es": "Pizza sencilla",
+        "fr": "Pizza nature",
+        "it": "Pizza semplice",
+        "pt-BR": "Pizza simples",
+        "de": "Einfache Pizza",
+        "ru": "Простая пицца",
+        "cs": "Obyčejná pizza",
+        "pl": "Pizza bez dodatków",
+        "el": "Απλή πίτσα",
+        "tr": "Sade pizza",
+        "nl": "Eenvoudige pizza",
+        "da": "Simpel pizza",
+        "nb": "Enkel pizza",
+        "sv": "Enkel pizza",
+        "fi": "Perinteinen pizza"
+      },
+      "notes": {
+        "ko": [
+          "토마토소스는 달고 신선하며, 도우는 아주 얇아 솔틴 크래커처럼 바삭하게 부서진다.",
+          "부푼 가장자리는 한 입마다 갓 그을린 빵 맛이 난다.",
+          "토마토가 살짝 달면서 새콤하게 터지고, 모차렐라와 우유 맛 부라타가 그것을 고르게 받쳐 준다."
+        ],
+        "en": [
+          "The tomato sauce is sweet and fresh, and the wafer-thin dough crunches like a saltine.",
+          "Each puffy bite of crust tastes of freshly charred bread.",
+          "A bite gives a lightly sweet but tart burst of tomato, evened out by mozzarella and milky burrata."
+        ],
+        "ja": [
+          "トマトソースは甘くフレッシュで、薄い生地はソルティンクラッカーのようにパリッと砕ける。",
+          "ふくらんだ縁はひと口ごとに焼きたての焦げたパンの風味がする。",
+          "ひと口でほんのり甘く酸味のあるトマトがはじけ、モッツァレラとミルキーなブッラータがそれをなだめる。"
+        ],
+        "zh-Hans": [
+          "番茄酱汁香甜新鲜，薄如威化的饼底像苏打饼干一样脆。",
+          "蓬松的饼边每一口都有刚烤焦的面包香。",
+          "一口下去，微甜带酸的番茄迸发出来，由马苏里拉和奶香布拉塔中和。"
+        ],
+        "zh-Hant": [
+          "番茄醬汁香甜新鮮，薄如威化的餅底像蘇打餅乾一樣脆。",
+          "蓬鬆的餅邊每一口都有剛烤焦的麵包香。",
+          "一口下去，微甜帶酸的番茄迸發出來，由莫札瑞拉和奶香布拉塔中和。"
+        ],
+        "th": [
+          "ซอสมะเขือเทศหวานสด แป้งบางเฉียบกรอบเหมือนแครกเกอร์โซดา",
+          "ขอบพองกรอบทุกคำมีรสขนมปังเพิ่งย่างจนเกรียม",
+          "คำหนึ่งให้มะเขือเทศหวานอมเปรี้ยวระเบิดในปาก ตัดด้วยมอซซาเรลลาและบูร์ราตารสนม"
+        ],
+        "vi": [
+          "Sốt cà chua ngọt và tươi, đế mỏng như bánh xốp giòn như bánh quy mặn.",
+          "Mỗi miếng viền bánh phồng đều mang vị bánh mì vừa nướng xém.",
+          "Mỗi miếng là vị cà chua ngọt nhẹ mà chua bùng lên, được mozzarella và burrata béo sữa làm dịu."
+        ],
+        "id": [
+          "Saus tomatnya manis dan segar, adonannya setipis wafer dan renyah seperti biskuit asin.",
+          "Setiap gigitan pinggiran yang menggembung terasa seperti roti yang baru dipanggang gosong.",
+          "Setiap gigitan memberi ledakan tomat yang agak manis namun asam, diimbangi mozzarella dan burrata yang gurih susu."
+        ],
+        "es": [
+          "La salsa de tomate es dulce y fresca, y la masa, finísima, cruje como una galleta salada.",
+          "Cada bocado del borde inflado sabe a pan recién tostado.",
+          "Cada bocado da un estallido de tomate algo dulce pero ácido, equilibrado por mozzarella y una burrata láctea."
+        ],
+        "fr": [
+          "La sauce tomate est douce et fraîche, et la pâte très fine croque comme un cracker salé.",
+          "Chaque bouchée de bordure gonflée a le goût de pain fraîchement grillé.",
+          "Chaque bouchée libère une tomate légèrement sucrée mais acidulée, adoucie par la mozzarella et une burrata lactée."
+        ],
+        "it": [
+          "La salsa di pomodoro è dolce e fresca, e l'impasto sottilissimo scrocchia come un cracker.",
+          "Ogni morso del cornicione gonfio sa di pane appena bruciacchiato.",
+          "Ogni morso dà un'esplosione di pomodoro leggermente dolce ma aspro, bilanciata da mozzarella e burrata lattea."
+        ],
+        "pt-BR": [
+          "O molho de tomate é doce e fresco, e a massa, finíssima, estala como um biscoito de água e sal.",
+          "Cada mordida da borda estufada tem gosto de pão recém-tostado.",
+          "Cada mordida traz uma explosão de tomate levemente doce mas ácido, equilibrada pela muçarela e pela burrata leitosa."
+        ],
+        "de": [
+          "Die Tomatensoße ist süß und frisch, der hauchdünne Teig knackt wie ein Salzcracker.",
+          "Jeder Bissen vom aufgegangenen Rand schmeckt nach frisch angekohltem Brot.",
+          "Jeder Bissen bringt leicht süße, aber säuerliche Tomate, ausgeglichen durch Mozzarella und milchige Burrata."
+        ],
+        "ru": [
+          "Томатный соус сладкий и свежий, а тончайшее тесто хрустит, как солёный крекер.",
+          "Каждый кусочек пышного бортика отдаёт свежеподжаренным хлебом.",
+          "Каждый кусок — всплеск слегка сладкого, но кисловатого томата, смягчённый моцареллой и молочной бурратой."
+        ],
+        "cs": [
+          "Rajčatová omáčka je sladká a svěží, tenoučké těsto křupe jako slaný krekr.",
+          "Každé sousto nafouklého okraje chutná po čerstvě připáleném chlebu.",
+          "Každé sousto přinese lehce sladkou, ale kyselou rajčatovou chuť, vyrovnanou mozzarellou a mléčnou burratou."
+        ],
+        "pl": [
+          "Sos pomidorowy jest słodki i świeży, a cieniutkie ciasto chrupie jak słony krakers.",
+          "Każdy kęs puszystego brzegu smakuje świeżo przypieczonym chlebem.",
+          "Każdy kęs to lekko słodki, ale kwaskowy wybuch pomidora, wyrównany mozzarellą i mleczną burratą."
+        ],
+        "el": [
+          "Η σάλτσα ντομάτας είναι γλυκιά και φρέσκια, και η λεπτή σαν γκοφρέτα ζύμη τραγανίζει σαν κράκερ.",
+          "Κάθε μπουκιά από τη φουσκωτή κόρα έχει γεύση φρεσκοψημένου, καψαλισμένου ψωμιού.",
+          "Κάθε μπουκιά δίνει μια ελαφρώς γλυκιά αλλά ξινή έκρηξη ντομάτας, που ισορροπούν η μοτσαρέλα και η γαλακτερή μπουράτα."
+        ],
+        "tr": [
+          "Domates sosu tatlı ve taze, gofret inceliğindeki hamur tuzlu kraker gibi çıtırdar.",
+          "Kabarık kenarın her lokmasında taze közlenmiş ekmek tadı var.",
+          "Her lokmada hafif tatlı ama ekşi bir domates patlar; mozzarella ve sütlü burrata onu dengeler."
+        ],
+        "nl": [
+          "De tomatensaus is zoet en vers, en het flinterdunne deeg kraakt als een zoute cracker.",
+          "Elke hap van de bolle korst smaakt naar vers geblakerd brood.",
+          "Elke hap geeft een licht zoete maar frisse uitbarsting van tomaat, in balans gebracht door mozzarella en romige burrata."
+        ],
+        "da": [
+          "Tomatsaucen er sød og frisk, og den tynde bund knaser som en saltkiks.",
+          "Hver bid af den luftige kant smager af nyristet brød.",
+          "Hver bid giver et let sødt, men syrligt udbrud af tomat, afrundet af mozzarella og mælket burrata."
+        ],
+        "nb": [
+          "Tomatsausen er søt og frisk, og den tynne bunnen knaser som en saltkjeks.",
+          "Hver bit av den luftige kanten smaker nyristet brød.",
+          "Hver bit gir et lett søtt, men syrlig utbrudd av tomat, avrundet av mozzarella og melkeaktig burrata."
+        ],
+        "sv": [
+          "Tomatsåsen är söt och färsk, och den tunna degen knastrar som ett salt kex.",
+          "Varje tugga av den pösiga kanten smakar nyrostat bröd.",
+          "Varje tugga ger en lätt söt men syrlig smak av tomat, balanserad av mozzarella och mjölkig burrata."
+        ],
+        "fi": [
+          "Tomaattikastike on makea ja raikas, ja ohut pohja rapisee kuin suolakeksi.",
+          "Jokainen pala kuohkeasta reunasta maistuu vastapaahdetulta leivältä.",
+          "Jokainen pala tuo kevyen makean mutta happaman tomaattipurskeen, jota mozzarella ja maitoinen burrata tasoittavat."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/lucali",
+        "https://www.timeout.com/newyork/restaurants/lucali"
       ]
     }
   ]
