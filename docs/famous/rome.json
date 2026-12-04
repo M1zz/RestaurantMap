@@ -1,6 +1,10 @@
 {
   "city": "rome",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 41.8933,
+    "longitude": 12.4829
+  },
   "places": [
     {
       "id": "rome-roscioli",
@@ -435,6 +439,864 @@
         "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
         "https://guide.michelin.com/ch/it/lazio/roma/ristorante/da-armando-al-pantheon",
         "https://visitrome.com/rome/restaurants/armando-al-pantheon"
+      ]
+    },
+    {
+      "id": "rome-felice-a-testaccio",
+      "language": "it",
+      "name": {
+        "it": "Felice a Testaccio",
+        "en": "Felice a Testaccio",
+        "ko": "펠리체 아 테스타초",
+        "ja": "フェリーチェ・ア・テスタッチョ"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "ko": "로마 전통 트라토리아",
+        "en": "Roman trattoria",
+        "ja": "ローマの伝統的トラットリア",
+        "zh-Hans": "罗马传统小馆",
+        "zh-Hant": "羅馬傳統小館",
+        "th": "แทรตโตเรียโรมันดั้งเดิม",
+        "vi": "Quán trattoria truyền thống Roma",
+        "id": "Trattoria tradisional Roma",
+        "es": "Trattoria romana tradicional",
+        "fr": "Trattoria romaine traditionnelle",
+        "it": "Trattoria romana tradizionale",
+        "pt-BR": "Trattoria romana tradicional",
+        "de": "Traditionelle römische Trattoria",
+        "ru": "Традиционная римская траттория",
+        "cs": "Tradiční římská trattoria",
+        "pl": "Tradycyjna rzymska trattoria",
+        "el": "Παραδοσιακή ρωμαϊκή τρατορία",
+        "tr": "Geleneksel Roma trattoriası",
+        "nl": "Traditionele Romeinse trattoria",
+        "da": "Traditionel romersk trattoria",
+        "nb": "Tradisjonell romersk trattoria",
+        "sv": "Traditionell romersk trattoria",
+        "fi": "Perinteinen roomalainen trattoria"
+      },
+      "symbol": "fork.knife",
+      "address": "Via Mastro Giorgio 29, 00153 Roma",
+      "family": "noodle",
+      "depth": 4,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "굵고 네모난 톤나렐리에 페코리노 치즈와 검은 후추를 올린다.",
+          "녹은 치즈와 후추를 테이블에서 바로 버무려 낸다.",
+          "바칼라 · 멸치 튀김은 바삭하고 기름기 없이 마른 튀김이다."
+        ],
+        "en": [
+          "Thick, square tonnarelli are topped with pecorino and black pepper.",
+          "The melted cheese and pepper are tossed together at the table.",
+          "The fried salt cod and anchovies are crisp and dry."
+        ],
+        "ja": [
+          "太くて四角いトンナレッリにペコリーノと黒胡椒をのせる。",
+          "溶けたチーズと胡椒をテーブルでその場で和えて出す。",
+          "バッカラとアンチョビのフリットはカリッとして油っぽさがない。"
+        ],
+        "zh-Hans": [
+          "粗而方的通纳雷利面上撒佩科里诺奶酪和黑胡椒。",
+          "融化的奶酪和胡椒在桌边现场拌匀。",
+          "炸鳕鱼和炸鳀鱼酥脆干爽。"
+        ],
+        "zh-Hant": [
+          "粗而方的通納雷利麵上撒佩科里諾起司和黑胡椒。",
+          "融化的起司和胡椒在桌邊現場拌勻。",
+          "炸鱈魚和炸鯷魚酥脆乾爽。"
+        ],
+        "th": [
+          "เส้นทอนนาเรลลีเส้นหนาหน้าตัดสี่เหลี่ยมโรยชีสเปโกริโนและพริกไทยดำ",
+          "ชีสที่ละลายกับพริกไทยถูกคลุกให้เข้ากันที่โต๊ะ",
+          "ปลาค็อดเค็มและปลากะตักทอดกรอบและไม่อมน้ำมัน"
+        ],
+        "vi": [
+          "Sợi tonnarelli to, vuông được rắc phô mai pecorino và tiêu đen.",
+          "Phô mai chảy và tiêu được trộn đều ngay tại bàn.",
+          "Cá tuyết muối và cá cơm chiên giòn, khô ráo."
+        ],
+        "id": [
+          "Tonnarelli yang tebal dan persegi diberi keju pecorino dan lada hitam.",
+          "Keju leleh dan lada diaduk langsung di meja.",
+          "Ikan kod asin dan teri gorengnya renyah dan kering."
+        ],
+        "es": [
+          "Los tonnarelli, gruesos y cuadrados, llevan pecorino y pimienta negra.",
+          "El queso fundido y la pimienta se mezclan en la mesa.",
+          "La fritura de bacalao y anchoas es crujiente y seca."
+        ],
+        "fr": [
+          "Les tonnarelli, épais et carrés, sont garnis de pecorino et de poivre noir.",
+          "Le fromage fondu et le poivre sont mélangés à table.",
+          "La friture de morue et d'anchois est croustillante et sèche."
+        ],
+        "it": [
+          "I tonnarelli, spessi e quadrati, sono conditi con pecorino e pepe nero.",
+          "Formaggio fuso e pepe vengono mantecati al tavolo.",
+          "La frittura di baccalà e alici è croccante e asciutta."
+        ],
+        "pt-BR": [
+          "Os tonnarelli, grossos e quadrados, levam pecorino e pimenta-do-reino.",
+          "O queijo derretido e a pimenta são misturados à mesa.",
+          "A fritura de bacalhau e anchovas é crocante e sequinha."
+        ],
+        "de": [
+          "Dicke, eckige Tonnarelli werden mit Pecorino und schwarzem Pfeffer belegt.",
+          "Geschmolzener Käse und Pfeffer werden am Tisch untergemischt.",
+          "Frittierter Stockfisch und Sardellen sind knusprig und trocken."
+        ],
+        "ru": [
+          "Толстые квадратные тоннарелли посыпают пекорино и чёрным перцем.",
+          "Расплавленный сыр и перец перемешивают прямо за столом.",
+          "Жареные треска и анчоусы хрустящие и сухие."
+        ],
+        "cs": [
+          "Silné hranaté tonnarelli se posypou pecorinem a černým pepřem.",
+          "Rozpuštěný sýr s pepřem se promíchá přímo u stolu.",
+          "Smažená treska a ančovičky jsou křupavé a suché."
+        ],
+        "pl": [
+          "Grube, kwadratowe tonnarelli posypuje się pecorino i czarnym pieprzem.",
+          "Roztopiony ser z pieprzem miesza się przy stole.",
+          "Smażony dorsz i sardele są chrupiące i suche."
+        ],
+        "el": [
+          "Τα χοντρά, τετράγωνα τοναρέλι σερβίρονται με πεκορίνο και μαύρο πιπέρι.",
+          "Το λιωμένο τυρί και το πιπέρι ανακατεύονται στο τραπέζι.",
+          "Ο τηγανητός μπακαλιάρος και ο γαύρος είναι τραγανοί και στεγνοί."
+        ],
+        "tr": [
+          "Kalın, kare kesitli tonnarelli pecorino ve karabiberle servis edilir.",
+          "Eriyen peynir ve biber masada karıştırılır.",
+          "Kızarmış tuzlu morina ve hamsi çıtır ve kuru."
+        ],
+        "nl": [
+          "Dikke, vierkante tonnarelli krijgen pecorino en zwarte peper.",
+          "De gesmolten kaas en peper worden aan tafel door elkaar gemengd.",
+          "De gefrituurde stokvis en ansjovis zijn krokant en droog."
+        ],
+        "da": [
+          "Tykke, firkantede tonnarelli toppes med pecorino og sort peber.",
+          "Den smeltede ost og peberen vendes sammen ved bordet.",
+          "Den friturestegte klipfisk og ansjoserne er sprøde og tørre."
+        ],
+        "nb": [
+          "Tykke, firkantede tonnarelli toppes med pecorino og sort pepper.",
+          "Den smeltede osten og pepperen vendes sammen ved bordet.",
+          "Den frityrstekte klippfisken og ansjosene er sprø og tørre."
+        ],
+        "sv": [
+          "Tjocka, fyrkantiga tonnarelli toppas med pecorino och svartpeppar.",
+          "Den smälta osten och pepparn vänds ihop vid bordet.",
+          "Den friterade torskfisken och sardellerna är krispiga och torra."
+        ],
+        "fi": [
+          "Paksut, nelikulmaiset tonnarellit kruunataan pecorinolla ja mustapippurilla.",
+          "Sulanut juusto ja pippuri sekoitetaan pöydän ääressä.",
+          "Friteerattu turska ja sardellit ovat rapeita ja kuivia."
+        ]
+      },
+      "signature": {
+        "ko": "톤나렐리 카초 에 페페",
+        "en": "Tonnarelli cacio e pepe",
+        "ja": "トンナレッリのカチョ・エ・ペペ",
+        "zh-Hans": "芝士黑胡椒方面（cacio e pepe）",
+        "zh-Hant": "起司黑胡椒方麵（cacio e pepe）",
+        "th": "ทอนนาเรลลี กาโช เอ เปเป",
+        "vi": "Mì tonnarelli cacio e pepe",
+        "id": "Tonnarelli cacio e pepe",
+        "es": "Tonnarelli cacio e pepe",
+        "fr": "Tonnarelli cacio e pepe",
+        "it": "Tonnarelli cacio e pepe",
+        "pt-BR": "Tonnarelli cacio e pepe",
+        "de": "Tonnarelli cacio e pepe",
+        "ru": "Тоннарелли качо э пепе",
+        "cs": "Tonnarelli cacio e pepe",
+        "pl": "Tonnarelli cacio e pepe",
+        "el": "Τοναρέλι κάτσο ε πέπε",
+        "tr": "Tonnarelli cacio e pepe",
+        "nl": "Tonnarelli cacio e pepe",
+        "da": "Tonnarelli cacio e pepe",
+        "nb": "Tonnarelli cacio e pepe",
+        "sv": "Tonnarelli cacio e pepe",
+        "fi": "Tonnarelli cacio e pepe"
+      },
+      "sources": [
+        "https://airmail.news/arts-intel/venues/felice-a-testaccio",
+        "https://www.timeout.com/rome/restaurants/best-restaurants-in-rome",
+        "https://www.turismoroma.it/it/accoglienza/felice"
+      ]
+    },
+    {
+      "id": "rome-santeustachio-il-caffe",
+      "language": "it",
+      "name": {
+        "it": "Sant'Eustachio Il Caffè",
+        "en": "Sant'Eustachio Il Caffè",
+        "ko": "산테우스타키오 일 카페",
+        "ja": "サンテウスタキオ・イル・カッフェ"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "ko": "장작 로스터리 카페",
+        "en": "Wood-fired coffee roaster",
+        "ja": "薪焙煎のカフェ",
+        "zh-Hans": "柴火烘焙咖啡馆",
+        "zh-Hant": "柴火烘焙咖啡館",
+        "th": "ร้านกาแฟคั่วด้วยฟืน",
+        "vi": "Quán cà phê rang bằng củi",
+        "id": "Kedai kopi sangrai kayu bakar",
+        "es": "Tostadero de café a leña",
+        "fr": "Torréfacteur de café au feu de bois",
+        "it": "Torrefazione a legna",
+        "pt-BR": "Torrefação de café a lenha",
+        "de": "Kaffeerösterei mit Holzfeuer",
+        "ru": "Кофейня с обжаркой на дровах",
+        "cs": "Kavárna s pražením na dřevě",
+        "pl": "Palarnia kawy opalana drewnem",
+        "el": "Καφεκοπτείο με καύση ξύλου",
+        "tr": "Odun ateşinde kahve kavurucusu",
+        "nl": "Koffiebranderij op houtvuur",
+        "da": "Kafferisteri med brændefyring",
+        "nb": "Kaffebrenneri med vedfyring",
+        "sv": "Kafferosteri med vedeldning",
+        "fi": "Puulämmitteinen kahvipaahtimo"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "Piazza di S. Eustachio, 82, 00186 Roma",
+      "latitude": 41.8982524,
+      "longitude": 12.4754268,
+      "family": "drink",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "그란 카페는 배합 비율을 밝히지 않는 여러 원두를 섞어, 보통보다 조금 큰 잔에 낸다.",
+          "미리 설탕을 넣어 달게 나오고 위에 얇은 크레마가 덮인다.",
+          "원두는 남미에서 들여온 유기농 · 공정무역 아라비카 배합이다."
+        ],
+        "en": [
+          "The Gran Caffè blends several coffees in secret proportions and comes in a slightly larger cup.",
+          "It arrives already sweetened, with a light layer of crema.",
+          "The beans are an organic, fair-trade Arabica blend from South America."
+        ],
+        "ja": [
+          "グラン・カッフェは配合を明かさない数種の豆のブレンドで、普通より少し大きなカップで出る。",
+          "あらかじめ砂糖が入って甘く、薄いクレマがのる。",
+          "豆は南米産の有機・フェアトレードのアラビカ・ブレンド。"
+        ],
+        "zh-Hans": [
+          "Gran Caffè 用几种咖啡豆按秘密比例拼配，盛在比一般稍大的杯里。",
+          "端上来时已加糖，表面有一层薄薄的油脂。",
+          "咖啡豆是来自南美的有机公平贸易阿拉比卡拼配。"
+        ],
+        "zh-Hant": [
+          "Gran Caffè 用幾種咖啡豆按祕密比例拼配，盛在比一般稍大的杯裡。",
+          "端上來時已加糖，表面有一層薄薄的油脂。",
+          "咖啡豆是來自南美的有機公平貿易阿拉比卡拼配。"
+        ],
+        "th": [
+          "กรันกาฟเฟผสมกาแฟหลายชนิดในสัดส่วนที่เป็นความลับ เสิร์ฟในถ้วยที่ใหญ่กว่าปกติเล็กน้อย",
+          "เสิร์ฟมาแบบใส่น้ำตาลแล้ว มีชั้นครีมาบาง ๆ ด้านบน",
+          "เมล็ดกาแฟเป็นอาราบิกาเบลนด์ออร์แกนิกแฟร์เทรดจากอเมริกาใต้"
+        ],
+        "vi": [
+          "Gran Caffè pha trộn nhiều loại cà phê theo tỉ lệ bí mật và được rót vào tách lớn hơn thường lệ một chút.",
+          "Cà phê được pha sẵn đường, có một lớp crema mỏng.",
+          "Hạt là loại Arabica hữu cơ, thương mại công bằng từ Nam Mỹ."
+        ],
+        "id": [
+          "Gran Caffè memadukan beberapa kopi dengan takaran rahasia dan disajikan di cangkir yang sedikit lebih besar.",
+          "Kopinya datang sudah manis, dengan lapisan crema tipis.",
+          "Bijinya campuran Arabika organik dan fair-trade dari Amerika Selatan."
+        ],
+        "es": [
+          "El Gran Caffè mezcla varios cafés en proporciones secretas y se sirve en una taza algo más grande.",
+          "Llega ya azucarado, con una ligera capa de crema.",
+          "El grano es una mezcla de arábica ecológica y de comercio justo de Sudamérica."
+        ],
+        "fr": [
+          "Le Gran Caffè assemble plusieurs cafés en proportions secrètes et se sert dans une tasse un peu plus grande.",
+          "Il arrive déjà sucré, avec une légère crema.",
+          "Les grains sont un assemblage d'arabica bio et équitable d'Amérique du Sud."
+        ],
+        "it": [
+          "Il Gran Caffè unisce diversi caffè in dosi segrete ed è servito in una tazzina un po' più grande.",
+          "Arriva già zuccherato, con una leggera cremina.",
+          "Il chicco è una miscela di arabica biologica e equosolidale dal Sud America."
+        ],
+        "pt-BR": [
+          "O Gran Caffè mistura vários cafés em proporções secretas e vem numa xícara um pouco maior.",
+          "Chega já adoçado, com uma leve camada de crema.",
+          "Os grãos são um blend de arábica orgânico e de comércio justo da América do Sul."
+        ],
+        "de": [
+          "Der Gran Caffè verbindet mehrere Kaffees in geheimen Anteilen und kommt in einer etwas größeren Tasse.",
+          "Er wird bereits gesüßt serviert, mit einer leichten Crema.",
+          "Die Bohnen sind eine Bio-Fairtrade-Arabica-Mischung aus Südamerika."
+        ],
+        "ru": [
+          "Гран каффе смешивают из нескольких сортов в секретных пропорциях и подают в чашке чуть больше обычной.",
+          "Его приносят уже сладким, с тонким слоем крема.",
+          "Зёрна — органическая арабика честной торговли из Южной Америки."
+        ],
+        "cs": [
+          "Gran Caffè mísí několik káv v tajném poměru a podává se v o něco větším šálku.",
+          "Přichází už oslazená, s lehkou vrstvou cremy.",
+          "Zrna jsou bio a fair-trade směs arabiky z Jižní Ameriky."
+        ],
+        "pl": [
+          "Gran Caffè łączy kilka kaw w tajnych proporcjach i podaje się je w nieco większej filiżance.",
+          "Przychodzi już posłodzone, z lekką warstwą cremy.",
+          "Ziarna to ekologiczna mieszanka arabiki ze sprawiedliwego handlu z Ameryki Południowej."
+        ],
+        "el": [
+          "Ο Gran Caffè αναμειγνύει διάφορους καφέδες σε μυστικές αναλογίες και σερβίρεται σε λίγο μεγαλύτερο φλιτζάνι.",
+          "Έρχεται ήδη ζαχαρωμένος, με ελαφριά κρέμα.",
+          "Οι κόκκοι είναι βιολογικό χαρμάνι αράμπικα δίκαιου εμπορίου από τη Νότια Αμερική."
+        ],
+        "tr": [
+          "Gran Caffè birkaç kahveyi gizli oranlarla harmanlar ve biraz daha büyük bir fincanda gelir.",
+          "Önceden şekerlenmiş olarak, ince bir krema tabakasıyla gelir.",
+          "Çekirdekler Güney Amerika'dan organik, adil ticaret Arabica harmanıdır."
+        ],
+        "nl": [
+          "De Gran Caffè mengt verschillende koffies in geheime verhoudingen en komt in een iets groter kopje.",
+          "Hij wordt al gezoet geserveerd, met een lichte crema.",
+          "De bonen zijn een biologische fairtrade-arabicamelange uit Zuid-Amerika."
+        ],
+        "da": [
+          "Gran Caffè blander flere slags kaffe i hemmelige forhold og serveres i en lidt større kop.",
+          "Den kommer allerede sødet med et let lag crema.",
+          "Bønnerne er en økologisk fairtrade-arabicablanding fra Sydamerika."
+        ],
+        "nb": [
+          "Gran Caffè blander flere slags kaffe i hemmelige forhold og serveres i en litt større kopp.",
+          "Den kommer allerede søtet, med et lett lag crema.",
+          "Bønnene er en økologisk fairtrade-arabicablanding fra Sør-Amerika."
+        ],
+        "sv": [
+          "Gran Caffè blandar flera kaffesorter i hemliga proportioner och serveras i en lite större kopp.",
+          "Den kommer redan sötad, med ett lätt lager crema.",
+          "Bönorna är en ekologisk fairtrade-arabicablandning från Sydamerika."
+        ],
+        "fi": [
+          "Gran Caffè sekoitetaan useista kahveista salaisin suhtein ja tarjoillaan tavallista hieman isommassa kupissa.",
+          "Se tulee valmiiksi makeutettuna, ohuen crema-kerroksen kera.",
+          "Pavut ovat luomu- ja reilun kaupan arabicasekoitus Etelä-Amerikasta."
+        ]
+      },
+      "signature": {
+        "ko": "그란 카페",
+        "en": "Gran Caffè",
+        "ja": "グラン・カッフェ",
+        "zh-Hans": "招牌大咖啡（Gran Caffè）",
+        "zh-Hant": "招牌大咖啡（Gran Caffè）",
+        "th": "กรันกาฟเฟ",
+        "vi": "Gran Caffè",
+        "id": "Gran Caffè",
+        "es": "Gran Caffè",
+        "fr": "Gran Caffè",
+        "it": "Gran Caffè",
+        "pt-BR": "Gran Caffè",
+        "de": "Gran Caffè",
+        "ru": "Гран каффе",
+        "cs": "Gran Caffè",
+        "pl": "Gran Caffè",
+        "el": "Γκραν καφέ",
+        "tr": "Gran Caffè",
+        "nl": "Gran Caffè",
+        "da": "Gran Caffè",
+        "nb": "Gran Caffè",
+        "sv": "Gran Caffè",
+        "fi": "Gran Caffè"
+      },
+      "sources": [
+        "https://www.italia.it/it/lazio/roma/caffe-sant-eustachio",
+        "https://katieparla.com/a-guide-to-romes-best-coffee-shops/",
+        "https://caffesanteustachio.com/legend/?lang=en"
+      ]
+    },
+    {
+      "id": "rome-pizzeria-da-remo",
+      "language": "it",
+      "name": {
+        "it": "Pizzeria Da Remo",
+        "en": "Pizzeria Da Remo",
+        "ko": "피체리아 다 레모",
+        "ja": "ピッツェリア・ダ・レモ"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "ko": "로마식 얇은 피자",
+        "en": "Roman thin-crust pizza",
+        "ja": "ローマ風薄焼きピッツァ",
+        "zh-Hans": "罗马薄底披萨",
+        "zh-Hant": "羅馬薄餅披薩",
+        "th": "พิซซาแป้งบางแบบโรมัน",
+        "vi": "Pizza đế mỏng kiểu Roma",
+        "id": "Pizza tipis ala Roma",
+        "es": "Pizza romana fina",
+        "fr": "Pizza romaine à pâte fine",
+        "it": "Pizza romana sottile",
+        "pt-BR": "Pizza romana de massa fina",
+        "de": "Dünne römische Pizza",
+        "ru": "Тонкая римская пицца",
+        "cs": "Tenká římská pizza",
+        "pl": "Cienka pizza rzymska",
+        "el": "Λεπτή ρωμαϊκή πίτσα",
+        "tr": "İnce hamurlu Roma pizzası",
+        "nl": "Dunne Romeinse pizza",
+        "da": "Tynd romersk pizza",
+        "nb": "Tynn romersk pizza",
+        "sv": "Tunn romersk pizza",
+        "fi": "Ohutpohjainen roomalainen pizza"
+      },
+      "symbol": "flame.fill",
+      "address": "Piazza di Santa Maria Liberatrice 44, 00153 Roma",
+      "family": "basic",
+      "depth": 3,
+      "kick": 3,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "로마식 피자를 종이처럼 얇게 펴서, 가장자리가 그을리게 굽는다.",
+          "장작 화덕에서 구우며 마르게리타 · 카프리초사 같은 기본 피자가 돋보인다.",
+          "호박꽃 · 바칼라 같은 전통 튀김 전채로도 알려졌다."
+        ],
+        "en": [
+          "The Roman pizza is paper-thin, baked until the edges char.",
+          "It comes out of a wood-burning oven, and the classics such as margherita and capricciosa stand out.",
+          "It is also known for traditional fried starters like zucchini flowers and salt cod."
+        ],
+        "ja": [
+          "ローマ風ピッツァは紙のように薄く、縁が焦げるまで焼く。",
+          "薪窯で焼き、マルゲリータやカプリチョーザなど定番が光る。",
+          "ズッキーニの花やバッカラの伝統的な揚げ物前菜でも知られる。"
+        ],
+        "zh-Hans": [
+          "罗马披萨薄如纸，烤到边缘焦黑。",
+          "用柴火炉烤制，玛格丽特、卡普里乔莎等经典款最出色。",
+          "传统炸物前菜如西葫芦花和炸鳕鱼也很有名。"
+        ],
+        "zh-Hant": [
+          "羅馬披薩薄如紙，烤到邊緣焦黑。",
+          "用柴火爐烤製，瑪格麗特、卡布里喬莎等經典款最出色。",
+          "傳統炸物前菜如櫛瓜花和炸鱈魚也很有名。"
+        ],
+        "th": [
+          "พิซซาโรมันบางเหมือนกระดาษ อบจนขอบไหม้เกรียม",
+          "อบในเตาฟืน และพิซซาพื้นฐานอย่างมาร์เกริตาและคาปริชโชซาโดดเด่น",
+          "ยังขึ้นชื่อเรื่องของทอดเรียกน้ำย่อยแบบดั้งเดิม เช่น ดอกซุกินีและปลาค็อดเค็ม"
+        ],
+        "vi": [
+          "Pizza kiểu Roma mỏng như tờ giấy, nướng đến khi mép cháy xém.",
+          "Bánh được nướng trong lò củi, và các loại cổ điển như margherita, capricciosa nổi bật nhất.",
+          "Quán còn nổi tiếng với món khai vị chiên truyền thống như hoa bí và cá tuyết muối."
+        ],
+        "id": [
+          "Pizza Roma-nya setipis kertas, dipanggang sampai pinggirnya gosong.",
+          "Dipanggang di oven kayu bakar, dan yang klasik seperti margherita dan capricciosa paling menonjol.",
+          "Juga dikenal dengan gorengan pembuka tradisional seperti bunga zukini dan ikan kod asin."
+        ],
+        "es": [
+          "La pizza romana es fina como el papel y se hornea hasta que el borde se tuesta.",
+          "Sale de un horno de leña, y destacan las clásicas como la margarita y la capricciosa.",
+          "También es conocida por sus fritos tradicionales, como flores de calabacín y bacalao."
+        ],
+        "fr": [
+          "La pizza romaine est fine comme du papier, cuite jusqu'à ce que les bords noircissent.",
+          "Elle sort d'un four à bois, et les classiques comme la margherita et la capricciosa se distinguent.",
+          "La maison est aussi connue pour ses fritures traditionnelles, fleurs de courgette et morue."
+        ],
+        "it": [
+          "La pizza romana è sottilissima, cotta finché i bordi si abbrustoliscono.",
+          "Esce dal forno a legna e brillano le classiche come margherita e capricciosa.",
+          "È nota anche per i fritti tradizionali come fiori di zucca e filetto di baccalà."
+        ],
+        "pt-BR": [
+          "A pizza romana é fina como papel, assada até as bordas tostarem.",
+          "Sai do forno a lenha, e as clássicas como marguerita e capricciosa se destacam.",
+          "Também é conhecida pelas frituras tradicionais, como flor de abobrinha e bacalhau."
+        ],
+        "de": [
+          "Die römische Pizza ist hauchdünn und wird gebacken, bis die Ränder ankohlen.",
+          "Sie kommt aus dem Holzofen, und Klassiker wie Margherita und Capricciosa stechen hervor.",
+          "Bekannt ist das Lokal auch für traditionell Frittiertes wie Zucchiniblüten und Stockfisch."
+        ],
+        "ru": [
+          "Римская пицца тонкая как бумага, её пекут до подгоревших краёв.",
+          "Её выпекают в дровяной печи, и лучше всего классика — маргарита и капричоза.",
+          "Пиццерия известна и традиционными жареными закусками — цветками цукини и треской."
+        ],
+        "cs": [
+          "Římská pizza je tenká jako papír a peče se, dokud okraje nezčernají.",
+          "Peče se v peci na dřevo a vynikají klasiky jako margherita a capricciosa.",
+          "Podnik je známý i tradičními smaženými předkrmy, cuketovými květy a treskou."
+        ],
+        "pl": [
+          "Rzymska pizza jest cienka jak papier, pieczona aż brzegi się przypalą.",
+          "Wychodzi z pieca opalanego drewnem, a wyróżniają się klasyki jak margherita i capricciosa.",
+          "Lokal słynie też z tradycyjnych smażonych przystawek, kwiatów cukinii i dorsza."
+        ],
+        "el": [
+          "Η ρωμαϊκή πίτσα είναι λεπτή σαν χαρτί και ψήνεται ώσπου να καψαλιστούν οι άκρες.",
+          "Βγαίνει από ξυλόφουρνο και ξεχωρίζουν οι κλασικές, όπως η μαργαρίτα και η καπριτσιόζα.",
+          "Είναι γνωστή και για τα παραδοσιακά τηγανητά ορεκτικά, ανθούς κολοκυθιού και μπακαλιάρο."
+        ],
+        "tr": [
+          "Roma pizzası kâğıt inceliğinde, kenarları kararana kadar pişirilir.",
+          "Odun fırınından çıkar; margherita ve capricciosa gibi klasikler öne çıkar.",
+          "Kabak çiçeği ve tuzlu morina gibi geleneksel kızartma mezeleriyle de bilinir."
+        ],
+        "nl": [
+          "De Romeinse pizza is flinterdun en wordt gebakken tot de randen geblakerd zijn.",
+          "Hij komt uit een houtoven, en klassiekers als margherita en capricciosa springen eruit.",
+          "De zaak staat ook bekend om traditionele gefrituurde voorgerechten zoals courgettebloemen en stokvis."
+        ],
+        "da": [
+          "Den romerske pizza er papirtynd og bages, til kanterne bliver svedne.",
+          "Den bages i brændeovn, og klassikerne som margherita og capricciosa skiller sig ud.",
+          "Stedet er også kendt for traditionelle friturestegte forretter som squashblomster og klipfisk."
+        ],
+        "nb": [
+          "Den romerske pizzaen er papirtynn og stekes til kantene blir svidde.",
+          "Den stekes i vedovn, og klassikerne som margherita og capricciosa skiller seg ut.",
+          "Stedet er også kjent for tradisjonelle frityrstekte forretter som squashblomster og klippfisk."
+        ],
+        "sv": [
+          "Den romerska pizzan är papperstunn och gräddas tills kanterna blir svedda.",
+          "Den gräddas i vedugn, och klassikerna som margherita och capricciosa sticker ut.",
+          "Stället är också känt för traditionella friterade förrätter som zucchiniblommor och torskfisk."
+        ],
+        "fi": [
+          "Roomalainen pizza on paperinohut ja paistetaan, kunnes reunat hiiltyvät.",
+          "Se paistetaan puu-uunissa, ja klassikot kuten margherita ja capricciosa erottuvat.",
+          "Paikka tunnetaan myös perinteisistä friteeratuista alkupaloista, kuten kesäkurpitsankukista ja turskasta."
+        ]
+      },
+      "signature": {
+        "ko": "피자 로마나(마르게리타)",
+        "en": "Pizza romana (margherita)",
+        "ja": "ピッツァ・ロマーナ（マルゲリータ）",
+        "zh-Hans": "罗马披萨（玛格丽特）",
+        "zh-Hant": "羅馬披薩（瑪格麗特）",
+        "th": "พิซซาโรมานา (มาร์เกริตา)",
+        "vi": "Pizza romana (margherita)",
+        "id": "Pizza romana (margherita)",
+        "es": "Pizza romana (margarita)",
+        "fr": "Pizza romana (margherita)",
+        "it": "Pizza romana (margherita)",
+        "pt-BR": "Pizza romana (marguerita)",
+        "de": "Pizza romana (Margherita)",
+        "ru": "Римская пицца (маргарита)",
+        "cs": "Pizza romana (margherita)",
+        "pl": "Pizza romana (margherita)",
+        "el": "Πίτσα ρομάνα (μαργαρίτα)",
+        "tr": "Pizza romana (margherita)",
+        "nl": "Pizza romana (margherita)",
+        "da": "Pizza romana (margherita)",
+        "nb": "Pizza romana (margherita)",
+        "sv": "Pizza romana (margherita)",
+        "fi": "Pizza romana (margherita)"
+      },
+      "sources": [
+        "https://www.timeout.com/rome/restaurants/best-restaurants-in-rome",
+        "https://www.timeout.com/rome/restaurants/pizzeria-da-remo",
+        "https://wantedinrome.com/yellowpage/pizzeria-da-remo.html"
+      ]
+    },
+    {
+      "id": "rome-da-enzo-al-29",
+      "language": "it",
+      "name": {
+        "it": "Da Enzo al 29",
+        "en": "Da Enzo al 29",
+        "ko": "다 엔초 알 29",
+        "ja": "ダ・エンツォ・アル・29"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "ko": "트라스테베레 트라토리아",
+        "en": "Trastevere trattoria",
+        "ja": "トラステヴェレのトラットリア",
+        "zh-Hans": "特拉斯提弗列区家常小馆",
+        "zh-Hant": "特拉斯提弗列區家常小館",
+        "th": "แทรตโตเรียย่านตราสเตเวเร",
+        "vi": "Quán trattoria ở Trastevere",
+        "id": "Trattoria di Trastevere",
+        "es": "Trattoria del Trastevere",
+        "fr": "Trattoria du Trastevere",
+        "it": "Trattoria trasteverina",
+        "pt-BR": "Trattoria do Trastevere",
+        "de": "Trattoria in Trastevere",
+        "ru": "Траттория в Трастевере",
+        "cs": "Trattoria v Trastevere",
+        "pl": "Trattoria na Zatybrzu",
+        "el": "Τρατορία στο Τραστέβερε",
+        "tr": "Trastevere trattoriası",
+        "nl": "Trattoria in Trastevere",
+        "da": "Trattoria i Trastevere",
+        "nb": "Trattoria i Trastevere",
+        "sv": "Trattoria i Trastevere",
+        "fi": "Trattoria Trasteveressa"
+      },
+      "symbol": "fork.knife",
+      "address": "Via dei Vascellari 29, 00153 Roma",
+      "family": "basic",
+      "depth": 4,
+      "kick": 3,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "카르보나라는 관찰레와 페코리노에 달걀을 더해 알맞은 농도로 버무린다.",
+          "코다 알라 바치나라(소꼬리 찜)는 부드럽고 촉촉하다.",
+          "미트볼은 아주 폭신하고 육두구와 모르타델라 향이 난다."
+        ],
+        "en": [
+          "The carbonara binds guanciale and pecorino with egg to just the right consistency.",
+          "The coda alla vaccinara (braised oxtail) is tender and juicy.",
+          "The meatballs are very soft, scented with nutmeg and mortadella."
+        ],
+        "ja": [
+          "カルボナーラはグアンチャーレとペコリーノに卵を合わせ、ちょうどよい濃度に和える。",
+          "コーダ・アッラ・ヴァッチナーラ（牛テールの煮込み）は柔らかくジューシー。",
+          "ミートボールはとてもふんわりして、ナツメグとモルタデッラが香る。"
+        ],
+        "zh-Hans": [
+          "卡邦尼用风干猪颊肉、佩科里诺奶酪加鸡蛋拌到恰好的浓稠度。",
+          "罗马炖牛尾软嫩多汁。",
+          "肉丸非常松软，带肉豆蔻和摩德代拉香肠的香气。"
+        ],
+        "zh-Hant": [
+          "培根蛋麵用醃豬頰肉、佩科里諾起司加雞蛋拌到恰好的濃稠度。",
+          "羅馬燉牛尾軟嫩多汁。",
+          "肉丸非常鬆軟，帶肉豆蔻和摩德代拉香腸的香氣。"
+        ],
+        "th": [
+          "คาร์โบนาราคลุกกวนชาเลและชีสเปโกริโนกับไข่จนข้นกำลังดี",
+          "หางวัวตุ๋นแบบโรมัน (โกดาอัลลาวัชชินารา) นุ่มและฉ่ำ",
+          "มีตบอลนุ่มฟูมาก หอมลูกจันทน์เทศและมอร์ตาเดลลา"
+        ],
+        "vi": [
+          "Carbonara trộn guanciale và pecorino với trứng đến độ sệt vừa phải.",
+          "Món đuôi bò hầm kiểu Roma (coda alla vaccinara) mềm và mọng nước.",
+          "Thịt viên rất mềm xốp, thơm mùi nhục đậu khấu và mortadella."
+        ],
+        "id": [
+          "Carbonara-nya memadukan guanciale dan pecorino dengan telur hingga kekentalannya pas.",
+          "Coda alla vaccinara (buntut sapi rebus) empuk dan juicy.",
+          "Bakso dagingnya sangat lembut, harum pala dan mortadella."
+        ],
+        "es": [
+          "La carbonara liga guanciale y pecorino con huevo hasta la consistencia justa.",
+          "La coda alla vaccinara (rabo estofado) es tierna y jugosa.",
+          "Las albóndigas son muy suaves y huelen a nuez moscada y mortadela."
+        ],
+        "fr": [
+          "La carbonara lie guanciale et pecorino à l'œuf, à la consistance juste.",
+          "La coda alla vaccinara (queue de bœuf braisée) est tendre et juteuse.",
+          "Les boulettes sont très moelleuses, parfumées à la muscade et à la mortadelle."
+        ],
+        "it": [
+          "La carbonara lega guanciale e pecorino con l'uovo, mantecata alla consistenza giusta.",
+          "La coda alla vaccinara è tenera e succosa.",
+          "Le polpette sono sofficissime, profumate di noce moscata e mortadella."
+        ],
+        "pt-BR": [
+          "A carbonara une guanciale e pecorino com ovo na consistência certa.",
+          "A coda alla vaccinara (rabada ensopada) é macia e suculenta.",
+          "As almôndegas são muito macias, com perfume de noz-moscada e mortadela."
+        ],
+        "de": [
+          "Die Carbonara bindet Guanciale und Pecorino mit Ei zur genau richtigen Konsistenz.",
+          "Die Coda alla vaccinara (geschmorter Ochsenschwanz) ist zart und saftig.",
+          "Die Fleischbällchen sind sehr weich und duften nach Muskat und Mortadella."
+        ],
+        "ru": [
+          "Карбонару связывают из гуанчиале, пекорино и яйца до нужной густоты.",
+          "Кода алла ваччинара (тушёный бычий хвост) нежная и сочная.",
+          "Фрикадельки очень мягкие, с ароматом мускатного ореха и мортаделлы."
+        ],
+        "cs": [
+          "Carbonara spojuje guanciale a pecorino s vejcem do přesně správné konzistence.",
+          "Coda alla vaccinara (dušený volský ocas) je měkká a šťavnatá.",
+          "Masové kuličky jsou velmi nadýchané a voní muškátovým oříškem a mortadelou."
+        ],
+        "pl": [
+          "Carbonara łączy guanciale i pecorino z jajkiem do idealnej konsystencji.",
+          "Coda alla vaccinara (duszony ogon wołowy) jest miękka i soczysta.",
+          "Pulpety są bardzo puszyste, pachną gałką muszkatołową i mortadelą."
+        ],
+        "el": [
+          "Η καρμπονάρα δένει γκουαντσάλε και πεκορίνο με αυγό στη σωστή υφή.",
+          "Η κόντα αλα βατσινάρα (μοσχαρίσια ουρά κοκκινιστή) είναι τρυφερή και ζουμερή.",
+          "Τα κεφτεδάκια είναι πολύ αφράτα, με άρωμα μοσχοκάρυδου και μορταδέλας."
+        ],
+        "tr": [
+          "Karbonara guanciale ve pecorinoyu yumurtayla tam kıvamında bağlar.",
+          "Coda alla vaccinara (pişirilmiş öküz kuyruğu) yumuşak ve sulu.",
+          "Köfteler çok yumuşak, muskat ve mortadella kokulu."
+        ],
+        "nl": [
+          "De carbonara bindt guanciale en pecorino met ei tot precies de juiste dikte.",
+          "De coda alla vaccinara (gestoofde ossenstaart) is mals en sappig.",
+          "De gehaktballetjes zijn heel zacht en geuren naar nootmuskaat en mortadella."
+        ],
+        "da": [
+          "Carbonaraen binder guanciale og pecorino med æg til præcis den rette konsistens.",
+          "Coda alla vaccinara (braiseret oksehale) er mør og saftig.",
+          "Kødbollerne er meget bløde og dufter af muskatnød og mortadella."
+        ],
+        "nb": [
+          "Carbonaraen binder guanciale og pecorino med egg til akkurat riktig konsistens.",
+          "Coda alla vaccinara (braisert oksehale) er mør og saftig.",
+          "Kjøttbollene er svært myke og dufter av muskat og mortadella."
+        ],
+        "sv": [
+          "Carbonaran binder guanciale och pecorino med ägg till precis rätt konsistens.",
+          "Coda alla vaccinara (bräserad oxsvans) är mör och saftig.",
+          "Köttbullarna är mycket mjuka och doftar muskot och mortadella."
+        ],
+        "fi": [
+          "Carbonarassa guanciale ja pecorino sidotaan munalla juuri oikeaan koostumukseen.",
+          "Coda alla vaccinara (haudutettu häränhäntä) on mureaa ja mehevää.",
+          "Lihapullat ovat hyvin pehmeitä ja tuoksuvat muskottipähkinältä ja mortadellalta."
+        ]
+      },
+      "signature": {
+        "ko": "카르보나라",
+        "en": "Carbonara",
+        "ja": "カルボナーラ",
+        "zh-Hans": "卡邦尼意面",
+        "zh-Hant": "培根蛋麵（carbonara）",
+        "th": "คาร์โบนารา",
+        "vi": "Mì carbonara",
+        "id": "Carbonara",
+        "es": "Carbonara",
+        "fr": "Carbonara",
+        "it": "Carbonara",
+        "pt-BR": "Carbonara",
+        "de": "Carbonara",
+        "ru": "Карбонара",
+        "cs": "Carbonara",
+        "pl": "Carbonara",
+        "el": "Καρμπονάρα",
+        "tr": "Karbonara",
+        "nl": "Carbonara",
+        "da": "Carbonara",
+        "nb": "Carbonara",
+        "sv": "Carbonara",
+        "fi": "Carbonara"
+      },
+      "sources": [
+        "https://www.dissapore.com/trattorie/trattoria-da-enzo-al-29-a-roma-recensione/",
+        "https://www.turismoroma.it/it/accoglienza/da-enzo-al-29",
+        "https://www.timeout.com/rome/restaurants/best-restaurants-in-rome"
       ]
     }
   ]
