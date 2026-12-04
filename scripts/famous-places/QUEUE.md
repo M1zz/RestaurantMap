@@ -221,7 +221,7 @@
 - [x] 이스탄불 (istanbul) — 2026-12-04 · 5곳
 - [x] 암스테르담 (amsterdam) — 2026-12-04 · 7곳
 - [x] 코펜하겐 (copenhagen) — 2026-12-04 · 6곳
-- [ ] 뮌헨 (munich)
+- [x] 뮌헨 (munich) — 2026-12-04 · 3곳
 - [ ] 상트페테르부르크 (saint-petersburg)
 - [ ] 브르노 (brno)
 - [ ] 크라쿠프 (krakow)

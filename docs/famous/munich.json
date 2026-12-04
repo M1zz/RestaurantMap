@@ -1,0 +1,662 @@
+{
+  "city": "munich",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 48.1374,
+    "longitude": 11.5755
+  },
+  "places": [
+    {
+      "id": "munich-grossmarkthalle",
+      "language": "de",
+      "name": {
+        "de": "Gaststätte Großmarkthalle",
+        "en": "Gaststätte Grossmarkthalle",
+        "ko": "가스트슈테테 그로스마르크트할레"
+      },
+      "city": {
+        "ko": "뮌헨",
+        "en": "Munich",
+        "ja": "ミュンヘン",
+        "zh-Hans": "慕尼黑",
+        "zh-Hant": "慕尼黑",
+        "th": "มิวนิก",
+        "vi": "München",
+        "id": "München",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "pt-BR": "Munique",
+        "de": "München",
+        "ru": "Мюнхен",
+        "cs": "Mnichov",
+        "pl": "Monachium",
+        "el": "Μόναχο",
+        "tr": "Münih",
+        "nl": "München",
+        "da": "München",
+        "nb": "München",
+        "sv": "München",
+        "fi": "München"
+      },
+      "cuisine": {
+        "ko": "바이에른 선술집",
+        "en": "Bavarian tavern",
+        "ja": "バイエルンの居酒屋",
+        "zh-Hans": "巴伐利亚酒馆",
+        "zh-Hant": "巴伐利亞酒館",
+        "th": "ร้านอาหารบาวาเรียแบบดั้งเดิม",
+        "vi": "Quán rượu Bavaria",
+        "id": "Kedai Bavaria",
+        "es": "Taberna bávara",
+        "fr": "Taverne bavaroise",
+        "it": "Osteria bavarese",
+        "pt-BR": "Taverna bávara",
+        "de": "Bayerisches Wirtshaus",
+        "ru": "Баварский трактир",
+        "cs": "Bavorská hospoda",
+        "pl": "Bawarska gospoda",
+        "el": "Βαυαρική ταβέρνα",
+        "tr": "Bavyera meyhanesi",
+        "nl": "Beierse herberg",
+        "da": "Bayersk kro",
+        "nb": "Bayersk vertshus",
+        "sv": "Bayersk krog",
+        "fi": "Baijerilainen ravintola"
+      },
+      "signature": {
+        "ko": "바이스부어스트",
+        "en": "Weisswurst",
+        "ja": "ヴァイスヴルスト",
+        "zh-Hans": "白香肠",
+        "zh-Hant": "白香腸",
+        "th": "ไวส์เวิสต์ (ไส้กรอกขาว)",
+        "vi": "Xúc xích trắng Weißwurst",
+        "id": "Weisswurst (sosis putih)",
+        "es": "Weißwurst (salchicha blanca)",
+        "fr": "Weisswurst (saucisse blanche)",
+        "it": "Weißwurst (salsiccia bianca)",
+        "pt-BR": "Weißwurst (salsicha branca)",
+        "de": "Weißwurst",
+        "ru": "Вайсвурст (белые колбаски)",
+        "cs": "Weißwurst (bílá klobása)",
+        "pl": "Weißwurst (biała kiełbaska)",
+        "el": "Weißwurst (λευκό λουκάνικο)",
+        "tr": "Weißwurst (beyaz sosis)",
+        "nl": "Weißwurst (witte worst)",
+        "da": "Weißwurst (hvid pølse)",
+        "nb": "Weißwurst (hvit pølse)",
+        "sv": "Weißwurst (vit korv)",
+        "fi": "Weißwurst (valkoinen makkara)"
+      },
+      "symbol": "fork.knife",
+      "address": "Kochelseestraße 13, 81371 München",
+      "latitude": 48.1186046,
+      "longitude": 11.5534039,
+      "family": "meat",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "fat": 2.5,
+        "meatiness": 3.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "많은 현지인이 이 집 바이스부어스트를 도시에서 가장 좋다고 꼽는다.",
+          "바이스부어스트는 송아지고기로만 만든다.",
+          "브레첼과 단 겨자를 곁들여 낸다."
+        ],
+        "en": [
+          "Many locals rate its Weisswurst the finest in town.",
+          "The Weisswurst is made entirely of veal.",
+          "It comes with a pretzel and sweet mustard."
+        ],
+        "ja": [
+          "多くの地元の人が、ここのヴァイスヴルストを街一番と見なしている。",
+          "ヴァイスヴルストは子牛肉だけで作られる。",
+          "プレッツェルと甘いマスタードを添えて出される。"
+        ],
+        "zh-Hans": [
+          "许多当地人认为这里的白香肠是全城最好的。",
+          "白香肠完全用小牛肉制成。",
+          "配椒盐卷饼和甜芥末上桌。"
+        ],
+        "zh-Hant": [
+          "許多當地人認為這裡的白香腸是全城最好的。",
+          "白香腸完全以小牛肉製成。",
+          "搭配椒鹽捲餅和甜芥末上桌。"
+        ],
+        "th": [
+          "คนท้องถิ่นหลายคนยกให้ไวส์เวิสต์ของที่นี่ดีที่สุดในเมือง",
+          "ไวส์เวิสต์ทำจากเนื้อลูกวัวล้วน",
+          "เสิร์ฟพร้อมเพรทเซลและมัสตาร์ดหวาน"
+        ],
+        "vi": [
+          "Nhiều người dân địa phương coi Weißwurst ở đây là ngon nhất thành phố.",
+          "Weißwurst được làm hoàn toàn từ thịt bê.",
+          "Món được dọn kèm bánh pretzel và mù tạt ngọt."
+        ],
+        "id": [
+          "Banyak warga setempat menilai Weisswurst di sini yang terbaik di kota.",
+          "Weisswurst-nya dibuat sepenuhnya dari daging anak sapi.",
+          "Disajikan dengan pretzel dan mustar manis."
+        ],
+        "es": [
+          "Muchos muniqueses consideran su Weißwurst la mejor de la ciudad.",
+          "La Weißwurst se hace solo con ternera.",
+          "Se sirve con pretzel y mostaza dulce."
+        ],
+        "fr": [
+          "Beaucoup d'habitants tiennent sa Weisswurst pour la meilleure de la ville.",
+          "La Weisswurst est faite uniquement de veau.",
+          "Elle est servie avec un bretzel et de la moutarde douce."
+        ],
+        "it": [
+          "Molti abitanti considerano la sua Weißwurst la migliore della città.",
+          "La Weißwurst è fatta solo di vitello.",
+          "Si serve con brezel e senape dolce."
+        ],
+        "pt-BR": [
+          "Muitos moradores consideram a Weißwurst da casa a melhor da cidade.",
+          "A Weißwurst é feita só de vitela.",
+          "Vem com pretzel e mostarda doce."
+        ],
+        "de": [
+          "Viele Einheimische halten die Weißwurst hier für die beste der Stadt.",
+          "Die Weißwurst besteht ganz aus Kalbfleisch.",
+          "Sie kommt mit Brezn und süßem Senf auf den Tisch."
+        ],
+        "ru": [
+          "Многие местные считают здешний вайсвурст лучшим в городе.",
+          "Вайсвурст делают целиком из телятины.",
+          "Его подают с брецелем и сладкой горчицей."
+        ],
+        "cs": [
+          "Mnoho místních považuje zdejší Weißwurst za nejlepší ve městě.",
+          "Weißwurst je celá z telecího masa.",
+          "Podává se s preclíkem a sladkou hořčicí."
+        ],
+        "pl": [
+          "Wielu mieszkańców uważa tutejszą Weißwurst za najlepszą w mieście.",
+          "Weißwurst robi się wyłącznie z cielęciny.",
+          "Podaje się ją z preclem i słodką musztardą."
+        ],
+        "el": [
+          "Πολλοί ντόπιοι θεωρούν το Weißwurst του την καλύτερη της πόλης.",
+          "Το Weißwurst φτιάχνεται μόνο από μοσχαράκι.",
+          "Σερβίρεται με πρέτσελ και γλυκιά μουστάρδα."
+        ],
+        "tr": [
+          "Pek çok yerli buradaki Weißwurst'u şehrin en iyisi sayıyor.",
+          "Weißwurst tamamen dana etinden yapılıyor.",
+          "Pretzel ve tatlı hardalla geliyor."
+        ],
+        "nl": [
+          "Veel inwoners vinden de Weißwurst hier de beste van de stad.",
+          "De Weißwurst is volledig van kalfsvlees.",
+          "Hij komt met een pretzel en zoete mosterd."
+        ],
+        "da": [
+          "Mange lokale regner stedets Weißwurst for byens bedste.",
+          "Weißwurst laves udelukkende af kalvekød.",
+          "Den serveres med kringle og sød sennep."
+        ],
+        "nb": [
+          "Mange lokale regner stedets Weißwurst som byens beste.",
+          "Weißwursten er laget helt av kalvekjøtt.",
+          "Den serveres med kringle og søt sennep."
+        ],
+        "sv": [
+          "Många lokalbor anser att stället har stadens bästa Weißwurst.",
+          "Weißwursten görs helt av kalvkött.",
+          "Den serveras med kringla och söt senap."
+        ],
+        "fi": [
+          "Monet paikalliset pitävät talon Weißwurstia kaupungin parhaana.",
+          "Weißwurst tehdään kokonaan vasikanlihasta.",
+          "Sen kanssa tarjotaan rinkeli ja makeaa sinappia."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/munich/restaurants/gaststaette-grossmarkt",
+        "https://www.in-muenchen.de/?p=1071565",
+        "https://muenchen.mitvergnuegen.com/2026/weisswurst-essen-muenchen/"
+      ]
+    },
+    {
+      "id": "munich-weisses-braeuhaus",
+      "language": "de",
+      "name": {
+        "de": "Weisses Bräuhaus im Tal",
+        "en": "Weisses Brauhaus im Tal",
+        "ko": "바이세스 브로이하우스 임 탈"
+      },
+      "city": {
+        "ko": "뮌헨",
+        "en": "Munich",
+        "ja": "ミュンヘン",
+        "zh-Hans": "慕尼黑",
+        "zh-Hant": "慕尼黑",
+        "th": "มิวนิก",
+        "vi": "München",
+        "id": "München",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "pt-BR": "Munique",
+        "de": "München",
+        "ru": "Мюнхен",
+        "cs": "Mnichov",
+        "pl": "Monachium",
+        "el": "Μόναχο",
+        "tr": "Münih",
+        "nl": "München",
+        "da": "München",
+        "nb": "München",
+        "sv": "München",
+        "fi": "München"
+      },
+      "cuisine": {
+        "ko": "양조장 직영 바이에른 선술집",
+        "en": "Brewery tavern",
+        "ja": "醸造所直営のビアレストラン",
+        "zh-Hans": "啤酒厂直营酒馆",
+        "zh-Hant": "啤酒廠直營酒館",
+        "th": "ร้านอาหารของโรงเบียร์",
+        "vi": "Quán bia của nhà máy bia",
+        "id": "Kedai milik pabrik bir",
+        "es": "Taberna de cervecería",
+        "fr": "Taverne de brasserie",
+        "it": "Birreria storica",
+        "pt-BR": "Taverna de cervejaria",
+        "de": "Brauereiwirtshaus",
+        "ru": "Пивоваренный трактир",
+        "cs": "Pivovarská hospoda",
+        "pl": "Gospoda browarna",
+        "el": "Ταβέρνα ζυθοποιείου",
+        "tr": "Bira fabrikası meyhanesi",
+        "nl": "Brouwerijherberg",
+        "da": "Bryggerikro",
+        "nb": "Bryggerivertshus",
+        "sv": "Bryggerikrog",
+        "fi": "Panimoravintola"
+      },
+      "signature": {
+        "ko": "바이스부어스트",
+        "en": "Weisswurst",
+        "ja": "ヴァイスヴルスト",
+        "zh-Hans": "白香肠",
+        "zh-Hant": "白香腸",
+        "th": "ไวส์เวิสต์ (ไส้กรอกขาว)",
+        "vi": "Xúc xích trắng Weißwurst",
+        "id": "Weisswurst (sosis putih)",
+        "es": "Weißwurst (salchicha blanca)",
+        "fr": "Weisswurst (saucisse blanche)",
+        "it": "Weißwurst (salsiccia bianca)",
+        "pt-BR": "Weißwurst (salsicha branca)",
+        "de": "Weißwurst",
+        "ru": "Вайсвурст (белые колбаски)",
+        "cs": "Weißwurst (bílá klobása)",
+        "pl": "Weißwurst (biała kiełbaska)",
+        "el": "Weißwurst (λευκό λουκάνικο)",
+        "tr": "Weißwurst (beyaz sosis)",
+        "nl": "Weißwurst (witte worst)",
+        "da": "Weißwurst (hvid pølse)",
+        "nb": "Weißwurst (hvit pølse)",
+        "sv": "Weißwurst (vit korv)",
+        "fi": "Weißwurst (valkoinen makkara)"
+      },
+      "symbol": "fork.knife",
+      "address": "Tal 7, 80331 München",
+      "latitude": 48.1363952,
+      "longitude": 11.5784219,
+      "family": "meat",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "fat": 2.5,
+        "meatiness": 3.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "바이스부어스트는 송아지고기와 돼지고기를 다져 양념한 희고 연한 소시지다.",
+          "집에서 구운 아주 폭신한 브레첼과 밀맥주를 곁들인다.",
+          "고기는 대부분 지하에 있는 가게 정육점에서 온다."
+        ],
+        "en": [
+          "The Weisswurst is a pale, tender sausage of seasoned minced veal and pork.",
+          "It comes with a pillowy-soft house-made pretzel and wheat beer.",
+          "Most of the meat comes from the in-house butchery downstairs."
+        ],
+        "ja": [
+          "ヴァイスヴルストは、味付けした子牛と豚のひき肉を詰めた白く柔らかいソーセージ。",
+          "自家製のふんわり柔らかいプレッツェルと白ビールを合わせる。",
+          "肉の大半は地下にある自前の精肉店から来る。"
+        ],
+        "zh-Hans": [
+          "白香肠用调过味的小牛肉和猪肉末制成，颜色浅、口感嫩。",
+          "配店里自制、非常松软的椒盐卷饼和小麦啤酒。",
+          "大部分肉来自地下室的自家肉铺。"
+        ],
+        "zh-Hant": [
+          "白香腸以調味過的小牛肉和豬絞肉製成，色淺而嫩。",
+          "搭配店內自製、非常鬆軟的椒鹽捲餅和小麥啤酒。",
+          "大部分肉品來自地下室的自家肉舖。"
+        ],
+        "th": [
+          "ไวส์เวิสต์เป็นไส้กรอกสีอ่อนเนื้อนุ่ม ทำจากเนื้อลูกวัวและหมูบดปรุงรส",
+          "เสิร์ฟคู่เพรทเซลทำเองที่นุ่มฟูมากและเบียร์ข้าวสาลี",
+          "เนื้อส่วนใหญ่มาจากร้านเนื้อของร้านเองที่ชั้นใต้ดิน"
+        ],
+        "vi": [
+          "Weißwurst là xúc xích màu nhạt, mềm, làm từ thịt bê và thịt heo xay tẩm gia vị.",
+          "Món đi kèm bánh pretzel nhà làm rất mềm xốp và bia lúa mì.",
+          "Phần lớn thịt lấy từ quầy thịt riêng của quán ở tầng hầm."
+        ],
+        "id": [
+          "Weisswurst-nya sosis pucat dan lembut dari cincangan daging anak sapi dan babi berbumbu.",
+          "Disajikan dengan pretzel buatan sendiri yang sangat empuk dan bir gandum.",
+          "Sebagian besar dagingnya berasal dari jagal milik sendiri di lantai bawah."
+        ],
+        "es": [
+          "La Weißwurst es una salchicha pálida y tierna de ternera y cerdo picados y sazonados.",
+          "Se acompaña de un pretzel casero muy esponjoso y cerveza de trigo.",
+          "Casi toda la carne viene de la carnicería propia del sótano."
+        ],
+        "fr": [
+          "La Weisswurst est une saucisse pâle et tendre de veau et de porc hachés et assaisonnés.",
+          "Elle s'accompagne d'un bretzel maison très moelleux et de bière blanche.",
+          "La plupart de la viande vient de la boucherie maison au sous-sol."
+        ],
+        "it": [
+          "La Weißwurst è una salsiccia chiara e tenera di vitello e maiale tritati e conditi.",
+          "Si accompagna a un brezel della casa sofficissimo e a birra di frumento.",
+          "Gran parte della carne arriva dalla macelleria interna al piano di sotto."
+        ],
+        "pt-BR": [
+          "A Weißwurst é uma salsicha clara e macia de vitela e porco moídos e temperados.",
+          "Vem com um pretzel da casa bem fofinho e cerveja de trigo.",
+          "Quase toda a carne sai do açougue próprio no subsolo."
+        ],
+        "de": [
+          "Die Weißwurst ist eine helle, zarte Wurst aus gewürztem Kalbs- und Schweinebrät.",
+          "Dazu gibt es eine sehr weiche hausgemachte Brezn und Weißbier.",
+          "Das meiste Fleisch kommt aus der hauseigenen Metzgerei im Untergeschoss."
+        ],
+        "ru": [
+          "Вайсвурст — светлая нежная колбаска из приправленного фарша телятины и свинины.",
+          "К ней подают очень мягкий домашний брецель и пшеничное пиво.",
+          "Большая часть мяса — из собственной мясной лавки в подвале."
+        ],
+        "cs": [
+          "Weißwurst je světlá, jemná klobása z ochuceného mletého telecího a vepřového.",
+          "Podává se s velmi nadýchaným domácím preclíkem a pšeničným pivem.",
+          "Většina masa pochází z vlastního řeznictví v suterénu."
+        ],
+        "pl": [
+          "Weißwurst to jasna, delikatna kiełbaska z doprawionej mielonej cielęciny i wieprzowiny.",
+          "Podaje się ją z bardzo puszystym domowym preclem i piwem pszenicznym.",
+          "Większość mięsa pochodzi z własnej masarni w podziemiu."
+        ],
+        "el": [
+          "Το Weißwurst είναι ανοιχτόχρωμο, τρυφερό λουκάνικο από καρυκευμένο κιμά μοσχαριού και χοιρινού.",
+          "Συνοδεύεται από πολύ αφράτο σπιτικό πρέτσελ και μπίρα σίτου.",
+          "Το περισσότερο κρέας έρχεται από το δικό τους κρεοπωλείο στο υπόγειο."
+        ],
+        "tr": [
+          "Weißwurst, baharatlı dana ve domuz kıymasından yapılan açık renkli, yumuşak bir sosis.",
+          "Yanında çok yumuşak ev yapımı pretzel ve buğday birası geliyor.",
+          "Etin çoğu alt kattaki kendi kasaplarından geliyor."
+        ],
+        "nl": [
+          "De Weißwurst is een bleke, malse worst van gekruid kalfs- en varkensgehakt.",
+          "Erbij komt een zeer zachte huisgemaakte pretzel en witbier.",
+          "Het meeste vlees komt van de eigen slagerij in de kelder."
+        ],
+        "da": [
+          "Weißwurst er en lys, mør pølse af krydret hakket kalv og svin.",
+          "Den serveres med en meget blød hjemmelavet kringle og hvedeøl.",
+          "Det meste kød kommer fra husets eget slagteri i kælderen."
+        ],
+        "nb": [
+          "Weißwurst er en lys, mør pølse av krydret kjøttdeig av kalv og svin.",
+          "Den serveres med en svært myk hjemmelaget kringle og hveteøl.",
+          "Det meste av kjøttet kommer fra husets eget slakteri i kjelleren."
+        ],
+        "sv": [
+          "Weißwurst är en ljus, mör korv av kryddad färs av kalv och fläsk.",
+          "Den serveras med en mycket mjuk hembakad kringla och veteöl.",
+          "Det mesta köttet kommer från husets egen slakteri i källaren."
+        ],
+        "fi": [
+          "Weißwurst on vaalea, mureä makkara mausteisesta vasikan- ja porsaanjauhelihasta.",
+          "Sen kanssa tulee hyvin pehmeä talon oma rinkeli ja vehnäolut.",
+          "Suurin osa lihasta tulee talon omasta lihakaupasta kellarista."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/munich/bars-and-pubs/schneider-brauhaus",
+        "https://www.in-muenchen.de/gastro/wirtshaus-bayerische-kuche/weisses-braeuhaus",
+        "https://www.ihk-muenchen.de/magazin/unternehmen/unternehmen-in-oberbayern/weissbier-f%C3%BCr-die-buerger.html"
+      ]
+    },
+    {
+      "id": "munich-bratwurst-gloeckl-am-dom",
+      "language": "de",
+      "name": {
+        "de": "Nürnberger Bratwurst Glöckl am Dom",
+        "en": "Nuernberger Bratwurst Gloeckl am Dom",
+        "ko": "뉘른베르거 브라트부어스트 글뢰클 암 돔"
+      },
+      "city": {
+        "ko": "뮌헨",
+        "en": "Munich",
+        "ja": "ミュンヘン",
+        "zh-Hans": "慕尼黑",
+        "zh-Hant": "慕尼黑",
+        "th": "มิวนิก",
+        "vi": "München",
+        "id": "München",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "pt-BR": "Munique",
+        "de": "München",
+        "ru": "Мюнхен",
+        "cs": "Mnichov",
+        "pl": "Monachium",
+        "el": "Μόναχο",
+        "tr": "Münih",
+        "nl": "München",
+        "da": "München",
+        "nb": "München",
+        "sv": "München",
+        "fi": "München"
+      },
+      "cuisine": {
+        "ko": "바이에른 선술집",
+        "en": "Bavarian tavern",
+        "ja": "バイエルンの居酒屋",
+        "zh-Hans": "巴伐利亚酒馆",
+        "zh-Hant": "巴伐利亞酒館",
+        "th": "ร้านอาหารบาวาเรียแบบดั้งเดิม",
+        "vi": "Quán rượu Bavaria",
+        "id": "Kedai Bavaria",
+        "es": "Taberna bávara",
+        "fr": "Taverne bavaroise",
+        "it": "Osteria bavarese",
+        "pt-BR": "Taverna bávara",
+        "de": "Bayerisches Wirtshaus",
+        "ru": "Баварский трактир",
+        "cs": "Bavorská hospoda",
+        "pl": "Bawarska gospoda",
+        "el": "Βαυαρική ταβέρνα",
+        "tr": "Bavyera meyhanesi",
+        "nl": "Beierse herberg",
+        "da": "Bayersk kro",
+        "nb": "Bayersk vertshus",
+        "sv": "Bayersk krog",
+        "fi": "Baijerilainen ravintola"
+      },
+      "signature": {
+        "ko": "뉘른베르크식 구운 소시지",
+        "en": "Nuremberg grilled sausages",
+        "ja": "ニュルンベルク風焼きソーセージ",
+        "zh-Hans": "纽伦堡烤香肠",
+        "zh-Hant": "紐倫堡烤香腸",
+        "th": "ไส้กรอกย่างแบบนูเรมเบิร์ก",
+        "vi": "Xúc xích nướng Nürnberg",
+        "id": "Sosis panggang Nürnberg",
+        "es": "Salchichas asadas de Núremberg",
+        "fr": "Saucisses grillées de Nuremberg",
+        "it": "Salsicce arrostite di Norimberga",
+        "pt-BR": "Salsichas grelhadas de Nuremberg",
+        "de": "Nürnberger Rostbratwürste",
+        "ru": "Нюрнбергские жареные колбаски",
+        "cs": "Norimberské grilované klobásky",
+        "pl": "Grillowane kiełbaski norymberskie",
+        "el": "Ψητά λουκάνικα Νυρεμβέργης",
+        "tr": "Nürnberg ızgara sosisleri",
+        "nl": "Neurenberger braadworstjes",
+        "da": "Nürnberger grillpølser",
+        "nb": "Nürnberger grillpølser",
+        "sv": "Nürnbergkorvar",
+        "fi": "Nürnbergin grillimakkarat"
+      },
+      "symbol": "flame.fill",
+      "address": "Frauenplatz 9, 80331 München",
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 3.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "돼지고기 소시지를 너도밤나무 장작불 위에서 굽는다.",
+          "소시지는 작고 허브 향이 나며 전통 은빛 접시에 담겨 나온다.",
+          "카이저슈마른은 따뜻하게 찢은 팬케이크를 폭신하게 쌓고 슈거파우더와 사과 콤포트를 곁들인다."
+        ],
+        "en": [
+          "The pork sausages are roasted over an open beech-wood fire.",
+          "The small, herby sausages come on a traditional silver plate.",
+          "The Kaiserschmarrn is a fluffy mound of warm shredded pancake with icing sugar and apple compote."
+        ],
+        "ja": [
+          "豚肉のソーセージをブナの薪火で焼く。",
+          "小ぶりでハーブが香るソーセージが、伝統的な銀の皿で出てくる。",
+          "カイザーシュマーレンは温かい刻みパンケーキをふんわり盛り、粉砂糖とりんごのコンポートを添える。"
+        ],
+        "zh-Hans": [
+          "猪肉香肠在山毛榉木明火上烤制。",
+          "香肠小巧、带香草味，盛在传统银盘里上桌。",
+          "皇帝煎饼是一大堆蓬松温热的碎煎饼，撒糖粉，配苹果泥。"
+        ],
+        "zh-Hant": [
+          "豬肉香腸在山毛櫸木明火上烤製。",
+          "香腸小巧、帶香草味，盛在傳統銀盤上桌。",
+          "皇帝煎餅是一大堆蓬鬆溫熱的碎鬆餅，撒糖粉，配蘋果泥。"
+        ],
+        "th": [
+          "ไส้กรอกหมูย่างบนไฟไม้บีชแบบเปิด",
+          "ไส้กรอกชิ้นเล็กหอมสมุนไพร เสิร์ฟบนจานเงินแบบดั้งเดิม",
+          "ไกเซอร์ชมาร์นเป็นแพนเค้กฉีกอุ่นๆ กองฟู โรยน้ำตาลไอซิ่ง เสิร์ฟกับแอปเปิลกวน"
+        ],
+        "vi": [
+          "Xúc xích heo được nướng trên lửa củi sồi.",
+          "Những chiếc xúc xích nhỏ thơm thảo mộc được dọn trên đĩa bạc truyền thống.",
+          "Kaiserschmarrn là núi bánh kếp xé ấm, xốp, rắc đường bột, ăn kèm mứt táo."
+        ],
+        "id": [
+          "Sosis babinya dipanggang di atas api kayu beech.",
+          "Sosis kecil beraroma herba ini disajikan di piring perak tradisional.",
+          "Kaiserschmarrn berupa tumpukan pancake sobek yang hangat dan empuk, bertabur gula halus dengan kompot apel."
+        ],
+        "es": [
+          "Las salchichas de cerdo se asan sobre fuego abierto de leña de haya.",
+          "Son pequeñas y herbáceas y llegan en un plato de plata tradicional.",
+          "El Kaiserschmarrn es una montaña esponjosa de crepe troceado caliente con azúcar glas y compota de manzana."
+        ],
+        "fr": [
+          "Les saucisses de porc sont rôties sur un feu de bois de hêtre.",
+          "Petites et parfumées aux herbes, elles arrivent sur un plat en argent traditionnel.",
+          "Le Kaiserschmarrn est une montagne moelleuse de crêpe déchirée tiède, avec sucre glace et compote de pommes."
+        ],
+        "it": [
+          "Le salsicce di maiale sono arrostite sul fuoco aperto di legna di faggio.",
+          "Piccole ed erbacee, arrivano su un tradizionale piatto d'argento.",
+          "Il Kaiserschmarrn è una soffice montagna di frittella sminuzzata calda con zucchero a velo e composta di mele."
+        ],
+        "pt-BR": [
+          "As linguiças de porco são assadas em fogo aberto de lenha de faia.",
+          "Pequenas e com ervas, chegam num prato de prata tradicional.",
+          "O Kaiserschmarrn é uma montanha fofa de panqueca desfiada quente, com açúcar de confeiteiro e compota de maçã."
+        ],
+        "de": [
+          "Die Schweinswürstl werden über offenem Buchenholzfeuer gebraten.",
+          "Die kleinen, kräuterwürzigen Würstl kommen auf einem traditionellen Silberteller.",
+          "Der Kaiserschmarrn ist ein fluffiger Berg aus warmem, zerrissenem Pfannkuchen mit Puderzucker und Apfelkompott."
+        ],
+        "ru": [
+          "Свиные колбаски жарят на открытом огне из буковых дров.",
+          "Маленькие колбаски с травами подают на традиционной серебряной тарелке.",
+          "Кайзершмаррн — пышная горка тёплого рваного блина с сахарной пудрой и яблочным компотом."
+        ],
+        "cs": [
+          "Vepřové klobásky se opékají nad otevřeným ohněm z bukového dřeva.",
+          "Malé bylinkové klobásky přicházejí na tradičním stříbrném talíři.",
+          "Kaiserschmarrn je nadýchaná hora teplé trhané palačinky s moučkovým cukrem a jablečným kompotem."
+        ],
+        "pl": [
+          "Wieprzowe kiełbaski piecze się nad otwartym ogniem z drewna bukowego.",
+          "Małe, ziołowe kiełbaski podaje się na tradycyjnym srebrnym talerzu.",
+          "Kaiserschmarrn to puszysta góra ciepłego szarpanego naleśnika z cukrem pudrem i musem jabłkowym."
+        ],
+        "el": [
+          "Τα χοιρινά λουκάνικα ψήνονται σε ανοιχτή φωτιά από ξύλο οξιάς.",
+          "Τα μικρά, αρωματικά με βότανα λουκάνικα σερβίρονται σε παραδοσιακό ασημένιο πιάτο.",
+          "Το Kaiserschmarrn είναι αφράτος σωρός από ζεστή κομματιασμένη τηγανίτα με ζάχαρη άχνη και κομπόστα μήλου."
+        ],
+        "tr": [
+          "Domuz sosisleri açık kayın odunu ateşinde kızartılıyor.",
+          "Küçük, otlu sosisler geleneksel gümüş bir tabakta geliyor.",
+          "Kaiserschmarrn, pudra şekerli ve elma kompostolu, sıcak ve kabarık parçalanmış bir krep yığını."
+        ],
+        "nl": [
+          "De varkensworstjes worden boven een open vuur van beukenhout geroosterd.",
+          "De kleine, kruidige worstjes komen op een traditioneel zilveren bord.",
+          "De Kaiserschmarrn is een luchtige berg warme, gescheurde pannenkoek met poedersuiker en appelmoes."
+        ],
+        "da": [
+          "Svinepølserne steges over åben ild af bøgetræ.",
+          "De små, krydderurtede pølser serveres på et traditionelt sølvfad.",
+          "Kaiserschmarrn er en luftig bunke varm, revet pandekage med flormelis og æblekompot."
+        ],
+        "nb": [
+          "Svinepølsene stekes over åpen ild av bøkeved.",
+          "De små, urtekrydrede pølsene kommer på et tradisjonelt sølvfat.",
+          "Kaiserschmarrn er en luftig haug varm, revet pannekake med melis og eplekompott."
+        ],
+        "sv": [
+          "Fläskkorvarna grillas över öppen eld av bokved.",
+          "De små, örtkryddade korvarna serveras på ett traditionellt silverfat.",
+          "Kaiserschmarrn är ett luftigt berg av varm, sönderriven pannkaka med florsocker och äppelkompott."
+        ],
+        "fi": [
+          "Porsaanmakkarat paahdetaan avotulella pyökkipuun päällä.",
+          "Pienet, yrttiset makkarat tuodaan perinteisellä hopealautasella.",
+          "Kaiserschmarrn on kuohkea kasa lämmintä revittyä pannukakkua, tomusokeria ja omenahilloa."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/munich/restaurants/best-restaurants-in-munich",
+        "https://www.timeout.com/munich/restaurants/bratwurst-gloeckl-am-dom",
+        "https://www.in-muenchen.de/gastro/wirtshaus-bayerische-kuche/nuernberger-bratwurst-gloeckl"
+      ]
+    }
+  ]
+}
