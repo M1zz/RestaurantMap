@@ -1104,6 +1104,632 @@
         "vi": "Osaka",
         "id": "Osaka"
       }
+    },
+    {
+      "id": "osaka-usamitei-matsubaya",
+      "language": "ja",
+      "name": {
+        "ja": "うさみ亭マツバヤ",
+        "en": "Usamitei Matsubaya",
+        "ko": "우사미테이 마쓰바야"
+      },
+      "cuisine": {
+        "ko": "우동",
+        "en": "Udon",
+        "ja": "うどん",
+        "zh-Hans": "乌冬面",
+        "zh-Hant": "烏龍麵",
+        "th": "อุด้ง",
+        "vi": "Mì udon",
+        "id": "Udon",
+        "es": "Udon",
+        "fr": "Udon",
+        "it": "Udon",
+        "pt-BR": "Udon",
+        "de": "Udon",
+        "ru": "Удон",
+        "cs": "Udon",
+        "pl": "Udon",
+        "el": "Ουντόν",
+        "tr": "Udon",
+        "nl": "Udon",
+        "da": "Udon",
+        "nb": "Udon",
+        "sv": "Udon",
+        "fi": "Udon"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "大阪府大阪市中央区南船場3-8-1",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {
+        "broth": 3.0,
+        "noodleBite": 2.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "기쓰네 우동 (유부 우동)",
+        "en": "Kitsune udon (udon with sweet fried tofu)",
+        "ja": "きつねうどん",
+        "zh-Hans": "狐狸乌冬（油豆腐乌冬面）",
+        "zh-Hant": "狐狸烏龍麵（豆皮烏龍麵）",
+        "th": "คิตสึเนะอุด้ง (อุด้งเต้าหู้ทอด)",
+        "vi": "Kitsune udon (udon đậu phụ chiên)",
+        "id": "Kitsune udon (udon tahu goreng)",
+        "es": "Kitsune udon (udon con tofu frito)",
+        "fr": "Kitsune udon (udon au tofu frit)",
+        "it": "Kitsune udon (udon con tofu fritto)",
+        "pt-BR": "Kitsune udon (udon com tofu frito)",
+        "de": "Kitsune-Udon (Udon mit frittiertem Tofu)",
+        "ru": "Кицунэ-удон (удон с жареным тофу)",
+        "cs": "Kicune udon (udon se smaženým tofu)",
+        "pl": "Kitsune udon (udon ze smażonym tofu)",
+        "el": "Κιτσούνε ουντόν (ουντόν με τηγανητό τόφου)",
+        "tr": "Kitsune udon (kızarmış tofulu udon)",
+        "nl": "Kitsune-udon (udon met gefrituurde tofu)",
+        "da": "Kitsune-udon (udon med friteret tofu)",
+        "nb": "Kitsune-udon (udon med fritert tofu)",
+        "sv": "Kitsune-udon (udon med friterad tofu)",
+        "fi": "Kitsune-udon (udon ja friteerattu tofu)"
+      },
+      "notes": {
+        "ko": [
+          "유부는 리시리 다시마와 혼카레부시 · 고등어포로 낸 두 번째 다시에 사흘에 걸쳐 맛을 들인다.",
+          "다시의 감칠맛과 달고 짭짤한 맛이 하나로 어우러진다.",
+          "면은 부드러워 매끄럽게 넘어간다."
+        ],
+        "en": [
+          "The fried tofu takes three days to absorb a second-extraction dashi of Rishiri kelp, aged bonito and mackerel flakes.",
+          "The umami of the dashi and a sweet-salty taste merge into one.",
+          "The soft noodles slip down smoothly."
+        ],
+        "ja": [
+          "おあげは利尻昆布と本枯節・さば節の二番だしで3日かけて味を含ませる。",
+          "だしのうま味と甘じょっぱさがひとつに溶け合う。",
+          "麺はやわらかく、するりと喉を通る。"
+        ],
+        "zh-Hans": [
+          "油豆腐用利尻昆布、本枯节和鲭鱼干熬的二番高汤花三天入味。",
+          "高汤的鲜味与咸甜味融为一体。",
+          "面条柔软，顺滑入喉。"
+        ],
+        "zh-Hant": [
+          "豆皮用利尻昆布、本枯節和鯖魚乾熬的二番高湯花三天入味。",
+          "高湯的鮮味與鹹甜味融為一體。",
+          "麵條柔軟，順滑入喉。"
+        ],
+        "th": [
+          "เต้าหู้ทอดใช้เวลาสามวันให้ซึมรสดาชิน้ำที่สองจากคอมบุริชิริ ปลาโอแห้งชั้นดี และปลาซาบะแห้ง",
+          "อูมามิของดาชิกับรสหวานเค็มกลมกลืนเป็นหนึ่งเดียว",
+          "เส้นนุ่ม ลื่นลงคออย่างง่ายดาย"
+        ],
+        "vi": [
+          "Đậu phụ chiên được ngấm suốt ba ngày trong dashi nước hai nấu từ tảo bẹ Rishiri, cá ngừ khô hảo hạng và cá thu khô.",
+          "Vị umami của dashi và vị mặn ngọt hòa làm một.",
+          "Sợi mì mềm, trôi xuống cổ trơn tru."
+        ],
+        "id": [
+          "Tahu gorengnya dibiarkan tiga hari menyerap dashi perasan kedua dari kombu Rishiri, katsuobushi matang, dan serpihan makarel.",
+          "Umami dashi dan rasa manis-asin menyatu menjadi satu.",
+          "Mi yang lembut meluncur mulus ke tenggorokan."
+        ],
+        "es": [
+          "El tofu frito pasa tres días absorbiendo un segundo dashi de kombu de Rishiri, bonito curado y caballa seca.",
+          "El umami del dashi y un gusto dulce y salado se funden en uno.",
+          "Los fideos son suaves y se deslizan con facilidad."
+        ],
+        "fr": [
+          "Le tofu frit s'imprègne pendant trois jours d'un second dashi de kombu de Rishiri, de bonite affinée et de maquereau séché.",
+          "L'umami du dashi et une saveur sucrée-salée se fondent en un tout.",
+          "Les nouilles, tendres, glissent toutes seules."
+        ],
+        "it": [
+          "Il tofu fritto si insaporisce per tre giorni in un secondo dashi di kombu di Rishiri, bonito stagionato e sgombro essiccato.",
+          "L'umami del dashi e un gusto dolce-salato si fondono in uno.",
+          "I noodle, morbidi, scivolano giù facilmente."
+        ],
+        "pt-BR": [
+          "O tofu frito passa três dias absorvendo um segundo dashi de kombu de Rishiri, bonito curado e cavala seca.",
+          "O umami do dashi e um gosto adocicado e salgado se fundem em um só.",
+          "O macarrão é macio e desce com facilidade."
+        ],
+        "de": [
+          "Der frittierte Tofu zieht drei Tage lang in einem zweiten Dashi aus Rishiri-Kombu, gereiftem Bonito und Makrelenflocken.",
+          "Das Umami des Dashi und eine süß-salzige Note verschmelzen zu einem.",
+          "Die weichen Nudeln gleiten mühelos hinunter."
+        ],
+        "ru": [
+          "Жареный тофу три дня пропитывается вторым даси из комбу с Рисири, выдержанного бонито и скумбрии.",
+          "Умами даси и сладко-солёный вкус сливаются воедино.",
+          "Мягкая лапша легко проскальзывает."
+        ],
+        "cs": [
+          "Smažené tofu se tři dny nasycuje druhým dašíi z řasy kombu z Riširi, zralého bonita a sušené makrely.",
+          "Umami dašíi a sladkoslaná chuť splývají v jedno.",
+          "Měkké nudle snadno kloužou do krku."
+        ],
+        "pl": [
+          "Smażone tofu przez trzy dni nasiąka drugim dashi z kombu z Rishiri, dojrzewającego bonito i suszonej makreli.",
+          "Umami dashi i słodko-słony smak stapiają się w jedno.",
+          "Miękki makaron gładko się połyka."
+        ],
+        "el": [
+          "Το τηγανητό τόφου ποτίζεται τρεις μέρες σε δεύτερο ντάσι από κόμπου Ρισίρι, ωριμασμένη παλαμίδα και σκουμπρί.",
+          "Το ουμάμι του ντάσι και μια γλυκιά-αλμυρή γεύση γίνονται ένα.",
+          "Τα μαλακά νουντλς γλιστρούν εύκολα."
+        ],
+        "tr": [
+          "Kızarmış tofu, Rishiri kombusu, olgunlaştırılmış palamut ve uskumru talaşından çekilen ikinci dashide üç gün bekletilir.",
+          "Dashinin umamisi ile tatlı-tuzlu tat bir bütün olur.",
+          "Yumuşak erişte kolayca kayıp gider."
+        ],
+        "nl": [
+          "De gefrituurde tofu trekt drie dagen in een tweede dashi van Rishiri-kombu, gerijpte bonito en makreelvlokken.",
+          "Het umami van de dashi en een zoet-zoute smaak smelten samen.",
+          "De zachte noedels glijden soepel naar binnen."
+        ],
+        "da": [
+          "Den friterede tofu trækker i tre dage i en anden dashi af Rishiri-kombu, modnet bonito og makrelflager.",
+          "Dashiens umami og en sød-salt smag smelter sammen.",
+          "De bløde nudler glider let ned."
+        ],
+        "nb": [
+          "Den friterte tofuen trekker i tre dager i en andre dashi av Rishiri-kombu, modnet bonito og makrellflak.",
+          "Umamien i dashien og en søt-salt smak smelter sammen.",
+          "De myke nudlene glir lett ned."
+        ],
+        "sv": [
+          "Den friterade tofun drar i tre dagar i en andra dashi på Rishiri-kombu, lagrad bonito och makrillflingor.",
+          "Dashins umami och en söt-salt smak smälter samman.",
+          "De mjuka nudlarna glider lätt ner."
+        ],
+        "fi": [
+          "Friteerattu tofu imee kolme päivää toista dashia, joka on tehty Rishirin kombusta, kypsytetystä bonitosta ja makrillihiutaleista.",
+          "Dashin umami ja makeansuolainen maku sulautuvat yhdeksi.",
+          "Pehmeät nuudelit liukuvat helposti alas."
+        ]
+      },
+      "sources": [
+        "https://skywardplus.jal.co.jp/gate/have_been_loved_udon_02/",
+        "https://www.mapple.net/original/404796/",
+        "https://www.daily.co.jp/society/life/2018/10/08/0011706220.shtml"
+      ],
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      }
+    },
+    {
+      "id": "osaka-aizuya-tamade",
+      "language": "ja",
+      "name": {
+        "ja": "会津屋 本店",
+        "en": "Aizuya Main Store (Tamade)",
+        "ko": "아이즈야 본점 (다마데)"
+      },
+      "cuisine": {
+        "ko": "다코야키",
+        "en": "Takoyaki",
+        "ja": "たこ焼き",
+        "zh-Hans": "章鱼烧",
+        "zh-Hant": "章魚燒",
+        "th": "ทาโกะยากิ",
+        "vi": "Takoyaki (bánh bạch tuộc)",
+        "id": "Takoyaki",
+        "es": "Takoyaki (bolitas de pulpo)",
+        "fr": "Takoyaki (boulettes de poulpe)",
+        "it": "Takoyaki (polpette di polpo)",
+        "pt-BR": "Takoyaki (bolinhos de polvo)",
+        "de": "Takoyaki (Oktopusbällchen)",
+        "ru": "Такояки",
+        "cs": "Takojaki (chobotnicové kuličky)",
+        "pl": "Takoyaki (kulki z ośmiornicą)",
+        "el": "Τακογιάκι (μπαλίτσες χταποδιού)",
+        "tr": "Takoyaki (ahtapotlu toplar)",
+        "nl": "Takoyaki (octopusballetjes)",
+        "da": "Takoyaki (blæksprutteboller)",
+        "nb": "Takoyaki (blekksprutboller)",
+        "sv": "Takoyaki (bläckfiskbollar)",
+        "fi": "Takoyaki (mustekalapallot)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "大阪府大阪市西成区玉出西2-3-1",
+      "latitude": null,
+      "longitude": null,
+      "family": "seafood",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "원조 다코야키 (소스 없이)",
+        "en": "Original takoyaki (eaten without sauce)",
+        "ja": "元祖たこ焼き",
+        "zh-Hans": "元祖章鱼烧（不加酱汁）",
+        "zh-Hant": "元祖章魚燒（不淋醬）",
+        "th": "ทาโกะยากิต้นตำรับ (ไม่ราดซอส)",
+        "vi": "Takoyaki nguyên bản (ăn không sốt)",
+        "id": "Takoyaki orisinal (tanpa saus)",
+        "es": "Takoyaki original (sin salsa)",
+        "fr": "Takoyaki d'origine (sans sauce)",
+        "it": "Takoyaki originale (senza salsa)",
+        "pt-BR": "Takoyaki original (sem molho)",
+        "de": "Original-Takoyaki (ohne Sauce)",
+        "ru": "Оригинальные такояки (без соуса)",
+        "cs": "Původní takojaki (bez omáčky)",
+        "pl": "Oryginalne takoyaki (bez sosu)",
+        "el": "Αυθεντικό τακογιάκι (χωρίς σάλτσα)",
+        "tr": "Orijinal takoyaki (sossuz)",
+        "nl": "Originele takoyaki (zonder saus)",
+        "da": "Original takoyaki (uden sauce)",
+        "nb": "Original takoyaki (uten saus)",
+        "sv": "Original-takoyaki (utan sås)",
+        "fi": "Alkuperäinen takoyaki (ilman kastiketta)"
+      },
+      "notes": {
+        "ko": [
+          "소스를 치지 않고, 가다랑어 다시에 간장 등을 더한 반죽 맛으로 먹는다.",
+          "밀가루를 최소로 줄여 속이 폭신하고 부드럽게 익는다.",
+          "큰 문어가 들어가며 식어도 맛있다."
+        ],
+        "en": [
+          "It is eaten without sauce, tasting of a batter seasoned with bonito dashi and soy sauce.",
+          "Flour is kept to a minimum, so the inside cooks up fluffy and soft.",
+          "A large piece of octopus sits inside, and it stays good even when cold."
+        ],
+        "ja": [
+          "ソースはかけず、カツオだしに醤油などを加えた生地の味で食べる。",
+          "小麦粉をぎりぎりまで抑え、中はふんわりやわらかく仕上がる。",
+          "大きなタコが入り、冷めてもおいしい。"
+        ],
+        "zh-Hans": [
+          "不淋酱汁，吃的是用鲣鱼高汤加酱油调味的面糊本身的味道。",
+          "面粉用量压到最低，里面松软嫩滑。",
+          "里面有大块章鱼，凉了也好吃。"
+        ],
+        "zh-Hant": [
+          "不淋醬汁，吃的是用鰹魚高湯加醬油調味的麵糊本身的味道。",
+          "麵粉用量壓到最低，裡面鬆軟滑嫩。",
+          "裡面有大塊章魚，涼了也好吃。"
+        ],
+        "th": [
+          "ไม่ราดซอส กินรสของแป้งที่ปรุงด้วยดาชิปลาโอและโชยุ",
+          "ใช้แป้งสาลีน้อยที่สุด ข้างในจึงฟูนุ่ม",
+          "มีหมึกยักษ์ชิ้นใหญ่ และอร่อยแม้เย็นแล้ว"
+        ],
+        "vi": [
+          "Ăn không rưới sốt, vị nằm ở lớp bột nêm dashi cá ngừ và xì dầu.",
+          "Bột mì được giảm tối đa nên bên trong xốp mềm.",
+          "Bên trong có miếng bạch tuộc lớn, nguội vẫn ngon."
+        ],
+        "id": [
+          "Dimakan tanpa saus; rasanya dari adonan berbumbu dashi cakalang dan kecap asin.",
+          "Tepung terigu ditekan seminimal mungkin sehingga bagian dalamnya empuk dan lembut.",
+          "Ada potongan gurita besar di dalamnya, dan tetap enak meski sudah dingin."
+        ],
+        "es": [
+          "Se come sin salsa: el sabor está en una masa sazonada con dashi de bonito y salsa de soja.",
+          "La harina se reduce al mínimo, así que el interior queda esponjoso y tierno.",
+          "Lleva un trozo grande de pulpo y está bueno incluso frío."
+        ],
+        "fr": [
+          "On le mange sans sauce : le goût vient d'une pâte assaisonnée au dashi de bonite et à la sauce soja.",
+          "La farine est réduite au minimum, l'intérieur reste moelleux et tendre.",
+          "Un gros morceau de poulpe est à l'intérieur, et c'est bon même froid."
+        ],
+        "it": [
+          "Si mangia senza salsa: il gusto è quello di una pastella condita con dashi di bonito e salsa di soia.",
+          "La farina è ridotta al minimo, così l'interno resta soffice e morbido.",
+          "Dentro c'è un grosso pezzo di polpo, ed è buono anche freddo."
+        ],
+        "pt-BR": [
+          "É comido sem molho: o sabor está na massa temperada com dashi de bonito e shoyu.",
+          "A farinha é reduzida ao mínimo, então o interior fica fofo e macio.",
+          "Leva um pedaço grande de polvo e continua gostoso mesmo frio."
+        ],
+        "de": [
+          "Gegessen wird es ohne Sauce – der Geschmack kommt vom Teig mit Bonito-Dashi und Sojasauce.",
+          "Mehl wird aufs Nötigste reduziert, innen wird es locker und weich.",
+          "Ein großes Stück Oktopus steckt darin, und es schmeckt auch kalt."
+        ],
+        "ru": [
+          "Едят без соуса: вкус даёт тесто, приправленное даси из бонито и соевым соусом.",
+          "Муки кладут минимум, поэтому внутри пышно и мягко.",
+          "Внутри крупный кусок осьминога, вкусно даже остывшим."
+        ],
+        "cs": [
+          "Jí se bez omáčky – chuť dává těsto ochucené dašíi z bonita a sójovou omáčkou.",
+          "Mouky je co nejméně, a tak je vnitřek nadýchaný a měkký.",
+          "Uvnitř je velký kus chobotnice a chutná i vychladlé."
+        ],
+        "pl": [
+          "Je się bez sosu – smak daje ciasto doprawione dashi z bonito i sosem sojowym.",
+          "Mąki jest jak najmniej, więc środek jest puszysty i miękki.",
+          "W środku jest duży kawałek ośmiornicy, smakuje nawet na zimno."
+        ],
+        "el": [
+          "Τρώγεται χωρίς σάλτσα· η γεύση έρχεται από ζύμη με ντάσι παλαμίδας και σόγια.",
+          "Το αλεύρι μειώνεται στο ελάχιστο, έτσι το εσωτερικό γίνεται αφράτο και μαλακό.",
+          "Έχει μέσα μεγάλο κομμάτι χταπόδι και είναι νόστιμο ακόμη και κρύο."
+        ],
+        "tr": [
+          "Sossuz yenir; tadı palamut dashisi ve soya sosuyla tatlandırılmış hamurdan gelir.",
+          "Un en aza indirilir, bu yüzden içi kabarık ve yumuşak olur.",
+          "İçinde büyük bir ahtapot parçası var, soğuyunca da lezzetli."
+        ],
+        "nl": [
+          "Het wordt zonder saus gegeten: de smaak zit in beslag met bonitodashi en sojasaus.",
+          "Bloem wordt tot het minimum beperkt, dus vanbinnen luchtig en zacht.",
+          "Er zit een groot stuk octopus in, en het smaakt ook koud."
+        ],
+        "da": [
+          "Det spises uden sauce – smagen kommer fra en dej krydret med bonitodashi og sojasauce.",
+          "Melet er skåret ned til det mindste, så indersiden bliver luftig og blød.",
+          "Der er et stort stykke blæksprutte indeni, og det smager også koldt."
+        ],
+        "nb": [
+          "Det spises uten saus – smaken kommer fra en røre med bonitodashi og soyasaus.",
+          "Melet er holdt på et minimum, så innsiden blir luftig og myk.",
+          "Det er et stort stykke blekksprut inni, og det smaker godt også kaldt."
+        ],
+        "sv": [
+          "Den äts utan sås – smaken sitter i en smet kryddad med bonitodashi och soja.",
+          "Mjölet hålls till ett minimum, så insidan blir luftig och mjuk.",
+          "En stor bit bläckfisk finns inuti, och den är god även kall."
+        ],
+        "fi": [
+          "Se syödään ilman kastiketta: maku tulee bonitodashilla ja soijalla maustetusta taikinasta.",
+          "Jauhoja käytetään mahdollisimman vähän, joten sisus on kuohkea ja pehmeä.",
+          "Sisällä on iso pala mustekalaa, ja se on hyvää kylmänäkin."
+        ]
+      },
+      "sources": [
+        "https://news.nissyoku.co.jp/?p=130882",
+        "https://rurubu.jp/andmore/spot/80028048"
+      ],
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      }
+    },
+    {
+      "id": "osaka-arabiya-coffee",
+      "language": "ja",
+      "name": {
+        "ja": "アラビヤコーヒー",
+        "en": "Arabiya Coffee",
+        "ko": "아라비야 커피"
+      },
+      "cuisine": {
+        "ko": "킷사텐 (오래된 찻집 · 커피)",
+        "en": "Kissaten (traditional coffee house)",
+        "ja": "喫茶店",
+        "zh-Hans": "日式老派咖啡馆",
+        "zh-Hant": "日式純喫茶",
+        "th": "คิสสะเต็ง (ร้านกาแฟแบบดั้งเดิม)",
+        "vi": "Kissaten (quán cà phê kiểu cổ)",
+        "id": "Kissaten (kedai kopi klasik)",
+        "es": "Kissaten (cafetería tradicional)",
+        "fr": "Kissaten (café traditionnel)",
+        "it": "Kissaten (caffetteria tradizionale)",
+        "pt-BR": "Kissaten (cafeteria tradicional)",
+        "de": "Kissaten (traditionelles Kaffeehaus)",
+        "ru": "Киссатэн (традиционная кофейня)",
+        "cs": "Kissaten (tradiční kavárna)",
+        "pl": "Kissaten (tradycyjna kawiarnia)",
+        "el": "Κισατέν (παραδοσιακό καφέ)",
+        "tr": "Kissaten (geleneksel kahvehane)",
+        "nl": "Kissaten (traditioneel koffiehuis)",
+        "da": "Kissaten (traditionel kaffebar)",
+        "nb": "Kissaten (tradisjonell kaffebar)",
+        "sv": "Kissaten (traditionellt kafé)",
+        "fi": "Kissaten (perinteinen kahvila)"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "大阪府大阪市中央区難波1-6-7",
+      "latitude": null,
+      "longitude": null,
+      "family": "drink",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "body": 2.5,
+        "drinkAcidity": 3.0
+      },
+      "confidence": "low",
+      "signature": {
+        "ko": "자가 배전 블렌드 커피",
+        "en": "House-roasted blend coffee",
+        "ja": "自家焙煎ブレンドコーヒー",
+        "zh-Hans": "自家烘焙综合咖啡",
+        "zh-Hant": "自家烘焙綜合咖啡",
+        "th": "กาแฟเบลนด์คั่วเองในร้าน",
+        "vi": "Cà phê blend rang tại quán",
+        "id": "Kopi blend sangrai sendiri",
+        "es": "Café de mezcla tostado en casa",
+        "fr": "Café d'assemblage torréfié maison",
+        "it": "Miscela di caffè tostata in casa",
+        "pt-BR": "Café blend de torra própria",
+        "de": "Hausgeröstete Kaffeemischung",
+        "ru": "Купаж кофе собственной обжарки",
+        "cs": "Směs kávy z vlastní pražírny",
+        "pl": "Mieszanka kawy z własnej palarni",
+        "el": "Χαρμάνι καφέ καβουρδισμένο στο μαγαζί",
+        "tr": "Kendi kavurdukları harman kahve",
+        "nl": "Huisgebrande melange",
+        "da": "Egenristet kaffeblanding",
+        "nb": "Egenbrent kaffeblanding",
+        "sv": "Egenrostad kaffeblandning",
+        "fi": "Itse paahdettu kahvisekoitus"
+      },
+      "notes": {
+        "ko": [
+          "자가 배전 블렌드는 맛이 부드럽고 향이 깊다.",
+          "신맛과 쓴맛의 균형이 잘 잡혀 여러 잔을 마셔도 질리지 않는다."
+        ],
+        "en": [
+          "The house-roasted blend is mild in taste with a deep aroma.",
+          "Acidity and bitterness are well balanced, so it doesn't tire you however many cups you drink."
+        ],
+        "ja": [
+          "自家焙煎のブレンドは、まろやかな味わいで香りが深い。",
+          "酸味と苦味の釣り合いがよく、何杯飲んでも飽きない。"
+        ],
+        "zh-Hans": [
+          "自家烘焙的综合咖啡口感温和，香气深沉。",
+          "酸与苦平衡得好，喝几杯都不会腻。"
+        ],
+        "zh-Hant": [
+          "自家烘焙的綜合咖啡口感溫和，香氣深沉。",
+          "酸與苦平衡得好，喝幾杯都不會膩。"
+        ],
+        "th": [
+          "กาแฟเบลนด์คั่วเองรสนุ่ม กลิ่นหอมลึก",
+          "เปรี้ยวกับขมสมดุลดี ดื่มกี่แก้วก็ไม่เบื่อ"
+        ],
+        "vi": [
+          "Cà phê blend rang tại quán có vị êm, hương sâu.",
+          "Chua và đắng cân bằng, uống bao nhiêu tách cũng không ngán."
+        ],
+        "id": [
+          "Kopi blend sangrai sendiri ini rasanya lembut dengan aroma yang dalam.",
+          "Asam dan pahitnya seimbang, jadi tidak bosan berapa cangkir pun."
+        ],
+        "es": [
+          "La mezcla tostada en casa es suave de sabor y de aroma profundo.",
+          "Acidez y amargor están bien equilibrados, así que no cansa por muchas tazas que tomes."
+        ],
+        "fr": [
+          "L'assemblage torréfié maison est doux en bouche, avec un arôme profond.",
+          "Acidité et amertume sont bien équilibrées : on ne s'en lasse pas, tasse après tasse."
+        ],
+        "it": [
+          "La miscela tostata in casa ha un gusto morbido e un aroma profondo.",
+          "Acidità e amaro sono ben bilanciati, non stanca per quante tazze se ne bevano."
+        ],
+        "pt-BR": [
+          "O blend de torra própria tem sabor suave e aroma profundo.",
+          "Acidez e amargor são bem equilibrados, então não cansa por mais xícaras que se tome."
+        ],
+        "de": [
+          "Die hausgeröstete Mischung schmeckt mild und duftet tief.",
+          "Säure und Bitterkeit sind gut ausbalanciert, sie wird auch nach vielen Tassen nicht langweilig."
+        ],
+        "ru": [
+          "Купаж собственной обжарки мягкий на вкус, с глубоким ароматом.",
+          "Кислинка и горечь хорошо сбалансированы, не надоедает, сколько чашек ни выпей."
+        ],
+        "cs": [
+          "Směs z vlastní pražírny má jemnou chuť a hlubokou vůni.",
+          "Kyselost a hořkost jsou dobře vyvážené, neomrzí ani po mnoha šálcích."
+        ],
+        "pl": [
+          "Mieszanka z własnej palarni ma łagodny smak i głęboki aromat.",
+          "Kwasowość i goryczka są dobrze zrównoważone, nie nudzi się nawet po wielu filiżankach."
+        ],
+        "el": [
+          "Το χαρμάνι που καβουρδίζεται στο μαγαζί έχει ήπια γεύση και βαθύ άρωμα.",
+          "Οξύτητα και πικράδα ισορροπούν καλά, δεν κουράζει όσα φλιτζάνια κι αν πιεις."
+        ],
+        "tr": [
+          "Kendi kavurdukları harman yumuşak içimli ve derin kokulu.",
+          "Ekşilik ve acılık dengeli; kaç fincan içilse de bıktırmaz."
+        ],
+        "nl": [
+          "De huisgebrande melange is mild van smaak met een diep aroma.",
+          "Zuur en bitter zijn goed in balans, dus hij gaat niet vervelen, hoeveel kopjes ook."
+        ],
+        "da": [
+          "Den egenristede blanding er mild i smagen med en dyb duft.",
+          "Syre og bitterhed er i god balance, så man bliver ikke træt af den, uanset hvor mange kopper."
+        ],
+        "nb": [
+          "Den egenbrente blandingen er mild i smaken med dyp duft.",
+          "Syre og bitterhet er godt balansert, så den går ikke på nervene uansett hvor mange kopper."
+        ],
+        "sv": [
+          "Den egenrostade blandningen är mild i smaken med djup doft.",
+          "Syra och beska är väl balanserade, så den tröttar inte hur många koppar man än dricker."
+        ],
+        "fi": [
+          "Itse paahdettu sekoitus on maultaan pehmeä ja tuoksultaan syvä.",
+          "Happamuus ja katkeruus ovat tasapainossa, joten siihen ei kyllästy montakaan kuppia juodessa."
+        ]
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80028676",
+        "https://tabelog.com/en/osaka/A2701/A270202/27001511/"
+      ],
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      }
     }
   ]
 }
