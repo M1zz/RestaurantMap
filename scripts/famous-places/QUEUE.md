@@ -102,7 +102,7 @@
 - [x] 상하이 (shanghai) — 2026-12-04 · 6곳
 - [x] 자카르타 (jakarta) — 2026-12-04 · 8곳
 - [x] 베이징 (beijing) — 2026-12-04 · 7곳
-- [ ] 호찌민 (ho-chi-minh-city)
+- [x] 호찌민 (ho-chi-minh-city) — 2026-12-04 · 4곳
 - [ ] 광저우 (guangzhou)
 - [ ] 치앙마이 (chiang-mai)
 - [ ] 청두 (chengdu)
