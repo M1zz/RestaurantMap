@@ -1,6 +1,10 @@
 {
   "city": "osaka",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 34.6939,
+    "longitude": 135.5022
+  },
   "places": [
     {
       "id": "osaka-kushikatsu-daruma-shinsekai",
@@ -431,6 +435,675 @@
         "https://concreteplayground.com/osaka/restaurants/okonomiyaki-mizuno",
         "https://ordinarypatrons.com/2020/03/30/okonomiyaki-mizuno-osaka-review/"
       ]
+    },
+    {
+      "id": "osaka-jiyuken",
+      "language": "ja",
+      "name": {
+        "ja": "自由軒 難波本店",
+        "en": "Jiyuken Namba Main Store",
+        "ko": "지유켄 난바 본점"
+      },
+      "cuisine": {
+        "ko": "양식 (카레)",
+        "en": "Yoshoku (Japanese-Western) · curry",
+        "ja": "洋食（カレー）",
+        "zh-Hans": "日式洋食（咖喱）",
+        "zh-Hant": "日式洋食（咖哩）",
+        "th": "อาหารตะวันตกสไตล์ญี่ปุ่น (แกงกะหรี่)",
+        "vi": "Món Âu kiểu Nhật (cà ri)",
+        "id": "Masakan Barat ala Jepang (kari)",
+        "es": "Yōshoku (cocina occidental japonesa) · curry",
+        "fr": "Yōshoku (cuisine occidentale à la japonaise) · curry",
+        "it": "Yōshoku (cucina occidentale giapponese) · curry",
+        "pt-BR": "Yōshoku (culinária ocidental japonesa) · curry",
+        "de": "Yōshoku (japanisch-westliche Küche) · Curry",
+        "ru": "Ёсёку (западная кухня по-японски) · карри",
+        "cs": "Jóšoku (japonská západní kuchyně) · kari",
+        "pl": "Yōshoku (kuchnia zachodnia po japońsku) · curry",
+        "el": "Γιοσόκου (δυτική κουζίνα με ιαπωνικό τρόπο) · κάρι",
+        "tr": "Yōshoku (Japon usulü Batı mutfağı) · köri",
+        "nl": "Yōshoku (Japans-westerse keuken) · curry",
+        "da": "Yōshoku (japansk-vestlig mad) · karry",
+        "nb": "Yōshoku (japansk-vestlig mat) · karri",
+        "sv": "Yōshoku (japansk-västerländsk mat) · curry",
+        "fi": "Yōshoku (japanilainen länsimainen ruoka) · curry"
+      },
+      "symbol": "fork.knife",
+      "address": "大阪府大阪市中央区難波3-1-34",
+      "latitude": 34.666316,
+      "longitude": 135.5023918,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "명물 카레 (밥과 섞은 카레에 날달걀)",
+        "en": "Meibutsu curry (curry mixed into the rice, topped with a raw egg)",
+        "ja": "名物カレー",
+        "zh-Hans": "招牌咖喱（咖喱拌饭配生鸡蛋）",
+        "zh-Hant": "名物咖哩（咖哩拌飯配生雞蛋）",
+        "th": "แกงกะหรี่ขึ้นชื่อ (ข้าวคลุกแกงกะหรี่ โปะไข่ดิบ)",
+        "vi": "Cà ri đặc biệt (cơm trộn sẵn cà ri, trứng sống ở giữa)",
+        "id": "Kari andalan (nasi diaduk kari, telur mentah di atasnya)",
+        "es": "Curry de la casa (arroz ya mezclado con curry y huevo crudo encima)",
+        "fr": "Curry maison (riz mélangé au curry, œuf cru au centre)",
+        "it": "Curry della casa (riso già mescolato al curry con uovo crudo sopra)",
+        "pt-BR": "Curry da casa (arroz já misturado ao curry, com ovo cru por cima)",
+        "de": "Haus-Curry (Reis mit Curry vermischt, rohes Ei obenauf)",
+        "ru": "Фирменное карри (рис, перемешанный с карри, с сырым яйцом)",
+        "cs": "Kari podniku (rýže promíchaná s kari, navrchu syrové vejce)",
+        "pl": "Firmowe curry (ryż wymieszany z curry, na wierzchu surowe jajko)",
+        "el": "Κάρι του μαγαζιού (ρύζι ανακατεμένο με κάρι, ωμό αυγό από πάνω)",
+        "tr": "Meşhur köri (köriyle karıştırılmış pilav, üstünde çiğ yumurta)",
+        "nl": "Huiscurry (rijst door de curry gemengd, rauw ei erop)",
+        "da": "Husets karry (ris blandet med karry, råt æg på toppen)",
+        "nb": "Husets karri (ris blandet med karri, rått egg på toppen)",
+        "sv": "Husets curry (ris blandat med curry, rått ägg ovanpå)",
+        "fi": "Talon curry (riisi sekoitettu curryyn, raaka muna päällä)"
+      },
+      "notes": {
+        "ko": [
+          "카레와 밥을 미리 섞어 내고 가운데에 날달걀을 올린다.",
+          "이틀 끓인 닭뼈 · 소 힘줄 부이용에 토마토소스를 더한 국물이 맛의 바탕이다.",
+          "진피를 넉넉히 넣은 카레 가루라 향이 상쾌하다.",
+          "매운맛은 뒤에 살짝 올라오는 정도다."
+        ],
+        "en": [
+          "The curry and rice come already mixed, with a raw egg in the centre.",
+          "The base is a bouillon of chicken bones and beef tendon simmered for two days, with tomato sauce added.",
+          "The curry powder carries plenty of dried citrus peel, giving it a fresh aroma.",
+          "The heat only arrives as a slight tingle afterwards."
+        ],
+        "ja": [
+          "ルウとご飯をあらかじめ混ぜ、真ん中に生卵をのせて出す。",
+          "味の土台は、鶏ガラと牛すじを2日煮込んだブイヨンにトマトソースを加えたスープ。",
+          "陳皮を多めに配合したカレー粉で、香りがさわやか。",
+          "辛さは後から少しピリッとくる程度。"
+        ],
+        "zh-Hans": [
+          "咖喱和米饭预先拌好，中间放一个生鸡蛋。",
+          "味道的基础是用鸡骨和牛筋熬两天的高汤，再加入番茄酱汁。",
+          "咖喱粉里陈皮放得多，香气清爽。",
+          "辣味只是事后微微泛起。"
+        ],
+        "zh-Hant": [
+          "咖哩和白飯預先拌好，中間放一顆生雞蛋。",
+          "味道的基礎是用雞骨和牛筋熬兩天的高湯，再加入番茄醬汁。",
+          "咖哩粉裡陳皮放得多，香氣清爽。",
+          "辣味只是事後微微泛起。"
+        ],
+        "th": [
+          "คลุกแกงกะหรี่กับข้าวไว้ก่อนเสิร์ฟ แล้วโปะไข่ดิบไว้ตรงกลาง",
+          "พื้นของรสชาติคือซุปจากกระดูกไก่และเอ็นวัวเคี่ยวสองวัน เติมซอสมะเขือเทศ",
+          "ผงกะหรี่ใส่เปลือกส้มแห้งมาก กลิ่นจึงสดชื่น",
+          "ความเผ็ดแค่ซ่านเล็กน้อยตามมาทีหลัง"
+        ],
+        "vi": [
+          "Cà ri và cơm được trộn sẵn, giữa đĩa đặt một quả trứng sống.",
+          "Nền vị là nước dùng xương gà và gân bò hầm hai ngày, thêm sốt cà chua.",
+          "Bột cà ri cho nhiều trần bì nên mùi thơm tươi mát.",
+          "Vị cay chỉ thoảng lên nhẹ ở hậu vị."
+        ],
+        "id": [
+          "Kari dan nasi sudah diaduk sebelum disajikan, dengan telur mentah di tengahnya.",
+          "Dasarnya kaldu tulang ayam dan urat sapi yang direbus dua hari, ditambah saus tomat.",
+          "Bubuk karinya banyak mengandung kulit jeruk kering, jadi aromanya segar.",
+          "Pedasnya hanya terasa sedikit menggigit di akhir."
+        ],
+        "es": [
+          "El curry y el arroz llegan ya mezclados, con un huevo crudo en el centro.",
+          "La base es un caldo de huesos de pollo y tendón de ternera cocido dos días, con salsa de tomate.",
+          "El curry en polvo lleva bastante piel de cítrico seca, lo que le da un aroma fresco.",
+          "El picor solo aparece como un leve cosquilleo al final."
+        ],
+        "fr": [
+          "Le curry et le riz arrivent déjà mélangés, avec un œuf cru au centre.",
+          "La base est un bouillon d'os de poulet et de tendon de bœuf mijoté deux jours, additionné de sauce tomate.",
+          "La poudre de curry contient beaucoup d'écorce d'agrume séchée, d'où un parfum frais.",
+          "Le piquant ne vient qu'en léger picotement à la fin."
+        ],
+        "it": [
+          "Curry e riso arrivano già mescolati, con un uovo crudo al centro.",
+          "La base è un brodo di ossa di pollo e tendine di manzo cotto per due giorni, con aggiunta di salsa di pomodoro.",
+          "La polvere di curry contiene molta scorza di agrume essiccata, che dà un profumo fresco.",
+          "Il piccante arriva solo come un leggero pizzicore alla fine."
+        ],
+        "pt-BR": [
+          "O curry e o arroz chegam já misturados, com um ovo cru no centro.",
+          "A base é um caldo de ossos de frango e tendão bovino cozido por dois dias, com molho de tomate.",
+          "O curry em pó leva bastante casca de cítrico seca, o que dá um aroma fresco.",
+          "A ardência só aparece como um leve formigamento no fim."
+        ],
+        "de": [
+          "Curry und Reis kommen bereits vermischt, mit einem rohen Ei in der Mitte.",
+          "Grundlage ist eine zwei Tage gekochte Brühe aus Hühnerknochen und Rindersehnen, ergänzt um Tomatensauce.",
+          "Das Currypulver enthält reichlich getrocknete Zitrusschale und duftet dadurch frisch.",
+          "Die Schärfe kommt nur als leichtes Prickeln hinterher."
+        ],
+        "ru": [
+          "Карри и рис подают уже перемешанными, с сырым яйцом посередине.",
+          "Основа — бульон из куриных костей и говяжьих сухожилий, который варят два дня, с добавлением томатного соуса.",
+          "В порошке карри много сушёной цитрусовой цедры, поэтому аромат свежий.",
+          "Острота лишь слегка покалывает в послевкусии."
+        ],
+        "cs": [
+          "Kari a rýže přicházejí už promíchané, uprostřed se syrovým vejcem.",
+          "Základem je vývar z kuřecích kostí a hovězích šlach vařený dva dny, doplněný rajčatovou omáčkou.",
+          "Kari koření obsahuje hodně sušené citrusové kůry, a proto svěže voní.",
+          "Pálivost se ozve jen jako lehké štípnutí na konci."
+        ],
+        "pl": [
+          "Curry i ryż podaje się już wymieszane, z surowym jajkiem pośrodku.",
+          "Bazą jest bulion z kości kurczaka i ścięgien wołowych gotowany dwa dni, z dodatkiem sosu pomidorowego.",
+          "Proszek curry zawiera dużo suszonej skórki cytrusowej, więc pachnie świeżo.",
+          "Ostrość pojawia się tylko jako lekkie szczypanie na końcu."
+        ],
+        "el": [
+          "Το κάρι και το ρύζι έρχονται ήδη ανακατεμένα, με ένα ωμό αυγό στη μέση.",
+          "Βάση είναι ένας ζωμός από κόκαλα κοτόπουλου και τένοντα μοσχαριού που βράζει δύο μέρες, με σάλτσα ντομάτας.",
+          "Η σκόνη κάρι έχει άφθονη αποξηραμένη φλούδα εσπεριδοειδών και γι' αυτό μυρίζει δροσερά.",
+          "Η καυτερή γεύση έρχεται μόνο ως ελαφρύ τσίμπημα στο τέλος."
+        ],
+        "tr": [
+          "Köri ve pilav önceden karıştırılmış gelir, ortasında çiğ bir yumurta olur.",
+          "Temel, iki gün kaynatılan tavuk kemiği ve sığır kirişi suyuna domates sosu eklenerek yapılır.",
+          "Köri tozunda bolca kurutulmuş narenciye kabuğu var, bu yüzden kokusu ferah.",
+          "Acılık yalnızca sonradan hafif bir yakma olarak gelir."
+        ],
+        "nl": [
+          "Curry en rijst komen al gemengd op tafel, met een rauw ei in het midden.",
+          "De basis is een twee dagen getrokken bouillon van kippenbotten en runderpezen, aangevuld met tomatensaus.",
+          "Het currypoeder bevat veel gedroogde citrusschil en ruikt daardoor fris.",
+          "De scherpte komt pas achteraf als een lichte prikkel."
+        ],
+        "da": [
+          "Karry og ris kommer allerede blandet, med et råt æg i midten.",
+          "Grundlaget er en bouillon af hønseben og oksesener kogt i to dage, tilsat tomatsauce.",
+          "Karrypulveret indeholder rigeligt tørret citrusskal og dufter derfor friskt.",
+          "Styrken kommer kun som en let prikken bagefter."
+        ],
+        "nb": [
+          "Karri og ris kommer ferdig blandet, med et rått egg i midten.",
+          "Grunnlaget er en buljong av kyllingbein og oksesener kokt i to dager, tilsatt tomatsaus.",
+          "Karripulveret har mye tørket sitrusskall og dufter derfor friskt.",
+          "Styrken kommer bare som en lett prikking etterpå."
+        ],
+        "sv": [
+          "Curry och ris kommer redan blandade, med ett rått ägg i mitten.",
+          "Grunden är en buljong på kycklingben och oxsenor kokad i två dagar, med tillsatt tomatsås.",
+          "Currypulvret innehåller rikligt med torkat citrusskal och doftar därför friskt.",
+          "Hettan kommer bara som ett lätt pirr efteråt."
+        ],
+        "fi": [
+          "Curry ja riisi tulevat valmiiksi sekoitettuina, keskellä raaka muna.",
+          "Pohjana on kaksi päivää haudutettu liemi kanan luista ja naudan jänteistä, johon lisätään tomaattikastiketta.",
+          "Currymausteessa on runsaasti kuivattua sitruksenkuorta, joten tuoksu on raikas.",
+          "Tulisuus tuntuu vasta jälkeenpäin kevyenä kihelmöintinä."
+        ]
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/18036",
+        "https://news.mynavi.jp/article/20130726-a061/",
+        "https://www.jiyuken.co.jp/"
+      ],
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      }
+    },
+    {
+      "id": "osaka-hokkyokusei-shinsaibashi",
+      "language": "ja",
+      "name": {
+        "ja": "北極星 心斎橋本店",
+        "en": "Hokkyokusei Shinsaibashi Main Store",
+        "ko": "홋쿄쿠세이 신사이바시 본점"
+      },
+      "cuisine": {
+        "ko": "양식 (오므라이스)",
+        "en": "Yoshoku (Japanese-Western) · omurice",
+        "ja": "洋食（オムライス）",
+        "zh-Hans": "日式洋食（蛋包饭）",
+        "zh-Hant": "日式洋食（蛋包飯）",
+        "th": "อาหารตะวันตกสไตล์ญี่ปุ่น (ข้าวห่อไข่)",
+        "vi": "Món Âu kiểu Nhật (cơm trứng omurice)",
+        "id": "Masakan Barat ala Jepang (omurice)",
+        "es": "Yōshoku (cocina occidental japonesa) · omurice",
+        "fr": "Yōshoku (cuisine occidentale à la japonaise) · omurice",
+        "it": "Yōshoku (cucina occidentale giapponese) · omurice",
+        "pt-BR": "Yōshoku (culinária ocidental japonesa) · omurice",
+        "de": "Yōshoku (japanisch-westliche Küche) · Omurice",
+        "ru": "Ёсёку (западная кухня по-японски) · омурайсу",
+        "cs": "Jóšoku (japonská západní kuchyně) · omurice",
+        "pl": "Yōshoku (kuchnia zachodnia po japońsku) · omurice",
+        "el": "Γιοσόκου (δυτική κουζίνα με ιαπωνικό τρόπο) · ομουράις",
+        "tr": "Yōshoku (Japon usulü Batı mutfağı) · omurice",
+        "nl": "Yōshoku (Japans-westerse keuken) · omurice",
+        "da": "Yōshoku (japansk-vestlig mad) · omurice",
+        "nb": "Yōshoku (japansk-vestlig mat) · omurice",
+        "sv": "Yōshoku (japansk-västerländsk mat) · omurice",
+        "fi": "Yōshoku (japanilainen länsimainen ruoka) · omurice"
+      },
+      "symbol": "fork.knife",
+      "address": "大阪府大阪市中央区西心斎橋2-7-27",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "치킨 오므라이스",
+        "en": "Chicken omurice",
+        "ja": "チキンオムライス",
+        "zh-Hans": "鸡肉蛋包饭",
+        "zh-Hant": "雞肉蛋包飯",
+        "th": "ข้าวห่อไข่ไก่",
+        "vi": "Cơm trứng omurice gà",
+        "id": "Omurice ayam",
+        "es": "Omurice de pollo",
+        "fr": "Omurice au poulet",
+        "it": "Omurice di pollo",
+        "pt-BR": "Omurice de frango",
+        "de": "Hühner-Omurice",
+        "ru": "Омурайсу с курицей",
+        "cs": "Kuřecí omurice",
+        "pl": "Omurice z kurczakiem",
+        "el": "Ομουράις με κοτόπουλο",
+        "tr": "Tavuklu omurice",
+        "nl": "Omurice met kip",
+        "da": "Omurice med kylling",
+        "nb": "Omurice med kylling",
+        "sv": "Omurice med kyckling",
+        "fi": "Kanaomurice"
+      },
+      "notes": {
+        "ko": [
+          "달걀은 아주 얇지만 속은 반숙으로 촉촉하다.",
+          "신맛을 줄인 달콤한 소스와 담백하게 간한 밥이 어우러져 순한 맛이다.",
+          "깍둑 썬 닭고기가 씹는 맛과 감칠맛을 더한다."
+        ],
+        "en": [
+          "The egg is very thin, yet soft and half-set inside.",
+          "A sweet sauce with restrained acidity and lightly seasoned rice come together in a gentle taste.",
+          "Diced chicken adds bite and savouriness."
+        ],
+        "ja": [
+          "卵はごく薄いのに、内側はとろりとした半熟。",
+          "酸味を抑えた甘めのソースと、あっさり味のご飯が合わさったやさしい味。",
+          "角切りの鶏肉が食感とうま味を添える。"
+        ],
+        "zh-Hans": [
+          "蛋皮极薄，里面却是软嫩的半熟。",
+          "酸味收敛、偏甜的酱汁配上清淡调味的米饭，味道温和。",
+          "切丁的鸡肉增添口感和鲜味。"
+        ],
+        "zh-Hant": [
+          "蛋皮極薄，裡面卻是軟嫩的半熟。",
+          "酸味收斂、偏甜的醬汁配上清淡調味的米飯，味道溫和。",
+          "切丁的雞肉增添口感和鮮味。"
+        ],
+        "th": [
+          "ไข่บางมาก แต่ข้างในยังเป็นยางมะตูมนุ่ม",
+          "ซอสหวานที่ลดความเปรี้ยวกับข้าวที่ปรุงรสอ่อน ๆ รวมกันเป็นรสนุ่มนวล",
+          "ไก่หั่นเต๋าเพิ่มสัมผัสและรสอูมามิ"
+        ],
+        "vi": [
+          "Lớp trứng rất mỏng nhưng bên trong vẫn lòng đào mềm.",
+          "Sốt ngọt bớt chua và cơm nêm nhạt hòa vào nhau thành vị dịu.",
+          "Thịt gà thái hạt lựu thêm độ nhai và vị ngọt thịt."
+        ],
+        "id": [
+          "Telurnya sangat tipis, tetapi bagian dalamnya setengah matang dan lembut.",
+          "Saus manis yang asamnya ditahan dan nasi berbumbu ringan menyatu menjadi rasa yang lembut.",
+          "Potongan dadu ayam menambah tekstur dan rasa gurih."
+        ],
+        "es": [
+          "El huevo es finísimo, pero por dentro queda tierno y a medio cuajar.",
+          "Una salsa dulce de acidez contenida y un arroz de sazón ligera forman un sabor suave.",
+          "El pollo en dados aporta textura y sabor."
+        ],
+        "fr": [
+          "L'omelette est très fine, mais reste baveuse à l'intérieur.",
+          "Une sauce sucrée à l'acidité retenue et un riz légèrement assaisonné donnent un goût doux.",
+          "Le poulet en dés apporte de la mâche et de la saveur."
+        ],
+        "it": [
+          "L'uovo è sottilissimo, ma dentro resta morbido e poco rappreso.",
+          "Una salsa dolce dall'acidità contenuta e un riso dal condimento leggero danno un gusto delicato.",
+          "Il pollo a dadini aggiunge consistenza e sapidità."
+        ],
+        "pt-BR": [
+          "O ovo é finíssimo, mas por dentro fica cremoso e mal passado.",
+          "Um molho adocicado de acidez contida e um arroz de tempero leve formam um sabor suave.",
+          "O frango em cubos traz textura e sabor."
+        ],
+        "de": [
+          "Das Ei ist hauchdünn, innen aber weich und halb gestockt.",
+          "Eine süßliche Sauce mit zurückhaltender Säure und mild gewürzter Reis ergeben einen sanften Geschmack.",
+          "Gewürfeltes Hähnchen bringt Biss und Würze."
+        ],
+        "ru": [
+          "Яичный блин очень тонкий, но внутри мягкий и полужидкий.",
+          "Сладковатый соус со сдержанной кислинкой и легко приправленный рис дают мягкий вкус.",
+          "Курица кубиками добавляет текстуру и насыщенность."
+        ],
+        "cs": [
+          "Vajíčko je velmi tenké, uvnitř však měkké a nedopečené.",
+          "Nasládlá omáčka s mírnou kyselostí a lehce ochucená rýže dávají jemnou chuť.",
+          "Kuřecí maso na kostičky přidává texturu a chuť."
+        ],
+        "pl": [
+          "Jajko jest bardzo cienkie, ale w środku miękkie i lekko ścięte.",
+          "Słodkawy sos o stonowanej kwasowości i lekko doprawiony ryż dają łagodny smak.",
+          "Kurczak w kostkę dodaje tekstury i smaku."
+        ],
+        "el": [
+          "Το αυγό είναι πολύ λεπτό, αλλά μέσα μένει μαλακό και μισοψημένο.",
+          "Μια γλυκιά σάλτσα με συγκρατημένη οξύτητα και ελαφρά καρυκευμένο ρύζι δίνουν ήπια γεύση.",
+          "Το κοτόπουλο σε κυβάκια προσθέτει υφή και νοστιμιά."
+        ],
+        "tr": [
+          "Yumurta çok ince ama içi yumuşak ve az pişmiş.",
+          "Ekşiliği hafif, tatlımsı sos ile hafif tatlandırılmış pilav yumuşak bir tat verir.",
+          "Küp doğranmış tavuk doku ve lezzet katar."
+        ],
+        "nl": [
+          "Het ei is flinterdun, maar vanbinnen zacht en half gestold.",
+          "Een zoete saus met ingetogen zuur en licht gekruide rijst geven samen een zachte smaak.",
+          "Kip in blokjes geeft beet en hartigheid."
+        ],
+        "da": [
+          "Ægget er meget tyndt, men blødt og halvstivnet indeni.",
+          "En sødlig sauce med afdæmpet syre og let krydret ris giver en mild smag.",
+          "Kylling i tern giver bid og fylde."
+        ],
+        "nb": [
+          "Egget er svært tynt, men mykt og halvstivnet inni.",
+          "En søtlig saus med dempet syre og lett krydret ris gir en mild smak.",
+          "Kylling i terninger gir tygg og fylde."
+        ],
+        "sv": [
+          "Ägget är mycket tunt men mjukt och halvstelnat inuti.",
+          "En sötaktig sås med återhållen syra och lätt kryddat ris ger en mild smak.",
+          "Tärnad kyckling ger tugg och sälta."
+        ],
+        "fi": [
+          "Muna on hyvin ohut mutta sisältä pehmeä ja puolikypsä.",
+          "Makeahko, hillityn hapan kastike ja kevyesti maustettu riisi antavat lempeän maun.",
+          "Kuutioitu kana tuo purutuntumaa ja makua."
+        ]
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/16048",
+        "https://www.lmaga.jp/news/2026/06/1061018/"
+      ],
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      }
+    },
+    {
+      "id": "osaka-dotonbori-imai",
+      "language": "ja",
+      "name": {
+        "ja": "道頓堀 今井 本店",
+        "en": "Dotonbori Imai Main Store",
+        "ko": "도톤보리 이마이 본점"
+      },
+      "cuisine": {
+        "ko": "우동",
+        "en": "Udon",
+        "ja": "うどん",
+        "zh-Hans": "乌冬面",
+        "zh-Hant": "烏龍麵",
+        "th": "อุด้ง",
+        "vi": "Mì udon",
+        "id": "Udon",
+        "es": "Udon",
+        "fr": "Udon",
+        "it": "Udon",
+        "pt-BR": "Udon",
+        "de": "Udon",
+        "ru": "Удон",
+        "cs": "Udon",
+        "pl": "Udon",
+        "el": "Ουντόν",
+        "tr": "Udon",
+        "nl": "Udon",
+        "da": "Udon",
+        "nb": "Udon",
+        "sv": "Udon",
+        "fi": "Udon"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "大阪府大阪市中央区道頓堀1-7-22",
+      "latitude": 34.6686511,
+      "longitude": 135.5027098,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "broth": 2.5
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "기쓰네 우동 (유부 우동)",
+        "en": "Kitsune udon (udon with sweet fried tofu)",
+        "ja": "きつねうどん",
+        "zh-Hans": "狐狸乌冬（油豆腐乌冬面）",
+        "zh-Hant": "狐狸烏龍麵（豆皮烏龍麵）",
+        "th": "คิตสึเนะอุด้ง (อุด้งเต้าหู้ทอด)",
+        "vi": "Kitsune udon (udon đậu phụ chiên)",
+        "id": "Kitsune udon (udon tahu goreng)",
+        "es": "Kitsune udon (udon con tofu frito)",
+        "fr": "Kitsune udon (udon au tofu frit)",
+        "it": "Kitsune udon (udon con tofu fritto)",
+        "pt-BR": "Kitsune udon (udon com tofu frito)",
+        "de": "Kitsune-Udon (Udon mit frittiertem Tofu)",
+        "ru": "Кицунэ-удон (удон с жареным тофу)",
+        "cs": "Kicune udon (udon se smaženým tofu)",
+        "pl": "Kitsune udon (udon ze smażonym tofu)",
+        "el": "Κιτσούνε ουντόν (ουντόν με τηγανητό τόφου)",
+        "tr": "Kitsune udon (kızarmış tofulu udon)",
+        "nl": "Kitsune-udon (udon met gefrituurde tofu)",
+        "da": "Kitsune-udon (udon med friteret tofu)",
+        "nb": "Kitsune-udon (udon med fritert tofu)",
+        "sv": "Kitsune-udon (udon med friterad tofu)",
+        "fi": "Kitsune-udon (udon ja friteerattu tofu)"
+      },
+      "notes": {
+        "ko": [
+          "다시는 홋카이도산 천연 참다시마와 규슈산 고등어포를 큰 솥에서 시간을 들여 뽑는다.",
+          "미리 만들어 두지 않고 하루에도 여러 번 다시를 새로 낸다.",
+          "유부는 가다랑어 다시로 달고 짭짤하게 조린다."
+        ],
+        "en": [
+          "The dashi is drawn slowly in a large pot from wild Hokkaido kelp and Kyushu mackerel flakes.",
+          "Nothing is made ahead; the dashi is made fresh several times a day.",
+          "The fried tofu is simmered sweet and salty in bonito dashi."
+        ],
+        "ja": [
+          "だしは北海道産の天然真昆布と九州産のさば節を大釜で時間をかけてとる。",
+          "作り置きはせず、1日に何度もだしをとる。",
+          "おあげはカツオだしで甘辛く炊く。"
+        ],
+        "zh-Hans": [
+          "高汤用北海道野生真昆布和九州鲭鱼干在大锅里慢慢熬出。",
+          "不预先做好，一天里多次现熬高汤。",
+          "油豆腐用鲣鱼高汤煮得咸甜。"
+        ],
+        "zh-Hant": [
+          "高湯用北海道野生真昆布和九州鯖魚乾在大鍋裡慢慢熬出。",
+          "不預先做好，一天裡多次現熬高湯。",
+          "豆皮用鰹魚高湯煮得鹹甜。"
+        ],
+        "th": [
+          "น้ำซุปดาชิเคี่ยวช้า ๆ ในหม้อใหญ่จากสาหร่ายคอมบุธรรมชาติฮอกไกโดและปลาซาบะแห้งจากคิวชู",
+          "ไม่ทำเก็บไว้ล่วงหน้า แต่ทำดาชิใหม่หลายครั้งต่อวัน",
+          "เต้าหู้ทอดเคี่ยวในดาชิปลาโอให้หวานเค็ม"
+        ],
+        "vi": [
+          "Nước dashi được nấu chậm trong nồi lớn từ tảo bẹ tự nhiên Hokkaido và cá thu khô Kyushu.",
+          "Không nấu sẵn, mỗi ngày nấu dashi mới nhiều lần.",
+          "Đậu phụ chiên được ninh mặn ngọt trong dashi cá ngừ."
+        ],
+        "id": [
+          "Dashi diekstrak perlahan di panci besar dari kombu liar Hokkaido dan serpihan makarel Kyushu.",
+          "Tidak dibuat sebelumnya; dashi dibuat baru beberapa kali sehari.",
+          "Tahu gorengnya direbus manis-asin dalam dashi cakalang."
+        ],
+        "es": [
+          "El dashi se extrae despacio en una olla grande con kombu silvestre de Hokkaido y caballa seca de Kyushu.",
+          "No se prepara con antelación: el dashi se hace varias veces al día.",
+          "El tofu frito se cuece en dashi de bonito hasta quedar dulce y salado."
+        ],
+        "fr": [
+          "Le dashi est tiré lentement dans une grande marmite, avec du kombu sauvage d'Hokkaido et du maquereau séché de Kyushu.",
+          "Rien n'est préparé d'avance : le dashi est refait plusieurs fois par jour.",
+          "Le tofu frit mijote dans un dashi de bonite, sucré-salé."
+        ],
+        "it": [
+          "Il dashi si estrae lentamente in una grande pentola da kombu selvatica di Hokkaido e sgombro essiccato del Kyushu.",
+          "Nulla è preparato in anticipo: il dashi si rifà più volte al giorno.",
+          "Il tofu fritto cuoce nel dashi di bonito, dolce e salato."
+        ],
+        "pt-BR": [
+          "O dashi é extraído devagar em panela grande, com kombu selvagem de Hokkaido e cavala seca de Kyushu.",
+          "Nada é feito com antecedência: o dashi é refeito várias vezes ao dia.",
+          "O tofu frito é cozido em dashi de bonito, adocicado e salgado."
+        ],
+        "de": [
+          "Das Dashi wird langsam im großen Topf aus wildem Hokkaido-Kombu und Makrelenflocken aus Kyushu gezogen.",
+          "Nichts wird vorgekocht; das Dashi wird mehrmals am Tag frisch angesetzt.",
+          "Der frittierte Tofu wird in Bonito-Dashi süß-salzig geschmort."
+        ],
+        "ru": [
+          "Даси долго варят в большом котле из дикого хоккайдского комбу и хлопьев скумбрии с Кюсю.",
+          "Ничего не готовят заранее: даси варят заново несколько раз в день.",
+          "Жареный тофу тушат в даси из бонито до сладко-солёного вкуса."
+        ],
+        "cs": [
+          "Daši se pomalu vaří ve velkém hrnci z divoké řasy kombu z Hokkaidó a sušené makrely z Kjúšú.",
+          "Nic se nedělá dopředu; daši se vaří znovu několikrát denně.",
+          "Smažené tofu se dusí v dašíi z bonita do sladkoslané chuti."
+        ],
+        "pl": [
+          "Dashi wywarza się powoli w dużym garze z dzikiego kombu z Hokkaido i suszonej makreli z Kiusiu.",
+          "Nic nie jest robione zawczasu; dashi przygotowuje się kilka razy dziennie.",
+          "Smażone tofu dusi się w dashi z bonito na słodko-słono."
+        ],
+        "el": [
+          "Το ντάσι βγαίνει αργά σε μεγάλη κατσαρόλα από άγριο κόμπου του Χοκάιντο και αποξηραμένο σκουμπρί του Κιούσου.",
+          "Τίποτα δεν φτιάχνεται από πριν· το ντάσι γίνεται φρέσκο αρκετές φορές τη μέρα.",
+          "Το τηγανητό τόφου σιγοβράζει σε ντάσι παλαμίδας, γλυκό και αλμυρό."
+        ],
+        "tr": [
+          "Dashi, büyük bir kazanda Hokkaido'nun yabani kombusu ve Kyushu uskumru talaşıyla yavaşça çekilir.",
+          "Önceden hazırlanmaz; dashi günde birkaç kez taze yapılır.",
+          "Kızarmış tofu palamut dashisinde tatlı-tuzlu pişirilir."
+        ],
+        "nl": [
+          "De dashi wordt langzaam in een grote pan getrokken van wilde Hokkaido-kombu en makreelvlokken uit Kyushu.",
+          "Niets wordt vooraf gemaakt; de dashi wordt meerdere keren per dag vers getrokken.",
+          "De gefrituurde tofu wordt zoet-zout gestoofd in bonitodashi."
+        ],
+        "da": [
+          "Dashien trækkes langsomt i en stor gryde af vild Hokkaido-kombu og makrelflager fra Kyushu.",
+          "Intet laves på forhånd; dashien laves frisk flere gange om dagen.",
+          "Den friterede tofu simres sødt og salt i bonitodashi."
+        ],
+        "nb": [
+          "Dashien trekkes sakte i en stor gryte av vill Hokkaido-kombu og makrellflak fra Kyushu.",
+          "Ingenting lages på forhånd; dashien lages fersk flere ganger om dagen.",
+          "Den friterte tofuen småkokes søtt og salt i bonitodashi."
+        ],
+        "sv": [
+          "Dashin dras långsamt i en stor gryta på vild Hokkaido-kombu och makrillflingor från Kyushu.",
+          "Inget görs i förväg; dashin kokas ny flera gånger om dagen.",
+          "Den friterade tofun sjuds söt och salt i bonitodashi."
+        ],
+        "fi": [
+          "Dashi uutetaan hitaasti isossa padassa Hokkaidon villistä kombusta ja Kyūshūn makrillihiutaleista.",
+          "Mitään ei tehdä etukäteen; dashi keitetään uudestaan monta kertaa päivässä.",
+          "Friteerattu tofu haudutetaan bonitodashissa makeansuolaiseksi."
+        ]
+      },
+      "sources": [
+        "https://www.pref.osaka.lg.jp/o120110/ryutai/meihin/doutonboriimai.html",
+        "https://www.pref.osaka.lg.jp/o070080/toshimiryoku/osakathemuseum/dashi/oosakanodashi009.html",
+        "https://www.mapple.net/article/6314/"
+      ],
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      }
     }
   ]
 }
