@@ -1,6 +1,10 @@
 {
   "city": "hanoi",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 21.0285,
+    "longitude": 105.8542
+  },
   "places": [
     {
       "id": "hanoi-bun-cha-huong-lien",
@@ -436,6 +440,796 @@
       "sources": [
         "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
         "https://mia.vn/cam-nang-du-lich/pho-bat-dan-pho-gia-truyen-100-nam-tuoi-tai-ha-noi-2638"
+      ]
+    },
+    {
+      "id": "hanoi-pho-ga-nguyet",
+      "language": "vi",
+      "name": {
+        "vi": "Phở Gà Nguyệt",
+        "en": "Pho Ga Nguyet",
+        "ko": "퍼 가 응우엣"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "ru": "Ханой",
+        "cs": "Hanoj",
+        "pl": "Hanoi",
+        "el": "Ανόι",
+        "tr": "Hanoi",
+        "es": "Hanói",
+        "fr": "Hanoï",
+        "it": "Hanoi",
+        "pt-BR": "Hanói",
+        "de": "Hanoi",
+        "nl": "Hanoi",
+        "da": "Hanoi",
+        "nb": "Hanoi",
+        "sv": "Hanoi",
+        "fi": "Hanoi",
+        "ja": "ハノイ",
+        "zh-Hans": "河内",
+        "zh-Hant": "河內",
+        "th": "ฮานอย",
+        "id": "Hanoi"
+      },
+      "cuisine": {
+        "ko": "닭고기 쌀국수",
+        "en": "Chicken pho",
+        "ja": "鶏肉のフォー",
+        "zh-Hans": "鸡肉河粉",
+        "zh-Hant": "雞肉河粉",
+        "th": "เฝอไก่",
+        "vi": "Phở gà",
+        "id": "Pho ayam",
+        "es": "Pho de pollo",
+        "fr": "Phở au poulet",
+        "it": "Pho di pollo",
+        "pt-BR": "Pho de frango",
+        "de": "Pho mit Huhn",
+        "ru": "Фо с курицей",
+        "cs": "Kuřecí pho",
+        "pl": "Pho z kurczakiem",
+        "el": "Φο με κοτόπουλο",
+        "tr": "Tavuklu pho",
+        "nl": "Pho met kip",
+        "da": "Pho med kylling",
+        "nb": "Pho med kylling",
+        "sv": "Pho med kyckling",
+        "fi": "Kana-pho"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "5B Phủ Doãn, Hàng Trống, Hoàn Kiếm, Hà Nội",
+      "latitude": 21.0302913,
+      "longitude": 105.8476483,
+      "family": "noodle",
+      "depth": 2.0,
+      "kick": 1.5,
+      "axes": {
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "국물은 맑고 향긋하며 자연스러운 단맛이 돈다.",
+          "닭고기는 단단하고 알맞게 쫄깃하며 껍질이 바삭하다."
+        ],
+        "en": [
+          "The broth is clear and fragrant, with a natural sweetness.",
+          "The chicken is firm with a moderate chew, and the skin is crisp."
+        ],
+        "ja": [
+          "スープは澄んで香りがよく、自然な甘みがある。",
+          "鶏肉は締まっていてほどよい歯ごたえがあり、皮はパリッとしている。"
+        ],
+        "zh-Hans": [
+          "汤底清澈芳香，带着自然的清甜。",
+          "鸡肉紧实，嚼劲适中，鸡皮脆爽。"
+        ],
+        "zh-Hant": [
+          "湯底清澈芳香，帶著自然的清甜。",
+          "雞肉緊實，嚼勁適中，雞皮脆爽。"
+        ],
+        "th": [
+          "น้ำซุปใสและหอม มีความหวานตามธรรมชาติ",
+          "เนื้อไก่แน่น เหนียวกำลังดี และหนังกรอบ"
+        ],
+        "vi": [
+          "Nước dùng trong, thơm, có vị ngọt tự nhiên.",
+          "Thịt gà chắc, độ dai vừa phải, da giòn."
+        ],
+        "id": [
+          "Kuahnya bening dan harum, dengan rasa manis alami.",
+          "Daging ayamnya padat dengan kekenyalan sedang, kulitnya renyah."
+        ],
+        "es": [
+          "El caldo es claro y fragante, con un dulzor natural.",
+          "El pollo es firme, con una textura moderadamente masticable, y la piel crujiente."
+        ],
+        "fr": [
+          "Le bouillon est clair et parfumé, avec une douceur naturelle.",
+          "Le poulet est ferme, avec une mâche modérée, et la peau croustillante."
+        ],
+        "it": [
+          "Il brodo è limpido e profumato, con una dolcezza naturale.",
+          "Il pollo è sodo, con una consistenza moderatamente tenace, e la pelle croccante."
+        ],
+        "pt-BR": [
+          "O caldo é claro e perfumado, com uma doçura natural.",
+          "O frango é firme, com mastigação moderada, e a pele é crocante."
+        ],
+        "de": [
+          "Die Brühe ist klar und duftend, mit natürlicher Süße.",
+          "Das Huhn ist fest mit mäßigem Biss, die Haut knackig."
+        ],
+        "ru": [
+          "Бульон прозрачный и ароматный, с естественной сладостью.",
+          "Курица плотная, в меру упругая, с хрустящей кожей."
+        ],
+        "cs": [
+          "Vývar je čirý a voňavý, s přirozenou sladkostí.",
+          "Kuře je pevné, s přiměřeným skusem, a kůže křupavá."
+        ],
+        "pl": [
+          "Bulion jest klarowny i aromatyczny, z naturalną słodyczą.",
+          "Kurczak jest jędrny, umiarkowanie sprężysty, ze skórką chrupiącą."
+        ],
+        "el": [
+          "Ο ζωμός είναι διαυγής και αρωματικός, με φυσική γλύκα.",
+          "Το κοτόπουλο είναι σφιχτό, με μέτρια μάσηση, και η πέτσα τραγανή."
+        ],
+        "tr": [
+          "Et suyu berrak ve kokulu, doğal bir tatlılığı var.",
+          "Tavuk eti sıkı, kararında çiğnenen bir dokuda, derisi çıtır."
+        ],
+        "nl": [
+          "De bouillon is helder en geurig, met een natuurlijke zoetheid.",
+          "De kip is stevig met een gematigde beet, de huid knapperig."
+        ],
+        "da": [
+          "Bouillonen er klar og duftende med en naturlig sødme.",
+          "Kyllingen er fast med en moderat tyggemodstand, og skindet er sprødt."
+        ],
+        "nb": [
+          "Buljongen er klar og duftende med en naturlig sødme.",
+          "Kyllingen er fast med moderat tyggemotstand, og skinnet er sprøtt."
+        ],
+        "sv": [
+          "Buljongen är klar och doftande, med en naturlig sötma.",
+          "Kycklingen är fast med lagom tuggmotstånd, och skinnet är krispigt."
+        ],
+        "fi": [
+          "Liemi on kirkas ja tuoksuva, ja siinä on luontaista makeutta.",
+          "Kana on kiinteää ja sopivan sitkeää, ja nahka on rapeaa."
+        ]
+      },
+      "signature": {
+        "ko": "퍼 가 (닭고기 쌀국수)",
+        "en": "Chicken pho (phở gà)",
+        "ja": "フォー・ガー(鶏肉のフォー)",
+        "zh-Hans": "鸡肉河粉",
+        "zh-Hant": "雞肉河粉",
+        "th": "เฝอไก่",
+        "vi": "Phở gà",
+        "id": "Pho ayam (phở gà)",
+        "es": "Pho de pollo (phở gà)",
+        "fr": "Phở gà (phở au poulet)",
+        "it": "Pho di pollo (phở gà)",
+        "pt-BR": "Pho de frango (phở gà)",
+        "de": "Hühner-Pho (phở gà)",
+        "ru": "Фо с курицей (фо га)",
+        "cs": "Kuřecí pho (phở gà)",
+        "pl": "Pho z kurczakiem (phở gà)",
+        "el": "Φο με κοτόπουλο (phở gà)",
+        "tr": "Tavuklu pho (phở gà)",
+        "nl": "Pho met kip (phở gà)",
+        "da": "Pho med kylling (phở gà)",
+        "nb": "Pho med kylling (phở gà)",
+        "sv": "Pho med kyckling (phở gà)",
+        "fi": "Kana-pho (phở gà)"
+      },
+      "sources": [
+        "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html",
+        "https://vietnamnet.vn/en/hanoi-chicken-pho-shop-praised-by-michelin-for-four-straight-years-2526746.html"
+      ]
+    },
+    {
+      "id": "hanoi-pho-ga-tien",
+      "language": "vi",
+      "name": {
+        "vi": "Phở Gà Tiến",
+        "en": "Pho Ga Tien",
+        "ko": "퍼 가 띠엔"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "ru": "Ханой",
+        "cs": "Hanoj",
+        "pl": "Hanoi",
+        "el": "Ανόι",
+        "tr": "Hanoi",
+        "es": "Hanói",
+        "fr": "Hanoï",
+        "it": "Hanoi",
+        "pt-BR": "Hanói",
+        "de": "Hanoi",
+        "nl": "Hanoi",
+        "da": "Hanoi",
+        "nb": "Hanoi",
+        "sv": "Hanoi",
+        "fi": "Hanoi",
+        "ja": "ハノイ",
+        "zh-Hans": "河内",
+        "zh-Hant": "河內",
+        "th": "ฮานอย",
+        "id": "Hanoi"
+      },
+      "cuisine": {
+        "ko": "닭고기 쌀국수",
+        "en": "Chicken pho",
+        "ja": "鶏肉のフォー",
+        "zh-Hans": "鸡肉河粉",
+        "zh-Hant": "雞肉河粉",
+        "th": "เฝอไก่",
+        "vi": "Phở gà",
+        "id": "Pho ayam",
+        "es": "Pho de pollo",
+        "fr": "Phở au poulet",
+        "it": "Pho di pollo",
+        "pt-BR": "Pho de frango",
+        "de": "Pho mit Huhn",
+        "ru": "Фо с курицей",
+        "cs": "Kuřecí pho",
+        "pl": "Pho z kurczakiem",
+        "el": "Φο με κοτόπουλο",
+        "tr": "Tavuklu pho",
+        "nl": "Pho met kip",
+        "da": "Pho med kylling",
+        "nb": "Pho med kylling",
+        "sv": "Pho med kyckling",
+        "fi": "Kana-pho"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "103 Nguyễn Trường Tộ, Ba Đình, Hà Nội",
+      "family": "noodle",
+      "depth": 2.0,
+      "kick": 1.5,
+      "axes": {
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "살은 단단하고 껍질은 바삭하며 국물은 달큰하다.",
+          "계피 · 팔각 · 조미료를 쓰지 않아 전통 닭 쌀국수 본래의 맛을 지킨다."
+        ],
+        "en": [
+          "The meat is firm, the skin crunchy and the broth sweet.",
+          "No cinnamon, star anise or MSG goes in, keeping the original taste of traditional chicken pho."
+        ],
+        "ja": [
+          "肉は締まり、皮はパリッとして、スープは甘みがある。",
+          "シナモンや八角、うま味調味料を使わず、伝統的な鶏のフォー本来の味を守っている。"
+        ],
+        "zh-Hans": [
+          "鸡肉紧实，鸡皮脆，汤头清甜。",
+          "不放桂皮、八角和味精，保留传统鸡肉河粉的本味。"
+        ],
+        "zh-Hant": [
+          "雞肉緊實，雞皮脆，湯頭清甜。",
+          "不放桂皮、八角和味精，保留傳統雞肉河粉的本味。"
+        ],
+        "th": [
+          "เนื้อแน่น หนังกรอบ และน้ำซุปหวาน",
+          "ไม่ใส่อบเชย โป๊ยกั้ก หรือผงชูรส จึงคงรสดั้งเดิมของเฝอไก่แบบดั้งเดิม"
+        ],
+        "vi": [
+          "Thịt chắc, da giòn và nước dùng ngọt.",
+          "Quán không dùng quế, hồi hay mì chính, giữ hương vị nguyên bản của phở gà truyền thống."
+        ],
+        "id": [
+          "Dagingnya padat, kulitnya renyah, dan kuahnya manis.",
+          "Tanpa kayu manis, bunga lawang, atau MSG, sehingga rasa asli pho ayam tradisional tetap terjaga."
+        ],
+        "es": [
+          "La carne es firme, la piel crujiente y el caldo dulce.",
+          "No lleva canela, anís estrellado ni glutamato, lo que conserva el sabor original del pho de pollo tradicional."
+        ],
+        "fr": [
+          "La chair est ferme, la peau croquante et le bouillon doux.",
+          "Ni cannelle, ni anis étoilé, ni glutamate : le goût d'origine du phở au poulet traditionnel est préservé."
+        ],
+        "it": [
+          "La carne è soda, la pelle croccante e il brodo dolce.",
+          "Niente cannella, anice stellato o glutammato, così resta il sapore originale del pho di pollo tradizionale."
+        ],
+        "pt-BR": [
+          "A carne é firme, a pele crocante e o caldo adocicado.",
+          "Não leva canela, anis-estrelado nem glutamato, preservando o sabor original do pho de frango tradicional."
+        ],
+        "de": [
+          "Das Fleisch ist fest, die Haut knusprig und die Brühe süßlich.",
+          "Ohne Zimt, Sternanis oder Glutamat bleibt der ursprüngliche Geschmack der traditionellen Hühner-Pho erhalten."
+        ],
+        "ru": [
+          "Мясо плотное, кожа хрустящая, бульон сладковатый.",
+          "Без корицы, бадьяна и глутамата сохраняется исходный вкус традиционного фо с курицей."
+        ],
+        "cs": [
+          "Maso je pevné, kůže křupavá a vývar nasládlý.",
+          "Bez skořice, badyánu a glutamátu si zachovává původní chuť tradičního kuřecího pho."
+        ],
+        "pl": [
+          "Mięso jest jędrne, skórka chrupiąca, a bulion słodkawy.",
+          "Bez cynamonu, anyżu gwiazdkowatego i glutaminianu zachowuje pierwotny smak tradycyjnego pho z kurczakiem."
+        ],
+        "el": [
+          "Το κρέας είναι σφιχτό, η πέτσα τραγανή και ο ζωμός γλυκός.",
+          "Χωρίς κανέλα, γλυκάνισο ή γλουταμινικό, διατηρεί την αρχική γεύση του παραδοσιακού φο με κοτόπουλο."
+        ],
+        "tr": [
+          "Et sıkı, derisi çıtır, suyu tatlı.",
+          "Tarçın, yıldız anason ya da MSG kullanılmıyor; geleneksel tavuklu pho'nun özgün tadı korunuyor."
+        ],
+        "nl": [
+          "Het vlees is stevig, de huid knapperig en de bouillon zoet.",
+          "Er gaat geen kaneel, steranijs of ve-tsin in, zodat de oorspronkelijke smaak van traditionele kippenpho blijft."
+        ],
+        "da": [
+          "Kødet er fast, skindet sprødt og bouillonen sødlig.",
+          "Der kommer hverken kanel, stjerneanis eller MSG i, så den oprindelige smag af traditionel kyllinge-pho bevares."
+        ],
+        "nb": [
+          "Kjøttet er fast, skinnet sprøtt og buljongen søtlig.",
+          "Det brukes verken kanel, stjerneanis eller MSG, så den opprinnelige smaken av tradisjonell kylling-pho bevares."
+        ],
+        "sv": [
+          "Köttet är fast, skinnet krispigt och buljongen söt.",
+          "Varken kanel, stjärnanis eller glutamat används, så den ursprungliga smaken av traditionell kycklingpho finns kvar."
+        ],
+        "fi": [
+          "Liha on kiinteää, nahka rapeaa ja liemi makeahko.",
+          "Kanelia, tähtianista tai glutamaattia ei käytetä, joten perinteisen kana-phon alkuperäinen maku säilyy."
+        ]
+      },
+      "signature": {
+        "ko": "닭다리살 쌀국수",
+        "en": "Chicken thigh pho",
+        "ja": "鶏もも肉のフォー",
+        "zh-Hans": "鸡腿肉河粉",
+        "zh-Hant": "雞腿肉河粉",
+        "th": "เฝอไก่สะโพก",
+        "vi": "Phở gà đùi",
+        "id": "Pho paha ayam",
+        "es": "Pho de muslo de pollo",
+        "fr": "Phở à la cuisse de poulet",
+        "it": "Pho con coscia di pollo",
+        "pt-BR": "Pho de coxa de frango",
+        "de": "Pho mit Hähnchenschenkel",
+        "ru": "Фо с куриным бедром",
+        "cs": "Pho s kuřecím stehnem",
+        "pl": "Pho z udkiem kurczaka",
+        "el": "Φο με μπούτι κοτόπουλου",
+        "tr": "Tavuk butlu pho",
+        "nl": "Pho met kippendij",
+        "da": "Pho med kyllingelår",
+        "nb": "Pho med kyllinglår",
+        "sv": "Pho med kycklinglår",
+        "fi": "Kanankoipi-pho"
+      },
+      "sources": [
+        "https://dtinews.dantri.com.vn/lifestyle/five-famous-hanoi-pho-shops-make-michelin-2026-list-20260607103542697.htm",
+        "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html"
+      ]
+    },
+    {
+      "id": "hanoi-pho-bo-lam",
+      "language": "vi",
+      "name": {
+        "vi": "Phở Bò Lâm",
+        "en": "Pho Bo Lam",
+        "ko": "퍼 보 럼"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "ru": "Ханой",
+        "cs": "Hanoj",
+        "pl": "Hanoi",
+        "el": "Ανόι",
+        "tr": "Hanoi",
+        "es": "Hanói",
+        "fr": "Hanoï",
+        "it": "Hanoi",
+        "pt-BR": "Hanói",
+        "de": "Hanoi",
+        "nl": "Hanoi",
+        "da": "Hanoi",
+        "nb": "Hanoi",
+        "sv": "Hanoi",
+        "fi": "Hanoi",
+        "ja": "ハノイ",
+        "zh-Hans": "河内",
+        "zh-Hant": "河內",
+        "th": "ฮานอย",
+        "id": "Hanoi"
+      },
+      "cuisine": {
+        "ko": "소고기 쌀국수",
+        "en": "Beef pho",
+        "ja": "牛肉のフォー",
+        "zh-Hans": "牛肉河粉",
+        "zh-Hant": "牛肉河粉",
+        "th": "เฝอเนื้อ",
+        "vi": "Phở bò",
+        "id": "Pho sapi",
+        "es": "Pho de ternera",
+        "fr": "Phở au bœuf",
+        "it": "Pho di manzo",
+        "pt-BR": "Pho de carne bovina",
+        "de": "Pho mit Rindfleisch",
+        "ru": "Фо с говядиной",
+        "cs": "Hovězí pho",
+        "pl": "Pho wołowe",
+        "el": "Φο με βοδινό",
+        "tr": "Dana etli pho",
+        "nl": "Pho met rundvlees",
+        "da": "Pho med oksekød",
+        "nb": "Pho med storfekjøtt",
+        "sv": "Pho med nötkött",
+        "fi": "Naudanliha-pho"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "48 Hàng Vải, Hoàn Kiếm, Hà Nội",
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 3.5,
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표 부위 로이 보는 가는 지방이 박혀 있어 질기거나 마르지 않고 아삭하며 자연스러운 단맛이 난다.",
+          "국물은 맑고 은은하게 달며 간이 세지 않다.",
+          "면은 좁고 두꺼우며 퍼지지 않고 쫄깃하다."
+        ],
+        "en": [
+          "The signature core cut is streaked with fine fat, crisp and naturally sweet without turning tough or dry.",
+          "The soup is clear and delicately sweet, not overly seasoned.",
+          "The noodles are narrow and thick, chewy without turning mushy."
+        ],
+        "ja": [
+          "看板の芯肉には細かくサシが入り、硬くもパサつきもせず、歯切れよく自然な甘みがある。",
+          "スープは澄んでいて、ほのかに甘く、味付けは控えめ。",
+          "麺は細幅で厚みがあり、ふやけずにもちもちしている。"
+        ],
+        "zh-Hans": [
+          "招牌牛芯肉夹着细细的油花，口感脆、带自然甜味，不柴不硬。",
+          "汤清，微甜，调味不重。",
+          "河粉窄而厚，有嚼劲，不会泡烂。"
+        ],
+        "zh-Hant": [
+          "招牌牛芯肉夾著細細的油花，口感脆、帶自然甜味，不柴不硬。",
+          "湯清，微甜，調味不重。",
+          "河粉窄而厚，有嚼勁，不會泡爛。"
+        ],
+        "th": [
+          "เนื้อส่วนแกนที่เป็นเมนูเด่นมีไขมันแทรกเป็นเส้นบาง กรอบ หวานตามธรรมชาติ ไม่เหนียวไม่แห้ง",
+          "น้ำซุปใส หวานอ่อน ๆ ไม่ปรุงจัด",
+          "เส้นแคบและหนา เหนียวนุ่มไม่เละ"
+        ],
+        "vi": [
+          "Phần lõi bò có vân mỡ mỏng, giòn, ngọt tự nhiên mà không dai hay khô.",
+          "Nước dùng trong, ngọt thanh, không nêm quá đậm.",
+          "Bánh phở bản nhỏ, dày, dai mà không nát."
+        ],
+        "id": [
+          "Potongan inti andalannya berurat lemak halus, renyah dan manis alami tanpa menjadi alot atau kering.",
+          "Kuahnya bening, manis lembut, dan tidak terlalu berbumbu.",
+          "Mi-nya sempit dan tebal, kenyal tanpa menjadi lembek."
+        ],
+        "es": [
+          "El corte estrella, veteado de grasa fina, es crujiente y de dulzor natural, sin volverse duro ni seco.",
+          "El caldo es claro, delicadamente dulce y sin exceso de condimento.",
+          "Los fideos son estrechos y gruesos, elásticos sin deshacerse."
+        ],
+        "fr": [
+          "La pièce phare, finement persillée, est croquante et naturellement sucrée, sans devenir dure ni sèche.",
+          "Le bouillon est clair, délicatement sucré, sans excès d'assaisonnement.",
+          "Les nouilles, étroites et épaisses, restent fermes sans se ramollir."
+        ],
+        "it": [
+          "Il taglio simbolo, venato di grasso sottile, è croccante e naturalmente dolce, senza diventare duro o secco.",
+          "Il brodo è limpido, delicatamente dolce e non troppo condito.",
+          "I noodles sono stretti e spessi, gommosi senza spappolarsi."
+        ],
+        "pt-BR": [
+          "O corte típico, com finos veios de gordura, é crocante e naturalmente adocicado, sem ficar duro nem seco.",
+          "O caldo é claro, delicadamente adocicado e sem excesso de tempero.",
+          "O macarrão é estreito e grosso, elástico sem empapar."
+        ],
+        "de": [
+          "Das typische Kernstück ist fein marmoriert, knackig und natürlich süß, ohne zäh oder trocken zu werden.",
+          "Die Suppe ist klar, zart süßlich und nicht zu kräftig gewürzt.",
+          "Die Nudeln sind schmal und dick, bissfest, ohne matschig zu werden."
+        ],
+        "ru": [
+          "Фирменная сердцевина говядины с тонкими прожилками жира хрустящая и естественно сладкая, не жёсткая и не сухая.",
+          "Бульон прозрачный, мягко сладкий и не пересолен.",
+          "Лапша узкая и толстая, упругая и не разваривается."
+        ],
+        "cs": [
+          "Typické jádro hovězího je jemně prorostlé tukem, křupavé a přirozeně sladké, bez tuhosti a suchosti.",
+          "Vývar je čirý, jemně nasládlý a není přesolený.",
+          "Nudle jsou úzké a silné, pružné a nerozvaří se."
+        ],
+        "pl": [
+          "Firmowy rdzeń wołowy jest drobno przerośnięty tłuszczem, chrupki i naturalnie słodki, ani twardy, ani suchy.",
+          "Bulion jest klarowny, delikatnie słodki i niezbyt mocno doprawiony.",
+          "Makaron jest wąski i gruby, sprężysty i nie rozmięka."
+        ],
+        "el": [
+          "Η χαρακτηριστική καρδιά βοδινού έχει λεπτές φλέβες λίπους, είναι τραγανή και φυσικά γλυκιά, χωρίς να σκληραίνει ή να στεγνώνει.",
+          "Ο ζωμός είναι διαυγής, απαλά γλυκός και όχι βαριά καρυκευμένος.",
+          "Τα νουντλς είναι στενά και χοντρά, μαστιχωτά χωρίς να λιώνουν."
+        ],
+        "tr": [
+          "İmza parça olan iç et ince yağ damarlı; sertleşmeden, kurumadan çıtır ve doğal olarak tatlı.",
+          "Et suyu berrak, hafif tatlı ve fazla baharatlı değil.",
+          "Erişteler dar ve kalın; dağılmadan çiğnenir bir dokuda."
+        ],
+        "nl": [
+          "Het kenmerkende kernstuk is fijn dooraderd met vet, knapperig en van nature zoet, zonder taai of droog te worden.",
+          "De bouillon is helder, zacht zoet en niet te sterk gekruid.",
+          "De noedels zijn smal en dik, stevig zonder papperig te worden."
+        ],
+        "da": [
+          "Det kendte kernestykke er fint marmoreret, sprødt og naturligt sødt uden at blive sejt eller tørt.",
+          "Suppen er klar, let sødlig og ikke for kraftigt krydret.",
+          "Nudlerne er smalle og tykke, seje uden at blive grødede."
+        ],
+        "nb": [
+          "Det kjente kjernestykket er fint marmorert, sprøtt og naturlig søtt uten å bli seigt eller tørt.",
+          "Suppen er klar, lett søtlig og ikke for kraftig krydret.",
+          "Nudlene er smale og tykke, seige uten å bli grøtete."
+        ],
+        "sv": [
+          "Den kända kärnbiten är fint marmorerad, krispig och naturligt söt utan att bli seg eller torr.",
+          "Soppan är klar, lätt söt och inte för hårt kryddad.",
+          "Nudlarna är smala och tjocka, sega utan att bli mosiga."
+        ],
+        "fi": [
+          "Tunnettu ydinpala on hienosti marmoroitu, rapsakka ja luontaisesti makea, ei sitkeä eikä kuiva.",
+          "Liemi on kirkas, hennon makea eikä liian voimakkaasti maustettu.",
+          "Nuudelit ovat kapeita ja paksuja, sitkeitä eivätkä mene mössöksi."
+        ]
+      },
+      "signature": {
+        "ko": "퍼 로이 보 (소고기 속살 쌀국수)",
+        "en": "Pho loi bo (beef core cut pho)",
+        "ja": "フォー・ロイ・ボー(牛の芯肉のフォー)",
+        "zh-Hans": "牛芯肉河粉 (phở lõi bò)",
+        "zh-Hant": "牛芯肉河粉 (phở lõi bò)",
+        "th": "เฝอเนื้อส่วนแกน (phở lõi bò)",
+        "vi": "Phở lõi bò",
+        "id": "Pho loi bo (pho daging inti sapi)",
+        "es": "Pho loi bo (pho con corazón de ternera)",
+        "fr": "Phở lõi bò (phở au cœur de bœuf)",
+        "it": "Pho loi bo (pho con cuore di manzo)",
+        "pt-BR": "Pho loi bo (pho com miolo de carne)",
+        "de": "Pho loi bo (Pho mit Rinderkernstück)",
+        "ru": "Фо лой бо (фо с сердцевиной говядины)",
+        "cs": "Pho loi bo (pho s jádrem hovězího)",
+        "pl": "Pho loi bo (pho z rdzeniem wołowym)",
+        "el": "Φο λόι μπο (φο με καρδιά βοδινού)",
+        "tr": "Pho loi bo (dana iç etli pho)",
+        "nl": "Pho loi bo (pho met kernstuk van rund)",
+        "da": "Pho loi bo (pho med kernestykke af okse)",
+        "nb": "Pho loi bo (pho med kjernestykke av storfe)",
+        "sv": "Pho loi bo (pho med kärnbit av nöt)",
+        "fi": "Pho loi bo (naudan ydinpala-pho)"
+      },
+      "sources": [
+        "https://dtinews.dantri.com.vn/lifestyle/five-famous-hanoi-pho-shops-make-michelin-2026-list-20260607103542697.htm",
+        "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html"
+      ]
+    },
+    {
+      "id": "hanoi-pho-khoi-hoi",
+      "language": "vi",
+      "name": {
+        "vi": "Phở Khôi Hói",
+        "en": "Pho Khoi Hoi",
+        "ko": "퍼 코이 호이"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "ru": "Ханой",
+        "cs": "Hanoj",
+        "pl": "Hanoi",
+        "el": "Ανόι",
+        "tr": "Hanoi",
+        "es": "Hanói",
+        "fr": "Hanoï",
+        "it": "Hanoi",
+        "pt-BR": "Hanói",
+        "de": "Hanoi",
+        "nl": "Hanoi",
+        "da": "Hanoi",
+        "nb": "Hanoi",
+        "sv": "Hanoi",
+        "fi": "Hanoi",
+        "ja": "ハノイ",
+        "zh-Hans": "河内",
+        "zh-Hant": "河內",
+        "th": "ฮานอย",
+        "id": "Hanoi"
+      },
+      "cuisine": {
+        "ko": "소고기 쌀국수",
+        "en": "Beef pho",
+        "ja": "牛肉のフォー",
+        "zh-Hans": "牛肉河粉",
+        "zh-Hant": "牛肉河粉",
+        "th": "เฝอเนื้อ",
+        "vi": "Phở bò",
+        "id": "Pho sapi",
+        "es": "Pho de ternera",
+        "fr": "Phở au bœuf",
+        "it": "Pho di manzo",
+        "pt-BR": "Pho de carne bovina",
+        "de": "Pho mit Rindfleisch",
+        "ru": "Фо с говядиной",
+        "cs": "Hovězí pho",
+        "pl": "Pho wołowe",
+        "el": "Φο με βοδινό",
+        "tr": "Dana etli pho",
+        "nl": "Pho met rundvlees",
+        "da": "Pho med oksekød",
+        "nb": "Pho med storfekjøtt",
+        "sv": "Pho med nötkött",
+        "fi": "Naudanliha-pho"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "50 Hàng Vải, Hoàn Kiếm, Hà Nội",
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {
+        "broth": 2.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "얇게 썬 로이 부위를 뜨거운 국물에 살짝 데쳐 씹는 맛을 살리면서도 부드럽고 달고 진하다.",
+          "바삭한 양지는 노릇한 빛에 질기지 않고 탱글하다."
+        ],
+        "en": [
+          "Thin slices of core beef are flashed in hot broth, keeping their bite while staying tender, sweet and rich.",
+          "The crisp brisket has a golden hue and a springy texture without being chewy."
+        ],
+        "ja": [
+          "薄切りの芯肉を熱いスープにさっとくぐらせ、歯ごたえを残しつつ柔らかく甘く濃厚。",
+          "歯ごたえのあるブリスケットは黄金色で、硬すぎず弾力がある。"
+        ],
+        "zh-Hans": [
+          "切薄的牛芯肉在热汤里快速烫过，保留嚼劲，又嫩、甜、味浓。",
+          "脆牛胸色泽金黄，口感弹牙而不韧。"
+        ],
+        "zh-Hant": [
+          "切薄的牛芯肉在熱湯裡快速燙過，保留嚼勁，又嫩、甜、味濃。",
+          "脆牛胸色澤金黃，口感彈牙而不韌。"
+        ],
+        "th": [
+          "เนื้อส่วนแกนหั่นบางลวกเร็ว ๆ ในน้ำซุปร้อน ยังคงความเด้ง นุ่ม หวาน และเข้มข้น",
+          "เนื้อหน้าอกกรอบมีสีเหลืองทอง เด้งแต่ไม่เหนียว"
+        ],
+        "vi": [
+          "Lõi bò thái mỏng, trần nhanh qua nước dùng nóng nên vẫn giữ độ giòn mà mềm, ngọt, đậm vị.",
+          "Gầu giòn có màu vàng óng, giòn sần sật mà không dai."
+        ],
+        "id": [
+          "Irisan tipis daging inti dicelup sebentar di kuah panas, tetap terasa gigitannya sambil empuk, manis, dan gurih.",
+          "Sandung lamur renyahnya berwarna keemasan, kenyal tanpa alot."
+        ],
+        "es": [
+          "Las finas lonchas del corazón se escaldan en el caldo caliente; conservan su mordida y quedan tiernas, dulces y sabrosas.",
+          "El pecho crujiente tiene un tono dorado y una textura elástica, sin ser correoso."
+        ],
+        "fr": [
+          "Les fines tranches de cœur de bœuf sont saisies dans le bouillon chaud : elles gardent leur mâche tout en restant tendres, sucrées et riches.",
+          "La poitrine croquante a une teinte dorée et une texture élastique, sans être caoutchouteuse."
+        ],
+        "it": [
+          "Le fettine sottili di cuore di manzo, scottate nel brodo caldo, mantengono la consistenza restando tenere, dolci e saporite.",
+          "Il petto croccante ha un colore dorato e una consistenza elastica, senza essere gommoso."
+        ],
+        "pt-BR": [
+          "As fatias finas do miolo são escaldadas no caldo quente, mantendo a mordida e ficando macias, doces e saborosas.",
+          "O peito crocante tem cor dourada e textura elástica, sem ficar borrachudo."
+        ],
+        "de": [
+          "Dünn geschnittenes Kernstück wird kurz in heißer Brühe gegart, behält seinen Biss und bleibt zart, süß und vollmundig.",
+          "Die knackige Brust ist goldgelb und federnd, aber nicht zäh."
+        ],
+        "ru": [
+          "Тонкие ломтики сердцевины говядины быстро бланшируют в горячем бульоне: они сохраняют упругость и остаются нежными, сладкими и насыщенными.",
+          "Хрустящая грудинка золотистого цвета, упругая, но не жёсткая."
+        ],
+        "cs": [
+          "Tenké plátky jádra hovězího se krátce spaří v horkém vývaru, zůstanou pružné a přitom jemné, sladké a plné chuti.",
+          "Křupavé hrudí má zlatavou barvu a pružnou texturu, ale není tuhé."
+        ],
+        "pl": [
+          "Cienkie plastry rdzenia wołowego krótko parzy się w gorącym bulionie, więc zachowują sprężystość, a są delikatne, słodkie i pełne smaku.",
+          "Chrupiący mostek ma złoty odcień i sprężystą konsystencję, ale nie jest gumowaty."
+        ],
+        "el": [
+          "Λεπτές φέτες από την καρδιά του βοδινού ζεματίζονται στον καυτό ζωμό, κρατούν τη μάσησή τους και μένουν τρυφερές, γλυκές και πλούσιες.",
+          "Το τραγανό στήθος έχει χρυσαφί απόχρωση και ελαστική υφή χωρίς να είναι σκληρό."
+        ],
+        "tr": [
+          "İnce dilimlenen iç et sıcak suda kısa süre haşlanıyor; çiğnenme hissini korurken yumuşak, tatlı ve dolgun kalıyor.",
+          "Çıtır döş eti altın renginde, esnek ama sert değil."
+        ],
+        "nl": [
+          "Dunne plakjes kernstuk worden kort in hete bouillon gegaard, houden hun beet en blijven mals, zoet en vol van smaak.",
+          "De knapperige borst heeft een goudgele kleur en een verende textuur zonder taai te zijn."
+        ],
+        "da": [
+          "Tynde skiver kernestykke skoldes kort i varm bouillon og bevarer bidet, mens de forbliver møre, søde og fyldige.",
+          "Det sprøde bryst har en gylden farve og en fjedrende konsistens uden at være sejt."
+        ],
+        "nb": [
+          "Tynne skiver kjernestykke skåldes kort i varm buljong og beholder tyggemotstanden, samtidig som de er møre, søte og fyldige.",
+          "Det sprø brystet har en gyllen farge og en fjærende konsistens uten å være seigt."
+        ],
+        "sv": [
+          "Tunna skivor kärnbit sköljs snabbt i het buljong, behåller tuggan och förblir möra, söta och fylliga.",
+          "Den krispiga bringan har en gyllene ton och en spänstig konsistens utan att vara seg."
+        ],
+        "fi": [
+          "Ohuet ydinpalaviipaleet kastetaan hetkeksi kuumaan liemeen, jolloin ne säilyttävät purutuntumansa ja pysyvät mureina, makeina ja täyteläisinä.",
+          "Rapea rintapala on kullanvärinen ja joustava mutta ei sitkeä."
+        ]
+      },
+      "signature": {
+        "ko": "퍼 거우 지온 (바삭한 양지 쌀국수)",
+        "en": "Pho gau gion (crisp brisket pho)",
+        "ja": "フォー・ガウ・ゾン(歯ごたえのあるブリスケットのフォー)",
+        "zh-Hans": "脆牛胸河粉 (phở gầu giòn)",
+        "zh-Hant": "脆牛胸河粉 (phở gầu giòn)",
+        "th": "เฝอเนื้อหน้าอกกรอบ (phở gầu giòn)",
+        "vi": "Phở gầu giòn",
+        "id": "Pho gau gion (pho sandung lamur renyah)",
+        "es": "Pho gau gion (pho con pecho crujiente)",
+        "fr": "Phở gầu giòn (phở à la poitrine croquante)",
+        "it": "Pho gau gion (pho con petto croccante)",
+        "pt-BR": "Pho gau gion (pho com peito crocante)",
+        "de": "Pho gau gion (Pho mit knackiger Rinderbrust)",
+        "ru": "Фо гау зон (фо с хрустящей грудинкой)",
+        "cs": "Pho gau gion (pho s křupavým hrudím)",
+        "pl": "Pho gau gion (pho z chrupiącym mostkiem)",
+        "el": "Φο γκάου ζον (φο με τραγανό στήθος)",
+        "tr": "Pho gau gion (çıtır döş etli pho)",
+        "nl": "Pho gau gion (pho met knapperige borst)",
+        "da": "Pho gau gion (pho med sprød bryst)",
+        "nb": "Pho gau gion (pho med sprø bryst)",
+        "sv": "Pho gau gion (pho med krispig bringa)",
+        "fi": "Pho gau gion (pho rapealla rintapalalla)"
+      },
+      "sources": [
+        "https://dtinews.dantri.com.vn/lifestyle/five-famous-hanoi-pho-shops-make-michelin-2026-list-20260607103542697.htm",
+        "https://e.vnexpress.net/news/travel/food-recipes/weekend-guide-to-hanoi-s-michelin-pho-eateries-5084977.html"
       ]
     }
   ]
