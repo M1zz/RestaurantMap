@@ -1082,6 +1082,653 @@
         "https://www.jawapos.com/kuliner/2605080250/6-daftar-soto-betawi-legendaris-di-jakarta-dengan-kuah-gurih-dan-daging-empuk-tetap-ramai-meski-sudah-puluhan-tahun",
         "https://www.indonesia.travel/id-id/travel-ideas/gastronomy/soto-betawii/"
       ]
+    },
+    {
+      "id": "jakarta-kari-lam",
+      "language": "id",
+      "name": {
+        "id": "Kari Lam",
+        "en": "Kari Lam",
+        "ko": "카리 람"
+      },
+      "city": {
+        "ko": "자카르타",
+        "en": "Jakarta",
+        "ja": "ジャカルタ",
+        "zh-Hans": "雅加达",
+        "zh-Hant": "雅加達",
+        "th": "จาการ์ตา",
+        "vi": "Jakarta",
+        "id": "Jakarta",
+        "es": "Yakarta",
+        "fr": "Jakarta",
+        "it": "Giacarta",
+        "pt-BR": "Jacarta",
+        "de": "Jakarta",
+        "ru": "Джакарта",
+        "cs": "Jakarta",
+        "pl": "Dżakarta",
+        "el": "Τζακάρτα",
+        "tr": "Cakarta",
+        "nl": "Jakarta",
+        "da": "Jakarta",
+        "nb": "Jakarta",
+        "sv": "Jakarta",
+        "fi": "Jakarta"
+      },
+      "cuisine": {
+        "ko": "카레 쌀국수",
+        "en": "Curry rice vermicelli",
+        "ja": "カレービーフン",
+        "zh-Hans": "咖喱米粉",
+        "zh-Hant": "咖哩米粉",
+        "th": "เส้นหมี่แกงกะหรี่",
+        "vi": "Bún cà ri",
+        "id": "Bihun kari",
+        "es": "Fideos de arroz al curry",
+        "fr": "Vermicelles de riz au curry",
+        "it": "Vermicelli di riso al curry",
+        "pt-BR": "Bifum ao curry",
+        "de": "Reisnudeln mit Curry",
+        "ru": "Рисовая вермишель с карри",
+        "cs": "Rýžové nudle s kari",
+        "pl": "Makaron ryżowy z curry",
+        "el": "Ρυζονούντλς με κάρι",
+        "tr": "Köri soslu pirinç şehriyesi",
+        "nl": "Rijstvermicelli met curry",
+        "da": "Risnudler med karry",
+        "nb": "Risnudler med karri",
+        "sv": "Risnudlar med curry",
+        "fi": "Riisinuudelit currylla"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Gang Gloria, Jl. Pintu Besar Selatan III, Glodok, Jakarta Barat",
+      "family": "noodle",
+      "depth": 4.5,
+      "kick": 3.0,
+      "axes": {
+        "noodleBite": 2.5,
+        "broth": 4.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "가는 쌀국수를 진한 소고기 카레에 담아 낸다.",
+          "카레 소스에는 고기와 감자가 함께 들어간다.",
+          "코코넛 밀크 국물이 진하고 묵직하며, 향신료가 고소함과 따뜻함 사이에서 균형을 이룬다."
+        ],
+        "en": [
+          "Thin rice noodles come in a thick beef curry.",
+          "The curry sauce comes with meat and potatoes.",
+          "The coconut-milk broth is thick and heavy, its spices balanced between savory and warming."
+        ],
+        "ja": [
+          "細いビーフンを濃厚な牛肉カレーに浸して出す。",
+          "カレーソースには肉とじゃがいもが入る。",
+          "ココナッツミルクのスープは濃く重みがあり、スパイスは旨味と温かみの間で釣り合っている。"
+        ],
+        "zh-Hans": [
+          "细米粉浸在浓稠的牛肉咖喱里。",
+          "咖喱酱里有肉和土豆。",
+          "椰奶汤浓稠厚重，香料在鲜香与温热之间取得平衡。"
+        ],
+        "zh-Hant": [
+          "細米粉浸在濃稠的牛肉咖哩裡。",
+          "咖哩醬裡有肉和馬鈴薯。",
+          "椰奶湯濃稠厚重，香料在鮮香與溫熱之間取得平衡。"
+        ],
+        "th": [
+          "เส้นหมี่เส้นเล็กเสิร์ฟในแกงกะหรี่เนื้อข้น",
+          "ซอสแกงกะหรี่มีเนื้อและมันฝรั่ง",
+          "น้ำแกงกะทิข้นและหนักแน่น เครื่องเทศสมดุลระหว่างความกลมกล่อมกับความอุ่นร้อน"
+        ],
+        "vi": [
+          "Bún gạo sợi nhỏ ngập trong cà ri bò sánh đặc.",
+          "Nước sốt cà ri có thịt và khoai tây.",
+          "Nước cốt dừa sánh và đậm, gia vị cân bằng giữa vị béo mặn và cảm giác ấm nóng."
+        ],
+        "id": [
+          "Bihun tipis disajikan dalam kari sapi yang kental.",
+          "Kuah karinya berisi daging dan kentang.",
+          "Kuah santannya kental dan medok, rempahnya seimbang antara gurih dan hangat."
+        ],
+        "es": [
+          "Fideos finos de arroz servidos en un curry espeso de ternera.",
+          "La salsa de curry lleva carne y patatas.",
+          "El caldo de leche de coco es espeso y contundente, con especias equilibradas entre lo sabroso y lo cálido."
+        ],
+        "fr": [
+          "De fins vermicelles de riz servis dans un curry de bœuf épais.",
+          "La sauce curry est servie avec de la viande et des pommes de terre.",
+          "Le bouillon au lait de coco est épais et riche, ses épices équilibrées entre savoureux et chaleureux."
+        ],
+        "it": [
+          "Sottili vermicelli di riso serviti in un denso curry di manzo.",
+          "La salsa al curry è servita con carne e patate.",
+          "Il brodo al latte di cocco è denso e corposo, con spezie in equilibrio tra sapido e caldo."
+        ],
+        "pt-BR": [
+          "Bifum fino servido num curry de carne espesso.",
+          "O molho de curry vem com carne e batatas.",
+          "O caldo de leite de coco é espesso e encorpado, com especiarias equilibradas entre o saboroso e o caloroso."
+        ],
+        "de": [
+          "Dünne Reisnudeln liegen in einem dicken Rindfleischcurry.",
+          "Die Currysoße kommt mit Fleisch und Kartoffeln.",
+          "Die Kokosmilchbrühe ist dick und kräftig, die Gewürze halten Würze und Wärme im Gleichgewicht."
+        ],
+        "ru": [
+          "Тонкая рисовая вермишель в густом говяжьем карри.",
+          "В соусе карри — мясо и картофель.",
+          "Бульон на кокосовом молоке густой и плотный, специи уравновешивают пикантность и согревающую теплоту."
+        ],
+        "cs": [
+          "Tenké rýžové nudle v hustém hovězím kari.",
+          "V kari omáčce je maso a brambory.",
+          "Vývar z kokosového mléka je hustý a sytý, koření vyvažuje slanou chuť a hřejivost."
+        ],
+        "pl": [
+          "Cienki makaron ryżowy podany w gęstym wołowym curry.",
+          "W sosie curry jest mięso i ziemniaki.",
+          "Bulion na mleku kokosowym jest gęsty i treściwy, a przyprawy równoważą wytrawność i rozgrzewające ciepło."
+        ],
+        "el": [
+          "Λεπτά ρυζονούντλς σε πηχτό κάρι μοσχαριού.",
+          "Η σάλτσα κάρι σερβίρεται με κρέας και πατάτες.",
+          "Ο ζωμός με γάλα καρύδας είναι πηχτός και βαρύς, με μπαχαρικά ισορροπημένα ανάμεσα στο αλμυρό και το ζεστό."
+        ],
+        "tr": [
+          "İnce pirinç şehriyesi koyu dana körisi içinde gelir.",
+          "Köri sosunda et ve patates var.",
+          "Hindistancevizi sütlü suyu koyu ve doyurucu; baharatlar lezzetle sıcaklık arasında dengeli."
+        ],
+        "nl": [
+          "Dunne rijstvermicelli in een dikke rundvleescurry.",
+          "De currysaus komt met vlees en aardappelen.",
+          "De kokosmelkbouillon is dik en vol, met kruiden in balans tussen hartig en verwarmend."
+        ],
+        "da": [
+          "Tynde risnudler i en tyk oksekødskarry.",
+          "Karrysaucen serveres med kød og kartofler.",
+          "Kokosmælkesuppen er tyk og fyldig, og krydderierne balancerer mellem det salte og det varmende."
+        ],
+        "nb": [
+          "Tynne risnudler i en tykk oksekjøttkarri.",
+          "Karrisausen serveres med kjøtt og poteter.",
+          "Kokosmelkkraften er tykk og fyldig, og krydderne balanserer mellom det salte og det varmende."
+        ],
+        "sv": [
+          "Tunna risnudlar i en tjock nötköttscurry.",
+          "Currysåsen serveras med kött och potatis.",
+          "Kokosmjölksbuljongen är tjock och mäktig, med kryddor i balans mellan det mustiga och det värmande."
+        ],
+        "fi": [
+          "Ohuet riisinuudelit tarjoillaan paksussa naudanlihacurryssa.",
+          "Currykastikkeessa on lihaa ja perunaa.",
+          "Kookosmaitoliemi on paksua ja täyteläistä, ja mausteet tasapainottelevat suolaisen ja lämmittävän välillä."
+        ]
+      },
+      "signature": {
+        "ko": "소고기 카레 쌀국수",
+        "en": "Beef curry rice vermicelli",
+        "ja": "牛肉カレービーフン",
+        "zh-Hans": "牛肉咖喱米粉",
+        "zh-Hant": "牛肉咖哩米粉",
+        "th": "หมี่แกงกะหรี่เนื้อ",
+        "vi": "Bún cà ri bò",
+        "id": "Bihun kari sapi",
+        "es": "Fideos de arroz con curry de ternera",
+        "fr": "Vermicelles de riz au curry de bœuf",
+        "it": "Vermicelli di riso al curry di manzo",
+        "pt-BR": "Bifum com curry de carne",
+        "de": "Reisnudeln mit Rindfleischcurry",
+        "ru": "Рисовая вермишель с говяжьим карри",
+        "cs": "Rýžové nudle s hovězím kari",
+        "pl": "Makaron ryżowy z wołowym curry",
+        "el": "Ρυζονούντλς με κάρι μοσχαριού",
+        "tr": "Dana körili pirinç şehriyesi",
+        "nl": "Rijstvermicelli met rundvleescurry",
+        "da": "Risnudler med oksekødskarry",
+        "nb": "Risnudler med oksekjøttkarri",
+        "sv": "Risnudlar med nötköttscurry",
+        "fi": "Riisinuudelit naudanlihacurrylla"
+      },
+      "sources": [
+        "https://www.thejakartapost.com/news/2013/02/03/new-year-bustle-jakarta-s-chinatown.html",
+        "https://www.thejakartapost.com/life/2017/03/01/the-glorious-culinary-gem-of-gang-gloria-in-glodok.html",
+        "https://www.liputan6.com/lifestyle/read/8026911/rekomendasi-tempat-makan-kuliner-legendaris-di-glodok",
+        "https://www.liputan6.com/lifestyle/read/8026924/tempat-makan-hidden-gem-di-glodok"
+      ]
+    },
+    {
+      "id": "jakarta-sate-lamongan-jaya-agung",
+      "language": "id",
+      "name": {
+        "id": "Sate Lamongan Jaya Agung",
+        "en": "Sate Lamongan Jaya Agung",
+        "ko": "사테 라몽안 자야 아궁"
+      },
+      "city": {
+        "ko": "자카르타",
+        "en": "Jakarta",
+        "ja": "ジャカルタ",
+        "zh-Hans": "雅加达",
+        "zh-Hant": "雅加達",
+        "th": "จาการ์ตา",
+        "vi": "Jakarta",
+        "id": "Jakarta",
+        "es": "Yakarta",
+        "fr": "Jakarta",
+        "it": "Giacarta",
+        "pt-BR": "Jacarta",
+        "de": "Jakarta",
+        "ru": "Джакарта",
+        "cs": "Jakarta",
+        "pl": "Dżakarta",
+        "el": "Τζακάρτα",
+        "tr": "Cakarta",
+        "nl": "Jakarta",
+        "da": "Jakarta",
+        "nb": "Jakarta",
+        "sv": "Jakarta",
+        "fi": "Jakarta"
+      },
+      "cuisine": {
+        "ko": "사테(꼬치구이)",
+        "en": "Satay",
+        "ja": "サテ（串焼き）",
+        "zh-Hans": "沙爹（烤肉串）",
+        "zh-Hant": "沙嗲（烤肉串）",
+        "th": "สะเต๊ะ",
+        "vi": "Sa tế (thịt xiên nướng)",
+        "id": "Sate",
+        "es": "Satay (brochetas a la parrilla)",
+        "fr": "Saté (brochettes grillées)",
+        "it": "Satay (spiedini alla griglia)",
+        "pt-BR": "Satay (espetinhos grelhados)",
+        "de": "Saté (gegrillte Spieße)",
+        "ru": "Сатай (шашлычки)",
+        "cs": "Saté (grilované špízy)",
+        "pl": "Satay (szaszłyki z grilla)",
+        "el": "Σατέ (σουβλάκια στη σχάρα)",
+        "tr": "Satay (ızgara şiş)",
+        "nl": "Saté (gegrilde spiesjes)",
+        "da": "Satay (grillspyd)",
+        "nb": "Satay (grillspyd)",
+        "sv": "Satay (grillspett)",
+        "fi": "Satay (grillivartaat)"
+      },
+      "symbol": "flame.fill",
+      "address": "Jl. Wahid Hasyim No. 56C (Jl. Sabang), Menteng, Jakarta Pusat",
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 4.0,
+        "fat": 3.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "염소고기와 닭고기 모두 놀랄 만큼 부드럽다.",
+          "곁들이는 땅콩 소스는 단맛과 짭짤한 맛이 고르게 어우러진다.",
+          "가장 인기인 염소고기 사테는 고기를 두툼하게 썬다."
+        ],
+        "en": [
+          "Both the mutton and the chicken are remarkably tender.",
+          "The peanut sauce balances sweet and savory.",
+          "The favorite, goat satay, is cut into thick pieces of meat."
+        ],
+        "ja": [
+          "マトンも鶏肉も驚くほど柔らかい。",
+          "添えられるピーナッツソースは甘みと塩気が釣り合っている。",
+          "一番人気の山羊肉サテは、肉が厚切りだ。"
+        ],
+        "zh-Hans": [
+          "羊肉和鸡肉都嫩得惊人。",
+          "配的花生酱甜咸平衡。",
+          "最受欢迎的羊肉沙爹肉块切得很厚。"
+        ],
+        "zh-Hant": [
+          "羊肉和雞肉都嫩得驚人。",
+          "配的花生醬甜鹹平衡。",
+          "最受歡迎的羊肉沙嗲肉塊切得很厚。"
+        ],
+        "th": [
+          "ทั้งเนื้อแพะและไก่นุ่มอย่างน่าทึ่ง",
+          "ซอสถั่วที่ให้มารสหวานกับเค็มกลมกล่อมพอดี",
+          "สะเต๊ะแพะที่ขายดีที่สุดหั่นเนื้อชิ้นหนา"
+        ],
+        "vi": [
+          "Cả thịt dê lẫn thịt gà đều mềm đến bất ngờ.",
+          "Sốt đậu phộng đi kèm cân bằng giữa ngọt và mặn.",
+          "Món được ưa chuộng nhất, sa tế dê, có miếng thịt cắt dày."
+        ],
+        "id": [
+          "Daging kambing dan ayamnya sama-sama empuk luar biasa.",
+          "Bumbu kacangnya memadukan manis dan gurih dengan seimbang.",
+          "Sate kambing jadi favorit karena potongan dagingnya tebal."
+        ],
+        "es": [
+          "Tanto el cordero como el pollo son sorprendentemente tiernos.",
+          "La salsa de cacahuete equilibra lo dulce y lo salado.",
+          "La favorita, la brocheta de cabra, lleva trozos gruesos de carne."
+        ],
+        "fr": [
+          "Le mouton comme le poulet sont étonnamment tendres.",
+          "La sauce cacahuète équilibre le sucré et le salé.",
+          "Le préféré, le saté de chèvre, est fait de morceaux de viande épais."
+        ],
+        "it": [
+          "Sia il montone sia il pollo sono sorprendentemente teneri.",
+          "La salsa di arachidi bilancia dolce e sapido.",
+          "Il preferito, il satay di capra, ha pezzi di carne spessi."
+        ],
+        "pt-BR": [
+          "Tanto o carneiro quanto o frango são incrivelmente macios.",
+          "O molho de amendoim equilibra o doce e o salgado.",
+          "O favorito, o satay de cabrito, tem pedaços grossos de carne."
+        ],
+        "de": [
+          "Hammel und Hähnchen sind gleichermaßen erstaunlich zart.",
+          "Die Erdnusssoße hält Süße und Würze im Gleichgewicht.",
+          "Der Favorit, Ziegen-Saté, besteht aus dicken Fleischstücken."
+        ],
+        "ru": [
+          "И баранина, и курица поразительно нежные.",
+          "Арахисовый соус уравновешивает сладкое и солёное.",
+          "Самое любимое — сатай из козлятины с толстыми кусками мяса."
+        ],
+        "cs": [
+          "Skopové i kuřecí je pozoruhodně měkké.",
+          "Arašídová omáčka vyvažuje sladké a slané.",
+          "Nejoblíbenější kozí saté má silné kusy masa."
+        ],
+        "pl": [
+          "Zarówno baranina, jak i kurczak są zaskakująco miękkie.",
+          "Sos orzechowy równoważy słodycz i słoność.",
+          "Ulubione satay z koziny ma grube kawałki mięsa."
+        ],
+        "el": [
+          "Και το πρόβειο και το κοτόπουλο είναι εντυπωσιακά τρυφερά.",
+          "Η σάλτσα φιστικιού ισορροπεί γλυκό και αλμυρό.",
+          "Το αγαπημένο, σατέ κατσίκας, έχει χοντρά κομμάτια κρέατος."
+        ],
+        "tr": [
+          "Hem keçi eti hem tavuk şaşırtıcı derecede yumuşak.",
+          "Fıstık sosu tatlı ile tuzluyu dengeler.",
+          "En sevilen keçi satay'i kalın kesilmiş etlerle yapılır."
+        ],
+        "nl": [
+          "Zowel het schapenvlees als de kip is opvallend mals.",
+          "De pindasaus brengt zoet en hartig in balans.",
+          "Favoriet is de geitensaté met dikke stukken vlees."
+        ],
+        "da": [
+          "Både fårekødet og kyllingen er bemærkelsesværdigt mørt.",
+          "Jordnøddesaucen balancerer sødt og salt.",
+          "Favoritten, gedesatay, har tykke stykker kød."
+        ],
+        "nb": [
+          "Både fårekjøttet og kyllingen er bemerkelsesverdig mørt.",
+          "Peanøttsausen balanserer søtt og salt.",
+          "Favoritten, geitesatay, har tykke kjøttbiter."
+        ],
+        "sv": [
+          "Både fårköttet och kycklingen är anmärkningsvärt möra.",
+          "Jordnötssåsen balanserar sött och salt.",
+          "Favoriten, getsatay, har tjocka köttbitar."
+        ],
+        "fi": [
+          "Sekä lammas että kana ovat hämmästyttävän mureita.",
+          "Maapähkinäkastike tasapainottaa makeaa ja suolaista.",
+          "Suosikki, vuohisatay, tehdään paksuista lihapaloista."
+        ]
+      },
+      "signature": {
+        "ko": "염소고기 사테",
+        "en": "Goat satay (sate kambing)",
+        "ja": "山羊肉のサテ",
+        "zh-Hans": "羊肉沙爹",
+        "zh-Hant": "羊肉沙嗲",
+        "th": "สะเต๊ะแพะ",
+        "vi": "Sa tế dê",
+        "id": "Sate kambing",
+        "es": "Brochetas de cabra (sate kambing)",
+        "fr": "Saté de chèvre (sate kambing)",
+        "it": "Satay di capra (sate kambing)",
+        "pt-BR": "Satay de cabrito (sate kambing)",
+        "de": "Ziegen-Saté (Sate Kambing)",
+        "ru": "Сатай из козлятины",
+        "cs": "Kozí saté (sate kambing)",
+        "pl": "Satay z koziny (sate kambing)",
+        "el": "Σατέ κατσίκας",
+        "tr": "Keçi satay (sate kambing)",
+        "nl": "Geitensaté (sate kambing)",
+        "da": "Gedesatay (sate kambing)",
+        "nb": "Geitesatay (sate kambing)",
+        "sv": "Getsatay (sate kambing)",
+        "fi": "Vuohisatay (sate kambing)"
+      },
+      "sources": [
+        "https://www.thejakartapost.com/life/2017/01/11/the-tender-star-satay-of-jl-sabang.html",
+        "https://www.idntimes.com/food/dining-guide/fat-5-kuliner-legendaris-di-jalan-sabang-jakarta-dari-nasi-goreng-hingga-sate-01-b23q4-sd5xbq"
+      ]
+    },
+    {
+      "id": "jakarta-gado-gado-direksi",
+      "language": "id",
+      "name": {
+        "id": "Gado-Gado Direksi",
+        "en": "Gado-Gado Direksi",
+        "ko": "가도가도 디렉시"
+      },
+      "city": {
+        "ko": "자카르타",
+        "en": "Jakarta",
+        "ja": "ジャカルタ",
+        "zh-Hans": "雅加达",
+        "zh-Hant": "雅加達",
+        "th": "จาการ์ตา",
+        "vi": "Jakarta",
+        "id": "Jakarta",
+        "es": "Yakarta",
+        "fr": "Jakarta",
+        "it": "Giacarta",
+        "pt-BR": "Jacarta",
+        "de": "Jakarta",
+        "ru": "Джакарта",
+        "cs": "Jakarta",
+        "pl": "Dżakarta",
+        "el": "Τζακάρτα",
+        "tr": "Cakarta",
+        "nl": "Jakarta",
+        "da": "Jakarta",
+        "nb": "Jakarta",
+        "sv": "Jakarta",
+        "fi": "Jakarta"
+      },
+      "cuisine": {
+        "ko": "가도가도(땅콩 소스 채소 샐러드)",
+        "en": "Gado-gado (vegetables with peanut sauce)",
+        "ja": "ガドガド（ピーナッツソースの温野菜サラダ）",
+        "zh-Hans": "加多加多（花生酱蔬菜沙拉）",
+        "zh-Hant": "加多加多（花生醬蔬菜沙拉）",
+        "th": "กาโด กาโด (ผักราดซอสถั่ว)",
+        "vi": "Gado-gado (rau trộn sốt đậu phộng)",
+        "id": "Gado-gado",
+        "es": "Gado-gado (verduras con salsa de cacahuete)",
+        "fr": "Gado-gado (légumes sauce cacahuète)",
+        "it": "Gado-gado (verdure con salsa di arachidi)",
+        "pt-BR": "Gado-gado (legumes com molho de amendoim)",
+        "de": "Gado-Gado (Gemüse mit Erdnusssoße)",
+        "ru": "Гадо-гадо (овощи с арахисовым соусом)",
+        "cs": "Gado-gado (zelenina s arašídovou omáčkou)",
+        "pl": "Gado-gado (warzywa w sosie orzechowym)",
+        "el": "Γκάντο-γκάντο (λαχανικά με σάλτσα φιστικιού)",
+        "tr": "Gado-gado (fıstık soslu sebze)",
+        "nl": "Gado-gado (groenten met pindasaus)",
+        "da": "Gado-gado (grøntsager med jordnøddesauce)",
+        "nb": "Gado-gado (grønnsaker med peanøttsaus)",
+        "sv": "Gado-gado (grönsaker med jordnötssås)",
+        "fi": "Gado-gado (vihanneksia maapähkinäkastikkeella)"
+      },
+      "symbol": "leaf.fill",
+      "address": "Jalan Pintu Besar Selatan 1 No. 10, Pinangsia, Taman Sari, Jakarta Barat",
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "땅콩 · 흑설탕 · 라임 · 타마린드 물 · 고추로 만든 소스가 고소함과 신맛, 단맛을 고르게 섞는다.",
+          "투반산 땅콩을 써서 고소함이 진하고, 붉은 양념이 산뜻한 신맛을 더한다.",
+          "채소는 신선해 씹을 때 아삭하다."
+        ],
+        "en": [
+          "The dressing of peanuts, brown sugar, lime, tamarind water and chili blends nutty, sour and sweet evenly.",
+          "Peanuts from Tuban give a deep savoriness, and a red spice paste adds a fresh sourness.",
+          "The vegetables are fresh and still crisp to the bite."
+        ],
+        "ja": [
+          "ピーナッツ、黒糖、ライム、タマリンド水、唐辛子で作るソースが、香ばしさと酸味と甘みをむらなく混ぜる。",
+          "トゥバン産のピーナッツで旨味が濃く、赤い合わせ調味料がさわやかな酸味を添える。",
+          "野菜は新鮮で、噛むとシャキッとしている。"
+        ],
+        "zh-Hans": [
+          "用花生、红糖、青柠、罗望子水和辣椒调成的酱，把坚果香、酸和甜融合得恰到好处。",
+          "选用图班花生，鲜香浓郁，红色香料酱再添清爽酸味。",
+          "蔬菜新鲜，咬下去依然爽脆。"
+        ],
+        "zh-Hant": [
+          "用花生、紅糖、萊姆、羅望子水和辣椒調成的醬，把堅果香、酸和甜融合得恰到好處。",
+          "選用圖班花生，鮮香濃郁，紅色香料醬再添清爽酸味。",
+          "蔬菜新鮮，咬下去依然爽脆。"
+        ],
+        "th": [
+          "ซอสจากถั่ว น้ำตาลทรายแดง มะนาว น้ำมะขาม และพริก ผสานความหอมมัน เปรี้ยว และหวานได้ลงตัว",
+          "ใช้ถั่วจากตูบันจึงกลมกล่อมเข้มข้น และเครื่องแกงสีแดงเติมความเปรี้ยวสดชื่น",
+          "ผักสดและยังกรอบเมื่อเคี้ยว"
+        ],
+        "vi": [
+          "Nước sốt từ đậu phộng, đường nâu, chanh, nước me và ớt hòa quyện vị bùi, chua và ngọt.",
+          "Đậu phộng từ Tuban cho vị bùi đậm, gia vị đỏ thêm chút chua tươi.",
+          "Rau tươi, nhai vẫn còn giòn."
+        ],
+        "id": [
+          "Bumbu dari kacang, gula merah, jeruk nipis, air asam, dan cabai memadukan gurih kacang, asam, dan manis dengan pas.",
+          "Kacang tanah dari Tuban menghasilkan gurih pekat, bumbu merah menambah sentuhan asam segar.",
+          "Sayurannya segar dan masih renyah saat dikunyah."
+        ],
+        "es": [
+          "El aliño de cacahuete, azúcar moreno, lima, agua de tamarindo y chile mezcla lo tostado, lo ácido y lo dulce.",
+          "Los cacahuetes de Tuban dan un sabor intenso y una pasta roja de especias añade una acidez fresca.",
+          "Las verduras son frescas y siguen crujientes al morderlas."
+        ],
+        "fr": [
+          "La sauce aux cacahuètes, sucre brun, citron vert, eau de tamarin et piment marie le goût de noisette, l'acide et le sucré.",
+          "Les cacahuètes de Tuban donnent une saveur profonde, et une pâte d'épices rouge ajoute une acidité fraîche.",
+          "Les légumes sont frais et encore croquants sous la dent."
+        ],
+        "it": [
+          "Il condimento di arachidi, zucchero di canna, lime, acqua di tamarindo e peperoncino fonde note di frutta secca, acido e dolce.",
+          "Le arachidi di Tuban danno un sapore pieno e una pasta di spezie rossa aggiunge un'acidità fresca.",
+          "Le verdure sono fresche e ancora croccanti al morso."
+        ],
+        "pt-BR": [
+          "O molho de amendoim, açúcar mascavo, limão, água de tamarindo e pimenta mistura o tostado, o ácido e o doce.",
+          "Os amendoins de Tuban dão sabor intenso e uma pasta vermelha de temperos acrescenta acidez fresca.",
+          "Os legumes são frescos e ainda crocantes na mordida."
+        ],
+        "de": [
+          "Die Soße aus Erdnüssen, braunem Zucker, Limette, Tamarindenwasser und Chili verbindet Nussiges, Saures und Süßes.",
+          "Erdnüsse aus Tuban sorgen für tiefe Würze, eine rote Gewürzpaste für frische Säure.",
+          "Das Gemüse ist frisch und noch knackig im Biss."
+        ],
+        "ru": [
+          "Соус из арахиса, коричневого сахара, лайма, тамариндовой воды и чили ровно соединяет ореховое, кислое и сладкое.",
+          "Арахис из Тубана даёт насыщенный вкус, а красная пряная паста — свежую кислинку.",
+          "Овощи свежие и хрустят на зубах."
+        ],
+        "cs": [
+          "Omáčka z arašídů, třtinového cukru, limetky, tamarindové vody a chilli spojuje oříškovou, kyselou i sladkou chuť.",
+          "Arašídy z Tubanu dodávají hlubokou chuť a červená kořenicí pasta svěží kyselost.",
+          "Zelenina je čerstvá a při kousnutí ještě křupe."
+        ],
+        "pl": [
+          "Sos z orzeszków, brązowego cukru, limonki, wody tamaryndowej i chili łączy orzechowość, kwasowość i słodycz.",
+          "Orzeszki z Tubanu dają głęboki smak, a czerwona pasta przyprawowa świeżą kwasowość.",
+          "Warzywa są świeże i wciąż chrupią przy gryzieniu."
+        ],
+        "el": [
+          "Η σάλτσα από φιστίκια, καστανή ζάχαρη, λάιμ, νερό ταμαρίνδου και τσίλι δένει το καρυδένιο, το ξινό και το γλυκό.",
+          "Τα φιστίκια από το Τουμπάν δίνουν βαθιά γεύση και μια κόκκινη πάστα μπαχαρικών φρέσκια οξύτητα.",
+          "Τα λαχανικά είναι φρέσκα και τραγανά στη μπουκιά."
+        ],
+        "tr": [
+          "Fıstık, esmer şeker, misket limonu, demirhindi suyu ve biberle yapılan sos fındıksı, ekşi ve tatlıyı dengeli karıştırır.",
+          "Tuban fıstığı yoğun bir lezzet verir, kırmızı baharat ezmesi ferah bir ekşilik katar.",
+          "Sebzeler taze ve ısırınca hâlâ çıtır."
+        ],
+        "nl": [
+          "De dressing van pinda, bruine suiker, limoen, tamarindewater en chili mengt nootachtig, zuur en zoet.",
+          "Pinda's uit Tuban geven een diepe hartigheid, een rode kruidenpasta voegt fris zuur toe.",
+          "De groenten zijn vers en nog knapperig."
+        ],
+        "da": [
+          "Dressingen af jordnødder, brun farin, lime, tamarindvand og chili blander nøddeagtigt, surt og sødt.",
+          "Jordnødder fra Tuban giver dyb smag, og en rød krydderpasta tilfører frisk syrlighed.",
+          "Grøntsagerne er friske og stadig sprøde."
+        ],
+        "nb": [
+          "Dressingen av peanøtter, brunt sukker, lime, tamarindvann og chili blander nøtteaktig, surt og søtt.",
+          "Peanøtter fra Tuban gir dyp smak, og en rød krydderpasta gir frisk syrlighet.",
+          "Grønnsakene er ferske og fortsatt sprø."
+        ],
+        "sv": [
+          "Dressingen av jordnötter, farinsocker, lime, tamarindvatten och chili blandar nötigt, surt och sött.",
+          "Jordnötter från Tuban ger djup smak och en röd kryddpasta tillför frisk syra.",
+          "Grönsakerna är färska och fortfarande krispiga."
+        ],
+        "fi": [
+          "Maapähkinästä, fariinisokerista, limetistä, tamarindivedestä ja chilistä tehty kastike yhdistää pähkinäisen, happaman ja makean.",
+          "Tubanista tuodut maapähkinät antavat syvän maun, ja punainen maustetahna lisää raikasta happamuutta.",
+          "Vihannekset ovat tuoreita ja vielä rapeita."
+        ]
+      },
+      "signature": {
+        "ko": "가도가도",
+        "en": "Gado-gado",
+        "ja": "ガドガド",
+        "zh-Hans": "加多加多",
+        "zh-Hant": "加多加多",
+        "th": "กาโด กาโด",
+        "vi": "Gado-gado",
+        "id": "Gado-gado",
+        "es": "Gado-gado",
+        "fr": "Gado-gado",
+        "it": "Gado-gado",
+        "pt-BR": "Gado-gado",
+        "de": "Gado-Gado",
+        "ru": "Гадо-гадо",
+        "cs": "Gado-gado",
+        "pl": "Gado-gado",
+        "el": "Γκάντο-γκάντο",
+        "tr": "Gado-gado",
+        "nl": "Gado-gado",
+        "da": "Gado-gado",
+        "nb": "Gado-gado",
+        "sv": "Gado-gado",
+        "fi": "Gado-gado"
+      },
+      "sources": [
+        "https://en.republika.co.id/berita/m2og21/the-distinct-taste-of-gadogado-direksi",
+        "https://www.thejakartapost.com/life/2016/06/16/the-best-gado-gado-eateries-in-jakarta.html",
+        "https://www.liputan6.com/lifestyle/read/8026911/rekomendasi-tempat-makan-kuliner-legendaris-di-glodok",
+        "https://www.cnnindonesia.com/gaya-hidup/20231219172851-262-1039354/5-rekomendasi-gado-gado-enak-yang-jadi-langganan-artis-dan-pejabat"
+      ]
     }
   ]
 }
