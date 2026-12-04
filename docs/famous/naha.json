@@ -1,0 +1,784 @@
+{
+  "city": "naha",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 26.2123,
+    "longitude": 127.6792
+  },
+  "places": [
+    {
+      "id": "naha-shuri-soba",
+      "language": "ja",
+      "name": {
+        "ja": "首里そば",
+        "en": "Shuri Soba",
+        "ko": "슈리 소바"
+      },
+      "city": {
+        "ko": "나하",
+        "en": "Naha",
+        "ja": "那覇",
+        "zh-Hans": "那霸",
+        "zh-Hant": "那霸",
+        "th": "นาฮะ",
+        "vi": "Naha",
+        "id": "Naha",
+        "es": "Naha",
+        "fr": "Naha",
+        "it": "Naha",
+        "pt-BR": "Naha",
+        "de": "Naha",
+        "ru": "Наха",
+        "cs": "Naha",
+        "pl": "Naha",
+        "el": "Νάχα",
+        "tr": "Naha",
+        "nl": "Naha",
+        "da": "Naha",
+        "nb": "Naha",
+        "sv": "Naha",
+        "fi": "Naha"
+      },
+      "cuisine": {
+        "ko": "오키나와 소바",
+        "en": "Okinawa soba",
+        "ja": "沖縄そば",
+        "zh-Hans": "冲绳荞麦面",
+        "zh-Hant": "沖繩麵",
+        "th": "โซบะโอกินาวา",
+        "vi": "Mì soba Okinawa",
+        "id": "Soba Okinawa",
+        "es": "Soba de Okinawa",
+        "fr": "Soba d'Okinawa",
+        "it": "Soba di Okinawa",
+        "pt-BR": "Soba de Okinawa",
+        "de": "Okinawa-Soba",
+        "ru": "Окинава-соба",
+        "cs": "Okinawská soba",
+        "pl": "Soba z Okinawy",
+        "el": "Σόμπα της Οκινάουα",
+        "tr": "Okinawa sobası",
+        "nl": "Okinawa-soba",
+        "da": "Okinawa-soba",
+        "nb": "Okinawa-soba",
+        "sv": "Okinawasoba",
+        "fi": "Okinawan soba"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "沖縄県那覇市首里赤田町1-7",
+      "latitude": 26.2175414,
+      "longitude": 127.7227843,
+      "family": "noodle",
+      "depth": 2.0,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 4.5,
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "손으로 친 면은 씹는 맛이 단단하다.",
+          "가다랑어 향이 나는 맑고 깔끔한 국물에 감칠맛이 있다."
+        ],
+        "en": [
+          "The hand-made noodles have a firm bite.",
+          "The clear, refined broth smells of bonito and has depth."
+        ],
+        "ja": [
+          "手打ちの麺はしっかりとした歯ごたえがある。",
+          "カツオが香る透明で上品なスープにはコクがある。"
+        ],
+        "zh-Hans": [
+          "手打面条口感筋道有嚼劲。",
+          "汤头清澈雅致，带着鲣鱼香气，味道醇厚。"
+        ],
+        "zh-Hant": [
+          "手打麵條口感紮實有嚼勁。",
+          "湯頭清澈雅緻，帶著鰹魚香氣，味道醇厚。"
+        ],
+        "th": [
+          "เส้นทำมือมีความหนึบแน่น",
+          "น้ำซุปใสและละมุน หอมปลาโอแห้งและมีรสกลมกล่อม"
+        ],
+        "vi": [
+          "Sợi mì làm tay dai chắc.",
+          "Nước dùng trong, thanh nhã, thơm cá ngừ khô và đậm vị."
+        ],
+        "id": [
+          "Mi buatan tangan terasa kenyal dan padat.",
+          "Kuahnya bening dan halus, harum ikan cakalang, dan gurih mendalam."
+        ],
+        "es": [
+          "Los fideos hechos a mano tienen una textura firme.",
+          "El caldo, claro y delicado, huele a bonito y tiene profundidad."
+        ],
+        "fr": [
+          "Les nouilles faites main ont une mâche ferme.",
+          "Le bouillon clair et raffiné sent la bonite et a de la profondeur."
+        ],
+        "it": [
+          "Gli spaghetti fatti a mano sono sodi sotto i denti.",
+          "Il brodo, limpido e raffinato, profuma di tonnetto e ha corpo."
+        ],
+        "pt-BR": [
+          "O macarrão feito à mão tem textura firme.",
+          "O caldo, claro e delicado, tem aroma de bonito e profundidade."
+        ],
+        "de": [
+          "Die handgemachten Nudeln haben einen festen Biss.",
+          "Die klare, feine Brühe duftet nach Bonito und hat Tiefe."
+        ],
+        "ru": [
+          "Лапша ручной работы упругая и плотная.",
+          "Прозрачный, тонкий бульон пахнет тунцом бонито и имеет глубину."
+        ],
+        "cs": [
+          "Ručně dělané nudle jsou pevné na skus.",
+          "Čirý, jemný vývar voní po bonitu a má hloubku."
+        ],
+        "pl": [
+          "Ręcznie robiony makaron jest jędrny.",
+          "Klarowny, delikatny bulion pachnie bonito i ma głębię."
+        ],
+        "el": [
+          "Τα χειροποίητα νουντλς είναι σφιχτά στη μάσηση.",
+          "Ο διαυγής, φίνος ζωμός μυρίζει παλαμίδα και έχει βάθος."
+        ],
+        "tr": [
+          "El yapımı erişte sıkı bir dokuya sahip.",
+          "Berrak ve zarif et suyu palamut kokar ve derin bir lezzeti vardır."
+        ],
+        "nl": [
+          "De handgemaakte noedels hebben een stevige beet.",
+          "De heldere, verfijnde bouillon ruikt naar bonito en heeft diepgang."
+        ],
+        "da": [
+          "De håndlavede nudler har en fast bid.",
+          "Den klare, fine bouillon dufter af bonito og har dybde."
+        ],
+        "nb": [
+          "De håndlagde nudlene har fast bitt.",
+          "Den klare, fine buljongen dufter av bonito og har dybde."
+        ],
+        "sv": [
+          "De handgjorda nudlarna har ett fast tuggmotstånd.",
+          "Den klara, fina buljongen doftar bonito och har djup."
+        ],
+        "fi": [
+          "Käsin tehdyissä nuudeleissa on napakka purutuntuma.",
+          "Kirkas, hienostunut liemi tuoksuu boniitolta ja on syvä maultaan."
+        ]
+      },
+      "signature": {
+        "ko": "슈리 소바",
+        "en": "Shuri soba",
+        "ja": "首里そば",
+        "zh-Hans": "首里荞麦面",
+        "zh-Hant": "首里麵",
+        "th": "ชูริโซบะ",
+        "vi": "Shuri soba",
+        "id": "Shuri soba",
+        "es": "Shuri soba",
+        "fr": "Shuri soba",
+        "it": "Shuri soba",
+        "pt-BR": "Shuri soba",
+        "de": "Shuri-Soba",
+        "ru": "Сюри-соба",
+        "cs": "Shuri soba",
+        "pl": "Shuri soba",
+        "el": "Σούρι σόμπα",
+        "tr": "Shuri soba",
+        "nl": "Shuri-soba",
+        "da": "Shuri-soba",
+        "nb": "Shuri-soba",
+        "sv": "Shurisoba",
+        "fi": "Shuri-soba"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/22464",
+        "https://rurubu.jp/andmore/spot/80042467",
+        "https://serai.jp/tour/106261/3"
+      ]
+    },
+    {
+      "id": "naha-jacks-steak-house",
+      "language": "ja",
+      "name": {
+        "ja": "ジャッキーステーキハウス",
+        "en": "Jack's Steak House",
+        "ko": "잭스 스테이크 하우스"
+      },
+      "city": {
+        "ko": "나하",
+        "en": "Naha",
+        "ja": "那覇",
+        "zh-Hans": "那霸",
+        "zh-Hant": "那霸",
+        "th": "นาฮะ",
+        "vi": "Naha",
+        "id": "Naha",
+        "es": "Naha",
+        "fr": "Naha",
+        "it": "Naha",
+        "pt-BR": "Naha",
+        "de": "Naha",
+        "ru": "Наха",
+        "cs": "Naha",
+        "pl": "Naha",
+        "el": "Νάχα",
+        "tr": "Naha",
+        "nl": "Naha",
+        "da": "Naha",
+        "nb": "Naha",
+        "sv": "Naha",
+        "fi": "Naha"
+      },
+      "cuisine": {
+        "ko": "스테이크",
+        "en": "Steak",
+        "ja": "ステーキ",
+        "zh-Hans": "牛排",
+        "zh-Hant": "牛排",
+        "th": "สเต๊ก",
+        "vi": "Bít tết",
+        "id": "Steik",
+        "es": "Carne a la parrilla",
+        "fr": "Steak",
+        "it": "Bistecca",
+        "pt-BR": "Steak",
+        "de": "Steak",
+        "ru": "Стейк",
+        "cs": "Steak",
+        "pl": "Stek",
+        "el": "Μπριζόλα",
+        "tr": "Biftek",
+        "nl": "Steak",
+        "da": "Bøf",
+        "nb": "Biff",
+        "sv": "Stek",
+        "fi": "Pihvi"
+      },
+      "symbol": "flame.fill",
+      "address": "沖縄県那覇市西1-7-3",
+      "latitude": 26.2128982,
+      "longitude": 127.6724589,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "fat": 1.5,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "안심 스테이크는 담백한 안심 부위다.",
+          "붉은 살코기의 감칠맛을 충분히 즐길 수 있다."
+        ],
+        "en": [
+          "The tenderloin steak is a light, lean fillet.",
+          "It lets you fully enjoy the savoriness of red meat."
+        ],
+        "ja": [
+          "テンダーロインステーキはさっぱりしたヒレ肉だ。",
+          "赤身のうま味を存分に味わえる。"
+        ],
+        "zh-Hans": [
+          "菲力牛排是清爽的里脊肉。",
+          "可以尽情享受红肉的鲜美。"
+        ],
+        "zh-Hant": [
+          "菲力牛排是清爽的里肌肉。",
+          "可以盡情享受紅肉的鮮美。"
+        ],
+        "th": [
+          "สเต๊กเทนเดอร์ลอยน์เป็นเนื้อสันในที่รสเบา",
+          "ได้ลิ้มรสความอร่อยของเนื้อแดงอย่างเต็มที่"
+        ],
+        "vi": [
+          "Bít tết thăn là phần thịt thăn thanh nhẹ.",
+          "Có thể thưởng thức trọn vị ngon của thịt nạc."
+        ],
+        "id": [
+          "Steik tenderloin adalah daging has dalam yang ringan.",
+          "Gurihnya daging merah bisa dinikmati sepenuhnya."
+        ],
+        "es": [
+          "El solomillo es un corte magro y ligero.",
+          "Permite disfrutar a fondo el sabor de la carne roja."
+        ],
+        "fr": [
+          "Le steak de filet est une pièce maigre et légère.",
+          "On y savoure pleinement le goût de la viande rouge."
+        ],
+        "it": [
+          "La bistecca di filetto è un taglio magro e leggero.",
+          "Si gusta appieno il sapore della carne rossa."
+        ],
+        "pt-BR": [
+          "O filé mignon é um corte magro e leve.",
+          "Dá para aproveitar ao máximo o sabor da carne vermelha."
+        ],
+        "de": [
+          "Das Tenderloin-Steak ist ein leichtes, mageres Filet.",
+          "Man kann den Geschmack des roten Fleisches voll genießen."
+        ],
+        "ru": [
+          "Стейк из вырезки — лёгкое постное филе.",
+          "Он позволяет в полной мере ощутить вкус красного мяса."
+        ],
+        "cs": [
+          "Steak z svíčkové je lehké, libové maso.",
+          "Naplno si vychutnáte chuť červeného masa."
+        ],
+        "pl": [
+          "Stek z polędwicy to lekkie, chude mięso.",
+          "Można w pełni poczuć smak czerwonego mięsa."
+        ],
+        "el": [
+          "Η μπριζόλα φιλέτο είναι ελαφρύ, άπαχο κομμάτι.",
+          "Απολαμβάνεις πλήρως τη γεύση του κόκκινου κρέατος."
+        ],
+        "tr": [
+          "Bonfile biftek hafif ve yağsız bir etten yapılır.",
+          "Kırmızı etin lezzetini doya doya yaşatır."
+        ],
+        "nl": [
+          "De tenderloin-steak is een lichte, magere filet.",
+          "Je proeft ten volle de smaak van rood vlees."
+        ],
+        "da": [
+          "Mørbradbøffen er en let, mager filet.",
+          "Man kan nyde smagen af det røde kød fuldt ud."
+        ],
+        "nb": [
+          "Indrefiletbiffen er et lett, magert stykke kjøtt.",
+          "Man kan nyte smaken av det røde kjøttet fullt ut."
+        ],
+        "sv": [
+          "Oxfilén är en lätt, mager bit.",
+          "Man kan njuta fullt ut av smaken av rött kött."
+        ],
+        "fi": [
+          "Sisäfileepihvi on kevyt, vähärasvainen pala.",
+          "Punaisen lihan makua voi nauttia täysin."
+        ]
+      },
+      "signature": {
+        "ko": "안심 스테이크",
+        "en": "Tenderloin steak",
+        "ja": "テンダーロインステーキ",
+        "zh-Hans": "菲力牛排",
+        "zh-Hant": "菲力牛排",
+        "th": "สเต๊กเทนเดอร์ลอยน์",
+        "vi": "Bít tết thăn",
+        "id": "Steik tenderloin",
+        "es": "Solomillo",
+        "fr": "Steak de filet",
+        "it": "Bistecca di filetto",
+        "pt-BR": "Filé mignon",
+        "de": "Tenderloin-Steak",
+        "ru": "Стейк из вырезки",
+        "cs": "Steak ze svíčkové",
+        "pl": "Stek z polędwicy",
+        "el": "Μπριζόλα φιλέτο",
+        "tr": "Bonfile biftek",
+        "nl": "Tenderloin-steak",
+        "da": "Mørbradbøf",
+        "nb": "Indrefiletbiff",
+        "sv": "Oxfilé",
+        "fi": "Sisäfileepihvi"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80042587",
+        "https://rurubu.jp/andmore/article/16182",
+        "https://tabelog.com/en/okinawa/A4701/A470101/47000054/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "naha-sennichi",
+      "language": "ja",
+      "name": {
+        "ja": "千日",
+        "en": "Sennichi",
+        "ko": "센니치"
+      },
+      "city": {
+        "ko": "나하",
+        "en": "Naha",
+        "ja": "那覇",
+        "zh-Hans": "那霸",
+        "zh-Hant": "那霸",
+        "th": "นาฮะ",
+        "vi": "Naha",
+        "id": "Naha",
+        "es": "Naha",
+        "fr": "Naha",
+        "it": "Naha",
+        "pt-BR": "Naha",
+        "de": "Naha",
+        "ru": "Наха",
+        "cs": "Naha",
+        "pl": "Naha",
+        "el": "Νάχα",
+        "tr": "Naha",
+        "nl": "Naha",
+        "da": "Naha",
+        "nb": "Naha",
+        "sv": "Naha",
+        "fi": "Naha"
+      },
+      "cuisine": {
+        "ko": "오키나와 젠자이(빙수)",
+        "en": "Okinawan zenzai (shaved ice)",
+        "ja": "沖縄ぜんざい",
+        "zh-Hans": "冲绳善哉刨冰",
+        "zh-Hant": "沖繩善哉剉冰",
+        "th": "เซนไซโอกินาวา (น้ำแข็งไส)",
+        "vi": "Zenzai Okinawa (đá bào)",
+        "id": "Zenzai Okinawa (es serut)",
+        "es": "Zenzai de Okinawa (hielo raspado)",
+        "fr": "Zenzai d'Okinawa (glace pilée)",
+        "it": "Zenzai di Okinawa (granita)",
+        "pt-BR": "Zenzai de Okinawa (raspadinha)",
+        "de": "Okinawa-Zenzai (Raspeleis)",
+        "ru": "Окинавский дзэндзай (колотый лёд)",
+        "cs": "Okinawské zenzai (tříšť)",
+        "pl": "Zenzai z Okinawy (lód kruszony)",
+        "el": "Ζενζάι της Οκινάουα (τριμμένος πάγος)",
+        "tr": "Okinawa zenzaisi (kar buzu)",
+        "nl": "Okinawa-zenzai (geschaafd ijs)",
+        "da": "Okinawa-zenzai (knust is)",
+        "nb": "Okinawa-zenzai (knust is)",
+        "sv": "Okinawazenzai (hyvlad is)",
+        "fi": "Okinawan zenzai (jäähile)"
+      },
+      "symbol": "snowflake",
+      "address": "沖縄県那覇市久米1-7-14",
+      "latitude": 26.217745,
+      "longitude": 127.6732667,
+      "family": "sweet",
+      "depth": 2.5,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 4.0,
+        "heaviness": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "오키나와 젠자이는 달게 오래 졸인 긴토키콩에 폭신한 빙수를 얹은 것이다.",
+          "콩은 소박한 맛으로 얼음과 잘 어울린다."
+        ],
+        "en": [
+          "Okinawan zenzai is kintoki beans slowly simmered sweet, topped with fluffy shaved ice.",
+          "The beans taste simple and go very well with the ice."
+        ],
+        "ja": [
+          "沖縄のぜんざいは、じっくり甘く煮込んだ金時豆にフワフワのかき氷をのせたものだ。",
+          "豆は素朴な味で、氷との相性が抜群だ。"
+        ],
+        "zh-Hans": [
+          "冲绳善哉是在慢慢炖甜的金时豆上盖上松软的刨冰。",
+          "豆子味道朴素，与冰非常相配。"
+        ],
+        "zh-Hant": [
+          "沖繩善哉是在慢慢燉甜的金時豆上蓋上鬆軟的剉冰。",
+          "豆子味道樸素，與冰非常相配。"
+        ],
+        "th": [
+          "เซนไซโอกินาวาคือถั่วคินโทกิที่เคี่ยวจนหวาน โปะด้วยน้ำแข็งไสฟูนุ่ม",
+          "ถั่วรสเรียบง่ายและเข้ากับน้ำแข็งได้ดีมาก"
+        ],
+        "vi": [
+          "Zenzai Okinawa là đậu kintoki ninh ngọt từ từ, phủ đá bào xốp mịn.",
+          "Đậu có vị mộc mạc và rất hợp với đá."
+        ],
+        "id": [
+          "Zenzai Okinawa adalah kacang kintoki yang direbus manis perlahan, ditutup es serut lembut.",
+          "Kacangnya berasa sederhana dan sangat cocok dengan esnya."
+        ],
+        "es": [
+          "El zenzai de Okinawa son judías kintoki cocidas a fuego lento hasta quedar dulces, cubiertas de hielo raspado esponjoso.",
+          "Las judías tienen un sabor sencillo y combinan muy bien con el hielo."
+        ],
+        "fr": [
+          "Le zenzai d'Okinawa, ce sont des haricots kintoki longuement mijotés au sucre, couverts de glace pilée moelleuse.",
+          "Les haricots ont un goût simple et s'accordent très bien avec la glace."
+        ],
+        "it": [
+          "Lo zenzai di Okinawa sono fagioli kintoki cotti a lungo fino a diventare dolci, coperti da granita soffice.",
+          "I fagioli hanno un sapore semplice e si sposano benissimo con il ghiaccio."
+        ],
+        "pt-BR": [
+          "O zenzai de Okinawa é feijão kintoki cozido devagar até ficar doce, coberto com raspadinha fofa.",
+          "O feijão tem sabor simples e combina muito bem com o gelo."
+        ],
+        "de": [
+          "Okinawa-Zenzai sind langsam süß gekochte Kintoki-Bohnen unter flauschigem Raspeleis.",
+          "Die Bohnen schmecken schlicht und passen hervorragend zum Eis."
+        ],
+        "ru": [
+          "Окинавский дзэндзай — медленно уваренная до сладости фасоль кинтоки под пушистым колотым льдом.",
+          "Фасоль простого вкуса и отлично сочетается со льдом."
+        ],
+        "cs": [
+          "Okinawské zenzai jsou fazole kintoki pomalu vařené do sladka, pod nadýchanou ledovou tříští.",
+          "Fazole mají prostou chuť a k ledu se skvěle hodí."
+        ],
+        "pl": [
+          "Zenzai z Okinawy to fasola kintoki długo gotowana na słodko, przykryta puszystym kruszonym lodem.",
+          "Fasola ma prosty smak i świetnie pasuje do lodu."
+        ],
+        "el": [
+          "Το ζενζάι της Οκινάουα είναι φασόλια κιντόκι σιγοβρασμένα γλυκά, με αφράτο τριμμένο πάγο από πάνω.",
+          "Τα φασόλια έχουν απλή γεύση και ταιριάζουν υπέροχα με τον πάγο."
+        ],
+        "tr": [
+          "Okinawa zenzaisi, ağır ağır tatlı pişirilmiş kintoki fasulyesinin üstüne kabarık kar buzu konmasıdır.",
+          "Fasulyenin sade bir tadı var ve buzla çok iyi uyuşur."
+        ],
+        "nl": [
+          "Okinawa-zenzai is langzaam zoet gekookte kintoki-bonen met luchtig geschaafd ijs erop.",
+          "De bonen smaken eenvoudig en passen uitstekend bij het ijs."
+        ],
+        "da": [
+          "Okinawa-zenzai er langsomt sødkogte kintoki-bønner med luftig knust is ovenpå.",
+          "Bønnerne smager enkelt og passer rigtig godt til isen."
+        ],
+        "nb": [
+          "Okinawa-zenzai er sakte søtkokte kintoki-bønner med luftig knust is på toppen.",
+          "Bønnene smaker enkelt og passer svært godt til isen."
+        ],
+        "sv": [
+          "Okinawazenzai är långsamt sötkokta kintokibönor under luftig hyvlad is.",
+          "Bönorna smakar enkelt och passar utmärkt till isen."
+        ],
+        "fi": [
+          "Okinawan zenzai on hitaasti makeaksi haudutettuja kintoki-papuja kuohkean jäähileen alla.",
+          "Pavut maistuvat yksinkertaisilta ja sopivat erinomaisesti jään kanssa."
+        ]
+      },
+      "signature": {
+        "ko": "아이스 젠자이",
+        "en": "Ice zenzai",
+        "ja": "アイスぜんざい",
+        "zh-Hans": "冰善哉",
+        "zh-Hant": "冰善哉",
+        "th": "ไอซ์เซนไซ",
+        "vi": "Zenzai đá",
+        "id": "Es zenzai",
+        "es": "Zenzai helado",
+        "fr": "Zenzai glacé",
+        "it": "Zenzai ghiacciato",
+        "pt-BR": "Zenzai gelado",
+        "de": "Eis-Zenzai",
+        "ru": "Ледяной дзэндзай",
+        "cs": "Ledové zenzai",
+        "pl": "Zenzai z lodem",
+        "el": "Παγωμένο ζενζάι",
+        "tr": "Buzlu zenzai",
+        "nl": "IJs-zenzai",
+        "da": "Is-zenzai",
+        "nb": "Is-zenzai",
+        "sv": "Iszenzai",
+        "fi": "Jääzenzai"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80042447",
+        "https://rurubu.jp/andmore/article/24831",
+        "https://tabelog.com/en/okinawa/A4701/A470101/47001481/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "naha-kozakura",
+      "language": "ja",
+      "name": {
+        "ja": "小桜",
+        "en": "Kozakura",
+        "ko": "고자쿠라"
+      },
+      "city": {
+        "ko": "나하",
+        "en": "Naha",
+        "ja": "那覇",
+        "zh-Hans": "那霸",
+        "zh-Hant": "那霸",
+        "th": "นาฮะ",
+        "vi": "Naha",
+        "id": "Naha",
+        "es": "Naha",
+        "fr": "Naha",
+        "it": "Naha",
+        "pt-BR": "Naha",
+        "de": "Naha",
+        "ru": "Наха",
+        "cs": "Naha",
+        "pl": "Naha",
+        "el": "Νάχα",
+        "tr": "Naha",
+        "nl": "Naha",
+        "da": "Naha",
+        "nb": "Naha",
+        "sv": "Naha",
+        "fi": "Naha"
+      },
+      "cuisine": {
+        "ko": "오키나와 요리 이자카야",
+        "en": "Okinawan izakaya",
+        "ja": "沖縄料理の居酒屋",
+        "zh-Hans": "冲绳料理居酒屋",
+        "zh-Hant": "沖繩料理居酒屋",
+        "th": "อิซากายะอาหารโอกินาวา",
+        "vi": "Izakaya món Okinawa",
+        "id": "Izakaya masakan Okinawa",
+        "es": "Izakaya de cocina de Okinawa",
+        "fr": "Izakaya de cuisine d'Okinawa",
+        "it": "Izakaya di cucina di Okinawa",
+        "pt-BR": "Izakaya de comida de Okinawa",
+        "de": "Izakaya mit Okinawa-Küche",
+        "ru": "Идзакая с окинавской кухней",
+        "cs": "Izakaya s okinawskou kuchyní",
+        "pl": "Izakaya z kuchnią Okinawy",
+        "el": "Ιζακάγια με κουζίνα της Οκινάουα",
+        "tr": "Okinawa mutfağı izakayası",
+        "nl": "Izakaya met Okinawaanse keuken",
+        "da": "Izakaya med okinawansk mad",
+        "nb": "Izakaya med okinawansk mat",
+        "sv": "Izakaya med okinawansk mat",
+        "fi": "Okinawalainen izakaya"
+      },
+      "symbol": "wineglass.fill",
+      "address": "沖縄県那覇市牧志3-12-21",
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "미소피(된장 땅콩)는 고소하고 은은하게 달아 아와모리와 잘 맞는다.",
+          "소키(돼지갈비)는 흔한 달콤한 간장 맛이 아니라 소금 간으로 담백하게 낸다."
+        ],
+        "en": [
+          "The mi-so-pi (miso peanuts) are toasty and faintly sweet, a good match for awamori.",
+          "The soki (pork ribs) are seasoned not with the usual sweet soy but with salt, for a light finish."
+        ],
+        "ja": [
+          "ミソピーは香ばしく、ほんのり甘く、泡盛とよく合う。",
+          "ソーキはおなじみの甘い醤油味ではなく、塩味であっさり仕上げる。"
+        ],
+        "zh-Hans": [
+          "味噌花生香气扑鼻、微甜，与泡盛很搭。",
+          "排骨（soki）不用常见的甜酱油味，而是用盐调味，清爽收尾。"
+        ],
+        "zh-Hant": [
+          "味噌花生香氣撲鼻、微甜，與泡盛很搭。",
+          "排骨（soki）不用常見的甜醬油味，而是用鹽調味，清爽收尾。"
+        ],
+        "th": [
+          "มิโซะพี (ถั่วลิสงมิโซะ) หอมและหวานอ่อนๆ เข้ากับอาวาโมริได้ดี",
+          "โซกิ (ซี่โครงหมู) ไม่ปรุงซีอิ๊วหวานแบบทั่วไป แต่ใช้เกลือให้รสเบา"
+        ],
+        "vi": [
+          "Miso-pi (đậu phộng miso) thơm bùi, ngọt nhẹ, rất hợp với rượu awamori.",
+          "Soki (sườn heo) không nêm xì dầu ngọt quen thuộc mà nêm muối cho thanh nhẹ."
+        ],
+        "id": [
+          "Miso-pi (kacang miso) harum dan sedikit manis, cocok dengan awamori.",
+          "Soki (iga babi) dibumbui garam, bukan kecap manis yang biasa, sehingga ringan."
+        ],
+        "es": [
+          "El miso-pi (cacahuetes con miso) es tostado y ligeramente dulce, ideal con awamori.",
+          "El soki (costilla de cerdo) se sazona con sal y no con la habitual soja dulce, y queda ligero."
+        ],
+        "fr": [
+          "Le miso-pi (cacahuètes au miso) est grillé et légèrement sucré, parfait avec l'awamori.",
+          "Le soki (travers de porc) est assaisonné au sel plutôt qu'à la sauce soja sucrée habituelle, pour un résultat léger."
+        ],
+        "it": [
+          "Il miso-pi (arachidi al miso) è tostato e appena dolce, ottimo con l'awamori.",
+          "Il soki (costine di maiale) è condito con sale invece della solita soia dolce, per un gusto leggero."
+        ],
+        "pt-BR": [
+          "O miso-pi (amendoim com missô) é tostado e levemente doce, ótimo com awamori.",
+          "O soki (costela de porco) é temperado com sal, não com o habitual shoyu doce, e fica leve."
+        ],
+        "de": [
+          "Miso-Pi (Miso-Erdnüsse) sind röstig und leicht süß und passen gut zu Awamori.",
+          "Soki (Schweinerippchen) wird nicht mit der üblichen süßen Sojasauce, sondern mit Salz leicht gewürzt."
+        ],
+        "ru": [
+          "Мисо-пи (арахис в мисо) ароматный и чуть сладкий, хорошо идёт к авамори.",
+          "Соки (свиные рёбрышки) приправляют не привычным сладким соусом, а солью, и вкус выходит лёгким."
+        ],
+        "cs": [
+          "Miso-pi (arašídy v misu) jsou opečené a jemně sladké, dobře se hodí k awamori.",
+          "Soki (vepřová žebírka) se nedochucují obvyklou sladkou sójovkou, ale solí, takže jsou lehká."
+        ],
+        "pl": [
+          "Miso-pi (orzeszki z miso) są prażone i lekko słodkie, dobrze pasują do awamori.",
+          "Soki (żeberka wieprzowe) doprawia się solą zamiast zwykłego słodkiego sosu sojowego, więc są lekkie."
+        ],
+        "el": [
+          "Το μίσο-πι (φιστίκια με μίσο) είναι καβουρδισμένο και ελαφρώς γλυκό, ταιριάζει με το αουαμόρι.",
+          "Το σόκι (χοιρινά παϊδάκια) αλατίζεται αντί για τη συνηθισμένη γλυκιά σόγια και βγαίνει ελαφρύ."
+        ],
+        "tr": [
+          "Miso-pi (misolu yer fıstığı) kavrulmuş ve hafif tatlıdır, awamori ile iyi gider.",
+          "Soki (domuz kaburga) alışılmış tatlı soya yerine tuzla, hafif biçimde tatlandırılır."
+        ],
+        "nl": [
+          "Miso-pi (miso-pinda's) zijn geroosterd en licht zoet, goed bij awamori.",
+          "Soki (varkensribbetjes) wordt niet met de gebruikelijke zoete sojasaus maar met zout licht op smaak gebracht."
+        ],
+        "da": [
+          "Miso-pi (miso-peanuts) er ristede og let søde og passer godt til awamori.",
+          "Soki (svineribben) krydres med salt i stedet for den sædvanlige søde soja og bliver let."
+        ],
+        "nb": [
+          "Miso-pi (misopeanøtter) er ristede og lett søte og passer godt til awamori.",
+          "Soki (svineribbe) krydres med salt i stedet for den vanlige søte soyaen og blir lett."
+        ],
+        "sv": [
+          "Miso-pi (misojordnötter) är rostade och lätt söta och passar bra till awamori.",
+          "Soki (fläskrevben) smaksätts med salt i stället för den vanliga söta sojan och blir lätt."
+        ],
+        "fi": [
+          "Miso-pi (misomaapähkinät) ovat paahteisia ja hennon makeita, ja ne sopivat awamorin kanssa.",
+          "Soki (porsaan kylkiluut) maustetaan tavallisen makean soijan sijaan suolalla, joten se on kevyt."
+        ]
+      },
+      "signature": {
+        "ko": "소금 간 소키(돼지갈비)",
+        "en": "Salt-seasoned soki (pork ribs)",
+        "ja": "塩味のソーキ",
+        "zh-Hans": "盐味排骨（soki）",
+        "zh-Hant": "鹽味排骨（soki）",
+        "th": "โซกิ (ซี่โครงหมู) รสเกลือ",
+        "vi": "Soki (sườn heo) vị muối",
+        "id": "Soki (iga babi) rasa garam",
+        "es": "Soki (costilla de cerdo) a la sal",
+        "fr": "Soki (travers de porc) au sel",
+        "it": "Soki (costine di maiale) al sale",
+        "pt-BR": "Soki (costela de porco) no sal",
+        "de": "Soki (Schweinerippchen) mit Salz",
+        "ru": "Соки (свиные рёбрышки) с солью",
+        "cs": "Soki (vepřová žebírka) se solí",
+        "pl": "Soki (żeberka wieprzowe) z solą",
+        "el": "Σόκι (χοιρινά παϊδάκια) με αλάτι",
+        "tr": "Tuzlu soki (domuz kaburga)",
+        "nl": "Soki (varkensribbetjes) met zout",
+        "da": "Soki (svineribben) med salt",
+        "nb": "Soki (svineribbe) med salt",
+        "sv": "Soki (fläskrevben) med salt",
+        "fi": "Suolalla maustettu soki (porsaan kylkiluut)"
+      },
+      "sources": [
+        "https://serai.jp/tour/63507/2",
+        "https://tabelog.com/en/okinawa/A4701/A470101/47000418/dtlrvwlst/"
+      ]
+    }
+  ]
+}
