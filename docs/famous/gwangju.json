@@ -1,0 +1,680 @@
+{
+  "city": "gwangju",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 35.159567,
+    "longitude": 126.8494067
+  },
+  "places": [
+    {
+      "id": "gwangju-hwajeong-tteokgalbi",
+      "language": "ko",
+      "name": {
+        "en": "Hwajeong Tteokgalbi",
+        "ko": "화정떡갈비"
+      },
+      "city": {
+        "ko": "광주",
+        "en": "Gwangju",
+        "ja": "光州",
+        "zh-Hans": "光州",
+        "zh-Hant": "光州",
+        "th": "กวางจู",
+        "vi": "Gwangju",
+        "id": "Gwangju",
+        "es": "Gwangju",
+        "fr": "Gwangju",
+        "it": "Gwangju",
+        "pt-BR": "Gwangju",
+        "de": "Gwangju",
+        "ru": "Кванджу",
+        "cs": "Kwangdžu",
+        "pl": "Gwangju",
+        "el": "Γκουάνγκτζου",
+        "tr": "Gwangju",
+        "nl": "Gwangju",
+        "da": "Gwangju",
+        "nb": "Gwangju",
+        "sv": "Gwangju",
+        "fi": "Gwangju"
+      },
+      "cuisine": {
+        "ko": "송정 떡갈비",
+        "en": "Songjeong-style tteokgalbi (grilled rib patties)",
+        "ja": "松汀式トッカルビ",
+        "zh-Hans": "松汀式肉饼(떡갈비)",
+        "zh-Hant": "松汀式肉餅(떡갈비)",
+        "th": "ต็อกกัลบีแบบซงจอง",
+        "vi": "Tteokgalbi kiểu Songjeong",
+        "id": "Tteokgalbi khas Songjeong",
+        "es": "Tteokgalbi al estilo Songjeong",
+        "fr": "Tteokgalbi à la mode de Songjeong",
+        "it": "Tteokgalbi in stile Songjeong",
+        "pt-BR": "Tteokgalbi no estilo Songjeong",
+        "de": "Tteokgalbi nach Songjeong-Art",
+        "ru": "Тток-кальби по-сонджонски",
+        "cs": "Tokkalbi po songdžonsku",
+        "pl": "Tteokgalbi w stylu Songjeong",
+        "el": "Τοκκάλμπι σε στιλ Σονγκτζόνγκ",
+        "tr": "Songjeong usulü tteokgalbi",
+        "nl": "Tteokgalbi op Songjeong-wijze",
+        "da": "Tteokgalbi på Songjeong-maner",
+        "nb": "Tteokgalbi på Songjeong-vis",
+        "sv": "Tteokgalbi på Songjeong-vis",
+        "fi": "Songjeongin tapainen tteokgalbi"
+      },
+      "symbol": "flame.fill",
+      "address": "전남광주통합특별시 광산구 광산로29번길 6 (송정동)",
+      "latitude": 35.1392887,
+      "longitude": 126.7949375,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2,
+      "axes": {
+        "doneness": 3,
+        "fat": 3,
+        "meatiness": 3
+      },
+      "confidence": "low",
+      "signature": {
+        "ko": "떡갈비",
+        "en": "Tteokgalbi (grilled rib patties)",
+        "ja": "トッカルビ",
+        "zh-Hans": "肉饼(떡갈비)",
+        "zh-Hant": "肉餅(떡갈비)",
+        "th": "ต็อกกัลบี (เนื้อซี่โครงสับย่าง)",
+        "vi": "Tteokgalbi (chả sườn nướng)",
+        "id": "Tteokgalbi (patty iga panggang)",
+        "es": "Tteokgalbi (hamburguesa de costilla a la parrilla)",
+        "fr": "Tteokgalbi (galette de côtes grillée)",
+        "it": "Tteokgalbi (polpetta di costine alla griglia)",
+        "pt-BR": "Tteokgalbi (bolinho de costela grelhado)",
+        "de": "Tteokgalbi (gegrillte Rippchen-Frikadelle)",
+        "ru": "Тток-кальби (котлета из рёберного мяса)",
+        "cs": "Tokkalbi (grilovaný karbanátek z žeber)",
+        "pl": "Tteokgalbi (grillowany kotlet z żeberek)",
+        "el": "Τοκκάλμπι (ψητό μπιφτέκι από παϊδάκια)",
+        "tr": "Tteokgalbi (ızgara kaburga köftesi)",
+        "nl": "Tteokgalbi (gegrilde ribburger)",
+        "da": "Tteokgalbi (grillet ribbenbøf)",
+        "nb": "Tteokgalbi (grillet ribbekake)",
+        "sv": "Tteokgalbi (grillad revbensbiff)",
+        "fi": "Tteokgalbi (grillattu kylkipihvi)"
+      },
+      "notes": {
+        "ko": [
+          "문을 열 때부터 돼지 뼈와 고기로 만든 떡갈비로 손님을 모았다.",
+          "매운 양념은 쓰지 않는다.",
+          "떡갈비는 고기가 부드럽고, 특제 소스가 더해져 맛이 깊다."
+        ],
+        "en": [
+          "From the start it drew customers with tteokgalbi made from pork bones and meat.",
+          "No spicy seasoning is used.",
+          "The meat of the tteokgalbi is tender, and the house sauce gives it depth."
+        ],
+        "ja": [
+          "開店当初から、豚の骨と肉で作るトッカルビで客を集めてきた。",
+          "辛い薬味は使わない。",
+          "トッカルビは肉がやわらかく、特製ソースが加わって深い味わいになる。"
+        ],
+        "zh-Hans": [
+          "开业之初就靠猪骨和猪肉做的肉饼吸引了食客。",
+          "不用辣味调料。",
+          "肉饼肉质软嫩，加上特制酱汁，味道醇厚。"
+        ],
+        "zh-Hant": [
+          "開業之初就靠豬骨和豬肉做的肉餅吸引了食客。",
+          "不用辣味調料。",
+          "肉餅肉質軟嫩，加上特製醬汁，味道醇厚。"
+        ],
+        "th": [
+          "ตั้งแต่เปิดร้านก็ดึงลูกค้าด้วยต็อกกัลบีที่ทำจากกระดูกและเนื้อหมู",
+          "ไม่ใช้เครื่องปรุงรสเผ็ด",
+          "ต็อกกัลบีเนื้อนุ่ม และซอสสูตรเฉพาะทำให้รสชาติลึก"
+        ],
+        "vi": [
+          "Ngay từ khi mở cửa, quán đã thu hút khách bằng tteokgalbi làm từ xương và thịt heo.",
+          "Quán không dùng gia vị cay.",
+          "Thịt tteokgalbi mềm, thêm nước sốt đặc chế nên vị đậm sâu."
+        ],
+        "id": [
+          "Sejak awal buka, tempat ini menarik pelanggan dengan tteokgalbi dari tulang dan daging babi.",
+          "Bumbu pedas tidak dipakai.",
+          "Daging tteokgalbi-nya lembut, dan saus khasnya memberi rasa yang dalam."
+        ],
+        "es": [
+          "Desde su apertura atrajo clientes con un tteokgalbi hecho de hueso y carne de cerdo.",
+          "No se usa condimento picante.",
+          "La carne del tteokgalbi es tierna, y la salsa de la casa le da profundidad."
+        ],
+        "fr": [
+          "Dès l'ouverture, la maison a attiré les clients avec un tteokgalbi fait d'os et de viande de porc.",
+          "Aucun assaisonnement piquant n'est utilisé.",
+          "La viande du tteokgalbi est tendre, et la sauce maison lui donne de la profondeur."
+        ],
+        "it": [
+          "Fin dall'apertura ha attirato clienti con un tteokgalbi fatto di ossa e carne di maiale.",
+          "Non si usano condimenti piccanti.",
+          "La carne del tteokgalbi è tenera e la salsa della casa le dà profondità."
+        ],
+        "pt-BR": [
+          "Desde a abertura atraiu clientes com um tteokgalbi feito de osso e carne de porco.",
+          "Não se usa tempero picante.",
+          "A carne do tteokgalbi é macia, e o molho da casa lhe dá profundidade."
+        ],
+        "de": [
+          "Von Anfang an lockte das Lokal mit Tteokgalbi aus Schweineknochen und -fleisch.",
+          "Scharfe Würze wird nicht verwendet.",
+          "Das Fleisch des Tteokgalbi ist zart, und die Haussoße gibt ihm Tiefe."
+        ],
+        "ru": [
+          "С самого открытия сюда шли за тток-кальби из свиных костей и мяса.",
+          "Острые приправы не используют.",
+          "Мясо тток-кальби нежное, а фирменный соус придаёт глубину вкуса."
+        ],
+        "cs": [
+          "Od otevření lákal hosty na tokkalbi z vepřových kostí a masa.",
+          "Pálivé koření se nepoužívá.",
+          "Maso tokkalbi je měkké a domácí omáčka mu dodává hloubku."
+        ],
+        "pl": [
+          "Od otwarcia przyciągał gości tteokgalbi z wieprzowych kości i mięsa.",
+          "Nie używa się ostrych przypraw.",
+          "Mięso tteokgalbi jest miękkie, a firmowy sos nadaje mu głębi."
+        ],
+        "el": [
+          "Από το άνοιγμά του τραβούσε πελάτες με τοκκάλμπι από χοιρινά κόκαλα και κρέας.",
+          "Δεν χρησιμοποιούνται καυτερά καρυκεύματα.",
+          "Το κρέας του τοκκάλμπι είναι τρυφερό και η σάλτσα του μαγαζιού του δίνει βάθος."
+        ],
+        "tr": [
+          "Açıldığı günden beri domuz kemiği ve etinden yapılan tteokgalbi ile müşteri çekti.",
+          "Acı baharat kullanılmaz.",
+          "Tteokgalbi'nin eti yumuşaktır, özel sos ona derinlik katar."
+        ],
+        "nl": [
+          "Vanaf de opening trok de zaak klanten met tteokgalbi van varkensbot en -vlees.",
+          "Pittige kruiden worden niet gebruikt.",
+          "Het vlees van de tteokgalbi is mals en de huissaus geeft het diepte."
+        ],
+        "da": [
+          "Fra åbningen trak stedet gæster med tteokgalbi lavet af svineben og -kød.",
+          "Der bruges ikke stærk krydring.",
+          "Kødet i tteokgalbi er mørt, og husets sauce giver dybde."
+        ],
+        "nb": [
+          "Fra åpningen trakk stedet gjester med tteokgalbi laget av svinebein og -kjøtt.",
+          "Det brukes ikke sterk krydring.",
+          "Kjøttet i tteokgalbi er mørt, og husets saus gir dybde."
+        ],
+        "sv": [
+          "Redan från öppningen lockade stället gäster med tteokgalbi gjord på grisben och griskött.",
+          "Stark kryddning används inte.",
+          "Köttet i tteokgalbi är mört och husets sås ger djup."
+        ],
+        "fi": [
+          "Avajaisista asti paikka houkutteli asiakkaita sianluista ja -lihasta tehdyllä tteokgalbilla.",
+          "Tulisia mausteita ei käytetä.",
+          "Tteokgalbin liha on mureaa, ja talon kastike antaa makuun syvyyttä."
+        ]
+      },
+      "sources": [
+        "https://m.etnews.com/20251016000166",
+        "https://www.ktriptips.com/kor/food/133461"
+      ]
+    },
+    {
+      "id": "gwangju-yeongan-banjeom",
+      "language": "ko",
+      "name": {
+        "en": "Yeongan Banjeom",
+        "ko": "영안반점"
+      },
+      "city": {
+        "ko": "광주",
+        "en": "Gwangju",
+        "ja": "光州",
+        "zh-Hans": "光州",
+        "zh-Hant": "光州",
+        "th": "กวางจู",
+        "vi": "Gwangju",
+        "id": "Gwangju",
+        "es": "Gwangju",
+        "fr": "Gwangju",
+        "it": "Gwangju",
+        "pt-BR": "Gwangju",
+        "de": "Gwangju",
+        "ru": "Кванджу",
+        "cs": "Kwangdžu",
+        "pl": "Gwangju",
+        "el": "Γκουάνγκτζου",
+        "tr": "Gwangju",
+        "nl": "Gwangju",
+        "da": "Gwangju",
+        "nb": "Gwangju",
+        "sv": "Gwangju",
+        "fi": "Gwangju"
+      },
+      "cuisine": {
+        "ko": "한국식 중화요리",
+        "en": "Korean-Chinese",
+        "ja": "韓国式中華料理",
+        "zh-Hans": "韩式中餐",
+        "zh-Hant": "韓式中餐",
+        "th": "อาหารจีนสไตล์เกาหลี",
+        "vi": "Món Hoa kiểu Hàn",
+        "id": "Masakan Tionghoa ala Korea",
+        "es": "Cocina chino-coreana",
+        "fr": "Cuisine sino-coréenne",
+        "it": "Cucina cino-coreana",
+        "pt-BR": "Culinária sino-coreana",
+        "de": "Koreanisch-chinesische Küche",
+        "ru": "Корейско-китайская кухня",
+        "cs": "Korejsko-čínská kuchyně",
+        "pl": "Kuchnia koreańsko-chińska",
+        "el": "Κορεατοκινεζική κουζίνα",
+        "tr": "Kore usulü Çin mutfağı",
+        "nl": "Koreaans-Chinese keuken",
+        "da": "Koreansk-kinesisk mad",
+        "nb": "Koreansk-kinesisk mat",
+        "sv": "Koreansk-kinesisk mat",
+        "fi": "Korealais-kiinalainen keittiö"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "전남광주통합특별시 동구 충장로 45-13",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3,
+      "axes": {},
+      "confidence": "low",
+      "signature": {
+        "ko": "짜장면",
+        "en": "Jjajangmyeon (black bean noodles)",
+        "ja": "ジャージャー麺",
+        "zh-Hans": "炸酱面",
+        "zh-Hant": "炸醬麵",
+        "th": "จาจังมยอน (บะหมี่ซอสถั่วดำ)",
+        "vi": "Mì tương đen (jjajangmyeon)",
+        "id": "Jjajangmyeon (mi saus kedelai hitam)",
+        "es": "Jjajangmyeon (fideos con salsa de soja negra)",
+        "fr": "Jjajangmyeon (nouilles à la sauce de soja noire)",
+        "it": "Jjajangmyeon (noodles con salsa di soia nera)",
+        "pt-BR": "Jjajangmyeon (macarrão com molho de soja preta)",
+        "de": "Jjajangmyeon (Nudeln in schwarzer Bohnensoße)",
+        "ru": "Чачжанмён (лапша с соусом из чёрных бобов)",
+        "cs": "Džadžangmjon (nudle s omáčkou z černých fazolí)",
+        "pl": "Jjajangmyeon (makaron z sosem z czarnej fasoli)",
+        "el": "Τζατζανγκμιόν (νουντλς με σάλτσα μαύρης σόγιας)",
+        "tr": "Jjajangmyeon (siyah fasulye soslu erişte)",
+        "nl": "Jjajangmyeon (noedels met zwarte bonensaus)",
+        "da": "Jjajangmyeon (nudler med sort bønnesauce)",
+        "nb": "Jjajangmyeon (nudler med svart bønnesaus)",
+        "sv": "Jjajangmyeon (nudlar med svart bönsås)",
+        "fi": "Jjajangmyeon (nuudelit mustapapukastikkeessa)"
+      },
+      "notes": {
+        "ko": [
+          "해물 짬뽕밥은 여러 해물과 버섯, 채소, 양념을 넣어 끓인다.",
+          "소고기 · 버섯 · 잣 · 과일 같은 재료로 만든 소스를 부어 먹는 탕수육은 바삭하다.",
+          "사천식으로 매운 짜장면도 별미다."
+        ],
+        "en": [
+          "The seafood jjamppong rice is simmered with assorted seafood, mushrooms, vegetables and seasoning.",
+          "The sweet-and-sour pork, eaten with a sauce made from beef, mushrooms, pine nuts and fruit, is crisp.",
+          "A Sichuan-style spicy jjajangmyeon is another specialty."
+        ],
+        "ja": [
+          "海鮮チャンポンご飯は、さまざまな魚介にキノコ、野菜、薬味を入れて煮込む。",
+          "牛肉・キノコ・松の実・果物などで作ったソースをかけて食べるタンスユク(酢豚)はサクサクしている。",
+          "四川風の辛いジャージャー麺も名物だ。"
+        ],
+        "zh-Hans": [
+          "海鲜炒码饭用多种海鲜加蘑菇、蔬菜和调料煮成。",
+          "淋上用牛肉、蘑菇、松子、水果等做的酱汁来吃的糖醋肉口感酥脆。",
+          "四川风味的辣炸酱面也是一绝。"
+        ],
+        "zh-Hant": [
+          "海鮮炒碼飯用多種海鮮加蘑菇、蔬菜和調料煮成。",
+          "淋上用牛肉、蘑菇、松子、水果等做的醬汁來吃的糖醋肉口感酥脆。",
+          "四川風味的辣炸醬麵也是一絕。"
+        ],
+        "th": [
+          "ข้าวจัมปงทะเลต้มกับอาหารทะเลหลายชนิด เห็ด ผัก และเครื่องปรุง",
+          "หมูทอดเปรี้ยวหวานราดซอสที่ทำจากเนื้อวัว เห็ด เมล็ดสน และผลไม้ มีเนื้อกรอบ",
+          "จาจังมยอนเผ็ดสไตล์เสฉวนก็เป็นของเด็ด"
+        ],
+        "vi": [
+          "Cơm jjamppong hải sản được nấu với nhiều loại hải sản, nấm, rau và gia vị.",
+          "Thịt chiên chua ngọt, ăn kèm sốt làm từ thịt bò, nấm, hạt thông và trái cây, giòn rụm.",
+          "Mì tương đen cay kiểu Tứ Xuyên cũng là món đặc sắc."
+        ],
+        "id": [
+          "Nasi jjamppong seafood dimasak dengan aneka hasil laut, jamur, sayuran, dan bumbu.",
+          "Babi asam manis yang disiram saus dari daging sapi, jamur, kacang pinus, dan buah terasa renyah.",
+          "Jjajangmyeon pedas ala Sichuan juga menjadi andalan."
+        ],
+        "es": [
+          "El arroz jjamppong de marisco se cuece con mariscos variados, setas, verduras y condimentos.",
+          "El cerdo agridulce, que se come con una salsa de ternera, setas, piñones y fruta, es crujiente.",
+          "El jjajangmyeon picante al estilo de Sichuan es otra especialidad."
+        ],
+        "fr": [
+          "Le riz jjamppong aux fruits de mer mijote avec divers fruits de mer, champignons, légumes et assaisonnement.",
+          "Le porc aigre-doux, servi avec une sauce au bœuf, champignons, pignons et fruits, est croustillant.",
+          "Le jjajangmyeon épicé à la sichuanaise est une autre spécialité."
+        ],
+        "it": [
+          "Il riso jjamppong ai frutti di mare cuoce con frutti di mare misti, funghi, verdure e condimenti.",
+          "Il maiale in agrodolce, da mangiare con una salsa di manzo, funghi, pinoli e frutta, è croccante.",
+          "Anche il jjajangmyeon piccante in stile Sichuan è una specialità."
+        ],
+        "pt-BR": [
+          "O arroz jjamppong de frutos do mar é cozido com frutos do mar variados, cogumelos, legumes e temperos.",
+          "O porco agridoce, comido com um molho de carne bovina, cogumelos, pinoli e frutas, é crocante.",
+          "O jjajangmyeon apimentado ao estilo de Sichuan é outra especialidade."
+        ],
+        "de": [
+          "Der Meeresfrüchte-Jjamppong-Reis wird mit verschiedenen Meeresfrüchten, Pilzen, Gemüse und Gewürzen gekocht.",
+          "Das süßsaure Schweinefleisch, das mit einer Soße aus Rindfleisch, Pilzen, Pinienkernen und Obst gegessen wird, ist knusprig.",
+          "Auch das scharfe Jjajangmyeon nach Sichuan-Art ist eine Spezialität."
+        ],
+        "ru": [
+          "Рис чамппон с морепродуктами варят с разными морепродуктами, грибами, овощами и приправами.",
+          "Свинина в кисло-сладком соусе из говядины, грибов, кедровых орехов и фруктов — хрустящая.",
+          "Острый чачжанмён по-сычуаньски — тоже фирменное блюдо."
+        ],
+        "cs": [
+          "Rýže čamppong s mořskými plody se vaří s různými plody moře, houbami, zeleninou a kořením.",
+          "Sladkokyselé vepřové, které se jí s omáčkou z hovězího, hub, piniových oříšků a ovoce, je křupavé.",
+          "Specialitou je i pálivé džadžangmjon na sečuánský způsob."
+        ],
+        "pl": [
+          "Ryż jjamppong z owocami morza gotuje się z różnymi owocami morza, grzybami, warzywami i przyprawami.",
+          "Wieprzowina w sosie słodko-kwaśnym, jedzona z sosem z wołowiny, grzybów, orzeszków piniowych i owoców, jest chrupiąca.",
+          "Specjałem jest też ostre jjajangmyeon po syczuańsku."
+        ],
+        "el": [
+          "Το ρύζι τζαμπόνγκ με θαλασσινά βράζει με διάφορα θαλασσινά, μανιτάρια, λαχανικά και καρυκεύματα.",
+          "Το γλυκόξινο χοιρινό, που τρώγεται με σάλτσα από μοσχάρι, μανιτάρια, κουκουνάρι και φρούτα, είναι τραγανό.",
+          "Ειδικότητα είναι και το πικάντικο τζατζανγκμιόν σε στιλ Σετσουάν."
+        ],
+        "tr": [
+          "Deniz ürünlü jjamppong pilavı çeşitli deniz ürünleri, mantar, sebze ve baharatla pişirilir.",
+          "Dana eti, mantar, çam fıstığı ve meyveyle yapılan sosla yenen tatlı-ekşi domuz eti çıtırdır.",
+          "Sichuan usulü acı jjajangmyeon da bir başka özel lezzettir."
+        ],
+        "nl": [
+          "De jjamppong-rijst met zeevruchten wordt getrokken met diverse zeevruchten, paddenstoelen, groenten en kruiden.",
+          "Het zoetzure varkensvlees, gegeten met een saus van rundvlees, paddenstoelen, pijnboompitten en fruit, is krokant.",
+          "De pittige jjajangmyeon op Sichuan-wijze is een andere specialiteit."
+        ],
+        "da": [
+          "Jjamppong-ris med skaldyr koges med forskellige skaldyr, svampe, grøntsager og krydderier.",
+          "Den sursøde svinekød, der spises med en sauce af oksekød, svampe, pinjekerner og frugt, er sprød.",
+          "Den stærke jjajangmyeon på Sichuan-maner er en anden specialitet."
+        ],
+        "nb": [
+          "Jjamppong-ris med sjømat kokes med ulike sjømatslag, sopp, grønnsaker og krydder.",
+          "Den søtsure svinekjøttretten, som spises med en saus av oksekjøtt, sopp, pinjekjerner og frukt, er sprø.",
+          "Den sterke jjajangmyeon på Sichuan-vis er en annen spesialitet."
+        ],
+        "sv": [
+          "Jjamppong-ris med skaldjur kokas med olika skaldjur, svamp, grönsaker och kryddor.",
+          "Det sötsura fläskköttet, som äts med en sås av nötkött, svamp, pinjenötter och frukt, är krispigt.",
+          "Den starka jjajangmyeon på Sichuan-vis är en annan specialitet."
+        ],
+        "fi": [
+          "Äyriäis-jjamppong-riisi keitetään erilaisten äyriäisten, sienten, vihannesten ja mausteiden kanssa.",
+          "Hapanimelä porsas, joka syödään naudanlihasta, sienistä, pinjansiemenistä ja hedelmistä tehdyn kastikkeen kanssa, on rapea.",
+          "Myös Sichuanin tapaan tulinen jjajangmyeon on erikoisuus."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/132878",
+        "https://dh.aks.ac.kr/~gwangju/wiki/index.php/%EC%98%81%EC%95%88%EB%B0%98%EC%A0%90",
+        "https://www.gjdream.com/news/articleView.html?idxno=601230"
+      ]
+    },
+    {
+      "id": "gwangju-gungjeon-bakery",
+      "language": "ko",
+      "name": {
+        "en": "Gungjeon Bakery",
+        "ko": "궁전제과"
+      },
+      "city": {
+        "ko": "광주",
+        "en": "Gwangju",
+        "ja": "光州",
+        "zh-Hans": "光州",
+        "zh-Hant": "光州",
+        "th": "กวางจู",
+        "vi": "Gwangju",
+        "id": "Gwangju",
+        "es": "Gwangju",
+        "fr": "Gwangju",
+        "it": "Gwangju",
+        "pt-BR": "Gwangju",
+        "de": "Gwangju",
+        "ru": "Кванджу",
+        "cs": "Kwangdžu",
+        "pl": "Gwangju",
+        "el": "Γκουάνγκτζου",
+        "tr": "Gwangju",
+        "nl": "Gwangju",
+        "da": "Gwangju",
+        "nb": "Gwangju",
+        "sv": "Gwangju",
+        "fi": "Gwangju"
+      },
+      "cuisine": {
+        "ko": "광주 향토 빵집",
+        "en": "Gwangju heritage bakery",
+        "ja": "光州の老舗ベーカリー",
+        "zh-Hans": "光州老字号面包店",
+        "zh-Hant": "光州老字號麵包店",
+        "th": "ร้านเบเกอรี่เก่าแก่ของกวางจู",
+        "vi": "Tiệm bánh lâu đời của Gwangju",
+        "id": "Toko roti legendaris Gwangju",
+        "es": "Panadería tradicional de Gwangju",
+        "fr": "Boulangerie historique de Gwangju",
+        "it": "Panetteria storica di Gwangju",
+        "pt-BR": "Padaria tradicional de Gwangju",
+        "de": "Traditionsbäckerei aus Gwangju",
+        "ru": "Старинная пекарня Кванджу",
+        "cs": "Tradiční pekárna z Kwangdžu",
+        "pl": "Tradycyjna piekarnia z Gwangju",
+        "el": "Παραδοσιακό αρτοποιείο του Γκουάνγκτζου",
+        "tr": "Gwangju'nun köklü fırını",
+        "nl": "Traditionele bakkerij uit Gwangju",
+        "da": "Traditionelt bageri i Gwangju",
+        "nb": "Tradisjonelt bakeri i Gwangju",
+        "sv": "Traditionellt bageri i Gwangju",
+        "fi": "Gwangjun perinteinen leipomo"
+      },
+      "symbol": "birthday.cake",
+      "address": "광주 동구 충장로 93-6",
+      "latitude": 35.1477475,
+      "longitude": 126.9175733,
+      "family": "sweet",
+      "depth": 3,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3,
+        "heaviness": 3,
+        "acidity": 1
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "나비파이",
+        "en": "Butterfly pie (nabi pie)",
+        "ja": "ナビパイ(蝶の形のパイ)",
+        "zh-Hans": "蝴蝶酥(나비파이)",
+        "zh-Hant": "蝴蝶酥(나비파이)",
+        "th": "พายผีเสื้อ (นาบีพาย)",
+        "vi": "Bánh bướm (nabi pie)",
+        "id": "Pai kupu-kupu (nabi pie)",
+        "es": "Pastel mariposa (nabi pie)",
+        "fr": "Palmier papillon (nabi pie)",
+        "it": "Sfogliatina a farfalla (nabi pie)",
+        "pt-BR": "Torta borboleta (nabi pie)",
+        "de": "Schmetterlingsgebäck (Nabi-Pie)",
+        "ru": "Слойка «бабочка» (наби-пай)",
+        "cs": "Motýlkové pečivo (nabi pie)",
+        "pl": "Ciastko motylek (nabi pie)",
+        "el": "Πίτα πεταλούδα (nabi pie)",
+        "tr": "Kelebek milföy (nabi pie)",
+        "nl": "Vlinderkoekje (nabi pie)",
+        "da": "Sommerfuglekage (nabi pie)",
+        "nb": "Sommerfuglkake (nabi pie)",
+        "sv": "Fjärilsbakelse (nabi pie)",
+        "fi": "Perhosleivos (nabi pie)"
+      },
+      "notes": {
+        "ko": [
+          "나비가 날개를 편 모양의 페이스트리로, 반죽을 펴고 접어 촘촘한 층을 만든다.",
+          "결이 살아 있어 입안에서 바스러지고, 달콤한 설탕 시럽 맛이 남는다.",
+          "전자레인지에 20초쯤 데우면 설탕 코팅과 버터 향이 짙어지고 쫄깃해진다.",
+          "바게트 속을 파내고 달걀 샐러드를 채운 공룡알 빵은 묵직하고 든든하다."
+        ],
+        "en": [
+          "A pastry shaped like a butterfly with spread wings, its dough rolled and folded into tight layers.",
+          "The flaky layers shatter in the mouth, leaving the taste of sweet sugar syrup.",
+          "Warmed in a microwave for about 20 seconds, the sugar coating and butter come through more strongly and it turns chewy.",
+          "The dinosaur-egg bread, a baguette hollowed out and filled with egg salad, is dense and filling."
+        ],
+        "ja": [
+          "羽を広げた蝶の形のペストリーで、生地をのばしては折り、きめ細かい層を作る。",
+          "層がはっきりしていて口の中でほろほろと崩れ、甘い砂糖シロップの味が残る。",
+          "電子レンジで20秒ほど温めると、砂糖のコーティングとバターの香りが増し、もっちりした食感になる。",
+          "バゲットの中身をくり抜いて卵サラダを詰めた恐竜の卵パンは、ずっしりとして食べごたえがある。"
+        ],
+        "zh-Hans": [
+          "形似展翅蝴蝶的酥皮点心，面团反复擀开折叠，形成细密的层次。",
+          "层次分明，入口酥碎，留下甜甜的糖浆味。",
+          "用微波炉加热约20秒，糖衣和黄油香更浓，口感变得有嚼劲。",
+          "把法棍掏空、填满鸡蛋沙拉的恐龙蛋面包，分量扎实，很能饱腹。"
+        ],
+        "zh-Hant": [
+          "形似展翅蝴蝶的酥皮點心，麵團反覆擀開折疊，形成細密的層次。",
+          "層次分明，入口酥碎，留下甜甜的糖漿味。",
+          "用微波爐加熱約20秒，糖衣和奶油香更濃，口感變得有嚼勁。",
+          "把法棍挖空、填滿雞蛋沙拉的恐龍蛋麵包，分量紮實，很能飽腹。"
+        ],
+        "th": [
+          "เพสทรีรูปผีเสื้อกางปีก รีดแป้งแล้วพับซ้ำจนเป็นชั้นละเอียด",
+          "ชั้นแป้งกรอบร่วนในปาก และทิ้งรสหวานของน้ำเชื่อมไว้",
+          "อุ่นในไมโครเวฟราว 20 วินาที น้ำตาลเคลือบและกลิ่นเนยจะชัดขึ้นและเนื้อจะหนึบ",
+          "ขนมปังไข่ไดโนเสาร์ที่คว้านบาแก็ตแล้วอัดสลัดไข่ไว้แน่น หนักแน่นและอิ่มท้อง"
+        ],
+        "vi": [
+          "Bánh ngàn lớp hình con bướm dang cánh, bột được cán rồi gấp nhiều lần thành các lớp mỏng khít.",
+          "Các lớp bánh vỡ vụn trong miệng, để lại vị ngọt của siro đường.",
+          "Hâm trong lò vi sóng khoảng 20 giây, lớp đường phủ và mùi bơ đậm hơn, bánh trở nên dai.",
+          "Bánh trứng khủng long, bánh mì baguette khoét ruột nhồi salad trứng, đặc ruột và no lâu."
+        ],
+        "id": [
+          "Pastri berbentuk kupu-kupu yang membentangkan sayap, adonannya digiling dan dilipat menjadi lapisan rapat.",
+          "Lapisannya rapuh dan hancur di mulut, meninggalkan rasa sirup gula yang manis.",
+          "Dihangatkan di microwave sekitar 20 detik, lapisan gula dan aroma mentega makin terasa dan teksturnya jadi kenyal.",
+          "Roti telur dinosaurus, baguette yang dikeruk lalu diisi salad telur, padat dan mengenyangkan."
+        ],
+        "es": [
+          "Un hojaldre con forma de mariposa de alas abiertas, cuya masa se estira y se pliega en capas apretadas.",
+          "Las capas se deshacen en la boca y dejan el sabor dulce del almíbar de azúcar.",
+          "Calentado unos 20 segundos en el microondas, el glaseado de azúcar y la mantequilla se intensifican y se vuelve elástico.",
+          "El pan huevo de dinosaurio, una baguette vaciada y rellena de ensalada de huevo, es contundente y sacia."
+        ],
+        "fr": [
+          "Une pâtisserie feuilletée en forme de papillon aux ailes déployées, dont la pâte est étalée et pliée en couches serrées.",
+          "Les feuillets se brisent en bouche et laissent un goût de sirop de sucre.",
+          "Réchauffé une vingtaine de secondes au micro-ondes, l'enrobage de sucre et le beurre ressortent davantage et la texture devient moelleuse.",
+          "Le pain œuf de dinosaure, une baguette évidée et garnie de salade d'œufs, est dense et rassasiant."
+        ],
+        "it": [
+          "Una sfoglia a forma di farfalla ad ali aperte, con l'impasto steso e ripiegato in strati fitti.",
+          "Gli strati si sbriciolano in bocca e lasciano il sapore dolce dello sciroppo di zucchero.",
+          "Scaldata per circa 20 secondi al microonde, la glassa di zucchero e il burro si fanno più intensi e diventa gommosa.",
+          "Il pane uovo di dinosauro, una baguette svuotata e farcita di insalata di uova, è sostanzioso e sazia."
+        ],
+        "pt-BR": [
+          "Um folhado em forma de borboleta de asas abertas, com a massa aberta e dobrada em camadas finas e justas.",
+          "As camadas se desfazem na boca e deixam o sabor doce da calda de açúcar.",
+          "Aquecido uns 20 segundos no micro-ondas, a cobertura de açúcar e a manteiga ficam mais intensas e a textura fica elástica.",
+          "O pão ovo de dinossauro, uma baguete escavada e recheada com salada de ovo, é pesado e sustenta."
+        ],
+        "de": [
+          "Ein Blätterteiggebäck in Form eines Schmetterlings mit ausgebreiteten Flügeln; der Teig wird ausgerollt und zu dichten Schichten gefaltet.",
+          "Die Schichten zerbröseln im Mund und hinterlassen den süßen Geschmack von Zuckersirup.",
+          "Etwa 20 Sekunden in der Mikrowelle erwärmt, treten Zuckerglasur und Butter stärker hervor und es wird zäh-weich.",
+          "Das Dinosaurier-Ei-Brot, ein ausgehöhltes Baguette mit Eiersalat, ist kompakt und sättigend."
+        ],
+        "ru": [
+          "Слоёное изделие в форме бабочки с раскрытыми крыльями: тесто раскатывают и складывают в плотные слои.",
+          "Слои рассыпаются во рту, оставляя вкус сладкого сахарного сиропа.",
+          "Если подогреть в микроволновке секунд 20, сахарная глазурь и масло чувствуются сильнее, а текстура становится тянущейся.",
+          "Хлеб «яйцо динозавра» — выдолбленный багет с яичным салатом — плотный и сытный."
+        ],
+        "cs": [
+          "Listové pečivo ve tvaru motýla s roztaženými křídly; těsto se rozválí a skládá do hustých vrstev.",
+          "Vrstvy se v ústech drolí a zanechávají sladkou chuť cukrového sirupu.",
+          "Po zhruba 20 sekundách v mikrovlnce vynikne cukrová poleva i máslo a pečivo zvláční.",
+          "Chléb dinosauří vejce, vydlabaná bageta plněná vajíčkovým salátem, je hutný a sytý."
+        ],
+        "pl": [
+          "Ciastko francuskie w kształcie motyla z rozpostartymi skrzydłami; ciasto rozwałkowuje się i składa w gęste warstwy.",
+          "Warstwy kruszą się w ustach, zostawiając słodki smak syropu cukrowego.",
+          "Podgrzane przez około 20 sekund w mikrofalówce nabiera mocniejszego smaku cukrowej polewy i masła oraz staje się ciągnące.",
+          "Chleb jajo dinozaura, wydrążona bagietka nadziewana sałatką jajeczną, jest zwarty i sycący."
+        ],
+        "el": [
+          "Σφολιάτα σε σχήμα πεταλούδας με ανοιχτά φτερά· η ζύμη ανοίγεται και διπλώνεται σε πυκνές στρώσεις.",
+          "Οι στρώσεις θρυμματίζονται στο στόμα και αφήνουν τη γεύση γλυκού σιροπιού ζάχαρης.",
+          "Ζεσταμένη περίπου 20 δευτερόλεπτα στον φούρνο μικροκυμάτων, η επικάλυψη ζάχαρης και το βούτυρο δυναμώνουν και γίνεται τσιχλωτή.",
+          "Το ψωμί αβγό δεινοσαύρου, μπαγκέτα σκαμμένη και γεμισμένη με αβγοσαλάτα, είναι συμπαγές και χορταστικό."
+        ],
+        "tr": [
+          "Kanatlarını açmış kelebek biçiminde bir milföy; hamur açılıp katlanarak sık katmanlar oluşturulur.",
+          "Katmanlar ağızda dağılır ve tatlı şeker şurubunun tadını bırakır.",
+          "Mikrodalgada yaklaşık 20 saniye ısıtılınca şeker kaplaması ve tereyağı daha belirgin olur, dokusu çiğnenir hâle gelir.",
+          "İçi oyulup yumurta salatasıyla doldurulmuş baget olan dinozor yumurtası ekmeği yoğun ve doyurucudur."
+        ],
+        "nl": [
+          "Een bladerdeeggebakje in de vorm van een vlinder met gespreide vleugels; het deeg wordt uitgerold en gevouwen tot dichte lagen.",
+          "De lagen verkruimelen in de mond en laten de zoete smaak van suikersiroop achter.",
+          "Ongeveer 20 seconden opgewarmd in de magnetron komen de suikerlaag en de boter sterker naar voren en wordt het taai-zacht.",
+          "Het dinosaurus-eibrood, een uitgeholde baguette gevuld met eiersalade, is stevig en vullend."
+        ],
+        "da": [
+          "Et butterdejsbagværk formet som en sommerfugl med udbredte vinger; dejen rulles ud og foldes til tætte lag.",
+          "Lagene smuldrer i munden og efterlader smagen af sød sukkersirup.",
+          "Varmet cirka 20 sekunder i mikrobølgeovnen træder sukkerglasuren og smørret tydeligere frem, og den bliver sej.",
+          "Dinosaurægbrødet, en udhulet baguette fyldt med æggesalat, er kompakt og mættende."
+        ],
+        "nb": [
+          "Et butterdeigsbakverk formet som en sommerfugl med utbredte vinger; deigen kjevles ut og brettes til tette lag.",
+          "Lagene smuldrer i munnen og etterlater smaken av søt sukkersirup.",
+          "Varmet rundt 20 sekunder i mikrobølgeovnen kommer sukkerglasuren og smøret tydeligere fram, og den blir seig.",
+          "Dinosaureggbrødet, en uthulet baguette fylt med eggesalat, er kompakt og mettende."
+        ],
+        "sv": [
+          "Ett smördegsbakverk format som en fjäril med utbredda vingar; degen kavlas ut och viks till täta lager.",
+          "Lagren smulas sönder i munnen och lämnar smaken av söt sockersirap.",
+          "Värmd cirka 20 sekunder i mikron framträder sockerglasyren och smöret tydligare och den blir seg.",
+          "Dinosaurieäggbrödet, en urholkad baguette fylld med äggsallad, är kompakt och mättande."
+        ],
+        "fi": [
+          "Siipensä levittäneen perhosen muotoinen lehtitaikinaleivonnainen; taikina kaulitaan ja taitetaan tiiviiksi kerroksiksi.",
+          "Kerrokset murenevat suussa ja jättävät makean sokerisiirapin maun.",
+          "Mikroaaltouunissa noin 20 sekuntia lämmitettynä sokerikuorrute ja voi maistuvat voimakkaammin ja rakenne muuttuu sitkeäksi.",
+          "Dinosaurusmunaleipä, koverrettu ja munasalaatilla täytetty patonki, on tuhti ja täyttävä."
+        ]
+      },
+      "sources": [
+        "https://dh.aks.ac.kr/~gwangju/wiki/index.php/%EA%B6%81%EC%A0%84%EC%A0%9C%EA%B3%BC",
+        "https://www.allurekorea.com/?p=319315",
+        "https://www.gqkorea.co.kr/?p=370735"
+      ]
+    }
+  ]
+}
