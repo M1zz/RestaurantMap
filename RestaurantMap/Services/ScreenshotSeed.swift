@@ -1,6 +1,7 @@
 #if DEBUG
 import Foundation
 import SwiftData
+import LeeoKit
 
 /// App Store 스크린샷용 (DEBUG 전용). `-screenshotScene <map|list|detail|taste|reviews>` 로 띄우면
 /// 저장소를 예시 식당으로 채우고 그 장면을 연다. 식당 이름은 기기 언어를 따른다.
@@ -18,7 +19,9 @@ enum ScreenshotScene: String {
         switch self {
         case .map, .mapcard, .settings, .paywall: 0
         // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
-        case .list, .detail, .reviews: 1
+        // 새 디자인을 켜지 않았으면 단골 후기는 제 탭에 있다
+        case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
+        case .list, .detail: 1
         case .taste: 3
         }
     }

@@ -18,6 +18,10 @@ struct ContentView: View {
     @State private var showsSalePaywall = false
     /// 지금 시트가 식당을 한 번이라도 열었는가 — 연 뒤에 사라졌으면 지운 것이라 오류 화면을 띄우지 않는다.
     @State private var openedRestaurant = false
+    /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 탭 넷(지도 · 목록 · 단골 후기 · 취향).
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
+    /// 나만 쓰기를 켜면 남의 후기를 보는 탭을 숨긴다 (→ 설정). 새 디자인에서는 도장첩이 그 줄을 숨긴다.
+    @AppStorage(RegularReviews.privateKey) private var isPrivate = false
 
     var body: some View {
         // 방금 지운 식당이 질의가 새로 고쳐지기 전 한 박자 남아 있을 수 있다. 지워진 모델을 읽으면 죽으므로 여기서 한 번 거른다.
@@ -34,9 +38,22 @@ struct ContentView: View {
             // 도장첩 — 단골 후기는 이 안에서 한 번에 들어간다 (탭은 지도 · 도장첩 · 취향 셋)
             FoldTab { RestaurantListView(restaurants: restaurants) }
                 .tabItem {
-                    Label("도장첩", systemImage: "seal")
+                    if newDesign {
+                        Label("도장첩", systemImage: "seal")
+                    } else {
+                        Label("목록", systemImage: "list.bullet")
+                    }
                 }
                 .tag(1)
+
+            // 지금 화면 (새 디자인을 켜지 않았을 때): 단골 후기가 탭에 선다
+            if !newDesign && !isPrivate {
+                FoldTab { ReviewFeedView(restaurants: restaurants) }
+                    .tabItem {
+                        Label("단골 후기", systemImage: "heart.text.square")
+                    }
+                    .tag(2)
+            }
 
             TasteProfileView()
                 .tabItem {
@@ -77,8 +94,15 @@ struct ContentView: View {
         }
         // 펴면 시스템 탭바 대신 고르는 쪽 판 바닥에 막대가 선다. 취향은 결과 쪽에 서 있다.
         #if !os(macOS)
-        .foldTabBar(items: FoldTabs.items, selected: selectedTab == 3 ? 1 : selectedTab) { selectedTab = $0 }
+        .foldTabBar(items: FoldTabs.items(newDesign: newDesign, isPrivate: isPrivate), selected: selectedTab == 3 ? 1 : selectedTab) { selectedTab = $0 }
         #endif
+        // 단골 후기 탭이 사라지면(나만 쓰기 · 새 디자인 켬) 그 탭에 서 있지 않게
+        .onChange(of: isPrivate) { _, hidden in
+            if hidden, selectedTab == 2 { selectedTab = 0 }
+        }
+        .onChange(of: newDesign) { _, isOn in
+            if isOn, selectedTab == 2 { selectedTab = 1 }
+        }
         .onChange(of: fold.isUnfolded, initial: true) { _, unfolded in
             // 취향 탭에 있다가 펴면 목록으로. 취향은 결과 쪽 판에 그대로 보인다.
             if unfolded, selectedTab == 3 { selectedTab = 1 }

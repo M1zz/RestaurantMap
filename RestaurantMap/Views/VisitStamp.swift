@@ -67,6 +67,31 @@ extension VisitStamp {
     }
 }
 
+/// 지금 화면(새 디자인을 켜지 않았을 때)의 도장: 나의 미슐랭에 오른 집은 오른쪽 위에 순위가 붙는다.
+/// 새 디자인을 모두에게 내는 배포에서 지운다.
+struct LegacyRankedStamp: View {
+    let restaurant: Restaurant
+    var rank: Int? = nil
+    var size: CGFloat = 40
+
+    var body: some View {
+        VisitStamp(restaurant: restaurant, size: size)
+            .accessibilityHidden(true)
+            .overlay(alignment: .topTrailing) {
+                if let rank {
+                    Text(verbatim: "\(rank)")
+                        .font(.system(size: size * 0.3, weight: .heavy, design: .rounded))
+                        .foregroundStyle(.black)
+                        .frame(width: size * 0.44, height: size * 0.44)
+                        .background(.star, in: Circle())
+                        .overlay(Circle().stroke(.background, lineWidth: 1.5))
+                        .offset(x: size * 0.14, y: -size * 0.14)
+                        .accessibilityHidden(true)
+                }
+            }
+    }
+}
+
 /// 단골까지의 도장 칸 — 네 번이면 단골이라는 규칙(`Regular.regularDays`) 그대로. 옆 글이 같은 말을 하므로 그림으로만 둔다.
 struct StampDots: View {
     var days: Int
@@ -155,11 +180,12 @@ struct StampTodayLabel: View {
 
 extension View {
     /// 묶음 사이를 좁게. 맥의 목록에는 이 설정이 없다.
-    @ViewBuilder func compactSections() -> some View {
+    /// (`isOn` 이 거짓이면 그대로 — 새 디자인을 켜지 않은 지금 화면.)
+    @ViewBuilder func compactSections(_ isOn: Bool = true) -> some View {
         #if os(macOS)
         self
         #else
-        listSectionSpacing(.compact)
+        listSectionSpacing(isOn ? .compact : .default)
         #endif
     }
 

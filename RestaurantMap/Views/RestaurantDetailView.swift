@@ -24,6 +24,8 @@ struct RestaurantDetailView: View {
     @State private var composingReview = false
     /// "길찾기" 를 누르면 지도 앱을 고른다.
     @State private var showingDirections = false
+    /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 절을 모두 편 한 장.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     @Environment(\.dynamicTypeSize) private var typeSize
     /// Apple 지도에서 찾은 이 가게 — 영업시간 · 전화가 든 장소 카드를 띄운다. 못 찾았으면 nil.
     @State private var place: MKMapItem?
@@ -66,45 +68,9 @@ struct RestaurantDetailView: View {
 
     private var content: some View {
         NavigationStack {
-            Form {
-                headerSection
-                if !isUnvisited { stampBoardSection }
-
-                // 응원 부탁 — 이미 Pro 인 사람에게만, 방문 기록을 꽤 쌓아 온 때 드물게(방문을 남기고 돌아온 자리)
-                if purchases.tier == .pro {
-                    Section {
-                        LeeoTipAskSlot<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar,
-                                                          reached: RestaurantMapTipMoments.reachedNow(in: allRestaurants))
-                            .listRowInsets(EdgeInsets())
-                            .listRowBackground(Color.clear)
-                    }
-                }
-
-                if isEditing {
-                    // 편집: 고칠 칸을 이 자리에 펼친다
-                    basicInfoSection
-                    notesSection
-                } else {
-                    foldedSection
-                }
-
-                Section {
-                    Button(role: .destructive) {
-                        showingDeleteAlert = true
-                    } label: {
-                        Label("식당 삭제", systemImage: "trash")
-                            .frame(maxWidth: .infinity)
-                    }
-                }
-                .listRowBackground(Color.card)
+            Group {
+                if newDesign { stampForm } else { legacyForm }
             }
-            .compactSections()
-            .paperBackground()
-            .safeAreaInset(edge: .bottom, spacing: 0) {
-                if !isEditing { bottomBar }
-            }
-            // 큰 이름은 맨 위 칸이 보여 준다
-            .navigationTitle(Text(verbatim: ""))
             .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -163,6 +129,223 @@ struct RestaurantDetailView: View {
             }
             // 편집 중에 닫아도 고친 것이 남게
             .onDisappear { modelContext.saveNow() }
+        }
+    }
+
+    /// 새 디자인: 맨 위 이름 · 도장판 · 접어 둔 절 · 아래 고정 단추.
+    private var stampForm: some View {
+        Form {
+            headerSection
+            if !isUnvisited { stampBoardSection }
+
+            // 응원 부탁 — 이미 Pro 인 사람에게만, 방문 기록을 꽤 쌓아 온 때 드물게(방문을 남기고 돌아온 자리)
+            if purchases.tier == .pro {
+                Section {
+                    LeeoTipAskSlot<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar,
+                                                      reached: RestaurantMapTipMoments.reachedNow(in: allRestaurants))
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
+                }
+            }
+
+            if isEditing {
+                // 편집: 고칠 칸을 이 자리에 펼친다
+                basicInfoSection
+                notesSection
+            } else {
+                foldedSection
+            }
+
+            Section {
+                Button(role: .destructive) {
+                    showingDeleteAlert = true
+                } label: {
+                    Label("식당 삭제", systemImage: "trash")
+                        .frame(maxWidth: .infinity)
+                }
+            }
+            .listRowBackground(Color.card)
+        }
+        .compactSections()
+        .paperBackground()
+        .safeAreaInset(edge: .bottom, spacing: 0) {
+            if !isEditing { bottomBar }
+        }
+        // 큰 이름은 맨 위 칸이 보여 준다
+        .navigationTitle(Text(verbatim: ""))
+    }
+
+    // MARK: 지금 화면 (새 디자인을 켜지 않았을 때)
+    // 새 디자인을 모두에게 내는 배포에서 이 묶음과 `newDesign` 갈래를 지운다.
+
+    /// 절을 접지 않고 한 화면에 차례로 편 짜임: 단골 인정 · 점수 · 맛 · 메뉴 · 방문 기록 · 기본 정보 · 메모 · 위치.
+    private var legacyForm: some View {
+        Form {
+            if !restaurant.isWishlist {
+                regularSection
+                ScoreSection(restaurant: restaurant,
+                             signatureRank: allRestaurants.signatureRanks()[restaurant.persistentModelID],
+                             signatureTitle: SignatureList.title(signatureName))
+                TasteShiftSection(restaurant: restaurant)
+                gourmetSection
+                tasteSection
+                shareSection
+            }
+
+            // 응원 부탁 — 이미 Pro 인 사람에게만, 방문 기록을 꽤 쌓아 온 때 드물게(방문을 남기고 돌아온 자리)
+            if purchases.tier == .pro {
+                Section {
+                    LeeoTipAskSlot<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar,
+                                                      reached: RestaurantMapTipMoments.reachedNow(in: allRestaurants))
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.clear)
+                }
+            }
+
+            // 메뉴 목록
+            Section {
+                NavigationLink(destination: MenuListView(restaurant: restaurant)) {
+                    HStack {
+                        Image(systemName: "fork.knife.circle.fill")
+                            .foregroundStyle(.stampText)
+                        Text("메뉴 관리")
+                        Spacer()
+                        if let menuCount = restaurant.menus?.count, menuCount > 0 {
+                            Text("\(menuCount)개")
+                                .font(.body)
+                                .foregroundStyle(.secondary)
+                        }
+                    }
+                }
+
+                // 또 시킬 메뉴 — 다음에 와서 바로 본다
+                let again = (restaurant.menus ?? []).filter { !$0.isDeleted && $0.wouldOrderAgain == true }
+                    .sorted { $0.displayRating > $1.displayRating }
+                if !again.isEmpty {
+                    VStack(alignment: .leading, spacing: 4) {
+                        ReorderLabel(again: true)
+                            .foregroundStyle(.stampText)
+                        Text(again.map(\.name).formatted(.list(type: .and)))
+                            .font(.body)
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            } header: {
+                Text("메뉴")
+            }
+
+            visitsSection
+            basicInfoSection
+            notesSection
+            legacyLocationSection
+
+            Section {
+                Button(role: .destructive) {
+                    showingDeleteAlert = true
+                } label: {
+                    HStack {
+                        Spacer()
+                        Text("식당 삭제")
+                        Spacer()
+                    }
+                }
+            }
+        }
+        .paperBackground()
+        .navigationTitle(restaurant.name)
+    }
+
+    /// 지도 · 영업시간 · 지도 앱마다 한 줄씩.
+    private var legacyLocationSection: some View {
+        Section("위치") {
+            // 지도에 찍을 수 없는 좌표(가져온 파일 · 옛 백업)면 지도를 그리지 않는다 — 잘못된 영역은 예외로 죽는다
+            if restaurant.coordinate.isMappable {
+                Map(initialPosition: .region(MKCoordinateRegion(
+                    center: restaurant.coordinate,
+                    span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
+                ))) {
+                    Annotation(restaurant.name, coordinate: restaurant.coordinate) {
+                        ZStack {
+                            Circle()
+                                .fill(.stamp)
+                                .frame(width: 30, height: 30)
+                            Image(systemName: "fork.knife")
+                                .foregroundStyle(.white)
+                                .font(.system(size: 14))
+                        }
+                    }
+                }
+                .frame(height: 200)
+                .listRowInsets(EdgeInsets())
+            }
+
+            hoursRow
+
+            Button {
+                openInAppleMaps()
+            } label: {
+                HStack {
+                    Image(systemName: "map")
+                        .foregroundStyle(.stampText)
+                    Text("Apple 지도에서 열기")
+                    Spacer()
+                    Image(systemName: "arrow.up.right.square")
+                }
+            }
+
+            // 그 나라 사람들이 쓰는 지도 앱 — 영업시간 · 리뷰가 거기 다 있다. 나라를 모르면 모두.
+            if area == .korea || area == .unknown {
+                Button {
+                    openInKakaoMap()
+                } label: {
+                    HStack {
+                        Text(verbatim: "🗺️")
+                        Text("카카오맵에서 열기")
+                        Spacer()
+                        Image(systemName: "arrow.up.right.square")
+                    }
+                }
+
+                Button {
+                    openInNaverMap()
+                } label: {
+                    HStack {
+                        Text(verbatim: "🧭")
+                        Text("네이버맵에서 열기")
+                        Spacer()
+                        Image(systemName: "arrow.up.right.square")
+                    }
+                }
+            }
+
+            if area == .mainlandChina || area == .unknown {
+                Button {
+                    PlaceHours.openInAmap(name: restaurant.name, coordinate: restaurant.coordinate)
+                } label: {
+                    HStack {
+                        Image(systemName: "map.circle")
+                            .foregroundStyle(.stampText)
+                        Text("고더 지도(高德地图)에서 열기")
+                        Spacer()
+                        Image(systemName: "arrow.up.right.square")
+                    }
+                }
+            }
+
+            if area == .elsewhere || area == .unknown {
+                Button {
+                    PlaceHours.openInGoogleMaps(name: restaurant.name, address: restaurant.address,
+                                                coordinate: restaurant.coordinate)
+                } label: {
+                    HStack {
+                        Image(systemName: "globe")
+                            .foregroundStyle(.stampText)
+                        Text("Google 지도에서 열기")
+                        Spacer()
+                        Image(systemName: "arrow.up.right.square")
+                    }
+                }
+            }
         }
     }
 

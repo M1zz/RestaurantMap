@@ -70,11 +70,18 @@ private struct FoldRestaurantResult: View {
 #if !os(macOS)
 enum FoldTabs {
     /// 펼쳤을 때 고르는 쪽 판 바닥에 서는 칸. 취향(3)은 결과 쪽에 서므로 빠진다. 단골 후기는 도장첩 안에 있다.
-    static var items: [FoldTabBar<Int>.Item] {
-        [
+    /// 새 디자인을 켜지 않았으면 지금 화면대로 목록 · 단골 후기(나만 쓰기면 빠진다)가 선다.
+    static func items(newDesign: Bool, isPrivate: Bool) -> [FoldTabBar<Int>.Item] {
+        if newDesign {
+            return [
+                .init(value: 0, title: String(localized: "지도"), symbol: "map"),
+                .init(value: 1, title: String(localized: "도장첩"), symbol: "seal"),
+            ]
+        }
+        return [
             .init(value: 0, title: String(localized: "지도"), symbol: "map"),
-            .init(value: 1, title: String(localized: "도장첩"), symbol: "seal"),
-        ]
+            .init(value: 1, title: String(localized: "목록"), symbol: "list.bullet"),
+        ] + (isPrivate ? [] : [.init(value: 2, title: String(localized: "단골 후기"), symbol: "heart.text.square")])
     }
 }
 #endif

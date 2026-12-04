@@ -17,6 +17,8 @@ import LeeoKit
 
 extension RestaurantMapSpec {
     static var roadmap: [LeeoRoadmapItem] {[
+        // 새 디자인(도장첩) 미리 써 보기 — 켠 사람만 새 화면을 본다. 모두에게 내는 배포에서 이 줄을 지운다.
+        .newDesign(),
         // MARK: 다음 업데이트에 들어가요
         .init(id: "regulars", status: .shipped("1.0.2"),
               title: NSLocalizedString("자주 가면 단골로 인정", comment: "Roadmap item: regulars are recognized by visits"),

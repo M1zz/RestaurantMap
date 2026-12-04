@@ -121,6 +121,8 @@ struct MapView: View {
     @State private var picked: Restaurant?
     /// 도장을 찍을(방문을 적을) 식당.
     @State private var stamping: Restaurant?
+    /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 핀을 누르면 바로 자세히, 주변 식당 단추가 떠 있다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     @State private var temporaryPin: CLLocationCoordinate2D?
     @State private var searchText = ""
     @State private var searchResults: [MKMapItem] = []
@@ -193,6 +195,15 @@ struct MapView: View {
     private func pick(_ restaurant: Restaurant) {
         guard !restaurant.isGone else { return }
         if foldPick?.show(restaurant, in: fold) == true { return }
+        guard newDesign else {
+            // 지금 화면: 목록과 함께 서 있으면 처음 누른 핀은 고르기만 한다 (목록이 그 식당으로 간다). 한 번 더 누르면 자세히.
+            if let focus, focus.wrappedValue != restaurant.persistentModelID {
+                focus.wrappedValue = restaurant.persistentModelID
+                return
+            }
+            openDetail(restaurant)
+            return
+        }
         focus?.wrappedValue = restaurant.persistentModelID
         withAnimation(reduceMotion ? nil : .snappy) { picked = restaurant }
     }
@@ -220,9 +231,11 @@ struct MapView: View {
 
     var body: some View {
         NavigationStack {
-            ZStack(alignment: .bottom) {
+            ZStack(alignment: newDesign ? .bottom : .bottomTrailing) {
                 mapView
-                if let picked, !picked.isGone {
+                if !newDesign {
+                    legacyFloatingButton
+                } else if let picked, !picked.isGone {
                     PickedRestaurantCard(
                         restaurant: picked,
                         onOpen: { openDetail(picked) },
@@ -241,10 +254,12 @@ struct MapView: View {
                 ToolbarItem(placement: .primaryAction) {
                     Menu {
                         // 주변 식당 보기 — 떠 있던 단추를 이 메뉴로 모았다
-                        Button {
-                            loadNearbyPlaces()
-                        } label: {
-                            Label("주변 식당 보기", systemImage: "fork.knife")
+                        if newDesign {
+                            Button {
+                                loadNearbyPlaces()
+                            } label: {
+                                Label("주변 식당 보기", systemImage: "fork.knife")
+                            }
                         }
 
                         // 저장된 식당만 보기 토글
@@ -366,7 +381,7 @@ struct MapView: View {
             #if DEBUG
             .onAppear {
                 switch ScreenshotScene.current {
-                case .mapcard: picked = restaurants.rankedRegulars().first
+                case .mapcard where newDesign: picked = restaurants.rankedRegulars().first
                 case .settings: showSettings = true
                 default: break
                 }
@@ -456,7 +471,7 @@ struct MapView: View {
             ForEach(savedPins) { restaurant in
                 Annotation(restaurant.name, coordinate: restaurant.coordinate) {
                     RestaurantPinView(restaurant: restaurant, rank: ranks[restaurant.persistentModelID],
-                                      isFocused: picked === restaurant
+                                      isFocused: (newDesign && picked === restaurant)
                                         || focus?.wrappedValue == restaurant.persistentModelID) {
                         pick(restaurant)
                     }
@@ -523,6 +538,30 @@ struct MapView: View {
             }
             showPOIDetail(item)
         }
+    }
+
+    // MARK: - 지금 화면 (새 디자인을 켜지 않았을 때)
+    // 새 디자인을 모두에게 내는 배포에서 이 묶음과 `newDesign` 갈래를 지운다.
+
+    /// 주변 식당 보기 — 지도 오른쪽 아래에 떠 있는 단추.
+    private var legacyFloatingButton: some View {
+        Button {
+            loadNearbyPlaces()
+        } label: {
+            ZStack {
+                Circle()
+                    .fill(.soy)
+                    .frame(width: 56, height: 56)
+                    .shadow(color: .black.opacity(0.3), radius: 8, x: 0, y: 4)
+
+                Image(systemName: "map")
+                    .font(.system(size: 24, weight: .semibold))
+                    .foregroundStyle(.cream)
+            }
+        }
+        .accessibilityLabel(Text("주변 식당 보기"))
+        .padding(.trailing, 16)
+        .padding(.bottom, 16)
     }
 
     // MARK: - Helper Methods
@@ -822,10 +861,39 @@ struct RestaurantPinView: View {
     var isFocused = false
     let onTap: () -> Void
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         // 지워진 식당의 핀이 한 박자 남아 다시 그려져도 모델을 읽지 않는다
-        if !restaurant.isGone { pin }
+        if !restaurant.isGone {
+            if newDesign { pin } else { legacyPin }
+        }
+    }
+
+    /// 지금 화면의 핀 (새 디자인을 켜지 않았을 때): 흰 테 · 나의 미슐랭 순위 · 책갈피.
+    /// 새 디자인을 모두에게 내는 배포에서 지운다.
+    private var legacyPin: some View {
+        // 지도 위라 흰 바탕과 그림자를 깐다.
+        LegacyRankedStamp(restaurant: restaurant, rank: rank, size: 40)
+            .background(.background, in: Circle())
+            .overlay(Circle().stroke(isFocused ? Color.accentColor : .white, lineWidth: isFocused ? 4 : 2))
+            .shadow(radius: 2)
+            .scaleEffect(isFocused ? 1.3 : 1)
+        // 색을 구별하기 어려우면 저장한 식당 핀에 책갈피를 달아 검색 결과 핀과 모양으로도 가른다
+        .overlay(alignment: .topTrailing) {
+            if differentiateWithoutColor && rank == nil {
+                Image(systemName: "bookmark.fill")
+                    .font(.caption2)
+                    .foregroundStyle(.white)
+                    .padding(3)
+                    .background(.black.opacity(0.7), in: Circle())
+                    .offset(x: 6, y: -6)
+            }
+        }
+        .accessibleTap(onTap)
+        .accessibilityLabel(Text(verbatim: restaurant.name))
+        .accessibilityAddTraits(isFocused ? .isSelected : [])
+        .accessibilityValue(rank.map { Text("나의 미슐랭 \($0)위") } ?? Text("저장한 식당"))
     }
 
     private var pin: some View {

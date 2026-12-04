@@ -129,6 +129,8 @@ struct RestaurantListView: View {
     @State private var signatureDraft = ""
     /// 나만 쓰기를 켜면 남의 후기로 가는 줄을 숨긴다 (→ 설정).
     @AppStorage(RegularReviews.privateKey) private var isPrivate = false
+    /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 묶음 넷으로 나눈 식당 목록.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "RestaurantList")
 
@@ -176,7 +178,9 @@ struct RestaurantListView: View {
         NavigationStack {
             List {
                 // 식당이 하나도 없으면 칸을 그리지 않는다 — 아래 덮개의 빈 화면 안내 하나만 보인다
-                if !restaurants.isEmpty {
+                if !restaurants.isEmpty, !newDesign {
+                    legacySections(shown: shown, ranks: ranks)
+                } else if !restaurants.isEmpty {
                     Section {
                         signatureCard
                         if !isPrivate { reviewsRow }
@@ -216,9 +220,9 @@ struct RestaurantListView: View {
                     .listRowBackground(Color.card)
                 }
             }
-            .compactSections()
+            .compactSections(newDesign)
             .paperBackground()
-            .navigationTitle(Text("도장첩", comment: "Tab and screen title: the user's stamp book of restaurants"))
+            .navigationTitle(newDesign ? Text("도장첩", comment: "Tab and screen title: the user's stamp book of restaurants") : Text("식당 목록"))
             .searchable(text: $searchText, prompt: Text("이름 · 동네 · 메뉴로 찾기"))
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
@@ -325,7 +329,7 @@ struct RestaurantListView: View {
                 }
             }
             #if DEBUG
-            .onAppear { if ScreenshotScene.current == .reviews { showingReviews = true } }
+            .onAppear { if newDesign, ScreenshotScene.current == .reviews { showingReviews = true } }
             #endif
         }
     }
@@ -445,6 +449,133 @@ struct RestaurantListView: View {
             .padding(.vertical, 8)
     }
 
+    // MARK: 지금 목록 (새 디자인을 켜지 않았을 때)
+    // 새 디자인을 모두에게 내는 배포에서 이 묶음과 `newDesign` 갈래를 지운다.
+
+    /// 내 이름을 건 맛집 · 나의 미슐랭 · 가본 곳 · 가볼 곳, 묶음 넷.
+    @ViewBuilder
+    private func legacySections(shown: [Restaurant], ranks: [PersistentIdentifier: Int]) -> some View {
+        let michelin = shown.filter { ranks[$0.persistentModelID] != nil }
+            .sorted { (ranks[$0.persistentModelID] ?? 99) < (ranks[$1.persistentModelID] ?? 99) }
+        let visited = sort.sorted(shown.filter { !$0.isWishlist && ranks[$0.persistentModelID] == nil })
+        let wishlist = sort.sorted(shown.filter(\.isWishlist))
+        // 내 이름을 건 맛집 — 순위는 거르기 전 전체에서, 보이는 것은 거른 것만
+        let shownIDs = Set(shown.map(\.persistentModelID))
+        let signature = restaurants.signaturePicks().enumerated()
+            .map { (rank: $0.offset + 1, restaurant: $0.element) }
+            .filter { shownIDs.contains($0.restaurant.persistentModelID) }
+
+        // 내 이름을 건 맛집 — 방문마다 매긴 100점 점수의 평균이 가장 높은 여섯 곳
+        Section {
+            if signature.isEmpty {
+                Text(isFiltering ? "찾는 식당이 없습니다" : "방문에 100점 점수를 매기면 평균이 가장 높은 여섯 곳이 여기 올라와요.")
+                    .foregroundStyle(.secondary)
+            } else {
+                ForEach(signature, id: \.restaurant.persistentModelID) { entry in
+                    SignatureRow(restaurant: entry.restaurant, rank: entry.rank)
+                        .contentShape(Rectangle())
+                        .accessibleTap { openDetail(entry.restaurant) }
+                }
+            }
+        } header: {
+            HStack {
+                Image(systemName: "signature")
+                    .foregroundStyle(.stampText)
+                    .accessibilityHidden(true)
+                Text(verbatim: SignatureList.title(signatureName))
+                Spacer()
+                Button("이름 붙이기") {
+                    signatureDraft = signatureName
+                    editingSignatureName = true
+                }
+                .font(.body)
+                .textCase(nil)
+            }
+            .font(.headline)
+        } footer: {
+            // 비었을 때는 본문이 같은 규칙을 이미 말한다
+            if !signature.isEmpty {
+                Text("다녀온 횟수와 상관없이, 내가 매긴 점수의 평균으로만 줄 세워요.")
+                    .font(.body)
+            }
+        }
+
+        // 나의 미슐랭 — 자주 간 집을 앱이 줄 세운다
+        Section {
+            if michelin.isEmpty {
+                legacyMichelinEmptyRow
+            } else {
+                rows(michelin, ranks: ranks)
+            }
+        } header: {
+            legacySectionHeader("나의 미슐랭", symbol: "crown.fill", tint: .starText, count: michelin.count)
+        } footer: {
+            // 단골집이 올라오면 줄이 규칙을 보여 준다
+            if michelin.isEmpty {
+                Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
+                    .font(.caption2)
+            }
+        }
+
+        Section {
+            if visited.isEmpty {
+                emptyRow(isFiltering ? "찾는 식당이 없습니다" : "아직 방문한 식당이 없습니다")
+            } else {
+                rows(visited, ranks: ranks)
+            }
+        } header: {
+            legacySectionHeader("가본 곳", symbol: "checkmark.circle.fill", tint: .stampText, count: visited.count)
+        }
+
+        Section {
+            if wishlist.isEmpty {
+                emptyRow(isFiltering ? "찾는 식당이 없습니다" : "아직 가보고 싶은 식당이 없습니다")
+            } else {
+                rows(wishlist, ranks: ranks)
+            }
+        } header: {
+            legacySectionHeader("가볼 곳", symbol: "star.circle.fill", tint: .subInk, count: wishlist.count)
+        }
+    }
+
+    /// 단골까지 가장 가까운 집 — 나의 미슐랭이 비어 있을 때 길을 보여 준다.
+    private var legacyClosestCandidate: Restaurant? {
+        restaurants.filter { !$0.isWishlist && !$0.regular.isRanked }
+            .max { $0.regular.days < $1.regular.days }
+    }
+
+    private func legacySectionHeader(_ title: LocalizedStringKey, symbol: String, tint: Color, count: Int) -> some View {
+        HStack {
+            Image(systemName: symbol)
+                .foregroundStyle(tint)
+                .accessibilityHidden(true)
+            Text(title)
+            Spacer()
+            Text("\(count)")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+        }
+        .font(.headline)
+    }
+
+    @ViewBuilder
+    private var legacyMichelinEmptyRow: some View {
+        if isFiltering {
+            emptyRow("찾는 식당이 없습니다")
+        } else if let candidate = legacyClosestCandidate, let hint = candidate.regular.nextStep {
+            VStack(alignment: .leading, spacing: 4) {
+                Text("아직 단골집이 없어요")
+                    .font(.subheadline)
+                Text(verbatim: "\(candidate.name) — \(hint)")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+            }
+            .padding(.vertical, 6)
+        } else {
+            emptyRow("아직 단골집이 없어요")
+        }
+    }
+
     private func delete(_ restaurant: Restaurant) {
         // 확인 창 · 결과 쪽 판이 지워질 식당을 쥐고 있지 않게 먼저 놓는다 (지운 뒤에 읽으면 죽는다)
         pendingDelete = nil
@@ -546,10 +677,94 @@ struct RestaurantRow: View {
     /// 나의 미슐랭 순위. 순위에 없으면 nil.
     var rank: Int? = nil
     @Environment(\.dynamicTypeSize) private var typeSize
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         // 지워진 식당의 줄이 한 박자 남아 다시 그려져도 모델을 읽지 않는다
-        if !restaurant.isGone { row }
+        if !restaurant.isGone {
+            if newDesign { row } else { legacyRow }
+        }
+    }
+
+    // MARK: 지금 줄 (새 디자인을 켜지 않았을 때) — 새 디자인을 모두에게 내는 배포에서 지운다.
+
+    /// 도장(+순위) + 이름 · 별점 + 딱지나 음식 종류 · 마지막 방문일 · 다녀온 날 수.
+    private var legacyRow: some View {
+        let regular = restaurant.regular
+        return HStack(spacing: 12) {
+            LegacyRankedStamp(restaurant: restaurant, rank: rank)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text(verbatim: legacyStampLabel(regular)))
+
+            VStack(alignment: .leading, spacing: 6) {
+                // 이름 + 별점
+                HStack {
+                    Text(restaurant.name)
+                        .font(.headline)
+
+                    Spacer()
+
+                    // 평균 별점 (소수점 표현)
+                    FractionalStarRatingView(rating: restaurant.averageRating)
+                }
+
+                // 도장이 말하지 못하는 딱지(다시 간 집 · 한때 단골, 없으면 음식 종류) + 마지막 방문일 + 다녀온 날 수
+                // (아주 큰 글씨에서는 위아래로)
+                AdaptiveStack(spacing: 8) {
+                    if regular.level == .returned || regular.isLapsed {
+                        RegularBadge(regular: regular)
+                    } else {
+                        Text(POICategoryMapper.displayName(restaurant.category.isEmpty ? "MKPOICategoryRestaurant" : restaurant.category))
+                            .font(.caption)
+                            .padding(.horizontal, 8)
+                            .padding(.vertical, 2)
+                            .background(.chip)
+                            .foregroundStyle(.subInk)
+                            .clipShape(Capsule())
+                    }
+
+                    Spacer()
+
+                    // 마지막 방문일
+                    if let lastVisit = restaurant.lastVisitDate {
+                        HStack(spacing: 2) {
+                            Image(systemName: "calendar")
+                                .font(.caption2)
+                                .accessibilityHidden(true)
+                            Text(lastVisit, format: .dateTime.month().day())
+                                .font(.caption)
+                        }
+                        .foregroundStyle(.secondary)
+                    }
+
+                    // 다녀온 날 수 — 도장에 숫자가 없는 인생 맛집 줄에서도 보이게 단골부터는 따로 적는다.
+                    if !restaurant.isWishlist && regular.level >= .regular {
+                        HStack(spacing: 2) {
+                            Image(systemName: "figure.walk")
+                                .font(.caption2)
+                                .accessibilityHidden(true)
+                            Text("\(regular.days)회")
+                                .font(.caption)
+                        }
+                        .foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        .padding(.vertical, 4)
+    }
+
+    /// 도장이 그림으로만 보이는 것(순위 · 단골 단계 · 1~3번의 횟수)을 VoiceOver 에 말로 전한다.
+    private func legacyStampLabel(_ regular: Regular) -> String {
+        var parts: [String] = []
+        if let rank { parts.append(String(localized: "\(rank)위")) }
+        if regular.level >= .regular {
+            // 한때 단골은 오른쪽 딱지가 말한다
+            if !regular.isLapsed { parts.append(regular.title) }
+        } else if !restaurant.isWishlist {
+            parts.append(String(localized: "\(regular.days)회"))
+        }
+        return parts.joined(separator: ", ")
     }
 
     private var row: some View {
