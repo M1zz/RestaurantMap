@@ -51,7 +51,7 @@ struct AddVisitView: View {
                         HStack(spacing: 8) {
                             ForEach(1...5, id: \.self) { index in
                                 Image(systemName: index <= rating ? "star.fill" : "star")
-                                    .foregroundStyle(index <= rating ? .yellow : .gray)
+                                    .foregroundStyle(index <= rating ? .starText : .stampRing)
                                     .font(.system(size: 28))
                                     .accessibleStar(index, rating: rating) {
                                         rating = index
@@ -76,7 +76,7 @@ struct AddVisitView: View {
                                     Text(menu.name)
                                     if menu.isSignature {
                                         Image(systemName: "crown.fill")
-                                            .foregroundStyle(.yellow)
+                                            .foregroundStyle(.starText)
                                     }
                                 }
                                 .tag(menu as MenuItem?)
@@ -299,7 +299,7 @@ struct GourmetInputSection: View {
                 VStack(alignment: .leading, spacing: 8) {
                     HStack(spacing: 6) {
                         Image(systemName: criterion.symbol)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(.stampText)
                             .accessibilityHidden(true)
                         Text(verbatim: criterion.title)
                             .font(.subheadline.weight(.semibold))
@@ -311,7 +311,7 @@ struct GourmetInputSection: View {
                         ForEach(1...5, id: \.self) { score in
                             let isOn = score <= (values[criterion] ?? 0)
                             Circle()
-                                .fill(isOn ? Color.orange : Color.gray.opacity(0.2))
+                                .fill(isOn ? Color.stamp : Color.gray.opacity(0.2))
                                 .frame(width: 30, height: 30)
                                 .overlay {
                                     Text(verbatim: "\(score)")

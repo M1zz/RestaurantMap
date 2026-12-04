@@ -382,7 +382,7 @@ private struct StoreUnavailableView: View {
         VStack(spacing: 16) {
             Image(systemName: "externaldrive.badge.exclamationmark")
                 .font(.system(size: 56))
-                .foregroundStyle(.orange)
+                .foregroundStyle(.stampText)
                 .accessibilityHidden(true)
             Text("기록을 열지 못했어요")
                 .font(.title2.weight(.semibold))

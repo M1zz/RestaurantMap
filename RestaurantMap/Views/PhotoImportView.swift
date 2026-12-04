@@ -203,7 +203,7 @@ struct PhotoImportView: View {
                 .font(.headline)
                 .foregroundStyle(.white)
                 .frame(width: 28, height: 28)
-                .background(Color.orange, in: Circle())
+                .background(Color.stamp, in: Circle())
             Text(text)
         }
     }
@@ -310,7 +310,7 @@ struct PhotoImportView: View {
                                 .foregroundStyle(value.chosen == nil ? .secondary : .primary)
                             if let chosen = value.chosen, existing(for: chosen) != nil {
                                 Text("이미 저장한 식당 — 방문으로 더해요")
-                                    .foregroundStyle(.green)
+                                    .foregroundStyle(.stampText)
                             }
                         }
                         Spacer()

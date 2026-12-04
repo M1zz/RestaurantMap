@@ -2,15 +2,15 @@
 //  VisitStamp.swift
 //  인생 맛집
 //
-//  식당 앞에 서는 동그란 표시 — 음식 종류가 아니라 **얼마나 자주 갔는지**를 보여 준다.
-//  커피 쿠폰 도장판처럼 읽힌다: 갈 때마다 테두리가 한 칸씩 차고, 네 칸이 다 차면 하트가 된다.
+//  이 앱에서 식당은 **도장**으로 남는다. 붉은색은 인주(내가 보증한 것), 노란 별은 인생 맛집이다.
+//  지도 핀 · 도장첩 줄 · 식당 자세히가 모두 이 도장 하나를 쓴다.
 //
-//   · 가볼 곳      책갈피 (아직 안 가 봄)
-//   · 1~3번        테두리가 1/4 씩 차고, 가운데에 다녀온 횟수
-//   · 단골         꽉 찬 분홍 원에 하트
-//   · 인생 맛집    꽉 찬 금빛 원에 왕관
-//   · 한때 단골    회색 원에 하트
-//  나의 미슐랭에 오른 집은 오른쪽 위에 순위가 붙는다.
+//   · 인생 맛집    간장색 원 + 붉은 테 + 가운데 노란 별
+//   · 다녀온 곳    카드색 원 + 붉은 테 + 다녀온 횟수
+//   · 가볼 곳      회색 테 + 책갈피
+//
+//  색은 에셋(Stamp · StampText · Star · StarText · Soy · Cream · Paper · Card · Chip · Ink · SubInk · StampRing)에 있고
+//  기본 · 고대비 · 다크 · 다크 고대비 값을 따로 가진다.
 //
 
 import SwiftUI
@@ -20,60 +20,188 @@ struct VisitStamp: View {
     var level: RegularLevel
     var isLapsed = false
     var isWishlist = false
-    var rank: Int? = nil
     var size: CGFloat = 40
 
-    private var fill: AnyShapeStyle {
-        if isLapsed { return AnyShapeStyle(Color.gray.gradient) }
-        return level == .lifetime ? AnyShapeStyle(Color.orange.gradient) : AnyShapeStyle(Color.pink.gradient)
-    }
+    private var isLifetime: Bool { level == .lifetime && !isLapsed && !isWishlist }
 
     var body: some View {
         ZStack {
             if isWishlist {
-                Circle().fill(.orange.opacity(0.15))
+                Circle().fill(.card)
+                Circle().strokeBorder(.stampRing, lineWidth: max(size * 0.08, 1.5))
                 Image(systemName: "bookmark.fill")
-                    .font(.system(size: size * 0.42))
-                    .foregroundStyle(.orange)
-            } else if level >= .regular {
-                Circle().fill(fill)
-                Image(systemName: level == .lifetime && !isLapsed ? "crown.fill" : "heart.fill")
+                    .font(.system(size: size * 0.4))
+                    .foregroundStyle(.subInk)
+            } else if isLifetime {
+                Circle().fill(.soy)
+                Circle().strokeBorder(.stamp, lineWidth: max(size * 0.09, 2))
+                Image(systemName: "star.fill")
                     .font(.system(size: size * 0.44))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(.star)
             } else {
-                // 도장판: 네 번이면 단골. 빈 테두리 위에 다녀온 만큼만 칠한다.
-                Circle().fill(.pink.opacity(0.08))
-                Circle().inset(by: size * 0.05)
-                    .stroke(.gray.opacity(0.25), lineWidth: size * 0.09)
-                Circle().inset(by: size * 0.05)
-                    .trim(from: 0, to: CGFloat(min(max(days, 0), Regular.regularDays)) / CGFloat(Regular.regularDays))
-                    .stroke(.pink, style: StrokeStyle(lineWidth: size * 0.09, lineCap: .round))
-                    .rotationEffect(.degrees(-90))
-                Text(verbatim: "\(days)")
-                    .font(.system(size: size * 0.4, weight: .bold, design: .rounded))
-                    .foregroundStyle(.pink)
+                Circle().fill(.card)
+                Circle().strokeBorder(.stampText, lineWidth: max(size * 0.08, 2))
+                Text(verbatim: days > 99 ? "99+" : "\(days)")
+                    .font(.system(size: size * (days > 99 ? 0.3 : days > 9 ? 0.38 : 0.46), weight: .heavy, design: .rounded))
+                    .foregroundStyle(.stampText)
             }
         }
         .frame(width: size, height: size)
-        .overlay(alignment: .topTrailing) {
-            if let rank {
-                Text(verbatim: "\(rank)")
-                    .font(.system(size: size * 0.3, weight: .heavy, design: .rounded))
-                    .foregroundStyle(.black)
-                    .frame(width: size * 0.44, height: size * 0.44)
-                    .background(.yellow, in: Circle())
-                    .overlay(Circle().stroke(.background, lineWidth: 1.5))
-                    .offset(x: size * 0.14, y: -size * 0.14)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: label))
+    }
+
+    /// VoiceOver 가 읽는 말: "인생 맛집" · "3회" · "가볼 곳".
+    private var label: String {
+        if isWishlist { return RestaurantListType.wishlist.displayName }
+        if isLifetime { return RegularLevel.lifetime.title }
+        return String(localized: "\(days)회")
+    }
+}
+
+extension VisitStamp {
+    init(restaurant: Restaurant, size: CGFloat = 40) {
+        let regular = restaurant.regular
+        self.init(days: regular.days, level: regular.level, isLapsed: regular.isLapsed,
+                  isWishlist: restaurant.isWishlist, size: size)
+    }
+}
+
+/// 단골까지의 도장 칸 — 네 번이면 단골이라는 규칙(`Regular.regularDays`) 그대로. 옆 글이 같은 말을 하므로 그림으로만 둔다.
+struct StampDots: View {
+    var days: Int
+    var total = Regular.regularDays
+    var size: CGFloat = 12
+
+    var body: some View {
+        HStack(spacing: size * 0.35) {
+            ForEach(0..<total, id: \.self) { index in
+                InkDot(isOn: index < days, size: size)
             }
         }
         .accessibilityHidden(true)
     }
 }
 
-extension VisitStamp {
-    init(restaurant: Restaurant, rank: Int? = nil, size: CGFloat = 40) {
-        let regular = restaurant.regular
-        self.init(days: regular.days, level: regular.level, isLapsed: regular.isLapsed,
-                  isWishlist: restaurant.isWishlist, rank: rank, size: size)
+/// 찍힌 도장 한 칸(붉은 원) 또는 빈 칸(회색 테).
+struct InkDot: View {
+    var isOn: Bool
+    var size: CGFloat
+
+    var body: some View {
+        Group {
+            if isOn {
+                Circle().fill(.stamp)
+            } else {
+                Circle().strokeBorder(.stampRing, lineWidth: max(size * 0.1, 1.5))
+            }
+        }
+        .frame(width: size, height: size)
+    }
+}
+
+// MARK: - 단추
+
+/// 주요 단추 — 인주 바탕에 흰 글자. 다크에서도 같은 색이라 글자 대비가 깨지지 않는다.
+struct StampButtonStyle: ButtonStyle {
+    @Environment(\.isEnabled) private var isEnabled
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.headline)
+            .multilineTextAlignment(.center)
+            .foregroundStyle(.white)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 12)
+            .frame(maxWidth: .infinity, minHeight: 50)
+            .background(.stamp, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .opacity(isEnabled ? (configuration.isPressed ? 0.8 : 1) : 0.45)
+            .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+    }
+}
+
+/// 작은 단추 — 옅은 칸 바탕에 글자색.
+struct QuietButtonStyle: ButtonStyle {
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.subheadline.weight(.semibold))
+            .multilineTextAlignment(.center)
+            .foregroundStyle(.ink)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 10)
+            .frame(maxWidth: .infinity, minHeight: 44)
+            .background(.chip, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .opacity(configuration.isPressed ? 0.7 : 1)
+            .contentShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+    }
+}
+
+extension ButtonStyle where Self == StampButtonStyle {
+    static var stamp: StampButtonStyle { StampButtonStyle() }
+}
+
+extension ButtonStyle where Self == QuietButtonStyle {
+    static var quiet: QuietButtonStyle { QuietButtonStyle() }
+}
+
+/// "오늘 다녀왔어요 · 도장 찍기" — 지도 카드와 식당 자세히가 같이 쓰는 주요 단추의 글.
+struct StampTodayLabel: View {
+    var body: some View {
+        Text("오늘 다녀왔어요 · 도장 찍기", comment: "Primary button: log a visit today (adds a stamp)")
+    }
+}
+
+// MARK: - 바탕
+
+extension View {
+    /// 묶음 사이를 좁게. 맥의 목록에는 이 설정이 없다.
+    @ViewBuilder func compactSections() -> some View {
+        #if os(macOS)
+        self
+        #else
+        listSectionSpacing(.compact)
+        #endif
+    }
+
+    /// 목록 · 폼의 바탕을 한지색으로.
+    func paperBackground() -> some View {
+        scrollContentBackground(.hidden).background(Color.paper)
+    }
+}
+
+// MARK: - 줄바꿈하는 가로 줄
+
+/// 도장판처럼, 한 줄에 다 안 들어가면 다음 줄로 넘긴다.
+struct FlowLayout: Layout {
+    var spacing: CGFloat = 6
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let rows = arrange(subviews, width: proposal.width ?? .infinity)
+        return CGSize(width: proposal.width ?? rows.width, height: rows.height)
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        let rows = arrange(subviews, width: bounds.width)
+        for (index, point) in rows.points.enumerated() {
+            subviews[index].place(at: CGPoint(x: bounds.minX + point.x, y: bounds.minY + point.y), proposal: .unspecified)
+        }
+    }
+
+    private func arrange(_ subviews: Subviews, width: CGFloat) -> (points: [CGPoint], width: CGFloat, height: CGFloat) {
+        var points: [CGPoint] = []
+        var x: CGFloat = 0, y: CGFloat = 0, rowHeight: CGFloat = 0, widest: CGFloat = 0
+        for subview in subviews {
+            let size = subview.sizeThatFits(.unspecified)
+            if x > 0, x + size.width > width {
+                x = 0
+                y += rowHeight + spacing
+                rowHeight = 0
+            }
+            points.append(CGPoint(x: x, y: y))
+            x += size.width + spacing
+            rowHeight = max(rowHeight, size.height)
+            widest = max(widest, x - spacing)
+        }
+        return (points, widest, y + rowHeight)
     }
 }

@@ -36,7 +36,7 @@ struct AddCustomCategoryView: View {
                             Text(icon)
                                 .font(.system(size: 40))
                                 .frame(width: 50, height: 50)
-                                .background(selectedIcon == icon ? Color.blue.opacity(0.2) : Color.clear)
+                                .background(selectedIcon == icon ? Color.stampText.opacity(0.2) : Color.clear)
                                 .cornerRadius(8)
                                 .accessibleTap {
                                     selectedIcon = icon

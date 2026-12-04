@@ -38,6 +38,7 @@ struct TasteProfileView: View {
                 if !report.favorites.isEmpty { favoritesSection(report) }
                 insightSection(report)
             }
+            .paperBackground()
             .navigationTitle("취향")
             .sheet(item: $opened) { RestaurantDetailView(restaurant: $0) }
             .paywall(for: $paywallFeature)
@@ -216,7 +217,7 @@ struct TasteMapView: View {
     /// 판: 가운데 십자선과 네 끝의 말.
     private func board(inset: CGFloat) -> some View {
         ZStack {
-            RoundedRectangle(cornerRadius: 16).fill(.teal.opacity(0.06))
+            RoundedRectangle(cornerRadius: 16).fill(.stamp.opacity(0.06))
             GeometryReader { geo in
                 Path { path in
                     path.move(to: CGPoint(x: geo.size.width / 2, y: inset / 2))
@@ -224,7 +225,7 @@ struct TasteMapView: View {
                     path.move(to: CGPoint(x: inset / 2, y: geo.size.height / 2))
                     path.addLine(to: CGPoint(x: geo.size.width - inset / 2, y: geo.size.height / 2))
                 }
-                .stroke(.teal.opacity(0.25), style: StrokeStyle(lineWidth: 1, dash: [4, 4]))
+                .stroke(.stamp.opacity(0.25), style: StrokeStyle(lineWidth: 1, dash: [4, 4]))
             }
             VStack {
                 Text(verbatim: TasteAxis.kick.high)
@@ -268,16 +269,16 @@ struct TasteMapMarker: View {
         ZStack {
             switch kind {
             case .record:
-                Circle().fill(.teal.gradient)
+                Circle().fill(.stamp)
                 Image(systemName: "person.fill")
                     .font(.system(size: size * 0.5))
                     .foregroundStyle(.white)
             case .guess:
                 Circle().fill(.background)
-                Circle().strokeBorder(.teal, style: StrokeStyle(lineWidth: max(size * 0.08, 1.5), dash: [3, 2]))
+                Circle().strokeBorder(.stampText, style: StrokeStyle(lineWidth: max(size * 0.08, 1.5), dash: [3, 2]))
                 Image(systemName: "person")
                     .font(.system(size: size * 0.45))
-                    .foregroundStyle(.teal)
+                    .foregroundStyle(.stampText)
             }
         }
         .frame(width: size, height: size)

@@ -41,7 +41,7 @@ struct PaywallView: View {
                     PlanComparisonTable()
                     if let message = purchases.failureMessage, !purchases.products.isEmpty {
                         Label(message, systemImage: "exclamationmark.triangle")
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(.stampText)
                     }
                     legal
                 }
@@ -50,6 +50,7 @@ struct PaywallView: View {
                 .frame(maxWidth: .infinity)
             }
             .inlineNavigationTitle()
+            .background(Color.paper)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("나중에") { dismiss() }
@@ -214,8 +215,7 @@ struct PaywallView: View {
                 Text(title)
             }
         }
-        .buttonStyle(.borderedProminent)
-        .controlSize(.large)
+        .buttonStyle(.stamp)
         .disabled(purchases.isWorking || product == nil)
     }
 
@@ -293,7 +293,7 @@ struct PaywallView: View {
             .padding(16)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background {
-                shape.fill(Color.secondaryBackground)
+                shape.fill(Color.card)
                 shape.strokeBorder(highlighted ? Color.accentColor : .clear, lineWidth: 2)
             }
     }
@@ -450,7 +450,7 @@ struct PlanTermPicker: View {
                 .padding(.vertical, 8)
                 .background(
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .fill(selected ? Color.accentColor.opacity(0.12) : Color.tertiaryBackground)
+                        .fill(selected ? Color.accentColor.opacity(0.12) : Color.chip)
                 )
                 .overlay(
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
@@ -539,7 +539,7 @@ struct PlanComparisonTable: View {
             }
         }
         .padding(16)
-        .background(Color.secondaryBackground, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .background(Color.card, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
     }
 
     private var tierTitles: [String] { RestaurantTier.allCases.map(\.title) }

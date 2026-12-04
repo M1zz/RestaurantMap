@@ -97,7 +97,7 @@ struct MenuDetailView: View {
                         if menuItem.isSignature {
                             HStack {
                                 Image(systemName: "crown.fill")
-                                    .foregroundStyle(.yellow)
+                                    .foregroundStyle(.starText)
                                 Text("대표 메뉴")
                                     .fontWeight(.medium)
                             }
@@ -117,7 +117,7 @@ struct MenuDetailView: View {
                             HStack(spacing: 4) {
                                 Image(systemName: "star.fill")
                                     .font(.caption)
-                                    .foregroundStyle(.yellow)
+                                    .foregroundStyle(.starText)
                                 Text(String(format: "%.1f", menuItem.averageRating))
                                     .fontWeight(.medium)
                             }
@@ -246,7 +246,7 @@ struct MenuVisitRowView: View {
                 HStack(spacing: 2) {
                     ForEach(0..<5) { index in
                         Image(systemName: index < visit.rating ? "star.fill" : "star")
-                            .foregroundStyle(index < visit.rating ? .yellow : .gray)
+                            .foregroundStyle(index < visit.rating ? .starText : .stampRing)
                             .font(.system(size: 12))
                     }
                 }
@@ -267,7 +267,7 @@ struct MenuVisitRowView: View {
                     Text("맛 평가됨")
                         .font(.caption2)
                 }
-                .foregroundStyle(.green)
+                .foregroundStyle(.stampText)
             }
         }
         .padding(.vertical, 4)
@@ -311,7 +311,7 @@ struct MenuRatingPicker: View {
         HStack(spacing: 8) {
             ForEach(1...5, id: \.self) { index in
                 Image(systemName: index <= rating ? "star.fill" : "star")
-                    .foregroundStyle(index <= rating ? .yellow : .gray)
+                    .foregroundStyle(index <= rating ? .starText : .stampRing)
                     .font(.system(size: 28))
                     .accessibleStar(index, rating: rating) {
                         rating = rating == index ? 0 : index
@@ -342,7 +342,7 @@ struct ReorderPicker: View {
                 .padding(.vertical, 6)
         }
         .buttonStyle(.bordered)
-        .tint(selected ? (option ? .green : .orange) : .gray)
+        .tint(selected ? .stampText : .gray)
         .accessibilityAddTraits(selected ? .isSelected : [])
     }
 }

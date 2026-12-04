@@ -65,7 +65,7 @@ struct ShareView: View {
             VStack(spacing: 12) {
                 Image(systemName: "checkmark.circle.fill")
                     .font(.system(size: 56))
-                    .foregroundStyle(.green)
+                    .foregroundStyle(ShareColor.stamp)
                     .accessibilityHidden(true)
                 Text("가볼 곳에 담았어요")
                     .font(.title3.weight(.semibold))
@@ -118,7 +118,7 @@ struct ShareView: View {
                     .padding(.vertical, 6)
             }
             .buttonStyle(.borderedProminent)
-            .tint(.orange)
+            .tint(ShareColor.stamp)
             .disabled(selection == nil)
             .padding()
             .background(.bar)
@@ -186,4 +186,9 @@ struct ShareView: View {
         let detector = try? NSDataDetector(types: NSTextCheckingResult.CheckingType.link.rawValue)
         return detector?.firstMatch(in: text, range: NSRange(text.startIndex..., in: text))?.url
     }
+}
+
+/// 앱의 인주 붉은색(#C8321E). 공유 확장은 앱의 색 에셋을 함께 쓰지 않아 값으로 둔다. 흰 글자 대비 5.3:1.
+private enum ShareColor {
+    static let stamp = Color(red: 0xC8 / 255, green: 0x32 / 255, blue: 0x1E / 255)
 }

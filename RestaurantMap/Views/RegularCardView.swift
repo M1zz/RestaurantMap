@@ -12,7 +12,7 @@ struct RegularCardView: View {
     /// 그림으로 내보낼 때는 앱 이름을 발치에 넣고, 올린 날은 뺀다.
     var forExport = false
 
-    private var tint: Color { review.level == .lifetime ? .orange : .pink }
+    private var tint: Color { .stampText }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -34,7 +34,7 @@ struct RegularCardView: View {
 
                 if review.rating > 0 {
                     HStack(spacing: 3) {
-                        Image(systemName: "star.fill").foregroundStyle(.yellow)
+                        Image(systemName: "star.fill").foregroundStyle(.starText)
                         Text(verbatim: review.rating.formatted(.number.precision(.fractionLength(1))))
                     }
                     .font(.subheadline.weight(.semibold))
@@ -72,7 +72,7 @@ struct RegularCardView: View {
                 Label {
                     Text(verbatim: consistency.title)
                 } icon: {
-                    Image(systemName: "equal.circle.fill").foregroundStyle(.orange)
+                    Image(systemName: "equal.circle.fill").foregroundStyle(.stampText)
                 }
                 .font(.caption)
             }
@@ -90,7 +90,7 @@ struct RegularCardView: View {
                     Spacer()
                     Text("인생 맛집")
                         .font(.caption.weight(.bold))
-                        .foregroundStyle(.orange)
+                        .foregroundStyle(.stampText)
                 } else {
                     Text(review.postedAt, format: .relative(presentation: .named))
                         .font(.caption)
@@ -111,7 +111,7 @@ struct RegularCardView: View {
             // 도형으로 그린다 — 그림으로 내보낼 때(ImageRenderer) 시스템 진행 막대는 그려지지 않는다
             ZStack(alignment: .leading) {
                 Capsule().fill(.gray.opacity(0.25))
-                Capsule().fill(.orange).frame(width: 44 * min(max(value, 0), 5) / 5)
+                Capsule().fill(.stamp).frame(width: 44 * min(max(value, 0), 5) / 5)
             }
             .frame(width: 44, height: 4)
             Text(verbatim: value.formatted(.number.precision(.fractionLength(1))))

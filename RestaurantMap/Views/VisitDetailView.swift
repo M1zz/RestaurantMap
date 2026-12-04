@@ -71,7 +71,7 @@ struct VisitDetailView: View {
                                         Text(menu.name)
                                         if menu.isSignature {
                                             Image(systemName: "crown.fill")
-                                                .foregroundStyle(.yellow)
+                                                .foregroundStyle(.starText)
                                         }
                                     }
                                     .tag(menu as MenuItem?)
@@ -91,7 +91,7 @@ struct VisitDetailView: View {
                             HStack(spacing: 8) {
                                 ForEach(1...5, id: \.self) { index in
                                     Image(systemName: index <= visit.rating ? "star.fill" : "star")
-                                        .foregroundStyle(index <= visit.rating ? .yellow : .gray)
+                                        .foregroundStyle(index <= visit.rating ? .starText : .stampRing)
                                         .font(.system(size: 28))
                                         .accessibleStar(index, rating: visit.rating) {
                                             visit.rating = index
@@ -114,10 +114,10 @@ struct VisitDetailView: View {
                                     if visit.menu?.isSignature == true {
                                         Image(systemName: "crown.fill")
                                             .font(.caption2)
-                                            .foregroundStyle(.yellow)
+                                            .foregroundStyle(.starText)
                                     }
                                 }
-                                .foregroundStyle(.orange)
+                                .foregroundStyle(.stampText)
                             }
                         }
 
@@ -125,7 +125,7 @@ struct VisitDetailView: View {
                             HStack(spacing: 2) {
                                 ForEach(0..<5) { index in
                                     Image(systemName: index < visit.rating ? "star.fill" : "star")
-                                        .foregroundStyle(index < visit.rating ? .yellow : .gray)
+                                        .foregroundStyle(index < visit.rating ? .starText : .stampRing)
                                         .font(.system(size: 14))
                                 }
                             }

@@ -25,7 +25,7 @@ struct VisitScoreSection: View {
                         .contentTransition(.numericText())
                     Text(verbatim: VisitScore.meaning(value))
                         .font(.headline)
-                        .foregroundStyle(.orange)
+                        .foregroundStyle(.stampText)
                     Spacer()
                     Button("지우기", role: .destructive) { score = nil }
                         .buttonStyle(.borderless)
@@ -98,7 +98,7 @@ struct ScoreSection: View {
                         Text("\(signatureRank)위")
                     } label: {
                         Label { Text(verbatim: signatureTitle) } icon: {
-                            Image(systemName: "signature").foregroundStyle(.orange)
+                            Image(systemName: "signature").foregroundStyle(.stampText)
                         }
                     }
                 }
@@ -123,9 +123,9 @@ struct ScoreSection: View {
 
     private func color(_ direction: ScoreTrend.Direction) -> Color {
         switch direction {
-        case .rising: .green
-        case .steady: .blue
-        case .falling: .red
+        // 색이 아니라 아이콘과 문장이 방향을 말한다
+        case .rising: .stampText
+        case .steady, .falling: .subInk
         }
     }
 }
@@ -144,9 +144,9 @@ struct ScoreTrendChart: View {
             ForEach(trend.points) { point in
                 LineMark(x: .value(Text("방문 날짜"), point.date), y: .value(Text("점수"), point.score))
                     .interpolationMethod(.monotone)
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(.stampText)
                 PointMark(x: .value(Text("방문 날짜"), point.date), y: .value(Text("점수"), point.score))
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(.stampText)
             }
         }
         .chartYScale(domain: floor...100)
@@ -179,7 +179,7 @@ struct TasteShiftSection: View {
                                 .fontWeight(shift.isNoticeable ? .semibold : .regular)
                         }
                         Text(verbatim: shift.isNoticeable ? shift.sentence : String(localized: "처음과 비슷해요"))
-                            .foregroundStyle(shift.isNoticeable ? .orange : .secondary)
+                            .foregroundStyle(shift.isNoticeable ? Color.stampText : Color.secondary)
                     }
                     .accessibilityElement(children: .combine)
                 }
@@ -225,7 +225,7 @@ struct SignatureRow: View {
                     .font(.headline.monospacedDigit())
                     .foregroundStyle(.white)
                     .frame(width: 34, height: 34)
-                    .background(rank <= 3 ? Color.orange : Color.gray, in: Circle())
+                    .background(rank <= 3 ? Color.stamp : Color.subInk, in: Circle())
                 VStack(alignment: .leading, spacing: 2) {
                     Text(verbatim: restaurant.name).font(.headline)
                     Text(verbatim: restaurant.foodCategory.localizedName)

@@ -55,7 +55,7 @@ struct MenuListView: View {
                             }
                             .frame(maxWidth: .infinity)
                             .padding()
-                            .background(.blue)
+                            .background(.stamp)
                             .foregroundStyle(.white)
                             .clipShape(RoundedRectangle(cornerRadius: 10))
                         }
@@ -82,7 +82,7 @@ struct MenuListView: View {
                             showingAddMenu = true
                         } label: {
                             Image(systemName: "plus.circle.fill")
-                                .foregroundStyle(.blue)
+                                .foregroundStyle(.stampText)
                         }
                         .accessibilityLabel(Text("메뉴 추가"))
                     }
@@ -144,7 +144,7 @@ struct MenuRowView: View {
                     if menuItem.isSignature {
                         Image(systemName: "crown.fill")
                             .font(.body)
-                            .foregroundStyle(.yellow)
+                            .foregroundStyle(.starText)
                     }
 
                     Spacer()
@@ -166,7 +166,7 @@ struct MenuRowView: View {
                     if menuItem.displayRating > 0 {
                         HStack(spacing: 2) {
                             Image(systemName: "star.fill")
-                                .foregroundStyle(.yellow)
+                                .foregroundStyle(.starText)
                             Text(String(format: "%.1f", menuItem.displayRating))
                                 .foregroundStyle(.secondary)
                         }
@@ -176,7 +176,7 @@ struct MenuRowView: View {
                     // 주문 횟수
                     HStack(spacing: 2) {
                         Image(systemName: "cart.fill")
-                            .foregroundStyle(.blue)
+                            .foregroundStyle(.stampText)
                         Text("\(menuItem.orderCount)회")
                             .foregroundStyle(.secondary)
                     }
@@ -185,7 +185,7 @@ struct MenuRowView: View {
                     if let lastOrderDate = menuItem.lastOrderDate {
                         HStack(spacing: 2) {
                             Image(systemName: "clock.fill")
-                                .foregroundStyle(.green)
+                                .foregroundStyle(.stampText)
                             Text(lastOrderDate, format: .dateTime.month().day())
                                 .foregroundStyle(.secondary)
                         }
@@ -195,7 +195,7 @@ struct MenuRowView: View {
 
                 if let again = menuItem.wouldOrderAgain {
                     ReorderLabel(again: again)
-                        .foregroundStyle(again ? .green : .orange)
+                        .foregroundStyle(again ? .stampText : .subInk)
                 }
             }
         }

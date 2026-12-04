@@ -65,7 +65,7 @@ struct TasteAxisInput: View {
                     .frame(width: 64, alignment: .leading)
                 ForEach(1...5, id: \.self) { step in
                     Circle()
-                        .fill(value == step ? Color.teal : Color.gray.opacity(0.2))
+                        .fill(value == step ? Color.stamp : Color.gray.opacity(0.2))
                         .frame(width: 26, height: 26)
                         .frame(maxWidth: .infinity)
                         .contentShape(Rectangle())
@@ -108,7 +108,7 @@ struct TasteAxisBar: View {
                 Spacer()
                 Text(verbatim: axis.describe(value))
                     .font(.caption)
-                    .foregroundStyle(.teal)
+                    .foregroundStyle(.stampText)
             }
             HStack(spacing: 8) {
                 Text(verbatim: axis.low)
@@ -119,7 +119,7 @@ struct TasteAxisBar: View {
                     ZStack(alignment: .leading) {
                         Capsule().fill(.gray.opacity(0.15)).frame(height: 6)
                         Circle()
-                            .fill(.teal)
+                            .fill(.stamp)
                             .frame(width: 14, height: 14)
                             .offset(x: (geo.size.width - 14) * (min(max(value, 1), 5) - 1) / 4)
                     }

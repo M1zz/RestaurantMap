@@ -22,6 +22,9 @@ struct RestaurantDetailView: View {
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
     @State private var composingReview = false
+    /// "길찾기" 를 누르면 지도 앱을 고른다.
+    @State private var showingDirections = false
+    @Environment(\.dynamicTypeSize) private var typeSize
     /// Apple 지도에서 찾은 이 가게 — 영업시간 · 전화가 든 장소 카드를 띄운다. 못 찾았으면 nil.
     @State private var place: MKMapItem?
     /// 가게를 찾았나. nil 이면 아직 찾는 중.
@@ -58,19 +61,14 @@ struct RestaurantDetailView: View {
         .platformSheet()
     }
 
+    /// 가볼 곳이고 아직 도장이 없다.
+    private var isUnvisited: Bool { restaurant.isWishlist && sortedVisits.isEmpty }
+
     private var content: some View {
         NavigationStack {
             Form {
-                if !restaurant.isWishlist {
-                    regularSection
-                    ScoreSection(restaurant: restaurant,
-                                 signatureRank: allRestaurants.signatureRanks()[restaurant.persistentModelID],
-                                 signatureTitle: SignatureList.title(signatureName))
-                    TasteShiftSection(restaurant: restaurant)
-                    gourmetSection
-                    tasteSection
-                    shareSection
-                }
+                headerSection
+                if !isUnvisited { stampBoardSection }
 
                 // 응원 부탁 — 이미 Pro 인 사람에게만, 방문 기록을 꽤 쌓아 온 때 드물게(방문을 남기고 돌아온 자리)
                 if purchases.tier == .pro {
@@ -82,264 +80,31 @@ struct RestaurantDetailView: View {
                     }
                 }
 
-                // 메뉴 목록
-                Section {
-                    NavigationLink(destination: MenuListView(restaurant: restaurant)) {
-                        HStack {
-                            Image(systemName: "fork.knife.circle.fill")
-                                .foregroundStyle(.orange)
-                            Text("메뉴 관리")
-                            Spacer()
-                            if let menuCount = restaurant.menus?.count, menuCount > 0 {
-                                Text("\(menuCount)개")
-                                    .font(.body)
-                                    .foregroundStyle(.secondary)
-                            }
-                        }
-                    }
-
-                    // 또 시킬 메뉴 — 다음에 와서 바로 본다
-                    let again = (restaurant.menus ?? []).filter { !$0.isDeleted && $0.wouldOrderAgain == true }
-                        .sorted { $0.displayRating > $1.displayRating }
-                    if !again.isEmpty {
-                        VStack(alignment: .leading, spacing: 4) {
-                            ReorderLabel(again: true)
-                                .foregroundStyle(.green)
-                            Text(again.map(\.name).formatted(.list(type: .and)))
-                                .font(.body)
-                        }
-                        .accessibilityElement(children: .combine)
-                    }
-                } header: {
-                    Text("메뉴")
-                }
-
-                // 방문 기록 목록
-                Section {
-                    if sortedVisits.isEmpty {
-                        Button {
-                            showingAddVisit = true
-                        } label: {
-                            HStack {
-                                Image(systemName: "plus.circle.fill")
-                                Text("첫 방문 기록 추가하기")
-                                Spacer()
-                            }
-                            .foregroundStyle(.blue)
-                        }
-                    } else {
-                        ForEach(sortedVisits) { visit in
-                            VisitRowView(visit: visit)
-                                .contentShape(Rectangle())
-                                .accessibleTap {
-                                    logger.info("🔵 [방문 기록 탭] Date: \(visit.visitDate.formatted()), HasTaste: \(visit.hasTasteNote)")
-                                    selectedVisit = visit
-                                }
-                        }
-                        .onDelete(perform: deleteVisits)
-                    }
-                } header: {
-                    HStack {
-                        Text("방문 기록")
-                        Spacer()
-                        if !sortedVisits.isEmpty {
-                            Button {
-                                showingAddVisit = true
-                            } label: {
-                                Image(systemName: "plus.circle.fill")
-                                    .foregroundStyle(.blue)
-                            }
-                            .accessibilityLabel(Text("방문 기록 추가"))
-                        }
-                    }
-                }
-
-                Section("기본 정보") {
-                    if isEditing {
-                        // 편집 모드
-                        TextField("식당 이름", text: $restaurant.name)
-                        TextField("주소", text: $restaurant.address)
-                        TextField("카테고리", text: $restaurant.category)
-                        TextField("전화번호", text: $restaurant.phoneNumber)
-                            .keyboard(.phonePad)
-                        TextField("보고 저장한 글 링크", text: $restaurant.sourceLink)
-                            .keyboard(.url)
-                            .noAutocapitalization()
-                            .autocorrectionDisabled()
-
-                        FoodCategoryPicker(selection: Binding(
-                            get: { restaurant.foodCategory },
-                            set: { restaurant.foodCategory = $0 }
-                        ))
-
-                        // 가본 곳 / 가볼 곳
-                        Picker("구분", selection: Binding(
-                            get: { restaurant.listType },
-                            set: { restaurant.listType = $0 }
-                        )) {
-                            ForEach([RestaurantListType.visited, RestaurantListType.wishlist], id: \.self) { type in
-                                HStack {
-                                    Image(systemName: type.icon)
-                                    Text(type.displayName)
-                                }
-                                .tag(type)
-                            }
-                        }
-                        .pickerStyle(.segmented)
-                    } else {
-                        // 보기 모드
-                        LabeledContent("주소", value: restaurant.address)
-                        if !restaurant.category.isEmpty {
-                            LabeledContent("카테고리", value: POICategoryMapper.displayName(restaurant.category))
-                        }
-                        LabeledContent("음식 종류", value: restaurant.foodCategory.displayName)
-                        if !restaurant.phoneNumber.isEmpty {
-                            LabeledContent("전화번호") {
-                                if let call = URL(string: "tel://" + restaurant.phoneNumber.filter { $0.isNumber || $0 == "+" }) {
-                                    Link(restaurant.phoneNumber, destination: call)
-                                        .foregroundStyle(.blue)
-                                } else {
-                                    Text(restaurant.phoneNumber)
-                                }
-                            }
-                        }
-                        // 인스타 · 블로그에서 공유로 담았으면 그 글로 돌아간다
-                        if let link = URL(string: restaurant.sourceLink), let host = link.host() {
-                            LabeledContent("보고 저장한 글") {
-                                Link(destination: link) {
-                                    Label(host.replacingOccurrences(of: "www.", with: ""), systemImage: "link")
-                                }
-                                .foregroundStyle(.blue)
-                            }
-                        }
-                        LabeledContent("구분") {
-                            HStack {
-                                Image(systemName: restaurant.listType.icon)
-                                Text(restaurant.listType.displayName)
-                            }
-                        }
-                    }
-                }
-
-                // 식당을 넣을 때 적은 메모. 저장만 되고 어디에도 보이지 않던 것을 되살린다(사용자 의견 "备注看不了", 2026-12-02).
-                // 가볼 곳 · 별점 없이 넣은 가본 곳은 첫 방문이 생기지 않아, 메모가 이 칸에만 있다.
-                if isEditing || !restaurant.notes.isEmpty {
-                    Section("식당 메모") {
-                        if isEditing {
-                            TextEditor(text: $restaurant.notes)
-                                .accessibilityLabel(Text("식당 메모"))
-                                .frame(minHeight: 100)
-                        } else {
-                            Text(restaurant.notes)
-                                .textSelection(.enabled)
-                        }
-                    }
-                }
-
-                Section("위치") {
-                    // 지도에 찍을 수 없는 좌표(가져온 파일 · 옛 백업)면 지도를 그리지 않는다 — 잘못된 영역은 예외로 죽는다
-                    if restaurant.coordinate.isMappable {
-                        Map(initialPosition: .region(MKCoordinateRegion(
-                            center: restaurant.coordinate,
-                            span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
-                        ))) {
-                            Annotation(restaurant.name, coordinate: restaurant.coordinate) {
-                                ZStack {
-                                    Circle()
-                                        .fill(.red)
-                                        .frame(width: 30, height: 30)
-                                    Image(systemName: "fork.knife")
-                                        .foregroundStyle(.white)
-                                        .font(.system(size: 14))
-                                }
-                            }
-                        }
-                        .frame(height: 200)
-                        .listRowInsets(EdgeInsets())
-                    }
-
-                    hoursRow
-
-                    Button {
-                        openInAppleMaps()
-                    } label: {
-                        HStack {
-                            Image(systemName: "map")
-                                .foregroundStyle(.blue)
-                            Text("Apple 지도에서 열기")
-                            Spacer()
-                            Image(systemName: "arrow.up.right.square")
-                        }
-                    }
-
-                    // 그 나라 사람들이 쓰는 지도 앱 — 영업시간 · 리뷰가 거기 다 있다. 나라를 모르면 모두.
-                    if area == .korea || area == .unknown {
-                        Button {
-                            openInKakaoMap()
-                        } label: {
-                            HStack {
-                                Text("🗺️")
-                                Text("카카오맵에서 열기")
-                                Spacer()
-                                Image(systemName: "arrow.up.right.square")
-                            }
-                        }
-
-                        Button {
-                            openInNaverMap()
-                        } label: {
-                            HStack {
-                                Text("🧭")
-                                Text("네이버맵에서 열기")
-                                Spacer()
-                                Image(systemName: "arrow.up.right.square")
-                            }
-                        }
-                    }
-
-                    if area == .mainlandChina || area == .unknown {
-                        Button {
-                            PlaceHours.openInAmap(name: restaurant.name, coordinate: restaurant.coordinate)
-                        } label: {
-                            HStack {
-                                Image(systemName: "map.circle")
-                                    .foregroundStyle(.blue)
-                                Text("고더 지도(高德地图)에서 열기")
-                                Spacer()
-                                Image(systemName: "arrow.up.right.square")
-                            }
-                        }
-                    }
-
-                    if area == .elsewhere || area == .unknown {
-                        Button {
-                            PlaceHours.openInGoogleMaps(name: restaurant.name, address: restaurant.address,
-                                                        coordinate: restaurant.coordinate)
-                        } label: {
-                            HStack {
-                                Image(systemName: "globe")
-                                    .foregroundStyle(.blue)
-                                Text("Google 지도에서 열기")
-                                Spacer()
-                                Image(systemName: "arrow.up.right.square")
-                            }
-                        }
-                    }
+                if isEditing {
+                    // 편집: 고칠 칸을 이 자리에 펼친다
+                    basicInfoSection
+                    notesSection
+                } else {
+                    foldedSection
                 }
 
                 Section {
                     Button(role: .destructive) {
                         showingDeleteAlert = true
                     } label: {
-                        HStack {
-                            Spacer()
-                            Text("식당 삭제")
-                            Spacer()
-                        }
+                        Label("식당 삭제", systemImage: "trash")
+                            .frame(maxWidth: .infinity)
                     }
                 }
+                .listRowBackground(Color.card)
             }
-            .navigationTitle(restaurant.name)
+            .compactSections()
+            .paperBackground()
+            .safeAreaInset(edge: .bottom, spacing: 0) {
+                if !isEditing { bottomBar }
+            }
+            // 큰 이름은 맨 위 칸이 보여 준다
+            .navigationTitle(Text(verbatim: ""))
             .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -363,12 +128,34 @@ struct RestaurantDetailView: View {
             } message: {
                 Text("'\(restaurant.name)'과(와) 모든 방문 기록을 삭제하시겠습니까?")
             }
+            .confirmationDialog(Text("길찾기", comment: "Button and dialog title: open this restaurant in a maps app for directions"),
+                                isPresented: $showingDirections, titleVisibility: .visible) {
+                Button("Apple 지도에서 열기") { openInAppleMaps() }
+                // 그 나라 사람들이 쓰는 지도 앱 — 영업시간 · 리뷰가 거기 다 있다. 나라를 모르면 모두.
+                if area == .korea || area == .unknown {
+                    Button("카카오맵에서 열기") { openInKakaoMap() }
+                    Button("네이버맵에서 열기") { openInNaverMap() }
+                }
+                if area == .mainlandChina || area == .unknown {
+                    Button("고더 지도(高德地图)에서 열기") {
+                        PlaceHours.openInAmap(name: restaurant.name, coordinate: restaurant.coordinate)
+                    }
+                }
+                if area == .elsewhere || area == .unknown {
+                    Button("Google 지도에서 열기") {
+                        PlaceHours.openInGoogleMaps(name: restaurant.name, address: restaurant.address,
+                                                    coordinate: restaurant.coordinate)
+                    }
+                }
+                Button("취소", role: .cancel) {}
+            }
             .paywall(for: $paywallFeature)
             .sheet(isPresented: $composingReview) { ReviewComposeView(restaurant: restaurant) }
             .mapItemDetailSheet(item: $shownPlace)
             // 이름 · 자리가 바뀌면(편집) 다시 찾는다.
             .task(id: "\(restaurant.name)|\(restaurant.latitude)|\(restaurant.longitude)") { await lookUpPlace() }
-            .sheet(isPresented: $showingAddVisit) {
+            // 가볼 곳에 도장을 찍으면 다녀온 곳으로 옮긴다
+            .sheet(isPresented: $showingAddVisit, onDismiss: { restaurant.settleAfterStamp() }) {
                 AddVisitView(restaurant: restaurant)
             }
             .sheet(item: $selectedVisit) { visit in
@@ -377,6 +164,417 @@ struct RestaurantDetailView: View {
             // 편집 중에 닫아도 고친 것이 남게
             .onDisappear { modelContext.saveNow() }
         }
+    }
+
+    // MARK: 맨 위 — 한 줄 · 이름 · 별점과 종류
+
+    /// "인생 맛집 · 나의 미슐랭 1위". 가볼 곳은 "가볼 곳".
+    private var kicker: String {
+        if isUnvisited { return RestaurantListType.wishlist.displayName }
+        var parts = [restaurant.regular.title]
+        if let rank { parts.append(String(localized: "나의 미슐랭 \(rank)위")) }
+        return parts.joined(separator: " · ")
+    }
+
+    private var headerSection: some View {
+        Section {
+            VStack(alignment: .leading, spacing: 6) {
+                Text(verbatim: kicker)
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(.stampText)
+                Text(verbatim: restaurant.name)
+                    .font(.largeTitle.weight(.bold))
+                    .foregroundStyle(.ink)
+                    .accessibilityAddTraits(.isHeader)
+                AdaptiveStack(spacing: 6) {
+                    if restaurant.visitCount > 0, restaurant.averageRating > 0 {
+                        HStack(spacing: 4) {
+                            FractionalStarRatingView(rating: restaurant.averageRating, starSize: 14)
+                            Text(verbatim: restaurant.averageRating.formatted(.number.precision(.fractionLength(1))))
+                                .foregroundStyle(.starText)
+                                .accessibilityHidden(true)
+                        }
+                        if !typeSize.isAccessibilitySize {
+                            Text(verbatim: "·").foregroundStyle(.subInk).accessibilityHidden(true)
+                        }
+                    }
+                    Text(verbatim: restaurant.foodCategory.localizedName)
+                        .foregroundStyle(.subInk)
+                }
+                .font(.subheadline.weight(.medium))
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            // 묶음 칸은 모서리가 둥글게 잘린다 — 글자가 모서리에 걸리지 않게 안쪽으로 들인다
+            .listRowInsets(EdgeInsets(top: 12, leading: 12, bottom: 4, trailing: 12))
+            .listRowBackground(Color.clear)
+        }
+    }
+
+    // MARK: 도장판
+
+    /// "도장 9개 · 2026년 4월부터"
+    private var stampCaption: String {
+        let regular = restaurant.regular
+        var parts = [String(localized: "도장 \(regular.days)개", comment: "Number of stamps (visits on different days) at a restaurant")]
+        if let first = regular.first, regular.days > 1 {
+            let month = first.formatted(.dateTime.year().month())
+            parts.append(String(localized: "\(month)부터", comment: "Since a month, e.g. 'since April 2026' — shown after the stamp count"))
+        }
+        return parts.joined(separator: " · ")
+    }
+
+    /// 다녀온 날만큼 붉은 도장. 많으면 다음 줄로, 아주 많으면 숫자로 줄인다. 다음 단계까지 남은 길을 한 줄로.
+    private var stampBoardSection: some View {
+        let regular = restaurant.regular
+        let shownStamps = min(regular.days, Self.boardLimit)
+        return Section {
+            VStack(alignment: .leading, spacing: 10) {
+                Text(verbatim: stampCaption)
+                    .font(.subheadline)
+                    .foregroundStyle(.subInk)
+                FlowLayout(spacing: 6) {
+                    ForEach(0..<shownStamps, id: \.self) { _ in InkDot(isOn: true, size: 26) }
+                    if regular.days > shownStamps {
+                        Text(verbatim: "+\(regular.days - shownStamps)")
+                            .font(.subheadline.weight(.bold).monospacedDigit())
+                            .foregroundStyle(.stampText)
+                            .frame(minHeight: 26)
+                    }
+                    // 빈 칸: 단골까지 남은 만큼, 단골이면 다음 한 칸
+                    ForEach(0..<max(1, Regular.regularDays - regular.days), id: \.self) { _ in InkDot(isOn: false, size: 26) }
+                }
+                if let hint = regular.nextStep {
+                    Text(verbatim: hint)
+                        .font(.footnote)
+                        .foregroundStyle(.subInk)
+                }
+            }
+            .padding(.vertical, 4)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text(verbatim: [stampCaption, regular.nextStep].compactMap { $0 }.joined(separator: ". ")))
+        }
+        .listRowBackground(Color.card)
+    }
+
+    /// 도장판에 낱개로 그리는 도장의 최대 수. 넘으면 "+12" 로 줄인다.
+    private static let boardLimit = 30
+
+    // MARK: 접어 둔 절 — 한 줄씩, 누르면 들어간다
+
+    /// 맛 · 점수 쪽에 보일 것이 하나라도 있나.
+    private var hasTasteNotes: Bool {
+        restaurant.averageScore != nil || !restaurant.tasteShifts.isEmpty || restaurant.hasGourmetNotes
+            || restaurant.consistency != nil || !restaurant.notedTasteAxes.isEmpty
+    }
+
+    private var foldedSection: some View {
+        Section {
+            NavigationLink { visitsPage } label: {
+                foldRow("방문 기록", value: sortedVisits.isEmpty ? nil : String(localized: "\(sortedVisits.count)회"))
+            }
+            if !restaurant.isWishlist, hasTasteNotes {
+                NavigationLink { tastePage } label: {
+                    foldRow(Text("맛과 미식 기준", comment: "Row title: scores, taste changes and gourmet criteria of a restaurant"),
+                            value: restaurant.averageScore.map { scoreText($0) })
+                }
+            }
+            NavigationLink(destination: MenuListView(restaurant: restaurant)) {
+                VStack(alignment: .leading, spacing: 4) {
+                    foldRow("메뉴", value: (restaurant.menus?.count).flatMap { $0 > 0 ? String(localized: "\($0)개") : nil })
+                    // 또 시킬 메뉴 — 다음에 와서 바로 본다
+                    let again = (restaurant.menus ?? []).filter { !$0.isDeleted && $0.wouldOrderAgain == true }
+                        .sorted { $0.displayRating > $1.displayRating }
+                    if !again.isEmpty {
+                        VStack(alignment: .leading, spacing: 2) {
+                            ReorderLabel(again: true)
+                                .foregroundStyle(.stampText)
+                            Text(again.map(\.name).formatted(.list(type: .and)))
+                                .foregroundStyle(.subInk)
+                        }
+                        .font(.footnote)
+                        .accessibilityElement(children: .combine)
+                    }
+                }
+            }
+            if restaurant.regular.isRanked || !restaurant.notes.isEmpty {
+                NavigationLink { wordPage } label: {
+                    foldRow(Text("한마디 · 메모", comment: "Row title: the regular's one-liner and the restaurant memo"), value: nil)
+                }
+            }
+            NavigationLink { infoPage } label: {
+                foldRow("기본 정보", value: nil)
+            }
+        }
+        .listRowBackground(Color.card)
+    }
+
+    private func foldRow(_ title: LocalizedStringKey, value: String?) -> some View {
+        foldRow(Text(title), value: value)
+    }
+
+    private func foldRow(_ title: Text, value: String?) -> some View {
+        LabeledContent {
+            if let value { Text(verbatim: value).foregroundStyle(.subInk) }
+        } label: {
+            title.fontWeight(.semibold).foregroundStyle(.ink)
+        }
+        .frame(minHeight: 30)
+    }
+
+    /// 방문 기록: 단골 인정과 다녀온 날들.
+    private var visitsPage: some View {
+        Form {
+            if !restaurant.isWishlist { regularSection.listRowBackground(Color.card) }
+            visitsSection.listRowBackground(Color.card)
+        }
+        .paperBackground()
+        .navigationTitle("방문 기록")
+        .inlineNavigationTitle()
+    }
+
+    /// 맛과 미식 기준: 내 점수 · 맛의 변화 · 미식 기준 · 맛.
+    private var tastePage: some View {
+        Form {
+            Group {
+                ScoreSection(restaurant: restaurant,
+                             signatureRank: allRestaurants.signatureRanks()[restaurant.persistentModelID],
+                             signatureTitle: SignatureList.title(signatureName))
+                TasteShiftSection(restaurant: restaurant)
+                gourmetSection
+                tasteSection
+            }
+            .listRowBackground(Color.card)
+        }
+        .paperBackground()
+        .navigationTitle(Text("맛과 미식 기준", comment: "Row title: scores, taste changes and gourmet criteria of a restaurant"))
+        .inlineNavigationTitle()
+    }
+
+    /// 한마디 · 메모.
+    private var wordPage: some View {
+        Form {
+            Group {
+                shareSection
+                notesSection
+            }
+            .listRowBackground(Color.card)
+        }
+        .paperBackground()
+        .navigationTitle(Text("한마디 · 메모", comment: "Row title: the regular's one-liner and the restaurant memo"))
+        .inlineNavigationTitle()
+    }
+
+    /// 기본 정보: 주소 · 종류 · 전화 · 구분, 그리고 위치와 영업시간.
+    private var infoPage: some View {
+        Form {
+            Group {
+                basicInfoSection
+                locationSection
+            }
+            .listRowBackground(Color.card)
+        }
+        .paperBackground()
+        .navigationTitle("기본 정보")
+        .inlineNavigationTitle()
+    }
+
+    private var visitsSection: some View {
+        Section {
+            if sortedVisits.isEmpty {
+                Button {
+                    showingAddVisit = true
+                } label: {
+                    HStack {
+                        Image(systemName: "plus.circle.fill")
+                        Text("첫 방문 기록 추가하기")
+                        Spacer()
+                    }
+                    .foregroundStyle(.stampText)
+                }
+            } else {
+                ForEach(sortedVisits) { visit in
+                    VisitRowView(visit: visit)
+                        .contentShape(Rectangle())
+                        .accessibleTap {
+                            logger.info("🔵 [방문 기록 탭] Date: \(visit.visitDate.formatted()), HasTaste: \(visit.hasTasteNote)")
+                            selectedVisit = visit
+                        }
+                }
+                .onDelete(perform: deleteVisits)
+            }
+        } header: {
+            HStack {
+                Text("방문 기록")
+                Spacer()
+                if !sortedVisits.isEmpty {
+                    Button {
+                        showingAddVisit = true
+                    } label: {
+                        Image(systemName: "plus.circle.fill")
+                            .foregroundStyle(.stampText)
+                            .frame(minWidth: 44, minHeight: 44)
+                            .contentShape(Rectangle())
+                    }
+                    .accessibilityLabel(Text("방문 기록 추가"))
+                }
+            }
+        }
+    }
+
+    private var basicInfoSection: some View {
+        Section("기본 정보") {
+            if isEditing {
+                // 편집 모드
+                TextField("식당 이름", text: $restaurant.name)
+                TextField("주소", text: $restaurant.address)
+                TextField("카테고리", text: $restaurant.category)
+                TextField("전화번호", text: $restaurant.phoneNumber)
+                    .keyboard(.phonePad)
+                TextField("보고 저장한 글 링크", text: $restaurant.sourceLink)
+                    .keyboard(.url)
+                    .noAutocapitalization()
+                    .autocorrectionDisabled()
+
+                FoodCategoryPicker(selection: Binding(
+                    get: { restaurant.foodCategory },
+                    set: { restaurant.foodCategory = $0 }
+                ))
+
+                // 가본 곳 / 가볼 곳
+                Picker("구분", selection: Binding(
+                    get: { restaurant.listType },
+                    set: { restaurant.listType = $0 }
+                )) {
+                    ForEach([RestaurantListType.visited, RestaurantListType.wishlist], id: \.self) { type in
+                        HStack {
+                            Image(systemName: type.icon)
+                            Text(type.displayName)
+                        }
+                        .tag(type)
+                    }
+                }
+                .pickerStyle(.segmented)
+            } else {
+                // 보기 모드
+                LabeledContent("주소", value: restaurant.address)
+                if !restaurant.category.isEmpty {
+                    LabeledContent("카테고리", value: POICategoryMapper.displayName(restaurant.category))
+                }
+                LabeledContent("음식 종류", value: restaurant.foodCategory.displayName)
+                if !restaurant.phoneNumber.isEmpty {
+                    LabeledContent("전화번호") {
+                        if let call = callURL {
+                            Link(restaurant.phoneNumber, destination: call)
+                                .foregroundStyle(.stampText)
+                        } else {
+                            Text(restaurant.phoneNumber)
+                        }
+                    }
+                }
+                // 인스타 · 블로그에서 공유로 담았으면 그 글로 돌아간다
+                if let link = URL(string: restaurant.sourceLink), let host = link.host() {
+                    LabeledContent("보고 저장한 글") {
+                        Link(destination: link) {
+                            Label(host.replacingOccurrences(of: "www.", with: ""), systemImage: "link")
+                        }
+                        .foregroundStyle(.stampText)
+                    }
+                }
+                LabeledContent("구분") {
+                    HStack {
+                        Image(systemName: restaurant.listType.icon)
+                        Text(restaurant.listType.displayName)
+                    }
+                }
+            }
+        }
+    }
+
+    /// 식당을 넣을 때 적은 메모. 저장만 되고 어디에도 보이지 않던 것을 되살린다(사용자 의견 "备注看不了", 2026-12-02).
+    /// 가볼 곳 · 별점 없이 넣은 가본 곳은 첫 방문이 생기지 않아, 메모가 이 칸에만 있다.
+    @ViewBuilder
+    private var notesSection: some View {
+        if isEditing || !restaurant.notes.isEmpty {
+            Section("식당 메모") {
+                if isEditing {
+                    TextEditor(text: $restaurant.notes)
+                        .accessibilityLabel(Text("식당 메모"))
+                        .frame(minHeight: 100)
+                } else {
+                    Text(restaurant.notes)
+                        .textSelection(.enabled)
+                }
+            }
+        }
+    }
+
+    private var locationSection: some View {
+        Section("위치") {
+            // 지도에 찍을 수 없는 좌표(가져온 파일 · 옛 백업)면 지도를 그리지 않는다 — 잘못된 영역은 예외로 죽는다
+            if restaurant.coordinate.isMappable {
+                Map(initialPosition: .region(MKCoordinateRegion(
+                    center: restaurant.coordinate,
+                    span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
+                ))) {
+                    Annotation(restaurant.name, coordinate: restaurant.coordinate) {
+                        VisitStamp(restaurant: restaurant, size: 32)
+                            .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
+                    }
+                }
+                .frame(height: 200)
+                .listRowInsets(EdgeInsets())
+            }
+
+            hoursRow
+
+            // 지도 앱은 "길찾기" 하나로 모았다 — 누르면 고른다
+            if restaurant.coordinate.isMappable {
+                Button {
+                    showingDirections = true
+                } label: {
+                    Label { Text("길찾기", comment: "Button and dialog title: open this restaurant in a maps app for directions") } icon: {
+                        Image(systemName: "arrow.triangle.turn.up.right.diamond")
+                    }
+                }
+            }
+        }
+    }
+
+    // MARK: 맨 아래 고정 단추
+
+    /// 전화를 걸 수 있는 번호면 그 주소.
+    private var callURL: URL? {
+        let digits = restaurant.phoneNumber.filter { $0.isNumber || $0 == "+" }
+        return digits.isEmpty ? nil : URL(string: "tel://" + digits)
+    }
+
+    /// "오늘 다녀왔어요 · 도장 찍기" + 길찾기 · 전화(번호가 있을 때만).
+    private var bottomBar: some View {
+        VStack(spacing: 8) {
+            Button { showingAddVisit = true } label: { StampTodayLabel() }
+                .buttonStyle(.stamp)
+            AdaptiveStack(spacing: 8) {
+                if restaurant.coordinate.isMappable {
+                    Button { showingDirections = true } label: {
+                        Label { Text("길찾기", comment: "Button and dialog title: open this restaurant in a maps app for directions") } icon: {
+                            Image(systemName: "arrow.triangle.turn.up.right.diamond")
+                        }
+                    }
+                    .buttonStyle(.quiet)
+                }
+                if let callURL {
+                    Link(destination: callURL) {
+                        Label { Text("전화", comment: "Button: call the restaurant") } icon: { Image(systemName: "phone") }
+                    }
+                    .buttonStyle(.quiet)
+                    .accessibilityValue(Text(verbatim: restaurant.phoneNumber))
+                }
+            }
+        }
+        .padding(.horizontal, 16)
+        .padding(.top, 10)
+        .padding(.bottom, 8)
+        .background(.paper)
     }
 
     private func deleteRestaurant() {
@@ -405,7 +603,7 @@ struct RestaurantDetailView: View {
             } label: {
                 HStack {
                     Image(systemName: "clock")
-                        .foregroundStyle(.blue)
+                        .foregroundStyle(.stampText)
                     VStack(alignment: .leading, spacing: 2) {
                         Text("영업시간 보기")
                         if placeFound == false {
@@ -498,7 +696,7 @@ extension RestaurantDetailView {
             if let rank {
                 LabeledContent("나의 미슐랭") {
                     HStack(spacing: 4) {
-                        Image(systemName: "crown.fill").foregroundStyle(.yellow).accessibilityHidden(true)
+                        Image(systemName: "crown.fill").foregroundStyle(.starText).accessibilityHidden(true)
                         Text("\(rank)위")
                     }
                 }
@@ -552,8 +750,8 @@ extension RestaurantDetailView {
                                 Text("올림", comment: "Badge: this regular's note is posted publicly")
                                     .font(.caption2.weight(.semibold))
                                     .padding(.horizontal, 6).padding(.vertical, 2)
-                                    .background(Color.pink.opacity(0.15), in: Capsule())
-                                    .foregroundStyle(.pink)
+                                    .background(Color.stampText.opacity(0.12), in: Capsule())
+                                    .foregroundStyle(.stampText)
                             }
                         }
                     }
@@ -643,7 +841,7 @@ struct GourmetBar: View {
             Label(criterion.title, systemImage: criterion.symbol)
                 .frame(minWidth: 72, alignment: .leading)
             ProgressView(value: min(max(value, 0), 5), total: 5)
-                .tint(.orange)
+                .tint(.stamp)
             Text(verbatim: value.formatted(.number.precision(.fractionLength(1))))
                 .font(.subheadline.monospacedDigit())
                 .foregroundStyle(.secondary)
@@ -674,7 +872,7 @@ struct VisitRowView: View {
                 HStack(spacing: 2) {
                     ForEach(0..<5) { index in
                         Image(systemName: index < visit.rating ? "star.fill" : "star")
-                            .foregroundStyle(index < visit.rating ? .yellow : .gray)
+                            .foregroundStyle(index < visit.rating ? .starText : .stampRing)
                             .font(.system(size: 12))
                     }
                 }
@@ -692,10 +890,10 @@ struct VisitRowView: View {
                     if visit.menu?.isSignature == true {
                         Image(systemName: "crown.fill")
                             .font(.caption2)
-                            .foregroundStyle(.yellow)
+                            .foregroundStyle(.starText)
                     }
                 }
-                .foregroundStyle(.orange)
+                .foregroundStyle(.stampText)
             }
 
             if !visit.notes.isEmpty {
@@ -712,7 +910,7 @@ struct VisitRowView: View {
                     Text("맛 평가됨")
                         .font(.caption2)
                 }
-                .foregroundStyle(.green)
+                .foregroundStyle(.stampText)
             }
         }
         .padding(.vertical, 4)

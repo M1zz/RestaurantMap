@@ -2,11 +2,13 @@
 import Foundation
 import SwiftData
 
-/// App Store 스크린샷용 (DEBUG 전용). `-screenshotScene <map|list|detail|taste>` 로 띄우면
+/// App Store 스크린샷용 (DEBUG 전용). `-screenshotScene <map|list|detail|taste|reviews>` 로 띄우면
 /// 저장소를 예시 식당으로 채우고 그 장면을 연다. 식당 이름은 기기 언어를 따른다.
 /// → scripts/capture_vision_screenshots.sh
 enum ScreenshotScene: String {
     case map, list, detail, taste, reviews
+    /// 디자인 확인용: 지도에서 식당을 고른 카드 · 설정 · 요금제
+    case mapcard, settings, paywall
 
     static var current: ScreenshotScene? {
         UserDefaults.standard.string(forKey: "screenshotScene").flatMap(Self.init(rawValue:))
@@ -14,10 +16,10 @@ enum ScreenshotScene: String {
 
     var tab: Int {
         switch self {
-        case .map: 0
-        case .list, .detail: 1
+        case .map, .mapcard, .settings, .paywall: 0
+        // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
+        case .list, .detail, .reviews: 1
         case .taste: 3
-        case .reviews: 2
         }
     }
 }
@@ -58,6 +60,8 @@ enum ScreenshotSeed {
             context.insert(r)
             for v in 0..<count {
                 let visit = Visit(restaurant: r, visitDate: day(5 + i * 9 + v * 30), rating: rating)
+                // 100점 점수: 맨 위 카드(내 이름을 건 맛집)에 1위가 보이게
+                if i < 6 { visit.score = [96, 93, 91, 84, 88, 90][i] + [0, 1, -1][v % 3] }
                 if i < 6 { // 단골집: 상세 화면에 미식 기준이 보이게
                     visit.gourmetIngredient = [5, 5, 4][(v + i) % 3]
                     visit.gourmetTechnique = [5, 4, 5][(v + i) % 3]

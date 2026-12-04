@@ -50,6 +50,7 @@ struct WelcomeView: View {
         }
         .frame(maxWidth: 520)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color.paper)
         .interactiveDismissDisabled()
     }
 
@@ -120,8 +121,7 @@ private struct WelcomeWatch: View {
             Button(action: onNext) {
                 Text("다음").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 6)
             }
-            .buttonStyle(.borderedProminent)
-            .tint(.orange)
+            .buttonStyle(.stamp)
             .padding(.horizontal, 24)
             .padding(.bottom, 24)
             .opacity(done ? 1 : 0)
@@ -216,7 +216,7 @@ private struct WelcomePractice: View {
                     }
                         .padding(.horizontal, 14)
                         .padding(.vertical, 10)
-                        .background(RoundedRectangle(cornerRadius: 14).fill(.background.secondary))
+                        .background(RoundedRectangle(cornerRadius: 14).fill(.card))
                         .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
             }
@@ -226,8 +226,7 @@ private struct WelcomePractice: View {
             Button(action: onFinish) {
                 Text("시작하기").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 6)
             }
-            .buttonStyle(.borderedProminent)
-            .tint(.orange)
+            .buttonStyle(.stamp)
             .padding(.horizontal, 24)
             .padding(.bottom, 24)
             .opacity(me == nil ? 0 : 1)
@@ -286,7 +285,7 @@ private struct ToyTasteMap: View {
                         y: inset + (size.height - inset * 2) * (1 - (p.kick - 1) / 4))
             }
             ZStack {
-                RoundedRectangle(cornerRadius: 20).fill(.background.secondary)
+                RoundedRectangle(cornerRadius: 20).fill(.card)
                 Path { path in
                     path.move(to: CGPoint(x: size.width / 2, y: inset))
                     path.addLine(to: CGPoint(x: size.width / 2, y: size.height - inset))
@@ -302,13 +301,13 @@ private struct ToyTasteMap: View {
 
                 if let me, !others.isEmpty {
                     Circle()
-                        .fill(.orange.opacity(0.10))
+                        .fill(.stamp.opacity(0.10))
                         .frame(width: size.width * 0.5, height: size.width * 0.5)
                         .position(place(me))
                         .transition(.scale.combined(with: .opacity))
                 }
                 ForEach(Array(dots.enumerated()), id: \.offset) { _, dot in
-                    Circle().fill(.orange.opacity(0.55)).frame(width: 12, height: 12)
+                    Circle().fill(.stamp.opacity(0.55)).frame(width: 12, height: 12)
                         .position(place(dot))
                         .transition(.scale(scale: 2.2).combined(with: .opacity))
                 }
@@ -319,7 +318,7 @@ private struct ToyTasteMap: View {
                         } else {
                             Image(systemName: "fork.knife.circle.fill")
                                 .font(.title3)
-                                .foregroundStyle(.white, .blue)
+                                .foregroundStyle(.cream, .soy)
                         }
                     }
                     .position(place(other))
@@ -331,7 +330,7 @@ private struct ToyTasteMap: View {
                 if let me {
                     Image(systemName: "person.crop.circle.fill")
                         .font(.title)
-                        .foregroundStyle(.white, .orange)
+                        .foregroundStyle(.white, .stamp)
                         .position(place(me))
                         .transition(.scale(scale: 0.3).combined(with: .opacity))
                 }
@@ -370,7 +369,7 @@ private struct NumberDot: View {
             .font(.caption.weight(.bold).monospacedDigit())
             .foregroundStyle(.white)
             .frame(width: 24, height: 24)
-            .background(Circle().fill(.blue))
+            .background(Circle().fill(.soy))
             .overlay(Circle().strokeBorder(.white, lineWidth: 2))
             .accessibilityHidden(true)
     }
@@ -385,17 +384,17 @@ private struct TapNudge: View {
         VStack(spacing: 6) {
             ZStack {
                 Circle()
-                    .stroke(.orange.opacity(pulse ? 0 : 0.6), lineWidth: 2)
+                    .stroke(.stamp.opacity(pulse ? 0 : 0.6), lineWidth: 2)
                     .frame(width: 44, height: 44)
                     .scaleEffect(pulse ? 1.8 : 0.8)
                 Image(systemName: "hand.tap.fill")
                     .font(.title)
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(.stampText)
                     .scaleEffect(pulse ? 0.9 : 1.05)
             }
             Text("눌러 보세요", comment: "Nudge on the onboarding taste map: tap to mark your taste")
                 .font(.caption.weight(.semibold))
-                .foregroundStyle(.orange)
+                .foregroundStyle(.stampText)
         }
         .allowsHitTesting(false)
         .onAppear {
@@ -417,9 +416,8 @@ private struct ToyRestaurantCard: View {
     private var tint: Color {
         switch level {
         case .none: .secondary
-        case .returned: .blue
-        case .regular: .orange
-        case .lifetime: .yellow
+        case .returned, .regular: .stampText
+        case .lifetime: .starText
         }
     }
 
@@ -429,7 +427,7 @@ private struct ToyRestaurantCard: View {
                 .font(.title3)
                 .foregroundStyle(.white)
                 .frame(width: 40, height: 40)
-                .background(Circle().fill(.orange.gradient))
+                .background(Circle().fill(.stamp))
             VStack(alignment: .leading, spacing: 4) {
                 Text("회사 앞 김밥집").font(.headline)
                 // 노란 글씨는 밝은 바탕에서 안 읽힌다 — 색은 아이콘에만.
@@ -448,7 +446,7 @@ private struct ToyRestaurantCard: View {
                     if index < dates.count {
                         Image(systemName: "checkmark.seal.fill")
                             .font(.title3)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(.stampText)
                             .transition(.scale(scale: 1.8).combined(with: .opacity))
                     } else {
                         Circle()
@@ -459,7 +457,7 @@ private struct ToyRestaurantCard: View {
             }
         }
         .padding(16)
-        .background(RoundedRectangle(cornerRadius: 18).fill(.background.secondary))
+        .background(RoundedRectangle(cornerRadius: 18).fill(.card))
         .overlay(RoundedRectangle(cornerRadius: 18).strokeBorder(tint.opacity(level == .none ? 0 : 0.6), lineWidth: 2))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text("회사 앞 김밥집"))

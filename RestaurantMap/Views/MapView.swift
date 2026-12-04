@@ -117,6 +117,10 @@ struct MapView: View {
     @Environment(\.foldLayout) private var fold
     @Environment(FoldRestaurantPick.self) private var foldPick: FoldRestaurantPick?
     @State private var showingDetail = false
+    /// 지도에서 누른 식당 — 아래 카드로 뜬다. 카드를 누르면 자세히, 단추를 누르면 도장 찍기.
+    @State private var picked: Restaurant?
+    /// 도장을 찍을(방문을 적을) 식당.
+    @State private var stamping: Restaurant?
     @State private var temporaryPin: CLLocationCoordinate2D?
     @State private var searchText = ""
     @State private var searchResults: [MKMapItem] = []
@@ -184,15 +188,18 @@ struct MapView: View {
     @StateObject private var kakaoService = KakaoLocalSearchService.shared
     private let logger = Logger(subsystem: "com.restaurantmap", category: "MapView")
     
-    /// 식당 자세히: 아이폰 듀오를 폈으면 결과 쪽 판에, 아니면 지금처럼 시트로.
-    private func openDetail(_ restaurant: Restaurant) {
+    /// 핀을 누르면: 아이폰 듀오를 폈으면 결과 쪽 판에 자세히, 아니면 아래에 카드를 띄운다.
+    /// 목록과 함께 서 있으면(아이패드) 목록도 그 식당으로 간다.
+    private func pick(_ restaurant: Restaurant) {
         guard !restaurant.isGone else { return }
         if foldPick?.show(restaurant, in: fold) == true { return }
-        // 목록과 함께 서 있으면 처음 누른 핀은 고르기만 한다 (목록이 그 식당으로 간다). 한 번 더 누르면 자세히.
-        if let focus, focus.wrappedValue != restaurant.persistentModelID {
-            focus.wrappedValue = restaurant.persistentModelID
-            return
-        }
+        focus?.wrappedValue = restaurant.persistentModelID
+        withAnimation(reduceMotion ? nil : .snappy) { picked = restaurant }
+    }
+
+    /// 식당 자세히를 시트로.
+    private func openDetail(_ restaurant: Restaurant) {
+        guard !restaurant.isGone else { return }
         selectedRestaurant = restaurant
         showingDetail = true
     }
@@ -201,6 +208,7 @@ struct MapView: View {
     private func moveToFocus(_ id: PersistentIdentifier?) {
         guard let id, let restaurant = restaurants.first(where: { $0.persistentModelID == id }),
               !restaurant.isGone, restaurant.coordinate.isMappable else { return }
+        picked = restaurant
         hasInitializedPosition = true  // 내 위치로 처음 옮기는 일이 고른 식당을 덮지 않게
         withAnimation(reduceMotion ? nil : .easeInOut) {
             position = .region(MKCoordinateRegion(
@@ -212,15 +220,33 @@ struct MapView: View {
 
     var body: some View {
         NavigationStack {
-            ZStack(alignment: .bottomTrailing) {
+            ZStack(alignment: .bottom) {
                 mapView
-                floatingButton
+                if let picked, !picked.isGone {
+                    PickedRestaurantCard(
+                        restaurant: picked,
+                        onOpen: { openDetail(picked) },
+                        onStamp: { stamping = picked },
+                        onClose: { withAnimation(reduceMotion ? nil : .snappy) { self.picked = nil } }
+                    )
+                    .padding(.horizontal, 12)
+                    .padding(.bottom, 12)
+                    .frame(maxWidth: 520)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+                }
             }
             .navigationTitle("식당 지도")
             .largeNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
                     Menu {
+                        // 주변 식당 보기 — 떠 있던 단추를 이 메뉴로 모았다
+                        Button {
+                            loadNearbyPlaces()
+                        } label: {
+                            Label("주변 식당 보기", systemImage: "fork.knife")
+                        }
+
                         // 저장된 식당만 보기 토글
                         Button {
                             showSavedOnly.toggle()
@@ -241,8 +267,6 @@ struct MapView: View {
                         }
                     } label: {
                         Image(systemName: "ellipsis.circle")
-                            .font(.system(size: 20))
-                            .foregroundStyle(.blue)
                     }
                     .accessibilityLabel(Text("더 보기"))
                 }
@@ -336,6 +360,18 @@ struct MapView: View {
             .sheet(isPresented: $showSettings) {
                 SettingsView()
             }
+            .sheet(item: $stamping, onDismiss: { picked?.settleAfterStamp() }) { restaurant in
+                if !restaurant.isGone { AddVisitView(restaurant: restaurant) }
+            }
+            #if DEBUG
+            .onAppear {
+                switch ScreenshotScene.current {
+                case .mapcard: picked = restaurants.rankedRegulars().first
+                case .settings: showSettings = true
+                default: break
+                }
+            }
+            #endif
             .onChange(of: focus?.wrappedValue) { _, id in moveToFocus(id) }
             .onAppear {
                 logger.info("🚀 MapView appeared")
@@ -420,8 +456,9 @@ struct MapView: View {
             ForEach(savedPins) { restaurant in
                 Annotation(restaurant.name, coordinate: restaurant.coordinate) {
                     RestaurantPinView(restaurant: restaurant, rank: ranks[restaurant.persistentModelID],
-                                      isFocused: focus?.wrappedValue == restaurant.persistentModelID) {
-                        openDetail(restaurant)
+                                      isFocused: picked === restaurant
+                                        || focus?.wrappedValue == restaurant.persistentModelID) {
+                        pick(restaurant)
                     }
                 }
             }
@@ -487,28 +524,6 @@ struct MapView: View {
             showPOIDetail(item)
         }
     }
-
-    private var floatingButton: some View {
-        // 주변 식당 보기 버튼
-        Button {
-            loadNearbyPlaces()
-        } label: {
-            ZStack {
-                Circle()
-                    .fill(.blue)
-                    .frame(width: 56, height: 56)
-                    .shadow(color: .black.opacity(0.3), radius: 8, x: 0, y: 4)
-
-                Image(systemName: "map")
-                    .font(.system(size: 24, weight: .semibold))
-                    .foregroundStyle(.white)
-            }
-        }
-        .accessibilityLabel(Text("주변 식당 보기"))
-        .padding(.trailing, 16)
-        .padding(.bottom, 16)
-    }
-
 
     // MARK: - Helper Methods
 
@@ -745,7 +760,7 @@ struct TemporaryPinView: View {
     var body: some View {
         Image(systemName: "mappin.circle.fill")
             .font(.system(size: 40))
-            .foregroundStyle(.orange)
+            .foregroundStyle(.stamp)
             .shadow(radius: 3)
             .accessibilityHidden(true)
     }
@@ -766,11 +781,11 @@ struct SearchResultPinView: View {
     var body: some View {
         ZStack {
             Circle()
-                .fill(.blue)
+                .fill(.soy)
                 .frame(width: 32, height: 32)
             Image(systemName: iconName)
                 .font(.system(size: 16))
-                .foregroundStyle(.white)
+                .foregroundStyle(.cream)
         }
         .shadow(radius: 2)
         .accessibleTap {
@@ -814,45 +829,106 @@ struct RestaurantPinView: View {
     }
 
     private var pin: some View {
-        // 얼마나 자주 갔는지가 한눈에 보이는 도장 (→ VisitStamp.swift). 지도 위라 흰 바탕과 그림자를 깐다.
-        VisitStamp(restaurant: restaurant, rank: rank, size: 40)
-            .background(.background, in: Circle())
-            .overlay(Circle().stroke(isFocused ? Color.accentColor : .white, lineWidth: isFocused ? 4 : 2))
-            .shadow(radius: 2)
-            .scaleEffect(isFocused ? 1.3 : 1)
-        // 색을 구별하기 어려우면 저장한 식당 핀에 책갈피를 달아 검색 결과(파란 핀)와 모양으로도 가른다
-        .overlay(alignment: .topTrailing) {
-            if differentiateWithoutColor && rank == nil {
-                Image(systemName: "bookmark.fill")
-                    .font(.caption2)
-                    .foregroundStyle(.white)
-                    .padding(3)
-                    .background(.black.opacity(0.7), in: Circle())
-                    .offset(x: 6, y: -6)
-            }
-        }
-        .accessibleTap(onTap)
-        .accessibilityLabel(Text(verbatim: restaurant.name))
-        .accessibilityAddTraits(isFocused ? .isSelected : [])
-        .accessibilityValue(rank.map { Text("나의 미슐랭 \($0)위") } ?? Text("저장한 식당"))
+        // 지도 핀도 도장이다 (→ VisitStamp.swift). 숫자는 다녀온 횟수, 별은 인생 맛집, 빈 테는 가볼 곳.
+        VisitStamp(restaurant: restaurant, size: 40)
+            .overlay { if isFocused { Circle().strokeBorder(.ink, lineWidth: 3).padding(-4) } }
+            .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
+            .scaleEffect(isFocused ? 1.2 : 1)
+            .accessibleTap(onTap)
+            .accessibilityLabel(Text(verbatim: restaurant.name))
+            .accessibilityAddTraits(isFocused ? .isSelected : [])
+            .accessibilityValue(Text(verbatim: restaurant.stampLine(rank: rank)))
     }
 }
 
-struct FloatingButtonView: View {
+// MARK: - 지도에서 고른 식당 카드
+
+/// 핀을 누르면 아래에 뜨는 카드: 도장 · 이름 · 한 줄 · "오늘 다녀왔어요 · 도장 찍기". 카드를 누르면 자세히.
+struct PickedRestaurantCard: View {
+    let restaurant: Restaurant
+    let onOpen: () -> Void
+    let onStamp: () -> Void
+    let onClose: () -> Void
+
     var body: some View {
-        ZStack {
-            Circle()
-                .fill(.blue)
-                .frame(width: 56, height: 56)
-                .shadow(radius: 4)
-            VStack(spacing: 2) {
-                Image(systemName: "location.fill")
-                    .font(.system(size: 20))
-                Image(systemName: "plus.circle.fill")
-                    .font(.system(size: 16))
+        VStack(spacing: 10) {
+            HStack(alignment: .top, spacing: 4) {
+                HStack(spacing: 12) {
+                    VisitStamp(restaurant: restaurant, size: 44)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(verbatim: restaurant.name)
+                            .font(.headline)
+                            .foregroundStyle(.ink)
+                            .fixedSize(horizontal: false, vertical: true)
+                        StampSummaryLine(restaurant: restaurant)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .contentShape(Rectangle())
+                .accessibleTap(onOpen)
+
+                Button(action: onClose) {
+                    Image(systemName: "xmark")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(.subInk)
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel(Text("닫기"))
+                .padding(.top, -8)
+                .padding(.trailing, -8)
             }
-            .foregroundStyle(.white)
+            Button(action: onStamp) { StampTodayLabel() }
+                .buttonStyle(.stamp)
         }
+        .padding(14)
+        .background(.card, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .shadow(color: .black.opacity(0.18), radius: 10, y: 3)
+    }
+}
+
+/// "인생 맛집 · 도장 9개 · ★ 5.0" — 단계 · 도장 수 · 평균 별점. 가볼 곳은 음식 종류만.
+struct StampSummaryLine: View {
+    let restaurant: Restaurant
+
+    var body: some View {
+        let regular = restaurant.regular
+        let hasStamps = !restaurant.isWishlist || !(restaurant.visits ?? []).isEmpty
+        (Text(verbatim: restaurant.stampLine(rank: nil))
+            + (hasStamps && restaurant.averageRating > 0
+               ? Text(verbatim: " · ") + Text(Image(systemName: "star.fill")).foregroundStyle(.starText)
+                   + Text(verbatim: " " + restaurant.averageRating.formatted(.number.precision(.fractionLength(1)))).foregroundStyle(.starText)
+               : Text(verbatim: "")))
+            .font(.subheadline)
+            .foregroundStyle(.subInk)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityLabel(Text(verbatim: restaurant.stampLine(rank: nil)))
+            .accessibilityValue(hasStamps && restaurant.averageRating > 0
+                                ? Text("별점") + Text(verbatim: " \(restaurant.averageRating.formatted(.number.precision(.fractionLength(1))))")
+                                : Text(verbatim: ""))
+            .id(regular.days)
+    }
+}
+
+extension Restaurant {
+    /// "인생 맛집 · 도장 9개" (순위가 있으면 "· 나의 미슐랭 1위" 까지). 가볼 곳은 "가볼 곳 · 음식 종류".
+    func stampLine(rank: Int?) -> String {
+        if isWishlist && (visits ?? []).isEmpty {
+            return [RestaurantListType.wishlist.displayName, foodCategory.localizedName].joined(separator: " · ")
+        }
+        let regular = regular
+        var parts = [regular.title, String(localized: "도장 \(regular.days)개", comment: "Number of stamps (visits on different days) at a restaurant")]
+        if let rank { parts.append(String(localized: "나의 미슐랭 \(rank)위")) }
+        return parts.joined(separator: " · ")
+    }
+
+    /// 가볼 곳에 도장을 찍었으면(방문을 적었으면) 다녀온 곳으로 옮긴다.
+    @MainActor
+    func settleAfterStamp() {
+        guard !isGone, isWishlist, !(visits ?? []).filter({ !$0.isDeleted }).isEmpty else { return }
+        isWishlist = false
+        modelContext?.saveNow()
     }
 }
 
@@ -877,7 +953,7 @@ struct SearchResultsView: View {
                         }
                         .frame(maxWidth: .infinity)
                         .padding(.vertical, 12)
-                        .background(.blue)
+                        .background(.stamp)
                         .foregroundStyle(.white)
                         .clipShape(RoundedRectangle(cornerRadius: 10))
                     }
@@ -921,8 +997,8 @@ struct SearchResultsView: View {
                                     .font(.caption)
                                     .padding(.horizontal, 8)
                                     .padding(.vertical, 2)
-                                    .background(.blue.opacity(0.1))
-                                    .foregroundStyle(.blue)
+                                    .background(.chip)
+                                    .foregroundStyle(.subInk)
                                     .clipShape(Capsule())
                             }
                         }
@@ -972,7 +1048,7 @@ struct POIDetailView: View {
         VStack(spacing: 24) {
             Image(systemName: "exclamationmark.triangle.fill")
                 .font(.system(size: 60))
-                .foregroundStyle(.orange)
+                .foregroundStyle(.stampText)
 
             VStack(spacing: 8) {
                 Text("정보를 불러올 수 없습니다")
@@ -1002,8 +1078,8 @@ struct POIDetailView: View {
                             .font(.subheadline)
                             .padding(.horizontal, 12)
                             .padding(.vertical, 4)
-                            .background(.blue.opacity(0.1))
-                            .foregroundStyle(.blue)
+                            .background(.chip)
+                            .foregroundStyle(.subInk)
                             .clipShape(Capsule())
                     }
                 }
@@ -1075,7 +1151,7 @@ struct POIDetailView: View {
                     }
                     .frame(maxWidth: .infinity)
                     .padding()
-                    .background(.blue)
+                    .background(.stamp)
                     .foregroundStyle(.white)
                     .clipShape(RoundedRectangle(cornerRadius: 12))
                 }
@@ -1104,14 +1180,14 @@ struct KakaoSearchResultPinView: View {
     var body: some View {
         VStack(spacing: 2) {
             ZStack {
-                // 파란색 외곽 링 (검색 결과 강조)
+                // 간장색 외곽 링 (검색 결과 강조)
                 Circle()
-                    .stroke(.blue, lineWidth: 3)
+                    .stroke(.soy, lineWidth: 3)
                     .frame(width: 40, height: 40)
 
                 // 내부 원
                 Circle()
-                    .fill(.blue)
+                    .fill(.soy)
                     .frame(width: 36, height: 36)
 
                 // 흰색 내부 원
@@ -1122,9 +1198,9 @@ struct KakaoSearchResultPinView: View {
                 // 아이콘
                 Image(systemName: iconName)
                     .font(.system(size: 18, weight: .bold))
-                    .foregroundStyle(.blue)
+                    .foregroundStyle(.soy)
             }
-            .shadow(color: .blue.opacity(0.5), radius: 4)
+            .shadow(color: .black.opacity(0.35), radius: 4)
         }
         .accessibleTap(onTap)
         .accessibilityLabel(Text(verbatim: place.placeName))
@@ -1145,14 +1221,8 @@ struct KakaoPlacePinView: View {
         return "mappin.circle.fill"
     }
 
-    private var iconColor: Color {
-        if place.categoryGroupCode == "FD6" {
-            return .orange
-        } else if place.categoryGroupCode == "CE7" {
-            return .brown
-        }
-        return .blue
-    }
+    /// 흰 원 위라 다크에서도 간장색 그대로 (주변 장소는 도장과 달리 색이 없다).
+    private var iconColor: Color { .soy }
 
     var body: some View {
         VStack(spacing: 2) {
@@ -1272,7 +1342,7 @@ struct KakaoPlaceDetailView: View {
                         }
                         .frame(maxWidth: .infinity)
                         .padding()
-                        .background(.blue)
+                        .background(.stamp)
                         .foregroundStyle(.white)
                         .clipShape(RoundedRectangle(cornerRadius: 12))
                     }
@@ -1342,8 +1412,8 @@ struct QuickSaveButton: View {
                     .font(.body.weight(.semibold))
                     .frame(maxWidth: .infinity)
                     .padding()
-                    .foregroundStyle(.green)
-                    .background(.green.opacity(0.12))
+                    .foregroundStyle(.stampText)
+                    .background(.stampText.opacity(0.12))
                     .clipShape(RoundedRectangle(cornerRadius: 12))
             } else {
                 Button {
@@ -1357,8 +1427,8 @@ struct QuickSaveButton: View {
                         .font(.body.weight(.semibold))
                         .frame(maxWidth: .infinity)
                         .padding()
-                        .foregroundStyle(.orange)
-                        .background(.orange.opacity(0.15))
+                        .foregroundStyle(.ink)
+                        .background(.chip)
                         .clipShape(RoundedRectangle(cornerRadius: 12))
                 }
                 .disabled(name.isEmpty || !coordinate.isMappable)

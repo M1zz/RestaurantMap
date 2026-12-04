@@ -62,7 +62,7 @@ struct FamousPlaceRow: View {
         HStack(spacing: 12) {
             Image(systemName: place.symbol)
                 .font(.title3)
-                .foregroundStyle(.orange)
+                .foregroundStyle(.stampText)
                 .frame(width: 32)
                 .accessibilityHidden(true)
             VStack(alignment: .leading, spacing: 2) {

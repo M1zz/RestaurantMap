@@ -17,6 +17,8 @@ import LeeoKit
 struct ReviewFeedView: View {
     @Environment(\.modelContext) private var modelContext
     let restaurants: [Restaurant]
+    /// 도장첩에서 시트로 띄웠을 때 닫는 일. 없으면 닫기 단추를 그리지 않는다.
+    var onClose: (() -> Void)? = nil
     @State private var store = RegularReviews.shared
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
@@ -52,6 +54,11 @@ struct ReviewFeedView: View {
             list
             .navigationTitle("단골 후기")
             .toolbar {
+                if let onClose {
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("닫기", systemImage: "xmark", action: onClose)
+                    }
+                }
                 ToolbarItem(placement: .cancellationAction) {
                     Menu {
                         Button {
@@ -358,8 +365,8 @@ private struct MyRegularRow: View {
                         Text("올림", comment: "Badge: this regular's note is posted publicly")
                             .font(.caption2.weight(.semibold))
                             .padding(.horizontal, 6).padding(.vertical, 2)
-                            .background(Color.pink.opacity(0.15), in: Capsule())
-                            .foregroundStyle(.pink)
+                            .background(Color.stampText.opacity(0.12), in: Capsule())
+                            .foregroundStyle(.stampText)
                     }
                 }
                 Text(verbatim: "\(regular.title) · \(String(localized: "\(regular.days)번"))")

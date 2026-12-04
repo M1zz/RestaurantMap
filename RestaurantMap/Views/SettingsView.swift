@@ -75,7 +75,7 @@ struct SettingsView: View {
                         Label("나만 쓰기", systemImage: "lock")
                     }
                 } footer: {
-                    Text("켜면 단골 후기 탭과 모두에게 올리기가 사라져, 나만 보는 맛집 일기가 돼요. 기록은 원래 이 기기에만 저장돼요.")
+                    Text("켜면 단골 후기와 모두에게 올리기가 사라져, 나만 보는 맛집 일기가 돼요. 기록은 원래 이 기기에만 저장돼요.")
                 }
 
                 #if !os(visionOS)
@@ -133,7 +133,7 @@ struct SettingsView: View {
                     VStack(alignment: .leading, spacing: 4) {
                         if let progress = backupService.progressMessage {
                             Text(progress)
-                                .foregroundColor(.blue)
+                                .foregroundStyle(.stampText)
                         }
                         if let error = backupService.errorMessage {
                             Text(error)
@@ -191,6 +191,7 @@ struct SettingsView: View {
             } message: {
                 Text("신고된 후기를 보려면 비밀번호를 넣어 주세요.")
             }
+            .paperBackground()
             .navigationTitle("설정")
             .inlineNavigationTitle()
             .manageSubscriptions(isPresented: $showsManageSubscription)
@@ -267,7 +268,7 @@ struct SettingsView: View {
                 Label {
                     Text(String(localized: "\(RestaurantTier.pro.title) 사용 중"))
                 } icon: {
-                    Image(systemName: "checkmark.seal.fill").foregroundStyle(.green)
+                    Image(systemName: "checkmark.seal.fill").foregroundStyle(.stampText)
                 }
             } else {
                 Button {

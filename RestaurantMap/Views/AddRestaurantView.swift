@@ -158,7 +158,7 @@ struct AddRestaurantView: View {
                             HStack(spacing: 8) {
                                 ForEach(1..<6) { index in
                                     Image(systemName: index <= rating ? "star.fill" : "star")
-                                        .foregroundStyle(index <= rating ? .yellow : .gray)
+                                        .foregroundStyle(index <= rating ? .starText : .stampRing)
                                         .font(.system(size: 24))
                                         .accessibleStar(index, rating: rating) {
                                             rating = index
@@ -188,7 +188,7 @@ struct AddRestaurantView: View {
                             Spacer()
                             
                             Image(systemName: "map")
-                                .foregroundStyle(.blue)
+                                .foregroundStyle(.stampText)
                         }
                     }
                 }
@@ -314,7 +314,7 @@ struct AddRestaurantView: View {
             }
             if pickedNearby == item {
                 Image(systemName: "checkmark.circle.fill")
-                    .foregroundStyle(.green)
+                    .foregroundStyle(.stampText)
                     .accessibilityHidden(true)
             }
         }
