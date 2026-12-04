@@ -22,7 +22,7 @@
 - [x] 광주 (gwangju) — 2026-12-04 · 3곳
 - [x] 인천 (incheon) — 2026-12-04 · 5곳
 - [x] 대전 (daejeon) — 2026-12-04 · 4곳
-- [ ] 강릉 (gangneung)
+- [x] 강릉 (gangneung) — 2026-12-04 · 4곳
 - [ ] 경주 (gyeongju)
 - [ ] 속초 (sokcho)
 - [ ] 통영 (tongyeong)
