@@ -1,0 +1,703 @@
+{
+  "city": "gyeongju",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 35.8560737,
+    "longitude": 129.2254464
+  },
+  "places": [
+    {
+      "id": "gyeongju-hwangnam-ppang",
+      "language": "ko",
+      "name": {
+        "en": "Hwangnam Bread",
+        "ko": "황남빵"
+      },
+      "city": {
+        "ko": "경주",
+        "en": "Gyeongju",
+        "ja": "慶州",
+        "zh-Hans": "庆州",
+        "zh-Hant": "慶州",
+        "th": "คย็องจู",
+        "vi": "Gyeongju",
+        "id": "Gyeongju",
+        "es": "Gyeongju",
+        "fr": "Gyeongju",
+        "it": "Gyeongju",
+        "pt-BR": "Gyeongju",
+        "de": "Gyeongju",
+        "ru": "Кёнджу",
+        "cs": "Kjongdžu",
+        "pl": "Gyeongju",
+        "el": "Γκιονγκτζού",
+        "tr": "Gyeongju",
+        "nl": "Gyeongju",
+        "da": "Gyeongju",
+        "nb": "Gyeongju",
+        "sv": "Gyeongju",
+        "fi": "Gyeongju"
+      },
+      "cuisine": {
+        "ko": "팥빵",
+        "en": "Red bean bread",
+        "ja": "あんパン",
+        "zh-Hans": "红豆面包",
+        "zh-Hant": "紅豆麵包",
+        "th": "ขนมปังไส้ถั่วแดง",
+        "vi": "Bánh nhân đậu đỏ",
+        "id": "Roti kacang merah",
+        "es": "Pan de judía roja",
+        "fr": "Pain aux haricots rouges",
+        "it": "Pane ai fagioli rossi",
+        "pt-BR": "Pão de feijão-vermelho",
+        "de": "Rote-Bohnen-Gebäck",
+        "ru": "Хлеб с красной фасолью",
+        "cs": "Pečivo s červenými fazolemi",
+        "pl": "Bułeczka z czerwoną fasolą",
+        "el": "Ψωμάκι με κόκκινα φασόλια",
+        "tr": "Kırmızı fasulyeli çörek",
+        "nl": "Broodje met rode bonen",
+        "da": "Brød med røde bønner",
+        "nb": "Brød med røde bønner",
+        "sv": "Bröd med röda bönor",
+        "fi": "Punapapuleivonen"
+      },
+      "symbol": "birthday.cake",
+      "address": "경상북도 경주시 태종로 783",
+      "latitude": 35.8407979,
+      "longitude": 129.2137527,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 4.0,
+        "heaviness": 3.0,
+        "acidity": 1.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "황남빵",
+        "en": "Hwangnam bread (red bean bun)",
+        "ja": "皇南パン（あんパン）",
+        "zh-Hans": "皇南面包（红豆面包）",
+        "zh-Hant": "皇南麵包（紅豆麵包）",
+        "th": "ขนมปังฮวังนัม (ขนมปังไส้ถั่วแดง)",
+        "vi": "Bánh Hwangnam (bánh nhân đậu đỏ)",
+        "id": "Roti Hwangnam (roti kacang merah)",
+        "es": "Pan Hwangnam (bollo de judía roja)",
+        "fr": "Pain Hwangnam (petit pain aux haricots rouges)",
+        "it": "Pane Hwangnam (panino ai fagioli rossi)",
+        "pt-BR": "Pão Hwangnam (pãozinho de feijão-vermelho)",
+        "de": "Hwangnam-Brot (Gebäck mit roten Bohnen)",
+        "ru": "Хлеб Хваннам (булочка с красной фасолью)",
+        "cs": "Chleba Hwangnam (pečivo s červenými fazolemi)",
+        "pl": "Chlebek Hwangnam (bułeczka z czerwoną fasolą)",
+        "el": "Ψωμί Χουάνγκναμ (ψωμάκι με κόκκινα φασόλια)",
+        "tr": "Hwangnam ekmeği (kırmızı fasulyeli çörek)",
+        "nl": "Hwangnam-brood (broodje met rode bonen)",
+        "da": "Hwangnam-brød (bolle med røde bønner)",
+        "nb": "Hwangnam-brød (bolle med røde bønner)",
+        "sv": "Hwangnam-bröd (bulle med röda bönor)",
+        "fi": "Hwangnam-leipä (punapapuleivonen)"
+      },
+      "notes": {
+        "ko": [
+          "밀가루에 계란을 넣어 치댄 반죽에 팥소를 듬뿍 넣고 국화 문양을 찍어 노릇하게 구운 단팥빵이다.",
+          "빵 무게의 70%가 팥이라, 얇은 껍질 너머로 팥소가 비친다.",
+          "한 입 베어 물면 달콤함이 퍼지는데, 질리지 않는 단맛이다.",
+          "지금도 팥으로만 맛을 낸다."
+        ],
+        "en": [
+          "A sweet red bean bun: egg-enriched wheat dough generously filled with red bean paste, stamped with a chrysanthemum pattern and baked golden.",
+          "Red bean makes up 70% of the bun’s weight, so the filling shows through the thin crust.",
+          "The first bite spreads sweetness through the mouth, a sweetness that doesn’t cloy.",
+          "To this day the flavor comes from red bean alone."
+        ],
+        "ja": [
+          "卵を加えてこねた小麦粉の生地にあんをたっぷり包み、菊の文様を押してこんがり焼いたあんパンだ。",
+          "重さの7割があんで、薄い皮からあんが透けて見える。",
+          "ひと口かじると甘さが広がるが、飽きのこない甘さだ。",
+          "今も味つけはあんだけで出している。"
+        ],
+        "zh-Hans": [
+          "在加了鸡蛋揉好的面团里包入满满的红豆馅，印上菊花纹后烤至金黄的红豆面包。",
+          "红豆馅占面包重量的70%，薄薄的外皮下隐约透出馅料。",
+          "咬一口甜味便在嘴里散开，是吃不腻的甜。",
+          "至今仍只靠红豆调出味道。"
+        ],
+        "zh-Hant": [
+          "在加了雞蛋揉好的麵團裡包入滿滿的紅豆餡，印上菊花紋後烤至金黃的紅豆麵包。",
+          "紅豆餡占麵包重量的70%，薄薄的外皮下隱約透出餡料。",
+          "咬一口甜味便在嘴裡散開，是吃不膩的甜。",
+          "至今仍只靠紅豆調出味道。"
+        ],
+        "th": [
+          "ขนมปังไส้ถั่วแดงหวาน ใช้แป้งสาลีนวดกับไข่ ใส่ไส้ถั่วแดงแน่น ประทับลายดอกเบญจมาศแล้วอบจนเหลืองทอง",
+          "ถั่วแดงคิดเป็น 70% ของน้ำหนักขนม จึงเห็นไส้ผ่านแป้งบาง ๆ",
+          "กัดคำแรกความหวานก็แผ่ไปทั่วปาก เป็นความหวานที่ไม่เลี่ยน",
+          "จนถึงวันนี้รสชาติยังมาจากถั่วแดงเพียงอย่างเดียว"
+        ],
+        "vi": [
+          "Bánh nhân đậu đỏ ngọt: bột mì nhồi với trứng, nhồi đầy nhân đậu đỏ, in hoa văn hoa cúc rồi nướng vàng.",
+          "Đậu đỏ chiếm 70% trọng lượng bánh, nên nhân lộ ra qua lớp vỏ mỏng.",
+          "Cắn một miếng là vị ngọt lan ra, một vị ngọt không gây ngấy.",
+          "Đến nay hương vị vẫn chỉ đến từ đậu đỏ."
+        ],
+        "id": [
+          "Roti kacang merah manis: adonan tepung terigu dengan telur, diisi banyak pasta kacang merah, dicap motif krisan lalu dipanggang keemasan.",
+          "Kacang merah mencapai 70% berat roti, sehingga isinya terlihat dari balik kulit yang tipis.",
+          "Gigitan pertama menyebarkan rasa manis yang tidak bikin enek.",
+          "Hingga kini rasanya hanya berasal dari kacang merah."
+        ],
+        "es": [
+          "Un bollo dulce de judía roja: masa de harina con huevo, rellena con abundante pasta de judía roja, marcada con un motivo de crisantemo y horneada hasta dorarse.",
+          "La judía roja supone el 70 % del peso del bollo, así que el relleno se transparenta bajo la fina corteza.",
+          "Al primer bocado el dulzor se extiende por la boca, un dulzor que no empalaga.",
+          "Todavía hoy el sabor sale solo de la judía roja."
+        ],
+        "fr": [
+          "Un petit pain sucré aux haricots rouges : une pâte de farine aux œufs, généreusement garnie de pâte de haricots rouges, marquée d’un motif de chrysanthème et dorée au four.",
+          "Les haricots rouges font 70 % du poids, si bien que la garniture transparaît sous la fine croûte.",
+          "Dès la première bouchée, la douceur se répand, une douceur qui ne lasse pas.",
+          "Aujourd’hui encore, le goût vient des seuls haricots rouges."
+        ],
+        "it": [
+          "Un panino dolce ai fagioli rossi: impasto di farina e uova, farcito abbondantemente di pasta di fagioli rossi, stampato con un motivo a crisantemo e cotto fino a dorarsi.",
+          "I fagioli rossi sono il 70% del peso, tanto che il ripieno si intravede sotto la crosta sottile.",
+          "Al primo morso la dolcezza si diffonde in bocca, una dolcezza che non stanca.",
+          "Ancora oggi il sapore viene solo dai fagioli rossi."
+        ],
+        "pt-BR": [
+          "Um pãozinho doce de feijão-vermelho: massa de trigo com ovos, recheada com bastante pasta de feijão-vermelho, marcada com um desenho de crisântemo e assada até dourar.",
+          "O feijão-vermelho é 70% do peso do pão, e o recheio aparece através da casca fina.",
+          "Na primeira mordida a doçura se espalha pela boca, um doce que não enjoa.",
+          "Até hoje o sabor vem apenas do feijão-vermelho."
+        ],
+        "de": [
+          "Ein süßes Gebäck mit roten Bohnen: Weizenteig mit Ei, reichlich mit roter Bohnenpaste gefüllt, mit einem Chrysanthemenmuster gestempelt und goldbraun gebacken.",
+          "Rote Bohnen machen 70 % des Gewichts aus, sodass die Füllung durch die dünne Hülle schimmert.",
+          "Beim ersten Bissen breitet sich Süße im Mund aus, eine Süße, die nicht übersättigt.",
+          "Bis heute stammt der Geschmack allein von den roten Bohnen."
+        ],
+        "ru": [
+          "Сладкая булочка из пшеничного теста на яйцах с обильной начинкой из пасты красной фасоли, с оттиском хризантемы, запечённая до золотистого цвета.",
+          "Фасоль составляет 70% веса булочки, и начинка просвечивает сквозь тонкую корочку.",
+          "С первого укуса сладость разливается во рту — сладость, которая не приедается.",
+          "И сегодня вкус дают только красные бобы."
+        ],
+        "cs": [
+          "Sladké pečivo z pšeničného těsta s vejci, bohatě plněné pastou z červených fazolí, s otiskem chryzantémy a upečené dozlatova.",
+          "Fazole tvoří 70 % hmotnosti, takže náplň prosvítá tenkou kůrkou.",
+          "Při prvním kousnutí se rozlije sladkost, která nepřejídá.",
+          "Chuť dodnes dávají jen červené fazole."
+        ],
+        "pl": [
+          "Słodka bułeczka z pszennego ciasta z jajkiem, hojnie nadziana pastą z czerwonej fasoli, z odciśniętym wzorem chryzantemy i upieczona na złoto.",
+          "Fasola stanowi 70% wagi bułeczki, więc nadzienie prześwituje przez cienką skórkę.",
+          "Po pierwszym kęsie słodycz rozlewa się w ustach — słodycz, która się nie nudzi.",
+          "Do dziś smak daje wyłącznie czerwona fasola."
+        ],
+        "el": [
+          "Γλυκό ψωμάκι από ζύμη σιταριού με αυγό, γεμάτο πάστα κόκκινων φασολιών, με σφραγίδα χρυσάνθεμου, ψημένο μέχρι να ροδίσει.",
+          "Τα φασόλια είναι το 70% του βάρους, έτσι η γέμιση διακρίνεται μέσα από τη λεπτή κρούστα.",
+          "Με την πρώτη μπουκιά η γλύκα απλώνεται στο στόμα, μια γλύκα που δεν μπουχτίζει.",
+          "Ως σήμερα η γεύση προέρχεται μόνο από τα κόκκινα φασόλια."
+        ],
+        "tr": [
+          "Yumurtalı buğday hamuruna bolca kırmızı fasulye ezmesi doldurulup krizantem deseni basılarak altın renginde pişirilen tatlı bir çörek.",
+          "Fasulye çöreğin ağırlığının %70’ini oluşturur; iç, ince kabuğun altından görünür.",
+          "İlk ısırıkta tatlılık ağza yayılır; insanı bıktırmayan bir tatlılıktır.",
+          "Bugün de lezzeti yalnızca kırmızı fasulye verir."
+        ],
+        "nl": [
+          "Een zoet broodje van tarwedeeg met ei, rijk gevuld met rodebonenpasta, gestempeld met een chrysantenmotief en goudbruin gebakken.",
+          "Rode bonen vormen 70% van het gewicht, zodat de vulling door de dunne korst heen schemert.",
+          "Bij de eerste hap verspreidt de zoetheid zich, een zoetheid die niet gaat tegenstaan.",
+          "Nog altijd komt de smaak alleen van rode bonen."
+        ],
+        "da": [
+          "En sød bolle af hvededej med æg, fyldt godt op med rød bønnepasta, stemplet med et krysantemummønster og bagt gylden.",
+          "Røde bønner udgør 70 % af vægten, så fyldet skinner igennem den tynde skorpe.",
+          "Ved første bid breder sødmen sig i munden, en sødme man ikke bliver træt af.",
+          "Den dag i dag kommer smagen alene fra røde bønner."
+        ],
+        "nb": [
+          "En søt bolle av hvetedeig med egg, godt fylt med rød bønnepasta, stemplet med et krysantemummønster og stekt gyllen.",
+          "Røde bønner utgjør 70 % av vekten, så fyllet skinner gjennom den tynne skorpen.",
+          "Ved første bit sprer sødmen seg i munnen, en sødme man ikke går lei av.",
+          "Den dag i dag kommer smaken bare fra røde bønner."
+        ],
+        "sv": [
+          "En söt bulle av vetedeg med ägg, rikligt fylld med röd bönpasta, stämplad med ett krysantemummönster och gräddad gyllene.",
+          "Röda bönor utgör 70 % av vikten, så fyllningen syns genom det tunna skalet.",
+          "Vid första tuggan sprider sig sötman i munnen, en sötma man inte tröttnar på.",
+          "Än i dag kommer smaken enbart från röda bönor."
+        ],
+        "fi": [
+          "Makea pulla munalla vaivatusta vehnätaikinasta, runsaasti punapaputahnaa täytteenä, painettu krysanteemikuviolla ja paistettu kullanruskeaksi.",
+          "Punapapua on 70 % leivonnaisen painosta, joten täyte kuultaa ohuen kuoren läpi.",
+          "Ensimmäisellä haukulla makeus leviää suuhun, eikä se käy imeläksi.",
+          "Maku tulee yhä pelkästä punapavusta."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2765063",
+        "https://www.kyeongin.com/article/1534207"
+      ]
+    },
+    {
+      "id": "gyeongju-samneung-gohyang-son-kalguksu",
+      "language": "ko",
+      "name": {
+        "en": "Samneung Gohyang Son Kalguksu",
+        "ko": "삼릉고향손칼국수"
+      },
+      "city": {
+        "ko": "경주",
+        "en": "Gyeongju",
+        "ja": "慶州",
+        "zh-Hans": "庆州",
+        "zh-Hant": "慶州",
+        "th": "คย็องจู",
+        "vi": "Gyeongju",
+        "id": "Gyeongju",
+        "es": "Gyeongju",
+        "fr": "Gyeongju",
+        "it": "Gyeongju",
+        "pt-BR": "Gyeongju",
+        "de": "Gyeongju",
+        "ru": "Кёнджу",
+        "cs": "Kjongdžu",
+        "pl": "Gyeongju",
+        "el": "Γκιονγκτζού",
+        "tr": "Gyeongju",
+        "nl": "Gyeongju",
+        "da": "Gyeongju",
+        "nb": "Gyeongju",
+        "sv": "Gyeongju",
+        "fi": "Gyeongju"
+      },
+      "cuisine": {
+        "ko": "칼국수",
+        "en": "Knife-cut noodles",
+        "ja": "カルグクス（手打ちうどん）",
+        "zh-Hans": "刀切面",
+        "zh-Hant": "刀切麵",
+        "th": "คัลกุกซู (บะหมี่ตัดมือ)",
+        "vi": "Mì cắt dao (kalguksu)",
+        "id": "Mi potong pisau (kalguksu)",
+        "es": "Fideos cortados a cuchillo",
+        "fr": "Nouilles coupées au couteau",
+        "it": "Noodles tagliati a coltello",
+        "pt-BR": "Macarrão cortado à faca",
+        "de": "Messergeschnittene Nudeln",
+        "ru": "Лапша ручной нарезки",
+        "cs": "Nudle krájené nožem",
+        "pl": "Makaron krojony nożem",
+        "el": "Χειροποίητα κομμένα νουντλς",
+        "tr": "Bıçakla kesilmiş erişte",
+        "nl": "Met het mes gesneden noedels",
+        "da": "Knivskårne nudler",
+        "nb": "Knivskårne nudler",
+        "sv": "Knivskurna nudlar",
+        "fi": "Veitsellä leikatut nuudelit"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "경상북도 경주시 삼릉3길 2",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 1.0,
+      "axes": {
+        "noodleBite": 2.0,
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "우리밀 손칼국수",
+        "en": "Korean-wheat hand-cut noodles",
+        "ja": "国産小麦の手打ちカルグクス",
+        "zh-Hans": "韩国小麦手工刀切面",
+        "zh-Hant": "韓國小麥手工刀切麵",
+        "th": "คัลกุกซูทำมือจากแป้งสาลีเกาหลี",
+        "vi": "Mì cắt tay bột mì Hàn Quốc",
+        "id": "Kalguksu tangan dari gandum Korea",
+        "es": "Fideos a mano de trigo coreano",
+        "fr": "Nouilles faites main au blé coréen",
+        "it": "Noodles fatti a mano di grano coreano",
+        "pt-BR": "Macarrão artesanal de trigo coreano",
+        "de": "Handgeschnittene Nudeln aus koreanischem Weizen",
+        "ru": "Лапша ручной работы из корейской пшеницы",
+        "cs": "Ručně krájené nudle z korejské pšenice",
+        "pl": "Ręcznie krojony makaron z koreańskiej pszenicy",
+        "el": "Χειροποίητα νουντλς από κορεατικό σιτάρι",
+        "tr": "Kore buğdayından el yapımı erişte",
+        "nl": "Handgesneden noedels van Koreaanse tarwe",
+        "da": "Håndskårne nudler af koreansk hvede",
+        "nb": "Håndskårne nudler av koreansk hvete",
+        "sv": "Handskurna nudlar av koreanskt vete",
+        "fi": "Käsin leikatut nuudelit korealaisesta vehnästä"
+      },
+      "notes": {
+        "ko": [
+          "국산 밀 반죽을 발로 디뎌 만드는 손칼국수다.",
+          "곡물가루를 넣은 국물이라 다른 집과 달리 되직하다.",
+          "아홉 가지 곡물의 고소한 향이 먼저 오고, 국물맛은 시원하다.",
+          "멸치 육수가 밴 면발은 부드럽다."
+        ],
+        "en": [
+          "The hand-cut noodles are made from Korean wheat dough kneaded underfoot.",
+          "The broth is made with grain flour, so unlike elsewhere it is thick.",
+          "The nutty aroma of nine grains comes first, and the broth tastes refreshing.",
+          "The noodles, soaked through with anchovy stock, are soft."
+        ],
+        "ja": [
+          "国産小麦の生地を足で踏んでこねる手打ちカルグクスだ。",
+          "穀物の粉を入れたスープなので、よその店と違ってとろりと濃い。",
+          "九種の穀物の香ばしい香りがまず来て、スープはすっきりした味だ。",
+          "煮干しのだしが染みた麺はやわらかい。"
+        ],
+        "zh-Hans": [
+          "用脚踩揉韩国小麦面团做成的手工刀切面。",
+          "汤里加了谷物粉，和别家不同，汤汁浓稠。",
+          "先闻到九种谷物的香气，汤头喝起来清爽。",
+          "吸饱鳀鱼高汤的面条很柔软。"
+        ],
+        "zh-Hant": [
+          "用腳踩揉韓國小麥麵團做成的手工刀切麵。",
+          "湯裡加了穀物粉，和別家不同，湯汁濃稠。",
+          "先聞到九種穀物的香氣，湯頭喝起來清爽。",
+          "吸飽鯷魚高湯的麵條很柔軟。"
+        ],
+        "th": [
+          "คัลกุกซูทำมือจากแป้งสาลีเกาหลีที่นวดด้วยการใช้เท้าเหยียบ",
+          "น้ำซุปใส่ผงธัญพืช จึงข้นกว่าร้านอื่น",
+          "กลิ่นหอมมันของธัญพืชเก้าชนิดมาก่อน และน้ำซุปรสสดชื่น",
+          "เส้นที่ซึมน้ำซุปปลากะตักนั้นนุ่ม"
+        ],
+        "vi": [
+          "Mì cắt tay làm từ bột mì Hàn Quốc được nhào bằng cách giẫm chân.",
+          "Nước dùng có bột ngũ cốc nên sánh đặc, khác các quán khác.",
+          "Mùi thơm bùi của chín loại ngũ cốc đến trước, nước dùng thì thanh mát.",
+          "Sợi mì thấm nước dùng cá cơm, mềm mại."
+        ],
+        "id": [
+          "Mi potong tangan dari adonan gandum Korea yang diuleni dengan diinjak.",
+          "Kuahnya diberi tepung biji-bijian, jadi kental, berbeda dari tempat lain.",
+          "Aroma gurih sembilan jenis biji-bijian datang lebih dulu, dan kuahnya terasa segar.",
+          "Mi yang meresap kaldu teri terasa lembut."
+        ],
+        "es": [
+          "Fideos cortados a mano con masa de trigo coreano amasada con los pies.",
+          "El caldo lleva harina de cereales, así que, a diferencia de otros sitios, es espeso.",
+          "Primero llega el aroma tostado de nueve cereales, y el caldo resulta refrescante.",
+          "Los fideos, empapados de caldo de anchoa, son suaves."
+        ],
+        "fr": [
+          "Des nouilles coupées main, faites d’une pâte de blé coréen pétrie aux pieds.",
+          "Le bouillon contient de la farine de céréales : contrairement aux autres adresses, il est épais.",
+          "L’arôme de noisette de neuf céréales arrive d’abord, puis un bouillon rafraîchissant.",
+          "Les nouilles, imprégnées de bouillon d’anchois, sont tendres."
+        ],
+        "it": [
+          "Noodles tagliati a mano da un impasto di grano coreano lavorato con i piedi.",
+          "Il brodo contiene farina di cereali, quindi, a differenza di altri locali, è denso.",
+          "Prima arriva il profumo tostato di nove cereali, poi un brodo rinfrescante.",
+          "I noodles, impregnati di brodo d’acciughe, sono morbidi."
+        ],
+        "pt-BR": [
+          "Macarrão cortado à mão, de massa de trigo coreano sovada com os pés.",
+          "O caldo leva farinha de grãos, por isso, ao contrário de outras casas, é espesso.",
+          "Primeiro vem o aroma tostado de nove grãos, e o caldo tem sabor refrescante.",
+          "O macarrão, encharcado de caldo de anchova, é macio."
+        ],
+        "de": [
+          "Handgeschnittene Nudeln aus koreanischem Weizenteig, der mit den Füßen geknetet wird.",
+          "Die Brühe enthält Getreidemehl und ist daher, anders als anderswo, dickflüssig.",
+          "Zuerst kommt das nussige Aroma von neun Getreidesorten, die Brühe schmeckt erfrischend.",
+          "Die Nudeln haben Sardellenbrühe aufgesogen und sind weich."
+        ],
+        "ru": [
+          "Лапша ручной нарезки из теста на корейской пшенице, которое месят ногами.",
+          "В бульон добавляют зерновую муку, поэтому, в отличие от других мест, он густой.",
+          "Сначала чувствуется ореховый аромат девяти злаков, а бульон освежающий.",
+          "Лапша, пропитанная бульоном из анчоусов, мягкая."
+        ],
+        "cs": [
+          "Ručně krájené nudle z těsta z korejské pšenice hněteného nohama.",
+          "Vývar obsahuje obilnou mouku, a proto je na rozdíl od jiných podniků hustý.",
+          "Nejdřív přijde oříšková vůně devíti obilnin, vývar chutná osvěžujícím dojmem.",
+          "Nudle nasáklé ančovičkovým vývarem jsou měkké."
+        ],
+        "pl": [
+          "Ręcznie krojony makaron z ciasta z koreańskiej pszenicy ugniatanego stopami.",
+          "Bulion z dodatkiem mąki zbożowej jest, inaczej niż gdzie indziej, gęsty.",
+          "Najpierw czuć orzechowy aromat dziewięciu zbóż, a bulion smakuje orzeźwiająco.",
+          "Makaron nasiąknięty bulionem z sardeli jest miękki."
+        ],
+        "el": [
+          "Χειροποίητα νουντλς από ζύμη κορεατικού σιταριού που ζυμώνεται με τα πόδια.",
+          "Ο ζωμός έχει αλεύρι δημητριακών και, σε αντίθεση με αλλού, είναι πηχτός.",
+          "Πρώτα έρχεται το καβουρδισμένο άρωμα εννέα δημητριακών, και ο ζωμός είναι δροσιστικός.",
+          "Τα νουντλς, ποτισμένα με ζωμό γαύρου, είναι μαλακά."
+        ],
+        "tr": [
+          "Ayakla yoğrulan Kore buğdayı hamurundan elde kesilmiş erişte.",
+          "Çorbaya tahıl unu katıldığı için başka yerlerin aksine koyudur.",
+          "Önce dokuz tahılın fındıksı kokusu gelir, çorbanın tadı ferahlatıcıdır.",
+          "Hamsi suyunu emmiş erişteler yumuşaktır."
+        ],
+        "nl": [
+          "Handgesneden noedels van Koreaans tarwedeeg dat met de voeten wordt gekneed.",
+          "De bouillon bevat graanmeel en is daardoor, anders dan elders, dik.",
+          "Eerst komt het nootachtige aroma van negen granen, de bouillon smaakt verfrissend.",
+          "De noedels, doortrokken van ansjovisbouillon, zijn zacht."
+        ],
+        "da": [
+          "Håndskårne nudler af koreansk hvededej, der æltes med fødderne.",
+          "Bouillonen har kornmel i, så den er tyk i modsætning til andre steder.",
+          "Først kommer den nøddeagtige duft af ni kornsorter, og bouillonen smager friskt.",
+          "Nudlerne har suget ansjosbouillon til sig og er bløde."
+        ],
+        "nb": [
+          "Håndskårne nudler av koreansk hvetedeig som eltes med føttene.",
+          "Kraften har kornmel i, så den er tykk i motsetning til andre steder.",
+          "Først kommer den nøtteaktige duften av ni kornsorter, og kraften smaker friskt.",
+          "Nudlene har trukket til seg ansjoskraft og er myke."
+        ],
+        "sv": [
+          "Handskurna nudlar av koreansk vetedeg som knådas med fötterna.",
+          "Buljongen innehåller spannmålsmjöl och är därför, till skillnad från andra ställen, tjock.",
+          "Först kommer den nötiga doften av nio sädesslag, och buljongen smakar friskt.",
+          "Nudlarna har sugit upp ansjovisbuljong och är mjuka."
+        ],
+        "fi": [
+          "Käsin leikatut nuudelit korealaisesta vehnätaikinasta, joka vaivataan jaloin.",
+          "Liemeen lisätään viljajauhoa, joten se on toisin kuin muualla sakeaa.",
+          "Ensin tulee yhdeksän viljan pähkinäinen tuoksu, ja liemi maistuu raikkaalta.",
+          "Sardelliliemeen imeytyneet nuudelit ovat pehmeitä."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2876559",
+        "https://www.gyeongju.go.kr/webzine/GJstory/vol155/html/post/1919.html",
+        "https://kbmaeil.com/article/201908070257772"
+      ]
+    },
+    {
+      "id": "gyeongju-matdol-sundubu",
+      "language": "ko",
+      "name": {
+        "en": "Matdol Sundubu",
+        "ko": "맷돌순두부"
+      },
+      "city": {
+        "ko": "경주",
+        "en": "Gyeongju",
+        "ja": "慶州",
+        "zh-Hans": "庆州",
+        "zh-Hant": "慶州",
+        "th": "คย็องจู",
+        "vi": "Gyeongju",
+        "id": "Gyeongju",
+        "es": "Gyeongju",
+        "fr": "Gyeongju",
+        "it": "Gyeongju",
+        "pt-BR": "Gyeongju",
+        "de": "Gyeongju",
+        "ru": "Кёнджу",
+        "cs": "Kjongdžu",
+        "pl": "Gyeongju",
+        "el": "Γκιονγκτζού",
+        "tr": "Gyeongju",
+        "nl": "Gyeongju",
+        "da": "Gyeongju",
+        "nb": "Gyeongju",
+        "sv": "Gyeongju",
+        "fi": "Gyeongju"
+      },
+      "cuisine": {
+        "ko": "순두부",
+        "en": "Soft tofu",
+        "ja": "スンドゥブ（おぼろ豆腐）",
+        "zh-Hans": "嫩豆腐",
+        "zh-Hant": "嫩豆腐",
+        "th": "ซุนดูบู (เต้าหู้อ่อน)",
+        "vi": "Đậu phụ non",
+        "id": "Tahu sutra",
+        "es": "Tofu sedoso",
+        "fr": "Tofu soyeux",
+        "it": "Tofu morbido",
+        "pt-BR": "Tofu macio",
+        "de": "Seidentofu",
+        "ru": "Мягкий тофу",
+        "cs": "Měkké tofu",
+        "pl": "Miękkie tofu",
+        "el": "Μαλακό τόφου",
+        "tr": "Yumuşak tofu",
+        "nl": "Zijden tofu",
+        "da": "Blød tofu",
+        "nb": "Myk tofu",
+        "sv": "Mjuk tofu",
+        "fi": "Pehmeä tofu"
+      },
+      "symbol": "leaf.fill",
+      "address": "경상북도 경주시 북군길 7",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "맷돌순두부찌개",
+        "en": "Millstone soft tofu stew",
+        "ja": "石臼スンドゥブチゲ",
+        "zh-Hans": "石磨嫩豆腐汤",
+        "zh-Hant": "石磨嫩豆腐湯",
+        "th": "ซุนดูบูจิแก (สตูเต้าหู้อ่อนโม่หิน)",
+        "vi": "Lẩu đậu phụ non xay cối đá",
+        "id": "Sup tahu sutra gilingan batu",
+        "es": "Guiso de tofu sedoso de molino de piedra",
+        "fr": "Ragoût de tofu soyeux à la meule",
+        "it": "Stufato di tofu morbido macinato a pietra",
+        "pt-BR": "Ensopado de tofu macio de moinho de pedra",
+        "de": "Eintopf mit Seidentofu aus der Steinmühle",
+        "ru": "Рагу из мягкого тофу жерновного помола",
+        "cs": "Dušené měkké tofu z kamenného mlýnku",
+        "pl": "Gulasz z miękkiego tofu z żaren",
+        "el": "Μαγειρευτό μαλακό τόφου μυλόπετρας",
+        "tr": "Taş değirmen yumuşak tofu yahnisi",
+        "nl": "Stoofpot van zijden tofu uit de steenmolen",
+        "da": "Gryde med blød tofu fra stenkværn",
+        "nb": "Gryte med myk tofu fra steinkvern",
+        "sv": "Gryta med mjuk tofu från stenkvarn",
+        "fi": "Kivimyllytofupata"
+      },
+      "notes": {
+        "ko": [
+          "국내산 콩을 맷돌에 직접 갈아 만든 두부는 고소하고 담백하다.",
+          "하얀 맷돌순두부는 양념간장을 풀어 떠먹는다.",
+          "순두부찌개는 경상도식으로 맵고 짜게 간하고, 돼지 · 소고기 대신 해산물을 넉넉히 넣는다."
+        ],
+        "en": [
+          "The tofu, made from Korean soybeans ground on a millstone in house, is nutty and clean-tasting.",
+          "The white millstone tofu is eaten by stirring in a seasoned soy sauce.",
+          "The soft tofu stew is seasoned spicy and salty in the Gyeongsang way, with plenty of seafood instead of pork or beef."
+        ],
+        "ja": [
+          "国産大豆を石臼で挽いて作る豆腐は、香ばしく淡白だ。",
+          "白い石臼スンドゥブは、薬味醤油を溶いてすくって食べる。",
+          "スンドゥブチゲは慶尚道らしく辛くしょっぱく味つけし、豚肉や牛肉の代わりに海産物をたっぷり入れる。"
+        ],
+        "zh-Hans": [
+          "用国产黄豆以石磨亲自磨制的豆腐，香醇清淡。",
+          "白色石磨嫩豆腐要拌入调味酱油舀着吃。",
+          "嫩豆腐汤按庆尚道口味做得又辣又咸，不放猪肉牛肉，而是放足海鲜。"
+        ],
+        "zh-Hant": [
+          "用國產黃豆以石磨親自磨製的豆腐，香醇清淡。",
+          "白色石磨嫩豆腐要拌入調味醬油舀著吃。",
+          "嫩豆腐湯按慶尚道口味做得又辣又鹹，不放豬肉牛肉，而是放足海鮮。"
+        ],
+        "th": [
+          "เต้าหู้ที่โม่ถั่วเหลืองเกาหลีเองด้วยโม่หินนั้นหอมมันและรสสะอาด",
+          "ซุนดูบูขาวจากโม่หินกินโดยคนซอสถั่วเหลืองปรุงรสลงไปแล้วตักกิน",
+          "ซุนดูบูจิแกปรุงเผ็ดและเค็มแบบคย็องซัง ใส่อาหารทะเลเต็มที่แทนหมูหรือเนื้อวัว"
+        ],
+        "vi": [
+          "Đậu phụ làm từ đậu nành Hàn Quốc tự xay bằng cối đá, bùi và thanh.",
+          "Đậu phụ non trắng được ăn bằng cách khuấy nước tương nêm vào rồi múc.",
+          "Lẩu đậu phụ non nêm cay và mặn kiểu Gyeongsang, cho nhiều hải sản thay cho thịt heo hay bò."
+        ],
+        "id": [
+          "Tahu dari kedelai Korea yang digiling sendiri dengan batu terasa gurih dan ringan.",
+          "Tahu sutra putih disantap dengan mengaduk kecap asin berbumbu ke dalamnya.",
+          "Sup tahu sutra dibumbui pedas dan asin ala Gyeongsang, dengan banyak hidangan laut alih-alih babi atau sapi."
+        ],
+        "es": [
+          "El tofu, de soja coreana molida en casa con molino de piedra, sabe a fruto seco y es limpio.",
+          "El tofu sedoso blanco se come removiendo una salsa de soja sazonada.",
+          "El guiso se sazona picante y salado al estilo de Gyeongsang, con abundante marisco en lugar de cerdo o ternera."
+        ],
+        "fr": [
+          "Le tofu, fait de soja coréen moulu sur place à la meule, a un goût de noisette et reste net.",
+          "Le tofu soyeux blanc se mange en y mélangeant une sauce soja assaisonnée.",
+          "Le ragoût est relevé et salé à la manière du Gyeongsang, avec beaucoup de fruits de mer au lieu du porc ou du bœuf."
+        ],
+        "it": [
+          "Il tofu, da soia coreana macinata in casa a pietra, sa di nocciola ed è delicato.",
+          "Il tofu morbido bianco si mangia mescolandovi una salsa di soia condita.",
+          "Lo stufato è condito piccante e sapido alla maniera del Gyeongsang, con molti frutti di mare al posto di maiale o manzo."
+        ],
+        "pt-BR": [
+          "O tofu, de soja coreana moída na casa em moinho de pedra, tem sabor amendoado e limpo.",
+          "O tofu macio branco é comido misturando um molho de soja temperado.",
+          "O ensopado é temperado picante e salgado ao estilo de Gyeongsang, com bastante fruto do mar no lugar de porco ou boi."
+        ],
+        "de": [
+          "Der Tofu aus koreanischen Sojabohnen, im Haus auf dem Mühlstein gemahlen, schmeckt nussig und klar.",
+          "Der weiße Seidentofu wird mit eingerührter gewürzter Sojasauce gelöffelt.",
+          "Der Eintopf ist nach Gyeongsang-Art scharf und salzig gewürzt, mit reichlich Meeresfrüchten statt Schwein oder Rind."
+        ],
+        "ru": [
+          "Тофу из корейской сои, смолотой здесь же на жерновах, ореховый и чистый на вкус.",
+          "Белый мягкий тофу едят, размешав в нём заправленный соевый соус.",
+          "Рагу приправлено остро и солоно по-кёнсанским вкусам, вместо свинины или говядины — много морепродуктов."
+        ],
+        "cs": [
+          "Tofu z korejských sójových bobů mletých na kamenném mlýnku je oříškové a čisté.",
+          "Bílé měkké tofu se jí lžící po vmíchání ochucené sójové omáčky.",
+          "Dušené tofu je ochucené ostře a slaně po gjongsangském způsobu, místo vepřového či hovězího s hojností mořských plodů."
+        ],
+        "pl": [
+          "Tofu z koreańskiej soi mielonej na miejscu w żarnach jest orzechowe i czyste w smaku.",
+          "Białe miękkie tofu je się łyżką, wmieszawszy przyprawiony sos sojowy.",
+          "Gulasz jest ostry i słony na sposób Gyeongsang, z dużą ilością owoców morza zamiast wieprzowiny czy wołowiny."
+        ],
+        "el": [
+          "Το τόφου, από κορεατική σόγια αλεσμένη επί τόπου σε μυλόπετρα, έχει γεύση ξηρών καρπών και είναι καθαρό.",
+          "Το λευκό μαλακό τόφου τρώγεται ανακατεμένο με καρυκευμένη σάλτσα σόγιας.",
+          "Το φαγητό είναι πικάντικο και αλμυρό στον τρόπο του Γκιονγκσάνγκ, με πολλά θαλασσινά αντί για χοιρινό ή μοσχάρι."
+        ],
+        "tr": [
+          "Taş değirmende öğütülen Kore soyasından yapılan tofu fındıksı ve sadedir.",
+          "Beyaz yumuşak tofu, içine baharatlı soya sosu karıştırılarak kaşıkla yenir.",
+          "Yahni Gyeongsang usulü acı ve tuzlu tatlandırılır; domuz ya da dana yerine bolca deniz ürünü konur."
+        ],
+        "nl": [
+          "De tofu van Koreaanse sojabonen, ter plekke op de molensteen gemalen, smaakt nootachtig en zuiver.",
+          "De witte zijden tofu wordt gelepeld met gekruide sojasaus erdoor geroerd.",
+          "De stoofpot is pittig en zout op Gyeongsang-wijze, met volop zeevruchten in plaats van varkens- of rundvlees."
+        ],
+        "da": [
+          "Tofuen af koreanske sojabønner, malet på stenkværn i huset, er nøddeagtig og ren i smagen.",
+          "Den hvide bløde tofu spises med ske efter at krydret sojasovs er rørt i.",
+          "Gryden er krydret stærk og salt på Gyeongsang-vis, med masser af skaldyr i stedet for svine- eller oksekød."
+        ],
+        "nb": [
+          "Tofuen av koreanske soyabønner, malt på steinkvern i huset, er nøtteaktig og ren i smaken.",
+          "Den hvite myke tofuen spises med skje etter at krydret soyasaus er rørt inn.",
+          "Gryten er krydret sterk og salt på Gyeongsang-vis, med rikelig sjømat i stedet for svine- eller storfekjøtt."
+        ],
+        "sv": [
+          "Tofun av koreanska sojabönor, malda på stenkvarn i huset, är nötig och ren i smaken.",
+          "Den vita mjuka tofun äts med sked efter att kryddad sojasås rörts ner.",
+          "Grytan är kryddad stark och salt på Gyeongsang-vis, med rikligt med skaldjur i stället för fläsk eller nötkött."
+        ],
+        "fi": [
+          "Talon kivimyllyllä jauhamista korealaisista soijapavuista tehty tofu on pähkinäinen ja puhdas.",
+          "Valkoinen pehmeä tofu syödään lusikalla maustettua soijakastiketta sekaan sekoittaen.",
+          "Pata maustetaan Gyeongsangin tapaan tuliseksi ja suolaiseksi, ja sianlihan tai naudan sijaan siinä on runsaasti mereneläviä."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/403847",
+        "https://www.imaeil.com/page/view/2009082014141130401"
+      ]
+    }
+  ]
+}
