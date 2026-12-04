@@ -1,6 +1,10 @@
 {
   "city": "berlin",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 52.5182718,
+    "longitude": 13.4078309
+  },
   "places": [
     {
       "id": "berlin-konnopkes-imbiss",
@@ -433,6 +437,1080 @@
         "https://guide.michelin.com/de/de/berlin-region/berlin/restaurant/tim-raue",
         "https://www.visitberlin.de/en/restaurant-tim-raue",
         "https://www.timeout.com/berlin/restaurants/tim-raue"
+      ]
+    },
+    {
+      "id": "berlin-curry-36",
+      "language": "de",
+      "name": {
+        "de": "Curry 36",
+        "en": "Curry 36",
+        "ko": "커리 36"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "de": "Currywurst-Imbiss",
+        "en": "Currywurst stand",
+        "ko": "커리부어스트 노점",
+        "ru": "Киоск с карривурстом",
+        "cs": "Stánek s currywurst",
+        "pl": "Budka z currywurst",
+        "el": "Περίπτερο με currywurst",
+        "tr": "Currywurst büfesi",
+        "es": "Puesto de currywurst",
+        "fr": "Stand de currywurst",
+        "it": "Chiosco di currywurst",
+        "pt-BR": "Quiosque de currywurst",
+        "nl": "Currywurstkraam",
+        "da": "Currywurst-bod",
+        "nb": "Currywurst-kiosk",
+        "sv": "Currywurst-kiosk",
+        "fi": "Currywurst-koju",
+        "ja": "カリーヴルストの屋台",
+        "zh-Hans": "咖喱香肠小摊",
+        "zh-Hant": "咖哩香腸小攤",
+        "th": "แผงเคอร์รีเวิสต์",
+        "vi": "Quầy currywurst",
+        "id": "Kedai currywurst"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Mehringdamm 36, 10961 Berlin",
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "커리부어스트는 탄탄하고 맛이 좋으며 씹는 맛이 단단하다.",
+          "소스는 새콤달콤하면서 균형이 잡혀 있고, 감자튀김은 아주 바삭하다.",
+          "가게 케첩은 토마토 페이스트를 87퍼센트 넣어 만든다."
+        ],
+        "en": [
+          "The currywurst is solid, tasty and firm to the bite.",
+          "The sauce tastes sweet-and-sour and balanced, and the fries are very crisp.",
+          "The house ketchup is made with 87 percent tomato paste."
+        ],
+        "ja": [
+          "カリーヴルストは堅実でおいしく、歯ごたえがしっかりしている。",
+          "ソースは甘酸っぱくバランスがよく、フライドポテトはとてもカリッとしている。",
+          "自家製ケチャップはトマトペーストを87パーセント使っている。"
+        ],
+        "zh-Hans": [
+          "咖喱香肠扎实、好吃，口感有嚼劲。",
+          "酱汁酸甜平衡，薯条非常酥脆。",
+          "店里自制的番茄酱含87%的番茄膏。"
+        ],
+        "zh-Hant": [
+          "咖哩香腸扎實、好吃，口感有嚼勁。",
+          "醬汁酸甜平衡，薯條非常酥脆。",
+          "店裡自製的番茄醬含87%的番茄膏。"
+        ],
+        "th": [
+          "เคอร์รีวูสท์รสชาติดี เนื้อแน่นและเคี้ยวหนึบ",
+          "ซอสรสเปรี้ยวอมหวานอย่างลงตัว และเฟรนช์ฟรายส์กรอบมาก",
+          "ซอสมะเขือเทศของร้านทำจากมะเขือเทศเข้มข้นถึง 87 เปอร์เซ็นต์"
+        ],
+        "vi": [
+          "Currywurst ở đây chắc, ngon và dai khi cắn.",
+          "Nước sốt chua ngọt hài hòa, khoai tây chiên rất giòn.",
+          "Tương cà của quán làm với 87 phần trăm cà chua cô đặc."
+        ],
+        "id": [
+          "Currywurst-nya mantap, gurih, dan kenyal saat digigit.",
+          "Sausnya asam manis dan seimbang, kentang gorengnya sangat renyah.",
+          "Saus tomat buatan sendiri memakai 87 persen pasta tomat."
+        ],
+        "es": [
+          "La currywurst es sólida, sabrosa y firme al morder.",
+          "La salsa es agridulce y equilibrada, y las patatas fritas, muy crujientes.",
+          "El kétchup de la casa lleva un 87 % de concentrado de tomate."
+        ],
+        "fr": [
+          "La currywurst est solide, savoureuse et ferme sous la dent.",
+          "La sauce est aigre-douce et équilibrée, les frites très croustillantes.",
+          "Le ketchup maison contient 87 % de concentré de tomate."
+        ],
+        "it": [
+          "La currywurst è solida, saporita e soda al morso.",
+          "La salsa è agrodolce ed equilibrata, le patatine molto croccanti.",
+          "Il ketchup della casa contiene l'87% di concentrato di pomodoro."
+        ],
+        "pt-BR": [
+          "A currywurst é consistente, saborosa e firme na mordida.",
+          "O molho é agridoce e equilibrado, e as fritas são bem crocantes.",
+          "O ketchup da casa leva 87% de extrato de tomate."
+        ],
+        "de": [
+          "Die Wurst ist fest im Biss und geschmacklich solide.",
+          "Süß-säuerlich und rund abgestimmt ist die Soße, die Pommes kommen sehr knusprig.",
+          "Der hauseigene Ketchup enthält 87 Prozent Tomatenmark."
+        ],
+        "ru": [
+          "Карривурст плотная, вкусная и упругая.",
+          "Соус кисло-сладкий и сбалансированный, картофель фри очень хрустящий.",
+          "Фирменный кетчуп на 87 процентов состоит из томатной пасты."
+        ],
+        "cs": [
+          "Currywurst je poctivá, chutná a pevná na skus.",
+          "Omáčka je sladkokyselá a vyvážená, hranolky velmi křupavé.",
+          "Domácí kečup obsahuje 87 procent rajčatového protlaku."
+        ],
+        "pl": [
+          "Currywurst jest solidna, smaczna i jędrna.",
+          "Sos jest słodko-kwaśny i wyważony, a frytki bardzo chrupiące.",
+          "Firmowy ketchup zawiera 87 procent koncentratu pomidorowego."
+        ],
+        "el": [
+          "Το currywurst είναι σταθερό, νόστιμο και σφιχτό στη μπουκιά.",
+          "Η σάλτσα είναι γλυκόξινη και ισορροπημένη, οι πατάτες πολύ τραγανές.",
+          "Η κέτσαπ του μαγαζιού περιέχει 87% πελτέ ντομάτας."
+        ],
+        "tr": [
+          "Currywurst doyurucu, lezzetli ve diri.",
+          "Sos tatlı ekşi ve dengeli, patates kızartması çok çıtır.",
+          "Dükkânın kendi ketçabı yüzde 87 domates salçası içerir."
+        ],
+        "nl": [
+          "De currywurst is degelijk, smakelijk en stevig van beet.",
+          "De saus is zoetzuur en in balans, de friet zeer krokant.",
+          "De huisketchup bevat 87 procent tomatenpuree."
+        ],
+        "da": [
+          "Currywursten er solid, velsmagende og fast i bidet.",
+          "Saucen er sødsur og afbalanceret, og pommes fritterne er meget sprøde.",
+          "Husets ketchup indeholder 87 procent tomatpuré."
+        ],
+        "nb": [
+          "Currywursten er solid, smakfull og fast i bittet.",
+          "Sausen er søtsur og balansert, og pommes fritesen er svært sprø.",
+          "Husets ketchup inneholder 87 prosent tomatpuré."
+        ],
+        "sv": [
+          "Currywursten är gedigen, smakrik och fast i tuggan.",
+          "Såsen är sötsur och balanserad, och pommes fritesen mycket krispiga.",
+          "Husets ketchup innehåller 87 procent tomatpuré."
+        ],
+        "fi": [
+          "Currywurst on tukeva, maukas ja napakka purra.",
+          "Kastike on makeanhapan ja tasapainoinen, ranskalaiset hyvin rapeita.",
+          "Talon ketsuppi sisältää 87 prosenttia tomaattisosetta."
+        ]
+      },
+      "signature": {
+        "ko": "커리부어스트",
+        "en": "Currywurst",
+        "ja": "カリーヴルスト",
+        "zh-Hans": "咖喱香肠",
+        "zh-Hant": "咖哩香腸",
+        "th": "เคอร์รีวูสท์",
+        "vi": "Currywurst (xúc xích sốt cà ri)",
+        "id": "Currywurst",
+        "es": "Currywurst",
+        "fr": "Currywurst",
+        "it": "Currywurst",
+        "pt-BR": "Currywurst",
+        "de": "Currywurst",
+        "ru": "Карривурст",
+        "cs": "Currywurst",
+        "pl": "Currywurst",
+        "el": "Currywurst",
+        "tr": "Currywurst",
+        "nl": "Currywurst",
+        "da": "Currywurst",
+        "nb": "Currywurst",
+        "sv": "Currywurst",
+        "fi": "Currywurst"
+      },
+      "sources": [
+        "https://www.berliner-zeitung.de/article/curry-36-haelt-die-wurst-was-der-mythos-verspricht-176836",
+        "https://www.top10berlin.de/de/cat/essen-267/currywurstbuden-414/curry-36-68",
+        "https://www.visitberlin.de/en/curry-36"
+      ]
+    },
+    {
+      "id": "berlin-max-und-moritz",
+      "language": "de",
+      "name": {
+        "de": "Max und Moritz",
+        "en": "Max und Moritz",
+        "ko": "막스 운트 모리츠"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "ko": "베를린 전통 선술집",
+        "en": "Old Berlin tavern",
+        "ja": "昔ながらのベルリンの酒場料理",
+        "zh-Hans": "老柏林风味酒馆",
+        "zh-Hant": "老柏林風味酒館",
+        "th": "ร้านอาหารแบบเบอร์ลินดั้งเดิม",
+        "vi": "Quán rượu kiểu Berlin xưa",
+        "id": "Kedai tradisional Berlin",
+        "es": "Taberna berlinesa tradicional",
+        "fr": "Taverne berlinoise traditionnelle",
+        "it": "Osteria berlinese tradizionale",
+        "pt-BR": "Taverna berlinense tradicional",
+        "de": "Altberliner Wirtshaus",
+        "ru": "Старинный берлинский трактир",
+        "cs": "Staroberlínská hospoda",
+        "pl": "Tradycyjna berlińska gospoda",
+        "el": "Παραδοσιακή βερολινέζικη ταβέρνα",
+        "tr": "Geleneksel Berlin lokantası",
+        "nl": "Oud-Berlijnse herberg",
+        "da": "Gammel berlinerkro",
+        "nb": "Gammeldags berlinsk vertshus",
+        "sv": "Gammaldags Berlinkrog",
+        "fi": "Vanhan Berliinin ravintola"
+      },
+      "symbol": "fork.knife",
+      "address": "Oranienstraße 162, 10969 Berlin",
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "베를린 옛 가정식을 지킨다 — 든든하고 배부른 일상의 밥이다.",
+          "꾸밈없고 푸짐한 할머니 손맛 같은 요리로, 유행을 따르지 않는다.",
+          "가장 인기 있는 호펠포펠은 감자 · 달걀 · 돼지 등심으로 만든다."
+        ],
+        "en": [
+          "The kitchen keeps to old Berlin cooking: hearty, filling everyday meals.",
+          "The cooking is frank and generous, grandmother-style, and ignores trends.",
+          "Hoppel poppel, one of the most popular dishes, is made with potatoes, eggs and pork loin."
+        ],
+        "ja": [
+          "昔ながらのベルリン料理を守り、腹持ちのよい日常の食事を出す。",
+          "飾らず気前のいいおばあちゃんの味で、流行は追わない。",
+          "人気のホッペル・ポッペルはじゃがいも、卵、豚ロースで作る。"
+        ],
+        "zh-Hans": [
+          "坚守老柏林家常菜：分量足、吃得饱的日常饭食。",
+          "菜风朴实大方，像外婆的手艺，不追潮流。",
+          "最受欢迎的Hoppel Poppel用土豆、鸡蛋和猪里脊做成。"
+        ],
+        "zh-Hant": [
+          "堅守老柏林家常菜：分量足、吃得飽的日常飯食。",
+          "菜風樸實大方，像外婆的手藝，不追潮流。",
+          "最受歡迎的Hoppel Poppel用馬鈴薯、雞蛋和豬里肌做成。"
+        ],
+        "th": [
+          "ยึดอาหารบ้านแบบเบอร์ลินดั้งเดิม เป็นอาหารประจำวันที่อิ่มท้อง",
+          "รสมือตรงไปตรงมาและให้เยอะแบบฝีมือคุณยาย ไม่ตามกระแส",
+          "ฮ็อพเพิลพ็อพเพิล เมนูยอดนิยม ทำจากมันฝรั่ง ไข่ และสันหมู"
+        ],
+        "vi": [
+          "Bếp giữ lối nấu Berlin xưa: những bữa ăn thường ngày đậm đà, no bụng.",
+          "Món ăn mộc mạc, hào phóng như tay nghề của bà, không chạy theo xu hướng.",
+          "Hoppel poppel, món được ưa chuộng nhất, làm từ khoai tây, trứng và thăn heo."
+        ],
+        "id": [
+          "Dapurnya setia pada masakan Berlin lama: hidangan sehari-hari yang mengenyangkan.",
+          "Masakannya jujur dan murah hati ala nenek, tidak mengikuti tren.",
+          "Hoppel poppel, salah satu menu terlaris, dibuat dari kentang, telur, dan has babi."
+        ],
+        "es": [
+          "La cocina se mantiene fiel a la comida berlinesa de siempre: platos cotidianos contundentes.",
+          "Es una cocina franca y generosa, de abuela, ajena a las modas.",
+          "El hoppel poppel, de los platos más pedidos, se hace con patata, huevo y lomo de cerdo."
+        ],
+        "fr": [
+          "La cuisine reste fidèle aux plats berlinois d'antan : copieux et nourrissants.",
+          "Une cuisine de grand-mère sans détour et généreuse, loin des modes.",
+          "Le hoppel poppel, parmi les plats les plus demandés, associe pommes de terre, œufs et longe de porc."
+        ],
+        "it": [
+          "La cucina resta fedele ai piatti berlinesi di una volta: pasti quotidiani sostanziosi.",
+          "È una cucina schietta e generosa, da nonna, che ignora le mode.",
+          "L'hoppel poppel, tra i piatti più richiesti, unisce patate, uova e lombo di maiale."
+        ],
+        "pt-BR": [
+          "A cozinha segue a comida berlinense de antigamente: refeições do dia a dia fartas.",
+          "É uma cozinha franca e generosa, de avó, que ignora modismos.",
+          "O hoppel poppel, um dos pratos mais pedidos, junta batata, ovos e lombo de porco."
+        ],
+        "de": [
+          "Die Küche bleibt bei der alten Berliner Alltagskost: deftig und sättigend.",
+          "Gekocht wird ehrlich und großzügig wie bei Oma, ohne Rücksicht auf Moden.",
+          "Hoppel Poppel, eines der beliebtesten Gerichte, wird aus Kartoffeln, Eiern und Schweinelende gemacht."
+        ],
+        "ru": [
+          "Кухня верна старой берлинской еде: сытные повседневные блюда.",
+          "Готовят просто и щедро, по-бабушкиному, не оглядываясь на моду.",
+          "Хоппель-поппель, одно из самых популярных блюд, готовят из картофеля, яиц и свиной корейки."
+        ],
+        "cs": [
+          "Kuchyně se drží staroberlínské všední stravy: vydatné a sytící.",
+          "Vaří se poctivě a štědře jako u babičky, bez ohledu na módu.",
+          "Hoppel poppel, jedno z nejoblíbenějších jídel, se dělá z brambor, vajec a vepřové pečeně."
+        ],
+        "pl": [
+          "Kuchnia trzyma się dawnych berlińskich potraw: sycących dań na co dzień.",
+          "Gotuje się szczerze i hojnie, po babcinemu, bez oglądania się na mody.",
+          "Hoppel poppel, jedno z najpopularniejszych dań, robi się z ziemniaków, jajek i schabu."
+        ],
+        "el": [
+          "Η κουζίνα μένει πιστή στο παλιό βερολινέζικο φαγητό: χορταστικά καθημερινά πιάτα.",
+          "Μαγειρεύουν απλά και γενναιόδωρα, σαν τη γιαγιά, χωρίς να κυνηγούν τη μόδα.",
+          "Το hoppel poppel, από τα πιο δημοφιλή πιάτα, γίνεται με πατάτες, αυγά και χοιρινό φιλέτο."
+        ],
+        "tr": [
+          "Mutfak eski Berlin yemeklerine bağlı: doyurucu, gündelik tabaklar.",
+          "Yemekler büyükanne usulü, yalın ve cömert; modaya kulak asmıyor.",
+          "En sevilenlerden hoppel poppel patates, yumurta ve domuz filetoyla yapılır."
+        ],
+        "nl": [
+          "De keuken blijft bij de oude Berlijnse alledaagse kost: stevig en vullend.",
+          "Er wordt eerlijk en royaal gekookt, als bij oma, zonder oog voor trends.",
+          "Hoppel poppel, een van de populairste gerechten, wordt gemaakt met aardappel, ei en varkenslende."
+        ],
+        "da": [
+          "Køkkenet holder fast i gammeldags berlinsk hverdagsmad: mættende og solid.",
+          "Maden er ærlig og rundhåndet som hos mormor og er ligeglad med trends.",
+          "Hoppel poppel, en af de mest populære retter, laves af kartofler, æg og svinekam."
+        ],
+        "nb": [
+          "Kjøkkenet holder seg til gammel berlinsk hverdagsmat: solid og mettende.",
+          "Maten er ærlig og raus som hos bestemor og bryr seg ikke om trender.",
+          "Hoppel poppel, en av de mest populære rettene, lages av poteter, egg og svinekam."
+        ],
+        "sv": [
+          "Köket håller fast vid gammal Berlin-husmanskost: mättande vardagsmat.",
+          "Maten är ärlig och generös som hos mormor och bryr sig inte om trender.",
+          "Hoppel poppel, en av de populäraste rätterna, lagas av potatis, ägg och fläskkarré."
+        ],
+        "fi": [
+          "Keittiö pitää kiinni vanhasta berliiniläisestä arkiruoasta: täyttävää ja ruokaisaa.",
+          "Ruoka on suoraa ja runsasta kuin mummolassa, eikä se välitä muoteista.",
+          "Suosituimpiin kuuluva hoppel poppel tehdään perunasta, kananmunasta ja porsaanselästä."
+        ]
+      },
+      "signature": {
+        "ko": "베를리너 아이스바인(돼지 정강이)",
+        "en": "Berliner Eisbein (pork knuckle)",
+        "ja": "ベルリーナー・アイスバイン（豚すね肉）",
+        "zh-Hans": "柏林咸猪肘",
+        "zh-Hant": "柏林鹹豬肘",
+        "th": "ขาหมูเบอร์ลิน (ไอส์ไบน์)",
+        "vi": "Eisbein kiểu Berlin (giò heo)",
+        "id": "Eisbein Berlin (kaki babi)",
+        "es": "Eisbein berlinés (codillo de cerdo)",
+        "fr": "Eisbein berlinois (jarret de porc)",
+        "it": "Eisbein berlinese (stinco di maiale)",
+        "pt-BR": "Eisbein berlinense (joelho de porco)",
+        "de": "Berliner Eisbein",
+        "ru": "Берлинский айсбайн (свиная рулька)",
+        "cs": "Berlínské Eisbein (vepřové koleno)",
+        "pl": "Berliner Eisbein (golonka)",
+        "el": "Berliner Eisbein (χοιρινό κότσι)",
+        "tr": "Berliner Eisbein (domuz incik)",
+        "nl": "Berliner Eisbein (varkensschenkel)",
+        "da": "Berliner Eisbein (svineskank)",
+        "nb": "Berliner Eisbein (svineknoke)",
+        "sv": "Berliner Eisbein (fläsklägg)",
+        "fi": "Berliner Eisbein (porsaanpotka)"
+      },
+      "sources": [
+        "https://www.the-berliner.com/food/berlin-oldest-restaurants-bakeries-bars-historic-dining-guide/",
+        "https://www.yonder.fr/cityguides/berlin/restaurants/max-und-moritz",
+        "https://www.top10berlin.de/de/cat/essen-267/berliner-restaurants-407/wirtshaus-max-und-moritz-79"
+      ]
+    },
+    {
+      "id": "berlin-baeckerei-siebert",
+      "language": "de",
+      "name": {
+        "de": "Bäckerei Siebert",
+        "en": "Bäckerei Siebert",
+        "ko": "베커라이 지베르트"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "ko": "빵집",
+        "en": "Bakery",
+        "ja": "ベーカリー",
+        "zh-Hans": "面包店",
+        "zh-Hant": "麵包店",
+        "th": "ร้านเบเกอรี่",
+        "vi": "Tiệm bánh mì",
+        "id": "Toko roti",
+        "es": "Panadería",
+        "fr": "Boulangerie",
+        "it": "Panetteria",
+        "pt-BR": "Padaria",
+        "de": "Bäckerei",
+        "ru": "Пекарня",
+        "cs": "Pekárna",
+        "pl": "Piekarnia",
+        "el": "Αρτοποιείο",
+        "tr": "Fırın",
+        "nl": "Bakkerij",
+        "da": "Bageri",
+        "nb": "Bakeri",
+        "sv": "Bageri",
+        "fi": "Leipomo"
+      },
+      "symbol": "birthday.cake",
+      "address": "Schönfließer Str. 12, Prenzlauer Berg, Berlin",
+      "latitude": 52.5529174,
+      "longitude": 13.4082514,
+      "family": "sweet",
+      "depth": 2.0,
+      "kick": 1.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "이 집 판쿠헨은 베를린에서 손꼽히는 맛으로 친다.",
+          "날마다 옛 동베를린식 슈리페(작은 빵)를 따뜻하고 향긋하게 낸다.",
+          "사워도우 빵이 훌륭하다."
+        ],
+        "en": [
+          "Its Pfannkuchen are counted among the best in the city.",
+          "Every day it sells East Berlin Schrippen rolls warm and fragrant.",
+          "The sourdough bread is excellent."
+        ],
+        "ja": [
+          "ここのプファンクーヘンは街でも指折りとされる。",
+          "毎日、旧東ベルリン風のシュリッペ（小型パン）を温かく香ばしい状態で売っている。",
+          "サワードウのパンがすばらしい。"
+        ],
+        "zh-Hans": [
+          "这里的Pfannkuchen被认为是全城最好的之一。",
+          "每天出售温热、喷香的东柏林式小面包Schrippe。",
+          "酸种面包非常出色。"
+        ],
+        "zh-Hant": [
+          "這裡的Pfannkuchen被認為是全城最好的之一。",
+          "每天出售溫熱、噴香的東柏林式小麵包Schrippe。",
+          "酸種麵包非常出色。"
+        ],
+        "th": [
+          "พฟันน์คูเคินของที่นี่ถูกยกให้เป็นหนึ่งในที่ดีที่สุดของเมือง",
+          "ทุกวันขายขนมปังก้อนเล็กชริพเพอแบบเบอร์ลินตะวันออกที่ยังอุ่นและหอม",
+          "ขนมปังซาวร์โดว์ยอดเยี่ยม"
+        ],
+        "vi": [
+          "Bánh Pfannkuchen ở đây được xếp vào hàng ngon nhất thành phố.",
+          "Mỗi ngày tiệm bán bánh mì nhỏ Schrippe kiểu Đông Berlin còn ấm và thơm.",
+          "Bánh mì men chua rất xuất sắc."
+        ],
+        "id": [
+          "Pfannkuchen di sini dianggap salah satu yang terbaik di kota.",
+          "Setiap hari toko ini menjual roti kecil Schrippe ala Berlin Timur yang hangat dan harum.",
+          "Roti sourdough-nya sangat baik."
+        ],
+        "es": [
+          "Sus Pfannkuchen se cuentan entre los mejores de la ciudad.",
+          "Cada día vende panecillos Schrippen al estilo del Berlín Este, calientes y fragantes.",
+          "El pan de masa madre es excelente."
+        ],
+        "fr": [
+          "Ses Pfannkuchen comptent parmi les meilleurs de la ville.",
+          "Chaque jour, elle vend des petits pains Schrippen à la mode de Berlin-Est, chauds et parfumés.",
+          "Le pain au levain est excellent."
+        ],
+        "it": [
+          "I suoi Pfannkuchen sono considerati tra i migliori della città.",
+          "Ogni giorno vende panini Schrippen alla maniera di Berlino Est, caldi e profumati.",
+          "Il pane a lievitazione naturale è eccellente."
+        ],
+        "pt-BR": [
+          "Seus Pfannkuchen estão entre os melhores da cidade.",
+          "Todo dia vende pãezinhos Schrippen no estilo de Berlim Oriental, quentes e perfumados.",
+          "O pão de fermentação natural é excelente."
+        ],
+        "de": [
+          "Die Pfannkuchen zählen zu den besten der Stadt.",
+          "Täglich gehen hier Ost-Schrippen warm und duftend über den Tresen.",
+          "Das Sauerteigbrot ist ausgezeichnet."
+        ],
+        "ru": [
+          "Здешние пфанкухены считаются одними из лучших в городе.",
+          "Каждый день здесь продают тёплые ароматные восточноберлинские булочки шриппе.",
+          "Хлеб на закваске превосходен."
+        ],
+        "cs": [
+          "Zdejší Pfannkuchen patří k nejlepším ve městě.",
+          "Každý den se tu prodávají teplé, voňavé východoberlínské housky Schrippe.",
+          "Kváskový chléb je vynikající."
+        ],
+        "pl": [
+          "Tutejsze Pfannkuchen uchodzą za jedne z najlepszych w mieście.",
+          "Codziennie sprzedaje się tu ciepłe, pachnące wschodnioberlińskie bułki Schrippe.",
+          "Chleb na zakwasie jest znakomity."
+        ],
+        "el": [
+          "Τα Pfannkuchen του θεωρούνται από τα καλύτερα της πόλης.",
+          "Κάθε μέρα πουλά ζεστά, αρωματικά ψωμάκια Schrippe του Ανατολικού Βερολίνου.",
+          "Το ψωμί με προζύμι είναι εξαιρετικό."
+        ],
+        "tr": [
+          "Buranın Pfannkuchen'leri şehrin en iyileri arasında sayılır.",
+          "Her gün sıcak ve mis kokulu Doğu Berlin usulü Schrippe ekmekleri satılır.",
+          "Ekşi mayalı ekmeği mükemmel."
+        ],
+        "nl": [
+          "De Pfannkuchen gelden als een van de beste van de stad.",
+          "Elke dag gaan hier warme, geurige Oost-Berlijnse Schrippen over de toonbank.",
+          "Het zuurdesembrood is uitstekend."
+        ],
+        "da": [
+          "Bageriets Pfannkuchen regnes blandt byens bedste.",
+          "Hver dag sælges varme, duftende østberlinske Schrippe-rundstykker.",
+          "Surdejsbrødet er fremragende."
+        ],
+        "nb": [
+          "Bakeriets Pfannkuchen regnes blant byens beste.",
+          "Hver dag selges varme, duftende østberlinske Schrippe-rundstykker.",
+          "Surdeigsbrødet er utmerket."
+        ],
+        "sv": [
+          "Bageriets Pfannkuchen räknas till stadens bästa.",
+          "Varje dag säljs varma, doftande östberlinska Schrippe-frallor.",
+          "Surdegsbrödet är utmärkt."
+        ],
+        "fi": [
+          "Leipomon Pfannkuchenit lasketaan kaupungin parhaisiin.",
+          "Joka päivä myydään lämpimiä, tuoksuvia itäberliiniläisiä Schrippe-sämpylöitä.",
+          "Hapanjuurileipä on erinomaista."
+        ]
+      },
+      "signature": {
+        "ko": "판쿠헨(베를린식 도넛)",
+        "en": "Pfannkuchen (Berlin doughnut)",
+        "ja": "プファンクーヘン（ベルリン風ドーナツ）",
+        "zh-Hans": "柏林甜甜圈（Pfannkuchen）",
+        "zh-Hant": "柏林甜甜圈（Pfannkuchen）",
+        "th": "พฟันน์คูเคิน (โดนัทเบอร์ลิน)",
+        "vi": "Pfannkuchen (bánh vòng Berlin)",
+        "id": "Pfannkuchen (donat Berlin)",
+        "es": "Pfannkuchen (berlinesa)",
+        "fr": "Pfannkuchen (beignet berlinois)",
+        "it": "Pfannkuchen (krapfen berlinese)",
+        "pt-BR": "Pfannkuchen (sonho berlinense)",
+        "de": "Pfannkuchen",
+        "ru": "Пфанкухен (берлинский пончик)",
+        "cs": "Pfannkuchen (berlínská kobliha)",
+        "pl": "Pfannkuchen (berliński pączek)",
+        "el": "Pfannkuchen (βερολινέζικο ντόνατ)",
+        "tr": "Pfannkuchen (Berlin usulü dolgulu çörek)",
+        "nl": "Pfannkuchen (Berliner bol)",
+        "da": "Pfannkuchen (berlinerbolle)",
+        "nb": "Pfannkuchen (berlinerbolle)",
+        "sv": "Pfannkuchen (berlinerbulle)",
+        "fi": "Pfannkuchen (berliininmunkki)"
+      },
+      "sources": [
+        "https://www.the-berliner.com/food/berlin-oldest-restaurants-bakeries-bars-historic-dining-guide/",
+        "https://www.top10berlin.de/de/cat/essen-267/baeckereien-fuer-gutes-brot-2791/baeckerei-und-konditorei-lars-siebert-3868",
+        "https://www.berliner-kurier.de/berlin/120-jahre-kult-baeckerei-das-geheimnis-der-ost-schrippe-li.10075944"
+      ]
+    },
+    {
+      "id": "berlin-konditorei-buchwald",
+      "language": "de",
+      "name": {
+        "de": "Konditorei G. Buchwald",
+        "en": "Konditorei Buchwald",
+        "ko": "콘디토라이 부흐발트"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "ko": "제과점 · 카페",
+        "en": "Pastry shop & café",
+        "ja": "菓子店・カフェ",
+        "zh-Hans": "甜品店・咖啡馆",
+        "zh-Hant": "甜點店・咖啡館",
+        "th": "ร้านขนมและคาเฟ่",
+        "vi": "Tiệm bánh ngọt & cà phê",
+        "id": "Toko kue & kafe",
+        "es": "Pastelería y café",
+        "fr": "Pâtisserie-salon de thé",
+        "it": "Pasticceria e caffè",
+        "pt-BR": "Confeitaria e café",
+        "de": "Konditorei & Café",
+        "ru": "Кондитерская и кафе",
+        "cs": "Cukrárna a kavárna",
+        "pl": "Cukiernia i kawiarnia",
+        "el": "Ζαχαροπλαστείο και καφέ",
+        "tr": "Pastane ve kafe",
+        "nl": "Banketbakkerij en café",
+        "da": "Konditori og café",
+        "nb": "Konditori og kafé",
+        "sv": "Konditori och kafé",
+        "fi": "Konditoria ja kahvila"
+      },
+      "symbol": "birthday.cake",
+      "address": "Bartningallee 29, 10557 Berlin",
+      "latitude": 52.521226,
+      "longitude": 13.3476767,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "바움쿠헨은 돌아가는 꼬챙이에 반죽을 한 겹씩 입혀 구운 고리 모양 케이크다.",
+          "이 집 바움쿠헨은 초콜릿 맛이 나며 오래된 비밀 레시피로 만든다.",
+          "토르테는 55가지가 넘고, 라즈베리 크림이나 꿀 · 비타민나무 열매를 채운 것 등이 있다."
+        ],
+        "en": [
+          "Baumkuchen is a ring-shaped cake made of layers of batter cooked on a rotating spit.",
+          "The house Baumkuchen is chocolatey and made to an old secret recipe.",
+          "The tortes come in more than 55 versions, filled for example with raspberry cream or honey and sea buckthorn."
+        ],
+        "ja": [
+          "バウムクーヘンは回転する串に生地を一層ずつ重ねて焼く輪の形のケーキ。",
+          "店のバウムクーヘンはチョコレート風味で、古い秘伝のレシピで作られる。",
+          "トルテは55種類を超え、ラズベリークリームや蜂蜜とシーバックソーンを詰めたものなどがある。"
+        ],
+        "zh-Hans": [
+          "年轮蛋糕是在旋转的烤杆上一层层烤出面糊的环形蛋糕。",
+          "店里的年轮蛋糕带巧克力味，按古老的秘方制作。",
+          "蛋糕有55种以上，例如覆盆子奶油或蜂蜜沙棘馅。"
+        ],
+        "zh-Hant": [
+          "年輪蛋糕是在旋轉的烤桿上一層層烤出麵糊的環形蛋糕。",
+          "店裡的年輪蛋糕帶巧克力味，按古老的秘方製作。",
+          "蛋糕有55種以上，例如覆盆子奶油或蜂蜜沙棘餡。"
+        ],
+        "th": [
+          "บามคูเคินคือเค้กรูปวงแหวนที่อบแป้งทีละชั้นบนแกนหมุน",
+          "บามคูเคินของร้านมีรสช็อกโกแลต ทำตามสูตรลับเก่าแก่",
+          "ทอร์เตมีมากกว่า 55 แบบ เช่น ไส้ครีมราสป์เบอร์รี หรือน้ำผึ้งกับซีบัคธอร์น"
+        ],
+        "vi": [
+          "Baumkuchen là bánh hình vòng, nướng từng lớp bột trên que xoay.",
+          "Baumkuchen của tiệm có vị sô-cô-la, làm theo công thức bí truyền lâu đời.",
+          "Bánh torte có hơn 55 loại, ví dụ nhân kem mâm xôi hoặc mật ong và hắc mai biển."
+        ],
+        "id": [
+          "Baumkuchen adalah kue berbentuk cincin dari lapisan adonan yang dipanggang di atas tusuk berputar.",
+          "Baumkuchen di sini bercita rasa cokelat dan dibuat dengan resep rahasia lama.",
+          "Torte-nya ada lebih dari 55 macam, misalnya berisi krim raspberry atau madu dan sea buckthorn."
+        ],
+        "es": [
+          "El Baumkuchen es un pastel en forma de anillo hecho con capas de masa cocidas en un espetón giratorio.",
+          "El Baumkuchen de la casa es achocolatado y sigue una vieja receta secreta.",
+          "Las tartas pasan de 55 variedades, rellenas por ejemplo de crema de frambuesa o de miel y espino amarillo."
+        ],
+        "fr": [
+          "Le Baumkuchen est un gâteau en anneau fait de couches de pâte cuites sur une broche tournante.",
+          "Le Baumkuchen de la maison est chocolaté et suit une vieille recette secrète.",
+          "Les tartes existent en plus de 55 versions, fourrées par exemple de crème à la framboise ou de miel et argousier."
+        ],
+        "it": [
+          "Il Baumkuchen è una torta ad anello fatta di strati di pastella cotti su uno spiedo rotante.",
+          "Il Baumkuchen della casa è al cioccolato e segue un'antica ricetta segreta.",
+          "Le torte sono più di 55 varianti, ripiene ad esempio di crema al lampone o di miele e olivello spinoso."
+        ],
+        "pt-BR": [
+          "O Baumkuchen é um bolo em forma de anel feito de camadas de massa assadas num espeto giratório.",
+          "O Baumkuchen da casa é achocolatado e segue uma antiga receita secreta.",
+          "As tortas passam de 55 versões, com recheios como creme de framboesa ou mel e espinheiro-marítimo."
+        ],
+        "de": [
+          "Baumkuchen ist ein ringförmiger Kuchen aus Teigschichten, die am drehenden Spieß gebacken werden.",
+          "Der Baumkuchen des Hauses ist schokoladig und folgt einem alten Geheimrezept.",
+          "Torten gibt es in über 55 Sorten, etwa mit Himbeercreme oder Honig-Sanddorn-Füllung."
+        ],
+        "ru": [
+          "Баумкухен — кольцевой торт из слоёв теста, запечённых на вращающемся вертеле.",
+          "Здешний баумкухен шоколадный и делается по старому секретному рецепту.",
+          "Тортов больше 55 видов, например с малиновым кремом или с мёдом и облепихой."
+        ],
+        "cs": [
+          "Baumkuchen je kruhový koláč z vrstev těsta pečených na otáčivém rožni.",
+          "Zdejší Baumkuchen je čokoládový a peče se podle starého tajného receptu.",
+          "Dortů je přes 55 druhů, například s malinovým krémem nebo s medem a rakytníkem."
+        ],
+        "pl": [
+          "Baumkuchen to ciasto w kształcie pierścienia z warstw ciasta pieczonych na obracającym się rożnie.",
+          "Tutejszy Baumkuchen jest czekoladowy i powstaje według starej, tajnej receptury.",
+          "Tortów jest ponad 55 rodzajów, np. z kremem malinowym albo z miodem i rokitnikiem."
+        ],
+        "el": [
+          "Το Baumkuchen είναι κέικ σε σχήμα δαχτυλιδιού από στρώσεις ζύμης ψημένες σε περιστρεφόμενη σούβλα.",
+          "Το Baumkuchen του μαγαζιού έχει γεύση σοκολάτας και φτιάχνεται με παλιά μυστική συνταγή.",
+          "Οι τούρτες ξεπερνούν τις 55 εκδοχές, π.χ. με κρέμα βατόμουρου ή με μέλι και ιπποφαές."
+        ],
+        "tr": [
+          "Baumkuchen, dönen bir şiş üzerinde kat kat pişirilen hamurdan yapılan halka biçimli bir pastadır.",
+          "Dükkânın Baumkuchen'i çikolatalıdır ve eski, gizli bir tarifle yapılır.",
+          "Turtaların 55'ten fazla çeşidi var; örneğin ahududu kremalı ya da bal ve yabani iğdeli."
+        ],
+        "nl": [
+          "Baumkuchen is een ringvormige taart van laagjes beslag, gebakken aan een draaiend spit.",
+          "De Baumkuchen van het huis smaakt naar chocolade en volgt een oud geheim recept.",
+          "Er zijn meer dan 55 soorten taart, bijvoorbeeld met frambozencrème of honing en duindoorn."
+        ],
+        "da": [
+          "Baumkuchen er en ringformet kage af dejlag, bagt på et roterende spyd.",
+          "Husets Baumkuchen smager af chokolade og laves efter en gammel hemmelig opskrift.",
+          "Lagkagerne findes i over 55 varianter, fx med hindbærcreme eller honning og havtorn."
+        ],
+        "nb": [
+          "Baumkuchen er en ringformet kake av deiglag stekt på et roterende spyd.",
+          "Husets Baumkuchen smaker sjokolade og lages etter en gammel hemmelig oppskrift.",
+          "Bløtkakene finnes i over 55 varianter, for eksempel med bringebærkrem eller honning og tindved."
+        ],
+        "sv": [
+          "Baumkuchen är en ringformad kaka av smetlager som gräddas på ett roterande spett.",
+          "Husets Baumkuchen är chokladig och bakas efter ett gammalt hemligt recept.",
+          "Tårtorna finns i över 55 varianter, till exempel med hallonkräm eller honung och havtorn."
+        ],
+        "fi": [
+          "Baumkuchen on rengasmainen kakku, jonka taikinakerrokset paistetaan pyörivässä vartaassa.",
+          "Talon Baumkuchen on suklainen ja tehdään vanhalla salaisella reseptillä.",
+          "Kakkuja on yli 55 lajia, esimerkiksi vadelmakreemillä tai hunaja-tyrnitäytteellä."
+        ]
+      },
+      "signature": {
+        "ko": "바움쿠헨",
+        "en": "Baumkuchen (layered tree cake)",
+        "ja": "バウムクーヘン",
+        "zh-Hans": "年轮蛋糕",
+        "zh-Hant": "年輪蛋糕",
+        "th": "บามคูเคิน (เค้กวงปีไม้)",
+        "vi": "Baumkuchen (bánh vân gỗ)",
+        "id": "Baumkuchen (kue lapis pohon)",
+        "es": "Baumkuchen (pastel de árbol)",
+        "fr": "Baumkuchen (gâteau à la broche)",
+        "it": "Baumkuchen (torta ad albero)",
+        "pt-BR": "Baumkuchen (bolo de árvore)",
+        "de": "Baumkuchen",
+        "ru": "Баумкухен",
+        "cs": "Baumkuchen (stromový koláč)",
+        "pl": "Baumkuchen (sękacz niemiecki)",
+        "el": "Baumkuchen (κέικ-δέντρο)",
+        "tr": "Baumkuchen (ağaç pastası)",
+        "nl": "Baumkuchen (boomstamtaart)",
+        "da": "Baumkuchen (træstammekage)",
+        "nb": "Baumkuchen (trestammekake)",
+        "sv": "Baumkuchen (spettkaka)",
+        "fi": "Baumkuchen (vartaskakku)"
+      },
+      "sources": [
+        "https://www.visitberlin.de/de/konditorei-g-buchwald",
+        "https://www.top10berlin.de/de/cat/essen-267/konditoreien-und-kuchen-im-cafe-1879/konditorei-cafe-buchwald-1872",
+        "https://www.the-berliner.com/food/cafe-anachronism/"
+      ]
+    },
+    {
+      "id": "berlin-lon-mens-noodle-house",
+      "language": "de",
+      "name": {
+        "de": "Lon Men's Noodle House",
+        "en": "Lon Men's Noodle House",
+        "ko": "론먼스 누들 하우스"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "ko": "타이완 국숫집",
+        "en": "Taiwanese noodle house",
+        "ja": "台湾麺料理店",
+        "zh-Hans": "台湾面馆",
+        "zh-Hant": "台灣麵館",
+        "th": "ร้านก๋วยเตี๋ยวไต้หวัน",
+        "vi": "Quán mì Đài Loan",
+        "id": "Kedai mi Taiwan",
+        "es": "Casa de fideos taiwanesa",
+        "fr": "Maison de nouilles taïwanaise",
+        "it": "Locale di noodle taiwanesi",
+        "pt-BR": "Casa de macarrão taiwanesa",
+        "de": "Taiwanisches Nudelhaus",
+        "ru": "Тайваньская лапшичная",
+        "cs": "Tchajwanská nudlárna",
+        "pl": "Tajwański bar z makaronem",
+        "el": "Ταϊβανέζικο νουντλάδικο",
+        "tr": "Tayvan erişte lokantası",
+        "nl": "Taiwanees noedelhuis",
+        "da": "Taiwanesisk nudelhus",
+        "nb": "Taiwansk nudelhus",
+        "sv": "Taiwanesiskt nudelhus",
+        "fi": "Taiwanilainen nuudeliravintola"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Kantstraße 33, 10625 Berlin",
+      "latitude": 52.5063185,
+      "longitude": 13.3164489,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "noodleBite": 4.0,
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "직접 만든 타이완식 국수탕이 향이 좋고, 본고장 맛에서 타협하지 않는다.",
+          "갓 뽑은 면은 씹는 맛이 좋고 국물이 잘 감긴다.",
+          "칠리 완탕은 작은 소고기 완탕을 쪄서 고추 간장 소스에 담아 낸다."
+        ],
+        "en": [
+          "The homemade Taiwanese noodle soups are aromatic and authentic, with no compromises.",
+          "The fresh noodles have a good bite and are well coated by the soup.",
+          "The chili wontons are small steamed beef wontons in a chili soy sauce."
+        ],
+        "ja": [
+          "自家製の台湾風スープ麺は香り高く、本場の味に妥協がない。",
+          "打ちたての麺はコシがよく、スープがよく絡む。",
+          "チリワンタンは小ぶりの牛肉ワンタンを蒸し、チリ醤油ソースで出す。"
+        ],
+        "zh-Hans": [
+          "自制的台湾汤面香气浓郁，地道不妥协。",
+          "新鲜面条很有嚼劲，汤汁裹得很好。",
+          "红油抄手是小巧的蒸牛肉馄饨，浇上辣椒酱油。"
+        ],
+        "zh-Hant": [
+          "自製的台灣湯麵香氣濃郁，道地不妥協。",
+          "新鮮麵條很有嚼勁，湯汁裹得很好。",
+          "紅油抄手是小巧的蒸牛肉餛飩，淋上辣椒醬油。"
+        ],
+        "th": [
+          "ก๋วยเตี๋ยวน้ำสไตล์ไต้หวันทำเองหอมและแท้ ไม่ยอมลดทอนรสชาติ",
+          "เส้นสดเหนียวนุ่มกำลังดีและน้ำซุปเคลือบเส้นอย่างดี",
+          "เกี๊ยวพริกเป็นเกี๊ยวเนื้อลูกเล็กนึ่งราดซอสซีอิ๊วพริก"
+        ],
+        "vi": [
+          "Các món mì nước kiểu Đài Loan tự làm thơm và chuẩn vị, không thỏa hiệp.",
+          "Sợi mì tươi dai vừa và thấm đều nước dùng.",
+          "Hoành thánh cay là hoành thánh bò nhỏ hấp, rưới sốt xì dầu ớt."
+        ],
+        "id": [
+          "Sup mi ala Taiwan buatan sendiri harum dan autentik, tanpa kompromi.",
+          "Mi segarnya kenyal pas dan terbalut kuah dengan baik.",
+          "Pangsit cabai berupa pangsit sapi kecil kukus dalam saus kecap cabai."
+        ],
+        "es": [
+          "Las sopas de fideos taiwanesas, caseras, son aromáticas y auténticas, sin concesiones.",
+          "Los fideos frescos tienen buena mordida y quedan bien envueltos en el caldo.",
+          "Los wontons al chile son pequeños wontons de ternera al vapor en salsa de soja con chile."
+        ],
+        "fr": [
+          "Les soupes de nouilles taïwanaises maison sont parfumées et authentiques, sans concession.",
+          "Les nouilles fraîches ont une bonne mâche et sont bien enrobées de bouillon.",
+          "Les wontons au piment sont de petits raviolis au bœuf vapeur dans une sauce soja pimentée."
+        ],
+        "it": [
+          "Le zuppe di noodle taiwanesi fatte in casa sono aromatiche e autentiche, senza compromessi.",
+          "I noodle freschi hanno una buona consistenza e si legano bene al brodo.",
+          "I wonton al peperoncino sono piccoli ravioli di manzo al vapore in salsa di soia piccante."
+        ],
+        "pt-BR": [
+          "As sopas de macarrão taiwanesas caseiras são aromáticas e autênticas, sem concessões.",
+          "O macarrão fresco tem boa mordida e fica bem envolvido pelo caldo.",
+          "Os wontons de pimenta são pequenos wontons de carne no vapor em molho de soja com pimenta."
+        ],
+        "de": [
+          "Die selbst gemachten taiwanischen Nudelsuppen duften aromatisch und schmecken unverfälscht.",
+          "Die frischen Nudeln haben guten Biss und werden von der Suppe gut umhüllt.",
+          "Die Chili-Wontons sind kleine gedämpfte Rindfleisch-Wontons in Chili-Sojasoße."
+        ],
+        "ru": [
+          "Домашние тайваньские супы с лапшой ароматные и аутентичные, без уступок.",
+          "Свежая лапша упругая и хорошо обволакивается бульоном.",
+          "Чили-вонтоны — маленькие паровые вонтоны с говядиной в соевом соусе с чили."
+        ],
+        "cs": [
+          "Domácí tchajwanské nudlové polévky jsou aromatické a autentické, bez kompromisů.",
+          "Čerstvé nudle mají dobrý skus a polévka je dobře obalí.",
+          "Chilli wontony jsou malé v páře vařené hovězí taštičky v sójové omáčce s chilli."
+        ],
+        "pl": [
+          "Domowe tajwańskie zupy z makaronem są aromatyczne i autentyczne, bez kompromisów.",
+          "Świeży makaron jest sprężysty i dobrze oblepiony bulionem.",
+          "Wontony chili to małe wontony z wołowiną gotowane na parze, w sosie sojowym z chili."
+        ],
+        "el": [
+          "Οι σπιτικές ταϊβανέζικες σούπες με νουντλς είναι αρωματικές και αυθεντικές, χωρίς εκπτώσεις.",
+          "Τα φρέσκα νουντλς έχουν ωραία μπουκιά και πιάνουν καλά τον ζωμό.",
+          "Τα wonton τσίλι είναι μικρά wonton με μοσχάρι στον ατμό, σε σάλτσα σόγιας με τσίλι."
+        ],
+        "tr": [
+          "Ev yapımı Tayvan usulü erişte çorbaları aromatik ve özgün, taviz yok.",
+          "Taze erişteler diri ve çorbayı iyi tutuyor.",
+          "Acılı wontonlar, acı soya soslu, buharda pişmiş küçük dana etli mantılardır."
+        ],
+        "nl": [
+          "De huisgemaakte Taiwanese noedelsoepen zijn aromatisch en authentiek, zonder compromissen.",
+          "De verse noedels hebben een goede beet en worden mooi omhuld door de soep.",
+          "De chili-wontons zijn kleine gestoomde rundvleeswontons in chili-sojasaus."
+        ],
+        "da": [
+          "De hjemmelavede taiwanesiske nudelsupper er aromatiske og autentiske uden kompromiser.",
+          "De friske nudler har godt bid og bliver godt dækket af suppen.",
+          "Chili-wontons er små dampede oksekødswontons i chili-sojasauce."
+        ],
+        "nb": [
+          "De hjemmelagde taiwanske nudelsuppene er aromatiske og autentiske uten kompromisser.",
+          "De ferske nudlene har godt tygg og blir godt dekket av suppen.",
+          "Chili-wontons er små dampede wontons med storfekjøtt i chili-soyasaus."
+        ],
+        "sv": [
+          "De hemlagade taiwanesiska nudelsopporna är aromatiska och autentiska, utan kompromisser.",
+          "De färska nudlarna har bra tuggmotstånd och täcks väl av soppan.",
+          "Chili-wontons är små ångkokta nötköttswontons i chilisojasås."
+        ],
+        "fi": [
+          "Itse tehdyt taiwanilaiset nuudelikeitot ovat aromikkaita ja aitoja, ilman myönnytyksiä.",
+          "Tuoreet nuudelit ovat sopivan napakoita, ja keitto tarttuu niihin hyvin.",
+          "Chiliwontonit ovat pieniä höyrytettyjä naudanlihawontoneita chili-soijakastikkeessa."
+        ]
+      },
+      "signature": {
+        "ko": "우육면",
+        "en": "Beef noodle soup",
+        "ja": "牛肉麺",
+        "zh-Hans": "牛肉面",
+        "zh-Hant": "牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อ",
+        "vi": "Mì bò",
+        "id": "Mi sup sapi",
+        "es": "Sopa de fideos con ternera",
+        "fr": "Soupe de nouilles au bœuf",
+        "it": "Zuppa di noodle al manzo",
+        "pt-BR": "Sopa de macarrão com carne",
+        "de": "Rindfleisch-Nudelsuppe",
+        "ru": "Суп с лапшой и говядиной",
+        "cs": "Nudlová polévka s hovězím",
+        "pl": "Zupa z makaronem i wołowiną",
+        "el": "Σούπα νουντλς με μοσχάρι",
+        "tr": "Dana etli erişte çorbası",
+        "nl": "Noedelsoep met rundvlees",
+        "da": "Nudelsuppe med oksekød",
+        "nb": "Nudelsuppe med storfekjøtt",
+        "sv": "Nudelsoppa med nötkött",
+        "fi": "Naudanliha-nuudelikeitto"
+      },
+      "sources": [
+        "https://www.berlin.de/restaurants/kieze/10207987-3804422-gastroszene-in-der-kantstrasse.html",
+        "https://berlinfoodstories.com/reviews/lon-mens-noodle-house-your-taiwanese-dream-come-true",
+        "https://www.theinfatuation.com/berlin/reviews/lon-mens-noodle-house"
       ]
     }
   ]
