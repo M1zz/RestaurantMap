@@ -820,6 +820,626 @@
         "https://www.theinfatuation.com/los-angeles/reviews/musso-frank-grill",
         "https://www.yahoo.com/news/us/articles/iconic-hollywood-restaurant-same-spot-223316916.html"
       ]
+    },
+    {
+      "id": "los-angeles-philippe-the-original",
+      "language": "en",
+      "name": {
+        "en": "Philippe the Original",
+        "ko": "필립 더 오리지널"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "프렌치 딥 샌드위치",
+        "en": "French dip sandwiches",
+        "ja": "フレンチディップ・サンドイッチ",
+        "zh-Hans": "法式蘸汁三明治",
+        "zh-Hant": "法式蘸汁三明治",
+        "th": "แซนด์วิชเฟรนช์ดิป",
+        "vi": "Bánh mì kẹp French dip",
+        "id": "Sandwich French dip",
+        "es": "Sándwiches French dip",
+        "fr": "Sandwichs French dip",
+        "it": "Panini French dip",
+        "pt-BR": "Sanduíches French dip",
+        "de": "French-Dip-Sandwiches",
+        "ru": "Сэндвичи френч-дип",
+        "cs": "Sendviče French dip",
+        "pl": "Kanapki French dip",
+        "el": "Σάντουιτς French dip",
+        "tr": "French dip sandviçleri",
+        "nl": "French dip-sandwiches",
+        "da": "French dip-sandwiches",
+        "nb": "French dip-smørbrød",
+        "sv": "French dip-smörgåsar",
+        "fi": "French dip -voileivät"
+      },
+      "signature": {
+        "ko": "더블 딥 비프 샌드위치",
+        "en": "Double-dipped beef sandwich",
+        "ja": "ダブルディップ・ビーフサンド",
+        "zh-Hans": "双蘸牛肉三明治",
+        "zh-Hant": "雙蘸牛肉三明治",
+        "th": "แซนด์วิชเนื้อจุ่มน้ำซุปสองครั้ง",
+        "vi": "Bánh mì bò nhúng nước sốt hai lần",
+        "id": "Sandwich daging sapi celup dua kali",
+        "es": "Sándwich de ternera mojado dos veces",
+        "fr": "Sandwich au bœuf trempé deux fois",
+        "it": "Panino al manzo intinto due volte",
+        "pt-BR": "Sanduíche de carne mergulhado duas vezes",
+        "de": "Zweimal getunktes Rindfleisch-Sandwich",
+        "ru": "Сэндвич с говядиной, дважды обмакнутый в соус",
+        "cs": "Hovězí sendvič dvakrát namočený ve šťávě",
+        "pl": "Kanapka z wołowiną maczana dwa razy",
+        "el": "Σάντουιτς μοσχαριού βουτηγμένο δύο φορές",
+        "tr": "İki kez sosa batırılmış dana sandviç",
+        "nl": "Rundvleessandwich twee keer gedipt",
+        "da": "Oksekødssandwich dyppet to gange",
+        "nb": "Oksekjøttsmørbrød dyppet to ganger",
+        "sv": "Nötköttsmörgås doppad två gånger",
+        "fi": "Kahdesti kastettu naudanlihavoileipä"
+      },
+      "symbol": "fork.knife",
+      "address": "1001 N Alameda St, Los Angeles, CA 90012",
+      "latitude": 34.0596738,
+      "longitude": -118.236941,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 3.5,
+      "axes": {
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "소고기가 입에서 녹듯 부드럽다.",
+          "국물에 두 번 적셔도 빵은 바삭함이 남는다.",
+          "식탁의 머스터드는 아주 맵다."
+        ],
+        "en": [
+          "The beef melts in the mouth.",
+          "Even dipped twice in jus, the bread keeps a solid crunch.",
+          "The mustard on the table is extremely hot."
+        ],
+        "ja": [
+          "牛肉は口の中でとろけるように柔らかい。",
+          "二度ジュに浸してもパンはしっかり歯ごたえを保つ。",
+          "テーブルのマスタードはとても辛い。"
+        ],
+        "zh-Hans": [
+          "牛肉入口即化。",
+          "即使在肉汁里蘸两次，面包仍保留脆感。",
+          "桌上的芥末酱非常辣。"
+        ],
+        "zh-Hant": [
+          "牛肉入口即化。",
+          "即使在肉汁裡蘸兩次，麵包仍保留脆感。",
+          "桌上的芥末醬非常辣。"
+        ],
+        "th": [
+          "เนื้อวัวนุ่มละลายในปาก",
+          "แม้จุ่มน้ำซุปสองครั้ง ขนมปังก็ยังกรอบอยู่",
+          "มัสตาร์ดบนโต๊ะเผ็ดมาก"
+        ],
+        "vi": [
+          "Thịt bò mềm tan trong miệng.",
+          "Dù nhúng nước sốt hai lần, bánh mì vẫn giữ độ giòn.",
+          "Mù tạt trên bàn rất cay."
+        ],
+        "id": [
+          "Daging sapinya lumer di mulut.",
+          "Meski dicelup dua kali ke kaldu, rotinya tetap renyah.",
+          "Mustar di meja sangat pedas."
+        ],
+        "es": [
+          "La ternera se deshace en la boca.",
+          "Aunque se moja dos veces en el jugo, el pan conserva su crujido.",
+          "La mostaza de la mesa es muy picante."
+        ],
+        "fr": [
+          "Le bœuf fond dans la bouche.",
+          "Même trempé deux fois dans le jus, le pain garde du croquant.",
+          "La moutarde sur la table est très forte."
+        ],
+        "it": [
+          "Il manzo si scioglie in bocca.",
+          "Anche intinto due volte nel sugo, il pane resta croccante.",
+          "La senape sul tavolo è piccantissima."
+        ],
+        "pt-BR": [
+          "A carne derrete na boca.",
+          "Mesmo mergulhado duas vezes no caldo, o pão continua crocante.",
+          "A mostarda da mesa é muito ardida."
+        ],
+        "de": [
+          "Das Rindfleisch zergeht auf der Zunge.",
+          "Selbst zweimal in Jus getunkt, behält das Brot seinen Biss.",
+          "Der Senf auf dem Tisch ist extrem scharf."
+        ],
+        "ru": [
+          "Говядина тает во рту.",
+          "Даже дважды обмакнутый в соус, хлеб остаётся хрустящим.",
+          "Горчица на столе очень острая."
+        ],
+        "cs": [
+          "Hovězí se rozplývá na jazyku.",
+          "I po dvojím namočení ve šťávě si chléb drží křupavost.",
+          "Hořčice na stole je velmi ostrá."
+        ],
+        "pl": [
+          "Wołowina rozpływa się w ustach.",
+          "Nawet dwa razy maczany w sosie chleb pozostaje chrupiący.",
+          "Musztarda na stole jest bardzo ostra."
+        ],
+        "el": [
+          "Το μοσχάρι λιώνει στο στόμα.",
+          "Ακόμη και βουτηγμένο δύο φορές στον ζωμό, το ψωμί κρατά την τραγανότητά του.",
+          "Η μουστάρδα στο τραπέζι είναι πολύ καυτερή."
+        ],
+        "tr": [
+          "Dana eti ağızda eriyor.",
+          "İki kez sosa batırılsa da ekmek çıtırlığını koruyor.",
+          "Masadaki hardal çok acı."
+        ],
+        "nl": [
+          "Het rundvlees smelt in de mond.",
+          "Zelfs twee keer in jus gedipt blijft het brood knapperig.",
+          "De mosterd op tafel is erg scherp."
+        ],
+        "da": [
+          "Oksekødet smelter på tungen.",
+          "Selv dyppet to gange i sky bevarer brødet sin sprødhed.",
+          "Sennepen på bordet er meget stærk."
+        ],
+        "nb": [
+          "Oksekjøttet smelter på tungen.",
+          "Selv dyppet to ganger i kraft beholder brødet sprøheten.",
+          "Sennepen på bordet er veldig sterk."
+        ],
+        "sv": [
+          "Nötköttet smälter i munnen.",
+          "Även doppat två gånger i sky behåller brödet sin krispighet.",
+          "Senapen på bordet är mycket stark."
+        ],
+        "fi": [
+          "Naudanliha sulaa suussa.",
+          "Kahdesti liemeen kastettunakin leipä pysyy rapeana.",
+          "Pöydän sinappi on todella tulista."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/philippe-the-original",
+        "https://www.yahoo.com/news/articles/l-other-legendary-french-dip-234501410.html"
+      ]
+    },
+    {
+      "id": "los-angeles-mariscos-jalisco",
+      "language": "en",
+      "name": {
+        "en": "Mariscos Jalisco",
+        "ko": "마리스코스 할리스코",
+        "es": "Mariscos Jalisco"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "멕시코 해산물 타코 트럭",
+        "en": "Mexican seafood taco truck",
+        "ja": "メキシコのシーフード・タコストラック",
+        "zh-Hans": "墨西哥海鲜塔可餐车",
+        "zh-Hant": "墨西哥海鮮塔可餐車",
+        "th": "รถขายทาโก้อาหารทะเลเม็กซิกัน",
+        "vi": "Xe tải taco hải sản Mexico",
+        "id": "Truk taco makanan laut Meksiko",
+        "es": "Camión de tacos de mariscos",
+        "fr": "Food truck de tacos de fruits de mer mexicains",
+        "it": "Furgone di tacos di mare messicani",
+        "pt-BR": "Food truck de tacos de frutos do mar mexicanos",
+        "de": "Mexikanischer Meeresfrüchte-Taco-Truck",
+        "ru": "Мексиканский фургон с тако из морепродуктов",
+        "cs": "Mexický food truck s tacos z mořských plodů",
+        "pl": "Meksykański food truck z tacos z owocami morza",
+        "el": "Μεξικάνικο καντίνα με τάκος θαλασσινών",
+        "tr": "Meksika deniz ürünleri taco kamyonu",
+        "nl": "Mexicaanse foodtruck met zeevruchtentaco's",
+        "da": "Mexicansk foodtruck med skaldyrstacos",
+        "nb": "Meksikansk matbil med sjømattaco",
+        "sv": "Mexikansk foodtruck med skaldjurstacos",
+        "fi": "Meksikolainen merenelävätacoauto"
+      },
+      "signature": {
+        "ko": "새우 튀김 타코 (타코 데 카마론)",
+        "en": "Fried shrimp taco (taco de camarón)",
+        "ja": "エビの揚げタコス（タコ・デ・カマロン）",
+        "zh-Hans": "炸虾塔可 (taco de camarón)",
+        "zh-Hant": "炸蝦塔可 (taco de camarón)",
+        "th": "ทาโก้กุ้งทอด (taco de camarón)",
+        "vi": "Taco tôm chiên (taco de camarón)",
+        "id": "Taco udang goreng (taco de camarón)",
+        "es": "Taco de camarón",
+        "fr": "Taco de camarón (taco frit aux crevettes)",
+        "it": "Taco de camarón (taco fritto ai gamberi)",
+        "pt-BR": "Taco de camarón (taco frito de camarão)",
+        "de": "Taco de camarón (frittierter Garnelentaco)",
+        "ru": "Жареный тако с креветками (taco de camarón)",
+        "cs": "Smažené taco s krevetami (taco de camarón)",
+        "pl": "Smażone taco z krewetkami (taco de camarón)",
+        "el": "Τηγανητό τάκο γαρίδας (taco de camarón)",
+        "tr": "Kızarmış karides taco (taco de camarón)",
+        "nl": "Gefrituurde garnalentaco (taco de camarón)",
+        "da": "Friturestegt rejetaco (taco de camarón)",
+        "nb": "Frityrstekt rekétaco (taco de camarón)",
+        "sv": "Friterad räktaco (taco de camarón)",
+        "fi": "Friteerattu katkaraputaco (taco de camarón)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "3040 E Olympic Blvd, Los Angeles, CA 90023",
+      "latitude": 34.0211071,
+      "longitude": -118.2128274,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "통통한 새우를 넣은 타코를 노릇하게 튀긴다.",
+          "그 위에 감칠맛 진한 토마토 · 양배추 살사와 크리미한 아보카도를 얹는다.",
+          "해산물이 매우 신선하다."
+        ],
+        "en": [
+          "Plump shrimp go into a taco fried golden brown.",
+          "It is topped with a deeply savoury tomato-cabbage salsa and creamy avocado.",
+          "The seafood is remarkably fresh."
+        ],
+        "ja": [
+          "ぷりぷりのエビを包んだタコスをきつね色に揚げる。",
+          "その上に旨みの濃いトマトとキャベツのサルサ、クリーミーなアボカドをのせる。",
+          "魚介がとても新鮮だ。"
+        ],
+        "zh-Hans": [
+          "饱满的虾包进塔可里，炸至金黄。",
+          "上面浇上鲜味浓郁的番茄卷心菜莎莎酱，再放上绵滑的牛油果。",
+          "海鲜非常新鲜。"
+        ],
+        "zh-Hant": [
+          "飽滿的蝦包進塔可裡，炸至金黃。",
+          "上面淋上鮮味濃郁的番茄高麗菜莎莎醬，再放上綿滑的酪梨。",
+          "海鮮非常新鮮。"
+        ],
+        "th": [
+          "กุ้งตัวอวบห่อในทาโก้แล้วทอดจนเหลืองทอง",
+          "ราดซัลซ่ามะเขือเทศกับกะหล่ำปลีรสกลมกล่อม และอะโวคาโดเนื้อครีม",
+          "อาหารทะเลสดมาก"
+        ],
+        "vi": [
+          "Tôm mập được cuộn trong taco rồi chiên vàng.",
+          "Bên trên là salsa cà chua bắp cải đậm vị và bơ béo mịn.",
+          "Hải sản rất tươi."
+        ],
+        "id": [
+          "Udang montok dibungkus taco lalu digoreng keemasan.",
+          "Di atasnya salsa tomat-kubis yang sangat gurih dan alpukat yang lembut.",
+          "Makanan lautnya sangat segar."
+        ],
+        "es": [
+          "Camarones carnosos van en un taco frito hasta quedar dorado.",
+          "Se cubre con una salsa de tomate y repollo muy sabrosa y aguacate cremoso.",
+          "El marisco es muy fresco."
+        ],
+        "fr": [
+          "De grosses crevettes garnissent un taco frit jusqu'à être doré.",
+          "Il est nappé d'une salsa tomate-chou très savoureuse et d'avocat crémeux.",
+          "Les fruits de mer sont d'une grande fraîcheur."
+        ],
+        "it": [
+          "Gamberi polposi in un taco fritto fino a doratura.",
+          "Sopra, una salsa di pomodoro e cavolo molto saporita e avocado cremoso.",
+          "Il pesce è freschissimo."
+        ],
+        "pt-BR": [
+          "Camarões graúdos vão num taco frito até dourar.",
+          "Por cima vão uma salsa de tomate e repolho bem saborosa e abacate cremoso.",
+          "Os frutos do mar são muito frescos."
+        ],
+        "de": [
+          "Pralle Garnelen stecken in einem goldbraun frittierten Taco.",
+          "Darauf kommen eine sehr würzige Tomaten-Kohl-Salsa und cremige Avocado.",
+          "Die Meeresfrüchte sind ausgesprochen frisch."
+        ],
+        "ru": [
+          "Пухлые креветки заворачивают в тако и обжаривают до золотистого цвета.",
+          "Сверху — очень пикантная сальса из томатов и капусты и сливочный авокадо.",
+          "Морепродукты очень свежие."
+        ],
+        "cs": [
+          "Tučné krevety jsou v tacu osmaženém dozlatova.",
+          "Navrch přijde velmi chutná rajčatovo-zelná salsa a krémové avokádo.",
+          "Mořské plody jsou velmi čerstvé."
+        ],
+        "pl": [
+          "Pulchne krewetki trafiają do taco smażonego na złoto.",
+          "Na wierzch trafia bardzo wyrazista salsa z pomidorów i kapusty oraz kremowe awokado.",
+          "Owoce morza są bardzo świeże."
+        ],
+        "el": [
+          "Παχουλές γαρίδες μπαίνουν σε τάκο τηγανισμένο μέχρι να χρυσίσει.",
+          "Από πάνω μπαίνει πολύ νόστιμη σάλσα ντομάτας-λάχανου και κρεμώδες αβοκάντο.",
+          "Τα θαλασσινά είναι πολύ φρέσκα."
+        ],
+        "tr": [
+          "Dolgun karidesler altın rengine kadar kızartılmış bir taco'nun içinde.",
+          "Üzerine çok lezzetli domates-lahana salsası ve kremamsı avokado konuyor.",
+          "Deniz ürünleri son derece taze."
+        ],
+        "nl": [
+          "Dikke garnalen zitten in een goudbruin gefrituurde taco.",
+          "Erop komen een hartige tomaat-koolsalsa en romige avocado.",
+          "De zeevruchten zijn opvallend vers."
+        ],
+        "da": [
+          "Fyldige rejer kommer i en gyldenbrun friturestegt taco.",
+          "Den toppes med en meget krydret tomat-kålsalsa og cremet avocado.",
+          "Fisk og skaldyr er meget friske."
+        ],
+        "nb": [
+          "Fyldige reker ligger i en gyllenbrun frityrstekt taco.",
+          "Den toppes med en svært smakfull tomat- og kålsalsa og kremet avokado.",
+          "Sjømaten er svært fersk."
+        ],
+        "sv": [
+          "Fylliga räkor ligger i en gyllenbrun friterad taco.",
+          "Den toppas med en mycket smakrik tomat- och kålsalsa och krämig avokado.",
+          "Skaldjuren är mycket färska."
+        ],
+        "fi": [
+          "Pulleat katkaravut ovat kullanruskeaksi friteeratussa tacossa.",
+          "Päälle tulee hyvin suolaisen täyteläinen tomaatti-kaalisalsa ja kermainen avokado.",
+          "Merenelävät ovat erittäin tuoreita."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/mariscos-jalisco",
+        "https://www.yahoo.com/lifestyle/articles/secret-success-one-los-angeles-170000775.html"
+      ]
+    },
+    {
+      "id": "los-angeles-guelaguetza",
+      "language": "en",
+      "name": {
+        "en": "Guelaguetza",
+        "ko": "겔라게차",
+        "es": "Guelaguetza"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "오악사카 요리 (몰레)",
+        "en": "Oaxacan (mole)",
+        "ja": "オアハカ料理（モレ）",
+        "zh-Hans": "瓦哈卡菜（墨西哥摩尔酱）",
+        "zh-Hant": "瓦哈卡菜（墨西哥摩爾醬）",
+        "th": "อาหารโออาซากา (โมเล่)",
+        "vi": "Món Oaxaca (sốt mole)",
+        "id": "Masakan Oaxaca (mole)",
+        "es": "Oaxaqueña (mole)",
+        "fr": "Cuisine d'Oaxaca (mole)",
+        "it": "Cucina di Oaxaca (mole)",
+        "pt-BR": "Oaxaquenha (mole)",
+        "de": "Oaxaca-Küche (Mole)",
+        "ru": "Кухня Оахаки (моле)",
+        "cs": "Oaxacká kuchyně (mole)",
+        "pl": "Kuchnia Oaxaca (mole)",
+        "el": "Κουζίνα της Οαχάκα (μόλε)",
+        "tr": "Oaxaca mutfağı (mole)",
+        "nl": "Oaxacaans (mole)",
+        "da": "Oaxaca-køkken (mole)",
+        "nb": "Oaxaca-kjøkken (mole)",
+        "sv": "Oaxacakök (mole)",
+        "fi": "Oaxacalainen (mole)"
+      },
+      "signature": {
+        "ko": "몰레 네그로",
+        "en": "Mole negro",
+        "ja": "モレ・ネグロ",
+        "zh-Hans": "黑摩尔酱 (mole negro)",
+        "zh-Hant": "黑摩爾醬 (mole negro)",
+        "th": "โมเล่เนโกร",
+        "vi": "Sốt mole negro",
+        "id": "Mole negro",
+        "es": "Mole negro",
+        "fr": "Mole negro",
+        "it": "Mole negro",
+        "pt-BR": "Mole negro",
+        "de": "Mole negro",
+        "ru": "Моле негро",
+        "cs": "Mole negro",
+        "pl": "Mole negro",
+        "el": "Μόλε νέγκρο",
+        "tr": "Mole negro",
+        "nl": "Mole negro",
+        "da": "Mole negro",
+        "nb": "Mole negro",
+        "sv": "Mole negro",
+        "fi": "Mole negro"
+      },
+      "symbol": "fork.knife",
+      "address": "3014 W Olympic Blvd, Los Angeles, CA 90006",
+      "latitude": 34.052424,
+      "longitude": -118.3007333,
+      "family": "basic",
+      "depth": 4.5,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "몰레 네그로는 진하고 감칠맛이 깊으며 멕시코 향신료와 오악사카 초콜릿이 어우러진다.",
+          "몰레 베르데는 오악사카 풋고추와 허브로만 만들어 매운맛이 한층 세다."
+        ],
+        "en": [
+          "The mole negro is rich and savoury, blending Mexican spice with Oaxacan chocolate.",
+          "The mole verde, made only from Oaxacan green chiles and herbs, turns up the heat."
+        ],
+        "ja": [
+          "モレ・ネグロは濃厚で旨みが深く、メキシコのスパイスとオアハカのチョコレートが溶け合う。",
+          "モレ・ベルデはオアハカの青唐辛子とハーブだけで作り、辛さが一段強い。"
+        ],
+        "zh-Hans": [
+          "黑摩尔酱浓郁咸鲜，融合了墨西哥香料和瓦哈卡巧克力。",
+          "绿摩尔酱只用瓦哈卡青辣椒和香草做成，辣度更高。"
+        ],
+        "zh-Hant": [
+          "黑摩爾醬濃郁鹹鮮，融合了墨西哥香料和瓦哈卡巧克力。",
+          "綠摩爾醬只用瓦哈卡青辣椒和香草做成，辣度更高。"
+        ],
+        "th": [
+          "โมเล่เนโกรเข้มข้นและกลมกล่อม ผสานเครื่องเทศเม็กซิกันกับช็อกโกแลตโออาซากา",
+          "โมเล่เบร์เดทำจากพริกเขียวโออาซากาและสมุนไพรล้วน เผ็ดขึ้นอีกระดับ"
+        ],
+        "vi": [
+          "Sốt mole negro đậm đà, quyện gia vị Mexico với sô-cô-la Oaxaca.",
+          "Sốt mole verde chỉ làm từ ớt xanh Oaxaca và rau thơm, cay hơn hẳn."
+        ],
+        "id": [
+          "Mole negro-nya kaya dan gurih, memadukan rempah Meksiko dengan cokelat Oaxaca.",
+          "Mole verde hanya dibuat dari cabai hijau Oaxaca dan herba, lebih pedas."
+        ],
+        "es": [
+          "El mole negro es intenso y sabroso, una mezcla de especias mexicanas y chocolate oaxaqueño.",
+          "El mole verde, hecho solo con chiles verdes oaxaqueños y hierbas, sube el picante."
+        ],
+        "fr": [
+          "Le mole negro est riche et savoureux, mariant épices mexicaines et chocolat d'Oaxaca.",
+          "Le mole verde, fait uniquement de piments verts d'Oaxaca et d'herbes, monte en piquant."
+        ],
+        "it": [
+          "Il mole negro è ricco e sapido, fonde spezie messicane e cioccolato di Oaxaca.",
+          "Il mole verde, fatto solo di peperoncini verdi di Oaxaca ed erbe, alza il piccante."
+        ],
+        "pt-BR": [
+          "O mole negro é encorpado e saboroso, unindo especiarias mexicanas e chocolate de Oaxaca.",
+          "O mole verde, feito só de pimentas verdes de Oaxaca e ervas, aumenta o ardor."
+        ],
+        "de": [
+          "Der Mole negro ist reichhaltig und würzig und verbindet mexikanische Gewürze mit Oaxaca-Schokolade.",
+          "Der Mole verde aus grünen Oaxaca-Chilis und Kräutern legt bei der Schärfe zu."
+        ],
+        "ru": [
+          "Моле негро насыщенный и пикантный, в нём сочетаются мексиканские пряности и шоколад Оахаки.",
+          "Моле верде из зелёного перца чили Оахаки и трав заметно острее."
+        ],
+        "cs": [
+          "Mole negro je sytá a chutná, spojuje mexické koření s oaxackou čokoládou.",
+          "Mole verde jen ze zelených oaxackých chilli a bylin přidá na pálivosti."
+        ],
+        "pl": [
+          "Mole negro jest gęste i wyraziste, łączy meksykańskie przyprawy z czekoladą z Oaxaki.",
+          "Mole verde z samych zielonych chili z Oaxaki i ziół jest ostrzejsze."
+        ],
+        "el": [
+          "Η μόλε νέγκρο είναι πλούσια και νόστιμη, ενώνει μεξικάνικα μπαχαρικά με σοκολάτα της Οαχάκα.",
+          "Η μόλε βέρδε, μόνο από πράσινες πιπεριές της Οαχάκα και μυρωδικά, ανεβάζει την καυτερή γεύση."
+        ],
+        "tr": [
+          "Mole negro yoğun ve lezzetli; Meksika baharatlarını Oaxaca çikolatasıyla birleştiriyor.",
+          "Yalnızca Oaxaca yeşil biberleri ve otlarla yapılan mole verde acıyı artırıyor."
+        ],
+        "nl": [
+          "De mole negro is rijk en hartig, een mengeling van Mexicaanse specerijen en chocolade uit Oaxaca.",
+          "De mole verde, alleen van groene pepers uit Oaxaca en kruiden, is pittiger."
+        ],
+        "da": [
+          "Mole negro er fyldig og krydret og forener mexicanske krydderier med chokolade fra Oaxaca.",
+          "Mole verde, kun lavet af grønne chilier fra Oaxaca og krydderurter, er stærkere."
+        ],
+        "nb": [
+          "Mole negro er fyldig og smakfull og forener meksikanske krydder med sjokolade fra Oaxaca.",
+          "Mole verde, laget bare av grønn chili fra Oaxaca og urter, er sterkere."
+        ],
+        "sv": [
+          "Mole negro är fyllig och smakrik och förenar mexikanska kryddor med choklad från Oaxaca.",
+          "Mole verde, gjord enbart på gröna chilifrukter från Oaxaca och örter, är starkare."
+        ],
+        "fi": [
+          "Mole negro on täyteläinen ja suolaisen maukas, ja siinä yhdistyvät meksikolaiset mausteet ja oaxacalainen suklaa.",
+          "Pelkistä oaxacalaisista vihreistä chileistä ja yrteistä tehty mole verde on tulisempi."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/guelaguetza",
+        "https://laist.com/news/food/the-anti-ice-supper-club-launches-in-la"
+      ]
     }
   ]
 }
