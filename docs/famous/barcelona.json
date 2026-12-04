@@ -1,0 +1,785 @@
+{
+  "city": "barcelona",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 41.3826,
+    "longitude": 2.1769
+  },
+  "places": [
+    {
+      "id": "barcelona-granja-viader",
+      "language": "es",
+      "name": {
+        "es": "Granja M. Viader",
+        "en": "Granja M. Viader",
+        "ko": "그랑하 M. 비아데르"
+      },
+      "city": {
+        "ko": "바르셀로나",
+        "en": "Barcelona",
+        "ja": "バルセロナ",
+        "zh-Hans": "巴塞罗那",
+        "zh-Hant": "巴塞隆納",
+        "th": "บาร์เซโลนา",
+        "vi": "Barcelona",
+        "id": "Barcelona",
+        "es": "Barcelona",
+        "fr": "Barcelone",
+        "it": "Barcellona",
+        "pt-BR": "Barcelona",
+        "de": "Barcelona",
+        "ru": "Барселона",
+        "cs": "Barcelona",
+        "pl": "Barcelona",
+        "el": "Βαρκελώνη",
+        "tr": "Barselona",
+        "nl": "Barcelona",
+        "da": "Barcelona",
+        "nb": "Barcelona",
+        "sv": "Barcelona",
+        "fi": "Barcelona"
+      },
+      "cuisine": {
+        "ko": "우유 가게 · 초콜릿 카페(그랑하)",
+        "en": "Dairy café and hot chocolate (granja)",
+        "ja": "グランハ(乳製品とホットチョコレートの店)",
+        "zh-Hans": "乳品与热巧克力店（granja）",
+        "zh-Hant": "乳品與熱巧克力店（granja）",
+        "th": "ร้านนมและช็อกโกแลตร้อน (กรานคา)",
+        "vi": "Quán sữa và sô-cô-la nóng (granja)",
+        "id": "Kedai susu dan cokelat panas (granja)",
+        "es": "Granja (lechería y chocolatería)",
+        "fr": "Granja (crémerie et chocolat chaud)",
+        "it": "Granja (latteria e cioccolata calda)",
+        "pt-BR": "Granja (laticínios e chocolate quente)",
+        "de": "Granja (Milchcafé und heiße Schokolade)",
+        "ru": "Гранха (молочное кафе и горячий шоколад)",
+        "cs": "Granja (mléčná kavárna a horká čokoláda)",
+        "pl": "Granja (mleczarnia i gorąca czekolada)",
+        "el": "Granja (γαλακτοπωλείο και ζεστή σοκολάτα)",
+        "tr": "Granja (süthane ve sıcak çikolata)",
+        "nl": "Granja (zuivelcafé en warme chocolade)",
+        "da": "Granja (mejeri-café og varm kakao)",
+        "nb": "Granja (melkekafé og varm sjokolade)",
+        "sv": "Granja (mejerikafé och varm choklad)",
+        "fi": "Granja (maitokahvila ja kuuma suklaa)"
+      },
+      "symbol": "mug.fill",
+      "address": "Carrer d'en Xuclà, 6, 08001 Barcelona",
+      "latitude": 41.383021,
+      "longitude": 2.1710542,
+      "family": "sweet",
+      "depth": 4.0,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 4.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "초콜릿은 걸쭉하고 진하다.",
+          "코코아에 옥수수 전분 · 소금 · 설탕 · 계피를 넣어 만든다."
+        ],
+        "en": [
+          "The hot chocolate is thick.",
+          "It is made with cocoa, corn flour, salt, sugar and cinnamon."
+        ],
+        "ja": [
+          "ホットチョコレートはとろりと濃い。",
+          "カカオにコーンスターチ・塩・砂糖・シナモンを加えて作る。"
+        ],
+        "zh-Hans": [
+          "热巧克力浓稠。",
+          "用可可、玉米粉、盐、糖和肉桂制成。"
+        ],
+        "zh-Hant": [
+          "熱巧克力濃稠。",
+          "以可可、玉米粉、鹽、糖和肉桂製成。"
+        ],
+        "th": [
+          "ช็อกโกแลตร้อนข้นหนืด",
+          "ทำจากโกโก้ แป้งข้าวโพด เกลือ น้ำตาล และอบเชย"
+        ],
+        "vi": [
+          "Sô-cô-la nóng đặc sánh.",
+          "Được làm từ ca cao, bột ngô, muối, đường và quế."
+        ],
+        "id": [
+          "Cokelat panasnya kental.",
+          "Dibuat dari kakao, tepung jagung, garam, gula, dan kayu manis."
+        ],
+        "es": [
+          "El chocolate caliente es espeso.",
+          "Se hace con cacao, harina de maíz, sal, azúcar y canela."
+        ],
+        "fr": [
+          "Le chocolat chaud est épais.",
+          "Il est fait de cacao, de farine de maïs, de sel, de sucre et de cannelle."
+        ],
+        "it": [
+          "La cioccolata calda è densa.",
+          "È fatta con cacao, farina di mais, sale, zucchero e cannella."
+        ],
+        "pt-BR": [
+          "O chocolate quente é espesso.",
+          "É feito com cacau, farinha de milho, sal, açúcar e canela."
+        ],
+        "de": [
+          "Die heiße Schokolade ist dickflüssig.",
+          "Sie wird aus Kakao, Maismehl, Salz, Zucker und Zimt gemacht."
+        ],
+        "ru": [
+          "Горячий шоколад густой.",
+          "Его готовят из какао, кукурузной муки, соли, сахара и корицы."
+        ],
+        "cs": [
+          "Horká čokoláda je hustá.",
+          "Připravuje se z kakaa, kukuřičné mouky, soli, cukru a skořice."
+        ],
+        "pl": [
+          "Gorąca czekolada jest gęsta.",
+          "Robi się ją z kakao, mąki kukurydzianej, soli, cukru i cynamonu."
+        ],
+        "el": [
+          "Η ζεστή σοκολάτα είναι πηχτή.",
+          "Φτιάχνεται με κακάο, καλαμποκάλευρο, αλάτι, ζάχαρη και κανέλα."
+        ],
+        "tr": [
+          "Sıcak çikolata koyu kıvamlı.",
+          "Kakao, mısır unu, tuz, şeker ve tarçınla yapılıyor."
+        ],
+        "nl": [
+          "De warme chocolademelk is dik.",
+          "Ze wordt gemaakt van cacao, maïsmeel, zout, suiker en kaneel."
+        ],
+        "da": [
+          "Den varme kakao er tyk.",
+          "Den laves af kakao, majsmel, salt, sukker og kanel."
+        ],
+        "nb": [
+          "Den varme sjokoladen er tykk.",
+          "Den lages av kakao, maismel, salt, sukker og kanel."
+        ],
+        "sv": [
+          "Den varma chokladen är tjock.",
+          "Den görs på kakao, majsmjöl, salt, socker och kanel."
+        ],
+        "fi": [
+          "Kuuma suklaa on paksua.",
+          "Se tehdään kaakaosta, maissijauhosta, suolasta, sokerista ja kanelista."
+        ]
+      },
+      "signature": {
+        "ko": "휘핑크림을 곁들인 핫초콜릿",
+        "en": "Hot chocolate with whipped cream",
+        "ja": "ホイップクリーム添えのホットチョコレート",
+        "zh-Hans": "配鲜奶油的热巧克力",
+        "zh-Hant": "配鮮奶油的熱巧克力",
+        "th": "ช็อกโกแลตร้อนกับวิปครีม",
+        "vi": "Sô-cô-la nóng kèm kem tươi đánh bông",
+        "id": "Cokelat panas dengan krim kocok",
+        "es": "Chocolate caliente con nata",
+        "fr": "Chocolat chaud et crème fouettée",
+        "it": "Cioccolata calda con panna",
+        "pt-BR": "Chocolate quente com chantilly",
+        "de": "Heiße Schokolade mit Schlagsahne",
+        "ru": "Горячий шоколад со взбитыми сливками",
+        "cs": "Horká čokoláda se šlehačkou",
+        "pl": "Gorąca czekolada z bitą śmietaną",
+        "el": "Ζεστή σοκολάτα με σαντιγί",
+        "tr": "Krem şanti ile sıcak çikolata",
+        "nl": "Warme chocolademelk met slagroom",
+        "da": "Varm kakao med flødeskum",
+        "nb": "Varm sjokolade med krem",
+        "sv": "Varm choklad med vispgrädde",
+        "fi": "Kuuma suklaa ja kermavaahto"
+      },
+      "sources": [
+        "https://en.ara.cat/food/the-last-day-of-merce-casademunt-and-the-first-of-her-son-at-her-granja-viader_1_5728910.html",
+        "https://barcelona-metropolitan.com/eating-and-drinking/food-tales-granja-viader"
+      ]
+    },
+    {
+      "id": "barcelona-la-plata",
+      "language": "es",
+      "name": {
+        "es": "Bar La Plata",
+        "en": "Bar La Plata",
+        "ko": "바르 라 플라타"
+      },
+      "city": {
+        "ko": "바르셀로나",
+        "en": "Barcelona",
+        "ja": "バルセロナ",
+        "zh-Hans": "巴塞罗那",
+        "zh-Hant": "巴塞隆納",
+        "th": "บาร์เซโลนา",
+        "vi": "Barcelona",
+        "id": "Barcelona",
+        "es": "Barcelona",
+        "fr": "Barcelone",
+        "it": "Barcellona",
+        "pt-BR": "Barcelona",
+        "de": "Barcelona",
+        "ru": "Барселона",
+        "cs": "Barcelona",
+        "pl": "Barcelona",
+        "el": "Βαρκελώνη",
+        "tr": "Barselona",
+        "nl": "Barcelona",
+        "da": "Barcelona",
+        "nb": "Barcelona",
+        "sv": "Barcelona",
+        "fi": "Barcelona"
+      },
+      "cuisine": {
+        "ko": "타파스 바(작은 생선 튀김)",
+        "en": "Tapas bar (fried small fish)",
+        "ja": "タパスバー(小魚のフライ)",
+        "zh-Hans": "小酒馆（炸小鱼）",
+        "zh-Hant": "小酒館（炸小魚）",
+        "th": "บาร์ทาปาส (ปลาตัวเล็กทอด)",
+        "vi": "Quán tapas (cá nhỏ chiên)",
+        "id": "Bar tapas (ikan kecil goreng)",
+        "es": "Bar de tapas (pescadito frito)",
+        "fr": "Bar à tapas (petite friture)",
+        "it": "Bar di tapas (pesciolini fritti)",
+        "pt-BR": "Bar de tapas (peixinhos fritos)",
+        "de": "Tapasbar (frittierte kleine Fische)",
+        "ru": "Тапас-бар (жареная мелкая рыбка)",
+        "cs": "Tapas bar (smažené rybičky)",
+        "pl": "Bar tapas (smażone małe rybki)",
+        "el": "Μπαρ τάπας (τηγανητά μικρά ψάρια)",
+        "tr": "Tapas barı (küçük balık kızartması)",
+        "nl": "Tapasbar (gefrituurde visjes)",
+        "da": "Tapasbar (friturestegte småfisk)",
+        "nb": "Tapasbar (frityrstekt småfisk)",
+        "sv": "Tapasbar (friterad småfisk)",
+        "fi": "Tapasbaari (paistetut pikkukalat)"
+      },
+      "symbol": "fish.fill",
+      "address": "Carrer de la Mercè, 28, 08002 Barcelona",
+      "latitude": 41.3804049,
+      "longitude": 2.1805946,
+      "family": "seafood",
+      "depth": 2.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "화이트베이트 같은 작은 생선에 옷을 입혀 튀긴다.",
+          "토마토 샐러드에는 양파와 아르베키나 올리브가 들어간다."
+        ],
+        "en": [
+          "Small fish such as whitebait are coated and fried.",
+          "The tomato salad comes with onion and Arbequina olives."
+        ],
+        "ja": [
+          "シラスのような小魚に衣をつけて揚げる。",
+          "トマトサラダには玉ねぎとアルベキーナ種のオリーブが入る。"
+        ],
+        "zh-Hans": [
+          "白饵鱼之类的小鱼裹粉后油炸。",
+          "番茄沙拉配洋葱和阿贝金纳橄榄。"
+        ],
+        "zh-Hant": [
+          "白飯魚之類的小魚裹粉後油炸。",
+          "番茄沙拉配洋蔥和阿貝金納橄欖。"
+        ],
+        "th": [
+          "ปลาตัวเล็กอย่างปลาข้าวสารชุบแป้งแล้วทอด",
+          "สลัดมะเขือเทศใส่หอมใหญ่และมะกอกพันธุ์อาร์เบกีนา"
+        ],
+        "vi": [
+          "Cá nhỏ như cá cơm được tẩm bột rồi chiên.",
+          "Salad cà chua có hành tây và ô liu Arbequina."
+        ],
+        "id": [
+          "Ikan kecil seperti teri dibalut tepung lalu digoreng.",
+          "Salad tomatnya berisi bawang bombai dan zaitun Arbequina."
+        ],
+        "es": [
+          "Pescado pequeño, como el chanquete, se reboza y se fríe.",
+          "La ensalada de tomate lleva cebolla y aceitunas arbequinas."
+        ],
+        "fr": [
+          "De petits poissons comme la blanchaille sont enrobés puis frits.",
+          "La salade de tomates est servie avec oignon et olives arbequina."
+        ],
+        "it": [
+          "Pesciolini come il bianchetto vengono infarinati e fritti.",
+          "L'insalata di pomodoro ha cipolla e olive arbequina."
+        ],
+        "pt-BR": [
+          "Peixinhos pequenos, como manjubinha, são empanados e fritos.",
+          "A salada de tomate leva cebola e azeitonas arbequina."
+        ],
+        "de": [
+          "Kleine Fische wie Breitlinge werden paniert und frittiert.",
+          "Der Tomatensalat kommt mit Zwiebeln und Arbequina-Oliven."
+        ],
+        "ru": [
+          "Мелкую рыбку вроде снетка панируют и жарят.",
+          "В салат из помидоров кладут лук и оливки арбекина."
+        ],
+        "cs": [
+          "Drobné rybky jako šproti se obalí a usmaží.",
+          "Rajčatový salát je s cibulí a olivami arbequina."
+        ],
+        "pl": [
+          "Drobne rybki, takie jak szprotki, obtacza się i smaży.",
+          "Sałatka z pomidorów jest z cebulą i oliwkami arbequina."
+        ],
+        "el": [
+          "Μικρά ψαράκια, όπως η μαρίδα, αλευρώνονται και τηγανίζονται.",
+          "Η ντοματοσαλάτα έχει κρεμμύδι και ελιές αρμπεκίνα."
+        ],
+        "tr": [
+          "Gümüş balığı gibi küçük balıklar una bulanıp kızartılıyor.",
+          "Domates salatasında soğan ve arbequina zeytini var."
+        ],
+        "nl": [
+          "Kleine visjes zoals witvis worden gepaneerd en gefrituurd.",
+          "De tomatensalade komt met ui en arbequina-olijven."
+        ],
+        "da": [
+          "Små fisk som hvidfisk paneres og friturestegs.",
+          "Tomatsalaten serveres med løg og arbequina-oliven."
+        ],
+        "nb": [
+          "Småfisk som brisling blir panert og frityrstekt.",
+          "Tomatsalaten kommer med løk og arbequina-oliven."
+        ],
+        "sv": [
+          "Småfisk som vitfisk paneras och friteras.",
+          "Tomatsalladen serveras med lök och arbequina-oliver."
+        ],
+        "fi": [
+          "Pienet kalat, kuten silakanpoikaset, leivitetään ja paistetaan.",
+          "Tomaattisalaatissa on sipulia ja arbequina-oliiveja."
+        ]
+      },
+      "signature": {
+        "ko": "작은 생선 튀김(페스카디토 프리토)",
+        "en": "Fried small fish (pescadito frito)",
+        "ja": "小魚のフライ(ペスカディート・フリート)",
+        "zh-Hans": "炸小鱼（pescadito frito）",
+        "zh-Hant": "炸小魚（pescadito frito）",
+        "th": "ปลาตัวเล็กทอด (pescadito frito)",
+        "vi": "Cá nhỏ chiên (pescadito frito)",
+        "id": "Ikan kecil goreng (pescadito frito)",
+        "es": "Pescadito frito",
+        "fr": "Petite friture (pescadito frito)",
+        "it": "Frittura di pesciolini (pescadito frito)",
+        "pt-BR": "Peixinhos fritos (pescadito frito)",
+        "de": "Frittierte kleine Fische (pescadito frito)",
+        "ru": "Жареная мелкая рыбка (pescadito frito)",
+        "cs": "Smažené rybičky (pescadito frito)",
+        "pl": "Smażone małe rybki (pescadito frito)",
+        "el": "Τηγανητά ψαράκια (pescadito frito)",
+        "tr": "Küçük balık kızartması (pescadito frito)",
+        "nl": "Gefrituurde visjes (pescadito frito)",
+        "da": "Friturestegt småfisk (pescadito frito)",
+        "nb": "Frityrstekt småfisk (pescadito frito)",
+        "sv": "Friterad småfisk (pescadito frito)",
+        "fi": "Paistetut pikkukalat (pescadito frito)"
+      },
+      "sources": [
+        "https://en.ara.cat/food/the-secrets-of-the-plata-bar-and-of-pepe-the-most-loyal-waiter-in-barcelona_130_5901708.html",
+        "https://theinfatuation.com/barcelona/reviews/la-plata",
+        "https://www.directoalpaladar.com/viajes/minusculo-templo-tapa-barcelona-donde-comen-jamie-oliver-ferran-adria-judith-masco-solo-cuatro-platos-1945"
+      ]
+    },
+    {
+      "id": "barcelona-los-caracoles",
+      "language": "es",
+      "name": {
+        "es": "Los Caracoles",
+        "en": "Los Caracoles",
+        "ko": "로스 카라콜레스"
+      },
+      "city": {
+        "ko": "바르셀로나",
+        "en": "Barcelona",
+        "ja": "バルセロナ",
+        "zh-Hans": "巴塞罗那",
+        "zh-Hant": "巴塞隆納",
+        "th": "บาร์เซโลนา",
+        "vi": "Barcelona",
+        "id": "Barcelona",
+        "es": "Barcelona",
+        "fr": "Barcelone",
+        "it": "Barcellona",
+        "pt-BR": "Barcelona",
+        "de": "Barcelona",
+        "ru": "Барселона",
+        "cs": "Barcelona",
+        "pl": "Barcelona",
+        "el": "Βαρκελώνη",
+        "tr": "Barselona",
+        "nl": "Barcelona",
+        "da": "Barcelona",
+        "nb": "Barcelona",
+        "sv": "Barcelona",
+        "fi": "Barcelona"
+      },
+      "cuisine": {
+        "ko": "카탈루냐 전통 요리",
+        "en": "Traditional Catalan cooking",
+        "ja": "伝統的なカタルーニャ料理",
+        "zh-Hans": "传统加泰罗尼亚菜",
+        "zh-Hant": "傳統加泰隆尼亞菜",
+        "th": "อาหารกาตาลุญญาแบบดั้งเดิม",
+        "vi": "Món Catalan truyền thống",
+        "id": "Masakan tradisional Katalan",
+        "es": "Cocina catalana tradicional",
+        "fr": "Cuisine catalane traditionnelle",
+        "it": "Cucina catalana tradizionale",
+        "pt-BR": "Cozinha catalã tradicional",
+        "de": "Traditionelle katalanische Küche",
+        "ru": "Традиционная каталонская кухня",
+        "cs": "Tradiční katalánská kuchyně",
+        "pl": "Tradycyjna kuchnia katalońska",
+        "el": "Παραδοσιακή καταλανική κουζίνα",
+        "tr": "Geleneksel Katalan mutfağı",
+        "nl": "Traditionele Catalaanse keuken",
+        "da": "Traditionelt catalansk køkken",
+        "nb": "Tradisjonelt katalansk kjøkken",
+        "sv": "Traditionellt katalanskt kök",
+        "fi": "Perinteinen katalonialainen keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "Carrer dels Escudellers, 14, 08002 Barcelona",
+      "latitude": 41.3796584,
+      "longitude": 2.1765082,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "doneness": 4.0,
+        "fat": 3.0,
+        "meatiness": 3.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "달팽이는 토마토 · 양파 소스에 돼지고기와 향신료를 넣어 19세기 집안 요리법대로 만든다.",
+          "통닭은 백 년 전처럼 꼬챙이에 꿰어 돌려 굽는다."
+        ],
+        "en": [
+          "Snails are cooked in a tomato and onion sauce with pork and spices, following a 19th-century family recipe.",
+          "Chickens still turn on the spit as they did a century ago."
+        ],
+        "ja": [
+          "エスカルゴはトマトと玉ねぎのソースに豚肉と香辛料を加え、19世紀の家伝のレシピで作る。",
+          "鶏は百年前と同じく串に刺して回しながら焼く。"
+        ],
+        "zh-Hans": [
+          "蜗牛用番茄洋葱酱加猪肉和香料烹制，沿用19世纪的家传配方。",
+          "烤鸡仍像百年前一样在烤叉上转着烤。"
+        ],
+        "zh-Hant": [
+          "蝸牛以番茄洋蔥醬加豬肉和香料烹製，沿用19世紀的家傳食譜。",
+          "烤雞仍像百年前一樣在烤叉上轉著烤。"
+        ],
+        "th": [
+          "หอยทากปรุงในซอสมะเขือเทศกับหอมใหญ่ ใส่หมูและเครื่องเทศ ตามสูตรครอบครัวจากศตวรรษที่ 19",
+          "ไก่ยังหมุนย่างบนเหล็กเสียบเหมือนเมื่อร้อยปีก่อน"
+        ],
+        "vi": [
+          "Ốc sên được nấu trong sốt cà chua và hành tây với thịt heo và gia vị, theo công thức gia truyền từ thế kỷ 19.",
+          "Gà vẫn được quay trên xiên như cách đây một thế kỷ."
+        ],
+        "id": [
+          "Bekicot dimasak dalam saus tomat dan bawang bombai dengan daging babi dan rempah, mengikuti resep keluarga abad ke-19.",
+          "Ayam masih diputar di atas tusukan panggang seperti seabad lalu."
+        ],
+        "es": [
+          "Los caracoles se guisan en salsa de tomate y cebolla con cerdo y especias, según una receta familiar del siglo XIX.",
+          "Los pollos siguen girando en el asador como hace un siglo."
+        ],
+        "fr": [
+          "Les escargots mijotent dans une sauce tomate et oignon avec du porc et des épices, selon une recette familiale du XIXe siècle.",
+          "Les poulets tournent toujours à la broche comme il y a un siècle."
+        ],
+        "it": [
+          "Le lumache sono cotte in salsa di pomodoro e cipolla con maiale e spezie, secondo una ricetta di famiglia dell'Ottocento.",
+          "I polli girano ancora allo spiedo come un secolo fa."
+        ],
+        "pt-BR": [
+          "Os caracóis são cozidos em molho de tomate e cebola com carne de porco e especiarias, segundo uma receita de família do século XIX.",
+          "Os frangos ainda giram no espeto como há um século."
+        ],
+        "de": [
+          "Die Schnecken werden in Tomaten-Zwiebel-Sauce mit Schweinefleisch und Gewürzen nach einem Familienrezept aus dem 19. Jahrhundert zubereitet.",
+          "Die Hähnchen drehen sich wie vor hundert Jahren am Spieß."
+        ],
+        "ru": [
+          "Улиток готовят в томатно-луковом соусе со свининой и специями по семейному рецепту XIX века.",
+          "Куры, как и сто лет назад, жарятся на вращающемся вертеле."
+        ],
+        "cs": [
+          "Hlemýždi se vaří v rajčatovo-cibulové omáčce s vepřovým a kořením podle rodinného receptu z 19. století.",
+          "Kuřata se stále otáčejí na rožni jako před sto lety."
+        ],
+        "pl": [
+          "Ślimaki dusi się w sosie pomidorowo-cebulowym z wieprzowiną i przyprawami według rodzinnego przepisu z XIX wieku.",
+          "Kurczaki wciąż obracają się na rożnie jak sto lat temu."
+        ],
+        "el": [
+          "Τα σαλιγκάρια μαγειρεύονται σε σάλτσα ντομάτας και κρεμμυδιού με χοιρινό και μπαχαρικά, με οικογενειακή συνταγή του 19ου αιώνα.",
+          "Τα κοτόπουλα γυρίζουν ακόμη στη σούβλα όπως πριν από έναν αιώνα."
+        ],
+        "tr": [
+          "Salyangozlar domuz eti ve baharatla domates-soğan sosunda, 19. yüzyıldan kalma aile tarifiyle pişiriliyor.",
+          "Tavuklar bir asır önce olduğu gibi hâlâ şişte dönerek pişiyor."
+        ],
+        "nl": [
+          "De slakken worden gestoofd in tomaat-uisaus met varkensvlees en specerijen, volgens een familierecept uit de 19e eeuw.",
+          "De kippen draaien nog aan het spit zoals een eeuw geleden."
+        ],
+        "da": [
+          "Sneglene koges i tomat-løgsauce med svinekød og krydderier efter en familieopskrift fra 1800-tallet.",
+          "Kyllingerne drejer stadig på spyddet som for hundrede år siden."
+        ],
+        "nb": [
+          "Sneglene kokes i tomat- og løksaus med svinekjøtt og krydder etter en familieoppskrift fra 1800-tallet.",
+          "Kyllingene snurrer fortsatt på spyddet som for hundre år siden."
+        ],
+        "sv": [
+          "Sniglarna tillagas i tomat- och löksås med fläsk och kryddor enligt ett familjerecept från 1800-talet.",
+          "Kycklingarna snurrar fortfarande på spett som för hundra år sedan."
+        ],
+        "fi": [
+          "Etanat haudutetaan tomaatti-sipulikastikkeessa sianlihan ja mausteiden kanssa 1800-luvun sukureseptin mukaan.",
+          "Kanat pyörivät yhä vartaassa kuten sata vuotta sitten."
+        ]
+      },
+      "signature": {
+        "ko": "달팽이 요리(카라콜레스)",
+        "en": "Snails (caracoles)",
+        "ja": "エスカルゴの煮込み(カラコレス)",
+        "zh-Hans": "炖蜗牛（caracoles）",
+        "zh-Hant": "燉蝸牛（caracoles）",
+        "th": "หอยทากตุ๋น (caracoles)",
+        "vi": "Ốc sên hầm (caracoles)",
+        "id": "Bekicot (caracoles)",
+        "es": "Caracoles",
+        "fr": "Escargots (caracoles)",
+        "it": "Lumache (caracoles)",
+        "pt-BR": "Caracóis (caracoles)",
+        "de": "Schnecken (caracoles)",
+        "ru": "Улитки (caracoles)",
+        "cs": "Hlemýždi (caracoles)",
+        "pl": "Ślimaki (caracoles)",
+        "el": "Σαλιγκάρια (caracoles)",
+        "tr": "Salyangoz (caracoles)",
+        "nl": "Slakken (caracoles)",
+        "da": "Snegle (caracoles)",
+        "nb": "Snegler (caracoles)",
+        "sv": "Sniglar (caracoles)",
+        "fi": "Etanat (caracoles)"
+      },
+      "sources": [
+        "https://en.ara.cat/food/190-years-of-caracoles-the-restaurant-that-unites-angel-guimera-and-pep-guardiola_130_5449748.html",
+        "https://en.ara.cat/food/eating-in-the-gothic-quarter-without-falling-into-tourist-trap-7-restaurants-suitable-for-locals_1_5684123.html"
+      ]
+    },
+    {
+      "id": "barcelona-7-portes",
+      "language": "es",
+      "name": {
+        "es": "7 Portes",
+        "en": "7 Portes",
+        "ko": "세트 포르테스"
+      },
+      "city": {
+        "ko": "바르셀로나",
+        "en": "Barcelona",
+        "ja": "バルセロナ",
+        "zh-Hans": "巴塞罗那",
+        "zh-Hant": "巴塞隆納",
+        "th": "บาร์เซโลนา",
+        "vi": "Barcelona",
+        "id": "Barcelona",
+        "es": "Barcelona",
+        "fr": "Barcelone",
+        "it": "Barcellona",
+        "pt-BR": "Barcelona",
+        "de": "Barcelona",
+        "ru": "Барселона",
+        "cs": "Barcelona",
+        "pl": "Barcelona",
+        "el": "Βαρκελώνη",
+        "tr": "Barselona",
+        "nl": "Barcelona",
+        "da": "Barcelona",
+        "nb": "Barcelona",
+        "sv": "Barcelona",
+        "fi": "Barcelona"
+      },
+      "cuisine": {
+        "ko": "쌀 요리 · 카탈루냐 요리",
+        "en": "Rice dishes and Catalan cooking",
+        "ja": "米料理・カタルーニャ料理",
+        "zh-Hans": "米饭料理与加泰罗尼亚菜",
+        "zh-Hant": "米飯料理與加泰隆尼亞菜",
+        "th": "อาหารข้าวและอาหารกาตาลุญญา",
+        "vi": "Món cơm và món Catalan",
+        "id": "Hidangan nasi dan masakan Katalan",
+        "es": "Arroces y cocina catalana",
+        "fr": "Riz et cuisine catalane",
+        "it": "Risi e cucina catalana",
+        "pt-BR": "Arrozes e cozinha catalã",
+        "de": "Reisgerichte und katalanische Küche",
+        "ru": "Блюда из риса и каталонская кухня",
+        "cs": "Rýžová jídla a katalánská kuchyně",
+        "pl": "Dania z ryżu i kuchnia katalońska",
+        "el": "Πιάτα με ρύζι και καταλανική κουζίνα",
+        "tr": "Pilav yemekleri ve Katalan mutfağı",
+        "nl": "Rijstgerechten en Catalaanse keuken",
+        "da": "Risretter og catalansk køkken",
+        "nb": "Risretter og katalansk kjøkken",
+        "sv": "Risrätter och katalanskt kök",
+        "fi": "Riisiruoat ja katalonialainen keittiö"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Passeig d'Isabel II, 14, 08003 Barcelona",
+      "latitude": 41.3821717,
+      "longitude": 2.1832472,
+      "family": "seafood",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "riceSeasoning": 4.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "해물 파에야는 맛이 진한 육수로 밥을 짓는다.",
+          "새우 · 홍합 · 오징어는 정성껏 알맞게 익혀 낸다."
+        ],
+        "en": [
+          "The seafood paella's rice is cooked in a richly flavoured stock.",
+          "Prawns, mussels and squid are carefully cooked."
+        ],
+        "ja": [
+          "シーフードパエリアは味の濃いだしで米を炊く。",
+          "エビ・ムール貝・イカは丁寧に火を通してある。"
+        ],
+        "zh-Hans": [
+          "海鲜饭的米用味道浓郁的高汤煮成。",
+          "虾、青口和鱿鱼都煮得恰到好处。"
+        ],
+        "zh-Hant": [
+          "海鮮飯的米以味道濃郁的高湯煮成。",
+          "蝦、淡菜和魷魚都煮得恰到好處。"
+        ],
+        "th": [
+          "ข้าวของปาเอยาทะเลหุงด้วยน้ำสต็อกรสเข้มข้น",
+          "กุ้ง หอยแมลงภู่ และปลาหมึกปรุงสุกอย่างพอดี"
+        ],
+        "vi": [
+          "Cơm paella hải sản được nấu bằng nước dùng đậm vị.",
+          "Tôm, vẹm và mực được nấu chín vừa tới cẩn thận."
+        ],
+        "id": [
+          "Nasi paella seafood dimasak dengan kaldu yang kaya rasa.",
+          "Udang, kerang hijau, dan cumi dimasak dengan cermat."
+        ],
+        "es": [
+          "El arroz de la paella de marisco se cuece en un caldo de sabor intenso.",
+          "Las gambas, los mejillones y los calamares están cocinados con cuidado."
+        ],
+        "fr": [
+          "Le riz de la paella aux fruits de mer cuit dans un bouillon riche en goût.",
+          "Crevettes, moules et calmars sont cuits avec soin."
+        ],
+        "it": [
+          "Il riso della paella di mare cuoce in un brodo dal sapore ricco.",
+          "Gamberi, cozze e calamari sono cotti con cura."
+        ],
+        "pt-BR": [
+          "O arroz da paella de frutos do mar é cozido em um caldo de sabor intenso.",
+          "Camarões, mexilhões e lulas são cozidos com cuidado."
+        ],
+        "de": [
+          "Der Reis der Meeresfrüchte-Paella gart in einem kräftig aromatischen Fond.",
+          "Garnelen, Miesmuscheln und Tintenfisch sind sorgfältig gegart."
+        ],
+        "ru": [
+          "Рис для паэльи с морепродуктами варят в насыщенном бульоне.",
+          "Креветки, мидии и кальмары приготовлены бережно."
+        ],
+        "cs": [
+          "Rýže do paelly s plody moře se vaří ve výrazně chutném vývaru.",
+          "Krevety, slávky a kalamáry jsou pečlivě uvařené."
+        ],
+        "pl": [
+          "Ryż do paelli z owocami morza gotuje się na wyrazistym bulionie.",
+          "Krewetki, małże i kalmary są starannie ugotowane."
+        ],
+        "el": [
+          "Το ρύζι της παέγιας θαλασσινών μαγειρεύεται σε ζωμό με πλούσια γεύση.",
+          "Οι γαρίδες, τα μύδια και τα καλαμάρια είναι μαγειρεμένα με προσοχή."
+        ],
+        "tr": [
+          "Deniz ürünlü paellanın pirinci yoğun lezzetli bir suyla pişiriliyor.",
+          "Karides, midye ve kalamar özenle pişirilmiş."
+        ],
+        "nl": [
+          "De rijst van de zeevruchtenpaella wordt gegaard in een smaakrijke bouillon.",
+          "Garnalen, mosselen en inktvis zijn zorgvuldig gegaard."
+        ],
+        "da": [
+          "Risen i skaldyrspaellaen koges i en fyldig, smagfuld fond.",
+          "Rejer, muslinger og blæksprutte er omhyggeligt tilberedt."
+        ],
+        "nb": [
+          "Risen i sjømatpaellaen kokes i en fyldig, smakfull kraft.",
+          "Reker, blåskjell og blekksprut er omhyggelig tilberedt."
+        ],
+        "sv": [
+          "Riset i skaldjurspaellan kokas i en fyllig, smakrik buljong.",
+          "Räkor, musslor och bläckfisk är omsorgsfullt tillagade."
+        ],
+        "fi": [
+          "Mereneläväpaellan riisi kypsennetään maukkaassa liemessä.",
+          "Katkaravut, simpukat ja kalmari on kypsennetty huolella."
+        ]
+      },
+      "signature": {
+        "ko": "해물 파에야",
+        "en": "Seafood paella",
+        "ja": "シーフードパエリア",
+        "zh-Hans": "海鲜饭",
+        "zh-Hant": "海鮮飯",
+        "th": "ปาเอยาทะเล",
+        "vi": "Paella hải sản",
+        "id": "Paella seafood",
+        "es": "Paella de marisco",
+        "fr": "Paella aux fruits de mer",
+        "it": "Paella ai frutti di mare",
+        "pt-BR": "Paella de frutos do mar",
+        "de": "Meeresfrüchte-Paella",
+        "ru": "Паэлья с морепродуктами",
+        "cs": "Paella s plody moře",
+        "pl": "Paella z owocami morza",
+        "el": "Παέγια με θαλασσινά",
+        "tr": "Deniz ürünlü paella",
+        "nl": "Paella met zeevruchten",
+        "da": "Skaldyrspaella",
+        "nb": "Sjømatpaella",
+        "sv": "Skaldjurspaella",
+        "fi": "Mereneläväpaella"
+      },
+      "sources": [
+        "https://www.andyhayler.com/restaurant/7-portes",
+        "https://ajuntament.barcelona.cat/comerc/en/7-portes",
+        "https://7portes.com/en/7-portes-restaurant/news/7-portes-in-diari-de-barcelona_-189-years-of-vibrant-catalan-cuisine/"
+      ]
+    }
+  ]
+}
