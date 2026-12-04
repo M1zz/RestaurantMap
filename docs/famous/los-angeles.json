@@ -1,0 +1,825 @@
+{
+  "city": "los-angeles",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 34.0536961,
+    "longitude": -118.2429212
+  },
+  "places": [
+    {
+      "id": "los-angeles-langers-delicatessen",
+      "language": "en",
+      "name": {
+        "en": "Langer's Delicatessen",
+        "ko": "랭거스 델리카트슨"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "유대식 델리 (파스트라미)",
+        "en": "Jewish deli (pastrami)",
+        "ja": "ユダヤ系デリ（パストラミ）",
+        "zh-Hans": "犹太熟食店（熏牛肉）",
+        "zh-Hant": "猶太熟食店（煙燻牛肉）",
+        "th": "เดลีสไตล์ยิว (พาสตรามี)",
+        "vi": "Quán deli Do Thái (pastrami)",
+        "id": "Deli Yahudi (pastrami)",
+        "es": "Deli judío (pastrami)",
+        "fr": "Deli juif (pastrami)",
+        "it": "Gastronomia ebraica (pastrami)",
+        "pt-BR": "Deli judaica (pastrami)",
+        "de": "Jüdisches Deli (Pastrami)",
+        "ru": "Еврейский деликатесный магазин (пастрами)",
+        "cs": "Židovské lahůdkářství (pastrami)",
+        "pl": "Żydowskie delikatesy (pastrami)",
+        "el": "Εβραϊκό ντελικατέσεν (παστράμι)",
+        "tr": "Yahudi şarküterisi (pastrami)",
+        "nl": "Joodse deli (pastrami)",
+        "da": "Jødisk deli (pastrami)",
+        "nb": "Jødisk deli (pastrami)",
+        "sv": "Judisk deli (pastrami)",
+        "fi": "Juutalainen deli (pastrami)"
+      },
+      "signature": {
+        "ko": "호밀빵 파스트라미 샌드위치",
+        "en": "Hot pastrami on rye",
+        "ja": "ライ麦パンのパストラミサンド",
+        "zh-Hans": "黑麦面包熏牛肉三明治",
+        "zh-Hant": "黑麥麵包煙燻牛肉三明治",
+        "th": "แซนด์วิชพาสตรามีขนมปังไรย์",
+        "vi": "Bánh mì lúa mạch đen kẹp pastrami",
+        "id": "Roti gandum hitam isi pastrami",
+        "es": "Sándwich de pastrami en pan de centeno",
+        "fr": "Pastrami chaud sur pain de seigle",
+        "it": "Panino di pastrami su pane di segale",
+        "pt-BR": "Sanduíche de pastrami no pão de centeio",
+        "de": "Warmes Pastrami auf Roggenbrot",
+        "ru": "Горячий пастрами на ржаном хлебе",
+        "cs": "Teplé pastrami na žitném chlebu",
+        "pl": "Gorące pastrami na chlebie żytnim",
+        "el": "Ζεστό παστράμι σε ψωμί σίκαλης",
+        "tr": "Çavdar ekmeğinde sıcak pastırma",
+        "nl": "Warme pastrami op roggebrood",
+        "da": "Varm pastrami på rugbrød",
+        "nb": "Varm pastrami på rugbrød",
+        "sv": "Varm pastrami på rågbröd",
+        "fi": "Lämmin pastrami ruisleivällä"
+      },
+      "symbol": "fork.knife",
+      "address": "704 S Alvarado St, Los Angeles, CA 90057",
+      "latitude": null,
+      "longitude": null,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.5,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "손으로 썬 파스트라미가 두툼하고 짭짤하며, 흔들릴 만큼 부드럽다.",
+          "호밀빵은 두 번 구워 부드럽다."
+        ],
+        "en": [
+          "Hand-cut pastrami comes in thick, salty slices so tender they wobble.",
+          "The rye bread is double-baked and soft."
+        ],
+        "ja": [
+          "手切りのパストラミは厚切りで塩気があり、揺れるほど柔らかい。",
+          "ライ麦パンは二度焼きでしっとり柔らかい。"
+        ],
+        "zh-Hans": [
+          "手切熏牛肉切得厚实，咸香，嫩到会颤动。",
+          "黑麦面包经过两次烘烤，口感柔软。"
+        ],
+        "zh-Hant": [
+          "手切煙燻牛肉切得厚實，鹹香，嫩到會顫動。",
+          "黑麥麵包經過兩次烘烤，口感柔軟。"
+        ],
+        "th": [
+          "พาสตรามีหั่นมือชิ้นหนา เค็ม และนุ่มจนสั่นได้",
+          "ขนมปังไรย์อบสองครั้งและนุ่ม"
+        ],
+        "vi": [
+          "Pastrami thái tay thành lát dày, mặn và mềm đến mức rung rinh.",
+          "Bánh mì lúa mạch đen được nướng hai lần và mềm."
+        ],
+        "id": [
+          "Pastrami iris tangan tebal, asin, dan begitu empuk sampai bergoyang.",
+          "Roti gandum hitamnya dipanggang dua kali dan lembut."
+        ],
+        "es": [
+          "El pastrami cortado a mano llega en lonchas gruesas y saladas, tan tiernas que tiemblan.",
+          "El pan de centeno, horneado dos veces, es blando."
+        ],
+        "fr": [
+          "Le pastrami coupé à la main arrive en tranches épaisses et salées, si tendres qu'elles tremblent.",
+          "Le pain de seigle, cuit deux fois, est moelleux."
+        ],
+        "it": [
+          "Il pastrami tagliato a mano arriva in fette spesse e sapide, così tenere da tremare.",
+          "Il pane di segale, cotto due volte, è morbido."
+        ],
+        "pt-BR": [
+          "O pastrami cortado à mão vem em fatias grossas e salgadas, tão macias que tremem.",
+          "O pão de centeio, assado duas vezes, é macio."
+        ],
+        "de": [
+          "Das handgeschnittene Pastrami kommt in dicken, salzigen Scheiben, so zart, dass sie wackeln.",
+          "Das zweimal gebackene Roggenbrot ist weich."
+        ],
+        "ru": [
+          "Нарезанный вручную пастрами — толстые солёные ломти, такие нежные, что дрожат.",
+          "Ржаной хлеб пекут дважды, и он мягкий."
+        ],
+        "cs": [
+          "Ručně krájené pastrami je v silných, slaných plátcích, tak měkkých, že se třesou.",
+          "Žitný chléb je dvakrát pečený a měkký."
+        ],
+        "pl": [
+          "Krojone ręcznie pastrami ma grube, słone plastry, tak miękkie, że drżą.",
+          "Chleb żytni jest pieczony dwa razy i miękki."
+        ],
+        "el": [
+          "Το παστράμι, κομμένο στο χέρι, έρχεται σε χοντρές, αλμυρές φέτες, τόσο τρυφερές που τρέμουν.",
+          "Το ψωμί σίκαλης ψήνεται δύο φορές και είναι μαλακό."
+        ],
+        "tr": [
+          "Elde kesilen pastırma kalın, tuzlu ve titreyecek kadar yumuşak dilimler halinde geliyor.",
+          "Çavdar ekmeği iki kez pişirilmiş ve yumuşak."
+        ],
+        "nl": [
+          "De met de hand gesneden pastrami komt in dikke, zoute plakken, zo mals dat ze trillen.",
+          "Het roggebrood is twee keer gebakken en zacht."
+        ],
+        "da": [
+          "Den håndskårne pastrami kommer i tykke, salte skiver, så møre at de dirrer.",
+          "Rugbrødet er bagt to gange og blødt."
+        ],
+        "nb": [
+          "Den håndskårne pastramien kommer i tykke, salte skiver, så møre at de dirrer.",
+          "Rugbrødet er bakt to ganger og mykt."
+        ],
+        "sv": [
+          "Den handskurna pastramin kommer i tjocka, salta skivor, så möra att de darrar.",
+          "Rågbrödet är dubbelbakat och mjukt."
+        ],
+        "fi": [
+          "Käsin leikattu pastrami tulee paksuina, suolaisina viipaleina, niin mureina että ne hytkyvät.",
+          "Ruisleipä on paistettu kahdesti ja pehmeä."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/langers",
+        "https://lamag.com/food/langers-deli-marks-79-years-of-pastrami-with-contest/"
+      ]
+    },
+    {
+      "id": "los-angeles-providence",
+      "language": "en",
+      "name": {
+        "en": "Providence",
+        "ko": "프로비던스"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "해산물 코스",
+        "en": "Seafood tasting menu",
+        "ja": "シーフードのコース",
+        "zh-Hans": "海鲜品鉴菜单",
+        "zh-Hant": "海鮮品嚐菜單",
+        "th": "คอร์สอาหารทะเล",
+        "vi": "Thực đơn nếm thử hải sản",
+        "id": "Menu degustasi makanan laut",
+        "es": "Menú degustación de mariscos",
+        "fr": "Menu dégustation de la mer",
+        "it": "Menu degustazione di mare",
+        "pt-BR": "Menu degustação de frutos do mar",
+        "de": "Meeresfrüchte-Degustationsmenü",
+        "ru": "Дегустационное меню из морепродуктов",
+        "cs": "Degustační menu z mořských plodů",
+        "pl": "Menu degustacyjne z owoców morza",
+        "el": "Μενού γευσιγνωσίας θαλασσινών",
+        "tr": "Deniz ürünleri tadım menüsü",
+        "nl": "Proefmenu met zeevruchten",
+        "da": "Smagsmenu med fisk og skaldyr",
+        "nb": "Smaksmeny med sjømat",
+        "sv": "Avsmakningsmeny med skaldjur och fisk",
+        "fi": "Merenelävien maistelumenu"
+      },
+      "signature": {
+        "ko": "성게 알 요리 (우니 에그)",
+        "en": "Uni egg",
+        "ja": "ウニ・エッグ",
+        "zh-Hans": "海胆蛋",
+        "zh-Hant": "海膽蛋",
+        "th": "อูนิเอ้ก (ไข่หอยเม่น)",
+        "vi": "Uni egg (trứng nhím biển)",
+        "id": "Uni egg (telur bulu babi)",
+        "es": "Uni egg (huevo con erizo de mar)",
+        "fr": "Uni egg (œuf à l'oursin)",
+        "it": "Uni egg (uovo al riccio di mare)",
+        "pt-BR": "Uni egg (ovo com ouriço-do-mar)",
+        "de": "Uni Egg (Ei mit Seeigel)",
+        "ru": "Яйцо с морским ежом (uni egg)",
+        "cs": "Uni egg (vejce s ježovkou)",
+        "pl": "Uni egg (jajko z jeżowcem)",
+        "el": "Uni egg (αυγό με αχινό)",
+        "tr": "Uni egg (deniz kestaneli yumurta)",
+        "nl": "Uni egg (ei met zee-egel)",
+        "da": "Uni egg (æg med søpindsvin)",
+        "nb": "Uni egg (egg med kråkebolle)",
+        "sv": "Uni egg (ägg med sjöborre)",
+        "fi": "Uni egg (muna ja merisiili)"
+      },
+      "symbol": "fish.fill",
+      "address": "5955 Melrose Ave, Los Angeles, CA 90038",
+      "latitude": 34.0836255,
+      "longitude": -118.330187,
+      "family": "seafood",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "우니 에그는 크리미한 성게 알에 다진 토마토와 샴페인 뵈르 블랑을 채운다.",
+          "두툼하게 썬 방어 회는 버터처럼 부드럽다.",
+          "킹 연어는 버터 같은 살을 센 양념이 받쳐 주고 한 입 한 입 균형이 맞는다."
+        ],
+        "en": [
+          "The uni egg is filled with creamy sea urchin, chopped tomato and champagne beurre blanc.",
+          "Thick slices of yellowtail sashimi are buttery and tender.",
+          "Bold flavours set off the buttery king salmon, and every bite stays balanced."
+        ],
+        "ja": [
+          "ウニ・エッグはクリーミーなウニに刻んだトマトとシャンパンのブールブランを詰めたもの。",
+          "厚切りのブリの刺身はバターのように柔らかい。",
+          "キングサーモンはバターのような身を力強い味が引き立て、どの一口もバランスがいい。"
+        ],
+        "zh-Hans": [
+          "海胆蛋里填满了绵滑的海胆、番茄碎和香槟黄油白酱。",
+          "厚切的鰤鱼刺身如黄油般柔嫩。",
+          "帝王鲑肉质如黄油，浓郁的调味衬托其味，每一口都很平衡。"
+        ],
+        "zh-Hant": [
+          "海膽蛋裡填滿了綿滑的海膽、番茄碎和香檳奶油白醬。",
+          "厚切的鰤魚刺身如奶油般柔嫩。",
+          "帝王鮭肉質如奶油，濃郁的調味襯托其味，每一口都很平衡。"
+        ],
+        "th": [
+          "อูนิเอ้กใส่หอยเม่นเนื้อครีม มะเขือเทศสับ และซอสเบอร์บล็องแชมเปญ",
+          "ซาชิมิปลาหางเหลืองหั่นหนานุ่มเหมือนเนย",
+          "รสชาติเข้มช่วยขับเนื้อแซลมอนคิงที่นุ่มเหมือนเนย และทุกคำสมดุล"
+        ],
+        "vi": [
+          "Uni egg được nhồi nhím biển béo mịn, cà chua băm và sốt beurre blanc sâm panh.",
+          "Sashimi cá cam thái dày, mềm béo như bơ.",
+          "Hương vị đậm làm nổi bật thịt cá hồi vua béo như bơ, miếng nào cũng cân bằng."
+        ],
+        "id": [
+          "Uni egg diisi bulu babi laut yang lembut, tomat cincang, dan beurre blanc sampanye.",
+          "Sashimi ikan ekor kuning diiris tebal, lembut seperti mentega.",
+          "Rasa yang kuat menonjolkan salmon raja yang selembut mentega, dan setiap suapan seimbang."
+        ],
+        "es": [
+          "El uni egg va relleno de erizo cremoso, tomate picado y beurre blanc al champán.",
+          "Las lonchas gruesas de sashimi de pez limón son mantecosas y tiernas.",
+          "Sabores intensos realzan el salmón real mantecoso, y cada bocado queda equilibrado."
+        ],
+        "fr": [
+          "L'uni egg est garni d'oursin crémeux, de tomate hachée et de beurre blanc au champagne.",
+          "Les tranches épaisses de sashimi de sériole sont fondantes comme du beurre.",
+          "Des saveurs franches subliment le saumon royal fondant, et chaque bouchée reste équilibrée."
+        ],
+        "it": [
+          "L'uni egg è ripieno di riccio cremoso, pomodoro tritato e beurre blanc allo champagne.",
+          "Le fette spesse di sashimi di ricciola sono burrose e tenere.",
+          "Sapori decisi esaltano il salmone reale burroso, e ogni boccone resta equilibrato."
+        ],
+        "pt-BR": [
+          "O uni egg vem recheado de ouriço cremoso, tomate picado e beurre blanc de champanhe.",
+          "As fatias grossas de sashimi de olho-de-boi são amanteigadas e macias.",
+          "Sabores marcantes realçam o salmão-rei amanteigado, e cada garfada fica equilibrada."
+        ],
+        "de": [
+          "Das Uni Egg ist mit cremigem Seeigel, gehackter Tomate und Champagner-Beurre-blanc gefüllt.",
+          "Dicke Scheiben Gelbschwanz-Sashimi sind buttrig und zart.",
+          "Kräftige Aromen heben den buttrigen Königslachs hervor, jeder Bissen bleibt ausgewogen."
+        ],
+        "ru": [
+          "Яйцо наполнено сливочной икрой морского ежа, рубленым томатом и соусом бёр блан на шампанском.",
+          "Толстые ломтики сашими из желтохвоста нежные, как масло.",
+          "Яркие вкусы подчёркивают маслянистого королевского лосося, и каждый кусочек сбалансирован."
+        ],
+        "cs": [
+          "Uni egg je plněné krémovou ježovkou, sekaným rajčetem a šampaňskou omáčkou beurre blanc.",
+          "Silné plátky sashimi z jantarovce jsou máslově jemné.",
+          "Výrazné chutě zvýrazní máslového lososa čavyču a každé sousto je vyvážené."
+        ],
+        "pl": [
+          "Uni egg wypełnia kremowy jeżowiec, siekany pomidor i beurre blanc z szampanem.",
+          "Grube plastry sashimi z seriola są maślane i delikatne.",
+          "Wyraziste smaki podkreślają maślanego łososia królewskiego, a każdy kęs jest zrównoważony."
+        ],
+        "el": [
+          "Το uni egg γεμίζει με κρεμώδη αχινό, ψιλοκομμένη ντομάτα και beurre blanc σαμπάνιας.",
+          "Οι χοντρές φέτες σασίμι από μαγιάτικο είναι βουτυρένιες και τρυφερές.",
+          "Έντονες γεύσεις αναδεικνύουν τον βουτυρένιο βασιλικό σολομό και κάθε μπουκιά μένει ισορροπημένη."
+        ],
+        "tr": [
+          "Uni egg kremamsı deniz kestanesi, doğranmış domates ve şampanyalı beurre blanc ile dolu.",
+          "Kalın dilim sarıkuyruk sashimisi tereyağı gibi yumuşak.",
+          "Güçlü tatlar tereyağı gibi kral somonu öne çıkarıyor, her lokma dengeli."
+        ],
+        "nl": [
+          "Het uni egg is gevuld met romige zee-egel, gehakte tomaat en beurre blanc van champagne.",
+          "Dikke plakken yellowtail-sashimi zijn boterzacht.",
+          "Uitgesproken smaken laten de boterachtige koningszalm uitkomen, elke hap blijft in balans."
+        ],
+        "da": [
+          "Uni egg er fyldt med cremet søpindsvin, hakket tomat og champagne-beurre blanc.",
+          "Tykke skiver yellowtail-sashimi er bløde som smør.",
+          "Kraftige smage fremhæver den smørbløde kongelaks, og hver bid er afbalanceret."
+        ],
+        "nb": [
+          "Uni egg er fylt med kremet kråkebolle, hakket tomat og champagne-beurre blanc.",
+          "Tykke skiver yellowtail-sashimi er myke som smør.",
+          "Kraftige smaker fremhever den smørmyke kongelaksen, og hver bit er balansert."
+        ],
+        "sv": [
+          "Uni egg är fyllt med krämig sjöborre, hackad tomat och beurre blanc på champagne.",
+          "Tjocka skivor yellowtail-sashimi är smöriga och möra.",
+          "Kraftiga smaker lyfter den smöriga kungslaxen, och varje tugga är balanserad."
+        ],
+        "fi": [
+          "Uni egg on täytetty kermaisella merisiilillä, silputulla tomaatilla ja samppanja-beurre blancilla.",
+          "Paksut keltapyrstösashimiviipaleet ovat voisen pehmeitä.",
+          "Voimakkaat maut korostavat voista kuningaslohta, ja jokainen suupala on tasapainoinen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/providence",
+        "https://lamag.com/food/michelin-guide-california-ceremony-los-angeles-restaurant-winners/"
+      ]
+    },
+    {
+      "id": "los-angeles-osteria-mozza",
+      "language": "en",
+      "name": {
+        "en": "Osteria Mozza",
+        "ko": "오스테리아 모차"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "이탈리아 요리 (생파스타)",
+        "en": "Italian (fresh pasta)",
+        "ja": "イタリア料理（生パスタ）",
+        "zh-Hans": "意大利菜（手工面）",
+        "zh-Hant": "義大利菜（手工麵）",
+        "th": "อาหารอิตาเลียน (พาสต้าสด)",
+        "vi": "Món Ý (mì tươi)",
+        "id": "Masakan Italia (pasta segar)",
+        "es": "Italiana (pasta fresca)",
+        "fr": "Italien (pâtes fraîches)",
+        "it": "Italiana (pasta fresca)",
+        "pt-BR": "Italiana (massa fresca)",
+        "de": "Italienisch (frische Pasta)",
+        "ru": "Итальянская кухня (свежая паста)",
+        "cs": "Italská kuchyně (čerstvé těstoviny)",
+        "pl": "Kuchnia włoska (świeży makaron)",
+        "el": "Ιταλική κουζίνα (φρέσκα ζυμαρικά)",
+        "tr": "İtalyan (taze makarna)",
+        "nl": "Italiaans (verse pasta)",
+        "da": "Italiensk (frisk pasta)",
+        "nb": "Italiensk (fersk pasta)",
+        "sv": "Italienskt (färsk pasta)",
+        "fi": "Italialainen (tuore pasta)"
+      },
+      "signature": {
+        "ko": "소시지 · 근대 오레키에테",
+        "en": "Orecchiette with sausage and Swiss chard",
+        "ja": "ソーセージとフダンソウのオレッキエッテ",
+        "zh-Hans": "香肠甜菜叶猫耳朵面",
+        "zh-Hant": "香腸甜菜葉貓耳朵麵",
+        "th": "ออเรกเคียตเตะไส้กรอกกับผักสวิสชาร์ด",
+        "vi": "Mì orecchiette xúc xích và cải cầu vồng",
+        "id": "Orecchiette dengan sosis dan sawi Swiss",
+        "es": "Orecchiette con salchicha y acelgas",
+        "fr": "Orecchiette à la saucisse et aux blettes",
+        "it": "Orecchiette con salsiccia e bietole",
+        "pt-BR": "Orecchiette com linguiça e acelga",
+        "de": "Orecchiette mit Wurst und Mangold",
+        "ru": "Орекьетте с колбасками и мангольдом",
+        "cs": "Orecchiette s klobásou a mangoldem",
+        "pl": "Orecchiette z kiełbasą i botwiną",
+        "el": "Ορεκιέτε με λουκάνικο και σέσκουλο",
+        "tr": "Sosisli ve pazılı orecchiette",
+        "nl": "Orecchiette met worst en snijbiet",
+        "da": "Orecchiette med pølse og bladbede",
+        "nb": "Orecchiette med pølse og mangold",
+        "sv": "Orecchiette med korv och mangold",
+        "fi": "Orecchiette, makkaraa ja mangoldia"
+      },
+      "symbol": "fork.knife",
+      "address": "6602 Melrose Ave, Los Angeles, CA 90038",
+      "latitude": 34.0832557,
+      "longitude": -118.3388721,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {
+        "noodleBite": 4.0,
+        "broth": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "쫄깃한 오레키에테가 걸쭉하게 졸인 소시지 라구에 잠겨 나온다.",
+          "리코타 · 달걀 라비올로는 브라운 버터와 함께 고소하고 짭짤하면서 달큰하다."
+        ],
+        "en": [
+          "Chewy orecchiette sit in a sausage ragù cooked down to a clinging stew.",
+          "The ricotta and egg raviolo with brown butter is nutty and salty-sweet."
+        ],
+        "ja": [
+          "もちっとしたオレッキエッテが、煮詰めてとろりとしたソーセージのラグーに浸っている。",
+          "リコッタと卵のラビオロは焦がしバターと合わさり、香ばしく甘じょっぱい。"
+        ],
+        "zh-Hans": [
+          "有嚼劲的猫耳朵面浸在收得浓稠、挂面的香肠肉酱里。",
+          "乳清干酪鸡蛋大饺配焦黄油，带坚果香，咸中带甜。"
+        ],
+        "zh-Hant": [
+          "有嚼勁的貓耳朵麵浸在收得濃稠、掛麵的香腸肉醬裡。",
+          "瑞可達起司雞蛋大餃配焦奶油，帶堅果香，鹹中帶甜。"
+        ],
+        "th": [
+          "ออเรกเคียตเตะเหนียวนุ่มแช่อยู่ในซอสรากูไส้กรอกเคี่ยวจนข้นเกาะเส้น",
+          "ราวิโอโลริคอตตาไข่กับเนยเคี่ยวหอมมัน เค็มอมหวาน"
+        ],
+        "vi": [
+          "Orecchiette dai dai nằm trong sốt ragu xúc xích hầm sệt bám vào mì.",
+          "Raviolo ricotta trứng với bơ nâu có vị bùi, mặn ngọt."
+        ],
+        "id": [
+          "Orecchiette yang kenyal terendam ragù sosis yang dimasak hingga kental dan melekat.",
+          "Raviolo ricotta dan telur dengan mentega cokelat terasa gurih kacang dan asin-manis."
+        ],
+        "es": [
+          "Las orecchiette, al dente, se bañan en un ragú de salchicha reducido hasta quedar espeso.",
+          "El raviolo de ricota y huevo con mantequilla tostada es avellanado y dulce-salado."
+        ],
+        "fr": [
+          "Les orecchiette, fermes sous la dent, baignent dans un ragoût de saucisse réduit et nappant.",
+          "Le raviolo ricotta-œuf au beurre noisette est noiseté et sucré-salé."
+        ],
+        "it": [
+          "Le orecchiette, tenaci, stanno in un ragù di salsiccia ristretto e avvolgente.",
+          "Il raviolo di ricotta e uovo al burro nocciola è nocciolato e dolce-salato."
+        ],
+        "pt-BR": [
+          "As orecchiette firmes ficam num ragu de linguiça apurado até virar um ensopado espesso.",
+          "O raviolo de ricota e ovo com manteiga dourada é amendoado e agridoce-salgado."
+        ],
+        "de": [
+          "Bissfeste Orecchiette liegen in einem eingekochten Wurstragout, das gut haftet.",
+          "Das Raviolo mit Ricotta, Ei und brauner Butter ist nussig und süß-salzig."
+        ],
+        "ru": [
+          "Упругие орекьетте лежат в густом рагу из колбасок, которое обволакивает пасту.",
+          "Равиоло с рикоттой и яйцом в коричневом масле — ореховое и солоновато-сладкое."
+        ],
+        "cs": [
+          "Pevné orecchiette leží v hustém klobásovém ragú, které na nich drží.",
+          "Raviolo s ricottou a vejcem na hnědém másle je oříškové a slanosladké."
+        ],
+        "pl": [
+          "Sprężyste orecchiette leżą w gęstym ragù z kiełbasy, które je oblepia.",
+          "Raviolo z ricottą i jajkiem na brązowym maśle jest orzechowe i słono-słodkie."
+        ],
+        "el": [
+          "Οι μαστιχωτές ορεκιέτε κάθονται σε ραγού λουκάνικου δεμένο σαν πηχτό στιφάδο.",
+          "Το ραβιόλο με ρικότα και αυγό σε καβουρδισμένο βούτυρο είναι φουντουκένιο και γλυκαλμυρό."
+        ],
+        "tr": [
+          "Diri orecchiette, koyulaşana dek pişmiş sosisli ragunun içinde geliyor.",
+          "Esmer tereyağlı ricotta ve yumurtalı raviolo fındıksı ve tatlı-tuzlu."
+        ],
+        "nl": [
+          "Stevige orecchiette liggen in een ingekookte worstragù die goed blijft plakken.",
+          "De raviolo met ricotta, ei en bruine boter is nootachtig en zoetzout."
+        ],
+        "da": [
+          "Faste orecchiette ligger i en indkogt pølseragù, der klæber til pastaen.",
+          "Raviolo med ricotta, æg og brunet smør er nøddeagtig og sødsalt."
+        ],
+        "nb": [
+          "Faste orecchiette ligger i en innkokt pølseragù som klistrer seg til pastaen.",
+          "Raviolo med ricotta, egg og brunet smør er nøtteaktig og søtsalt."
+        ],
+        "sv": [
+          "Sega orecchiette ligger i en inkokt korvragù som fäster vid pastan.",
+          "Raviolon med ricotta, ägg och brynt smör är nötig och sötsalt."
+        ],
+        "fi": [
+          "Sitkeät orecchiettet ovat kokoon keitetyssä makkararagussa, joka tarttuu pastaan.",
+          "Ricotta-munaraviolo ruskistetulla voilla on pähkinäinen ja makeansuolainen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/osteria-mozza",
+        "https://lamag.com/food/michelin-guide-california-ceremony-los-angeles-restaurant-winners/"
+      ]
+    },
+    {
+      "id": "los-angeles-musso-frank-grill",
+      "language": "en",
+      "name": {
+        "en": "Musso & Frank Grill",
+        "ko": "무소 앤 프랭크 그릴"
+      },
+      "city": {
+        "ko": "로스앤젤레스",
+        "en": "Los Angeles",
+        "ja": "ロサンゼルス",
+        "zh-Hans": "洛杉矶",
+        "zh-Hant": "洛杉磯",
+        "th": "ลอสแอนเจลิส",
+        "vi": "Los Angeles",
+        "id": "Los Angeles",
+        "es": "Los Ángeles",
+        "fr": "Los Angeles",
+        "it": "Los Angeles",
+        "pt-BR": "Los Angeles",
+        "de": "Los Angeles",
+        "ru": "Лос-Анджелес",
+        "cs": "Los Angeles",
+        "pl": "Los Angeles",
+        "el": "Λος Άντζελες",
+        "tr": "Los Angeles",
+        "nl": "Los Angeles",
+        "da": "Los Angeles",
+        "nb": "Los Angeles",
+        "sv": "Los Angeles",
+        "fi": "Los Angeles"
+      },
+      "cuisine": {
+        "ko": "스테이크 · 미국 고전 그릴",
+        "en": "Steaks and classic American grill",
+        "ja": "ステーキ・アメリカの老舗グリル",
+        "zh-Hans": "牛排 · 美式经典烧烤",
+        "zh-Hant": "牛排 · 美式經典燒烤",
+        "th": "สเตกและกริลล์อเมริกันคลาสสิก",
+        "vi": "Bít tết và đồ nướng kiểu Mỹ cổ điển",
+        "id": "Steik dan grill klasik Amerika",
+        "es": "Carnes y parrilla clásica estadounidense",
+        "fr": "Steaks et grill américain classique",
+        "it": "Bistecche e grill americano classico",
+        "pt-BR": "Carnes e grelhados clássicos americanos",
+        "de": "Steaks und klassischer amerikanischer Grill",
+        "ru": "Стейки и классический американский гриль",
+        "cs": "Steaky a klasický americký gril",
+        "pl": "Steki i klasyczny amerykański grill",
+        "el": "Μπριζόλες και κλασική αμερικανική ψησταριά",
+        "tr": "Biftek ve klasik Amerikan ızgara",
+        "nl": "Steaks en klassieke Amerikaanse grill",
+        "da": "Bøffer og klassisk amerikansk grill",
+        "nb": "Biffer og klassisk amerikansk grill",
+        "sv": "Biffar och klassisk amerikansk grill",
+        "fi": "Pihvejä ja klassista amerikkalaista grilliruokaa"
+      },
+      "signature": {
+        "ko": "필레 미뇽",
+        "en": "Filet mignon",
+        "ja": "フィレミニョン",
+        "zh-Hans": "菲力牛排",
+        "zh-Hant": "菲力牛排",
+        "th": "ฟิเลมิยอง",
+        "vi": "Thăn nội bò (filet mignon)",
+        "id": "Filet mignon",
+        "es": "Filet mignon",
+        "fr": "Filet mignon",
+        "it": "Filetto (filet mignon)",
+        "pt-BR": "Filé mignon",
+        "de": "Filet Mignon",
+        "ru": "Филе-миньон",
+        "cs": "Filet mignon",
+        "pl": "Filet mignon",
+        "el": "Φιλέτο μινιόν",
+        "tr": "Bonfile (filet mignon)",
+        "nl": "Filet mignon",
+        "da": "Filet mignon",
+        "nb": "Filet mignon",
+        "sv": "Filet mignon",
+        "fi": "Filet mignon"
+      },
+      "symbol": "flame.fill",
+      "address": "6667 Hollywood Blvd, Los Angeles, CA 90028",
+      "latitude": 34.1017556,
+      "longitude": -118.3352976,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "필레 미뇽은 늘 부드럽고, 미디엄 레어 중에서도 붉은 쪽으로 구워 나온다.",
+          "어니언 수프는 끈적하게 녹아 진하다.",
+          "샌드댑은 버터 소스와 케이퍼를 얹은, 결이 부스러지는 팬 프라이 생선이다."
+        ],
+        "en": [
+          "The filet mignon is consistently tender and arrives on the pink side of medium-rare.",
+          "The onion soup is gooey and rich.",
+          "Sand dabs are flaky pan-fried fillets under butter sauce and capers."
+        ],
+        "ja": [
+          "フィレミニョンはいつも柔らかく、ミディアムレアでも赤みの強い焼き加減で出てくる。",
+          "オニオンスープはとろりと濃厚。",
+          "サンドダブは、バターソースとケッパーをかけた、ほろりとほぐれるカレイのソテー。"
+        ],
+        "zh-Hans": [
+          "菲力牛排一向软嫩，端上来是偏粉红的三分熟。",
+          "洋葱汤黏稠浓郁。",
+          "沙鲽是酥软易散的煎鱼片，淋上黄油酱和刺山柑。"
+        ],
+        "zh-Hant": [
+          "菲力牛排一向軟嫩，端上來是偏粉紅的三分熟。",
+          "洋蔥湯黏稠濃郁。",
+          "沙鰈是酥軟易散的煎魚片，淋上奶油醬和酸豆。"
+        ],
+        "th": [
+          "ฟิเลมิยองนุ่มเสมอ และเสิร์ฟแบบมีเดียมแรร์ค่อนไปทางชมพู",
+          "ซุปหัวหอมเยิ้มและเข้มข้น",
+          "แซนด์แดบเป็นปลาทอดกระทะเนื้อร่วน ราดซอสเนยและเคเปอร์"
+        ],
+        "vi": [
+          "Thăn nội bò luôn mềm và được nướng tái vừa, nghiêng về phía hồng.",
+          "Súp hành sánh dẻo và đậm đà.",
+          "Cá bơn cát áp chảo thịt tơi, rưới sốt bơ và nụ bạch hoa."
+        ],
+        "id": [
+          "Filet mignon-nya selalu empuk dan disajikan medium-rare yang condong merah muda.",
+          "Sup bawangnya lengket meleleh dan kaya rasa.",
+          "Sand dab adalah filet ikan goreng yang lembut berserpih, disiram saus mentega dan caper."
+        ],
+        "es": [
+          "El filet mignon es siempre tierno y llega en el lado rosado del punto menos.",
+          "La sopa de cebolla es melosa y contundente.",
+          "Los sand dabs son filetes a la sartén que se deshacen, con salsa de mantequilla y alcaparras."
+        ],
+        "fr": [
+          "Le filet mignon est toujours tendre et arrive côté rosé du saignant-à-point.",
+          "La soupe à l'oignon est filante et riche.",
+          "Les sand dabs sont des filets poêlés qui s'effeuillent, nappés de beurre et de câpres."
+        ],
+        "it": [
+          "Il filetto è sempre tenero e arriva al sangue, dal lato rosato del medium-rare.",
+          "La zuppa di cipolle è filante e ricca.",
+          "I sand dab sono filetti in padella che si sfaldano, con salsa al burro e capperi."
+        ],
+        "pt-BR": [
+          "O filé mignon é sempre macio e chega no ponto malpassado puxando para o rosado.",
+          "A sopa de cebola é puxa-puxa e encorpada.",
+          "Os sand dabs são filés na frigideira que se desfazem em lascas, com molho de manteiga e alcaparras."
+        ],
+        "de": [
+          "Das Filet Mignon ist stets zart und kommt auf der rosa Seite von medium-rare.",
+          "Die Zwiebelsuppe ist zähflüssig und reichhaltig.",
+          "Sand Dabs sind zarte, blättrige gebratene Filets unter Buttersauce und Kapern."
+        ],
+        "ru": [
+          "Филе-миньон неизменно нежное и подаётся с розовой серединой, ближе к medium-rare.",
+          "Луковый суп тягучий и насыщенный.",
+          "Сэнд-дэбс — рассыпчатое филе камбалы на сковороде под масляным соусом с каперсами."
+        ],
+        "cs": [
+          "Filet mignon je vždy měkký a přichází na růžové straně medium-rare.",
+          "Cibulačka je táhlá a sytá.",
+          "Sand dabs jsou křehké smažené filety pod máslovou omáčkou s kapary."
+        ],
+        "pl": [
+          "Filet mignon jest zawsze delikatny i podawany po różowej stronie medium-rare.",
+          "Zupa cebulowa jest ciągnąca i treściwa.",
+          "Sand dabs to rozpadające się filety smażone na patelni, z sosem maślanym i kaparami."
+        ],
+        "el": [
+          "Το φιλέτο μινιόν είναι πάντα τρυφερό και έρχεται προς τη ροζ πλευρά του μισοψημένου.",
+          "Η κρεμμυδόσουπα είναι κολλώδης και πλούσια.",
+          "Τα sand dabs είναι τηγανητά φιλέτα που ξεφλουδίζουν, με σάλτσα βουτύρου και κάπαρη."
+        ],
+        "tr": [
+          "Bonfile her zaman yumuşak ve orta az pişmişin pembe tarafında geliyor.",
+          "Soğan çorbası uzayan kıvamlı ve doyurucu.",
+          "Sand dab, tereyağı sosu ve kapari ile gelen, lif lif ayrılan tavada balık filetosu."
+        ],
+        "nl": [
+          "De filet mignon is altijd mals en komt aan de roze kant van medium-rare.",
+          "De uiensoep is smeuïg en rijk.",
+          "Sand dabs zijn schilferige gebakken filets onder botersaus en kappertjes."
+        ],
+        "da": [
+          "Filet mignon er altid mør og kommer på den lyserøde side af medium-rare.",
+          "Løgsuppen er klæbrig og fyldig.",
+          "Sand dabs er flagede pandestegte fileter med smørsauce og kapers."
+        ],
+        "nb": [
+          "Filet mignon er alltid mør og kommer på den rosa siden av medium-rare.",
+          "Løksuppen er seig og fyldig.",
+          "Sand dabs er flakete stekte fileter med smørsaus og kapers."
+        ],
+        "sv": [
+          "Filet mignon är alltid mör och kommer in på den rosa sidan av medium-rare.",
+          "Löksoppan är seg och fyllig.",
+          "Sand dabs är flagiga stekta filéer med smörsås och kapris."
+        ],
+        "fi": [
+          "Filet mignon on aina murea ja tulee medium-raren punertavalla puolella.",
+          "Sipulikeitto on venyvä ja täyteläinen.",
+          "Sand dabit ovat lohkeilevia pannulla paistettuja fileitä voikastikkeen ja kapriksen kera."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/los-angeles/reviews/musso-frank-grill",
+        "https://www.yahoo.com/news/us/articles/iconic-hollywood-restaurant-same-spot-223316916.html"
+      ]
+    }
+  ]
+}
