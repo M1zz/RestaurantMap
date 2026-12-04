@@ -220,7 +220,7 @@
 - [x] 아테네 (athens) — 2026-12-04 · 6곳
 - [x] 이스탄불 (istanbul) — 2026-12-04 · 5곳
 - [x] 암스테르담 (amsterdam) — 2026-12-04 · 7곳
-- [ ] 코펜하겐 (copenhagen)
+- [x] 코펜하겐 (copenhagen) — 2026-12-04 · 6곳
 - [ ] 뮌헨 (munich)
 - [ ] 상트페테르부르크 (saint-petersburg)
 - [ ] 브르노 (brno)
