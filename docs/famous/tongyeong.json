@@ -1,0 +1,575 @@
+{
+  "city": "tongyeong",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 34.8540597,
+    "longitude": 128.4333983
+  },
+  "places": [
+    {
+      "id": "tongyeong-hansanseom-sikdang",
+      "language": "ko",
+      "name": {
+        "en": "Hansanseom Sikdang",
+        "ko": "한산섬식당"
+      },
+      "city": {
+        "ko": "통영",
+        "en": "Tongyeong",
+        "ja": "統営",
+        "zh-Hans": "统营",
+        "zh-Hant": "統營",
+        "th": "ทงยอง",
+        "vi": "Tongyeong",
+        "id": "Tongyeong",
+        "es": "Tongyeong",
+        "fr": "Tongyeong",
+        "it": "Tongyeong",
+        "pt-BR": "Tongyeong",
+        "de": "Tongyeong",
+        "ru": "Тхонъён",
+        "cs": "Tchongjong",
+        "pl": "Tongyeong",
+        "el": "Τονγκιόνγκ",
+        "tr": "Tongyeong",
+        "nl": "Tongyeong",
+        "da": "Tongyeong",
+        "nb": "Tongyeong",
+        "sv": "Tongyeong",
+        "fi": "Tongyeong"
+      },
+      "cuisine": {
+        "ko": "자연산 생선 매운탕",
+        "en": "Wild-fish spicy stew",
+        "ja": "天然魚のメウンタン（辛い魚鍋）",
+        "zh-Hans": "野生鱼辣汤",
+        "zh-Hant": "野生魚辣湯",
+        "th": "แกงปลาเผ็ดจากปลาธรรมชาติ",
+        "vi": "Canh cá cay từ cá tự nhiên",
+        "id": "Sup ikan pedas dari ikan tangkapan alam",
+        "es": "Guiso picante de pescado salvaje",
+        "fr": "Soupe de poisson sauvage pimentée",
+        "it": "Zuppa piccante di pesce selvatico",
+        "pt-BR": "Ensopado picante de peixe selvagem",
+        "de": "Scharfer Eintopf aus Wildfisch",
+        "ru": "Острый суп из дикой рыбы",
+        "cs": "Pálivá polévka z divokých ryb",
+        "pl": "Ostra zupa z dzikich ryb",
+        "el": "Πικάντικη ψαρόσουπα από άγρια ψάρια",
+        "tr": "Doğal balıktan acılı balık çorbası",
+        "nl": "Pittige soep van wilde vis",
+        "da": "Stærk suppe af vildfanget fisk",
+        "nb": "Sterk suppe av villfisk",
+        "sv": "Stark soppa på vildfångad fisk",
+        "fi": "Tulinen keitto villikalasta"
+      },
+      "symbol": "fish.fill",
+      "address": "경상남도 통영시 정동4길 58",
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "볼락 매운탕",
+        "en": "Spicy rockfish stew (bollak maeuntang)",
+        "ja": "メバルのメウンタン",
+        "zh-Hans": "许氏平鲉辣汤",
+        "zh-Hant": "許氏平鮋辣湯",
+        "th": "แกงเผ็ดปลาร็อกฟิช",
+        "vi": "Canh cay cá rockfish",
+        "id": "Sup pedas ikan rockfish",
+        "es": "Guiso picante de gallineta",
+        "fr": "Soupe pimentée de sébaste",
+        "it": "Zuppa piccante di scorfano",
+        "pt-BR": "Ensopado picante de peixe-pedra",
+        "de": "Scharfer Drachenkopf-Eintopf",
+        "ru": "Острый суп из морского окуня",
+        "cs": "Pálivá polévka z ostnice",
+        "pl": "Ostra zupa z karmazyna",
+        "el": "Πικάντικη σούπα από σκορπίνα",
+        "tr": "Acılı iskorpit çorbası",
+        "nl": "Pittige roodbaarssoep",
+        "da": "Stærk rødfiskesuppe",
+        "nb": "Sterk uersuppe",
+        "sv": "Stark kungsfisksoppa",
+        "fi": "Tulinen punahaikeitto"
+      },
+      "notes": {
+        "ko": [
+          "매운탕은 고추장 대신 마늘과 고춧가루, 고추로 맛을 내고, 통영식으로 1인분씩 국그릇에 담아 내 맑고 개운하다.",
+          "볼락구이는 칼집을 내고 소금을 쳐 살짝 탈 정도로 구워, 얇은 껍질은 바삭하고 속살은 고소하다."
+        ],
+        "en": [
+          "The spicy stew is seasoned with garlic, chili flakes and chili peppers instead of gochujang, and served Tongyeong-style in individual soup bowls, so it is clear and clean-tasting.",
+          "The grilled rockfish is scored, salted and cooked until lightly charred, leaving a thin crisp skin and nutty, well-cooked flesh."
+        ],
+        "ja": [
+          "メウンタンはコチュジャンの代わりにニンニクと粉唐辛子、唐辛子で味付けし、統営式に一人分ずつ汁椀に盛るため、澄んでさっぱりしている。",
+          "メバルの塩焼きは切れ目を入れて塩を振り、軽く焦げるまで焼くので、薄い皮はパリッと、身は香ばしい。"
+        ],
+        "zh-Hans": [
+          "辣汤不用辣椒酱，而以大蒜、辣椒粉和辣椒调味，按统营做法一人一碗盛在汤碗里，汤色清澈、口感清爽。",
+          "烤许氏平鲉切花刀后撒盐，烤到微焦，薄皮酥脆，鱼肉香醇。"
+        ],
+        "zh-Hant": [
+          "辣湯不用辣椒醬，而以大蒜、辣椒粉和辣椒調味，按統營做法一人一碗盛在湯碗裡，湯色清澈、口感清爽。",
+          "烤許氏平鮋切花刀後撒鹽，烤到微焦，薄皮酥脆，魚肉香醇。"
+        ],
+        "th": [
+          "แกงเผ็ดปรุงด้วยกระเทียม พริกป่น และพริกสดแทนโคชูจัง แล้วตักใส่ชามแยกคนละชามแบบทงยอง น้ำจึงใสและสดชื่น",
+          "ปลาร็อกฟิชย่างบั้งเนื้อ โรยเกลือ แล้วย่างจนเกรียมเล็กน้อย หนังบางกรอบและเนื้อหอมมัน"
+        ],
+        "vi": [
+          "Canh cay nêm bằng tỏi, ớt bột và ớt tươi thay cho tương ớt gochujang, múc riêng từng bát theo kiểu Tongyeong nên nước trong và thanh.",
+          "Cá rockfish nướng được khứa, rắc muối rồi nướng hơi cháy cạnh, da mỏng giòn còn thịt béo bùi."
+        ],
+        "id": [
+          "Sup pedasnya dibumbui bawang putih, bubuk cabai dan cabai, bukan gochujang, lalu disajikan per porsi dalam mangkuk ala Tongyeong sehingga kuahnya bening dan segar.",
+          "Ikan rockfish bakar diberi sayatan, digarami dan dipanggang hingga agak gosong, kulitnya tipis renyah dan dagingnya gurih."
+        ],
+        "es": [
+          "El guiso se sazona con ajo, chile en polvo y guindilla en lugar de gochujang, y se sirve a la manera de Tongyeong en cuencos individuales, por lo que queda claro y limpio.",
+          "La gallineta a la parrilla se raja, se sala y se asa hasta quedar algo tostada: piel fina y crujiente, carne sabrosa."
+        ],
+        "fr": [
+          "La soupe est relevée à l’ail, au piment en poudre et au piment frais plutôt qu’au gochujang, et servie à la mode de Tongyeong en bols individuels : elle est claire et nette.",
+          "Le sébaste grillé est entaillé, salé et cuit jusqu’à être légèrement noirci : peau fine et croustillante, chair savoureuse."
+        ],
+        "it": [
+          "La zuppa è insaporita con aglio, peperoncino in polvere e peperoncino fresco invece del gochujang, e servita alla maniera di Tongyeong in ciotole singole: limpida e pulita.",
+          "Lo scorfano alla griglia viene inciso, salato e cotto fino a leggera bruciatura: pelle sottile e croccante, polpa saporita."
+        ],
+        "pt-BR": [
+          "O ensopado é temperado com alho, pimenta em pó e pimenta fresca em vez de gochujang, e servido no estilo de Tongyeong em tigelas individuais, ficando límpido e leve.",
+          "O peixe-pedra grelhado é riscado, salgado e assado até ficar levemente tostado: pele fina e crocante, carne saborosa."
+        ],
+        "de": [
+          "Der Eintopf wird statt mit Gochujang mit Knoblauch, Chilipulver und Chilischoten gewürzt und nach Tongyeong-Art portionsweise in Suppenschalen serviert – klar und frisch.",
+          "Der gegrillte Drachenkopf wird eingeschnitten, gesalzen und leicht angekohlt gegart: dünne, knusprige Haut, nussiges Fleisch."
+        ],
+        "ru": [
+          "Суп заправляют чесноком, молотым и свежим перцем вместо кочхуджана и подают по-тхонъёнски порционно в мисках, поэтому он прозрачный и освежающий.",
+          "Жареного окуня надрезают, солят и жарят до лёгкой корочки: тонкая кожица хрустит, мякоть ароматная."
+        ],
+        "cs": [
+          "Polévka se místo gočchudžangu ochucuje česnekem, mletou paprikou a chilli a podává se po tchongjongsku po porcích v miskách, takže je čirá a svěží.",
+          "Grilovaná ostnice se nařízne, osolí a peče do lehkého připálení: tenká křupavá kůže, chutné maso."
+        ],
+        "pl": [
+          "Zupę doprawia się czosnkiem, chili w proszku i papryczkami zamiast gochujangu i podaje po tongyeońsku w osobnych miskach, więc jest klarowna i orzeźwiająca.",
+          "Grillowany karmazyn jest nacinany, solony i pieczony do lekkiego przypalenia: cienka chrupiąca skórka, aromatyczne mięso."
+        ],
+        "el": [
+          "Η σούπα αρωματίζεται με σκόρδο, τριμμένο τσίλι και καυτερές πιπεριές αντί για γκοτσουτζάνγκ και σερβίρεται, όπως στο Τονγκιόνγκ, σε ατομικά μπολ· είναι διαυγής και καθαρή.",
+          "Η ψητή σκορπίνα χαράζεται, αλατίζεται και ψήνεται ώσπου να καψαλιστεί ελαφρά: λεπτή τραγανή πέτσα, γευστική σάρκα."
+        ],
+        "tr": [
+          "Çorba gochujang yerine sarımsak, pul biber ve acı biberle tatlandırılır, Tongyeong usulü kişi başı kâselerde servis edilir; berrak ve ferahtır.",
+          "Izgara iskorpit çizilip tuzlanır ve hafifçe kararana dek pişirilir: ince deri çıtır, eti lezzetlidir."
+        ],
+        "nl": [
+          "De soep wordt in plaats van gochujang op smaak gebracht met knoflook, chilipoeder en chilipepers en op Tongyeong-wijze per persoon in kommen geserveerd: helder en fris.",
+          "De gegrilde roodbaars wordt ingesneden, gezouten en licht aangebrand gegaard: dunne krokante huid, smaakvol vlees."
+        ],
+        "da": [
+          "Suppen smages til med hvidløg, chilipulver og chili i stedet for gochujang og serveres på Tongyeong-vis i portionsskåle, så den er klar og frisk.",
+          "Den grillede rødfisk skæres i, saltes og steges let svedet: tynd sprød skind, smagfuldt kød."
+        ],
+        "nb": [
+          "Suppen smakes til med hvitløk, chilipulver og chili i stedet for gochujang og serveres på Tongyeong-vis i porsjonsboller, så den er klar og frisk.",
+          "Den grillede uer skjæres inn, saltes og stekes lett svidd: tynt sprøtt skinn, smakfullt kjøtt."
+        ],
+        "sv": [
+          "Soppan smaksätts med vitlök, chilipulver och chili i stället för gochujang och serveras på Tongyeong-vis i portionsskålar, så den är klar och frisk.",
+          "Den grillade kungsfisken skåras, saltas och steks lätt bränd: tunt krispigt skinn, smakrikt kött."
+        ],
+        "fi": [
+          "Keitto maustetaan gochujangin sijaan valkosipulilla, chilijauheella ja chilillä ja tarjoillaan Tongyeongin tapaan annoskulhoissa, joten se on kirkas ja raikas.",
+          "Grillattu punahaukka viilletään, suolataan ja paistetaan kevyesti kärähtäneeksi: ohut rapea nahka, maukas liha."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2929336",
+        "https://m.seoul.co.kr/news/2004/10/28/20041028060001"
+      ]
+    },
+    {
+      "id": "tongyeong-ttungbo-halmae-gimbap",
+      "language": "ko",
+      "name": {
+        "en": "Ttungbo Halmae Gimbap",
+        "ko": "뚱보할매김밥"
+      },
+      "city": {
+        "ko": "통영",
+        "en": "Tongyeong",
+        "ja": "統営",
+        "zh-Hans": "统营",
+        "zh-Hant": "統營",
+        "th": "ทงยอง",
+        "vi": "Tongyeong",
+        "id": "Tongyeong",
+        "es": "Tongyeong",
+        "fr": "Tongyeong",
+        "it": "Tongyeong",
+        "pt-BR": "Tongyeong",
+        "de": "Tongyeong",
+        "ru": "Тхонъён",
+        "cs": "Tchongjong",
+        "pl": "Tongyeong",
+        "el": "Τονγκιόνγκ",
+        "tr": "Tongyeong",
+        "nl": "Tongyeong",
+        "da": "Tongyeong",
+        "nb": "Tongyeong",
+        "sv": "Tongyeong",
+        "fi": "Tongyeong"
+      },
+      "cuisine": {
+        "ko": "충무김밥",
+        "en": "Chungmu gimbap",
+        "ja": "忠武キンパ",
+        "zh-Hans": "忠武紫菜包饭",
+        "zh-Hant": "忠武紫菜包飯",
+        "th": "คิมบับชุงมู",
+        "vi": "Kimbap Chungmu",
+        "id": "Gimbap Chungmu",
+        "es": "Gimbap de Chungmu",
+        "fr": "Gimbap de Chungmu",
+        "it": "Gimbap di Chungmu",
+        "pt-BR": "Gimbap de Chungmu",
+        "de": "Chungmu-Gimbap",
+        "ru": "Кимпап по-чхунмуски",
+        "cs": "Kimbap Čchungmu",
+        "pl": "Gimbap Chungmu",
+        "el": "Γκίμπαπ Τσουνγκμού",
+        "tr": "Chungmu gimbap",
+        "nl": "Chungmu-gimbap",
+        "da": "Chungmu-gimbap",
+        "nb": "Chungmu-gimbap",
+        "sv": "Chungmu-gimbap",
+        "fi": "Chungmu-gimbap"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "경상남도 통영시 통영해안로 325",
+      "family": "basic",
+      "depth": 2.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "충무김밥",
+        "en": "Chungmu gimbap",
+        "ja": "忠武キンパ",
+        "zh-Hans": "忠武紫菜包饭",
+        "zh-Hant": "忠武紫菜包飯",
+        "th": "คิมบับชุงมู",
+        "vi": "Kimbap Chungmu",
+        "id": "Gimbap Chungmu",
+        "es": "Gimbap de Chungmu",
+        "fr": "Gimbap de Chungmu",
+        "it": "Gimbap di Chungmu",
+        "pt-BR": "Gimbap de Chungmu",
+        "de": "Chungmu-Gimbap",
+        "ru": "Кимпап по-чхунмуски",
+        "cs": "Kimbap Čchungmu",
+        "pl": "Gimbap Chungmu",
+        "el": "Γκίμπαπ Τσουνγκμού",
+        "tr": "Chungmu gimbap",
+        "nl": "Chungmu-gimbap",
+        "da": "Chungmu-gimbap",
+        "nb": "Chungmu-gimbap",
+        "sv": "Chungmu-gimbap",
+        "fi": "Chungmu-gimbap"
+      },
+      "notes": {
+        "ko": [
+          "충무김밥 한 가지만 내며, 밥과 오징어무침, 무김치가 전부다.",
+          "오징어무침이 단조로운 김밥에 감칠맛을 더한다."
+        ],
+        "en": [
+          "Only Chungmu gimbap is served: rice, seasoned squid and radish kimchi, nothing else.",
+          "The seasoned squid adds savoury depth to the otherwise plain rice rolls."
+        ],
+        "ja": [
+          "忠武キンパ一品だけで、ご飯とイカの和え物、大根キムチがすべてだ。",
+          "イカの和え物が、素朴なキンパにうま味を添える。"
+        ],
+        "zh-Hans": [
+          "只卖忠武紫菜包饭一种，饭、凉拌鱿鱼和萝卜泡菜就是全部。",
+          "凉拌鱿鱼为单调的紫菜包饭增添鲜味。"
+        ],
+        "zh-Hant": [
+          "只賣忠武紫菜包飯一種，飯、涼拌魷魚和蘿蔔泡菜就是全部。",
+          "涼拌魷魚為單調的紫菜包飯增添鮮味。"
+        ],
+        "th": [
+          "มีเพียงคิมบับชุงมูอย่างเดียว ประกอบด้วยข้าว ปลาหมึกยำ และกิมจิหัวไชเท้าเท่านั้น",
+          "ปลาหมึกยำช่วยเติมรสกลมกล่อมให้คิมบับที่เรียบง่าย"
+        ],
+        "vi": [
+          "Quán chỉ bán kimbap Chungmu: cơm, mực trộn và kim chi củ cải, không gì khác.",
+          "Mực trộn thêm vị đậm đà cho cuộn cơm vốn đơn giản."
+        ],
+        "id": [
+          "Hanya gimbap Chungmu yang dijual: nasi, cumi berbumbu dan kimchi lobak, tidak lebih.",
+          "Cumi berbumbu menambah rasa gurih pada gulungan nasi yang polos."
+        ],
+        "es": [
+          "Solo sirven gimbap de Chungmu: arroz, calamar aliñado y kimchi de rábano, nada más.",
+          "El calamar aliñado aporta sabor umami a los rollitos, de por sí sencillos."
+        ],
+        "fr": [
+          "On n’y sert que le gimbap de Chungmu : riz, calmar assaisonné et kimchi de radis, rien d’autre.",
+          "Le calmar assaisonné apporte de la saveur à ces rouleaux de riz tout simples."
+        ],
+        "it": [
+          "Si serve solo il gimbap di Chungmu: riso, calamaro condito e kimchi di ravanello, nient’altro.",
+          "Il calamaro condito dà sapore ai rotolini di riso, di per sé semplici."
+        ],
+        "pt-BR": [
+          "Só se serve gimbap de Chungmu: arroz, lula temperada e kimchi de rabanete, nada mais.",
+          "A lula temperada dá sabor aos rolinhos de arroz, que são simples."
+        ],
+        "de": [
+          "Es gibt nur Chungmu-Gimbap: Reis, angemachten Tintenfisch und Rettich-Kimchi, sonst nichts.",
+          "Der angemachte Tintenfisch verleiht den schlichten Reisröllchen Würze."
+        ],
+        "ru": [
+          "Подают только кимпап по-чхунмуски: рис, заправленного кальмара и кимчхи из редьки — больше ничего.",
+          "Заправленный кальмар придаёт простым рисовым роллам насыщенный вкус."
+        ],
+        "cs": [
+          "Podává se jen kimbap Čchungmu: rýže, ochucená oliheň a ředkvové kimči, nic víc.",
+          "Ochucená oliheň dodává jednoduchým rýžovým rolkám chuť."
+        ],
+        "pl": [
+          "Podaje się tylko gimbap Chungmu: ryż, przyprawioną kałamarnicę i kimchi z rzodkwi, nic więcej.",
+          "Przyprawiona kałamarnica dodaje smaku prostym ryżowym rolkom."
+        ],
+        "el": [
+          "Σερβίρεται μόνο γκίμπαπ Τσουνγκμού: ρύζι, καρυκευμένο καλαμάρι και κίμτσι ραπανιού, τίποτε άλλο.",
+          "Το καρυκευμένο καλαμάρι δίνει νοστιμιά στα απλά ρολάκια ρυζιού."
+        ],
+        "tr": [
+          "Yalnızca Chungmu gimbap verilir: pilav, soslu kalamar ve turp kimçisi, başka bir şey yok.",
+          "Soslu kalamar, sade pilav rulolarına lezzet katar."
+        ],
+        "nl": [
+          "Er is alleen Chungmu-gimbap: rijst, gemarineerde inktvis en radijskimchi, verder niets.",
+          "De gemarineerde inktvis geeft de eenvoudige rijstrolletjes smaak."
+        ],
+        "da": [
+          "Der serveres kun Chungmu-gimbap: ris, krydret blæksprutte og radisekimchi, intet andet.",
+          "Den krydrede blæksprutte giver de enkle risruller mere smag."
+        ],
+        "nb": [
+          "Det serveres bare Chungmu-gimbap: ris, krydret blekksprut og reddikkimchi, ikke noe mer.",
+          "Den krydrede blekkspruten gir de enkle risrullene mer smak."
+        ],
+        "sv": [
+          "Här serveras bara Chungmu-gimbap: ris, kryddad bläckfisk och rättikskimchi, inget annat.",
+          "Den kryddade bläckfisken ger de enkla risrullarna mer smak."
+        ],
+        "fi": [
+          "Tarjolla on vain Chungmu-gimbapia: riisiä, maustettua kalmaria ja retiisikimchiä, ei muuta.",
+          "Maustettu kalmari tuo makua yksinkertaisiin riisirulliin."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/133281",
+        "https://m.seoul.co.kr/news/2004/10/28/20041028060001",
+        "https://www.khan.co.kr/article/200307101628501"
+      ]
+    },
+    {
+      "id": "tongyeong-donggwang-sikdang",
+      "language": "ko",
+      "name": {
+        "en": "Donggwang Sikdang",
+        "ko": "동광식당"
+      },
+      "city": {
+        "ko": "통영",
+        "en": "Tongyeong",
+        "ja": "統営",
+        "zh-Hans": "统营",
+        "zh-Hant": "統營",
+        "th": "ทงยอง",
+        "vi": "Tongyeong",
+        "id": "Tongyeong",
+        "es": "Tongyeong",
+        "fr": "Tongyeong",
+        "it": "Tongyeong",
+        "pt-BR": "Tongyeong",
+        "de": "Tongyeong",
+        "ru": "Тхонъён",
+        "cs": "Tchongjong",
+        "pl": "Tongyeong",
+        "el": "Τονγκιόνγκ",
+        "tr": "Tongyeong",
+        "nl": "Tongyeong",
+        "da": "Tongyeong",
+        "nb": "Tongyeong",
+        "sv": "Tongyeong",
+        "fi": "Tongyeong"
+      },
+      "cuisine": {
+        "ko": "복국",
+        "en": "Pufferfish soup",
+        "ja": "ふぐ汁（ポックク）",
+        "zh-Hans": "河豚汤",
+        "zh-Hant": "河豚湯",
+        "th": "ซุปปลาปักเป้า",
+        "vi": "Canh cá nóc",
+        "id": "Sup ikan buntal",
+        "es": "Sopa de pez globo",
+        "fr": "Soupe de poisson-globe",
+        "it": "Zuppa di pesce palla",
+        "pt-BR": "Sopa de baiacu",
+        "de": "Kugelfischsuppe",
+        "ru": "Суп из фугу",
+        "cs": "Polévka z čtverzubce",
+        "pl": "Zupa z ryby rozdymki",
+        "el": "Σούπα λαγοκέφαλου",
+        "tr": "Balon balığı çorbası",
+        "nl": "Kogelvissoep",
+        "da": "Kuglefiskesuppe",
+        "nb": "Kulefisksuppe",
+        "sv": "Blåsfisksoppa",
+        "fi": "Pallokalakeitto"
+      },
+      "symbol": "fish.fill",
+      "address": "경상남도 통영시 통영해안로 343-1",
+      "family": "seafood",
+      "depth": 2.0,
+      "kick": 1.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "복국",
+        "en": "Pufferfish soup (bokguk)",
+        "ja": "ふぐ汁（ポックク）",
+        "zh-Hans": "河豚汤",
+        "zh-Hant": "河豚湯",
+        "th": "ซุปปลาปักเป้า (บกกุก)",
+        "vi": "Canh cá nóc (bokguk)",
+        "id": "Sup ikan buntal (bokguk)",
+        "es": "Sopa de pez globo (bokguk)",
+        "fr": "Soupe de poisson-globe (bokguk)",
+        "it": "Zuppa di pesce palla (bokguk)",
+        "pt-BR": "Sopa de baiacu (bokguk)",
+        "de": "Kugelfischsuppe (Bokguk)",
+        "ru": "Суп из фугу (поккук)",
+        "cs": "Polévka z čtverzubce (pokkuk)",
+        "pl": "Zupa z rozdymki (bokguk)",
+        "el": "Σούπα λαγοκέφαλου (μποκγκούκ)",
+        "tr": "Balon balığı çorbası (bokguk)",
+        "nl": "Kogelvissoep (bokguk)",
+        "da": "Kuglefiskesuppe (bokguk)",
+        "nb": "Kulefisksuppe (bokguk)",
+        "sv": "Blåsfisksoppa (bokguk)",
+        "fi": "Pallokalakeitto (bokguk)"
+      },
+      "notes": {
+        "ko": [
+          "복국은 참복 · 까치복 · 황복 · 졸복 네 가지 가운데 골라 먹을 수 있고, 국물이 맑고 시원하다.",
+          "가장 고급 어종인 참복은 다른 복어보다 쫄깃하다."
+        ],
+        "en": [
+          "The pufferfish soup comes in four kinds of puffer to choose from, and the broth is clear and refreshing.",
+          "The tiger puffer, the most prized of them, is chewier than the other kinds."
+        ],
+        "ja": [
+          "ふぐ汁はトラフグ・シマフグ・メフグ・コモンフグの4種から選べ、スープは澄んですっきりしている。",
+          "最も高級なトラフグは、ほかのフグより歯ごたえがある。"
+        ],
+        "zh-Hans": [
+          "河豚汤可从红鳍东方鲀、条纹东方鲀、暗纹东方鲀、小河豚四种中挑选，汤清而爽口。",
+          "最高档的红鳍东方鲀比其他河豚更有嚼劲。"
+        ],
+        "zh-Hant": [
+          "河豚湯可從紅鰭東方魨、條紋東方魨、暗紋東方魨、小河豚四種中挑選，湯清而爽口。",
+          "最高檔的紅鰭東方魨比其他河豚更有嚼勁。"
+        ],
+        "th": [
+          "ซุปปลาปักเป้าเลือกได้จากปลาปักเป้าสี่ชนิด น้ำซุปใสและสดชื่น",
+          "ปลาปักเป้าเสือซึ่งเป็นชนิดชั้นดีที่สุดมีเนื้อเหนียวนุ่มกว่าชนิดอื่น"
+        ],
+        "vi": [
+          "Canh cá nóc có bốn loại cá nóc để chọn, nước dùng trong và thanh mát.",
+          "Cá nóc hổ, loại cao cấp nhất, dai hơn các loại khác."
+        ],
+        "id": [
+          "Sup ikan buntal bisa dipilih dari empat jenis buntal, kuahnya bening dan segar.",
+          "Buntal harimau, jenis paling istimewa, lebih kenyal daripada jenis lain."
+        ],
+        "es": [
+          "La sopa de pez globo se puede pedir con cuatro especies distintas, y el caldo es claro y refrescante.",
+          "El pez globo tigre, el más apreciado, es más firme y elástico que los demás."
+        ],
+        "fr": [
+          "La soupe se décline en quatre espèces de poisson-globe au choix, avec un bouillon clair et rafraîchissant.",
+          "Le fugu tigre, le plus prisé, a une chair plus ferme que les autres."
+        ],
+        "it": [
+          "La zuppa si può scegliere fra quattro specie di pesce palla, e il brodo è limpido e rinfrescante.",
+          "Il pesce palla tigre, il più pregiato, è più sodo degli altri."
+        ],
+        "pt-BR": [
+          "A sopa pode ser pedida com quatro espécies de baiacu, e o caldo é límpido e refrescante.",
+          "O baiacu-tigre, o mais nobre, tem carne mais firme que os outros."
+        ],
+        "de": [
+          "Die Suppe gibt es mit vier Kugelfischarten zur Wahl, die Brühe ist klar und erfrischend.",
+          "Der Tigerkugelfisch, die edelste Sorte, ist bissfester als die anderen."
+        ],
+        "ru": [
+          "Суп можно заказать с одним из четырёх видов фугу, бульон прозрачный и освежающий.",
+          "Тигровый фугу, самый ценный, упруже остальных."
+        ],
+        "cs": [
+          "Polévku lze objednat ze čtyř druhů čtverzubců, vývar je čirý a osvěžující.",
+          "Tygří čtverzubec, nejcennější z nich, je pevnější než ostatní."
+        ],
+        "pl": [
+          "Zupę można zamówić z jednym z czterech gatunków rozdymki, a bulion jest klarowny i orzeźwiający.",
+          "Rozdymka tygrysia, najcenniejsza, jest bardziej sprężysta od pozostałych."
+        ],
+        "el": [
+          "Η σούπα προσφέρεται με τέσσερα είδη λαγοκέφαλου για επιλογή, και ο ζωμός είναι διαυγής και δροσερός.",
+          "Ο τίγρης λαγοκέφαλος, ο πιο εκλεκτός, είναι πιο σφιχτός από τους άλλους."
+        ],
+        "tr": [
+          "Çorba dört balon balığı türünden biriyle seçilebilir; suyu berrak ve ferahtır.",
+          "En değerlisi olan kaplan balon balığı ötekilerden daha sıkı dokuludur."
+        ],
+        "nl": [
+          "De soep is te kiezen met vier soorten kogelvis, en de bouillon is helder en verfrissend.",
+          "De tijgerkogelvis, de edelste, is steviger dan de andere soorten."
+        ],
+        "da": [
+          "Suppen kan vælges med fire slags kuglefisk, og bouillonen er klar og forfriskende.",
+          "Tigerkuglefisken, den fineste, er fastere end de andre."
+        ],
+        "nb": [
+          "Suppen kan velges med fire slags kulefisk, og kraften er klar og forfriskende.",
+          "Tigerkulefisken, den fineste, er fastere enn de andre."
+        ],
+        "sv": [
+          "Soppan kan väljas med fyra sorters blåsfisk, och buljongen är klar och uppfriskande.",
+          "Tigerblåsfisken, den finaste, är fastare än de andra."
+        ],
+        "fi": [
+          "Keiton voi valita neljästä pallokalalajista, ja liemi on kirkas ja raikas.",
+          "Arvostetuin laji, tiikeripallokala, on muita kiinteämpää."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2929871",
+        "https://pressian.com/pages/articles/5729"
+      ]
+    }
+  ]
+}
