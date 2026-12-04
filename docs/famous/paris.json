@@ -1284,6 +1284,392 @@
         "https://theinfatuation.com/paris/reviews/chez-georges",
         "https://www.timeout.fr/paris/restaurants/chez-georges-1"
       ]
+    },
+    {
+      "id": "paris-benoit",
+      "language": "fr",
+      "name": {
+        "fr": "Benoit",
+        "en": "Benoit",
+        "ko": "브누아"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Bistrot parisien classique",
+        "en": "Classic Parisian bistro",
+        "ko": "정통 파리 비스트로",
+        "ja": "伝統的なパリのビストロ",
+        "zh-Hans": "传统巴黎小酒馆",
+        "zh-Hant": "傳統巴黎小酒館",
+        "th": "บิสโทรปารีสแบบดั้งเดิม",
+        "vi": "Quán bistro Paris truyền thống",
+        "id": "Bistro Paris klasik",
+        "es": "Bistró parisino clásico",
+        "it": "Bistrot parigino classico",
+        "pt-BR": "Bistrô parisiense clássico",
+        "de": "Klassisches Pariser Bistro",
+        "ru": "Классическое парижское бистро",
+        "cs": "Klasické pařížské bistro",
+        "pl": "Klasyczne paryskie bistro",
+        "el": "Κλασικό παριζιάνικο μπιστρό",
+        "tr": "Klasik Paris bistrosu",
+        "nl": "Klassieke Parijse bistro",
+        "da": "Klassisk parisisk bistro",
+        "nb": "Klassisk parisisk bistro",
+        "sv": "Klassisk parisisk bistro",
+        "fi": "Klassinen pariisilainen bistro"
+      },
+      "symbol": "fork.knife",
+      "address": "20 Rue Saint-Martin, 75004 Paris",
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 5.0,
+        "fat": 4.5,
+        "meatiness": 4.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "소 볼살을 오래 천천히 익혀 숟가락으로 떠먹을 수 있을 만큼 부드럽고 아주 진하며, 작은 당근을 곁들인다.",
+          "맛이 크고 양이 넉넉하며, 기름지고 전통적인 요리다."
+        ],
+        "en": [
+          "Beef cheek is cooked so long and slow you could almost eat it with a spoon, decadently rich and served with baby carrots.",
+          "The flavours and portions are big, the cooking unctuous and traditional."
+        ],
+        "fr": [
+          "La joue de bœuf est cuite si longuement qu'on pourrait presque la manger à la cuillère, très riche et servie avec des carottes nouvelles.",
+          "Saveurs et portions sont généreuses, la cuisine onctueuse et traditionnelle."
+        ],
+        "ja": [
+          "牛ほほ肉はスプーンで食べられそうなほど長くゆっくり火を入れ、とても濃厚で、小さな人参を添える。",
+          "味もボリュームも大きく、こってりとした伝統の料理。"
+        ],
+        "zh-Hans": [
+          "牛脸肉慢炖到几乎能用勺子吃，极为浓郁，配小胡萝卜。",
+          "味道重、分量大，菜式油润而传统。"
+        ],
+        "zh-Hant": [
+          "牛頰肉慢燉到幾乎能用湯匙吃，極為濃郁，配小胡蘿蔔。",
+          "味道重、份量大，菜色油潤而傳統。"
+        ],
+        "th": [
+          "แก้มวัวตุ๋นนานจนแทบตักกินด้วยช้อนได้ รสเข้มข้นมาก เสิร์ฟกับแครอทอ่อน",
+          "รสจัด จานใหญ่ อาหารมันเยิ้มแบบดั้งเดิม"
+        ],
+        "vi": [
+          "Má bò được nấu thật lâu và chậm đến mức gần như ăn được bằng thìa, rất đậm đà, dọn kèm cà rốt non.",
+          "Hương vị đậm, phần ăn lớn, món ăn béo ngậy và truyền thống."
+        ],
+        "id": [
+          "Pipi sapi dimasak sangat lama dan perlahan hingga hampir bisa dimakan dengan sendok, sangat kaya rasa, disajikan dengan wortel muda.",
+          "Rasanya kuat, porsinya besar, masakannya gurih berlemak dan tradisional."
+        ],
+        "es": [
+          "La carrillera de ternera se cuece tan despacio que casi se come con cuchara; es riquísima y va con zanahorias baby.",
+          "Sabores y raciones son grandes, y la cocina, untuosa y tradicional."
+        ],
+        "it": [
+          "La guancia di manzo è cotta così a lungo che si potrebbe quasi mangiare col cucchiaio, ricchissima e servita con carotine.",
+          "Sapori e porzioni sono abbondanti, la cucina untuosa e tradizionale."
+        ],
+        "pt-BR": [
+          "A bochecha de boi é cozida tão devagar que quase dá para comer de colher, muito rica e servida com minicenouras.",
+          "Os sabores e as porções são grandes, e a cozinha, untuosa e tradicional."
+        ],
+        "de": [
+          "Die Rinderbacke wird so lange und langsam gegart, dass man sie fast mit dem Löffel essen könnte, üppig und mit Babykarotten serviert.",
+          "Große Aromen, große Portionen, eine reichhaltige, traditionelle Küche."
+        ],
+        "ru": [
+          "Говяжьи щёчки томят так долго, что их почти можно есть ложкой; они очень насыщенные и подаются с молодой морковью.",
+          "Вкусы яркие, порции большие, кухня сытная и традиционная."
+        ],
+        "cs": [
+          "Hovězí líčka se vaří tak dlouho a pomalu, že by se skoro dala jíst lžící; jsou velmi bohatá a podávají se s mladou mrkví.",
+          "Chutě i porce jsou velké, kuchyně vydatná a tradiční."
+        ],
+        "pl": [
+          "Policzki wołowe gotuje się tak długo i powoli, że prawie można je jeść łyżką; są bardzo treściwe i podawane z młodą marchewką.",
+          "Smaki i porcje są duże, a kuchnia tłusta i tradycyjna."
+        ],
+        "el": [
+          "Το μάγουλο μοσχαριού μαγειρεύεται τόσο αργά που σχεδόν τρώγεται με το κουτάλι, πολύ πλούσιο, με μικρά καρότα.",
+          "Μεγάλες γεύσεις, μεγάλες μερίδες, κουζίνα πλούσια και παραδοσιακή."
+        ],
+        "tr": [
+          "Dana yanağı o kadar uzun ve yavaş pişiriliyor ki neredeyse kaşıkla yenebiliyor; çok zengin ve bebek havuçla geliyor.",
+          "Tatlar ve porsiyonlar büyük, mutfak yağlı ve geleneksel."
+        ],
+        "nl": [
+          "Runderwang wordt zo lang en langzaam gegaard dat je hem bijna met een lepel kunt eten, heel rijk en met worteltjes.",
+          "Grote smaken, grote porties, een smeuïge, traditionele keuken."
+        ],
+        "da": [
+          "Oksekæben koges så længe og langsomt, at den næsten kan spises med ske; den er meget fyldig og serveres med babygulerødder.",
+          "Store smage, store portioner og et fedmefuldt, traditionelt køkken."
+        ],
+        "nb": [
+          "Oksekinnet kokes så lenge og sakte at det nesten kan spises med skje; det er svært fyldig og serveres med babygulrøtter.",
+          "Store smaker, store porsjoner og et fyldig, tradisjonelt kjøkken."
+        ],
+        "sv": [
+          "Oxkinden tillagas så länge och långsamt att den nästan går att äta med sked; den är mycket mustig och serveras med babymorötter.",
+          "Stora smaker, stora portioner och ett fylligt, traditionellt kök."
+        ],
+        "fi": [
+          "Naudanposki haudutetaan niin pitkään ja hitaasti, että sen voisi melkein syödä lusikalla; se on hyvin täyteläinen ja tarjotaan miniporkkanoiden kanssa.",
+          "Maut ja annokset ovat suuria, keittiö runsas ja perinteinen."
+        ]
+      },
+      "signature": {
+        "fr": "Pâté en croûte",
+        "en": "Pâté en croûte (meat pie in pastry)",
+        "ko": "파테 앙 크루트 (파이 반죽에 싼 고기 파테)",
+        "ja": "パテ・アン・クルート",
+        "zh-Hans": "酥皮肉冻派",
+        "zh-Hant": "酥皮肉凍派",
+        "th": "ปาเต อ็อง ครูต (พายเนื้อในแป้งอบ)",
+        "vi": "Pâté en croûte (pa tê thịt bọc bánh)",
+        "id": "Pâté en croûte (pai daging berbalut pastri)",
+        "es": "Pâté en croûte (paté en hojaldre)",
+        "it": "Pâté en croûte (pasticcio di carne in crosta)",
+        "pt-BR": "Pâté en croûte (patê de carne em massa)",
+        "de": "Pâté en croûte (Pastete im Teigmantel)",
+        "ru": "Паштет в тесте (пате-ан-крут)",
+        "cs": "Paštika v těstě (pâté en croûte)",
+        "pl": "Pasztet w cieście (pâté en croûte)",
+        "el": "Πατέ αν κρουτ (κρεατόπιτα σε ζύμη)",
+        "tr": "Pâté en croûte (hamur içinde etli pate)",
+        "nl": "Pâté en croûte (vleespastei in deeg)",
+        "da": "Pâté en croûte (postej i butterdej)",
+        "nb": "Pâté en croûte (postei i deig)",
+        "sv": "Pâté en croûte (pastej i deg)",
+        "fi": "Pâté en croûte (taikinakuorinen pasteija)"
+      },
+      "sources": [
+        "https://www.timeout.com/paris/en/restaurants/benoit",
+        "https://fr.gaultmillau.com/restaurant/benoit",
+        "https://parissecret.com/en/centenary-michelin-starred-bistro/"
+      ]
+    },
+    {
+      "id": "paris-du-pain-et-des-idees",
+      "language": "fr",
+      "name": {
+        "fr": "Du Pain et des Idées",
+        "en": "Du Pain et des Idées",
+        "ko": "뒤 팽 에 데 지데"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Boulangerie",
+        "en": "Bakery",
+        "ko": "빵집",
+        "ja": "ブーランジュリー",
+        "zh-Hans": "面包店",
+        "zh-Hant": "麵包店",
+        "th": "ร้านเบเกอรี",
+        "vi": "Tiệm bánh mì",
+        "id": "Toko roti",
+        "es": "Panadería",
+        "it": "Panetteria",
+        "pt-BR": "Padaria",
+        "de": "Bäckerei",
+        "ru": "Пекарня",
+        "cs": "Pekárna",
+        "pl": "Piekarnia",
+        "el": "Αρτοποιείο",
+        "tr": "Fırın",
+        "nl": "Bakkerij",
+        "da": "Bageri",
+        "nb": "Bakeri",
+        "sv": "Bageri",
+        "fi": "Leipomo"
+      },
+      "symbol": "birthday.cake",
+      "address": "34 Rue Yves Toudic, 75010 Paris",
+      "latitude": 48.8712472,
+      "longitude": 2.3629042,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표 빵 팽 데 자미는 껍질이 또렷하게 구워지고 속살은 부드럽게 녹으며 특유의 훈연 향이 난다.",
+          "겉은 솜씨 좋게 구운 껍질, 속은 가볍고 폭신하다."
+        ],
+        "en": [
+          "The signature Pain des Amis has a well-marked crust, a melting crumb and a characteristic smoky taste.",
+          "It is masterfully crusted outside and airy and fluffy inside."
+        ],
+        "fr": [
+          "Le Pain des Amis a une croûte bien marquée, une mie fondante et un goût fumé caractéristique.",
+          "Il est magistralement croûté à l'extérieur, aérien et moelleux à l'intérieur."
+        ],
+        "ja": [
+          "看板のパン・デ・ザミは、しっかり焼き色のついた皮にとろけるような中身、独特の燻したような香り。",
+          "外は見事に焼き上がった皮、中は軽くふわふわ。"
+        ],
+        "zh-Hans": [
+          "招牌朋友面包外皮烤得分明，内里绵软，带着独特的烟熏味。",
+          "外皮烤得恰到好处，内里轻盈松软。"
+        ],
+        "zh-Hant": [
+          "招牌朋友麵包外皮烤得分明，內裡綿軟，帶著獨特的煙燻味。",
+          "外皮烤得恰到好處，內裡輕盈鬆軟。"
+        ],
+        "th": [
+          "ขนมปังปัง เด ซามี เปลือกอบชัด เนื้อในนุ่มละลาย มีกลิ่นรมควันเฉพาะตัว",
+          "เปลือกนอกอบได้อย่างชำนาญ ข้างในโปร่งเบาและนุ่มฟู"
+        ],
+        "vi": [
+          "Bánh Pain des Amis có vỏ nướng rõ nét, ruột mềm tan và vị khói đặc trưng.",
+          "Vỏ ngoài nướng điêu luyện, bên trong nhẹ và xốp mềm."
+        ],
+        "id": [
+          "Pain des Amis andalan berkerak tegas, remah lembut meleleh, dan rasa asap yang khas.",
+          "Kerak luarnya dipanggang dengan mahir, bagian dalamnya ringan dan lembut."
+        ],
+        "es": [
+          "El Pain des Amis tiene una corteza bien marcada, una miga que se deshace y un característico gusto ahumado.",
+          "Tiene una corteza magistral por fuera y es aireado y esponjoso por dentro."
+        ],
+        "it": [
+          "Il Pain des Amis ha una crosta ben marcata, una mollica fondente e un caratteristico gusto affumicato.",
+          "Fuori ha una crosta magistrale, dentro è arioso e soffice."
+        ],
+        "pt-BR": [
+          "O Pain des Amis tem casca bem marcada, miolo que derrete e um característico sabor defumado.",
+          "Por fora a casca é magistral; por dentro, aerado e fofo."
+        ],
+        "de": [
+          "Das Pain des Amis hat eine kräftige Kruste, eine zarte Krume und einen typischen rauchigen Geschmack.",
+          "Außen meisterhaft gebacken, innen luftig und flaumig."
+        ],
+        "ru": [
+          "Фирменный Пэн де Зами — с выраженной корочкой, тающим мякишем и характерным копчёным вкусом.",
+          "Снаружи мастерски пропечённая корка, внутри — лёгкий и пышный."
+        ],
+        "cs": [
+          "Pain des Amis má výraznou kůrku, rozplývavou střídku a typickou kouřovou chuť.",
+          "Zvenku mistrovsky upečená kůrka, uvnitř vzdušný a nadýchaný."
+        ],
+        "pl": [
+          "Pain des Amis ma wyraźną skórkę, rozpływający się miękisz i charakterystyczny dymny smak.",
+          "Z zewnątrz mistrzowsko wypieczona skórka, w środku lekki i puszysty."
+        ],
+        "el": [
+          "Το Pain des Amis έχει έντονη κόρα, ψίχα που λιώνει και χαρακτηριστική καπνιστή γεύση.",
+          "Απ' έξω έχει αριστοτεχνική κόρα, μέσα είναι αέρινο και αφράτο."
+        ],
+        "tr": [
+          "Pain des Amis'in belirgin bir kabuğu, eriyen bir içi ve kendine özgü isli bir tadı var.",
+          "Dışı ustaca pişmiş kabuklu, içi hafif ve yumuşacık."
+        ],
+        "nl": [
+          "Het Pain des Amis heeft een stevige korst, een smeltend kruim en een kenmerkende rokerige smaak.",
+          "Buiten meesterlijk gekorst, binnen luchtig en zacht."
+        ],
+        "da": [
+          "Pain des Amis har en markant skorpe, en smeltende krumme og en karakteristisk røget smag.",
+          "Udenpå mesterligt bagt skorpe, indeni luftig og blød."
+        ],
+        "nb": [
+          "Pain des Amis har en markert skorpe, en smeltende smule og en karakteristisk røkt smak.",
+          "Utenpå mesterlig skorpe, inni luftig og myk."
+        ],
+        "sv": [
+          "Pain des Amis har en markerad skorpa, en smältande inkråm och en karaktäristisk rökig smak.",
+          "Utsidan har en mästerlig skorpa, insidan är luftig och fluffig."
+        ],
+        "fi": [
+          "Pain des Amis -leivässä on selvä kuori, sulava sisus ja tunnusomainen savuinen maku.",
+          "Ulkoa taitavasti kuorittunut, sisältä ilmava ja pehmeä."
+        ]
+      },
+      "signature": {
+        "fr": "Pain des Amis",
+        "en": "Pain des Amis (house loaf)",
+        "ko": "팽 데 자미 (이 집 대표 빵)",
+        "ja": "パン・デ・ザミ（看板の田舎パン）",
+        "zh-Hans": "朋友面包（招牌面包）",
+        "zh-Hant": "朋友麵包（招牌麵包）",
+        "th": "ปัง เด ซามี (ขนมปังประจำร้าน)",
+        "vi": "Pain des Amis (bánh mì đặc trưng)",
+        "id": "Pain des Amis (roti andalan)",
+        "es": "Pain des Amis (pan de la casa)",
+        "it": "Pain des Amis (pane della casa)",
+        "pt-BR": "Pain des Amis (pão da casa)",
+        "de": "Pain des Amis (Hausbrot)",
+        "ru": "Пэн де Зами (фирменный хлеб)",
+        "cs": "Pain des Amis (domácí chléb)",
+        "pl": "Pain des Amis (firmowy chleb)",
+        "el": "Pain des Amis (ψωμί του σπιτιού)",
+        "tr": "Pain des Amis (evin ekmeği)",
+        "nl": "Pain des Amis (huisbrood)",
+        "da": "Pain des Amis (husets brød)",
+        "nb": "Pain des Amis (husets brød)",
+        "sv": "Pain des Amis (husets bröd)",
+        "fi": "Pain des Amis (talon leipä)"
+      },
+      "sources": [
+        "https://www.timeout.fr/paris/restaurants/du-pain-et-des-idees",
+        "https://www.afar.com/places/du-pain-et-des-idees-paris",
+        "https://honorelemag.fr/2026/09/du-pain-a-la-pizza-des-amis-christophe-vasseur-passe-a-table-23-ans-apres/"
+      ]
     }
   ]
 }
