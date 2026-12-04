@@ -101,7 +101,7 @@
 - [x] 하노이 (hanoi) — 2026-12-04 · 8곳
 - [x] 상하이 (shanghai) — 2026-12-04 · 6곳
 - [x] 자카르타 (jakarta) — 2026-12-04 · 8곳
-- [ ] 베이징 (beijing)
+- [ ] 베이징 (beijing) — 진행 중 2026-12-04 · 4곳
 - [ ] 호찌민 (ho-chi-minh-city)
 - [ ] 광저우 (guangzhou)
 - [ ] 치앙마이 (chiang-mai)
