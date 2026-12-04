@@ -2616,9 +2616,9 @@
         "id": "Kalguksu"
       },
       "symbol": "fork.knife",
-      "address": "서울 중구 명동10길 29",
-      "latitude": 37.56347,
-      "longitude": 126.984552,
+      "address": "서울 중구 퇴계로 129",
+      "latitude": null,
+      "longitude": null,
       "family": "noodle",
       "depth": 4.0,
       "kick": 3.0,
@@ -6281,7 +6281,7 @@
         "id": "Galbi babi dan naengmyeon Pyongyang"
       },
       "symbol": "flame.fill",
-      "address": "서울 송파구 양재대로71길 1-4",
+      "address": "서울 송파구 양재대로71길 5",
       "latitude": null,
       "longitude": null,
       "family": "meat",
@@ -7082,224 +7082,6 @@
       "sources": [
         "https://www.ktriptips.com/kor/food/2893977",
         "https://polle.com/place/2Mo67j/%EC%A0%9C%EC%8A%A4%ED%8B%B0%EC%82%B4%EB%A3%AC"
-      ],
-      "language": "ko",
-      "city": {
-        "ko": "서울",
-        "en": "Seoul",
-        "ru": "Сеул",
-        "cs": "Soul",
-        "pl": "Seul",
-        "el": "Σεούλ",
-        "tr": "Seul",
-        "es": "Seúl",
-        "fr": "Séoul",
-        "it": "Seul",
-        "pt-BR": "Seul",
-        "de": "Seoul",
-        "nl": "Seoel",
-        "da": "Seoul",
-        "nb": "Seoul",
-        "sv": "Seoul",
-        "fi": "Soul",
-        "ja": "ソウル",
-        "zh-Hans": "首尔",
-        "zh-Hant": "首爾",
-        "th": "โซล",
-        "vi": "Seoul",
-        "id": "Seoul"
-      }
-    },
-    {
-      "id": "seoul-london-bagel-museum-anguk",
-      "name": {
-        "ko": "런던베이글뮤지엄 안국",
-        "en": "London Bagel Museum Anguk"
-      },
-      "cuisine": {
-        "ko": "베이글",
-        "en": "Bagels",
-        "ru": "Бейглы",
-        "cs": "Bagely",
-        "pl": "Bajgle",
-        "el": "Μπέιγκελ",
-        "tr": "Bagel",
-        "es": "Bagels",
-        "fr": "Bagels",
-        "it": "Bagel",
-        "pt-BR": "Bagels",
-        "de": "Bagels",
-        "nl": "Bagels",
-        "da": "Bagels",
-        "nb": "Bagels",
-        "sv": "Bagels",
-        "fi": "Bagelit",
-        "ja": "ベーグル",
-        "zh-Hans": "贝果",
-        "zh-Hant": "貝果",
-        "th": "เบเกิล",
-        "vi": "Bánh bagel",
-        "id": "Bagel"
-      },
-      "symbol": "birthday.cake",
-      "address": "서울 종로구 북촌로4길 20",
-      "latitude": null,
-      "longitude": null,
-      "family": "sweet",
-      "depth": 3.5,
-      "kick": 1.5,
-      "axes": {
-        "sweetness": 2.5,
-        "heaviness": 4.0
-      },
-      "confidence": "medium",
-      "notes": {
-        "ko": [
-          "베이글은 기공이 거의 없이 촘촘하고 쫀득해 떡에 가까운 식감이라는 평이 많다.",
-          "크림치즈는 달기보다 짭짤하고 고소하며 양이 넉넉해 한 개만으로도 묵직하다.",
-          "감자치즈, 프레첼 버터 같은 짭짤한 맛과 시나몬처럼 달지 않은 단맛이 함께 있다."
-        ],
-        "en": [
-          "The bagels are dense and chewy with almost no air pockets, often likened to rice cake.",
-          "The cream cheese leans salty and savory rather than sweet, and the generous amount makes one bagel filling.",
-          "Savory options like potato cheese and pretzel butter sit beside mildly sweet ones such as cinnamon."
-        ],
-        "ru": [
-          "Бейглы плотные и тягучие, почти без пор, их часто сравнивают с рисовыми хлебцами ттоками.",
-          "Сливочный сыр скорее солёно-пикантный, чем сладкий, и его так много, что одного бейгла хватает, чтобы наесться.",
-          "Пикантные варианты вроде картофельно-сырного и кренделя с маслом соседствуют с умеренно сладкими, например с корицей."
-        ],
-        "cs": [
-          "Bagely jsou husté a pružné, téměř bez vzduchových bublin, často se přirovnávají k rýžovým koláčkům.",
-          "Krémový sýr je spíš slaný a pikantní než sladký a je ho tolik, že jeden bagel zasytí.",
-          "Slané varianty jako bramborová se sýrem nebo preclíková s máslem stojí vedle mírně sladkých, například skořicové."
-        ],
-        "pl": [
-          "Bajgle są zbite i ciągnące, prawie bez dziur, często porównuje się je do ciastek ryżowych.",
-          "Serek śmietankowy jest raczej słony i wytrawny niż słodki, a duża porcja sprawia, że jeden bajgiel syci.",
-          "Wytrawne wersje, jak ziemniak z serem czy precel z masłem, stoją obok lekko słodkich, na przykład cynamonowych."
-        ],
-        "el": [
-          "Τα μπέιγκελ είναι πυκνά και μαστιχωτά, σχεδόν χωρίς τρύπες αέρα, και συχνά τα παρομοιάζουν με ρυζοκέικ.",
-          "Το κρεμώδες τυρί γέρνει προς το αλμυρό και όχι το γλυκό, και η γενναιόδωρη ποσότητα κάνει ένα μπέιγκελ χορταστικό.",
-          "Αλμυρές επιλογές, όπως πατάτα με τυρί και πρέτσελ με βούτυρο, στέκονται δίπλα σε ελαφρώς γλυκές, όπως αυτό με κανέλα."
-        ],
-        "tr": [
-          "Bagel'lar yoğun ve çiğnemelik, neredeyse hiç hava boşluğu yok; çoğu kişi pirinç kekine benzetiyor.",
-          "Krem peynir tatlıdan çok tuzlu ve lezzetli tarafta; bol konduğu için tek bir bagel doyuruyor.",
-          "Patatesli peynirli ve tereyağlı pretzel gibi tuzlu seçeneklerin yanında tarçınlı gibi hafif tatlı olanlar da var."
-        ],
-        "es": [
-          "Los bagels son densos y elásticos, casi sin alveolos, y muchos los comparan con un pastel de arroz.",
-          "El queso crema tira más a salado y sabroso que a dulce, y la ración generosa hace que un bagel ya llene.",
-          "Las opciones saladas, como patata con queso o pretzel con mantequilla, conviven con otras de dulzor suave, como la de canela."
-        ],
-        "fr": [
-          "Les bagels sont denses et élastiques, presque sans alvéoles, souvent comparés à du gâteau de riz.",
-          "Le cream cheese est plus salé et savoureux que sucré, et la portion généreuse rend un seul bagel rassasiant.",
-          "Des versions salées comme pomme de terre-fromage ou bretzel-beurre côtoient des parfums doucement sucrés comme la cannelle."
-        ],
-        "it": [
-          "I bagel sono densi e gommosi, quasi senza alveoli, e spesso vengono paragonati al tteok.",
-          "Il formaggio spalmabile tende al salato e sapido più che al dolce, e la porzione generosa rende un bagel già saziante.",
-          "Gusti salati come patate e formaggio o burro e pretzel stanno accanto a quelli appena dolci, come la cannella."
-        ],
-        "pt-BR": [
-          "Os bagels são densos e elásticos, quase sem alvéolos, e muitos comparam a textura à de bolinho de arroz.",
-          "O cream cheese puxa mais para o salgado do que para o doce, e a porção generosa deixa um bagel bem sustentoso.",
-          "Opções salgadas, como batata com queijo e pretzel com manteiga, dividem espaço com outras pouco doces, como a de canela."
-        ],
-        "de": [
-          "Die Bagels sind dicht und zäh mit kaum Luftlöchern und werden oft mit Reiskuchen verglichen.",
-          "Der Frischkäse ist eher salzig und herzhaft als süß, und die großzügige Menge macht einen Bagel sättigend.",
-          "Herzhafte Sorten wie Kartoffel-Käse und Brezel-Butter stehen neben dezent süßen wie Zimt."
-        ],
-        "nl": [
-          "De bagels zijn compact en taai met bijna geen luchtgaten, vaak vergeleken met rijstcake.",
-          "De roomkaas is eerder zout en hartig dan zoet, en door de royale hoeveelheid is één bagel al vullend.",
-          "Hartige smaken zoals aardappel-kaas en pretzel-boter staan naast licht zoete zoals kaneel."
-        ],
-        "da": [
-          "Bagelsene er kompakte og seje med næsten ingen lufthuller og sammenlignes ofte med riskage.",
-          "Flødeosten er mere salt og krydret end sød, og den generøse mængde gør én bagel mættende.",
-          "Salte varianter som kartoffel-ost og kringle-smør står side om side med let søde som kanel."
-        ],
-        "nb": [
-          "Bagelene er kompakte og seige med nesten ingen luftlommer og sammenlignes ofte med riskake.",
-          "Kremosten er mer salt og smaksrik enn søt, og den rause mengden gjør én bagel mettende.",
-          "Salte varianter som potet-ost og kringle-smør står ved siden av lett søte som kanel."
-        ],
-        "sv": [
-          "Baglarna är kompakta och sega med nästan inga lufthål och jämförs ofta med riskaka.",
-          "Färskosten är mer salt och smakrik än söt, och den generösa mängden gör en bagel mättande.",
-          "Salta varianter som potatis-ost och pretzel-smör står bredvid lätt söta som kanel."
-        ],
-        "fi": [
-          "Bagelit ovat tiiviitä ja sitkeitä lähes ilman ilmakuplia, ja niitä verrataan usein riisikakkuun.",
-          "Tuorejuusto on enemmän suolainen ja täyteläinen kuin makea, ja runsas määrä tekee yhdestä bagelista täyttävän.",
-          "Suolaiset vaihtoehdot, kuten peruna-juusto ja pretzel-voi, ovat miedon makeiden, kuten kanelin, rinnalla."
-        ],
-        "ja": [
-          "ベーグルは気泡がほとんどなく詰まっていてもちもちし、お餅にたとえられることが多い。",
-          "クリームチーズは甘さより塩気と旨み寄りで、量がたっぷりなので一つでお腹がふくれる。",
-          "ポテトチーズやプレッツェルバターのような塩味系と、シナモンのようなほんのり甘い系が並ぶ。"
-        ],
-        "zh-Hans": [
-          "贝果扎实有嚼劲，几乎没有气孔，常被比作年糕。",
-          "奶油奶酪偏咸香而不甜，量给得足，一个就能吃饱。",
-          "土豆芝士、椒盐卷黄油等咸口款和肉桂等微甜款并列。"
-        ],
-        "zh-Hant": [
-          "貝果紮實有嚼勁，幾乎沒有氣孔，常被比作年糕。",
-          "奶油乳酪偏鹹香而非甜，份量大方，一個就很飽。",
-          "除了馬鈴薯起司、蝴蝶餅奶油這類鹹口味，也有肉桂等微甜選擇。"
-        ],
-        "th": [
-          "เบเกิลแน่นและหนึบ แทบไม่มีโพรงอากาศ หลายคนเปรียบว่าเหมือนต็อก",
-          "ครีมชีสค่อนไปทางเค็มกลมกล่อมมากกว่าหวาน และให้มาเยอะจนกินชิ้นเดียวก็อิ่ม",
-          "มีรสเค็มอย่างมันฝรั่งชีสและเพรทเซลเนย อยู่คู่กับรสหวานอ่อนอย่างอบเชย"
-        ],
-        "vi": [
-          "Bánh bagel đặc và dai, gần như không có lỗ khí, hay được ví như bánh gạo.",
-          "Kem phô mai thiên về mặn hơn ngọt, phết nhiều nên một chiếc đã no.",
-          "Các vị mặn như khoai tây phô mai, bơ pretzel đứng cạnh các vị ngọt nhẹ như quế."
-        ],
-        "id": [
-          "Bagelnya padat dan kenyal nyaris tanpa rongga udara, sering diibaratkan seperti kue beras.",
-          "Krim kejunya cenderung asin dan gurih, bukan manis, dan porsinya yang banyak membuat satu bagel cukup mengenyangkan.",
-          "Pilihan gurih seperti keju kentang dan pretzel mentega berdampingan dengan yang manisnya ringan seperti kayu manis."
-        ]
-      },
-      "signature": {
-        "ko": "포테이토 치즈 베이글",
-        "en": "Potato cheese bagel",
-        "ru": "Бейгл с картофелем и сыром",
-        "cs": "Bagel s bramborem a sýrem",
-        "pl": "Bajgiel z ziemniakami i serem",
-        "el": "Μπέιγκελ με πατάτα και τυρί",
-        "tr": "Patatesli peynirli bagel",
-        "es": "Bagel de patata y queso",
-        "fr": "Bagel pomme de terre et fromage",
-        "it": "Bagel patate e formaggio",
-        "pt-BR": "Bagel de batata com queijo",
-        "de": "Kartoffel-Käse-Bagel",
-        "nl": "Bagel met aardappel en kaas",
-        "da": "Bagel med kartoffel og ost",
-        "nb": "Bagel med potet og ost",
-        "sv": "Bagel med potatis och ost",
-        "fi": "Peruna-juustobageli",
-        "ja": "ポテトチーズベーグル",
-        "zh-Hans": "土豆芝士贝果",
-        "zh-Hant": "馬鈴薯起司貝果",
-        "th": "เบเกิลมันฝรั่งชีส",
-        "vi": "Bagel khoai tây phô mai",
-        "id": "Bagel keju kentang"
-      },
-      "sources": [
-        "https://thesmartlocal.kr/london-bagel-museum",
-        "https://polle.com/marious/posts/2758",
-        "https://the-edit.co.kr/49104",
-        "https://www.koreatimes.co.kr/amp/business/companies/20260127/chinese-copycat-bagel-shop-near-korean-provisional-government-site-sparks-backlash"
       ],
       "language": "ko",
       "city": {

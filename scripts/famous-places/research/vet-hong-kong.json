@@ -1,0 +1,289 @@
+[
+  {
+    "id": "hong-kong-tim-ho-wan",
+    "verdict": "keep",
+    "reason": "삼수이포점은 체인의 두 번째 지점이자 지금 남은 가장 오래된 지점(몽콕 본점은 2013년 올림피안 시티로 이전)이고, 미쉐린 1스타를 10년 넘게 받은 뒤 지금도 빕 구르망이다. 미쉐린·타임아웃·태틀러를 직접 읽어 확인했다.",
+    "longevity": "체인 2009년 3월 창업 · 삼수이포점 미쉐린 1스타 2011~2021(위키 연도표), 2026 빕 구르망(미쉐린 전체 명단)",
+    "longevity_url": "https://en.wikipedia.org/wiki/List_of_Michelin-starred_restaurants_in_Hong_Kong_and_Macau",
+    "open_evidence": "미쉐린 가이드 홍콩·마카오 2026 전체 명단(2026-03-19)에 Tim Ho Wan (Sham Shui Po) 빕 구르망으로 실림; 미쉐린 식당 페이지에 영업시간 08:00~21:30 매일 — https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+    "sources": [
+      "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/tim-ho-wan-sham-shui-po",
+      "https://guide.michelin.com/sg/en/article/dining-out/michelin-eateries-sham-shui-po",
+      "https://www.timeout.com/hong-kong/restaurants/tim-ho-wan-sham-shui-po",
+      "https://www.tatlerasia.com/dining/food/anthony-bourdain-best-restaurants-hong-kong"
+    ],
+    "fixes": {},
+    "note_issues": [
+      "'설탕 입힌 바삭한 껍질 · 달고 짭짤한 소'는 SCMP 리뷰의 검색 요약(crumbly sweet topping, sweet-salty filling)과는 맞지만 그 페이지는 403으로 직접 읽지 못했다. 직접 읽은 미쉐린·타임아웃은 '구운 차슈 번이 대표 메뉴'라는 것까지만 뒷받침한다.",
+      "'함께 나오는 찐 딤섬은 가볍고 깔끔한 맛'은 읽은 출처 어디에도 없다. 미쉐린이 권하는 것은 새우 만두(하가우), 진피 소고기 완자다 — 이 문장은 빼거나 메뉴 이름만 적는 쪽이 안전하다.",
+      "지금 JSON 출처 2개(Sassy Hong Kong 목록 글, 모회사 Jollibee 사이트)는 둘 다 기준 미달이라 교체해야 한다."
+    ],
+    "unverified": [
+      "삼수이포점 개업 연월(검색 요약에는 2010년 5월이라 나오나 페이지로 확인 못 함)",
+      "연도별 별 이력은 위키백과 표에서 읽은 것(미쉐린 자체 페이지로는 2020년 1스타와 2026년 빕만 확인)",
+      "현지 상호 '添好運點心專門店' 전체 표기 — 미쉐린 중문 페이지는 '添好運 (深水埗)'로만 적는다",
+      "타임아웃 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음) 2025-08 보관본"
+    ]
+  },
+  {
+    "id": "hong-kong-kams-roast-goose",
+    "verdict": "keep",
+    "reason": "미쉐린 1스타를 2015년판부터 2026년판까지 이어 받았고, 미쉐린·타임아웃·아틀라스 옵스큐라가 모두 거위 구이의 바삭한 껍질과 육즙을 칭찬한다. 단 JSON 주소의 길 이름이 틀렸다.",
+    "longevity": "미쉐린 1스타 2015~2026 (12년 연속)",
+    "longevity_url": "https://en.wikipedia.org/wiki/List_of_Michelin-starred_restaurants_in_Hong_Kong_and_Macau",
+    "open_evidence": "미쉐린 가이드 2026 전체 명단(2026-03-19)에 1스타로 실림; 미쉐린 페이지 영업시간 11:30~21:30 매일 — https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+    "sources": [
+      "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/kam-s-roast-goose",
+      "https://guide.michelin.com/sg/en/best-of/cheapest-michelin-starred-restaurants-in-hong-kong",
+      "https://www.timeout.com/hong-kong/restaurants/kams-roast-goose",
+      "https://www.atlasobscura.com/places/kams-roast-goose"
+    ],
+    "fixes": {
+      "address": "香港灣仔軒尼詩道226號寶華商業中心地下"
+    },
+    "note_issues": [
+      "주소가 틀렸다: JSON은 莊士敦道(Johnston Road) 226號인데 미쉐린 영문·중문 페이지 모두 軒尼詩道(Hennessy Road) 226號 寶華商業中心 地下다.",
+      "'얇고 바삭한 껍질, 촉촉하고 풍부한 살'은 미쉐린(juicy, crispy skin)·타임아웃(기름진 껍질의 향, 짭짤한 맛과 살코기 식감)과 맞는다.",
+      "'과일 소스를 찍어 먹는다'와 '양념의 단맛·짠맛'은 직접 읽은 페이지에 없다(매실 소스 언급은 SCMP 2014 글의 검색 요약뿐). 빼거나 확인 뒤 남길 것.",
+      "미쉐린이 함께 권하는 메뉴: 거위 선지(鵝紅), 거위 기름 비빔면(太子撈麵) — 글에 쓰려면 이쪽이 근거가 있다.",
+      "지금 JSON 출처(Sassy 목록 글, Lonely Planet POI — 403으로 읽지 못함)는 교체 필요."
+    ],
+    "unverified": [
+      "개업 연도(2014년으로 알려져 있으나 읽은 페이지에서 확인 못 함 — 미쉐린은 '3대째가 연 집, 가문은 70년 넘게 거위로 유명'이라고만 적음)",
+      "연도별 별 이력은 위키백과 표에서 읽음(아틀라스 옵스큐라도 '첫 별 이후 매년 유지'라고 적음)",
+      "타임아웃 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음) 2022-07 보관본"
+    ]
+  },
+  {
+    "id": "hong-kong-yat-lok",
+    "verdict": "keep",
+    "reason": "1957년 창업한 가족 식당으로 미쉐린 1스타를 2015년판부터 이어 받고 있고, 미쉐린과 호주 공영방송 SBS, 태틀러가 같은 거위 구이를 칭찬한다.",
+    "longevity": "1957년 창업(지금 자리는 2011년부터) · 미쉐린 1스타 2015~2026",
+    "longevity_url": "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/yat-lok",
+    "open_evidence": "미쉐린 가이드 2026 전체 명단(2026-03-19)에 Yat Lok (Central) 1스타; 태틀러 2024-09-10 글 '센트럴점은 지금도 매일 긴 줄' — https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+    "sources": [
+      "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/yat-lok",
+      "https://www.sbs.com.au/food/article/2019/01/14/move-over-duck-roast-goose-also-winning-hearts",
+      "https://www.tatlerasia.com/dining/food/anthony-bourdain-best-restaurants-hong-kong",
+      "https://guide.michelin.com/sg/en/best-of/cheapest-michelin-starred-restaurants-in-hong-kong"
+    ],
+    "fixes": {
+      "signature": {
+        "ko": "로스트 구스 라이펀(굵은 쌀국수)",
+        "en": "Roast goose with lai fun rice noodles",
+        "zh-Hant": "燒鵝瀨粉"
+      },
+      "notes": {
+        "ko": [
+          "껍질은 바삭하고 살은 집어 들면 육즙이 흐를 만큼 촉촉하며, 오리보다 달고 기름지다.",
+          "맑은 국물의 굵은 쌀국수(라이펀)에 거위 기름을 둘러 함께 먹고, 차슈와 간장 닭도 낸다."
+        ],
+        "en": [
+          "The skin is crisp and the meat drips with juice, sweeter and fattier than duck.",
+          "It is eaten with thick lai fun rice noodles in clear broth finished with goose fat, and char siu and soy-marinated chicken are also served."
+        ]
+      }
+    },
+    "note_issues": [
+      "대표 메뉴 '로스트 구스 덮밥(燒鵝飯)'은 근거가 없다. 미쉐린은 거위 1/4마리에 맑은 국물 라이펀을, SBS는 '가장 많이 나가는 것은 거위 구이 굵은 쌀국수'라고 적는다.",
+      "'육즙 소스를 밥에 끼얹어 먹는다'는 읽은 출처에 없다.",
+      "'윤기 나는 껍질 · 부드러운 살'은 미쉐린(glistening)·SBS(crispy skin, juicy)와 맞고, '차슈와 간장 닭'도 미쉐린이 권하는 메뉴와 맞는다.",
+      "지금 JSON 출처 중 Sassy 목록 글은 기준 미달, 홍콩관광청 페이지는 403으로 읽지 못했다."
+    ],
+    "unverified": [
+      "연도별 별 이력(2015~2026)은 위키백과 표에서 읽음 — 미쉐린 자체로는 2026년 1스타만 확인",
+      "fixes.notes의 zh-Hant 등 나머지 언어 번역은 따로 써야 함"
+    ]
+  },
+  {
+    "id": "hong-kong-kau-kee",
+    "verdict": "keep",
+    "reason": "1930년대부터 영업한 집으로 미쉐린 빕 구르망에 올라 있고, 미쉐린 기사 2건과 타임아웃, 앤드루 지먼이 같은 양지 국수를 칭찬한다. 다만 지금 맛 설명(진한 간장빛 국물)은 출처와 반대라 고쳐야 한다.",
+    "longevity": "1930년대 창업(미쉐린) · 2026 빕 구르망",
+    "longevity_url": "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/kau-kee",
+    "open_evidence": "미쉐린 가이드 2026 전체 명단(2026-03-19)에 빕 구르망; 미쉐린 'best beef brisket noodles' 글 2026-02-09 갱신; 영업시간 월~토 12:30~22:30, 일 휴무 — https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+    "sources": [
+      "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/kau-kee",
+      "https://guide.michelin.com/hk/en/article/features/where-to-get-the-best-beef-brisket-noodles-in-hong-kong",
+      "https://www.timeout.com/hong-kong/restaurants/kau-kee",
+      "https://andrewzimmern.com/kau-kee"
+    ],
+    "fixes": {
+      "notes": {
+        "ko": [
+          "한약재를 넣어 끓인 맑은 국물에 부드럽게 삶은 양지가 담겨 나오고, 담백한 국물이 양지의 기름진 맛을 잡아 준다.",
+          "카레 양지는 걸쭉한 소스로 내며, 폭신한 이푸면(伊麵)이 국물과 소스를 잘 머금는다."
+        ],
+        "en": [
+          "Tender braised brisket comes in a clear broth simmered with Chinese herbs, and the clean soup cuts through the fat of the meat.",
+          "The curry brisket arrives in a thick gravy, and spongy e-fu noodles soak up both broth and sauce."
+        ],
+        "zh-Hant": [
+          "以中藥材熬成的清湯裡是炆得軟腍的牛腩，清淡的湯頭化解了牛腩的油膩。",
+          "咖喱牛腩的汁較濃稠，鬆軟的伊麵吸滿湯汁和醬汁。"
+        ]
+      },
+      "signature": {
+        "ko": "맑은 국물 양지 이푸면",
+        "en": "Beef brisket e-fu noodles in clear broth",
+        "zh-Hant": "清湯牛腩伊麵"
+      }
+    },
+    "note_issues": [
+      "'진한 간장빛 국물에 따뜻한 향신료 향'은 틀렸다. 미쉐린(영문·중문·기사 2건)은 모두 한약재를 넣은 '맑은 국물(清湯)'이라고 적는다.",
+      "'아래엔 탱탱한 면'도 맞지 않는다. 이 집 대표 면은 국물을 빨아들이는 폭신한 이푸면(伊麵)이다.",
+      "힘줄은 메뉴에 있으나(미쉐린 2021 기사: 더 쫄깃한 식감) 대표는 양지다. '힘줄은 쫀득'은 남겨도 되지만 양지 중심으로 쓰는 편이 출처와 맞는다.",
+      "지금 JSON 출처 중 Sassy 목록 글은 기준 미달. 미쉐린 한국어 빕 목록 페이지는 식당 설명이 없는 목록이라 식당 개별 페이지로 바꾸는 편이 낫다."
+    ],
+    "unverified": [
+      "빕 구르망 연속 연도(2021 미쉐린 기사에 빕 태그, 2026 명단에 빕 — 그 사이 해는 확인 못 함)",
+      "정확한 창업 연도(미쉐린 '1930년대', 지먼 '100년 된 집')",
+      "타임아웃 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음) 2024-05 보관본"
+    ]
+  },
+  {
+    "id": "hong-kong-lau-sum-kee",
+    "verdict": "keep",
+    "reason": "1956년부터 삼수이포에서 3대째 대나무 장대로 면을 치는 집으로, 미쉐린 빕 구르망·홍콩관광청·SCMP·타임아웃이 같은 새우알 비빔면을 꼽는다.",
+    "longevity": "1956년 창업(미쉐린) · 푹윙가 지점은 2007년 개점(SCMP) · 빕 구르망 2020, 2026 확인",
+    "longevity_url": "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/lau-sum-kee-fuk-wing-street",
+    "open_evidence": "미쉐린 가이드 2026 전체 명단(2026-03-19)에 Lau Sum Kee (Fuk Wing Street) 빕 구르망; 영업시간 12:00~22:00 매일 — https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+    "sources": [
+      "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/lau-sum-kee-fuk-wing-street",
+      "https://www.scmp.com/magazines/48hrs/article/1529903/25-restaurants-lau-sum-kee-restaurant-still-makes-its-own-noodles",
+      "https://www.discoverhongkong.com/hk-eng/interactive-map/lau-sum-kee-noodle.html",
+      "https://guide.michelin.com/sg/en/article/dining-out/michelin-eateries-sham-shui-po"
+    ],
+    "fixes": {},
+    "note_issues": [
+      "맛 설명은 출처와 맞는다: 대나무 장대 반죽·단단하고 탄력 있는 면(미쉐린, 홍콩관광청), 새우알의 감칠맛(홍콩관광청 'huge umami punch'), 통새우가 든 완탕(미쉐린 — 정확히는 통새우와 돼지고기).",
+      "지점 확인: JSON 주소 福榮街82號는 미쉐린 빕에 오른 지점이 맞지만 2007년에 연 둘째 가게다. 본점은 桂林街 48號(홍콩관광청·타임아웃·SCMP). 같은 가족이 운영하고 미쉐린이 이 지점을 싣고 있어 그대로 둬도 되나, '본점만' 원칙을 엄하게 적용하려면 본점 주소로 바꿀지 정해야 한다.",
+      "지금 JSON 출처 중 Eatbook 글은 기준 미달이라 교체 필요(미쉐린 삼수이포 기사는 그대로 써도 됨)."
+    ],
+    "unverified": [
+      "본점 桂林街 48號의 중문 주소 표기(영문 '48 Kweilin Street'만 읽음)",
+      "빕 구르망 2021~2025 연속 여부",
+      "SCMP·홍콩관광청 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음) 2025-08 / 2024-04 보관본"
+    ]
+  },
+  {
+    "id": "hong-kong-kung-wo",
+    "verdict": "keep",
+    "reason": "1893년 창업해 1958년(관광청은 1960년)부터 삼수이포에서 두부를 만들어 온 집으로, 미쉐린 길거리 음식 추천 4년 뒤 2022년부터 빕 구르망이다. 미쉐린 기사와 홍콩관광청이 모두 비단처럼 매끄러운 더우푸파를 꼽는다.",
+    "longevity": "1893년 창업 · 1958년 북하가로 이전 · 미쉐린 길거리 음식 2016~ 4년, 빕 구르망 2022, 2026",
+    "longevity_url": "https://guide.michelin.com/hk/en/article/dining-out/kung-wo-beancurd-factory-hong-kong-collective-memory",
+    "open_evidence": "미쉐린 가이드 2026 전체 명단(2026-03-19)에 빕 구르망; 미쉐린 페이지 영업시간 07:00~21:00 매일 — https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+    "sources": [
+      "https://guide.michelin.com/hk/en/hong-kong-region/hong-kong/restaurant/kung-wo-tofu",
+      "https://guide.michelin.com/hk/en/article/dining-out/kung-wo-beancurd-factory-hong-kong-collective-memory",
+      "https://www.discoverhongkong.com/eng/interactive-map/kung-wo-beancurd-factory.html",
+      "https://guide.michelin.com/sg/en/article/dining-out/michelin-eateries-sham-shui-po"
+    ],
+    "fixes": {},
+    "note_issues": [
+      "'아주 매끄럽고 순하며 콩의 은은한 단맛'은 대체로 맞다. 다만 출처는 '비단처럼 매끄럽고 콩 맛이 진하다'(홍콩관광청 rich soybean flavour, 미쉐린 중문 豆味香濃)고 적는다 — '은은한'보다 '진한 콩 맛'이 출처에 가깝다.",
+      "'튀긴 두부 간식은 고소하고 바삭'에서 '바삭'은 출처에 없다. 출처에 나오는 것은 두부 튀김, 속을 채워 지진 두부(煎釀豆腐), 두부 퍼프, 황금 어묵 두부 같은 품목 이름뿐이다.",
+      "지금 JSON 출처 중 Eatbook 글은 기준 미달이라 교체 필요."
+    ],
+    "unverified": [
+      "삼수이포 이전 연도가 출처마다 다르다(미쉐린 1958 / 홍콩관광청 1960)",
+      "빕 구르망 2023~2025 연속 여부",
+      "홍콩관광청 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음) 2024-07 보관본"
+    ]
+  },
+  {
+    "id": "hong-kong-mido-cafe",
+    "verdict": "drop",
+    "reason": "폐업은 아니다(2022년 7월 닫았다가 10월 28일 다시 열어 지금도 영업). 그러나 읽은 독립 글(SCMP·타임아웃·홍콩관광청)은 모두 맛이 아니라 1950년대 인테리어와 영화 촬영지로 이 집을 소개하고, 타임아웃은 음식 질이 떨어졌다는 불만까지 전한다 — '맛보다 인테리어로 이름난 집'에 해당하고 대표 메뉴·맛 설명을 뒷받침할 출처도 찾지 못했다.",
+    "longevity": "1950년 창업(SCMP·타임아웃)",
+    "longevity_url": "https://www.scmp.com/news/people-culture/article/3203112/back-menu-hong-kong-culinary-icon-returns-mido-cafe-reopens-its-doors-keep-city-touch-tradition",
+    "open_evidence": "영업 중: 2022-10-28 재개업(타임아웃 2022-11 기사, SCMP 2022-12-17 기자 방문기); OpenRice 목록이 폐업 표시 없이 영업시간을 싣고 있고 최근 방문 평 날짜가 2026-05-26, 2026-03-28, 2026-01-03 — https://www.openrice.com/zh/hongkong/r-%E7%BE%8E%E9%83%BD%E9%A4%90%E5%AE%A4-%E6%B2%B9%E9%BA%BB%E5%9C%B0-%E6%B8%AF%E5%BC%8F-r2310",
+    "sources": [
+      "https://www.scmp.com/news/people-culture/article/3203112/back-menu-hong-kong-culinary-icon-returns-mido-cafe-reopens-its-doors-keep-city-touch-tradition",
+      "https://www.timeout.com/hong-kong/news/mido-cafe-reopens-in-yau-ma-tei-following-temporary-closure-071822",
+      "https://www.timeout.com/hong-kong/restaurants/mido-cafe",
+      "https://www.thestandard.com.hk/breaking-news/section/4/192486/Neighbors-bids-farewell-to-Yau-Ma-Tei-Mido-Cafe"
+    ],
+    "fixes": {},
+    "note_issues": [
+      "대표 메뉴 '구운 폭찹 라이스(焗豬扒飯)'는 읽은 기자 글 어디에도 없다. 검색에 나온 식객 평은 이 집 간판을 '焗排骨飯(구운 돼지갈비 덮밥)'과 연자 팥빙수로 꼽는다 — 메뉴 이름부터 다를 가능성이 높다.",
+      "'고기가 부드럽다', '달콤한 밀크티와 파인애플 번'도 독립 출처로 확인하지 못했다(스탠더드 2022 기사에 단골 한 명이 차·사테 소고기 국수·버터 파인애플 번을 좋아한다고 말한 것이 전부).",
+      "타임아웃 재개업 기사는 '최근 몇 년 음식과 서비스가 떨어졌다는 불만'을 함께 전하고, 타임아웃 식당 소개는 창문·타일·네온 간판과 사진 찍기 좋은 자리만 다룬다.",
+      "지금 JSON 출처 중 Honeycombers 목록 글은 기준 미달, Fodor's는 403으로 읽지 못했다.",
+      "남기기로 한다면: 주소(廟街63號)·상호(美都餐室)·1950년 창업·영업 중은 모두 확인됐으니, 대표 메뉴와 맛 설명만 기자 글로 다시 확인하면 된다."
+    ],
+    "unverified": [
+      "대표 메뉴와 맛 — 기자·평론가 글로 확인 못 함",
+      "2023년 이후 기자 글(영업 확인은 OpenRice 평 날짜와 홍콩관광청 페이지 2026-02 보관본에 기댐)",
+      "SCMP·타임아웃·홍콩관광청 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음)"
+    ]
+  },
+  {
+    "id": "hong-kong-kam-wah-cafe",
+    "verdict": "keep",
+    "reason": "1973년에 연 가족 빙청으로, 타임아웃과 대만 鏡週刊 기자(2026년 9월 방문), 아틀라스 옵스큐라, 호주 SBS가 여러 해에 걸쳐 같은 버터 파인애플 번을 칭찬한다. 미쉐린에는 없다.",
+    "longevity": "1973년 창업(아틀라스 옵스큐라) · 鏡週刊 2026 '개업 40여 년'",
+    "longevity_url": "https://www.atlasobscura.com/places/kam-wah-cafe",
+    "open_evidence": "鏡週刊 2026-09-25 기자 방문 기사(주소·전화·영업시간 06:30~23:30) — https://www.mirrormedia.mg/story/20260925food004 ; OpenRice 최근 평 2026-06-07",
+    "sources": [
+      "https://www.mirrormedia.mg/story/20260925food004",
+      "https://www.timeout.com/hong-kong/restaurants/kam-wah-cafe",
+      "https://www.atlasobscura.com/places/kam-wah-cafe",
+      "https://www.sbs.com.au/food/article/2019/01/15/sweet-buns-hong-kong-cant-live-without"
+    ],
+    "fixes": {
+      "address": "香港太子弼街47號地舖"
+    },
+    "note_issues": [
+      "주소의 지역 표기: JSON은 旺角弼街47號인데 鏡週刊·OpenRice는 太子弼街47號地舖, 홍콩관광청·타임아웃은 'Prince Edward'로 적는다(가장 가까운 역도 太子站). 번지는 맞다.",
+      "'겉은 바삭하고 달며 속은 부드럽고 두툼한 버터를 끼운다'는 타임아웃(crisp, sweet, crumbly top / pillowy bread / cold, salty butter)·鏡週刊(건드리면 부스러지는 껍질, 차갑고 두툼한 버터)과 잘 맞는다. 버터에 옅은 레몬 향이 난다는 점은 鏡週刊·아틀라스 옵스큐라가 함께 적어 덧붙일 만하다.",
+      "프렌치 토스트는 타임아웃이 'superb'라 적어 근거가 있다. 사테 소고기 국수는 메뉴에 있다는 것(아틀라스 옵스큐라)까지만 확인되고, '같은 결로 버터 향이 나며 푸근하다'는 평가는 출처가 없다.",
+      "zh-Hant 글의 '黃油'·'奶油香'은 홍콩에서 쓰지 않는 말이다. 홍콩 표기는 '牛油'(鏡週刊도 牛油로 적음).",
+      "지금 JSON 출처(Honeycombers, Little Steps Asia)는 둘 다 기준 미달이라 교체 필요."
+    ],
+    "unverified": [
+      "창업 연도는 아틀라스 옵스큐라 한 곳에서만 읽음(검색 요약에는 1972년이라는 글도 있음)",
+      "최근 식객 평에는 예전만 못하다는 의견도 섞여 있다(검색 요약)",
+      "타임아웃 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음) 2022-02 보관본"
+    ]
+  },
+  {
+    "id": "hong-kong-australia-dairy-company",
+    "verdict": "keep",
+    "reason": "1970년부터 조던에서 영업한 차찬탱으로, 홍콩관광청과 Roads & Kingdoms(2018, 기자 방문기)가 달걀 요리와 우유 푸딩을 이 집의 맛으로 꼽는다. 미쉐린에는 없고, 찐 우유 푸딩을 '폭신하다'고 한 설명은 근거가 없다.",
+    "longevity": "1970년 7월 3일 창업(위키백과, Next Magazine 2015 인용) · 2018년 기자 평과 2026년 관광청 소개가 같은 메뉴를 꼽음",
+    "longevity_url": "https://en.wikipedia.org/wiki/Australia_Dairy_Company",
+    "open_evidence": "홍콩관광청 식당 페이지가 2026-01-13 보관본에서도 주소·소개와 함께 실려 있음 — https://www.discoverhongkong.com/eng/interactive-map/australia-dairy-company.html (다른 곳보다 약한 근거)",
+    "sources": [
+      "https://www.discoverhongkong.com/eng/interactive-map/australia-dairy-company.html",
+      "https://roadsandkingdoms.com/2018/hong-kong-australia-dairy-company/",
+      "https://en.wikipedia.org/wiki/Australia_Dairy_Company"
+    ],
+    "fixes": {
+      "notes": {
+        "ko": [
+          "스크램블 에그는 폭신하고 촉촉하며, 버터를 듬뿍 바른 두툼한 토스트에 곁들여 나온다.",
+          "찐 우유 푸딩과 달걀 커스터드도 이 집이 내세우는 메뉴다."
+        ],
+        "en": [
+          "The scrambled eggs are fluffy and moist, served with thick, richly buttered toast.",
+          "Steamed milk pudding and egg custard are the other house specialities."
+        ]
+      }
+    },
+    "note_issues": [
+      "'스크램블 에그는 버터 향이 나고 크리미'에서 버터는 달걀이 아니라 토스트 쪽이다. 홍콩관광청은 '폭신하고 촉촉한 스크램블 에그, 버터가 진한 두툼한 토스트'라고 적는다.",
+      "'찐 우유 푸딩은 폭신하고(zh-Hant 蓬鬆)'는 근거가 없다. 燉奶는 부풀린 음식이 아니고, SCMP 2013 리뷰의 검색 요약은 'smooth(매끄럽다)'고 적는다(그 페이지는 직접 읽지 못함). 질감 표현은 빼거나 확인 뒤 '매끄럽다'로.",
+      "'은은히 달며 무겁지 않다'도 읽은 출처에는 없다.",
+      "zh-Hant 글의 '奶油香'은 홍콩 표기로 '牛油香'이 맞다.",
+      "지금 JSON 출처(Honeycombers 목록 글, capture.hk 사진 업체 블로그)는 둘 다 기준 미달이라 교체 필요."
+    ],
+    "unverified": [
+      "창업 연도는 위키백과로만 확인(1차 기사 Next Magazine은 읽지 못함)",
+      "최근 1~2년 영업 확인이 약하다 — OpenRice는 차단, 2025~2026년 기자 글은 찾지 못함. 싣기 전에 한 번 더 확인 권장",
+      "중문 주소 '白加士街47-49號' — 영문 '47–49 Parkes Street'(위키백과, R&K는 47)만 읽음",
+      "SCMP 2013 리뷰와 Guardian 2012(Susan Jung) 글은 403으로 읽지 못함 — 읽을 수 있으면 더 나은 출처",
+      "홍콩관광청 페이지는 (원본 사이트가 403이라 web.archive.org 보관본으로 읽음)"
+    ]
+  }
+]
