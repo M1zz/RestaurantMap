@@ -1,0 +1,1007 @@
+{
+  "city": "hiroshima",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 34.3853,
+    "longitude": 132.4553
+  },
+  "places": [
+    {
+      "id": "hiroshima-micchan-sohonten",
+      "language": "ja",
+      "name": {
+        "ja": "お好み焼 みっちゃん総本店 八丁堀本店",
+        "en": "Okonomiyaki Micchan Sohonten Hatchobori",
+        "ko": "미짱 총본점 핫초보리 본점"
+      },
+      "city": {
+        "ko": "히로시마",
+        "en": "Hiroshima",
+        "ja": "広島",
+        "zh-Hans": "广岛",
+        "zh-Hant": "廣島",
+        "th": "ฮิโรชิมา",
+        "vi": "Hiroshima",
+        "id": "Hiroshima",
+        "es": "Hiroshima",
+        "fr": "Hiroshima",
+        "it": "Hiroshima",
+        "pt-BR": "Hiroshima",
+        "de": "Hiroshima",
+        "ru": "Хиросима",
+        "cs": "Hirošima",
+        "pl": "Hiroszima",
+        "el": "Χιροσίμα",
+        "tr": "Hiroşima",
+        "nl": "Hiroshima",
+        "da": "Hiroshima",
+        "nb": "Hiroshima",
+        "sv": "Hiroshima",
+        "fi": "Hiroshima"
+      },
+      "cuisine": {
+        "ko": "히로시마식 오코노미야키",
+        "en": "Hiroshima-style okonomiyaki",
+        "ja": "広島お好み焼",
+        "zh-Hans": "广岛风御好烧",
+        "zh-Hant": "廣島風御好燒",
+        "th": "โอโคโนมิยากิสไตล์ฮิโรชิมา",
+        "vi": "Okonomiyaki kiểu Hiroshima",
+        "id": "Okonomiyaki gaya Hiroshima",
+        "es": "Okonomiyaki al estilo de Hiroshima",
+        "fr": "Okonomiyaki à la mode d'Hiroshima",
+        "it": "Okonomiyaki in stile Hiroshima",
+        "pt-BR": "Okonomiyaki estilo Hiroshima",
+        "de": "Okonomiyaki nach Hiroshima-Art",
+        "ru": "Окономияки по-хиросимски",
+        "cs": "Okonomijaki po hirošimsku",
+        "pl": "Okonomiyaki po hiroszimsku",
+        "el": "Οκονομιγιάκι αλά Χιροσίμα",
+        "tr": "Hiroşima usulü okonomiyaki",
+        "nl": "Okonomiyaki op Hiroshima-wijze",
+        "da": "Okonomiyaki på Hiroshima-vis",
+        "nb": "Okonomiyaki på Hiroshima-vis",
+        "sv": "Okonomiyaki på Hiroshima-vis",
+        "fi": "Hiroshiman tyylinen okonomiyaki"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "広島県広島市中区八丁堀6-7 チュリス八丁堀 1F",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "면은 겉이 바삭하고 고소하며 속은 폭신하다.",
+          "특제 소스는 과일 맛이 나고 산뜻하다.",
+          "양배추의 단맛과 바삭한 면이 두드러진다."
+        ],
+        "en": [
+          "The noodles are crisp and toasty on the outside and fluffy inside.",
+          "The house sauce is fruity and light.",
+          "The sweetness of the cabbage and the crisp noodles stand out."
+        ],
+        "ja": [
+          "麺は表面がパリッと香ばしく、中はふっくら。",
+          "特製ソースはフルーティであっさり。",
+          "キャベツの甘みとパリッとした麺が際立つ。"
+        ],
+        "zh-Hans": [
+          "面条表面酥脆焦香，里面松软。",
+          "特制酱汁带果香，口味清爽。",
+          "卷心菜的甜味和酥脆的面条格外突出。"
+        ],
+        "zh-Hant": [
+          "麵條表面酥脆焦香，裡面鬆軟。",
+          "特製醬汁帶果香，口味清爽。",
+          "高麗菜的甜味和酥脆的麵條格外突出。"
+        ],
+        "th": [
+          "เส้นด้านนอกกรอบหอม ด้านในนุ่มฟู",
+          "ซอสสูตรพิเศษมีรสผลไม้และเบาสบาย",
+          "ความหวานของกะหล่ำปลีและเส้นกรอบโดดเด่น"
+        ],
+        "vi": [
+          "Mì giòn thơm bên ngoài, bên trong mềm xốp.",
+          "Nước sốt đặc chế có vị trái cây, thanh nhẹ.",
+          "Vị ngọt của bắp cải và sợi mì giòn nổi bật."
+        ],
+        "id": [
+          "Mi renyah dan gurih di luar, empuk di dalam.",
+          "Saus khasnya beraroma buah dan ringan.",
+          "Manisnya kubis dan mi yang renyah menonjol."
+        ],
+        "es": [
+          "Los fideos quedan crujientes y tostados por fuera y esponjosos por dentro.",
+          "La salsa de la casa es afrutada y ligera.",
+          "Destacan el dulzor de la col y los fideos crujientes."
+        ],
+        "fr": [
+          "Les nouilles sont croustillantes et grillées dehors, moelleuses dedans.",
+          "La sauce maison est fruitée et légère.",
+          "La douceur du chou et le croustillant des nouilles ressortent."
+        ],
+        "it": [
+          "I noodles sono croccanti e tostati fuori e soffici dentro.",
+          "La salsa della casa è fruttata e leggera.",
+          "Spiccano la dolcezza del cavolo e i noodles croccanti."
+        ],
+        "pt-BR": [
+          "O macarrão fica crocante e tostado por fora e macio por dentro.",
+          "O molho da casa é frutado e leve.",
+          "Destacam a doçura do repolho e o macarrão crocante."
+        ],
+        "de": [
+          "Die Nudeln sind außen knusprig und röstig, innen locker.",
+          "Die Haussauce ist fruchtig und leicht.",
+          "Die Süße des Kohls und die knusprigen Nudeln stechen hervor."
+        ],
+        "ru": [
+          "Лапша снаружи хрустящая и румяная, внутри пышная.",
+          "Фирменный соус фруктовый и лёгкий.",
+          "Выделяются сладость капусты и хрустящая лапша."
+        ],
+        "cs": [
+          "Nudle jsou zvenku křupavé a opečené, uvnitř nadýchané.",
+          "Domácí omáčka je ovocná a lehká.",
+          "Vyniká sladkost zelí a křupavé nudle."
+        ],
+        "pl": [
+          "Makaron jest z wierzchu chrupiący i przypieczony, w środku puszysty.",
+          "Firmowy sos jest owocowy i lekki.",
+          "Wyróżniają się słodycz kapusty i chrupiący makaron."
+        ],
+        "el": [
+          "Τα νουντλς είναι τραγανά και ψημένα απέξω, αφράτα μέσα.",
+          "Η σάλτσα του μαγαζιού είναι φρουτώδης και ελαφριά.",
+          "Ξεχωρίζουν η γλύκα του λάχανου και τα τραγανά νουντλς."
+        ],
+        "tr": [
+          "Erişteler dışta çıtır ve kızarmış, içte yumuşacık.",
+          "Ev yapımı sos meyvemsi ve hafif.",
+          "Lahananın tatlılığı ve çıtır erişte öne çıkıyor."
+        ],
+        "nl": [
+          "De noedels zijn buiten krokant en geroosterd, binnen luchtig.",
+          "De huissaus is fruitig en licht.",
+          "De zoetheid van de kool en de krokante noedels springen eruit."
+        ],
+        "da": [
+          "Nudlerne er sprøde og ristede udenpå og luftige indeni.",
+          "Husets sauce er frugtig og let.",
+          "Kålens sødme og de sprøde nudler træder frem."
+        ],
+        "nb": [
+          "Nudlene er sprø og ristet utenpå og luftige inni.",
+          "Husets saus er fruktig og lett.",
+          "Kålens sødme og de sprø nudlene trer fram."
+        ],
+        "sv": [
+          "Nudlarna är krispiga och rostade utanpå och luftiga inuti.",
+          "Husets sås är fruktig och lätt.",
+          "Kålens sötma och de krispiga nudlarna sticker ut."
+        ],
+        "fi": [
+          "Nuudelit ovat pinnalta rapeita ja paahteisia, sisältä kuohkeita.",
+          "Talon kastike on hedelmäinen ja kevyt.",
+          "Kaalin makeus ja rapeat nuudelit erottuvat."
+        ]
+      },
+      "signature": {
+        "ko": "소바니쿠타마 (면 · 돼지고기 · 달걀 오코노미야키)",
+        "en": "Soba-niku-tama (okonomiyaki with noodles, pork and egg)",
+        "ja": "そば肉玉子",
+        "zh-Hans": "荞麦肉蛋御好烧（加面、猪肉、鸡蛋）",
+        "zh-Hant": "蕎麥肉蛋御好燒（加麵、豬肉、雞蛋）",
+        "th": "โอโคโนมิยากิใส่เส้น หมู และไข่",
+        "vi": "Okonomiyaki mì, thịt heo và trứng",
+        "id": "Okonomiyaki mi, daging babi dan telur",
+        "es": "Okonomiyaki con fideos, cerdo y huevo",
+        "fr": "Okonomiyaki aux nouilles, porc et œuf",
+        "it": "Okonomiyaki con noodles, maiale e uovo",
+        "pt-BR": "Okonomiyaki com macarrão, porco e ovo",
+        "de": "Okonomiyaki mit Nudeln, Schwein und Ei",
+        "ru": "Окономияки с лапшой, свининой и яйцом",
+        "cs": "Okonomijaki s nudlemi, vepřovým a vejcem",
+        "pl": "Okonomiyaki z makaronem, wieprzowiną i jajkiem",
+        "el": "Οκονομιγιάκι με νουντλς, χοιρινό και αυγό",
+        "tr": "Erişteli, domuz etli ve yumurtalı okonomiyaki",
+        "nl": "Okonomiyaki met noedels, varkensvlees en ei",
+        "da": "Okonomiyaki med nudler, svinekød og æg",
+        "nb": "Okonomiyaki med nudler, svinekjøtt og egg",
+        "sv": "Okonomiyaki med nudlar, fläsk och ägg",
+        "fi": "Okonomiyaki nuudeleilla, porsaalla ja kananmunalla"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/10526",
+        "https://rurubu.jp/andmore/article/24614",
+        "https://tabelog.com/en/hiroshima/A3401/A340101/34000256/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "hiroshima-okonomiyaki-mori",
+      "language": "ja",
+      "name": {
+        "ja": "お好み焼 もり",
+        "en": "Okonomiyaki Mori",
+        "ko": "오코노미야키 모리"
+      },
+      "city": {
+        "ko": "히로시마",
+        "en": "Hiroshima",
+        "ja": "広島",
+        "zh-Hans": "广岛",
+        "zh-Hant": "廣島",
+        "th": "ฮิโรชิมา",
+        "vi": "Hiroshima",
+        "id": "Hiroshima",
+        "es": "Hiroshima",
+        "fr": "Hiroshima",
+        "it": "Hiroshima",
+        "pt-BR": "Hiroshima",
+        "de": "Hiroshima",
+        "ru": "Хиросима",
+        "cs": "Hirošima",
+        "pl": "Hiroszima",
+        "el": "Χιροσίμα",
+        "tr": "Hiroşima",
+        "nl": "Hiroshima",
+        "da": "Hiroshima",
+        "nb": "Hiroshima",
+        "sv": "Hiroshima",
+        "fi": "Hiroshima"
+      },
+      "cuisine": {
+        "ko": "히로시마식 오코노미야키",
+        "en": "Hiroshima-style okonomiyaki",
+        "ja": "広島お好み焼",
+        "zh-Hans": "广岛风御好烧",
+        "zh-Hant": "廣島風御好燒",
+        "th": "โอโคโนมิยากิสไตล์ฮิโรชิมา",
+        "vi": "Okonomiyaki kiểu Hiroshima",
+        "id": "Okonomiyaki gaya Hiroshima",
+        "es": "Okonomiyaki al estilo de Hiroshima",
+        "fr": "Okonomiyaki à la mode d'Hiroshima",
+        "it": "Okonomiyaki in stile Hiroshima",
+        "pt-BR": "Okonomiyaki estilo Hiroshima",
+        "de": "Okonomiyaki nach Hiroshima-Art",
+        "ru": "Окономияки по-хиросимски",
+        "cs": "Okonomijaki po hirošimsku",
+        "pl": "Okonomiyaki po hiroszimsku",
+        "el": "Οκονομιγιάκι αλά Χιροσίμα",
+        "tr": "Hiroşima usulü okonomiyaki",
+        "nl": "Okonomiyaki op Hiroshima-wijze",
+        "da": "Okonomiyaki på Hiroshima-vis",
+        "nb": "Okonomiyaki på Hiroshima-vis",
+        "sv": "Okonomiyaki på Hiroshima-vis",
+        "fi": "Hiroshiman tyylinen okonomiyaki"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "広島県広島市中区富士見町14-11",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "우동을 넣은 오코노미야키는 입에 닿는 느낌이 부드럽고 촉촉하다.",
+          "반숙 달걀의 단맛을 매콤한 소스가 잡아 준다."
+        ],
+        "en": [
+          "The udon okonomiyaki is soft and juicy in the mouth.",
+          "A spicy sauce tightens the sweetness of the soft-cooked egg."
+        ],
+        "ja": [
+          "うどん入りは、やわらかくジューシーな口当たり。",
+          "半熟玉子の甘みを辛めのソースが引き締める。"
+        ],
+        "zh-Hans": [
+          "加乌冬的御好烧口感柔软多汁。",
+          "偏辣的酱汁收住了半熟蛋的甜味。"
+        ],
+        "zh-Hant": [
+          "加烏龍麵的御好燒口感柔軟多汁。",
+          "偏辣的醬汁收住了半熟蛋的甜味。"
+        ],
+        "th": [
+          "โอโคโนมิยากิใส่อุด้งสัมผัสนุ่มและฉ่ำ",
+          "ซอสรสเผ็ดช่วยตัดความหวานของไข่ยางมะตูม"
+        ],
+        "vi": [
+          "Okonomiyaki udon mềm và mọng nước khi ăn.",
+          "Nước sốt hơi cay cân lại vị ngọt của trứng lòng đào."
+        ],
+        "id": [
+          "Okonomiyaki udon terasa lembut dan juicy di mulut.",
+          "Saus yang agak pedas menyeimbangkan manisnya telur setengah matang."
+        ],
+        "es": [
+          "El okonomiyaki con udon es tierno y jugoso en boca.",
+          "Una salsa picante equilibra el dulzor del huevo a medio cuajar."
+        ],
+        "fr": [
+          "L'okonomiyaki aux udon est tendre et juteux en bouche.",
+          "Une sauce relevée resserre la douceur de l'œuf mi-cuit."
+        ],
+        "it": [
+          "L'okonomiyaki con udon è morbido e succoso in bocca.",
+          "Una salsa piccante bilancia la dolcezza dell'uovo poco cotto."
+        ],
+        "pt-BR": [
+          "O okonomiyaki com udon é macio e suculento na boca.",
+          "Um molho picante equilibra a doçura do ovo mole."
+        ],
+        "de": [
+          "Das Udon-Okonomiyaki ist weich und saftig im Mund.",
+          "Eine scharfe Sauce fängt die Süße des halbgaren Eis auf."
+        ],
+        "ru": [
+          "Окономияки с удоном мягкое и сочное.",
+          "Острый соус оттеняет сладость яйца всмятку."
+        ],
+        "cs": [
+          "Okonomijaki s udonem je v ústech měkké a šťavnaté.",
+          "Pikantní omáčka vyvažuje sladkost napůl sraženého vejce."
+        ],
+        "pl": [
+          "Okonomiyaki z udonem jest miękkie i soczyste.",
+          "Ostry sos równoważy słodycz jajka na miękko."
+        ],
+        "el": [
+          "Το οκονομιγιάκι με ούντον είναι μαλακό και ζουμερό στο στόμα.",
+          "Μια πικάντικη σάλτσα ισορροπεί τη γλύκα του μελάτου αυγού."
+        ],
+        "tr": [
+          "Udonlu okonomiyaki ağızda yumuşak ve sulu.",
+          "Acılı sos, az pişmiş yumurtanın tatlılığını dengeliyor."
+        ],
+        "nl": [
+          "De udon-okonomiyaki is zacht en sappig in de mond.",
+          "Een pittige saus houdt de zoetheid van het halfgare ei in toom."
+        ],
+        "da": [
+          "Udon-okonomiyakien er blød og saftig i munden.",
+          "En stærk sauce strammer sødmen fra det blødkogte æg op."
+        ],
+        "nb": [
+          "Udon-okonomiyakien er myk og saftig i munnen.",
+          "En sterk saus strammer opp sødmen fra det bløtkokte egget."
+        ],
+        "sv": [
+          "Udon-okonomiyakin är mjuk och saftig i munnen.",
+          "En stark sås stramar upp sötman från det löskokta ägget."
+        ],
+        "fi": [
+          "Udon-okonomiyaki on suussa pehmeä ja mehukas.",
+          "Tulinen kastike tasapainottaa puolikypsän kananmunan makeutta."
+        ]
+      },
+      "signature": {
+        "ko": "우동니쿠타마 (우동 · 돼지고기 · 달걀 오코노미야키)",
+        "en": "Udon-niku-tama (okonomiyaki with udon, pork and egg)",
+        "ja": "うどん肉玉入り",
+        "zh-Hans": "乌冬肉蛋御好烧",
+        "zh-Hant": "烏龍麵肉蛋御好燒",
+        "th": "โอโคโนมิยากิใส่อุด้ง หมู และไข่",
+        "vi": "Okonomiyaki udon, thịt heo và trứng",
+        "id": "Okonomiyaki udon, daging babi dan telur",
+        "es": "Okonomiyaki con udon, cerdo y huevo",
+        "fr": "Okonomiyaki aux udon, porc et œuf",
+        "it": "Okonomiyaki con udon, maiale e uovo",
+        "pt-BR": "Okonomiyaki com udon, porco e ovo",
+        "de": "Okonomiyaki mit Udon, Schwein und Ei",
+        "ru": "Окономияки с удоном, свининой и яйцом",
+        "cs": "Okonomijaki s udonem, vepřovým a vejcem",
+        "pl": "Okonomiyaki z udonem, wieprzowiną i jajkiem",
+        "el": "Οκονομιγιάκι με ούντον, χοιρινό και αυγό",
+        "tr": "Udonlu, domuz etli ve yumurtalı okonomiyaki",
+        "nl": "Okonomiyaki met udon, varkensvlees en ei",
+        "da": "Okonomiyaki med udon, svinekød og æg",
+        "nb": "Okonomiyaki med udon, svinekjøtt og egg",
+        "sv": "Okonomiyaki med udon, fläsk och ägg",
+        "fi": "Okonomiyaki udonilla, porsaalla ja kananmunalla"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/24614",
+        "https://tabelog.com/matome/24892/"
+      ]
+    },
+    {
+      "id": "hiroshima-nakachan",
+      "language": "ja",
+      "name": {
+        "ja": "ひろしま丸かじり 中ちゃん",
+        "en": "Hiroshima Marukajiri Naka-chan",
+        "ko": "히로시마 마루카지리 나카짱"
+      },
+      "city": {
+        "ko": "히로시마",
+        "en": "Hiroshima",
+        "ja": "広島",
+        "zh-Hans": "广岛",
+        "zh-Hant": "廣島",
+        "th": "ฮิโรชิมา",
+        "vi": "Hiroshima",
+        "id": "Hiroshima",
+        "es": "Hiroshima",
+        "fr": "Hiroshima",
+        "it": "Hiroshima",
+        "pt-BR": "Hiroshima",
+        "de": "Hiroshima",
+        "ru": "Хиросима",
+        "cs": "Hirošima",
+        "pl": "Hiroszima",
+        "el": "Χιροσίμα",
+        "tr": "Hiroşima",
+        "nl": "Hiroshima",
+        "da": "Hiroshima",
+        "nb": "Hiroshima",
+        "sv": "Hiroshima",
+        "fi": "Hiroshima"
+      },
+      "cuisine": {
+        "ko": "오코노미야키 · 철판구이",
+        "en": "Okonomiyaki and teppanyaki",
+        "ja": "お好み焼・鉄板焼",
+        "zh-Hans": "御好烧·铁板烧",
+        "zh-Hant": "御好燒·鐵板燒",
+        "th": "โอโคโนมิยากิและเทปปันยากิ",
+        "vi": "Okonomiyaki và teppanyaki",
+        "id": "Okonomiyaki dan teppanyaki",
+        "es": "Okonomiyaki y teppanyaki",
+        "fr": "Okonomiyaki et teppanyaki",
+        "it": "Okonomiyaki e teppanyaki",
+        "pt-BR": "Okonomiyaki e teppanyaki",
+        "de": "Okonomiyaki und Teppanyaki",
+        "ru": "Окономияки и теппаньяки",
+        "cs": "Okonomijaki a teppanjaki",
+        "pl": "Okonomiyaki i teppanyaki",
+        "el": "Οκονομιγιάκι και τεπανγιάκι",
+        "tr": "Okonomiyaki ve teppanyaki",
+        "nl": "Okonomiyaki en teppanyaki",
+        "da": "Okonomiyaki og teppanyaki",
+        "nb": "Okonomiyaki og teppanyaki",
+        "sv": "Okonomiyaki och teppanyaki",
+        "fi": "Okonomiyaki ja teppanyaki"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "広島県広島市中区弥生町6-8",
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "우니크레송은 알싸한 매운맛과 독특한 향이 있는 크레송에 성게를 더한 철판 요리다.",
+          "먹기 전에 레몬을 뿌리면 맛이 한층 깊어진다."
+        ],
+        "en": [
+          "Uni-cresson is a griddle dish pairing sea urchin with watercress, which has a peppery bite and a distinctive aroma.",
+          "A squeeze of lemon before eating deepens the flavour."
+        ],
+        "ja": [
+          "ウニクレソンは、ピリッとした辛味と独特の香りのクレソンにウニを合わせた鉄板料理。",
+          "食べる前にレモンをかけると、ぐっと深い味わいに。"
+        ],
+        "zh-Hans": [
+          "海胆西洋菜是将带辛辣和独特香气的西洋菜与海胆一起做的铁板料理。",
+          "吃前挤上柠檬，味道会更有层次。"
+        ],
+        "zh-Hant": [
+          "海膽西洋菜是將帶辛辣和獨特香氣的西洋菜與海膽一起做的鐵板料理。",
+          "吃前擠上檸檬，味道會更有層次。"
+        ],
+        "th": [
+          "อูนิเครสซงคือเมนูกระทะเหล็กที่จับคู่หอยเม่นกับผักเครสซึ่งมีรสเผ็ดซ่าและกลิ่นเฉพาะตัว",
+          "บีบมะนาวก่อนกินจะทำให้รสชาติลึกขึ้น"
+        ],
+        "vi": [
+          "Uni-cresson là món chảo gang kết hợp nhím biển với cải xoong có vị cay the và hương đặc trưng.",
+          "Vắt chanh trước khi ăn sẽ làm vị đậm sâu hơn."
+        ],
+        "id": [
+          "Uni-cresson adalah hidangan pelat besi yang memadukan bulu babi dengan selada air yang pedas segar dan beraroma khas.",
+          "Perasan lemon sebelum makan membuat rasanya lebih dalam."
+        ],
+        "es": [
+          "El uni-cresson es un plato a la plancha que une erizo de mar con berros de punto picante y aroma propio.",
+          "Un chorro de limón antes de comer hace el sabor más profundo."
+        ],
+        "fr": [
+          "L'uni-cresson est un plat à la plancha qui associe l'oursin au cresson, piquant et au parfum singulier.",
+          "Un filet de citron avant de manger approfondit la saveur."
+        ],
+        "it": [
+          "L'uni-cresson è un piatto alla piastra che unisce il riccio di mare al crescione, pungente e dal profumo particolare.",
+          "Una spruzzata di limone prima di mangiare rende il sapore più profondo."
+        ],
+        "pt-BR": [
+          "O uni-cresson é um prato na chapa que junta ouriço-do-mar e agrião, picante e de aroma marcante.",
+          "Um pouco de limão antes de comer aprofunda o sabor."
+        ],
+        "de": [
+          "Uni-Cresson ist ein Gericht von der Eisenplatte, das Seeigel mit scharf-würziger, eigen duftender Brunnenkresse verbindet.",
+          "Ein Spritzer Zitrone vor dem Essen vertieft den Geschmack."
+        ],
+        "ru": [
+          "Уни-крессон — блюдо с плиты, где морской ёж сочетается с кресс-салатом с пикантной остротой и особым ароматом.",
+          "Если перед едой сбрызнуть лимоном, вкус становится глубже."
+        ],
+        "cs": [
+          "Uni-cresson je jídlo z plotny, které spojuje ježovku s pálivou, osobitě vonící potočnicí.",
+          "Kapka citronu před jídlem chuť prohloubí."
+        ],
+        "pl": [
+          "Uni-cresson to danie z płyty łączące jeżowca z ostrą, charakterystycznie pachnącą rukwią.",
+          "Odrobina cytryny przed jedzeniem pogłębia smak."
+        ],
+        "el": [
+          "Το ούνι-κρεσόν είναι πιάτο στην πλάκα που ενώνει αχινό με νεροκάρδαμο με πικάντικη αιχμή και ιδιαίτερο άρωμα.",
+          "Λίγο λεμόνι πριν το φάτε βαθαίνει τη γεύση."
+        ],
+        "tr": [
+          "Uni-cresson, deniz kestanesini acımsı ve kendine özgü kokulu su teresiyle buluşturan bir saç yemeği.",
+          "Yemeden önce sıkılan limon tadı derinleştiriyor."
+        ],
+        "nl": [
+          "Uni-cresson is een gerecht van de bakplaat dat zee-egel combineert met pittige, eigenzinnig geurende waterkers.",
+          "Een scheutje citroen vóór het eten maakt de smaak dieper."
+        ],
+        "da": [
+          "Uni-cresson er en ret fra pladen, der parrer søpindsvin med brøndkarse med en skarp bid og en særlig duft.",
+          "Lidt citron før man spiser gør smagen dybere."
+        ],
+        "nb": [
+          "Uni-cresson er en rett fra stekeplaten som parer kråkebolle med brønnkarse med skarp bit og særegen duft.",
+          "Litt sitron før man spiser gjør smaken dypere."
+        ],
+        "sv": [
+          "Uni-cresson är en rätt från plåten som förenar sjöborre med vattenkrasse med skarp sting och egen doft.",
+          "Lite citron före ätandet fördjupar smaken."
+        ],
+        "fi": [
+          "Uni-cresson on paistolevyruoka, jossa merisiili yhdistyy kirpeään ja omaleimaisen tuoksuiseen vesikrassiin.",
+          "Sitruunatilkka ennen syömistä syventää makua."
+        ]
+      },
+      "signature": {
+        "ko": "우니크레송 (성게 · 크레송 철판구이)",
+        "en": "Uni-cresson (sea urchin and watercress on the griddle)",
+        "ja": "ウニクレソン",
+        "zh-Hans": "海胆西洋菜铁板烧",
+        "zh-Hant": "海膽西洋菜鐵板燒",
+        "th": "อูนิเครสซง (หอยเม่นผัดผักเครสบนกระทะเหล็ก)",
+        "vi": "Uni-cresson (nhím biển xào cải xoong trên chảo gang)",
+        "id": "Uni-cresson (bulu babi dan selada air di atas pelat besi)",
+        "es": "Uni-cresson (erizo de mar con berros a la plancha)",
+        "fr": "Uni-cresson (oursin et cresson à la plancha)",
+        "it": "Uni-cresson (riccio di mare e crescione alla piastra)",
+        "pt-BR": "Uni-cresson (ouriço-do-mar com agrião na chapa)",
+        "de": "Uni-Cresson (Seeigel mit Brunnenkresse von der Eisenplatte)",
+        "ru": "Уни-крессон (морской ёж с кресс-салатом на плите)",
+        "cs": "Uni-cresson (ježovka s potočnicí z plotny)",
+        "pl": "Uni-cresson (jeżowiec z rukwią z płyty)",
+        "el": "Ούνι-κρεσόν (αχινός με νεροκάρδαμο στη πλάκα)",
+        "tr": "Uni-cresson (saç üstünde deniz kestanesi ve su teresi)",
+        "nl": "Uni-cresson (zee-egel met waterkers van de bakplaat)",
+        "da": "Uni-cresson (søpindsvin med brøndkarse fra pladen)",
+        "nb": "Uni-cresson (kråkebolle med brønnkarse fra stekeplaten)",
+        "sv": "Uni-cresson (sjöborre med vattenkrasse från plåten)",
+        "fi": "Uni-cresson (merisiili ja vesikrassi paistolevyltä)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/15505",
+        "https://rurubu.jp/andmore/article/24614",
+        "https://tabelog.com/en/hiroshima/A3401/A340110/34004408/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "hiroshima-yoki",
+      "language": "ja",
+      "name": {
+        "ja": "中華そば 陽気",
+        "en": "Chuka Soba Yoki",
+        "ko": "주카소바 요키"
+      },
+      "city": {
+        "ko": "히로시마",
+        "en": "Hiroshima",
+        "ja": "広島",
+        "zh-Hans": "广岛",
+        "zh-Hant": "廣島",
+        "th": "ฮิโรชิมา",
+        "vi": "Hiroshima",
+        "id": "Hiroshima",
+        "es": "Hiroshima",
+        "fr": "Hiroshima",
+        "it": "Hiroshima",
+        "pt-BR": "Hiroshima",
+        "de": "Hiroshima",
+        "ru": "Хиросима",
+        "cs": "Hirošima",
+        "pl": "Hiroszima",
+        "el": "Χιροσίμα",
+        "tr": "Hiroşima",
+        "nl": "Hiroshima",
+        "da": "Hiroshima",
+        "nb": "Hiroshima",
+        "sv": "Hiroshima",
+        "fi": "Hiroshima"
+      },
+      "cuisine": {
+        "ko": "히로시마 라멘 (주카소바)",
+        "en": "Hiroshima ramen (chuka soba)",
+        "ja": "広島ラーメン（中華そば）",
+        "zh-Hans": "广岛拉面（中华荞麦面）",
+        "zh-Hant": "廣島拉麵（中華蕎麥麵）",
+        "th": "ราเมงฮิโรชิมา (จูกะโซบะ)",
+        "vi": "Ramen Hiroshima (chuka soba)",
+        "id": "Ramen Hiroshima (chuka soba)",
+        "es": "Ramen de Hiroshima (chuka soba)",
+        "fr": "Ramen d'Hiroshima (chuka soba)",
+        "it": "Ramen di Hiroshima (chuka soba)",
+        "pt-BR": "Lámen de Hiroshima (chuka soba)",
+        "de": "Hiroshima-Ramen (Chuka Soba)",
+        "ru": "Хиросимский рамен (тюка соба)",
+        "cs": "Hirošimský ramen (čúka soba)",
+        "pl": "Ramen z Hiroszimy (chuka soba)",
+        "el": "Ράμεν Χιροσίμας (τσούκα σόμπα)",
+        "tr": "Hiroşima rameni (chuka soba)",
+        "nl": "Hiroshima-ramen (chuka soba)",
+        "da": "Hiroshima-ramen (chuka soba)",
+        "nb": "Hiroshima-ramen (chuka soba)",
+        "sv": "Hiroshima-ramen (chuka soba)",
+        "fi": "Hiroshiman ramen (chuka soba)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "広島県広島市中区江波南3-4-1",
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "broth": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "돼지뼈의 진한 맛과 간장의 감칠맛이 어우러져 질리지 않는 맛이다.",
+          "듬뿍 올린 숙주와 가늘고 곧은 면이 국물과 잘 어울린다."
+        ],
+        "en": [
+          "The rich pork-bone flavour and the savouriness of soy sauce come together in a taste you don't tire of.",
+          "The generous heap of bean sprouts and the thin straight noodles go well with the broth."
+        ],
+        "ja": [
+          "豚骨のこってり味と醤油の旨みが合わさり、飽きのこない味。",
+          "たっぷりのモヤシと細めのストレート麺は、スープとよく合う。"
+        ],
+        "zh-Hans": [
+          "浓郁的猪骨味和酱油的鲜味相融，吃不腻。",
+          "满满的豆芽和较细的直面与汤十分相配。"
+        ],
+        "zh-Hant": [
+          "濃郁的豬骨味和醬油的鮮味相融，吃不膩。",
+          "滿滿的豆芽和較細的直麵與湯十分相配。"
+        ],
+        "th": [
+          "รสเข้มข้นของกระดูกหมูผสานกับอูมามิของโชยุ เป็นรสที่กินไม่เบื่อ",
+          "ถั่วงอกเต็มชามและเส้นตรงเส้นเล็กเข้ากันดีกับน้ำซุป"
+        ],
+        "vi": [
+          "Vị béo đậm của xương heo hòa cùng vị ngọt umami của nước tương, ăn không ngán.",
+          "Giá đỗ đầy ắp và sợi mì thẳng mảnh rất hợp với nước dùng."
+        ],
+        "id": [
+          "Rasa kental tulang babi berpadu dengan gurihnya kecap, rasa yang tak bikin bosan.",
+          "Tauge yang melimpah dan mi lurus yang tipis sangat cocok dengan kuahnya."
+        ],
+        "es": [
+          "El sabor intenso del hueso de cerdo y el umami de la soja se unen en un gusto que no cansa.",
+          "La abundante soja germinada y los fideos finos y rectos combinan bien con el caldo."
+        ],
+        "fr": [
+          "La richesse du bouillon d'os de porc et l'umami de la sauce soja s'unissent en un goût dont on ne se lasse pas.",
+          "Les pousses de soja généreuses et les nouilles fines et droites s'accordent bien au bouillon."
+        ],
+        "it": [
+          "Il sapore ricco delle ossa di maiale e l'umami della soia si uniscono in un gusto che non stanca.",
+          "I germogli di soia abbondanti e i noodles sottili e dritti si sposano bene con il brodo."
+        ],
+        "pt-BR": [
+          "O sabor encorpado do osso de porco e o umami do shoyu se juntam num gosto que não cansa.",
+          "O broto de feijão farto e o macarrão fino e reto combinam bem com o caldo."
+        ],
+        "de": [
+          "Der kräftige Schweineknochengeschmack und die Würze der Sojasauce ergeben einen Geschmack, der nicht ermüdet.",
+          "Die reichlichen Sojasprossen und die dünnen, glatten Nudeln passen gut zur Brühe."
+        ],
+        "ru": [
+          "Насыщенный вкус свиных костей и умами соевого соуса сливаются во вкус, который не надоедает.",
+          "Обильные ростки сои и тонкая прямая лапша хорошо сочетаются с бульоном."
+        ],
+        "cs": [
+          "Sytá chuť vepřových kostí a umami sójové omáčky se spojují v chuť, která neomrzí.",
+          "Hojnost sójových klíčků a tenké rovné nudle se k vývaru dobře hodí."
+        ],
+        "pl": [
+          "Gęsty smak wieprzowych kości i umami sosu sojowego łączą się w smak, który się nie nudzi.",
+          "Obfite kiełki fasoli i cienki, prosty makaron dobrze pasują do bulionu."
+        ],
+        "el": [
+          "Η πλούσια γεύση του χοιρινού ζωμού και το ουμάμι της σόγιας δένουν σε μια γεύση που δεν κουράζει.",
+          "Τα άφθονα φύτρα σόγιας και τα λεπτά ίσια νουντλς ταιριάζουν καλά με τον ζωμό."
+        ],
+        "tr": [
+          "Yoğun domuz kemiği tadı ile soya sosunun umamisi birleşip insanı bıktırmayan bir tat veriyor.",
+          "Bol fasulye filizi ve ince düz erişte et suyuyla iyi uyuşuyor."
+        ],
+        "nl": [
+          "De volle smaak van varkensbot en de umami van sojasaus vormen samen een smaak die niet verveelt.",
+          "De royale taugé en de dunne, rechte noedels passen goed bij de bouillon."
+        ],
+        "da": [
+          "Den fyldige smag af svineben og sojasovsens umami smelter sammen til en smag, man ikke bliver træt af.",
+          "De mange bønnespirer og de tynde, lige nudler passer godt til bouillonen."
+        ],
+        "nb": [
+          "Den fyldige smaken av svinebein og soyasausens umami smelter sammen til en smak man ikke går lei av.",
+          "De rikelige bønnespirene og de tynne, rette nudlene passer godt til kraften."
+        ],
+        "sv": [
+          "Den fylliga smaken av fläskben och sojans umami blir tillsammans en smak man inte tröttnar på.",
+          "De rikliga böngroddarna och de tunna, raka nudlarna passar bra till buljongen."
+        ],
+        "fi": [
+          "Täyteläinen porsaanluun maku ja soijakastikkeen umami yhdistyvät makuun, johon ei kyllästy.",
+          "Runsaat idut ja ohuet suorat nuudelit sopivat hyvin liemeen."
+        ]
+      },
+      "signature": {
+        "ko": "주카소바",
+        "en": "Chuka soba (soy-pork bone ramen)",
+        "ja": "中華そば",
+        "zh-Hans": "中华荞麦面（酱油猪骨拉面）",
+        "zh-Hant": "中華蕎麥麵（醬油豬骨拉麵）",
+        "th": "จูกะโซบะ (ราเมงซุปกระดูกหมูโชยุ)",
+        "vi": "Chuka soba (ramen xương heo nước tương)",
+        "id": "Chuka soba (ramen kaldu tulang babi kecap)",
+        "es": "Chuka soba (ramen de hueso de cerdo y soja)",
+        "fr": "Chuka soba (ramen os de porc et soja)",
+        "it": "Chuka soba (ramen di ossa di maiale e soia)",
+        "pt-BR": "Chuka soba (lámen de osso de porco e shoyu)",
+        "de": "Chuka Soba (Schweineknochen-Shoyu-Ramen)",
+        "ru": "Тюка соба (рамен на свином бульоне с соевым соусом)",
+        "cs": "Čúka soba (ramen z vepřových kostí se sójovkou)",
+        "pl": "Chuka soba (ramen na kościach wieprzowych z sosem sojowym)",
+        "el": "Τσούκα σόμπα (ράμεν με χοιρινό ζωμό και σόγια)",
+        "tr": "Chuka soba (soya soslu domuz kemiği rameni)",
+        "nl": "Chuka soba (ramen van varkensbot en sojasaus)",
+        "da": "Chuka soba (ramen på svineben og soja)",
+        "nb": "Chuka soba (ramen på svinebein og soya)",
+        "sv": "Chuka soba (ramen på fläskben och soja)",
+        "fi": "Chuka soba (porsaanluu-soijaramen)"
+      },
+      "sources": [
+        "https://tabelog.com/matome/3188/",
+        "https://tabelog.com/en/hiroshima/A3401/A340101/34000028/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "hiroshima-kunimatsu",
+      "language": "ja",
+      "name": {
+        "ja": "中華そば くにまつ",
+        "en": "Chuka Soba Kunimatsu",
+        "ko": "주카소바 구니마쓰"
+      },
+      "city": {
+        "ko": "히로시마",
+        "en": "Hiroshima",
+        "ja": "広島",
+        "zh-Hans": "广岛",
+        "zh-Hant": "廣島",
+        "th": "ฮิโรชิมา",
+        "vi": "Hiroshima",
+        "id": "Hiroshima",
+        "es": "Hiroshima",
+        "fr": "Hiroshima",
+        "it": "Hiroshima",
+        "pt-BR": "Hiroshima",
+        "de": "Hiroshima",
+        "ru": "Хиросима",
+        "cs": "Hirošima",
+        "pl": "Hiroszima",
+        "el": "Χιροσίμα",
+        "tr": "Hiroşima",
+        "nl": "Hiroshima",
+        "da": "Hiroshima",
+        "nb": "Hiroshima",
+        "sv": "Hiroshima",
+        "fi": "Hiroshima"
+      },
+      "cuisine": {
+        "ko": "시루나시 탄탄멘 (국물 없는 탄탄면)",
+        "en": "Shirunashi tantanmen (soupless dandan noodles)",
+        "ja": "汁なし担担麺",
+        "zh-Hans": "无汤担担面",
+        "zh-Hant": "無湯擔擔麵",
+        "th": "ชิรุนาชิทันทันเมง (บะหมี่ทันทันแบบไม่มีน้ำ)",
+        "vi": "Shirunashi tantanmen (mì dandan không nước)",
+        "id": "Shirunashi tantanmen (mi dandan tanpa kuah)",
+        "es": "Shirunashi tantanmen (fideos dandan sin caldo)",
+        "fr": "Shirunashi tantanmen (nouilles dandan sans bouillon)",
+        "it": "Shirunashi tantanmen (noodles dandan senza brodo)",
+        "pt-BR": "Shirunashi tantanmen (macarrão dandan sem caldo)",
+        "de": "Shirunashi Tantanmen (Dandan-Nudeln ohne Brühe)",
+        "ru": "Сирунаси тантанмэн (лапша дань-дань без бульона)",
+        "cs": "Širunaši tantanmen (nudle dan-dan bez vývaru)",
+        "pl": "Shirunashi tantanmen (makaron dandan bez bulionu)",
+        "el": "Σιρουνάσι τανταμέν (νουντλς νταν-νταν χωρίς ζωμό)",
+        "tr": "Shirunashi tantanmen (et suyu olmayan dandan eriştesi)",
+        "nl": "Shirunashi tantanmen (dandan-noedels zonder bouillon)",
+        "da": "Shirunashi tantanmen (dandan-nudler uden bouillon)",
+        "nb": "Shirunashi tantanmen (dandan-nudler uten kraft)",
+        "sv": "Shirunashi tantanmen (dandan-nudlar utan buljong)",
+        "fi": "Shirunashi tantanmen (dandan-nuudelit ilman lientä)"
+      },
+      "symbol": "flame.fill",
+      "address": "広島県広島市中区八丁堀8-10 清水ビル 1F",
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 4.5,
+      "axes": {
+        "noodleBite": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "라유의 매운맛과 산초의 얼얼한 저림이 특징이다.",
+          "이 요리를 위해 만든 중간 굵기 면은 쫄깃하다.",
+          "온천 달걀을 넣으면 면에 얽혀 맛이 순해진다."
+        ],
+        "en": [
+          "It is marked by the heat of chilli oil and the tingling numbness of Sichuan pepper.",
+          "The medium-thin noodles, made in-house for this dish, are chewy.",
+          "Adding an onsen egg coats the noodles and mellows the flavour."
+        ],
+        "ja": [
+          "辣油の辛みと山椒のピリリとした痺れが特徴。",
+          "専用の自家製中細麺はモチモチとした食感。",
+          "温泉玉子を加えると麺に絡んでまろやかになる。"
+        ],
+        "zh-Hans": [
+          "辣油的辣味和花椒的麻是其特色。",
+          "专为此菜自制的中细面口感筋道。",
+          "加入温泉蛋后裹在面上，味道变得温和。"
+        ],
+        "zh-Hant": [
+          "辣油的辣味和花椒的麻是其特色。",
+          "專為此菜自製的中細麵口感Q彈。",
+          "加入溫泉蛋後裹在麵上，味道變得溫和。"
+        ],
+        "th": [
+          "โดดเด่นด้วยความเผ็ดของน้ำมันพริกและความชาซ่าของพริกเสฉวน",
+          "เส้นขนาดกลางค่อนเล็กที่ทำเองสำหรับเมนูนี้มีสัมผัสหนึบ",
+          "ใส่ไข่ออนเซ็นแล้วจะเคลือบเส้นและทำให้รสกลมกล่อมขึ้น"
+        ],
+        "vi": [
+          "Đặc trưng là vị cay của dầu ớt và cảm giác tê rần của tiêu Tứ Xuyên.",
+          "Sợi mì vừa nhỏ tự làm riêng cho món này dai mềm.",
+          "Thêm trứng onsen sẽ quyện vào sợi mì và làm vị dịu lại."
+        ],
+        "id": [
+          "Cirinya adalah pedas minyak cabai dan sensasi kebas lada Sichuan.",
+          "Mi sedang-tipis buatan sendiri untuk hidangan ini terasa kenyal.",
+          "Menambahkan telur onsen membuatnya membalut mi dan rasanya jadi lebih lembut."
+        ],
+        "es": [
+          "Lo distinguen el picante del aceite de chile y el hormigueo de la pimienta de Sichuan.",
+          "Los fideos medio finos, hechos en casa para este plato, son elásticos.",
+          "Añadir un huevo onsen envuelve los fideos y suaviza el sabor."
+        ],
+        "fr": [
+          "Il se distingue par le piquant de l'huile pimentée et l'engourdissement du poivre du Sichuan.",
+          "Les nouilles mi-fines, faites maison pour ce plat, sont élastiques.",
+          "Ajouter un œuf onsen enrobe les nouilles et adoucit le goût."
+        ],
+        "it": [
+          "Si distingue per il piccante dell'olio al peperoncino e il formicolio del pepe di Sichuan.",
+          "I noodles medio-sottili, fatti in casa per questo piatto, sono elastici.",
+          "Aggiungere un uovo onsen avvolge i noodles e ammorbidisce il sapore."
+        ],
+        "pt-BR": [
+          "Destacam-se o ardor do óleo de pimenta e a dormência da pimenta de Sichuan.",
+          "O macarrão médio-fino, feito na casa para este prato, é elástico.",
+          "Acrescentar um ovo onsen envolve o macarrão e suaviza o sabor."
+        ],
+        "de": [
+          "Prägend sind die Schärfe des Chiliöls und das Kribbeln des Szechuanpfeffers.",
+          "Die mitteldünnen, hausgemachten Nudeln für dieses Gericht sind schön bissfest.",
+          "Ein Onsen-Ei umhüllt die Nudeln und macht den Geschmack milder."
+        ],
+        "ru": [
+          "Отличается остротой масла чили и покалывающим онемением сычуаньского перца.",
+          "Средне-тонкая домашняя лапша, сделанная специально для этого блюда, упругая.",
+          "Яйцо онсэн обволакивает лапшу и смягчает вкус."
+        ],
+        "cs": [
+          "Typická je pálivost chilli oleje a brnění sečuánského pepře.",
+          "Středně tenké domácí nudle, dělané právě pro toto jídlo, jsou pružné.",
+          "Přidané vejce onsen obalí nudle a chuť zjemní."
+        ],
+        "pl": [
+          "Wyróżnia go ostrość oleju chili i mrowienie pieprzu syczuańskiego.",
+          "Średnio cienki domowy makaron, robiony specjalnie do tego dania, jest sprężysty.",
+          "Dodane jajko onsen oblepia makaron i łagodzi smak."
+        ],
+        "el": [
+          "Ξεχωρίζει για την καψούρα του λαδιού τσίλι και το μούδιασμα του πιπεριού Σετσουάν.",
+          "Τα μεσαία-λεπτά σπιτικά νουντλς, φτιαγμένα για αυτό το πιάτο, είναι λαστιχωτά.",
+          "Ένα αυγό όνσεν τυλίγει τα νουντλς και μαλακώνει τη γεύση."
+        ],
+        "tr": [
+          "Belirgin özelliği acı biber yağının yakıcılığı ve Sichuan biberinin uyuşturan karıncalanması.",
+          "Bu yemek için evde yapılan orta inceliğindeki erişteler esnek ve çiğnemelik.",
+          "Eklenen onsen yumurtası erişteleri sarıp tadı yumuşatıyor."
+        ],
+        "nl": [
+          "Kenmerkend zijn de hitte van chiliolie en het tintelende verdoofde gevoel van Sichuanpeper.",
+          "De halfdunne, zelfgemaakte noedels voor dit gerecht zijn veerkrachtig.",
+          "Een onsen-ei omhult de noedels en maakt de smaak zachter."
+        ],
+        "da": [
+          "Det kendetegnes ved chiliolie-varme og den prikkende, bedøvende Sichuanpeber.",
+          "De mellemtynde, hjemmelavede nudler til retten er seje og spændstige.",
+          "Et onsen-æg lægger sig om nudlerne og gør smagen mildere."
+        ],
+        "nb": [
+          "Det kjennetegnes av chilioljens hete og den prikkende, nummende Sichuanpepperen.",
+          "De middels tynne, hjemmelagde nudlene til retten er seige og spenstige.",
+          "Et onsen-egg legger seg rundt nudlene og gjør smaken mildere."
+        ],
+        "sv": [
+          "Den präglas av chilioljans hetta och Sichuanpepparns stickande domning.",
+          "De mellantunna, hemgjorda nudlarna till rätten är sega och spänstiga.",
+          "Ett onsen-ägg lägger sig kring nudlarna och mildrar smaken."
+        ],
+        "fi": [
+          "Tunnusomaista on chiliöljyn tulisuus ja Sichuaninpippurin kihelmöivä puutuminen.",
+          "Tätä ruokaa varten itse tehdyt keskiohuet nuudelit ovat sitkeän joustavia.",
+          "Onsen-muna kietoutuu nuudeleihin ja pehmentää makua."
+        ]
+      },
+      "signature": {
+        "ko": "시루나시 탄탄멘",
+        "en": "Soupless dandan noodles",
+        "ja": "汁なし担担麺",
+        "zh-Hans": "无汤担担面",
+        "zh-Hant": "無湯擔擔麵",
+        "th": "บะหมี่ทันทันแบบไม่มีน้ำ",
+        "vi": "Mì dandan không nước",
+        "id": "Mi dandan tanpa kuah",
+        "es": "Fideos dandan sin caldo",
+        "fr": "Nouilles dandan sans bouillon",
+        "it": "Noodles dandan senza brodo",
+        "pt-BR": "Macarrão dandan sem caldo",
+        "de": "Dandan-Nudeln ohne Brühe",
+        "ru": "Лапша дань-дань без бульона",
+        "cs": "Nudle dan-dan bez vývaru",
+        "pl": "Makaron dandan bez bulionu",
+        "el": "Νουντλς νταν-νταν χωρίς ζωμό",
+        "tr": "Et suyu olmayan dandan eriştesi",
+        "nl": "Dandan-noedels zonder bouillon",
+        "da": "Dandan-nudler uden bouillon",
+        "nb": "Dandan-nudler uten kraft",
+        "sv": "Dandan-nudlar utan buljong",
+        "fi": "Dandan-nuudelit ilman lientä"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/16183",
+        "https://tabelog.com/en/hiroshima/A3401/A340108/34012022/dtlrvwlst/"
+      ]
+    }
+  ]
+}
