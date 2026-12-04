@@ -1293,6 +1293,436 @@
         "https://www.theinfatuation.com/new-york/reviews/lucali",
         "https://www.timeout.com/newyork/restaurants/lucali"
       ]
+    },
+    {
+      "id": "new-york-peter-luger",
+      "language": "en",
+      "name": {
+        "en": "Peter Luger Steak House",
+        "ko": "피터 루거 스테이크하우스"
+      },
+      "city": {
+        "ko": "뉴욕",
+        "en": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York"
+      },
+      "cuisine": {
+        "ko": "스테이크하우스 (브루클린)",
+        "en": "Steakhouse (Brooklyn)",
+        "ja": "ステーキハウス（ブルックリン）",
+        "zh-Hans": "牛排馆（布鲁克林）",
+        "zh-Hant": "牛排館（布魯克林）",
+        "th": "สเต๊กเฮาส์ (บรูกลิน)",
+        "vi": "Nhà hàng bít tết (Brooklyn)",
+        "id": "Steakhouse (Brooklyn)",
+        "es": "Asador de carnes (Brooklyn)",
+        "fr": "Steakhouse (Brooklyn)",
+        "it": "Steakhouse (Brooklyn)",
+        "pt-BR": "Churrascaria americana (Brooklyn)",
+        "de": "Steakhouse (Brooklyn)",
+        "ru": "Стейкхаус (Бруклин)",
+        "cs": "Steakhouse (Brooklyn)",
+        "pl": "Steakhouse (Brooklyn)",
+        "el": "Στεκχάουζ (Μπρούκλιν)",
+        "tr": "Steakhouse (Brooklyn)",
+        "nl": "Steakhouse (Brooklyn)",
+        "da": "Steakhouse (Brooklyn)",
+        "nb": "Steakhouse (Brooklyn)",
+        "sv": "Steakhouse (Brooklyn)",
+        "fi": "Pihviravintola (Brooklyn)"
+      },
+      "symbol": "flame.fill",
+      "address": "178 Broadway, Brooklyn, NY 11211",
+      "latitude": 40.7098661,
+      "longitude": -73.9625564,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "포터하우스 스테이크",
+        "en": "Porterhouse steak",
+        "ja": "ポーターハウスステーキ",
+        "zh-Hans": "红屋牛排（Porterhouse）",
+        "zh-Hant": "紅屋牛排（Porterhouse）",
+        "th": "สเต๊กพอร์เตอร์เฮาส์",
+        "vi": "Bít tết porterhouse",
+        "id": "Steak porterhouse",
+        "es": "Chuletón porterhouse",
+        "fr": "Porterhouse",
+        "it": "Bistecca porterhouse",
+        "pt-BR": "Bife porterhouse",
+        "de": "Porterhouse-Steak",
+        "ru": "Стейк портерхаус",
+        "cs": "Porterhouse steak",
+        "pl": "Stek porterhouse",
+        "el": "Μπριζόλα πόρτερχαους",
+        "tr": "Porterhouse biftek",
+        "nl": "Porterhouse-steak",
+        "da": "Porterhouse-bøf",
+        "nb": "Porterhouse-biff",
+        "sv": "Porterhouse-stek",
+        "fi": "Porterhouse-pihvi"
+      },
+      "notes": {
+        "ko": [
+          "스테이크는 겉이 바삭하게 갈라지는 크러스트에 속은 부드럽고 호사스러우며, 버터가 듬뿍 들어간다.",
+          "독일식 감자볶음은 부드러움과 바삭함이 반반이고, 양파가 많고 후추는 그보다 더 많다.",
+          "크림 시금치는 빛깔이 아주 푸르면서도 놀랄 만큼 크리미하다."
+        ],
+        "en": [
+          "The steak has a crispy-crackly crust, a soft, luxurious interior, and a lot of butter.",
+          "The German fried potatoes are equal parts soft and crispy, with plenty of onion and even more black pepper.",
+          "The creamed spinach is vividly green yet exceptionally creamy."
+        ],
+        "ja": [
+          "ステーキは表面がカリッと割れるクラストで、中は柔らかく贅沢、バターもたっぷり。",
+          "ジャーマンフライドポテトは柔らかさと香ばしさが半々で、玉ねぎがたっぷり、黒こしょうはさらにたっぷり。",
+          "クリームスピナッチは鮮やかな緑色なのに、驚くほどクリーミー。"
+        ],
+        "zh-Hans": [
+          "牛排外皮焦脆，内里柔软奢华，黄油用得很足。",
+          "德式炸土豆软脆各半，洋葱很多，黑胡椒更多。",
+          "奶油菠菜颜色翠绿，却异常绵滑。"
+        ],
+        "zh-Hant": [
+          "牛排外皮焦脆，內裡柔軟奢華，奶油用得很足。",
+          "德式炸馬鈴薯軟脆各半，洋蔥很多，黑胡椒更多。",
+          "奶油菠菜顏色翠綠，卻異常綿滑。"
+        ],
+        "th": [
+          "สเต๊กผิวนอกกรอบแตก เนื้อในนุ่มหรูหรา และใส่เนยมาก",
+          "มันฝรั่งทอดแบบเยอรมันนุ่มครึ่งกรอบครึ่ง หอมใหญ่เยอะ พริกไทยดำเยอะกว่า",
+          "ผักโขมครีมสีเขียวสด แต่ครีมมี่อย่างเหลือเชื่อ"
+        ],
+        "vi": [
+          "Miếng bít tết có lớp vỏ giòn rụm, bên trong mềm mại sang trọng và rất nhiều bơ.",
+          "Khoai tây chiên kiểu Đức nửa mềm nửa giòn, nhiều hành và còn nhiều tiêu đen hơn.",
+          "Rau bina sốt kem xanh mướt mà vẫn béo mịn lạ thường."
+        ],
+        "id": [
+          "Steak-nya berkerak renyah, bagian dalamnya lembut dan mewah, dengan banyak mentega.",
+          "Kentang goreng ala Jerman setengah lembut setengah renyah, banyak bawang dan lebih banyak lagi lada hitam.",
+          "Bayam krim-nya hijau sekali namun sangat lembut berkrim."
+        ],
+        "es": [
+          "El filete tiene una costra crujiente, un interior tierno y lujoso, y mucha mantequilla.",
+          "Las patatas fritas a la alemana son mitad tiernas, mitad crujientes, con mucha cebolla y aún más pimienta negra.",
+          "Las espinacas a la crema son muy verdes y, aun así, excepcionalmente cremosas."
+        ],
+        "fr": [
+          "Le steak a une croûte croustillante, un cœur tendre et somptueux, et beaucoup de beurre.",
+          "Les pommes de terre sautées à l'allemande sont moitié fondantes, moitié croustillantes, avec beaucoup d'oignon et encore plus de poivre noir.",
+          "Les épinards à la crème sont bien verts et pourtant exceptionnellement crémeux."
+        ],
+        "it": [
+          "La bistecca ha una crosta croccante, un interno morbido e lussuoso e tanto burro.",
+          "Le patate fritte alla tedesca sono metà morbide e metà croccanti, con molta cipolla e ancora più pepe nero.",
+          "Gli spinaci alla crema sono verdissimi eppure eccezionalmente cremosi."
+        ],
+        "pt-BR": [
+          "O bife tem crosta crocante, interior macio e luxuoso, e muita manteiga.",
+          "As batatas fritas à alemã são metade macias, metade crocantes, com bastante cebola e ainda mais pimenta-do-reino.",
+          "O espinafre com creme é bem verde e, ainda assim, excepcionalmente cremoso."
+        ],
+        "de": [
+          "Das Steak hat eine knusprig-krachende Kruste, ein weiches, üppiges Inneres und reichlich Butter.",
+          "Die deutschen Bratkartoffeln sind halb weich, halb knusprig, mit viel Zwiebel und noch mehr schwarzem Pfeffer.",
+          "Der Rahmspinat ist kräftig grün und trotzdem außergewöhnlich cremig."
+        ],
+        "ru": [
+          "У стейка хрустящая корочка, мягкая, роскошная середина и много масла.",
+          "Жареный картофель по-немецки наполовину мягкий, наполовину хрустящий, с большим количеством лука и ещё большим — чёрного перца.",
+          "Шпинат со сливками ярко-зелёный и при этом необычайно кремовый."
+        ],
+        "cs": [
+          "Steak má křupavou kůrku, měkký, luxusní střed a hodně másla.",
+          "Německé opékané brambory jsou napůl měkké a napůl křupavé, s hodně cibulí a ještě více černého pepře.",
+          "Smetanový špenát je sytě zelený, a přesto mimořádně krémový."
+        ],
+        "pl": [
+          "Stek ma chrupiącą skórkę, miękkie, luksusowe wnętrze i sporo masła.",
+          "Ziemniaki smażone po niemiecku są w połowie miękkie, w połowie chrupiące, z dużą ilością cebuli i jeszcze większą pieprzu.",
+          "Szpinak na śmietanie jest intensywnie zielony, a mimo to wyjątkowo kremowy."
+        ],
+        "el": [
+          "Η μπριζόλα έχει τραγανή κρούστα, μαλακό, πλούσιο εσωτερικό και άφθονο βούτυρο.",
+          "Οι γερμανικές τηγανητές πατάτες είναι μισές μαλακές, μισές τραγανές, με πολύ κρεμμύδι και ακόμη περισσότερο μαύρο πιπέρι.",
+          "Το σπανάκι με κρέμα είναι έντονα πράσινο κι όμως εξαιρετικά κρεμώδες."
+        ],
+        "tr": [
+          "Bifteğin çıtır çıtır bir kabuğu, yumuşak ve zengin bir içi ve bolca tereyağı var.",
+          "Alman usulü kızarmış patates yarı yumuşak yarı çıtır; bol soğanlı, ondan da bol karabiberli.",
+          "Kremalı ıspanak capcanlı yeşil ama yine de son derece kremsi."
+        ],
+        "nl": [
+          "De steak heeft een knapperige korst, een zacht, weelderig binnenste en veel boter.",
+          "De Duitse gebakken aardappelen zijn half zacht, half knapperig, met veel ui en nog meer zwarte peper.",
+          "De spinazie à la crème is felgroen en toch uitzonderlijk romig."
+        ],
+        "da": [
+          "Bøffen har en sprød skorpe, et blødt, luksuriøst indre og masser af smør.",
+          "De tyske stegte kartofler er halvt bløde, halvt sprøde, med masser af løg og endnu mere sort peber.",
+          "Flødestuvet spinat er knaldgrøn og alligevel usædvanlig cremet."
+        ],
+        "nb": [
+          "Biffen har en sprø skorpe, et mykt, luksuriøst indre og mye smør.",
+          "De tyske stekte potetene er halvt myke, halvt sprø, med mye løk og enda mer sort pepper.",
+          "Fløtestuet spinat er knallgrønn og likevel usedvanlig kremet."
+        ],
+        "sv": [
+          "Steken har en krispig skorpa, ett mjukt, lyxigt inre och mycket smör.",
+          "De tyska stekta potatisarna är hälften mjuka, hälften krispiga, med mycket lök och ännu mer svartpeppar.",
+          "Den gräddstuvade spenaten är klargrön och ändå ovanligt krämig."
+        ],
+        "fi": [
+          "Pihvissä on rapea kuori, pehmeä ja ylellinen sisus ja runsaasti voita.",
+          "Saksalaiset paistetut perunat ovat puoliksi pehmeitä ja puoliksi rapeita, ja niissä on paljon sipulia ja vielä enemmän mustapippuria.",
+          "Kermapinaatti on kirkkaanvihreää ja silti poikkeuksellisen kermaista."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/peter-luger-steak-house",
+        "https://www.theinfatuation.com/new-york/guides/best-steakhouses-nyc"
+      ]
+    },
+    {
+      "id": "new-york-di-fara-pizza",
+      "language": "en",
+      "name": {
+        "en": "Di Fara Pizza",
+        "ko": "디 파라 피자"
+      },
+      "city": {
+        "ko": "뉴욕",
+        "en": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York"
+      },
+      "cuisine": {
+        "ko": "피자 (브루클린)",
+        "en": "Pizza (Brooklyn)",
+        "ja": "ピザ（ブルックリン）",
+        "zh-Hans": "披萨（布鲁克林）",
+        "zh-Hant": "披薩（布魯克林）",
+        "th": "พิซซ่า (บรูกลิน)",
+        "vi": "Pizza (Brooklyn)",
+        "id": "Piza (Brooklyn)",
+        "es": "Pizza (Brooklyn)",
+        "fr": "Pizza (Brooklyn)",
+        "it": "Pizza (Brooklyn)",
+        "pt-BR": "Pizza (Brooklyn)",
+        "de": "Pizza (Brooklyn)",
+        "ru": "Пицца (Бруклин)",
+        "cs": "Pizza (Brooklyn)",
+        "pl": "Pizza (Brooklyn)",
+        "el": "Πίτσα (Μπρούκλιν)",
+        "tr": "Pizza (Brooklyn)",
+        "nl": "Pizza (Brooklyn)",
+        "da": "Pizza (Brooklyn)",
+        "nb": "Pizza (Brooklyn)",
+        "sv": "Pizza (Brooklyn)",
+        "fi": "Pizza (Brooklyn)"
+      },
+      "symbol": "flame.fill",
+      "address": "1424 Avenue J, Brooklyn, NY 11230",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "라운드 피자 (치즈 · 바질)",
+        "en": "Round pie (cheese and basil)",
+        "ja": "丸型ピザ（チーズ・バジル）",
+        "zh-Hans": "圆形披萨（芝士配罗勒）",
+        "zh-Hant": "圓形披薩（起司配羅勒）",
+        "th": "พิซซ่าถาดกลม (ชีสและโหระพา)",
+        "vi": "Pizza tròn (phô mai và húng quế)",
+        "id": "Piza bundar (keju dan basil)",
+        "es": "Pizza redonda (queso y albahaca)",
+        "fr": "Pizza ronde (fromage et basilic)",
+        "it": "Pizza tonda (formaggio e basilico)",
+        "pt-BR": "Pizza redonda (queijo e manjericão)",
+        "de": "Runde Pizza (Käse und Basilikum)",
+        "ru": "Круглая пицца (сыр и базилик)",
+        "cs": "Kulatá pizza (sýr a bazalka)",
+        "pl": "Okrągła pizza (ser i bazylia)",
+        "el": "Στρογγυλή πίτσα (τυρί και βασιλικός)",
+        "tr": "Yuvarlak pizza (peynir ve fesleğen)",
+        "nl": "Ronde pizza (kaas en basilicum)",
+        "da": "Rund pizza (ost og basilikum)",
+        "nb": "Rund pizza (ost og basilikum)",
+        "sv": "Rund pizza (ost och basilika)",
+        "fi": "Pyöreä pizza (juusto ja basilika)"
+      },
+      "notes": {
+        "ko": [
+          "피자에는 여러 가지 치즈와 올리브유를 덮고 신선한 바질을 올린다.",
+          "크러스트는 살짝 바삭하고 짭짤하다.",
+          "먼저 바질 향과 짭짤한 파르메산이 오고, 바삭한 바닥이 씹는 맛으로 이어진다."
+        ],
+        "en": [
+          "The pizza is covered in several kinds of cheese and olive oil and topped with fresh basil.",
+          "The crust is slightly crunchy and salty.",
+          "Basil perfume and salty parmesan come first, and the crisp bottom gives way to a satisfying chew."
+        ],
+        "ja": [
+          "ピザは数種類のチーズとオリーブオイルで覆われ、フレッシュバジルがのる。",
+          "クラストはほどよくカリッとして塩気がある。",
+          "まずバジルの香りと塩気のあるパルメザン、そしてカリッとした底が心地よい歯ごたえに変わる。"
+        ],
+        "zh-Hans": [
+          "披萨上铺着几种芝士和橄榄油，再放上新鲜罗勒。",
+          "饼皮微脆带咸。",
+          "先是罗勒香和咸香的帕玛森，脆底随后化为有嚼劲的口感。"
+        ],
+        "zh-Hant": [
+          "披薩上鋪著幾種起司和橄欖油，再放上新鮮羅勒。",
+          "餅皮微脆帶鹹。",
+          "先是羅勒香和鹹香的帕瑪森，脆底隨後化為有嚼勁的口感。"
+        ],
+        "th": [
+          "พิซซ่าโรยชีสหลายชนิดกับน้ำมันมะกอก แล้วแต่งด้วยใบโหระพาสด",
+          "ขอบแป้งกรอบนิดๆ และเค็มเล็กน้อย",
+          "ก่อนอื่นคือกลิ่นโหระพาและพาร์เมซานเค็มๆ แล้วแป้งด้านล่างที่กรอบก็ตามมาด้วยความหนึบ"
+        ],
+        "vi": [
+          "Bánh phủ nhiều loại phô mai, dầu ô liu và húng quế tươi.",
+          "Đế bánh hơi giòn và mằn mặn.",
+          "Đầu tiên là hương húng quế và phô mai parmesan mặn, rồi đế giòn nhường chỗ cho độ dai dễ chịu."
+        ],
+        "id": [
+          "Piza ditutup beberapa jenis keju dan minyak zaitun, lalu diberi basil segar.",
+          "Pinggiran adonannya sedikit renyah dan asin.",
+          "Pertama aroma basil dan parmesan yang asin, lalu dasar yang renyah berganti kekenyalan yang memuaskan."
+        ],
+        "es": [
+          "La pizza va cubierta de varios quesos y aceite de oliva, con albahaca fresca encima.",
+          "La masa es ligeramente crujiente y salada.",
+          "Primero llegan el perfume de la albahaca y el parmesano salado, y la base crujiente da paso a una masticación agradable."
+        ],
+        "fr": [
+          "La pizza est couverte de plusieurs fromages et d'huile d'olive, avec du basilic frais.",
+          "La pâte est légèrement croustillante et salée.",
+          "D'abord le parfum du basilic et le parmesan salé, puis le fond croustillant laisse place à une mâche agréable."
+        ],
+        "it": [
+          "La pizza è coperta da diversi formaggi e olio d'oliva, con basilico fresco sopra.",
+          "Il cornicione è leggermente croccante e sapido.",
+          "Prima arrivano il profumo del basilico e il parmigiano sapido, poi il fondo croccante lascia spazio a una bella masticabilità."
+        ],
+        "pt-BR": [
+          "A pizza vem coberta de vários queijos e azeite, com manjericão fresco por cima.",
+          "A massa é levemente crocante e salgada.",
+          "Primeiro vêm o perfume do manjericão e o parmesão salgado, e a base crocante dá lugar a uma mastigação satisfatória."
+        ],
+        "de": [
+          "Die Pizza ist mit mehreren Käsesorten und Olivenöl bedeckt und mit frischem Basilikum belegt.",
+          "Der Rand ist leicht knusprig und salzig.",
+          "Zuerst kommen Basilikumduft und salziger Parmesan, dann weicht der knusprige Boden einem befriedigenden Biss."
+        ],
+        "ru": [
+          "Пиццу покрывают несколько видов сыра и оливковое масло, сверху — свежий базилик.",
+          "Корж слегка хрустящий и солоноватый.",
+          "Сначала аромат базилика и солёный пармезан, затем хрустящее дно сменяется приятной упругостью."
+        ],
+        "cs": [
+          "Pizza je pokrytá několika druhy sýra a olivovým olejem a navrch má čerstvou bazalku.",
+          "Okraj je lehce křupavý a slaný.",
+          "Nejdřív přijde vůně bazalky a slaný parmazán, pak křupavý spodek přejde v příjemnou žvýkavost."
+        ],
+        "pl": [
+          "Pizza pokryta jest kilkoma rodzajami sera i oliwą, a na wierzchu ma świeżą bazylię.",
+          "Ciasto jest lekko chrupiące i słone.",
+          "Najpierw aromat bazylii i słony parmezan, potem chrupiący spód przechodzi w przyjemną sprężystość."
+        ],
+        "el": [
+          "Η πίτσα σκεπάζεται με διάφορα τυριά και ελαιόλαδο, με φρέσκο βασιλικό από πάνω.",
+          "Η ζύμη είναι ελαφρώς τραγανή και αλμυρή.",
+          "Πρώτα έρχεται το άρωμα του βασιλικού και η αλμυρή παρμεζάνα, και η τραγανή βάση δίνει τη θέση της σε ευχάριστο μάσημα."
+        ],
+        "tr": [
+          "Pizzanın üstü birkaç çeşit peynir ve zeytinyağıyla kaplanır, taze fesleğenle tamamlanır.",
+          "Hamuru hafif çıtır ve tuzludur.",
+          "Önce fesleğen kokusu ve tuzlu parmesan gelir, ardından çıtır taban tatmin edici bir çiğneme hissine bırakır."
+        ],
+        "nl": [
+          "De pizza is bedekt met verschillende kazen en olijfolie, met verse basilicum erop.",
+          "De korst is licht knapperig en zout.",
+          "Eerst komen de geur van basilicum en zoute parmezaan, daarna gaat de knapperige bodem over in een fijne beet."
+        ],
+        "da": [
+          "Pizzaen er dækket af flere slags ost og olivenolie med frisk basilikum på toppen.",
+          "Skorpen er let sprød og salt.",
+          "Først kommer duften af basilikum og salt parmesan, så giver den sprøde bund plads til en god tyggemodstand."
+        ],
+        "nb": [
+          "Pizzaen er dekket av flere typer ost og olivenolje, med fersk basilikum på toppen.",
+          "Skorpen er lett sprø og salt.",
+          "Først kommer duften av basilikum og salt parmesan, så gir den sprø bunnen plass til en god tyggemotstand."
+        ],
+        "sv": [
+          "Pizzan täcks av flera sorters ost och olivolja, med färsk basilika ovanpå.",
+          "Kanten är lätt krispig och salt.",
+          "Först kommer doften av basilika och salt parmesan, sedan övergår den krispiga botten i en härlig tuggighet."
+        ],
+        "fi": [
+          "Pizzan päällä on useita juustoja ja oliiviöljyä sekä tuoretta basilikaa.",
+          "Reuna on hieman rapea ja suolainen.",
+          "Ensin tulevat basilikan tuoksu ja suolainen parmesaani, sitten rapea pohja muuttuu miellyttävän sitkeäksi."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/di-fara-pizza",
+        "https://www.timeout.com/newyork/restaurants/di-fara-pizza",
+        "https://www.theinfatuation.com/new-york/guides/best-pizza-nyc"
+      ]
     }
   ]
 }
