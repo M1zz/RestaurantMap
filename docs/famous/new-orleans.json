@@ -1,0 +1,1699 @@
+{
+  "city": "new-orleans",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 29.9511,
+    "longitude": -90.0715
+  },
+  "places": [
+    {
+      "id": "new-orleans-cafe-du-monde",
+      "language": "en",
+      "name": {
+        "en": "Café Du Monde",
+        "ko": "카페 뒤 몽드"
+      },
+      "cuisine": {
+        "ko": "베녜 · 커피",
+        "en": "Beignets & coffee",
+        "ja": "ベニエとコーヒー",
+        "zh-Hans": "贝涅饼与咖啡",
+        "zh-Hant": "貝涅餅與咖啡",
+        "th": "บิงเย่และกาแฟ",
+        "vi": "Bánh beignet và cà phê",
+        "id": "Beignet dan kopi",
+        "es": "Beignets y café",
+        "fr": "Beignets et café",
+        "it": "Beignet e caffè",
+        "pt-BR": "Beignets e café",
+        "de": "Beignets und Kaffee",
+        "ru": "Бенье и кофе",
+        "cs": "Beignety a káva",
+        "pl": "Beignety i kawa",
+        "el": "Μπενιέ και καφές",
+        "tr": "Beignet ve kahve",
+        "nl": "Beignets en koffie",
+        "da": "Beignets og kaffe",
+        "nb": "Beignets og kaffe",
+        "sv": "Beignets och kaffe",
+        "fi": "Beignetit ja kahvi"
+      },
+      "signature": {
+        "ko": "베녜",
+        "en": "Beignets",
+        "ja": "ベニエ",
+        "zh-Hans": "贝涅饼",
+        "zh-Hant": "貝涅餅",
+        "th": "บิงเย่",
+        "vi": "Bánh beignet",
+        "id": "Beignet",
+        "es": "Beignets",
+        "fr": "Beignets",
+        "it": "Beignet",
+        "pt-BR": "Beignets",
+        "de": "Beignets",
+        "ru": "Бенье",
+        "cs": "Beignety",
+        "pl": "Beignety",
+        "el": "Μπενιέ",
+        "tr": "Beignet",
+        "nl": "Beignets",
+        "da": "Beignets",
+        "nb": "Beignets",
+        "sv": "Beignets",
+        "fi": "Beignetit"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "800 Decatur St, New Orleans, LA 70116",
+      "latitude": 29.957561,
+      "longitude": -90.0618544,
+      "family": "sweet",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 3.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "베녜는 언제나 뜨겁게 나오고 슈거파우더를 듬뿍 뒤집어쓰고 있다.",
+          "반죽을 수백 개씩 튀겨 세 개씩 담아 낸다.",
+          "치커리를 섞은 커피는 검푸르게 보일 만큼 진하게 내려, 주문하면 뜨거운 우유와 섞어 준다."
+        ],
+        "en": [
+          "The beignets always come out hot and generously coated in powdered sugar.",
+          "Squares of dough are fried by the hundreds and served three to a plate.",
+          "The coffee with chicory is brewed to an almost blue-black strength and mixed with hot milk to order."
+        ],
+        "ja": [
+          "ベニエはいつも熱々で、粉砂糖をたっぷりかぶって出てくる。",
+          "四角い生地を何百個も揚げ、3個ずつ盛って出す。",
+          "チコリ入りのコーヒーは青黒く見えるほど濃く淹れ、注文ごとに熱いミルクと合わせる。"
+        ],
+        "zh-Hans": [
+          "贝涅饼总是热乎乎地端上来，裹满了糖粉。",
+          "方块面团一次炸上几百个，每份三个。",
+          "掺菊苣的咖啡煮得浓到发黑发蓝，点单后再兑上热牛奶。"
+        ],
+        "zh-Hant": [
+          "貝涅餅總是熱呼呼地端上來，裹滿了糖粉。",
+          "方塊麵團一次炸上幾百個，每份三個。",
+          "摻菊苣的咖啡煮得濃到發黑發藍，點單後再兌上熱牛奶。"
+        ],
+        "th": [
+          "บิงเย่เสิร์ฟร้อน ๆ เสมอ และโรยน้ำตาลไอซิ่งมาอย่างเต็มที่",
+          "แป้งสี่เหลี่ยมถูกทอดทีละหลายร้อยชิ้น แล้วเสิร์ฟจานละสามชิ้น",
+          "กาแฟผสมชิโครีชงเข้มจนเกือบดำอมน้ำเงิน แล้วผสมกับนมร้อนตามสั่ง"
+        ],
+        "vi": [
+          "Bánh beignet lúc nào cũng nóng hổi và phủ đầy đường bột.",
+          "Những miếng bột vuông được chiên hàng trăm cái một lúc và dọn ra ba cái một đĩa.",
+          "Cà phê pha rau diếp xoăn được pha đậm gần như đen ánh xanh, rồi pha với sữa nóng khi khách gọi."
+        ],
+        "id": [
+          "Beignet-nya selalu disajikan panas dan berlumur gula halus yang banyak.",
+          "Potongan adonan persegi digoreng ratusan sekaligus dan disajikan tiga per piring.",
+          "Kopi bercampur sawi chicory diseduh sangat pekat hingga hampir hitam kebiruan, lalu dicampur susu panas saat dipesan."
+        ],
+        "es": [
+          "Los beignets siempre salen calientes y cubiertos de abundante azúcar glas.",
+          "Los cuadrados de masa se fríen por cientos y se sirven de tres en tres.",
+          "El café con achicoria se prepara tan fuerte que es casi negro azulado y se mezcla con leche caliente al momento."
+        ],
+        "fr": [
+          "Les beignets arrivent toujours chauds et généreusement couverts de sucre glace.",
+          "Les carrés de pâte sont frits par centaines et servis par trois.",
+          "Le café à la chicorée est infusé presque noir bleuté et mêlé de lait chaud à la commande."
+        ],
+        "it": [
+          "I beignet arrivano sempre caldi e ricoperti di abbondante zucchero a velo.",
+          "I quadrati di pasta vengono fritti a centinaia e serviti tre alla volta.",
+          "Il caffè con cicoria è preparato così forte da sembrare nero bluastro e viene unito a latte caldo al momento."
+        ],
+        "pt-BR": [
+          "Os beignets sempre chegam quentes e cobertos de bastante açúcar de confeiteiro.",
+          "Os quadrados de massa são fritos às centenas e servidos de três em três.",
+          "O café com chicória é passado tão forte que fica quase preto-azulado e é misturado com leite quente na hora."
+        ],
+        "de": [
+          "Die Beignets kommen immer heiß und großzügig mit Puderzucker bedeckt.",
+          "Die Teigquadrate werden zu Hunderten frittiert und zu dritt serviert.",
+          "Der Kaffee mit Zichorie wird fast blauschwarz stark gebrüht und auf Bestellung mit heißer Milch gemischt."
+        ],
+        "ru": [
+          "Бенье всегда подают горячими и щедро посыпанными сахарной пудрой.",
+          "Квадратики теста жарят сотнями и подают по три штуки.",
+          "Кофе с цикорием заваривают почти до иссиня-чёрной крепости и смешивают с горячим молоком под заказ."
+        ],
+        "cs": [
+          "Beignety přicházejí vždy horké a štědře obalené moučkovým cukrem.",
+          "Čtverečky těsta se smaží po stovkách a podávají se po třech.",
+          "Káva s čekankou se vaří tak silná, že je skoro modročerná, a na objednávku se míchá s horkým mlékem."
+        ],
+        "pl": [
+          "Beignety zawsze podawane są gorące i hojnie oprószone cukrem pudrem.",
+          "Kwadraty ciasta smaży się setkami i podaje po trzy.",
+          "Kawę z cykorią parzy się tak mocno, że jest niemal granatowoczarna, i na zamówienie miesza z gorącym mlekiem."
+        ],
+        "el": [
+          "Τα μπενιέ έρχονται πάντα ζεστά και πασπαλισμένα γενναιόδωρα με άχνη ζάχαρη.",
+          "Τα τετράγωνα ζύμης τηγανίζονται εκατοντάδες μαζί και σερβίρονται ανά τρία.",
+          "Ο καφές με κιχώριο παρασκευάζεται τόσο δυνατός που είναι σχεδόν μαυρομπλέ και ανακατεύεται με ζεστό γάλα κατά την παραγγελία."
+        ],
+        "tr": [
+          "Beignet'ler her zaman sıcak gelir ve bolca pudra şekerine bulanmıştır.",
+          "Kare hamurlar yüzlercesi birden kızartılır ve üçer üçer servis edilir.",
+          "Hindiba katılan kahve neredeyse mavimsi siyah olacak kadar koyu demlenir ve siparişte sıcak sütle karıştırılır."
+        ],
+        "nl": [
+          "De beignets komen altijd heet op tafel, rijkelijk bedekt met poedersuiker.",
+          "De deegvierkantjes worden bij honderden gefrituurd en per drie geserveerd.",
+          "De koffie met cichorei wordt bijna blauwzwart sterk gezet en op bestelling met hete melk gemengd."
+        ],
+        "da": [
+          "Beignetsene kommer altid varme og rigeligt drysset med flormelis.",
+          "Dejfirkanterne friteres i hundredvis og serveres tre ad gangen.",
+          "Kaffen med cikorie brygges næsten blåsort stærk og blandes med varm mælk ved bestilling."
+        ],
+        "nb": [
+          "Beignetsene kommer alltid varme og rikelig drysset med melis.",
+          "Deigrutene frityrstekes i hundrevis og serveres tre om gangen.",
+          "Kaffen med sikori brygges nesten blåsvart sterk og blandes med varm melk ved bestilling."
+        ],
+        "sv": [
+          "Beignetsen kommer alltid varma och rikligt täckta med florsocker.",
+          "Degrutorna friteras i hundratal och serveras tre åt gången.",
+          "Kaffet med cikoria bryggs nästan blåsvart starkt och blandas med varm mjölk vid beställning."
+        ],
+        "fi": [
+          "Beignetit tulevat aina kuumina ja runsaasti tomusokerilla kuorrutettuina.",
+          "Taikinaneliöitä paistetaan satoja kerralla ja tarjotaan kolme kerrallaan.",
+          "Sikurikahvi keitetään lähes sinimustan vahvaksi ja sekoitetaan tilattaessa kuumaan maitoon."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/reviews/cafe-du-monde",
+        "https://nomenu.com/restaurants/cafe-du-monde",
+        "https://www.theinfatuation.com/new-orleans/guides/classic-new-orleans-bars-restaurants"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-brigtsens",
+      "language": "en",
+      "name": {
+        "en": "Brigtsen's",
+        "ko": "브리그첸스"
+      },
+      "cuisine": {
+        "ko": "크리올 요리",
+        "en": "Creole",
+        "ja": "クレオール料理",
+        "zh-Hans": "克里奥尔菜",
+        "zh-Hant": "克里奧爾菜",
+        "th": "อาหารครีโอล",
+        "vi": "Ẩm thực Creole",
+        "id": "Masakan Kreol",
+        "es": "Cocina criolla",
+        "fr": "Cuisine créole",
+        "it": "Cucina creola",
+        "pt-BR": "Culinária crioula",
+        "de": "Kreolische Küche",
+        "ru": "Креольская кухня",
+        "cs": "Kreolská kuchyně",
+        "pl": "Kuchnia kreolska",
+        "el": "Κρεολική κουζίνα",
+        "tr": "Kreol mutfağı",
+        "nl": "Creoolse keuken",
+        "da": "Kreolsk køkken",
+        "nb": "Kreolsk mat",
+        "sv": "Kreolsk mat",
+        "fi": "Kreolikeittiö"
+      },
+      "signature": {
+        "ko": "바비큐 새우",
+        "en": "BBQ shrimp",
+        "ja": "BBQシュリンプ",
+        "zh-Hans": "BBQ 虾",
+        "zh-Hant": "BBQ 蝦",
+        "th": "กุ้งบาร์บีคิว",
+        "vi": "Tôm BBQ kiểu New Orleans",
+        "id": "Udang BBQ",
+        "es": "Gambas BBQ",
+        "fr": "Crevettes BBQ",
+        "it": "Gamberi BBQ",
+        "pt-BR": "Camarão BBQ",
+        "de": "BBQ-Shrimps",
+        "ru": "Креветки барбекю",
+        "cs": "Krevety BBQ",
+        "pl": "Krewetki BBQ",
+        "el": "Γαρίδες BBQ",
+        "tr": "BBQ karides",
+        "nl": "BBQ-garnalen",
+        "da": "BBQ-rejer",
+        "nb": "BBQ-reker",
+        "sv": "BBQ-räkor",
+        "fi": "BBQ-katkaravut"
+      },
+      "symbol": "fork.knife",
+      "address": "723 Dante St, New Orleans, LA 70118",
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "바비큐 새우는 볶아서 우스터소스를 살짝 친 갈색 버터 소스에 담겨 나오고, 소스는 빵으로 닦아 먹기 좋다.",
+          "팬에 구운 드럼(민어류 생선)에는 구운 피칸과 진한 뫼니에르 소스를 곁들인다.",
+          "피칸 파이는 고소하게 구운 견과에 아주 단 수제 캐러멜 소스를 얹는다."
+        ],
+        "en": [
+          "The BBQ shrimp are sautéed and served in a brown, buttery sauce with a dash of Worcestershire that is made for mopping up with bread.",
+          "Pan-fried drum comes with roasted pecans and a rich meunière sauce.",
+          "The pecan pie pairs toasted nuts with an intensely sweet house-made caramel sauce."
+        ],
+        "ja": [
+          "BBQシュリンプはソテーして、ウスターソースを少し効かせた茶色いバターソースに浸して出され、ソースはパンでぬぐうのにぴったりだ。",
+          "ドラム（ニベ科の魚）のパンフライには、ローストしたピーカンと濃厚なムニエルソースを添える。",
+          "ピーカンパイは香ばしく焼いたナッツに、とても甘い自家製キャラメルソースを合わせる。"
+        ],
+        "zh-Hans": [
+          "BBQ 虾炒好后泡在加了少许伍斯特酱的褐色黄油酱汁里，酱汁正好用面包蘸着吃。",
+          "香煎石首鱼配烤山核桃和浓郁的黄油柠檬酱。",
+          "山核桃派把烤香的坚果和极甜的自制焦糖酱配在一起。"
+        ],
+        "zh-Hant": [
+          "BBQ 蝦炒好後泡在加了少許伍斯特醬的褐色奶油醬汁裡，醬汁正好用麵包蘸著吃。",
+          "香煎石首魚配烤胡桃和濃郁的奶油檸檬醬。",
+          "胡桃派把烤香的堅果和極甜的自製焦糖醬配在一起。"
+        ],
+        "th": [
+          "กุ้งบาร์บีคิวผัดแล้วเสิร์ฟในซอสเนยสีน้ำตาลที่เติมวูสเตอร์ซอสเล็กน้อย เหมาะจะใช้ขนมปังซับกิน",
+          "ปลาดรัมทอดกระทะเสิร์ฟพร้อมพีแคนอบและซอสเมอนิแยร์รสเข้มข้น",
+          "พายพีแคนจับคู่ถั่วอบหอมกับซอสคาราเมลทำเองที่หวานจัด"
+        ],
+        "vi": [
+          "Tôm BBQ được áp chảo rồi ngâm trong sốt bơ màu nâu có chút sốt Worcestershire, rất hợp để chấm bánh mì.",
+          "Cá đù áp chảo ăn kèm hồ đào rang và sốt meunière đậm đà.",
+          "Bánh hồ đào kết hợp hạt rang thơm với sốt caramel nhà làm ngọt đậm."
+        ],
+        "id": [
+          "Udang BBQ ditumis lalu disajikan dalam saus mentega cokelat dengan sedikit saus Worcestershire, pas dicocol dengan roti.",
+          "Ikan drum goreng wajan disajikan dengan pekan panggang dan saus meunière yang kaya rasa.",
+          "Pai pekan memadukan kacang panggang dengan saus karamel buatan sendiri yang sangat manis."
+        ],
+        "es": [
+          "Las gambas BBQ se saltean y llegan en una salsa oscura de mantequilla con un toque de Worcestershire, perfecta para mojar pan.",
+          "La corvina a la sartén se sirve con pacanas tostadas y una salsa meunière intensa.",
+          "La tarta de pacanas combina nueces tostadas con una salsa de caramelo casera intensamente dulce."
+        ],
+        "fr": [
+          "Les crevettes BBQ sont sautées et servies dans une sauce brune au beurre relevée d'un trait de Worcestershire, idéale à saucer avec du pain.",
+          "Le tambour poêlé est servi avec des noix de pécan grillées et une riche sauce meunière.",
+          "La tarte aux noix de pécan associe des noix grillées à une sauce caramel maison très sucrée."
+        ],
+        "it": [
+          "I gamberi BBQ sono saltati e serviti in una salsa bruna al burro con un goccio di Worcestershire, perfetta per la scarpetta.",
+          "L'ombrina in padella arriva con noci pecan tostate e una ricca salsa meunière.",
+          "La torta di noci pecan unisce noci tostate a una salsa al caramello fatta in casa intensamente dolce."
+        ],
+        "pt-BR": [
+          "O camarão BBQ é salteado e servido num molho escuro de manteiga com um toque de Worcestershire, perfeito para molhar o pão.",
+          "O peixe drum na frigideira vem com nozes-pecã tostadas e um molho meunière encorpado.",
+          "A torta de nozes-pecã junta nozes tostadas a uma calda de caramelo caseira intensamente doce."
+        ],
+        "de": [
+          "Die BBQ-Shrimps werden sautiert und in einer braunen Buttersoße mit einem Spritzer Worcestershire serviert, ideal zum Auftunken mit Brot.",
+          "Der gebratene Umberfisch kommt mit gerösteten Pekannüssen und einer reichhaltigen Meunière-Soße.",
+          "Der Pekannusskuchen verbindet geröstete Nüsse mit einer intensiv süßen hausgemachten Karamellsoße."
+        ],
+        "ru": [
+          "Креветки барбекю обжаривают и подают в коричневом сливочном соусе с каплей вустерширского соуса — его хорошо собирать хлебом.",
+          "Жареный горбыль подают с обжаренными орехами пекан и насыщенным соусом менье.",
+          "Пирог с пеканом сочетает обжаренные орехи с очень сладким домашним карамельным соусом."
+        ],
+        "cs": [
+          "Krevety BBQ se orestují a podávají v hnědé máslové omáčce s kapkou worcesteru, kterou je radost vytírat chlebem.",
+          "Smažený smuhoun se podává s praženými pekanovými ořechy a sytou omáčkou meunière.",
+          "Pekanový koláč spojuje pražené ořechy s velmi sladkou domácí karamelovou omáčkou."
+        ],
+        "pl": [
+          "Krewetki BBQ są smażone i podawane w brązowym maślanym sosie z odrobiną worcestershire, idealnym do wycierania chlebem.",
+          "Smażony kulbak podawany jest z prażonymi pekanami i gęstym sosem meunière.",
+          "Placek z pekanami łączy prażone orzechy z bardzo słodkim domowym sosem karmelowym."
+        ],
+        "el": [
+          "Οι γαρίδες BBQ σοτάρονται και σερβίρονται σε καφετιά βουτυρένια σάλτσα με λίγη σάλτσα Worcestershire, ιδανική για βούτηγμα με ψωμί.",
+          "Το τηγανητό ψάρι drum συνοδεύεται από ψημένα πεκάν και πλούσια σάλτσα μενιέρ.",
+          "Η πίτα πεκάν συνδυάζει καβουρδισμένους ξηρούς καρπούς με πολύ γλυκιά σπιτική σάλτσα καραμέλας."
+        ],
+        "tr": [
+          "BBQ karidesler sotelenir ve bir tutam Worcestershire katılmış kahverengi tereyağlı sosla gelir; sos ekmekle sıyırmaya birebirdir.",
+          "Tavada pişmiş trampetçi balığı kavrulmuş pekan cevizi ve yoğun meunière sosuyla gelir.",
+          "Pekan turtası kavrulmuş cevizleri çok tatlı ev yapımı karamel sosla buluşturur."
+        ],
+        "nl": [
+          "De BBQ-garnalen worden gebakken en liggen in een bruine botersaus met een scheutje worcestershire, perfect om met brood op te deppen.",
+          "De gebakken ombervis komt met geroosterde pecannoten en een rijke meunièresaus.",
+          "De pecantaart combineert geroosterde noten met een intens zoete huisgemaakte karamelsaus."
+        ],
+        "da": [
+          "BBQ-rejerne steges og serveres i en brun smørsauce med et skvæt Worcestershire, perfekt til at tørre op med brød.",
+          "Den pandestegte trommefisk serveres med ristede pekannødder og en fyldig meunièresauce.",
+          "Pekantærten kombinerer ristede nødder med en meget sød hjemmelavet karamelsauce."
+        ],
+        "nb": [
+          "BBQ-rekene stekes og serveres i en brun smørsaus med en skvett Worcestershire, perfekt å tørke opp med brød.",
+          "Den pannestekte trommefisken serveres med ristede pekannøtter og en fyldig meunièresaus.",
+          "Pekanpaien kombinerer ristede nøtter med en svært søt hjemmelaget karamellsaus."
+        ],
+        "sv": [
+          "BBQ-räkorna fräses och serveras i en brun smörsås med en skvätt Worcestershire, perfekt att torka upp med bröd.",
+          "Den stekta trumfisken serveras med rostade pekannötter och en fyllig meunièresås.",
+          "Pekanpajen kombinerar rostade nötter med en intensivt söt hemlagad kolasås."
+        ],
+        "fi": [
+          "BBQ-katkaravut paistetaan ja tarjotaan ruskeassa voikastikkeessa, jossa on tilkka Worcestershirea; kastike on tehty leivällä pyyhittäväksi.",
+          "Pannulla paistettu rumpukala tarjotaan paahdettujen pekaanipähkinöiden ja täyteläisen meunière-kastikkeen kanssa.",
+          "Pekaanipiiras yhdistää paahdetut pähkinät erittäin makeaan itse tehtyyn kinuskikastikkeeseen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/reviews/brigtsens",
+        "https://nomenu.com/restaurants/brigtsen-s",
+        "https://www.timeout.com/new-orleans/restaurants/brigtsens"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-johnnys-po-boys",
+      "language": "en",
+      "name": {
+        "en": "Johnny's Po-Boys",
+        "ko": "조니스 포보이스"
+      },
+      "cuisine": {
+        "ko": "포보이 샌드위치",
+        "en": "Po'boy sandwiches",
+        "ja": "ポーボーイ・サンドイッチ",
+        "zh-Hans": "穷小子三明治（Po'boy）",
+        "zh-Hant": "窮小子三明治（Po'boy）",
+        "th": "แซนด์วิชโพบอย",
+        "vi": "Bánh mì kẹp po'boy",
+        "id": "Roti lapis po'boy",
+        "es": "Sándwiches po'boy",
+        "fr": "Sandwichs po'boy",
+        "it": "Panini po'boy",
+        "pt-BR": "Sanduíches po'boy",
+        "de": "Po'boy-Sandwiches",
+        "ru": "Сэндвичи по-бой",
+        "cs": "Sendviče po'boy",
+        "pl": "Kanapki po'boy",
+        "el": "Σάντουιτς po'boy",
+        "tr": "Po'boy sandviçleri",
+        "nl": "Po'boy-sandwiches",
+        "da": "Po'boy-sandwiches",
+        "nb": "Po'boy-smørbrød",
+        "sv": "Po'boy-smörgåsar",
+        "fi": "Po'boy-voileivät"
+      },
+      "signature": {
+        "ko": "로스트비프 포보이",
+        "en": "Roast beef po'boy",
+        "ja": "ローストビーフのポーボーイ",
+        "zh-Hans": "烤牛肉穷小子三明治",
+        "zh-Hant": "烤牛肉窮小子三明治",
+        "th": "โพบอยโรสต์บีฟ",
+        "vi": "Po'boy bò nướng",
+        "id": "Po'boy daging sapi panggang",
+        "es": "Po'boy de rosbif",
+        "fr": "Po'boy au rosbif",
+        "it": "Po'boy al roast beef",
+        "pt-BR": "Po'boy de rosbife",
+        "de": "Roastbeef-Po'boy",
+        "ru": "По-бой с ростбифом",
+        "cs": "Po'boy s roastbeefem",
+        "pl": "Po'boy z rostbefem",
+        "el": "Po'boy με ροστ μπιφ",
+        "tr": "Rosto dana po'boy",
+        "nl": "Po'boy met rosbief",
+        "da": "Po'boy med roastbeef",
+        "nb": "Po'boy med roastbiff",
+        "sv": "Po'boy med rostbiff",
+        "fi": "Paahtopaisti-po'boy"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "511 Saint Louis St, New Orleans, LA 70130",
+      "latitude": 29.955523,
+      "longitude": -90.064527,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "해산물 튀김 포보이에 핫소스를 치면 식초 맛이 튀김을 산뜻하게 살린다.",
+          "그 맛이 버터를 바른 부드러운 프렌치 빵에 고스란히 스며든다.",
+          "빵은 겉이 바삭하고 속이 폭신하다."
+        ],
+        "en": [
+          "On a fried seafood po'boy, the vinegar in the hot sauce brightens up the fried seafood.",
+          "All of it soaks into the soft, buttered French bread.",
+          "The bread is crunchy outside and fluffy within."
+        ],
+        "ja": [
+          "シーフードフライのポーボーイにホットソースをかけると、酢の酸味がフライを軽やかにする。",
+          "その味がバターを塗った柔らかいフランスパンにしみ込む。",
+          "パンは外がカリッとして中がふんわりしている。"
+        ],
+        "zh-Hans": [
+          "炸海鲜穷小子三明治淋上辣酱，醋味让炸海鲜变得清爽。",
+          "这些味道都渗进抹了黄油的柔软法棍里。",
+          "面包外脆内松软。"
+        ],
+        "zh-Hant": [
+          "炸海鮮窮小子三明治淋上辣醬，醋味讓炸海鮮變得清爽。",
+          "這些味道都滲進抹了奶油的柔軟法國麵包裡。",
+          "麵包外脆內鬆軟。"
+        ],
+        "th": [
+          "ในโพบอยซีฟู้ดทอด น้ำส้มสายชูในซอสพริกช่วยให้ของทอดสดชื่นขึ้น",
+          "รสทั้งหมดซึมเข้าไปในขนมปังฝรั่งเศสเนื้อนุ่มที่ทาเนย",
+          "ขนมปังกรอบนอกและฟูนุ่มด้านใน"
+        ],
+        "vi": [
+          "Trong po'boy hải sản chiên, vị giấm của tương ớt làm món chiên tươi tắn hẳn lên.",
+          "Tất cả thấm vào ổ bánh mì Pháp mềm phết bơ.",
+          "Bánh mì giòn bên ngoài và xốp mềm bên trong."
+        ],
+        "id": [
+          "Pada po'boy seafood goreng, cuka dalam saus sambal membuat gorengannya terasa segar.",
+          "Semua rasanya meresap ke roti Prancis lembut yang diolesi mentega.",
+          "Rotinya renyah di luar dan empuk di dalam."
+        ],
+        "es": [
+          "En el po'boy de marisco frito, el vinagre de la salsa picante aviva la fritura.",
+          "Todo se empapa en el pan francés tierno untado de mantequilla.",
+          "El pan es crujiente por fuera y esponjoso por dentro."
+        ],
+        "fr": [
+          "Dans le po'boy aux fruits de mer frits, le vinaigre de la sauce piquante réveille la friture.",
+          "Le tout s'imprègne dans le pain français moelleux et beurré.",
+          "Le pain est croustillant dehors et moelleux dedans."
+        ],
+        "it": [
+          "Nel po'boy di pesce fritto, l'aceto della salsa piccante ravviva la frittura.",
+          "Tutto si impregna nel morbido pane francese imburrato.",
+          "Il pane è croccante fuori e soffice dentro."
+        ],
+        "pt-BR": [
+          "No po'boy de frutos do mar fritos, o vinagre do molho de pimenta dá frescor à fritura.",
+          "Tudo isso se infiltra no pão francês macio e amanteigado.",
+          "O pão é crocante por fora e fofo por dentro."
+        ],
+        "de": [
+          "Beim Po'boy mit frittierten Meeresfrüchten macht der Essig der scharfen Soße das Frittierte frischer.",
+          "All das zieht in das weiche, gebutterte französische Brot ein.",
+          "Das Brot ist außen knusprig und innen fluffig."
+        ],
+        "ru": [
+          "В по-бое с жареными морепродуктами уксус из острого соуса освежает вкус жареного.",
+          "Всё это впитывается в мягкий французский хлеб с маслом.",
+          "Хлеб хрустящий снаружи и пышный внутри."
+        ],
+        "cs": [
+          "V po'boy se smaženými mořskými plody ocet z pálivé omáčky osvěží smažené.",
+          "To vše se vsákne do měkkého namazaného francouzského chleba.",
+          "Chléb je zvenku křupavý a uvnitř nadýchaný."
+        ],
+        "pl": [
+          "W po'boy z smażonymi owocami morza ocet z ostrego sosu ożywia smażone.",
+          "Wszystko to wsiąka w miękkie, posmarowane masłem francuskie pieczywo.",
+          "Pieczywo jest chrupiące z zewnątrz i puszyste w środku."
+        ],
+        "el": [
+          "Στο po'boy με τηγανητά θαλασσινά, το ξίδι της καυτερής σάλτσας φρεσκάρει το τηγανητό.",
+          "Όλα αυτά απορροφώνται από το μαλακό βουτυρωμένο γαλλικό ψωμί.",
+          "Το ψωμί είναι τραγανό απ' έξω και αφράτο μέσα."
+        ],
+        "tr": [
+          "Kızarmış deniz ürünlü po'boy'da acı sostaki sirke kızartmayı ferahlatır.",
+          "Hepsi tereyağlı, yumuşak Fransız ekmeğine işler.",
+          "Ekmeğin dışı çıtır, içi yumuşacıktır."
+        ],
+        "nl": [
+          "Bij een po'boy met gefrituurde zeevruchten maakt de azijn uit de hete saus het gefrituurde frisser.",
+          "Alles trekt in het zachte, beboterde stokbrood.",
+          "Het brood is knapperig vanbuiten en luchtig vanbinnen."
+        ],
+        "da": [
+          "I en po'boy med friturestegte skaldyr løfter eddiken i hot saucen det friterede.",
+          "Det hele trækker ind i det bløde, smørsmurte franskbrød.",
+          "Brødet er sprødt udenpå og luftigt indeni."
+        ],
+        "nb": [
+          "I en po'boy med frityrstekt sjømat løfter eddiken i hot sausen det frityrstekte.",
+          "Alt trekker inn i det myke, smurte franskbrødet.",
+          "Brødet er sprøtt utenpå og luftig inni."
+        ],
+        "sv": [
+          "I en po'boy med friterade skaldjur lyfter vinägern i den heta såsen det friterade.",
+          "Allt sugs upp av det mjuka, smörade franska brödet.",
+          "Brödet är krispigt utanpå och fluffigt inuti."
+        ],
+        "fi": [
+          "Friteeratussa merenelävä-po'boyssa tulisen kastikkeen etikka raikastaa friteeratun.",
+          "Kaikki imeytyy pehmeään, voideltuun ranskanleipään.",
+          "Leipä on ulkoa rapea ja sisältä kuohkea."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/reviews/johnnys-po-boys",
+        "https://www.frommers.com/destinations/new-orleans/restaurants/johnnys-po-boys",
+        "https://www.timeout.com/new-orleans/restaurants/best-poboys-in-new-orleans",
+        "https://nomenu.com/restaurants/johnny-s-po-boys"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-parkway-bakery-and-tavern",
+      "language": "en",
+      "name": {
+        "en": "Parkway Bakery & Tavern",
+        "ko": "파크웨이 베이커리 앤 태번"
+      },
+      "cuisine": {
+        "ko": "포보이 샌드위치",
+        "en": "Po'boy sandwiches",
+        "ja": "ポーボーイ・サンドイッチ",
+        "zh-Hans": "穷小子三明治（Po'boy）",
+        "zh-Hant": "窮小子三明治（Po'boy）",
+        "th": "แซนด์วิชโพบอย",
+        "vi": "Bánh mì kẹp po'boy",
+        "id": "Roti lapis po'boy",
+        "es": "Sándwiches po'boy",
+        "fr": "Sandwichs po'boy",
+        "it": "Panini po'boy",
+        "pt-BR": "Sanduíches po'boy",
+        "de": "Po'boy-Sandwiches",
+        "ru": "Сэндвичи по-бой",
+        "cs": "Sendviče po'boy",
+        "pl": "Kanapki po'boy",
+        "el": "Σάντουιτς po'boy",
+        "tr": "Po'boy sandviçleri",
+        "nl": "Po'boy-sandwiches",
+        "da": "Po'boy-sandwiches",
+        "nb": "Po'boy-smørbrød",
+        "sv": "Po'boy-smörgåsar",
+        "fi": "Po'boy-voileivät"
+      },
+      "signature": {
+        "ko": "로스트비프 포보이",
+        "en": "Roast beef po'boy",
+        "ja": "ローストビーフのポーボーイ",
+        "zh-Hans": "烤牛肉穷小子三明治",
+        "zh-Hant": "烤牛肉窮小子三明治",
+        "th": "โพบอยโรสต์บีฟ",
+        "vi": "Po'boy bò nướng",
+        "id": "Po'boy daging sapi panggang",
+        "es": "Po'boy de rosbif",
+        "fr": "Po'boy au rosbif",
+        "it": "Po'boy al roast beef",
+        "pt-BR": "Po'boy de rosbife",
+        "de": "Roastbeef-Po'boy",
+        "ru": "По-бой с ростбифом",
+        "cs": "Po'boy s roastbeefem",
+        "pl": "Po'boy z rostbefem",
+        "el": "Po'boy με ροστ μπιφ",
+        "tr": "Rosto dana po'boy",
+        "nl": "Po'boy met rosbief",
+        "da": "Po'boy med roastbeef",
+        "nb": "Po'boy med roastbiff",
+        "sv": "Po'boy med rostbiff",
+        "fi": "Paahtopaisti-po'boy"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "538 Hagan Avenue, New Orleans, LA 70119",
+      "latitude": 29.9736448,
+      "longitude": -90.090244,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "로스트비프 포보이는 그레이비가 뚝뚝 떨어지게 나온다.",
+          "가게에서 직접 만든 로스트비프는 즙이 많아 먹기가 지저분할 정도다.",
+          "큼직한 걸프 새우는 알맞게 튀겨 빵 속을 넘치게 채운다."
+        ],
+        "en": [
+          "The roast beef po'boy comes dripping with gravy.",
+          "The house-made roast beef is messy and juicy.",
+          "Giant Gulf shrimp, fried just right, overstuff the bread."
+        ],
+        "ja": [
+          "ローストビーフのポーボーイは、グレイビーがしたたるほどで出てくる。",
+          "自家製のローストビーフはジューシーで、食べるとこぼれるほどだ。",
+          "大ぶりのメキシコ湾産エビはちょうどよく揚げられ、パンからあふれるほど詰まっている。"
+        ],
+        "zh-Hans": [
+          "烤牛肉穷小子三明治端上来时肉汁直往下滴。",
+          "自制烤牛肉多汁到吃起来一塌糊涂。",
+          "个头很大的墨西哥湾虾炸得恰到好处，把面包塞得满满的。"
+        ],
+        "zh-Hant": [
+          "烤牛肉窮小子三明治端上來時肉汁直往下滴。",
+          "自製烤牛肉多汁到吃起來一塌糊塗。",
+          "個頭很大的墨西哥灣蝦炸得恰到好處，把麵包塞得滿滿的。"
+        ],
+        "th": [
+          "โพบอยโรสต์บีฟเสิร์ฟมาโดยมีน้ำเกรวีหยดเยิ้ม",
+          "โรสต์บีฟทำเองฉ่ำจนกินแล้วเลอะเทอะ",
+          "กุ้งตัวโตจากอ่าวเม็กซิโกทอดได้พอดี ยัดแน่นจนล้นขนมปัง"
+        ],
+        "vi": [
+          "Po'boy bò nướng được dọn ra với nước sốt gravy chảy ròng ròng.",
+          "Bò nướng nhà làm mọng nước đến mức ăn rất lem nhem.",
+          "Tôm vịnh Mexico cỡ lớn được chiên vừa tới, nhồi đầy tràn ổ bánh."
+        ],
+        "id": [
+          "Po'boy daging sapi panggang disajikan dengan kuah gravy yang menetes-netes.",
+          "Daging sapi panggang buatan sendiri begitu juicy sampai berantakan saat dimakan.",
+          "Udang Teluk berukuran besar digoreng pas dan memenuhi roti sampai meluap."
+        ],
+        "es": [
+          "El po'boy de rosbif llega chorreando salsa gravy.",
+          "El rosbif de la casa es jugoso hasta el punto de mancharlo todo.",
+          "Las gambas gigantes del Golfo, fritas en su punto, desbordan el pan."
+        ],
+        "fr": [
+          "Le po'boy au rosbif arrive dégoulinant de jus.",
+          "Le rosbif maison est juteux au point d'en mettre partout.",
+          "De grosses crevettes du Golfe, frites à la perfection, débordent du pain."
+        ],
+        "it": [
+          "Il po'boy al roast beef arriva grondante di sugo.",
+          "Il roast beef fatto in casa è succoso fino a sporcare tutto.",
+          "Grandi gamberi del Golfo, fritti alla perfezione, riempiono il pane fino a strabordare."
+        ],
+        "pt-BR": [
+          "O po'boy de rosbife chega pingando molho gravy.",
+          "O rosbife da casa é suculento a ponto de fazer bagunça.",
+          "Camarões gigantes do Golfo, fritos no ponto, transbordam do pão."
+        ],
+        "de": [
+          "Der Roastbeef-Po'boy kommt triefend vor Bratensoße.",
+          "Das hausgemachte Roastbeef ist so saftig, dass es kleckert.",
+          "Riesige Golfgarnelen, perfekt frittiert, quellen aus dem Brot."
+        ],
+        "ru": [
+          "По-бой с ростбифом подают, когда с него капает подливка.",
+          "Домашний ростбиф такой сочный, что есть его аккуратно не выйдет.",
+          "Огромные креветки из Мексиканского залива, обжаренные как надо, едва помещаются в хлеб."
+        ],
+        "cs": [
+          "Po'boy s roastbeefem přichází doslova kapající šťávou.",
+          "Domácí roastbeef je tak šťavnatý, že se u něj člověk umaže.",
+          "Obří krevety z Mexického zálivu, usmažené akorát, přetékají z chleba."
+        ],
+        "pl": [
+          "Po'boy z rostbefem podawany jest ociekający sosem pieczeniowym.",
+          "Domowy rostbef jest tak soczysty, że nie da się go zjeść czysto.",
+          "Ogromne krewetki z Zatoki, usmażone w sam raz, wysypują się z pieczywa."
+        ],
+        "el": [
+          "Το po'boy με ροστ μπιφ έρχεται να στάζει σάλτσα.",
+          "Το σπιτικό ροστ μπιφ είναι τόσο ζουμερό που λερώνεσαι.",
+          "Τεράστιες γαρίδες του Κόλπου, τηγανισμένες σωστά, ξεχειλίζουν από το ψωμί."
+        ],
+        "tr": [
+          "Rosto dana po'boy sosundan damlayarak gelir.",
+          "Ev yapımı rosto dana öyle suludur ki yerken her yer batar.",
+          "İri Körfez karidesleri tam kıvamında kızartılıp ekmeği taşıracak kadar doldurur."
+        ],
+        "nl": [
+          "De po'boy met rosbief komt druipend van de jus.",
+          "De zelfgemaakte rosbief is zo sappig dat het een knoeiboel wordt.",
+          "Enorme garnalen uit de Golf, precies goed gefrituurd, puilen uit het brood."
+        ],
+        "da": [
+          "Roastbeef-po'boyen kommer dryppende af sky.",
+          "Den hjemmelavede roastbeef er så saftig, at det sviner.",
+          "Store rejer fra Golfen, friteret helt rigtigt, vælter ud af brødet."
+        ],
+        "nb": [
+          "Roastbiff-po'boyen kommer dryppende av saus.",
+          "Den hjemmelagde roastbiffen er så saftig at det søler.",
+          "Store reker fra Gulfen, frityrstekt akkurat passe, velter ut av brødet."
+        ],
+        "sv": [
+          "Rostbiffs-po'boyen kommer droppande av sky.",
+          "Den hemlagade rostbiffen är så saftig att det kladdar.",
+          "Stora räkor från Mexikanska golfen, friterade precis rätt, väller ut ur brödet."
+        ],
+        "fi": [
+          "Paahtopaisti-po'boy tulee pöytään kastikkeesta valuen.",
+          "Itse tehty paahtopaisti on niin mehukasta, että syödessä sotkee.",
+          "Isot Meksikonlahden katkaravut, juuri sopivasti friteeratut, pursuavat leivästä."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/reviews/parkway-bakery-tavern",
+        "https://www.timeout.com/new-orleans/restaurants/best-poboys-in-new-orleans",
+        "https://www.theinfatuation.com/new-orleans/guides/classic-new-orleans-bars-restaurants"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-castnet-seafood",
+      "language": "en",
+      "name": {
+        "en": "Castnet Seafood",
+        "ko": "캐스트넷 시푸드"
+      },
+      "cuisine": {
+        "ko": "해산물 튀김 · 포보이",
+        "en": "Fried seafood & po'boys",
+        "ja": "シーフードフライとポーボーイ",
+        "zh-Hans": "炸海鲜与穷小子三明治",
+        "zh-Hant": "炸海鮮與窮小子三明治",
+        "th": "ซีฟู้ดทอดและโพบอย",
+        "vi": "Hải sản chiên và po'boy",
+        "id": "Seafood goreng dan po'boy",
+        "es": "Marisco frito y po'boys",
+        "fr": "Fruits de mer frits et po'boys",
+        "it": "Frittura di mare e po'boy",
+        "pt-BR": "Frutos do mar fritos e po'boys",
+        "de": "Frittierte Meeresfrüchte und Po'boys",
+        "ru": "Жареные морепродукты и по-бои",
+        "cs": "Smažené mořské plody a po'boy",
+        "pl": "Smażone owoce morza i po'boy",
+        "el": "Τηγανητά θαλασσινά και po'boy",
+        "tr": "Kızarmış deniz ürünleri ve po'boy",
+        "nl": "Gefrituurde zeevruchten en po'boys",
+        "da": "Friterede skaldyr og po'boys",
+        "nb": "Frityrstekt sjømat og po'boys",
+        "sv": "Friterade skaldjur och po'boys",
+        "fi": "Friteeratut merenelävät ja po'boyt"
+      },
+      "signature": {
+        "ko": "새우튀김 포보이",
+        "en": "Fried shrimp po'boy",
+        "ja": "エビフライのポーボーイ",
+        "zh-Hans": "炸虾穷小子三明治",
+        "zh-Hant": "炸蝦窮小子三明治",
+        "th": "โพบอยกุ้งทอด",
+        "vi": "Po'boy tôm chiên",
+        "id": "Po'boy udang goreng",
+        "es": "Po'boy de gambas fritas",
+        "fr": "Po'boy aux crevettes frites",
+        "it": "Po'boy di gamberi fritti",
+        "pt-BR": "Po'boy de camarão frito",
+        "de": "Po'boy mit frittierten Garnelen",
+        "ru": "По-бой с жареными креветками",
+        "cs": "Po'boy se smaženými krevetami",
+        "pl": "Po'boy ze smażonymi krewetkami",
+        "el": "Po'boy με τηγανητές γαρίδες",
+        "tr": "Kızarmış karidesli po'boy",
+        "nl": "Po'boy met gefrituurde garnalen",
+        "da": "Po'boy med friterede rejer",
+        "nb": "Po'boy med frityrstekte reker",
+        "sv": "Po'boy med friterade räkor",
+        "fi": "Friteerattu katkarapu-po'boy"
+      },
+      "symbol": "fish.fill",
+      "address": "10826 Hayne Blvd, New Orleans, LA 70127",
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "새우 포보이에는 주문 받아 튀긴 루이지애나 새우를 듬뿍 채우고, 튀김옷이 늘 벗겨지지 않고 붙어 있다.",
+          "해산물을 한 번에 몇 판씩 튀기지만 워낙 빨리 나가서 주문 즉시 튀긴 것과 다름없다.",
+          "가재 파이는 페이스트리가 바삭하게 결결이 부서진다."
+        ],
+        "en": [
+          "The shrimp po'boy is packed with handfuls of fried-to-order Louisiana shrimp, and the breading always stays on.",
+          "Seafood is fried in batches, but it turns over so fast that it may as well be cooked to order.",
+          "The crawfish pies are flaky."
+        ],
+        "ja": [
+          "エビのポーボーイには注文後に揚げたルイジアナ産エビがどっさり詰まり、衣はいつもはがれない。",
+          "シーフードはまとめて揚げるが、すぐに売れていくので注文ごとに揚げたのと変わらない。",
+          "ザリガニのパイは生地がサクッとほどける。"
+        ],
+        "zh-Hans": [
+          "虾穷小子三明治里塞满现点现炸的路易斯安那虾，面衣总是牢牢裹着不掉。",
+          "海鲜是一批一批炸的，但卖得太快，跟现点现炸没两样。",
+          "小龙虾派酥皮一层层酥脆。"
+        ],
+        "zh-Hant": [
+          "蝦窮小子三明治裡塞滿現點現炸的路易斯安那蝦，麵衣總是牢牢裹著不掉。",
+          "海鮮是一批一批炸的，但賣得太快，跟現點現炸沒兩樣。",
+          "小龍蝦派酥皮一層層酥脆。"
+        ],
+        "th": [
+          "โพบอยกุ้งอัดแน่นด้วยกุ้งลุยเซียนาที่ทอดตามสั่ง และแป้งชุบไม่เคยหลุด",
+          "ซีฟู้ดทอดเป็นรอบ ๆ แต่ขายหมดเร็วจนแทบไม่ต่างจากทอดตามสั่ง",
+          "พายกุ้งเครย์ฟิชมีแป้งกรอบร่วนเป็นชั้น"
+        ],
+        "vi": [
+          "Po'boy tôm nhồi đầy tôm Louisiana chiên tại chỗ khi gọi, lớp bột áo lúc nào cũng bám chắc.",
+          "Hải sản được chiên theo mẻ, nhưng bán hết nhanh đến mức chẳng khác gì chiên tại chỗ.",
+          "Bánh pie tôm hùm đất có lớp vỏ giòn tơi từng lớp."
+        ],
+        "id": [
+          "Po'boy udang diisi banyak udang Louisiana yang digoreng saat dipesan, dan tepungnya selalu tetap menempel.",
+          "Seafood digoreng per gelombang, tapi habis begitu cepat sehingga sama saja dengan digoreng saat dipesan.",
+          "Pai udang karang air tawarnya berkulit renyah berlapis."
+        ],
+        "es": [
+          "El po'boy de gambas va cargado de puñados de gambas de Luisiana fritas al momento, y el rebozado nunca se despega.",
+          "El marisco se fríe por tandas, pero sale tan rápido que es como si se hiciera al momento.",
+          "Las empanadas de cangrejo de río tienen una masa hojaldrada."
+        ],
+        "fr": [
+          "Le po'boy aux crevettes est garni de poignées de crevettes de Louisiane frites à la commande, et la panure tient toujours.",
+          "Les fruits de mer sont frits par fournées, mais partent si vite qu'ils sont comme frits à la commande.",
+          "Les tourtes aux écrevisses sont feuilletées."
+        ],
+        "it": [
+          "Il po'boy di gamberi è pieno di gamberi della Louisiana fritti al momento, e la panatura non si stacca mai.",
+          "Il pesce viene fritto a lotti, ma va via così in fretta che è come se fosse fatto al momento.",
+          "Le tortine di gamberi di fiume hanno una pasta friabile."
+        ],
+        "pt-BR": [
+          "O po'boy de camarão vem cheio de camarões da Louisiana fritos na hora, e a empanada nunca se solta.",
+          "Os frutos do mar são fritos em levas, mas saem tão rápido que é como se fossem feitos na hora.",
+          "As tortinhas de lagostim têm massa folhada e quebradiça."
+        ],
+        "de": [
+          "Der Garnelen-Po'boy ist mit Händen voll frisch frittierter Louisiana-Garnelen gefüllt, und die Panade hält immer.",
+          "Die Meeresfrüchte werden chargenweise frittiert, gehen aber so schnell weg, dass sie praktisch frisch gemacht sind.",
+          "Die Flusskrebs-Pasteten sind blättrig und mürbe."
+        ],
+        "ru": [
+          "По-бой с креветками набит пригоршнями луизианских креветок, обжаренных под заказ, и панировка никогда не отваливается.",
+          "Морепродукты жарят партиями, но они расходятся так быстро, что всё равно что под заказ.",
+          "Пирожки с раками слоёные и рассыпчатые."
+        ],
+        "cs": [
+          "Krevetový po'boy je plný hrstí louisianských krevet smažených na objednávku a obalení vždy drží.",
+          "Mořské plody se smaží po várkách, ale mizí tak rychle, že jsou jako dělané na objednávku.",
+          "Koláčky s raky mají křehké listové těsto."
+        ],
+        "pl": [
+          "Po'boy z krewetkami wypełniają garście luizjańskich krewetek smażonych na zamówienie, a panierka zawsze się trzyma.",
+          "Owoce morza smaży się partiami, ale schodzą tak szybko, że to jak smażenie na zamówienie.",
+          "Paszteciki z rakami są kruche i listkowe."
+        ],
+        "el": [
+          "Το po'boy με γαρίδες γεμίζει με χούφτες γαρίδες Λουιζιάνας τηγανισμένες τη στιγμή, και η κρούστα δεν φεύγει ποτέ.",
+          "Τα θαλασσινά τηγανίζονται σε παρτίδες, αλλά φεύγουν τόσο γρήγορα που είναι σαν να γίνονται τη στιγμή.",
+          "Οι πίτες με καραβιδάκια έχουν τραγανή φύλλο ζύμη."
+        ],
+        "tr": [
+          "Karidesli po'boy siparişle kızartılmış avuç avuç Louisiana karidesiyle doludur ve kaplaması hiç dökülmez.",
+          "Deniz ürünleri partiler halinde kızartılır ama öyle hızlı tükenir ki siparişle yapılmış gibidir.",
+          "Kerevit turtaları katmer katmer ve gevrektir."
+        ],
+        "nl": [
+          "De garnalen-po'boy zit vol handenvol vers gefrituurde Louisiana-garnalen, en het paneerlaagje blijft altijd zitten.",
+          "De zeevruchten worden in porties gefrituurd, maar gaan zo snel de deur uit dat ze net zo goed vers op bestelling zijn.",
+          "De rivierkreeftpasteitjes zijn bladerig en krokant."
+        ],
+        "da": [
+          "Reje-po'boyen er fyldt med håndfulde af Louisiana-rejer friteret på bestilling, og paneringen bliver altid siddende.",
+          "Skaldyrene friteres i hold, men de går så hurtigt, at de lige så godt kunne være lavet på bestilling.",
+          "Krebsetærterne er sprøde og lagdelte."
+        ],
+        "nb": [
+          "Reke-po'boyen er fylt med neverfuller av Louisiana-reker frityrstekt på bestilling, og paneringen blir alltid sittende.",
+          "Sjømaten frityrstekes i omganger, men går så fort unna at den like gjerne kunne vært laget på bestilling.",
+          "Krepsepaiene er sprø og flakete."
+        ],
+        "sv": [
+          "Räk-po'boyen är fylld med nävar av Louisianaräkor friterade på beställning, och paneringen sitter alltid kvar.",
+          "Skaldjuren friteras i omgångar, men går åt så snabbt att de lika gärna kunde vara gjorda på beställning.",
+          "Kräftpajerna är flagiga och spröda."
+        ],
+        "fi": [
+          "Katkarapu-po'boy on täynnä kourallisia tilauksesta friteerattuja Louisianan katkarapuja, ja korppujauhokuori pysyy aina paikallaan.",
+          "Meren antimet friteerataan erissä, mutta ne menevät niin nopeasti, että ne ovat kuin tilauksesta tehtyjä.",
+          "Rapupiirakat ovat lehtevän murean taikinan sisällä."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/guides/best-poboys-new-orleans",
+        "https://www.theinfatuation.com/new-orleans/reviews/castnet-seafood",
+        "https://nomenu.com/restaurants/castnet-seafood",
+        "https://www.theinfatuation.com/new-orleans/guides/classic-new-orleans-bars-restaurants"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-casamentos",
+      "language": "en",
+      "name": {
+        "en": "Casamento's",
+        "ko": "카사멘토스"
+      },
+      "cuisine": {
+        "ko": "굴 · 해산물",
+        "en": "Oysters & seafood",
+        "ja": "牡蠣とシーフード",
+        "zh-Hans": "生蚝与海鲜",
+        "zh-Hant": "生蠔與海鮮",
+        "th": "หอยนางรมและซีฟู้ด",
+        "vi": "Hàu và hải sản",
+        "id": "Tiram dan seafood",
+        "es": "Ostras y marisco",
+        "fr": "Huîtres et fruits de mer",
+        "it": "Ostriche e pesce",
+        "pt-BR": "Ostras e frutos do mar",
+        "de": "Austern und Meeresfrüchte",
+        "ru": "Устрицы и морепродукты",
+        "cs": "Ústřice a mořské plody",
+        "pl": "Ostrygi i owoce morza",
+        "el": "Στρείδια και θαλασσινά",
+        "tr": "İstiridye ve deniz ürünleri",
+        "nl": "Oesters en zeevruchten",
+        "da": "Østers og skaldyr",
+        "nb": "Østers og sjømat",
+        "sv": "Ostron och skaldjur",
+        "fi": "Osterit ja meren antimet"
+      },
+      "signature": {
+        "ko": "굴 로프 샌드위치",
+        "en": "Oyster loaf",
+        "ja": "オイスターローフ",
+        "zh-Hans": "炸生蚝吐司三明治",
+        "zh-Hant": "炸生蠔吐司三明治",
+        "th": "แซนด์วิชหอยนางรมทอด",
+        "vi": "Bánh mì sandwich hàu chiên",
+        "id": "Roti lapis tiram goreng",
+        "es": "Sándwich de ostras fritas",
+        "fr": "Oyster loaf (sandwich aux huîtres frites)",
+        "it": "Sandwich di ostriche fritte",
+        "pt-BR": "Sanduíche de ostras fritas",
+        "de": "Oyster Loaf (Sandwich mit frittierten Austern)",
+        "ru": "Сэндвич с жареными устрицами",
+        "cs": "Sendvič se smaženými ústřicemi",
+        "pl": "Kanapka ze smażonymi ostrygami",
+        "el": "Σάντουιτς με τηγανητά στρείδια",
+        "tr": "Kızarmış istiridyeli sandviç",
+        "nl": "Sandwich met gefrituurde oesters",
+        "da": "Sandwich med friterede østers",
+        "nb": "Smørbrød med frityrstekte østers",
+        "sv": "Smörgås med friterade ostron",
+        "fi": "Friteerattu osterivoileipä"
+      },
+      "symbol": "fish.fill",
+      "address": "4330 Magazine St, New Orleans, LA 70115",
+      "latitude": 29.9207257,
+      "longitude": -90.1010749,
+      "family": "seafood",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "굴은 날로 먹어도 튀겨 먹어도 훌륭하다.",
+          "굴 로프는 포보이가 아니라 두툼하게 썰어 버터를 발라 구운 식빵으로 만든 샌드위치다.",
+          "송어나 소프트셸 크랩 튀김도 미지근하거나 눅눅하거나 기름지지 않다."
+        ],
+        "en": [
+          "The oysters are terrific either raw or fried.",
+          "The oyster loaf is not a po'boy but a sandwich on thick slices of toasted, buttered pan bread.",
+          "The fried trout and soft-shell crab are never tepid, soggy or greasy."
+        ],
+        "ja": [
+          "牡蠣は生でもフライでも見事だ。",
+          "オイスターローフはポーボーイではなく、厚切りの食パンにバターを塗って焼いたもので挟むサンドイッチだ。",
+          "マスやソフトシェルクラブのフライも、ぬるかったりべたついたり油っぽかったりしない。"
+        ],
+        "zh-Hans": [
+          "生蚝生吃或炸着吃都很出色。",
+          "这里的生蚝三明治不是穷小子三明治，而是用厚切、抹黄油烤过的吐司做的。",
+          "炸鳟鱼和软壳蟹也从不温吞、发软或油腻。"
+        ],
+        "zh-Hant": [
+          "生蠔生吃或炸著吃都很出色。",
+          "這裡的生蠔三明治不是窮小子三明治，而是用厚切、抹奶油烤過的吐司做的。",
+          "炸鱒魚和軟殼蟹也從不溫吞、發軟或油膩。"
+        ],
+        "th": [
+          "หอยนางรมอร่อยมากทั้งแบบสดและแบบทอด",
+          "ออยสเตอร์โลฟไม่ใช่โพบอย แต่เป็นแซนด์วิชขนมปังแผ่นหนาทาเนยปิ้ง",
+          "ปลาเทราต์และปูนิ่มทอดก็ไม่เคยอุ่น ๆ แฉะ หรือเลี่ยน"
+        ],
+        "vi": [
+          "Hàu ăn sống hay chiên đều tuyệt.",
+          "Oyster loaf không phải po'boy mà là sandwich kẹp bánh mì gối cắt dày phết bơ nướng.",
+          "Cá hồi suối và cua lột chiên cũng không bao giờ nguội, ỉu hay ngấy dầu."
+        ],
+        "id": [
+          "Tiramnya luar biasa, baik mentah maupun digoreng.",
+          "Oyster loaf bukan po'boy, melainkan roti lapis dari roti tawar tebal yang diolesi mentega dan dipanggang.",
+          "Ikan trout dan kepiting cangkang lunak gorengnya juga tak pernah suam, lembek, atau berminyak."
+        ],
+        "es": [
+          "Las ostras son estupendas tanto crudas como fritas.",
+          "El oyster loaf no es un po'boy, sino un sándwich de pan de molde en rebanadas gruesas, tostado y con mantequilla.",
+          "La trucha y el cangrejo de caparazón blando fritos nunca llegan tibios, blandos ni grasientos."
+        ],
+        "fr": [
+          "Les huîtres sont formidables, crues comme frites.",
+          "L'oyster loaf n'est pas un po'boy mais un sandwich de pain de mie en tranches épaisses, grillé et beurré.",
+          "La truite et le crabe à carapace molle frits ne sont jamais tièdes, mous ou gras."
+        ],
+        "it": [
+          "Le ostriche sono ottime sia crude sia fritte.",
+          "L'oyster loaf non è un po'boy ma un sandwich di pan carré a fette spesse, tostato e imburrato.",
+          "La trota e il granchio a guscio molle fritti non sono mai tiepidi, molli o unti."
+        ],
+        "pt-BR": [
+          "As ostras são ótimas tanto cruas quanto fritas.",
+          "O oyster loaf não é um po'boy, mas um sanduíche de pão de forma em fatias grossas, torrado e amanteigado.",
+          "A truta e o siri mole fritos nunca chegam mornos, murchos ou gordurosos."
+        ],
+        "de": [
+          "Die Austern sind roh wie frittiert großartig.",
+          "Das Oyster Loaf ist kein Po'boy, sondern ein Sandwich aus dicken, gebutterten und getoasteten Kastenbrotscheiben.",
+          "Frittierte Forelle und Butterkrebs sind nie lauwarm, matschig oder fettig."
+        ],
+        "ru": [
+          "Устрицы прекрасны и сырыми, и жареными.",
+          "Это не по-бой, а сэндвич на толстых ломтях тостового хлеба, смазанных маслом и подрумяненных.",
+          "Жареная форель и мягкопанцирный краб никогда не бывают чуть тёплыми, раскисшими или жирными."
+        ],
+        "cs": [
+          "Ústřice jsou skvělé syrové i smažené.",
+          "Oyster loaf není po'boy, ale sendvič z tlustých krajíců toustového chleba, namazaných máslem a opečených.",
+          "Smažený pstruh a krab s měkkým krunýřem nejsou nikdy vlažní, rozmočení ani mastní."
+        ],
+        "pl": [
+          "Ostrygi są świetne zarówno na surowo, jak i smażone.",
+          "Oyster loaf to nie po'boy, lecz kanapka z grubych kromek chleba tostowego, posmarowanych masłem i opieczonych.",
+          "Smażony pstrąg i krab miękkoskorupowy nigdy nie są letnie, rozmiękłe ani tłuste."
+        ],
+        "el": [
+          "Τα στρείδια είναι εξαιρετικά είτε ωμά είτε τηγανητά.",
+          "Το oyster loaf δεν είναι po'boy αλλά σάντουιτς σε χοντρές φέτες ψωμί του τοστ, βουτυρωμένες και ψημένες.",
+          "Η τηγανητή πέστροφα και το μαλακόστρακο καβούρι δεν είναι ποτέ χλιαρά, μουλιασμένα ή λιπαρά."
+        ],
+        "tr": [
+          "İstiridyeler ister çiğ ister kızartılmış olsun harikadır.",
+          "Oyster loaf bir po'boy değil; kalın dilimlenmiş, tereyağı sürülüp kızartılmış tost ekmeğiyle yapılan bir sandviçtir.",
+          "Kızarmış alabalık ve yumuşak kabuklu yengeç asla ılık, pörsümüş ya da yağlı olmaz."
+        ],
+        "nl": [
+          "De oesters zijn geweldig, rauw of gefrituurd.",
+          "De oyster loaf is geen po'boy maar een sandwich van dikke, beboterde en geroosterde sneden casinobrood.",
+          "De gefrituurde forel en zachte krab zijn nooit lauw, slap of vet."
+        ],
+        "da": [
+          "Østersene er fremragende, både rå og friterede.",
+          "Oyster loaf er ikke en po'boy, men en sandwich på tykke, smurte og ristede skiver formbrød.",
+          "Den friterede ørred og krabbe med blødt skjold er aldrig lunken, slap eller fedtet."
+        ],
+        "nb": [
+          "Østersene er glimrende, både rå og frityrstekte.",
+          "Oyster loaf er ikke en po'boy, men et smørbrød på tykke, smurte og ristede skiver loff.",
+          "Den frityrstekte ørreten og skallskifte-krabben er aldri lunken, bløt eller fet."
+        ],
+        "sv": [
+          "Ostronen är utmärkta, både råa och friterade.",
+          "Oyster loaf är ingen po'boy utan en smörgås på tjocka, smörade och rostade skivor formfranska.",
+          "Den friterade forellen och skalömsande krabban är aldrig ljumma, sladdriga eller flottiga."
+        ],
+        "fi": [
+          "Osterit ovat erinomaisia sekä raakoina että friteerattuina.",
+          "Oyster loaf ei ole po'boy vaan voileipä paksuista, voidelluista ja paahdetuista vuokaleipäviipaleista.",
+          "Friteerattu taimen ja pehmeäkuorinen rapu eivät ole koskaan haaleita, vetisiä tai rasvaisia."
+        ]
+      },
+      "sources": [
+        "https://nomenu.com/restaurants/casamento-s",
+        "https://www.theinfatuation.com/new-orleans/guides/classic-new-orleans-bars-restaurants",
+        "https://www.theinfatuation.com/new-orleans/reviews/casamentos"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-menas-palace",
+      "language": "en",
+      "name": {
+        "en": "Mena's Palace",
+        "ko": "메나스 팰리스"
+      },
+      "cuisine": {
+        "ko": "뉴올리언스 식당 밥",
+        "en": "New Orleans diner",
+        "ja": "ニューオーリンズの食堂料理",
+        "zh-Hans": "新奥尔良家常小馆",
+        "zh-Hant": "新奧爾良家常小館",
+        "th": "อาหารร้านไดเนอร์นิวออร์ลีนส์",
+        "vi": "Quán ăn bình dân New Orleans",
+        "id": "Kedai makan khas New Orleans",
+        "es": "Comedor de Nueva Orleans",
+        "fr": "Diner néo-orléanais",
+        "it": "Tavola calda di New Orleans",
+        "pt-BR": "Lanchonete de Nova Orleans",
+        "de": "New-Orleans-Diner",
+        "ru": "Закусочная Нового Орлеана",
+        "cs": "Bistro v New Orleans",
+        "pl": "Bar mleczny w Nowym Orleanie",
+        "el": "Ντάινερ της Νέας Ορλεάνης",
+        "tr": "New Orleans lokantası",
+        "nl": "Diner uit New Orleans",
+        "da": "Diner i New Orleans",
+        "nb": "Diner i New Orleans",
+        "sv": "Diner i New Orleans",
+        "fi": "New Orleansilainen diner"
+      },
+      "signature": {
+        "ko": "로스트비프 포보이",
+        "en": "Roast beef po'boy",
+        "ja": "ローストビーフのポーボーイ",
+        "zh-Hans": "烤牛肉穷小子三明治",
+        "zh-Hant": "烤牛肉窮小子三明治",
+        "th": "โพบอยโรสต์บีฟ",
+        "vi": "Po'boy bò nướng",
+        "id": "Po'boy daging sapi panggang",
+        "es": "Po'boy de rosbif",
+        "fr": "Po'boy au rosbif",
+        "it": "Po'boy al roast beef",
+        "pt-BR": "Po'boy de rosbife",
+        "de": "Roastbeef-Po'boy",
+        "ru": "По-бой с ростбифом",
+        "cs": "Po'boy s roastbeefem",
+        "pl": "Po'boy z rostbefem",
+        "el": "Po'boy με ροστ μπιφ",
+        "tr": "Rosto dana po'boy",
+        "nl": "Po'boy met rosbief",
+        "da": "Po'boy med roastbeef",
+        "nb": "Po'boy med roastbiff",
+        "sv": "Po'boy med rostbiff",
+        "fi": "Paahtopaisti-po'boy"
+      },
+      "symbol": "fork.knife",
+      "address": "200 Chartres St, New Orleans, LA 70130",
+      "latitude": 29.9534729,
+      "longitude": -90.0671981,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "로스트비프는 가게에서 직접 만들어 양장본 표지만큼 두툼하게 썰고, 걸쭉하고 마늘 향 나는 그레이비를 덮는다.",
+          "송아지 파르미자나는 아주 얇게 펴서 낸다.",
+          "하우스 샐러드의 이탈리안 드레싱은 허브 향이 짙다."
+        ],
+        "en": [
+          "The roast beef is made in-house, sliced as thick as a hardback cover and smothered in a thick, garlicky gravy.",
+          "The veal parm is immaculately thin.",
+          "The house salad comes with an herbaceous Italian dressing."
+        ],
+        "ja": [
+          "ローストビーフは店で作り、ハードカバーの表紙ほどの厚さに切って、とろりとしたニンニク風味のグレイビーをかける。",
+          "仔牛のパルミジャーナはとても薄く仕上げる。",
+          "ハウスサラダのイタリアンドレッシングはハーブの香りが豊かだ。"
+        ],
+        "zh-Hans": [
+          "烤牛肉自家制作，切得像精装书封面那么厚，再浇上浓稠的蒜香肉汁。",
+          "小牛肉芝士焗排拍得非常薄。",
+          "招牌沙拉配的意式酱汁香草味浓郁。"
+        ],
+        "zh-Hant": [
+          "烤牛肉自家製作，切得像精裝書封面那麼厚，再澆上濃稠的蒜香肉汁。",
+          "小牛肉起司焗排拍得非常薄。",
+          "招牌沙拉配的義式醬汁香草味濃郁。"
+        ],
+        "th": [
+          "โรสต์บีฟทำเองในร้าน หั่นหนาเท่าปกหนังสือปกแข็ง แล้วราดน้ำเกรวีข้นกลิ่นกระเทียม",
+          "เนื้อลูกวัวพาร์มิจาน่าทุบบางเฉียบ",
+          "สลัดประจำร้านมาพร้อมน้ำสลัดอิตาเลียนกลิ่นสมุนไพรชัด"
+        ],
+        "vi": [
+          "Bò nướng được làm tại quán, thái dày như bìa sách cứng và rưới sốt gravy sệt thơm tỏi.",
+          "Bê phô mai parmesan được dần mỏng tang.",
+          "Salad của quán đi kèm sốt Ý thơm mùi thảo mộc."
+        ],
+        "id": [
+          "Daging sapi panggang dibuat sendiri, diiris setebal sampul buku hardcover, lalu disiram gravy kental beraroma bawang putih.",
+          "Veal parmigiana-nya dipipihkan sangat tipis.",
+          "Salad rumahan disajikan dengan dressing Italia yang harum rempah."
+        ],
+        "es": [
+          "El rosbif se hace en casa, se corta tan grueso como la tapa de un libro de tapa dura y se cubre con una salsa espesa y con ajo.",
+          "La ternera a la parmesana es finísima.",
+          "La ensalada de la casa lleva un aliño italiano muy herbáceo."
+        ],
+        "fr": [
+          "Le rosbif est fait maison, tranché aussi épais qu'une couverture de livre relié et nappé d'une sauce épaisse à l'ail.",
+          "Le veau parmigiana est d'une finesse impeccable.",
+          "La salade maison est servie avec une vinaigrette italienne très herbacée."
+        ],
+        "it": [
+          "Il roast beef è fatto in casa, tagliato spesso come la copertina di un libro rilegato e coperto da un sugo denso all'aglio.",
+          "La parmigiana di vitello è sottilissima.",
+          "L'insalata della casa ha un condimento all'italiana molto erbaceo."
+        ],
+        "pt-BR": [
+          "O rosbife é feito na casa, fatiado tão grosso quanto a capa de um livro de capa dura e coberto com um molho grosso e alhado.",
+          "A vitela à parmegiana é bem fininha.",
+          "A salada da casa vem com um molho italiano bem herbáceo."
+        ],
+        "de": [
+          "Das Roastbeef wird im Haus gemacht, so dick wie ein Buchdeckel geschnitten und mit dicker, knoblauchiger Bratensoße übergossen.",
+          "Das Kalbs-Parmigiana ist hauchdünn.",
+          "Der Haussalat kommt mit einem kräuterbetonten italienischen Dressing."
+        ],
+        "ru": [
+          "Ростбиф готовят сами, режут толщиной с обложку книги в твёрдом переплёте и заливают густой чесночной подливкой.",
+          "Телятина пармиджана отбита очень тонко.",
+          "Фирменный салат заправляют итальянской заправкой с ярким травяным ароматом."
+        ],
+        "cs": [
+          "Roastbeef si dělají sami, krájejí ho tlustý jako desky vázané knihy a zalévají hustou česnekovou šťávou.",
+          "Telecí parmigiana je dokonale tenké.",
+          "Domácí salát má italský dresink plný bylinek."
+        ],
+        "pl": [
+          "Rostbef robią na miejscu, kroją grubo jak okładka książki w twardej oprawie i polewają gęstym, czosnkowym sosem.",
+          "Cielęcina parmigiana jest idealnie cienka.",
+          "Sałatka domowa ma włoski dressing pełen ziół."
+        ],
+        "el": [
+          "Το ροστ μπιφ γίνεται στο μαγαζί, κόβεται χοντρό σαν εξώφυλλο σκληρόδετου βιβλίου και περιχύνεται με πηχτή σάλτσα με σκόρδο.",
+          "Το μοσχαράκι παρμιτζάνα είναι λεπτό σαν φύλλο.",
+          "Η σαλάτα του μαγαζιού έρχεται με ιταλικό ντρέσινγκ γεμάτο μυρωδικά."
+        ],
+        "tr": [
+          "Rosto dana dükkânda yapılır, ciltli kitap kapağı kalınlığında dilimlenir ve koyu, sarımsaklı sosla kaplanır.",
+          "Dana parmigiana kusursuzca incedir.",
+          "Ev salatası otlu bir İtalyan sosuyla gelir."
+        ],
+        "nl": [
+          "De rosbief wordt zelf gemaakt, zo dik gesneden als een boekomslag en overgoten met dikke jus vol knoflook.",
+          "De kalfsparmigiana is flinterdun.",
+          "De huissalade komt met een kruidige Italiaanse dressing."
+        ],
+        "da": [
+          "Roastbeefen laves i huset, skæres tyk som et bogomslag og overhældes med tyk, hvidløgsrig sky.",
+          "Kalveparmigianaen er hårfin og tynd.",
+          "Husets salat kommer med en urteduftende italiensk dressing."
+        ],
+        "nb": [
+          "Roastbiffen lages på huset, skjæres tykk som et bokomslag og dekkes av tykk, hvitløksrik saus.",
+          "Kalveparmigianaen er hårfin og tynn.",
+          "Husets salat kommer med en urtete italiensk dressing."
+        ],
+        "sv": [
+          "Rostbiffen görs på plats, skärs tjock som ett bokomslag och täcks av tjock, vitlöksrik sky.",
+          "Kalvparmigianan är hårfint tunn.",
+          "Husets sallad kommer med en örtig italiensk dressing."
+        ],
+        "fi": [
+          "Paahtopaisti tehdään itse, leikataan kovakantisen kirjan kannen paksuisiksi viipaleiksi ja peitetään paksulla, valkosipulisella kastikkeella.",
+          "Vasikkaparmigiana on täydellisen ohut.",
+          "Talon salaatissa on yrttinen italialainen kastike."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/reviews/menas-palace",
+        "https://nomenu.com/restaurants/mena-s-palace",
+        "https://www.theinfatuation.com/new-orleans/guides/best-poboys-new-orleans"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    },
+    {
+      "id": "new-orleans-napoleon-house",
+      "language": "en",
+      "name": {
+        "en": "Napoleon House",
+        "ko": "나폴레옹 하우스"
+      },
+      "cuisine": {
+        "ko": "술집 · 샌드위치",
+        "en": "Bar & sandwiches",
+        "ja": "バーとサンドイッチ",
+        "zh-Hans": "酒吧与三明治",
+        "zh-Hant": "酒吧與三明治",
+        "th": "บาร์และแซนด์วิช",
+        "vi": "Quán bar và bánh mì kẹp",
+        "id": "Bar dan roti lapis",
+        "es": "Bar y sándwiches",
+        "fr": "Bar et sandwichs",
+        "it": "Bar e panini",
+        "pt-BR": "Bar e sanduíches",
+        "de": "Bar und Sandwiches",
+        "ru": "Бар и сэндвичи",
+        "cs": "Bar a sendviče",
+        "pl": "Bar i kanapki",
+        "el": "Μπαρ και σάντουιτς",
+        "tr": "Bar ve sandviçler",
+        "nl": "Bar en sandwiches",
+        "da": "Bar og sandwiches",
+        "nb": "Bar og smørbrød",
+        "sv": "Bar och smörgåsar",
+        "fi": "Baari ja voileivät"
+      },
+      "signature": {
+        "ko": "따뜻한 머풀레타",
+        "en": "Warm muffuletta",
+        "ja": "温かいマフレッタ",
+        "zh-Hans": "热穆夫莱塔三明治",
+        "zh-Hant": "熱穆夫萊塔三明治",
+        "th": "มัฟฟูเล็ตตาอุ่น",
+        "vi": "Bánh muffuletta nóng",
+        "id": "Muffuletta hangat",
+        "es": "Muffuletta caliente",
+        "fr": "Muffuletta chaude",
+        "it": "Muffuletta calda",
+        "pt-BR": "Muffuletta quente",
+        "de": "Warme Muffuletta",
+        "ru": "Тёплая маффулетта",
+        "cs": "Teplá muffuletta",
+        "pl": "Ciepła muffuletta",
+        "el": "Ζεστή μουφουλέτα",
+        "tr": "Sıcak muffuletta",
+        "nl": "Warme muffuletta",
+        "da": "Varm muffuletta",
+        "nb": "Varm muffuletta",
+        "sv": "Varm muffuletta",
+        "fi": "Lämmin muffuletta"
+      },
+      "symbol": "wineglass.fill",
+      "address": "500 Chartres St, New Orleans, LA 70130",
+      "latitude": 29.9558596,
+      "longitude": -90.0650706,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "머풀레타를 차갑게 내는 옛 방식과 달리 따뜻하게 데워 낸다.",
+          "속에는 질 좋은 고기와 잘 만든 올리브 샐러드가 들어간다."
+        ],
+        "en": [
+          "The muffuletta is served warm, unlike the classic cold version.",
+          "It is filled with first-class meats and a well-made olive salad."
+        ],
+        "ja": [
+          "マフレッタは昔ながらの冷たい出し方と違い、温めて出す。",
+          "中には上等な肉と丁寧に作ったオリーブサラダが入る。"
+        ],
+        "zh-Hans": [
+          "穆夫莱塔三明治不像传统那样冷着吃，而是加热后端上。",
+          "里面夹的是上等肉品和做得很好的橄榄沙拉。"
+        ],
+        "zh-Hant": [
+          "穆夫萊塔三明治不像傳統那樣冷著吃，而是加熱後端上。",
+          "裡面夾的是上等肉品和做得很好的橄欖沙拉。"
+        ],
+        "th": [
+          "มัฟฟูเล็ตตาเสิร์ฟแบบอุ่น ต่างจากแบบดั้งเดิมที่เสิร์ฟเย็น",
+          "ไส้ในเป็นเนื้อชั้นดีและสลัดมะกอกที่ทำมาอย่างดี"
+        ],
+        "vi": [
+          "Bánh muffuletta được hâm nóng, khác với kiểu truyền thống ăn nguội.",
+          "Nhân bên trong là thịt nguội hảo hạng và salad ô liu làm khéo."
+        ],
+        "id": [
+          "Muffuletta disajikan hangat, berbeda dari versi klasik yang dingin.",
+          "Isinya daging olahan kelas satu dan salad zaitun yang dibuat dengan baik."
+        ],
+        "es": [
+          "La muffuletta se sirve caliente, a diferencia de la versión clásica fría.",
+          "Lleva embutidos de primera y una ensalada de aceitunas bien hecha."
+        ],
+        "fr": [
+          "La muffuletta est servie chaude, contrairement à la version classique froide.",
+          "Elle est garnie de charcuteries de premier choix et d'une salade d'olives bien faite."
+        ],
+        "it": [
+          "La muffuletta è servita calda, a differenza della classica versione fredda.",
+          "È farcita con salumi di prima scelta e un'insalata di olive ben fatta."
+        ],
+        "pt-BR": [
+          "A muffuletta é servida quente, ao contrário da versão clássica fria.",
+          "O recheio leva frios de primeira e uma salada de azeitonas bem-feita."
+        ],
+        "de": [
+          "Die Muffuletta kommt warm, anders als die klassische kalte Version.",
+          "Gefüllt ist sie mit erstklassigem Aufschnitt und gut gemachtem Olivensalat."
+        ],
+        "ru": [
+          "Маффулетту подают тёплой, а не холодной, как в классическом варианте.",
+          "Внутри — первоклассное мясо и хорошо приготовленный оливковый салат."
+        ],
+        "cs": [
+          "Muffuletta se podává teplá, na rozdíl od klasické studené verze.",
+          "Uvnitř jsou prvotřídní uzeniny a dobře udělaný olivový salát."
+        ],
+        "pl": [
+          "Muffulettę podaje się na ciepło, inaczej niż w klasycznej, zimnej wersji.",
+          "W środku są pierwszorzędne wędliny i dobrze zrobiona sałatka z oliwek."
+        ],
+        "el": [
+          "Η μουφουλέτα σερβίρεται ζεστή, σε αντίθεση με την κλασική κρύα εκδοχή.",
+          "Μέσα έχει αλλαντικά πρώτης ποιότητας και καλοφτιαγμένη σαλάτα ελιάς."
+        ],
+        "tr": [
+          "Muffuletta, klasik soğuk versiyonun aksine sıcak servis edilir.",
+          "İçinde birinci sınıf şarküteri ve özenle yapılmış zeytin salatası vardır."
+        ],
+        "nl": [
+          "De muffuletta wordt warm geserveerd, anders dan de klassieke koude versie.",
+          "Hij is belegd met eersteklas vleeswaren en een goed gemaakte olijvensalade."
+        ],
+        "da": [
+          "Muffulettaen serveres varm, i modsætning til den klassiske kolde udgave.",
+          "Den er fyldt med førsteklasses pålæg og en veltilberedt olivensalat."
+        ],
+        "nb": [
+          "Muffulettaen serveres varm, i motsetning til den klassiske kalde utgaven.",
+          "Den er fylt med førsteklasses pålegg og en godt laget olivensalat."
+        ],
+        "sv": [
+          "Muffulettan serveras varm, till skillnad från den klassiska kalla versionen.",
+          "Den är fylld med förstklassiga charkuterier och en välgjord olivsallad."
+        ],
+        "fi": [
+          "Muffuletta tarjotaan lämpimänä, toisin kuin perinteinen kylmä versio.",
+          "Täytteenä on ensiluokkaisia leikkeleitä ja huolella tehtyä oliivisalaattia."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-orleans/reviews/napoleon-house",
+        "https://nomenu.com/restaurants/napoleon-house"
+      ],
+      "city": {
+        "ko": "뉴올리언스",
+        "en": "New Orleans",
+        "ja": "ニューオーリンズ",
+        "zh-Hans": "新奥尔良",
+        "zh-Hant": "新奧爾良",
+        "th": "นิวออร์ลีนส์",
+        "vi": "New Orleans",
+        "id": "New Orleans",
+        "es": "Nueva Orleans",
+        "fr": "La Nouvelle-Orléans",
+        "it": "New Orleans",
+        "pt-BR": "Nova Orleans",
+        "de": "New Orleans",
+        "ru": "Новый Орлеан",
+        "cs": "New Orleans",
+        "pl": "Nowy Orlean",
+        "el": "Νέα Ορλεάνη",
+        "tr": "New Orleans",
+        "nl": "New Orleans",
+        "da": "New Orleans",
+        "nb": "New Orleans",
+        "sv": "New Orleans",
+        "fi": "New Orleans"
+      }
+    }
+  ]
+}
