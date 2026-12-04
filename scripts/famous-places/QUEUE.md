@@ -139,7 +139,7 @@
 
 ### 줄 D · 영어권
 - [x] 뉴욕 (new-york) — 2026-12-04 · 6곳
-- [ ] 런던 (london)
+- [x] 런던 (london) — 2026-12-04 · 7곳
 - [ ] 로스앤젤레스 (los-angeles)
 - [ ] 샌프란시스코 (san-francisco)
 - [ ] 시카고 (chicago)
