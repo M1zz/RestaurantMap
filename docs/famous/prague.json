@@ -1044,6 +1044,203 @@
         "https://prague.eu/en/objevujte/u-pinkasu-restaurant/",
         "https://expats.cz/czech-news/article/hopping-back-in-time-a-ranking-of-the-best-traditional-czech-pubs-in-prague"
       ]
+    },
+    {
+      "id": "prague-u-zlateho-tygra",
+      "language": "cs",
+      "name": {
+        "cs": "U Zlatého tygra",
+        "en": "U Zlatého tygra (The Golden Tiger)",
+        "ko": "우 즐라테호 티그라"
+      },
+      "city": {
+        "en": "Prague",
+        "ko": "프라하",
+        "cs": "Praha",
+        "ru": "Прага",
+        "pl": "Praga",
+        "el": "Πράγα",
+        "tr": "Prag",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "pt-BR": "Praga",
+        "de": "Prag",
+        "nl": "Praag",
+        "da": "Prag",
+        "nb": "Praha",
+        "sv": "Prag",
+        "fi": "Praha",
+        "ja": "プラハ",
+        "zh-Hans": "布拉格",
+        "zh-Hant": "布拉格",
+        "th": "ปราก",
+        "vi": "Praha",
+        "id": "Praha"
+      },
+      "cuisine": {
+        "ko": "체코 맥줏집",
+        "en": "Czech pub",
+        "ja": "チェコのビアホール",
+        "zh-Hans": "捷克啤酒馆",
+        "zh-Hant": "捷克啤酒館",
+        "th": "ผับเช็ก",
+        "vi": "Quán bia Séc",
+        "id": "Pub Ceko",
+        "es": "Cervecería checa",
+        "fr": "Brasserie tchèque",
+        "it": "Birreria ceca",
+        "pt-BR": "Cervejaria tcheca",
+        "de": "Tschechisches Bierlokal",
+        "ru": "Чешская пивная",
+        "cs": "Pivnice",
+        "pl": "Czeska piwiarnia",
+        "el": "Τσέχικη μπιραρία",
+        "tr": "Çek birahanesi",
+        "nl": "Tsjechisch bierlokaal",
+        "da": "Tjekkisk ølstue",
+        "nb": "Tsjekkisk ølstue",
+        "sv": "Tjeckisk ölstuga",
+        "fi": "Tšekkiläinen olutravintola"
+      },
+      "symbol": "mug.fill",
+      "address": "Husova 228/17, 110 00 Praha 1 – Staré Město",
+      "latitude": 50.0858358,
+      "longitude": 14.4180403,
+      "family": "drink",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {
+        "body": 2.5,
+        "dryness": 3.5,
+        "drinkAcidity": 1.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "필스너는 산뜻하고 깔끔하다.",
+          "안주로 내는 맥주 치즈는 양념에 재워 향이 짙다."
+        ],
+        "en": [
+          "The Pilsner is crisp.",
+          "The beer cheese served as a snack is marinated and fragrant."
+        ],
+        "ja": [
+          "ピルスナーはキレがあって爽やか。",
+          "つまみのビールチーズはマリネされていて香りが強い。"
+        ],
+        "zh-Hans": [
+          "比尔森啤酒清爽利落。",
+          "下酒的啤酒奶酪经过腌渍，香气浓郁。"
+        ],
+        "zh-Hant": [
+          "皮爾森啤酒清爽俐落。",
+          "下酒的啤酒起司經過醃漬，香氣濃郁。"
+        ],
+        "th": [
+          "เบียร์พิลส์เนอร์สดชื่นและสะอาดปาก",
+          "ชีสเบียร์ที่เสิร์ฟเป็นกับแกล้มหมักมาจนหอมกรุ่น"
+        ],
+        "vi": [
+          "Bia Pilsner giòn và sảng khoái.",
+          "Phô mai bia ăn kèm được ướp, thơm nồng."
+        ],
+        "id": [
+          "Pilsner-nya segar dan tegas.",
+          "Keju bir untuk camilan dimarinasi dan harum."
+        ],
+        "es": [
+          "La Pilsner es fresca y limpia.",
+          "El queso de cerveza que sirven de tapa va marinado y es aromático."
+        ],
+        "fr": [
+          "La Pilsner est vive et nette.",
+          "Le fromage à la bière servi en amuse-gueule est mariné et parfumé."
+        ],
+        "it": [
+          "La Pilsner è fresca e pulita.",
+          "Il formaggio alla birra servito come stuzzichino è marinato e profumato."
+        ],
+        "pt-BR": [
+          "A Pilsner é fresca e limpa.",
+          "O queijo de cerveja servido como petisco é marinado e aromático."
+        ],
+        "de": [
+          "Das Pilsner ist frisch und knackig.",
+          "Der Bierkäse als Snack ist mariniert und würzig duftend."
+        ],
+        "ru": [
+          "Пильзнер свежий и чистый на вкус.",
+          "Пивной сыр на закуску маринованный и ароматный."
+        ],
+        "cs": [
+          "Plzeň je svěží a čistá.",
+          "Pivní sýr k pivu je naložený a voňavý."
+        ],
+        "pl": [
+          "Pilzner jest rześki i czysty.",
+          "Ser piwny podawany jako przekąska jest marynowany i aromatyczny."
+        ],
+        "el": [
+          "Η Pilsner είναι δροσερή και καθαρή.",
+          "Το τυρί μπίρας που σερβίρεται για μεζέ είναι μαριναρισμένο και αρωματικό."
+        ],
+        "tr": [
+          "Pilsner'ı canlı ve temiz.",
+          "Meze olarak gelen bira peyniri marine edilmiş ve mis kokulu."
+        ],
+        "nl": [
+          "De pils is fris en strak.",
+          "De bierkaas als borrelhap is gemarineerd en geurig."
+        ],
+        "da": [
+          "Pilsneren er frisk og ren.",
+          "Ølosten, der serveres som snack, er marineret og duftende."
+        ],
+        "nb": [
+          "Pilsen er frisk og ren.",
+          "Ølosten som serveres som snacks er marinert og duftende."
+        ],
+        "sv": [
+          "Pilsnern är frisk och ren.",
+          "Ölosten som serveras som tilltugg är marinerad och doftande."
+        ],
+        "fi": [
+          "Pils on raikas ja puhdas.",
+          "Naposteltavaksi tarjottu oluttjuusto on marinoitu ja tuoksuva."
+        ]
+      },
+      "signature": {
+        "ko": "필스너 생맥주와 맥주 치즈",
+        "en": "Pilsner with beer cheese",
+        "ja": "ピルスナーとビールチーズ",
+        "zh-Hans": "比尔森啤酒配啤酒奶酪",
+        "zh-Hant": "皮爾森啤酒配啤酒起司",
+        "th": "พิลส์เนอร์กับชีสเบียร์",
+        "vi": "Bia Pilsner với phô mai bia",
+        "id": "Pilsner dengan keju bir",
+        "es": "Pilsner con queso de cerveza",
+        "fr": "Pilsner et fromage à la bière",
+        "it": "Pilsner con formaggio alla birra",
+        "pt-BR": "Pilsner com queijo de cerveja",
+        "de": "Pilsner mit Bierkäse",
+        "ru": "Пильзнер с пивным сыром",
+        "cs": "Plzeň a pivní sýr",
+        "pl": "Pilzner z serem piwnym",
+        "el": "Pilsner με τυρί μπίρας",
+        "tr": "Pilsner ve bira peyniri",
+        "nl": "Pils met bierkaas",
+        "da": "Pilsner med øloste",
+        "nb": "Pils med øloste",
+        "sv": "Pilsner med ölost",
+        "fi": "Pils ja oluttjuusto"
+      },
+      "sources": [
+        "https://www.avantgarde-prague.com/u-zlateho-tygra/",
+        "https://timeout.com/prague/bars-and-pubs/u-zlateho-tygra",
+        "https://prague.eu/en/objevujte/u-zlateho-tygra-beerhall",
+        "https://expats.cz/czech-news/article/hopping-back-in-time-a-ranking-of-the-best-traditional-czech-pubs-in-prague"
+      ]
     }
   ]
 }
