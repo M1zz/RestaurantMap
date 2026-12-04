@@ -1,0 +1,1159 @@
+{
+  "city": "jeju",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 33.4997805,
+    "longitude": 126.5312548
+  },
+  "places": [
+    {
+      "id": "jeju-sinjeju-bomal-kalguksu",
+      "language": "ko",
+      "name": {
+        "en": "Sinjeju Bomal Kalguksu",
+        "ko": "신제주보말칼국수 제주본점"
+      },
+      "city": {
+        "ko": "제주",
+        "en": "Jeju",
+        "ja": "済州",
+        "zh-Hans": "济州",
+        "zh-Hant": "濟州",
+        "th": "เชจู",
+        "vi": "Jeju",
+        "id": "Jeju",
+        "es": "Jeju",
+        "fr": "Jeju",
+        "it": "Jeju",
+        "pt-BR": "Jeju",
+        "de": "Jeju",
+        "ru": "Чеджу",
+        "cs": "Čedžu",
+        "pl": "Czedżu",
+        "el": "Τζετζού",
+        "tr": "Jeju",
+        "nl": "Jeju",
+        "da": "Jeju",
+        "nb": "Jeju",
+        "sv": "Jeju",
+        "fi": "Jeju"
+      },
+      "cuisine": {
+        "ko": "보말칼국수",
+        "en": "Sea snail knife-cut noodles (bomal kalguksu)",
+        "ja": "ボマルカルグクス（巻貝入り手打ち麺）",
+        "zh-Hans": "海螺刀切面",
+        "zh-Hant": "海螺刀切麵",
+        "th": "ก๋วยเตี๋ยวเส้นมีดหอยทะเล (โบมัลคัลกุกซู)",
+        "vi": "Mì cắt dao ốc biển (bomal kalguksu)",
+        "id": "Mi potong ala siput laut (bomal kalguksu)",
+        "es": "Fideos cortados a cuchillo con caracol de mar (bomal kalguksu)",
+        "fr": "Nouilles coupées au couteau aux bigorneaux (bomal kalguksu)",
+        "it": "Noodles tagliati a coltello con lumache di mare (bomal kalguksu)",
+        "pt-BR": "Macarrão cortado à faca com caramujo do mar (bomal kalguksu)",
+        "de": "Messergeschnittene Nudeln mit Meeresschnecken (Bomal-Kalguksu)",
+        "ru": "Лапша ручной нарезки с морскими улитками (помаль калькуксу)",
+        "cs": "Ručně krájené nudle s mořskými plži (bomal kalguksu)",
+        "pl": "Makaron krojony nożem ze ślimakami morskimi (bomal kalguksu)",
+        "el": "Χειροποίητα νουντλς με θαλασσινά σαλιγκάρια (μπομάλ καλγκούκσου)",
+        "tr": "Deniz salyangozlu bıçak kesme erişte (bomal kalguksu)",
+        "nl": "Met mes gesneden noedels met zeeslakken (bomal kalguksu)",
+        "da": "Knivskårne nudler med havsnegle (bomal kalguksu)",
+        "nb": "Knivskårne nudler med havsnegl (bomal kalguksu)",
+        "sv": "Knivskurna nudlar med havssnäckor (bomal kalguksu)",
+        "fi": "Veitsellä leikatut nuudelit merietanoilla (bomal kalguksu)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "제주특별자치도 제주시 선덕로5길 19",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "보말을 갈아 우려낸 국물이 진하다.",
+          "국물은 풍미가 깊고, 면은 미역과 파래를 넣어 직접 만든다.",
+          "면은 매일 반죽해 24시간 숙성한 뒤 주문 즉시 뽑는다."
+        ],
+        "en": [
+          "The broth, made from ground sea snails, is rich.",
+          "The broth has a deep flavour, and the noodles are made in-house with seaweed and green laver.",
+          "The dough is made daily, rested for 24 hours and cut to order."
+        ],
+        "ja": [
+          "巻貝（ボマル）をすりつぶして取ったスープは濃い。",
+          "スープは風味が深く、麺はワカメと青のりを練り込んだ自家製。",
+          "生地は毎日こね、24時間寝かせて注文ごとに麺にする。"
+        ],
+        "zh-Hans": [
+          "用磨碎的海螺熬出的汤头浓郁。",
+          "汤头风味深厚，面条加入海带芽和青海苔自制。",
+          "面团每天揉制，熟成24小时后点单现做。"
+        ],
+        "zh-Hant": [
+          "用磨碎的海螺熬出的湯頭濃郁。",
+          "湯頭風味深厚，麵條加入海帶芽和青海苔自製。",
+          "麵糰每天揉製，熟成24小時後點單現做。"
+        ],
+        "th": [
+          "น้ำซุปที่เคี่ยวจากหอยทะเลบดมีรสเข้มข้น",
+          "น้ำซุปรสลึกซึ้ง เส้นทำเองโดยผสมสาหร่ายวากาเมะและสาหร่ายเขียว",
+          "แป้งนวดทุกวัน พักไว้ 24 ชั่วโมง แล้วทำเส้นเมื่อสั่ง"
+        ],
+        "vi": [
+          "Nước dùng ninh từ ốc biển xay rất đậm đà.",
+          "Nước dùng có hương vị sâu, sợi mì tự làm có trộn rong biển và rong xanh.",
+          "Bột nhào mỗi ngày, ủ 24 giờ rồi cán sợi ngay khi có đơn."
+        ],
+        "id": [
+          "Kuahnya, dari siput laut yang digiling, terasa pekat.",
+          "Kuahnya beraroma dalam, dan mi dibuat sendiri dengan rumput laut dan ganggang hijau.",
+          "Adonan dibuat setiap hari, didiamkan 24 jam, lalu dipotong saat dipesan."
+        ],
+        "es": [
+          "El caldo, hecho con caracoles de mar molidos, es intenso.",
+          "El caldo tiene un sabor profundo y los fideos se hacen en casa con alga wakame y alga verde.",
+          "La masa se amasa a diario, reposa 24 horas y se corta al momento."
+        ],
+        "fr": [
+          "Le bouillon, tiré de bigorneaux broyés, est riche.",
+          "Le bouillon a une saveur profonde et les nouilles sont faites maison avec du wakamé et de la laitue de mer.",
+          "La pâte est pétrie chaque jour, repose 24 heures et est découpée à la commande."
+        ],
+        "it": [
+          "Il brodo, ricavato da lumache di mare macinate, è ricco.",
+          "Il brodo ha un sapore profondo e i noodles sono fatti in casa con alga wakame e alga verde.",
+          "L'impasto è fatto ogni giorno, riposa 24 ore e viene tagliato al momento."
+        ],
+        "pt-BR": [
+          "O caldo, feito de caramujos do mar moídos, é encorpado.",
+          "O caldo tem sabor profundo e o macarrão é feito na casa com alga wakame e alga verde.",
+          "A massa é feita todo dia, descansa 24 horas e é cortada na hora do pedido."
+        ],
+        "de": [
+          "Die Brühe aus gemahlenen Meeresschnecken ist kräftig.",
+          "Die Brühe schmeckt tief, und die Nudeln werden im Haus mit Wakame und Grünalgen gemacht.",
+          "Der Teig wird täglich geknetet, ruht 24 Stunden und wird auf Bestellung geschnitten."
+        ],
+        "ru": [
+          "Бульон из перемолотых морских улиток насыщенный.",
+          "У бульона глубокий вкус, лапшу делают сами, добавляя вакаме и зелёные водоросли.",
+          "Тесто замешивают каждый день, выдерживают 24 часа и нарезают под заказ."
+        ],
+        "cs": [
+          "Vývar z mletých mořských plžů je hutný.",
+          "Vývar má hlubokou chuť a nudle se dělají na místě s řasou wakame a zelenou řasou.",
+          "Těsto se zadělává denně, 24 hodin odpočívá a krájí se na objednávku."
+        ],
+        "pl": [
+          "Bulion z mielonych ślimaków morskich jest esencjonalny.",
+          "Bulion ma głęboki smak, a makaron robi się na miejscu z wakame i zielonymi algami.",
+          "Ciasto wyrabia się codziennie, leżakuje 24 godziny i kroi na zamówienie."
+        ],
+        "el": [
+          "Ο ζωμός από αλεσμένα θαλασσινά σαλιγκάρια είναι πλούσιος.",
+          "Ο ζωμός έχει βαθιά γεύση και τα νουντλς φτιάχνονται επιτόπου με φύκια γουακάμε και πράσινα φύκια.",
+          "Η ζύμη ζυμώνεται κάθε μέρα, ξεκουράζεται 24 ώρες και κόβεται κατά την παραγγελία."
+        ],
+        "tr": [
+          "Öğütülmüş deniz salyangozundan yapılan çorba yoğundur.",
+          "Çorbanın derin bir lezzeti var; erişte vakame ve yeşil yosunla dükkânda yapılıyor.",
+          "Hamur her gün yoğrulur, 24 saat dinlendirilir ve siparişte kesilir."
+        ],
+        "nl": [
+          "De bouillon van gemalen zeeslakken is krachtig.",
+          "De bouillon heeft een diepe smaak en de noedels worden zelf gemaakt met wakame en groene zeewier.",
+          "Het deeg wordt dagelijks gekneed, rust 24 uur en wordt op bestelling gesneden."
+        ],
+        "da": [
+          "Suppen af malede havsnegle er fyldig.",
+          "Suppen har en dyb smag, og nudlerne laves i huset med wakame og grønalger.",
+          "Dejen æltes dagligt, hviler i 24 timer og skæres ved bestilling."
+        ],
+        "nb": [
+          "Kraften av malte havsnegler er fyldig.",
+          "Kraften har en dyp smak, og nudlene lages i huset med wakame og grønnalger.",
+          "Deigen eltes daglig, hviler i 24 timer og skjæres ved bestilling."
+        ],
+        "sv": [
+          "Buljongen på malda havssnäckor är fyllig.",
+          "Buljongen har djup smak och nudlarna görs i huset med wakame och grönalger.",
+          "Degen knådas varje dag, vilar i 24 timmar och skärs vid beställning."
+        ],
+        "fi": [
+          "Jauhetuista merietanoista keitetty liemi on täyteläinen.",
+          "Liemessä on syvä maku, ja nuudelit tehdään itse wakamesta ja viherlevästä.",
+          "Taikina vaivataan päivittäin, se lepää 24 tuntia ja leikataan tilauksesta."
+        ]
+      },
+      "signature": {
+        "ko": "보말칼국수",
+        "en": "Bomal kalguksu (sea snail noodles)",
+        "ja": "ボマルカルグクス",
+        "zh-Hans": "海螺刀切面",
+        "zh-Hant": "海螺刀切麵",
+        "th": "โบมัลคัลกุกซู",
+        "vi": "Bomal kalguksu (mì ốc biển)",
+        "id": "Bomal kalguksu (mi siput laut)",
+        "es": "Bomal kalguksu (fideos con caracol de mar)",
+        "fr": "Bomal kalguksu (nouilles aux bigorneaux)",
+        "it": "Bomal kalguksu (noodles con lumache di mare)",
+        "pt-BR": "Bomal kalguksu (macarrão com caramujo)",
+        "de": "Bomal-Kalguksu (Meeresschnecken-Nudeln)",
+        "ru": "Помаль калькуксу (лапша с морскими улитками)",
+        "cs": "Bomal kalguksu (nudle s plži)",
+        "pl": "Bomal kalguksu (makaron ze ślimakami)",
+        "el": "Μπομάλ καλγκούκσου",
+        "tr": "Bomal kalguksu (salyangozlu erişte)",
+        "nl": "Bomal kalguksu (zeeslakkennoedels)",
+        "da": "Bomal kalguksu (havsneglenudler)",
+        "nb": "Bomal kalguksu (havsneglnudler)",
+        "sv": "Bomal kalguksu (snäcknudlar)",
+        "fi": "Bomal kalguksu (merietananuudelit)"
+      },
+      "sources": [
+        "https://www.jejusori.net/news/articleView.html?idxno=440576",
+        "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_300000000013079"
+      ]
+    },
+    {
+      "id": "jeju-songnim-banjeom",
+      "language": "ko",
+      "name": {
+        "en": "Songnim Banjeom",
+        "ko": "송림반점"
+      },
+      "city": {
+        "ko": "제주",
+        "en": "Jeju",
+        "ja": "済州",
+        "zh-Hans": "济州",
+        "zh-Hant": "濟州",
+        "th": "เชจู",
+        "vi": "Jeju",
+        "id": "Jeju",
+        "es": "Jeju",
+        "fr": "Jeju",
+        "it": "Jeju",
+        "pt-BR": "Jeju",
+        "de": "Jeju",
+        "ru": "Чеджу",
+        "cs": "Čedžu",
+        "pl": "Czedżu",
+        "el": "Τζετζού",
+        "tr": "Jeju",
+        "nl": "Jeju",
+        "da": "Jeju",
+        "nb": "Jeju",
+        "sv": "Jeju",
+        "fi": "Jeju"
+      },
+      "cuisine": {
+        "ko": "한국식 중화요리",
+        "en": "Korean-Chinese",
+        "ja": "韓国式中華",
+        "zh-Hans": "韩式中餐",
+        "zh-Hant": "韓式中餐",
+        "th": "อาหารจีนสไตล์เกาหลี",
+        "vi": "Món Hoa kiểu Hàn",
+        "id": "Masakan Tionghoa ala Korea",
+        "es": "Cocina chino-coreana",
+        "fr": "Cuisine sino-coréenne",
+        "it": "Cucina cino-coreana",
+        "pt-BR": "Culinária sino-coreana",
+        "de": "Koreanisch-chinesische Küche",
+        "ru": "Корейско-китайская кухня",
+        "cs": "Korejsko-čínská kuchyně",
+        "pl": "Kuchnia koreańsko-chińska",
+        "el": "Κορεατοκινέζικη κουζίνα",
+        "tr": "Kore usulü Çin mutfağı",
+        "nl": "Koreaans-Chinees",
+        "da": "Koreansk-kinesisk",
+        "nb": "Koreansk-kinesisk",
+        "sv": "Koreansk-kinesiskt",
+        "fi": "Korealais-kiinalainen"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "제주시 관덕로 2-1",
+      "latitude": 33.5124195,
+      "longitude": 126.5197383,
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "간짜장에 깻잎을 넣어 독특한 향이 난다.",
+          "간짜장은 짜지 않고 순하다.",
+          "해산물과 돼지고기가 넉넉하게 들었고 뒷맛이 칼칼하다.",
+          "제주산 돼지고기로 만든 탕수육은 육질이 쫀득하다."
+        ],
+        "en": [
+          "Perilla leaves go into the ganjjajang, giving it a distinctive aroma.",
+          "The ganjjajang is not salty and is mild.",
+          "It holds plenty of seafood and pork, with a peppery finish.",
+          "The sweet-and-sour pork, made with Jeju pork, is chewy."
+        ],
+        "ja": [
+          "カンチャジャンにエゴマの葉を入れ、独特の香りがある。",
+          "カンチャジャンはしょっぱくなく、まろやか。",
+          "海鮮と豚肉がたっぷり入り、後味はぴりっとする。",
+          "済州産豚肉を使うタンスユクは肉質がもっちりしている。"
+        ],
+        "zh-Hans": [
+          "干炸酱面里放了苏子叶，带有独特香气。",
+          "干炸酱面不咸，口味温和。",
+          "海鲜和猪肉放得足，余味微辣。",
+          "用济州猪肉做的糖醋肉，肉质有嚼劲。"
+        ],
+        "zh-Hant": [
+          "乾炸醬麵裡放了蘇子葉，帶有獨特香氣。",
+          "乾炸醬麵不鹹，口味溫和。",
+          "海鮮和豬肉放得足，餘味微辣。",
+          "用濟州豬肉做的糖醋肉，肉質有嚼勁。"
+        ],
+        "th": [
+          "ใส่ใบงาลงในคันจาจัง ทำให้มีกลิ่นหอมเฉพาะตัว",
+          "คันจาจังไม่เค็มและรสอ่อนโยน",
+          "ใส่อาหารทะเลและหมูมาเยอะ รสท้ายเผ็ดเล็กน้อย",
+          "หมูเปรี้ยวหวานที่ใช้หมูเชจูมีเนื้อหนึบ"
+        ],
+        "vi": [
+          "Ganjjajang có thêm lá tía tô Hàn nên mang mùi thơm đặc biệt.",
+          "Ganjjajang không mặn, vị dịu.",
+          "Có nhiều hải sản và thịt heo, hậu vị hơi cay.",
+          "Thịt heo chua ngọt làm từ heo Jeju có thớ thịt dai."
+        ],
+        "id": [
+          "Daun perilla dimasukkan ke ganjjajang sehingga aromanya khas.",
+          "Ganjjajang-nya tidak asin dan lembut.",
+          "Berisi banyak makanan laut dan babi, dengan rasa akhir yang sedikit pedas.",
+          "Babi asam manis dari daging babi Jeju bertekstur kenyal."
+        ],
+        "es": [
+          "El ganjjajang lleva hojas de perilla, que le dan un aroma peculiar.",
+          "El ganjjajang no es salado y resulta suave.",
+          "Lleva abundante marisco y cerdo, con un final picantito.",
+          "El cerdo agridulce, con cerdo de Jeju, tiene una carne firme y elástica."
+        ],
+        "fr": [
+          "Le ganjjajang contient des feuilles de périlla qui lui donnent un parfum particulier.",
+          "Le ganjjajang n'est pas salé et reste doux.",
+          "Il contient beaucoup de fruits de mer et de porc, avec une finale relevée.",
+          "Le porc aigre-doux, au porc de Jeju, a une chair ferme et élastique."
+        ],
+        "it": [
+          "Nel ganjjajang vanno foglie di perilla, che danno un profumo particolare.",
+          "Il ganjjajang non è salato ed è delicato.",
+          "Contiene molti frutti di mare e maiale, con un finale piccantino.",
+          "Il maiale in agrodolce, con maiale di Jeju, ha una carne soda ed elastica."
+        ],
+        "pt-BR": [
+          "O ganjjajang leva folhas de perila, o que lhe dá um aroma peculiar.",
+          "O ganjjajang não é salgado e é suave.",
+          "Leva bastante frutos do mar e porco, com final levemente picante.",
+          "O porco agridoce, feito com porco de Jeju, tem carne firme e elástica."
+        ],
+        "de": [
+          "Ins Ganjjajang kommen Perillablätter, die ihm ein eigenes Aroma geben.",
+          "Das Ganjjajang ist nicht salzig, sondern mild.",
+          "Es enthält reichlich Meeresfrüchte und Schweinefleisch, mit leicht scharfem Abgang.",
+          "Das süßsaure Schweinefleisch aus Jeju-Schwein ist bissfest."
+        ],
+        "ru": [
+          "В канчжачжан добавляют листья периллы, отчего появляется особый аромат.",
+          "Канчжачжан не солёный и мягкий на вкус.",
+          "Много морепродуктов и свинины, послевкусие слегка острое.",
+          "Свинина в кисло-сладком соусе из чеджуской свинины упругая."
+        ],
+        "cs": [
+          "Do ganjjajangu se dávají listy perily, což mu dodává zvláštní vůni.",
+          "Ganjjajang není slaný a je jemný.",
+          "Je v něm hodně mořských plodů a vepřového, dochuť je lehce pálivá.",
+          "Sladkokyselé vepřové z jedžuského masa je pevné a pružné."
+        ],
+        "pl": [
+          "Do ganjjajangu dodaje się liście perilli, co daje wyjątkowy aromat.",
+          "Ganjjajang nie jest słony, jest łagodny.",
+          "Jest w nim dużo owoców morza i wieprzowiny, a posmak lekko pikantny.",
+          "Wieprzowina w słodko-kwaśnym sosie z wieprzowiny z Czedżu jest sprężysta."
+        ],
+        "el": [
+          "Στο γκαντζατζάνγκ μπαίνουν φύλλα περίλλας που του δίνουν ιδιαίτερο άρωμα.",
+          "Το γκαντζατζάνγκ δεν είναι αλμυρό, είναι ήπιο.",
+          "Έχει άφθονα θαλασσινά και χοιρινό, με ελαφρώς πικάντικη επίγευση.",
+          "Το γλυκόξινο χοιρινό, από χοιρινό της Τζετζού, είναι μαστιχωτό."
+        ],
+        "tr": [
+          "Ganjjajang'a perilla yaprağı katılıyor; bu ona kendine özgü bir koku veriyor.",
+          "Ganjjajang tuzlu değil, yumuşak.",
+          "Bol deniz ürünü ve domuz eti var; ağızda hafif acı bir tat bırakıyor.",
+          "Jeju domuzuyla yapılan tatlı-ekşi domuz etinin dokusu çiğnemeli."
+        ],
+        "nl": [
+          "In de ganjjajang gaan perillabladeren, wat een eigen aroma geeft.",
+          "De ganjjajang is niet zout en mild.",
+          "Er zit veel zeevruchten en varkensvlees in, met een licht pittige afdronk.",
+          "Het zoetzure varkensvlees van Jeju-varken is stevig en veerkrachtig."
+        ],
+        "da": [
+          "Ganjjajang tilsættes perillablade, som giver en særlig duft.",
+          "Ganjjajang er ikke salt, men mild.",
+          "Der er rigeligt med skaldyr og svinekød, med en let skarp eftersmag.",
+          "Det sursøde svinekød af Jeju-gris er fast og sejt."
+        ],
+        "nb": [
+          "Ganjjajang får perillablader, som gir en særegen duft.",
+          "Ganjjajang er ikke salt, men mild.",
+          "Det er rikelig med sjømat og svinekjøtt, med en lett skarp ettersmak.",
+          "Det sursøte svinekjøttet av Jeju-gris er fast og seigt."
+        ],
+        "sv": [
+          "Ganjjajang får perillablad, vilket ger en egen doft.",
+          "Ganjjajang är inte salt utan mild.",
+          "Den har gott om skaldjur och fläsk, med en lätt het eftersmak.",
+          "Det sötsura fläsket av Jejugris är fast och segt."
+        ],
+        "fi": [
+          "Ganjjajangiin lisätään perillanlehtiä, mikä antaa omaleimaisen tuoksun.",
+          "Ganjjajang ei ole suolainen vaan mieto.",
+          "Siinä on runsaasti mereneläviä ja sianlihaa, ja jälkimaku on hieman tulinen.",
+          "Jejun sianlihasta tehty hapanimelä porsas on sitkeän kimmoisaa."
+        ]
+      },
+      "signature": {
+        "ko": "간짜장",
+        "en": "Ganjjajang (black bean noodles)",
+        "ja": "カンチャジャン",
+        "zh-Hans": "干炸酱面",
+        "zh-Hant": "乾炸醬麵",
+        "th": "คันจาจัง (บะหมี่ซอสถั่วดำ)",
+        "vi": "Ganjjajang (mì tương đen)",
+        "id": "Ganjjajang (mi saus kacang hitam)",
+        "es": "Ganjjajang (fideos con salsa de soja negra)",
+        "fr": "Ganjjajang (nouilles sauce soja noire)",
+        "it": "Ganjjajang (noodles in salsa di soia nera)",
+        "pt-BR": "Ganjjajang (macarrão com molho de soja preta)",
+        "de": "Ganjjajang (Nudeln mit schwarzer Bohnensauce)",
+        "ru": "Канчжачжан (лапша с соусом из чёрных бобов)",
+        "cs": "Ganjjajang (nudle s omáčkou z černých bobů)",
+        "pl": "Ganjjajang (makaron z sosem z czarnej soi)",
+        "el": "Γκαντζατζάνγκ (νουντλς με σάλτσα μαύρης σόγιας)",
+        "tr": "Ganjjajang (siyah fasulye soslu erişte)",
+        "nl": "Ganjjajang (noedels met zwartebonensaus)",
+        "da": "Ganjjajang (nudler med sort bønnesauce)",
+        "nb": "Ganjjajang (nudler med svart bønnesaus)",
+        "sv": "Ganjjajang (nudlar med svartbönssås)",
+        "fi": "Ganjjajang (mustapapukastikenuudelit)"
+      },
+      "sources": [
+        "https://www.khan.co.kr/article/202112070900001",
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ff23f866-307f-4042-84c3-b7809cf9d46e",
+        "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012808"
+      ]
+    },
+    {
+      "id": "jeju-donsadon",
+      "language": "ko",
+      "name": {
+        "en": "Donsadon",
+        "ko": "돈사돈 본점"
+      },
+      "city": {
+        "ko": "제주",
+        "en": "Jeju",
+        "ja": "済州",
+        "zh-Hans": "济州",
+        "zh-Hant": "濟州",
+        "th": "เชจู",
+        "vi": "Jeju",
+        "id": "Jeju",
+        "es": "Jeju",
+        "fr": "Jeju",
+        "it": "Jeju",
+        "pt-BR": "Jeju",
+        "de": "Jeju",
+        "ru": "Чеджу",
+        "cs": "Čedžu",
+        "pl": "Czedżu",
+        "el": "Τζετζού",
+        "tr": "Jeju",
+        "nl": "Jeju",
+        "da": "Jeju",
+        "nb": "Jeju",
+        "sv": "Jeju",
+        "fi": "Jeju"
+      },
+      "cuisine": {
+        "ko": "흑돼지 구이",
+        "en": "Black pork barbecue",
+        "ja": "黒豚焼肉",
+        "zh-Hans": "黑猪肉烤肉",
+        "zh-Hant": "黑豬肉燒烤",
+        "th": "หมูดำย่าง",
+        "vi": "Thịt heo đen nướng",
+        "id": "Barbekyu babi hitam",
+        "es": "Barbacoa de cerdo negro",
+        "fr": "Grillades de porc noir",
+        "it": "Grigliata di maiale nero",
+        "pt-BR": "Churrasco de porco preto",
+        "de": "Grill vom schwarzen Schwein",
+        "ru": "Барбекю из чёрной свинины",
+        "cs": "Grilované černé vepřové",
+        "pl": "Grillowana czarna wieprzowina",
+        "el": "Ψητό μαύρο χοιρινό",
+        "tr": "Siyah domuz ızgarası",
+        "nl": "Zwart varken van de grill",
+        "da": "Grillet sort svinekød",
+        "nb": "Grillet svart svin",
+        "sv": "Grillat svart fläsk",
+        "fi": "Grillattu musta sianliha"
+      },
+      "symbol": "flame.fill",
+      "address": "제주특별자치도 제주시 우평로 19",
+      "latitude": 33.4793976,
+      "longitude": 126.4656448,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "근고기로 육즙이 풍부한 목살과 오겹살을 함께 맛본다.",
+          "연탄불이 불향을 입히고 숯불보다 고기를 부드럽게 한다.",
+          "육즙 많은 고기와 멜젓이 잘 어울린다.",
+          "오겹살은 쫄깃하고 탱탱하며 맛이 깔끔하다."
+        ],
+        "en": [
+          "Sold by weight, the cut combines juicy pork neck and five-layer belly.",
+          "The coal briquette fire adds a smoky aroma and makes the meat softer than charcoal does.",
+          "The juicy meat pairs well with meljeot, salted anchovy sauce.",
+          "The five-layer belly is chewy, springy and clean-tasting."
+        ],
+        "ja": [
+          "量り売りの肉で、肉汁たっぷりの肩ロースと皮付き五枚肉を一緒に味わう。",
+          "練炭の火が香ばしさを付け、炭火より肉を柔らかくする。",
+          "肉汁の多い肉とメルジョッ（イワシの塩辛）がよく合う。",
+          "五枚肉はもちもちと弾力があり、すっきりした味。"
+        ],
+        "zh-Hans": [
+          "按斤卖的肉里有多汁的猪颈肉和带皮五花肉，可一起品尝。",
+          "蜂窝煤火给肉添上烟火香，比炭火烤得更嫩。",
+          "多汁的猪肉和鳀鱼酱（멜젓）很搭。",
+          "带皮五花肉有嚼劲又弹牙，味道干净。"
+        ],
+        "zh-Hant": [
+          "按斤賣的肉裡有多汁的豬頸肉和帶皮五花肉，可一起品嚐。",
+          "蜂窩煤火給肉添上煙火香，比炭火烤得更嫩。",
+          "多汁的豬肉和鯷魚醬（멜젓）很搭。",
+          "帶皮五花肉有嚼勁又彈牙，味道乾淨。"
+        ],
+        "th": [
+          "หมูชั่งน้ำหนักขายมีทั้งสันคอและหมูสามชั้นติดหนังที่ฉ่ำน้ำ",
+          "เตาถ่านอัดเพิ่มกลิ่นควันและทำให้เนื้อนุ่มกว่าย่างถ่านไม้",
+          "เนื้อฉ่ำน้ำเข้ากันดีกับเมลจอด (ปลากะตักหมักเกลือ)",
+          "หมูสามชั้นติดหนังหนึบ เด้ง และรสสะอาด"
+        ],
+        "vi": [
+          "Thịt bán theo cân gồm cả nạc vai và ba chỉ có bì, đều mọng nước.",
+          "Lửa than tổ ong tạo mùi khói và làm thịt mềm hơn nướng than hoa.",
+          "Thịt nhiều nước rất hợp với meljeot (mắm cá cơm).",
+          "Ba chỉ có bì dai, săn chắc và vị thanh."
+        ],
+        "id": [
+          "Daging yang dijual per berat menggabungkan leher dan perut babi berkulit yang juicy.",
+          "Api briket memberi aroma asap dan membuat daging lebih empuk dibanding arang.",
+          "Daging yang juicy cocok dengan meljeot, saus ikan teri asin.",
+          "Perut babi berkulitnya kenyal, padat, dan rasanya bersih."
+        ],
+        "es": [
+          "Se vende al peso y combina cuello y panceta con piel, ambos jugosos.",
+          "El fuego de briquetas da aroma ahumado y deja la carne más tierna que el carbón.",
+          "La carne jugosa casa bien con el meljeot, salsa de anchoa salada.",
+          "La panceta con piel es elástica, firme y de sabor limpio."
+        ],
+        "fr": [
+          "Vendue au poids, la viande associe échine et poitrine avec couenne, toutes deux juteuses.",
+          "Le feu de briquettes donne un parfum fumé et rend la viande plus tendre que le charbon de bois.",
+          "La viande juteuse s'accorde bien avec le meljeot, sauce d'anchois salés.",
+          "La poitrine avec couenne est élastique, ferme et nette en bouche."
+        ],
+        "it": [
+          "Venduta a peso, unisce coppa e pancetta con cotenna, entrambe succose.",
+          "Il fuoco di bricchette dà aroma affumicato e rende la carne più tenera della brace di carbone.",
+          "La carne succosa si sposa bene con il meljeot, salsa di acciughe salate.",
+          "La pancetta con cotenna è elastica, soda e dal gusto pulito."
+        ],
+        "pt-BR": [
+          "Vendida no peso, junta pescoço e barriga com pele, ambos suculentos.",
+          "O fogo de briquete dá aroma defumado e deixa a carne mais macia que o carvão.",
+          "A carne suculenta combina com meljeot, molho de anchova salgada.",
+          "A barriga com pele é elástica, firme e de sabor limpo."
+        ],
+        "de": [
+          "Nach Gewicht verkauft, kommen saftiger Nacken und Bauch mit Schwarte zusammen auf den Tisch.",
+          "Das Brikettfeuer gibt Röstaroma und macht das Fleisch zarter als Holzkohle.",
+          "Das saftige Fleisch passt gut zu Meljeot, gesalzener Sardellensauce.",
+          "Der Bauch mit Schwarte ist bissfest, prall und klar im Geschmack."
+        ],
+        "ru": [
+          "Мясо продают на вес: сочная шейка и грудинка с кожей вместе.",
+          "Огонь угольных брикетов даёт аромат дымка и делает мясо мягче, чем древесный уголь.",
+          "Сочное мясо хорошо сочетается с мельчжот — солёным соусом из анчоусов.",
+          "Грудинка с кожей упругая, плотная и с чистым вкусом."
+        ],
+        "cs": [
+          "Maso na váhu spojuje šťavnatou krkovičku a bůček s kůží.",
+          "Oheň z briket dodá kouřové aroma a maso je měkčí než na dřevěném uhlí.",
+          "Šťavnaté maso se dobře hodí k meljeotu, solené ančovičkové omáčce.",
+          "Bůček s kůží je pružný, pevný a čisté chuti."
+        ],
+        "pl": [
+          "Mięso na wagę łączy soczystą karkówkę i boczek ze skórą.",
+          "Ogień z brykietów nadaje dymny aromat i zmiękcza mięso bardziej niż węgiel drzewny.",
+          "Soczyste mięso dobrze pasuje do meljeot, solonego sosu z sardeli.",
+          "Boczek ze skórą jest sprężysty, jędrny i o czystym smaku."
+        ],
+        "el": [
+          "Πωλείται με το βάρος και συνδυάζει ζουμερό σβέρκο και πανσέτα με πέτσα.",
+          "Η φωτιά από μπρικέτες δίνει καπνιστό άρωμα και κάνει το κρέας πιο μαλακό απ' ό,τι τα κάρβουνα.",
+          "Το ζουμερό κρέας ταιριάζει με το μελτζότ, σάλτσα από αλατισμένο γαύρο.",
+          "Η πανσέτα με πέτσα είναι μαστιχωτή, σφιχτή και με καθαρή γεύση."
+        ],
+        "tr": [
+          "Tartıyla satılan ette sulu boyun ve derili göğüs bir arada.",
+          "Briket ateşi is kokusu verir ve eti odun kömüründen daha yumuşak yapar.",
+          "Sulu et, tuzlu hamsi sosu meljeot ile iyi gidiyor.",
+          "Derili göğüs eti çiğnemeli, diri ve temiz tatlı."
+        ],
+        "nl": [
+          "Per gewicht verkocht: sappige nek en buik met zwoerd samen.",
+          "Het brikettenvuur geeft een rokerig aroma en maakt het vlees malser dan houtskool.",
+          "Het sappige vlees past goed bij meljeot, gezouten ansjovissaus.",
+          "De buik met zwoerd is veerkrachtig, stevig en zuiver van smaak."
+        ],
+        "da": [
+          "Solgt efter vægt: saftig nakke og flæsk med svær sammen.",
+          "Brikettilden giver røgaroma og gør kødet mørere end trækul.",
+          "Det saftige kød passer godt til meljeot, saltet ansjossauce.",
+          "Flæsket med svær er sejt, spændstigt og rent i smagen."
+        ],
+        "nb": [
+          "Solgt etter vekt: saftig nakke og flesk med svor sammen.",
+          "Brikettilden gir røykaroma og gjør kjøttet mørere enn trekull.",
+          "Det saftige kjøttet passer godt til meljeot, saltet ansjossaus.",
+          "Fleskene med svor er seige, spenstige og rene i smaken."
+        ],
+        "sv": [
+          "Säljs efter vikt: saftig nacke och sida med svål tillsammans.",
+          "Brikettelden ger rökarom och gör köttet mörare än träkol.",
+          "Det saftiga köttet passar bra med meljeot, saltad ansjovissås.",
+          "Sidfläsket med svål är segt, spänstigt och rent i smaken."
+        ],
+        "fi": [
+          "Painon mukaan myytävässä lihassa on mehukasta niskaa ja kamarallista kylkeä yhdessä.",
+          "Brikettituli antaa savuisen aromin ja tekee lihasta mureampaa kuin puuhiili.",
+          "Mehukas liha sopii hyvin meljeotin, suolatun sardellikastikkeen, kanssa.",
+          "Kamarallinen kylki on sitkeä, kimmoisa ja puhtaan makuinen."
+        ]
+      },
+      "signature": {
+        "ko": "흑돼지 근고기(목살·오겹살)",
+        "en": "Black pork by weight (neck and belly)",
+        "ja": "黒豚の量り売り（肩ロース・五枚肉）",
+        "zh-Hans": "按斤卖的黑猪肉（颈肉·五花）",
+        "zh-Hant": "按斤賣的黑豬肉（頸肉·五花）",
+        "th": "หมูดำชั่งน้ำหนัก (สันคอ·สามชั้น)",
+        "vi": "Heo đen bán theo cân (nạc vai·ba chỉ)",
+        "id": "Babi hitam per berat (leher·perut)",
+        "es": "Cerdo negro al peso (cuello y panceta)",
+        "fr": "Porc noir au poids (échine et poitrine)",
+        "it": "Maiale nero a peso (coppa e pancetta)",
+        "pt-BR": "Porco preto no peso (pescoço e barriga)",
+        "de": "Schwarzes Schwein nach Gewicht (Nacken und Bauch)",
+        "ru": "Чёрная свинина на вес (шейка и грудинка)",
+        "cs": "Černé vepřové na váhu (krkovička a bůček)",
+        "pl": "Czarna wieprzowina na wagę (karkówka i boczek)",
+        "el": "Μαύρο χοιρινό με το βάρος (σβέρκος και πανσέτα)",
+        "tr": "Tartıyla siyah domuz (boyun ve göğüs)",
+        "nl": "Zwart varken per gewicht (nek en buik)",
+        "da": "Sort gris efter vægt (nakke og flæsk)",
+        "nb": "Svart svin etter vekt (nakke og flesk)",
+        "sv": "Svart gris efter vikt (nacke och sida)",
+        "fi": "Musta porsas painon mukaan (niska ja kylki)"
+      },
+      "sources": [
+        "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020104",
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=c9e870fa-a168-4153-b4b3-cd1602a3ca76",
+        "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d6b8c2a5-c4c1-4370-9ebc-6509a1372c58"
+      ]
+    },
+    {
+      "id": "jeju-jamae-guksu",
+      "language": "ko",
+      "name": {
+        "en": "Jamae Guksu",
+        "ko": "자매국수"
+      },
+      "city": {
+        "ko": "제주",
+        "en": "Jeju",
+        "ja": "済州",
+        "zh-Hans": "济州",
+        "zh-Hant": "濟州",
+        "th": "เชจู",
+        "vi": "Jeju",
+        "id": "Jeju",
+        "es": "Jeju",
+        "fr": "Jeju",
+        "it": "Jeju",
+        "pt-BR": "Jeju",
+        "de": "Jeju",
+        "ru": "Чеджу",
+        "cs": "Čedžu",
+        "pl": "Czedżu",
+        "el": "Τζετζού",
+        "tr": "Jeju",
+        "nl": "Jeju",
+        "da": "Jeju",
+        "nb": "Jeju",
+        "sv": "Jeju",
+        "fi": "Jeju"
+      },
+      "cuisine": {
+        "ko": "고기국수",
+        "en": "Pork noodle soup (gogi-guksu)",
+        "ja": "コギグクス（豚肉入り麺）",
+        "zh-Hans": "猪肉汤面（肉面）",
+        "zh-Hant": "豬肉湯麵（肉麵）",
+        "th": "ก๋วยเตี๋ยวหมูเชจู (โกกีกุกซู)",
+        "vi": "Mì thịt heo (gogi-guksu)",
+        "id": "Mi kuah babi (gogi-guksu)",
+        "es": "Fideos en caldo de cerdo (gogi-guksu)",
+        "fr": "Nouilles au bouillon de porc (gogi-guksu)",
+        "it": "Noodles in brodo di maiale (gogi-guksu)",
+        "pt-BR": "Macarrão em caldo de porco (gogi-guksu)",
+        "de": "Nudelsuppe mit Schweinefleisch (Gogi-Guksu)",
+        "ru": "Лапша со свининой (коги-куксу)",
+        "cs": "Nudlová polévka s vepřovým (gogi-guksu)",
+        "pl": "Zupa z makaronem i wieprzowiną (gogi-guksu)",
+        "el": "Νουντλς σε ζωμό χοιρινού (γκόγκι-γκούκσου)",
+        "tr": "Domuz etli erişte çorbası (gogi-guksu)",
+        "nl": "Noedelsoep met varkensvlees (gogi-guksu)",
+        "da": "Nudelsuppe med svinekød (gogi-guksu)",
+        "nb": "Nudelsuppe med svinekjøtt (gogi-guksu)",
+        "sv": "Nudelsoppa med fläskkött (gogi-guksu)",
+        "fi": "Sianlihanuudelikeitto (gogi-guksu)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "제주특별자치도 제주시 항골남길 46",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "noodleBite": 4.0,
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "돼지 뼈를 우려낸 진한 육수와 쫄깃한 면발이 특징이다.",
+          "치자로 물들인 노란 면이 눈에 띈다.",
+          "고기국수 육수는 담백하고 깔끔하면서 구수하고, 돔베고기는 쫄깃하다."
+        ],
+        "en": [
+          "It is known for a rich pork-bone broth and chewy noodles.",
+          "The noodles are yellow, coloured with gardenia.",
+          "The noodle broth is light, clean and savoury, and the sliced boiled pork (dombe-gogi) is chewy."
+        ],
+        "ja": [
+          "豚骨を煮出した濃いスープともちもちの麺が特徴。",
+          "クチナシで色付けした黄色い麺が目を引く。",
+          "コギグクスのスープはあっさりすっきりで香ばしく、トンベコギ（ゆで豚）はもちもち。"
+        ],
+        "zh-Hans": [
+          "以猪骨熬出的浓汤和筋道的面条为特色。",
+          "用栀子染成的黄色面条很显眼。",
+          "肉面汤清淡干净又醇香，砧板白切肉（돔베고기）有嚼劲。"
+        ],
+        "zh-Hant": [
+          "以豬骨熬出的濃湯和筋道的麵條為特色。",
+          "用梔子染成的黃色麵條很顯眼。",
+          "肉麵湯清淡乾淨又醇香，砧板白切肉（돔베고기）有嚼勁。"
+        ],
+        "th": [
+          "จุดเด่นคือน้ำซุปกระดูกหมูเข้มข้นและเส้นหนึบ",
+          "เส้นสีเหลืองย้อมด้วยลูกพุดสะดุดตา",
+          "น้ำซุปโกกีกุกซูกลมกล่อม สะอาด และหอม ส่วนหมูต้มสไลซ์ (ทมเบโกกี) หนึบ"
+        ],
+        "vi": [
+          "Đặc trưng là nước dùng xương heo đậm và sợi mì dai.",
+          "Sợi mì màu vàng nhuộm bằng quả dành dành rất bắt mắt.",
+          "Nước dùng mì thịt thanh, sạch vị mà vẫn thơm bùi; thịt luộc thái (dombe-gogi) dai."
+        ],
+        "id": [
+          "Cirinya kaldu tulang babi yang pekat dan mi yang kenyal.",
+          "Minya berwarna kuning dari buah kacapiring.",
+          "Kuah gogi-guksu ringan, bersih, dan gurih, sedangkan babi rebus iris (dombe-gogi) kenyal."
+        ],
+        "es": [
+          "Destaca por su caldo intenso de hueso de cerdo y sus fideos elásticos.",
+          "Los fideos son amarillos, teñidos con gardenia.",
+          "El caldo es ligero, limpio y sabroso, y el cerdo hervido en lonchas (dombe-gogi) es elástico."
+        ],
+        "fr": [
+          "On le connaît pour son bouillon d'os de porc corsé et ses nouilles élastiques.",
+          "Les nouilles sont jaunes, colorées au gardénia.",
+          "Le bouillon est léger, net et savoureux, et le porc bouilli tranché (dombe-gogi) est élastique."
+        ],
+        "it": [
+          "Si distingue per il brodo intenso di ossa di maiale e i noodles elastici.",
+          "I noodles sono gialli, colorati con la gardenia.",
+          "Il brodo è leggero, pulito e saporito, e il maiale bollito a fette (dombe-gogi) è elastico."
+        ],
+        "pt-BR": [
+          "Destaca-se pelo caldo encorpado de osso de porco e pelo macarrão elástico.",
+          "O macarrão é amarelo, tingido com gardênia.",
+          "O caldo é leve, limpo e saboroso, e o porco cozido fatiado (dombe-gogi) é elástico."
+        ],
+        "de": [
+          "Typisch sind die kräftige Schweineknochenbrühe und die bissfesten Nudeln.",
+          "Die Nudeln sind mit Gardenie gelb gefärbt.",
+          "Die Brühe ist leicht, klar und würzig, das gekochte Schweinefleisch in Scheiben (Dombe-Gogi) bissfest."
+        ],
+        "ru": [
+          "Отличается насыщенным бульоном на свиных костях и упругой лапшой.",
+          "Лапша жёлтая — её окрашивают гарденией.",
+          "Бульон лёгкий, чистый и насыщенный, а нарезанная варёная свинина (томбе-коги) упругая."
+        ],
+        "cs": [
+          "Typický je hutný vývar z vepřových kostí a pružné nudle.",
+          "Nudle jsou žluté, barvené gardénií.",
+          "Vývar je lehký, čistý a chutný, plátky vařeného vepřového (dombe-gogi) jsou pružné."
+        ],
+        "pl": [
+          "Wyróżnia się esencjonalnym bulionem z kości wieprzowych i sprężystym makaronem.",
+          "Makaron jest żółty, barwiony gardenią.",
+          "Bulion jest lekki, czysty i aromatyczny, a plastry gotowanej wieprzowiny (dombe-gogi) sprężyste."
+        ],
+        "el": [
+          "Ξεχωρίζει για τον πλούσιο ζωμό από χοιρινά κόκαλα και τα μαστιχωτά νουντλς.",
+          "Τα νουντλς είναι κίτρινα, βαμμένα με γαρδένια.",
+          "Ο ζωμός είναι ελαφρύς, καθαρός και γευστικός, και το βραστό χοιρινό σε φέτες (ντόμπε-γκόγκι) μαστιχωτό."
+        ],
+        "tr": [
+          "Yoğun domuz kemiği suyu ve çiğnemeli eriştesiyle bilinir.",
+          "Erişteler gardenyayla sarıya boyanmış.",
+          "Çorba hafif, temiz ve lezzetli; dilimlenmiş haşlanmış domuz (dombe-gogi) çiğnemeli."
+        ],
+        "nl": [
+          "Kenmerkend zijn de krachtige bouillon van varkensbotten en de stevige noedels.",
+          "De noedels zijn geel gekleurd met gardenia.",
+          "De bouillon is licht, zuiver en hartig, en het gekookte varkensvlees in plakken (dombe-gogi) is stevig."
+        ],
+        "da": [
+          "Kendt for fyldig suppe på svineben og seje nudler.",
+          "Nudlerne er gule, farvet med gardenia.",
+          "Suppen er let, ren og smagfuld, og det kogte svinekød i skiver (dombe-gogi) er sejt."
+        ],
+        "nb": [
+          "Kjent for fyldig kraft på svinebein og seige nudler.",
+          "Nudlene er gule, farget med gardenia.",
+          "Kraften er lett, ren og smakfull, og det kokte svinekjøttet i skiver (dombe-gogi) er seigt."
+        ],
+        "sv": [
+          "Känd för fyllig buljong på grisben och sega nudlar.",
+          "Nudlarna är gula, färgade med gardenia.",
+          "Buljongen är lätt, ren och smakrik, och det kokta fläsket i skivor (dombe-gogi) är segt."
+        ],
+        "fi": [
+          "Tunnetaan täyteläisestä sianluuliemestä ja sitkeistä nuudeleista.",
+          "Nuudelit on värjätty keltaisiksi gardenialla.",
+          "Liemi on kevyt, puhdas ja maukas, ja viipaloitu keitetty porsas (dombe-gogi) on sitkeää."
+        ]
+      },
+      "signature": {
+        "ko": "고기국수",
+        "en": "Gogi-guksu (pork noodle soup)",
+        "ja": "コギグクス",
+        "zh-Hans": "猪肉汤面",
+        "zh-Hant": "豬肉湯麵",
+        "th": "โกกีกุกซู (ก๋วยเตี๋ยวหมู)",
+        "vi": "Gogi-guksu (mì thịt heo)",
+        "id": "Gogi-guksu (mi kuah babi)",
+        "es": "Gogi-guksu (fideos con cerdo)",
+        "fr": "Gogi-guksu (nouilles au porc)",
+        "it": "Gogi-guksu (noodles con maiale)",
+        "pt-BR": "Gogi-guksu (macarrão com porco)",
+        "de": "Gogi-Guksu (Nudeln mit Schweinefleisch)",
+        "ru": "Коги-куксу (лапша со свининой)",
+        "cs": "Gogi-guksu (nudle s vepřovým)",
+        "pl": "Gogi-guksu (makaron z wieprzowiną)",
+        "el": "Γκόγκι-γκούκσου (νουντλς με χοιρινό)",
+        "tr": "Gogi-guksu (domuz etli erişte)",
+        "nl": "Gogi-guksu (noedels met varkensvlees)",
+        "da": "Gogi-guksu (nudler med svinekød)",
+        "nb": "Gogi-guksu (nudler med svinekjøtt)",
+        "sv": "Gogi-guksu (nudlar med fläsk)",
+        "fi": "Gogi-guksu (sianlihanuudelit)"
+      },
+      "sources": [
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=dad8c97d-4d0e-4d9f-8982-bd1b1c584c61",
+        "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000012575",
+        "https://www.jejusori.net/news/articleView.html?idxno=443588"
+      ]
+    },
+    {
+      "id": "jeju-ollae-guksu",
+      "language": "ko",
+      "name": {
+        "en": "Ollae Guksu",
+        "ko": "올래국수"
+      },
+      "city": {
+        "ko": "제주",
+        "en": "Jeju",
+        "ja": "済州",
+        "zh-Hans": "济州",
+        "zh-Hant": "濟州",
+        "th": "เชจู",
+        "vi": "Jeju",
+        "id": "Jeju",
+        "es": "Jeju",
+        "fr": "Jeju",
+        "it": "Jeju",
+        "pt-BR": "Jeju",
+        "de": "Jeju",
+        "ru": "Чеджу",
+        "cs": "Čedžu",
+        "pl": "Czedżu",
+        "el": "Τζετζού",
+        "tr": "Jeju",
+        "nl": "Jeju",
+        "da": "Jeju",
+        "nb": "Jeju",
+        "sv": "Jeju",
+        "fi": "Jeju"
+      },
+      "cuisine": {
+        "ko": "고기국수",
+        "en": "Pork noodle soup (gogi-guksu)",
+        "ja": "コギグクス（豚肉入り麺）",
+        "zh-Hans": "猪肉汤面（肉面）",
+        "zh-Hant": "豬肉湯麵（肉麵）",
+        "th": "ก๋วยเตี๋ยวหมูเชจู (โกกีกุกซู)",
+        "vi": "Mì thịt heo (gogi-guksu)",
+        "id": "Mi kuah babi (gogi-guksu)",
+        "es": "Fideos en caldo de cerdo (gogi-guksu)",
+        "fr": "Nouilles au bouillon de porc (gogi-guksu)",
+        "it": "Noodles in brodo di maiale (gogi-guksu)",
+        "pt-BR": "Macarrão em caldo de porco (gogi-guksu)",
+        "de": "Nudelsuppe mit Schweinefleisch (Gogi-Guksu)",
+        "ru": "Лапша со свининой (коги-куксу)",
+        "cs": "Nudlová polévka s vepřovým (gogi-guksu)",
+        "pl": "Zupa z makaronem i wieprzowiną (gogi-guksu)",
+        "el": "Νουντλς σε ζωμό χοιρινού (γκόγκι-γκούκσου)",
+        "tr": "Domuz etli erişte çorbası (gogi-guksu)",
+        "nl": "Noedelsoep met varkensvlees (gogi-guksu)",
+        "da": "Nudelsuppe med svinekød (gogi-guksu)",
+        "nb": "Nudelsuppe med svinekjøtt (gogi-guksu)",
+        "sv": "Nudelsoppa med fläskkött (gogi-guksu)",
+        "fi": "Sianlihanuudelikeitto (gogi-guksu)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "제주특별자치도 제주시 귀아랑길 24",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 2.0,
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "국물은 설렁탕보다 진하고 돈코츠 라멘보다 담백하다.",
+          "두툼한 고기와 도톰한 중면이 구수한 사골국물과 어우러진다.",
+          "감칠맛이 배어 있으면서도 뒷맛은 깔끔하고 담백하다.",
+          "면은 탱글하기보다 국물을 머금어 포슬포슬하게 부드럽다."
+        ],
+        "en": [
+          "The broth is richer than seolleongtang and lighter than tonkotsu ramen.",
+          "Thick slices of meat and medium-thick noodles come together in a savoury bone broth.",
+          "It is full of savoury depth yet finishes clean and light.",
+          "Rather than springy, the noodles are soft and tender, soaking up the broth."
+        ],
+        "ja": [
+          "スープはソルロンタンより濃く、豚骨ラーメンよりあっさり。",
+          "厚切りの肉と太めの中麺が香ばしい牛骨スープとなじむ。",
+          "旨みがしっかりしみていながら、後味はすっきりあっさり。",
+          "麺は弾力よりも、スープを含んでほろっと柔らかい。"
+        ],
+        "zh-Hans": [
+          "汤头比雪浓汤浓，比豚骨拉面清淡。",
+          "厚切猪肉和偏粗的中面与醇香的骨汤融为一体。",
+          "鲜味十足，余味却干净清淡。",
+          "面条不是弹牙型，而是吸饱汤汁、松软柔和。"
+        ],
+        "zh-Hant": [
+          "湯頭比雪濃湯濃，比豚骨拉麵清淡。",
+          "厚切豬肉和偏粗的中麵與醇香的骨湯融為一體。",
+          "鮮味十足，餘味卻乾淨清淡。",
+          "麵條不是彈牙型，而是吸飽湯汁、鬆軟柔和。"
+        ],
+        "th": [
+          "น้ำซุปเข้มกว่าซอลลองทังแต่เบากว่าราเมงทงคตสึ",
+          "เนื้อชิ้นหนาและเส้นขนาดกลางเข้ากับน้ำซุปกระดูกหอมกรุ่น",
+          "อูมามิเข้มข้นแต่รสท้ายสะอาดและเบา",
+          "เส้นไม่เด้ง แต่ชุ่มน้ำซุปและนุ่มร่วน"
+        ],
+        "vi": [
+          "Nước dùng đậm hơn seolleongtang nhưng thanh hơn ramen tonkotsu.",
+          "Thịt thái dày và sợi mì cỡ vừa hòa quyện trong nước dùng xương thơm bùi.",
+          "Vị umami đậm nhưng hậu vị sạch và thanh.",
+          "Sợi mì không dai giòn mà ngấm nước dùng, mềm tơi."
+        ],
+        "id": [
+          "Kuahnya lebih pekat dari seolleongtang tetapi lebih ringan dari ramen tonkotsu.",
+          "Irisan daging tebal dan mi sedang berpadu dengan kaldu tulang yang gurih.",
+          "Gurihnya meresap, namun rasa akhirnya bersih dan ringan.",
+          "Minya tidak kenyal, melainkan lembut dan menyerap kuah."
+        ],
+        "es": [
+          "El caldo es más intenso que el seolleongtang y más ligero que el ramen tonkotsu.",
+          "Lonchas gruesas de carne y fideos medianos se funden en un sabroso caldo de huesos.",
+          "Está lleno de sabor umami, pero el final es limpio y ligero.",
+          "Más que elásticos, los fideos son blandos y tiernos, empapados de caldo."
+        ],
+        "fr": [
+          "Le bouillon est plus riche qu'un seolleongtang et plus léger qu'un ramen tonkotsu.",
+          "D'épaisses tranches de viande et des nouilles moyennes se marient à un bouillon d'os savoureux.",
+          "Plein d'umami, il finit pourtant net et léger.",
+          "Plutôt qu'élastiques, les nouilles sont tendres et s'imprègnent du bouillon."
+        ],
+        "it": [
+          "Il brodo è più ricco del seolleongtang e più leggero del ramen tonkotsu.",
+          "Fette spesse di carne e noodles medi si fondono in un saporito brodo di ossa.",
+          "È ricco di umami ma chiude pulito e leggero.",
+          "Più che elastici, i noodles sono morbidi e assorbono il brodo."
+        ],
+        "pt-BR": [
+          "O caldo é mais encorpado que o seolleongtang e mais leve que o lámen tonkotsu.",
+          "Fatias grossas de carne e macarrão médio se unem num saboroso caldo de ossos.",
+          "É cheio de umami, mas termina limpo e leve.",
+          "Mais do que elástico, o macarrão é macio e absorve o caldo."
+        ],
+        "de": [
+          "Die Brühe ist kräftiger als Seolleongtang und leichter als Tonkotsu-Ramen.",
+          "Dicke Fleischscheiben und mitteldicke Nudeln verbinden sich mit einer würzigen Knochenbrühe.",
+          "Viel Umami, aber ein klarer, leichter Abgang.",
+          "Die Nudeln sind eher weich als bissfest und saugen die Brühe auf."
+        ],
+        "ru": [
+          "Бульон гуще, чем соллонтан, и легче, чем рамэн тонкоцу.",
+          "Толстые ломти мяса и лапша средней толщины сочетаются с ароматным костным бульоном.",
+          "Насыщенный вкус умами, но послевкусие чистое и лёгкое.",
+          "Лапша не упругая, а мягкая и пропитанная бульоном."
+        ],
+        "cs": [
+          "Vývar je hutnější než seolleongtang a lehčí než ramen tonkotsu.",
+          "Silné plátky masa a středně silné nudle se snoubí s chutným kostním vývarem.",
+          "Plné umami, ale dochuť je čistá a lehká.",
+          "Nudle nejsou pružné, ale měkké a nasáklé vývarem."
+        ],
+        "pl": [
+          "Bulion jest gęstszy niż seolleongtang i lżejszy niż ramen tonkotsu.",
+          "Grube plastry mięsa i średni makaron łączą się z aromatycznym bulionem z kości.",
+          "Pełen umami, a mimo to posmak jest czysty i lekki.",
+          "Makaron jest raczej miękki niż sprężysty i nasiąka bulionem."
+        ],
+        "el": [
+          "Ο ζωμός είναι πιο πλούσιος από το σολλονγκτάνγκ και πιο ελαφρύς από το ράμεν τονκότσου.",
+          "Χοντρές φέτες κρέας και μέτρια νουντλς δένουν με γευστικό ζωμό από κόκαλα.",
+          "Γεμάτο ουμάμι, αλλά με καθαρή και ελαφριά επίγευση.",
+          "Τα νουντλς δεν είναι λαστιχωτά αλλά μαλακά, ποτισμένα με ζωμό."
+        ],
+        "tr": [
+          "Çorba seolleongtang'dan yoğun, tonkotsu ramenden hafif.",
+          "Kalın et dilimleri ve orta kalınlıkta erişte lezzetli kemik suyuyla buluşuyor.",
+          "Umami dolu, ama ağızda temiz ve hafif bir tat bırakıyor.",
+          "Erişte diri değil; çorbayı emmiş, yumuşacık."
+        ],
+        "nl": [
+          "De bouillon is krachtiger dan seolleongtang en lichter dan tonkotsu-ramen.",
+          "Dikke plakken vlees en middeldikke noedels gaan samen in een hartige bottenbouillon.",
+          "Vol umami, maar met een zuivere, lichte afdronk.",
+          "De noedels zijn eerder zacht dan veerkrachtig en zuigen de bouillon op."
+        ],
+        "da": [
+          "Suppen er fyldigere end seolleongtang og lettere end tonkotsu-ramen.",
+          "Tykke skiver kød og mellemtykke nudler går op i en smagfuld benbouillon.",
+          "Fuld af umami, men med en ren og let eftersmag.",
+          "Nudlerne er mere bløde end seje og suger suppen til sig."
+        ],
+        "nb": [
+          "Kraften er fyldigere enn seolleongtang og lettere enn tonkotsu-ramen.",
+          "Tykke skiver kjøtt og middels tykke nudler går opp i en smakfull beinkraft.",
+          "Full av umami, men med en ren og lett ettersmak.",
+          "Nudlene er mer myke enn seige og trekker til seg kraften."
+        ],
+        "sv": [
+          "Buljongen är fylligare än seolleongtang och lättare än tonkotsu-ramen.",
+          "Tjocka köttskivor och mellantjocka nudlar möts i en smakrik benbuljong.",
+          "Full av umami men med en ren och lätt eftersmak.",
+          "Nudlarna är mjuka snarare än spänstiga och suger upp buljongen."
+        ],
+        "fi": [
+          "Liemi on täyteläisempi kuin seolleongtang ja kevyempi kuin tonkotsu-ramen.",
+          "Paksut lihaviipaleet ja keskipaksut nuudelit yhdistyvät maukkaaseen luuliemeen.",
+          "Täynnä umamia, mutta jälkimaku on puhdas ja kevyt.",
+          "Nuudelit ovat pikemmin pehmeitä kuin kimmoisia ja imevät lientä."
+        ]
+      },
+      "signature": {
+        "ko": "고기국수",
+        "en": "Gogi-guksu (pork noodle soup)",
+        "ja": "コギグクス",
+        "zh-Hans": "猪肉汤面",
+        "zh-Hant": "豬肉湯麵",
+        "th": "โกกีกุกซู (ก๋วยเตี๋ยวหมู)",
+        "vi": "Gogi-guksu (mì thịt heo)",
+        "id": "Gogi-guksu (mi kuah babi)",
+        "es": "Gogi-guksu (fideos con cerdo)",
+        "fr": "Gogi-guksu (nouilles au porc)",
+        "it": "Gogi-guksu (noodles con maiale)",
+        "pt-BR": "Gogi-guksu (macarrão com porco)",
+        "de": "Gogi-Guksu (Nudeln mit Schweinefleisch)",
+        "ru": "Коги-куксу (лапша со свининой)",
+        "cs": "Gogi-guksu (nudle s vepřovým)",
+        "pl": "Gogi-guksu (makaron z wieprzowiną)",
+        "el": "Γκόγκι-γκούκσου (νουντλς με χοιρινό)",
+        "tr": "Gogi-guksu (domuz etli erişte)",
+        "nl": "Gogi-guksu (noedels met varkensvlees)",
+        "da": "Gogi-guksu (nudler med svinekød)",
+        "nb": "Gogi-guksu (nudler med svinekjøtt)",
+        "sv": "Gogi-guksu (nudlar med fläsk)",
+        "fi": "Gogi-guksu (sianlihanuudelit)"
+      },
+      "sources": [
+        "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000020099",
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=70e1b3a1-3ddb-48ed-aca8-8dfb1f90cc64",
+        "https://www.financialpost.co.kr/news/articleView.html?idxno=249444"
+      ]
+    }
+  ]
+}

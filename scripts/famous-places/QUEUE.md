@@ -16,7 +16,7 @@
 - [x] 홍콩 다시 (hong-kong) — `research/vet-hong-kong.json` 에 확인된 연혁 · 주소 · 출처 · 고친 글(ko · en)이 있다. 맛 설명이 출처와 달라 뺀 7곳(Tim Ho Wan 삼수이포 · Kam's Roast Goose · Yat Lok · Kau Kee · Kung Wo · Kam Wah · Australia Dairy Company)을 출처에 있는 말만으로 다시 써서 `docs/famous/hong-kong.json` 에 더하고, 그 뒤 새 집을 더 찾는다. Mido Cafe(맛보다 인테리어로 이름남)는 넣지 않는다. Australia Dairy Company 는 영업 확인을 한 번 더 — 2026-12-04 · 7곳 더함(모두 8곳)
 
 ### 줄 A · 한국
-- [ ] 제주 (jeju)
+- [x] 제주 (jeju) — 2026-12-04 · 5곳
 - [ ] 전주 (jeonju)
 - [ ] 대구 (daegu)
 - [ ] 광주 (gwangju)
