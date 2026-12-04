@@ -1297,6 +1297,657 @@
     "https://www.mirrormedia.mg/story/20250804food001",
     "https://supertaste.tvbs.com.tw/esg/360513"
    ]
+  },
+  {
+   "id": "taipei-lao-shan-dong-homemade-noodles",
+   "language": "zh-Hant",
+   "name": {
+    "en": "Lao Shan Dong Homemade Noodles",
+    "zh-Hant": "老山東牛肉家常麵店",
+    "ko": "라오산둥 우육면"
+   },
+   "city": {
+    "en": "Taipei",
+    "ko": "타이베이",
+    "zh-Hant": "臺北",
+    "ru": "Тайбэй",
+    "cs": "Tchaj-pej",
+    "pl": "Tajpej",
+    "el": "Ταϊπέι",
+    "tr": "Taipei",
+    "es": "Taipéi",
+    "fr": "Taipei",
+    "it": "Taipei",
+    "pt-BR": "Taipé",
+    "de": "Taipeh",
+    "nl": "Taipei",
+    "da": "Taipei",
+    "nb": "Taipei",
+    "sv": "Taipei",
+    "fi": "Taipei",
+    "ja": "台北",
+    "zh-Hans": "台北",
+    "th": "ไทเป",
+    "vi": "Đài Bắc",
+    "id": "Taipei"
+   },
+   "cuisine": {
+    "ko": "우육면",
+    "en": "Beef noodle soup",
+    "ja": "牛肉麺",
+    "zh-Hans": "牛肉面",
+    "zh-Hant": "牛肉麵",
+    "th": "ก๋วยเตี๋ยวเนื้อ",
+    "vi": "Mì bò",
+    "id": "Mi sapi berkuah",
+    "es": "Sopa de fideos con ternera",
+    "fr": "Soupe de nouilles au bœuf",
+    "it": "Zuppa di noodles al manzo",
+    "pt-BR": "Sopa de macarrão com carne",
+    "de": "Rindfleischnudelsuppe",
+    "ru": "Суп-лапша с говядиной",
+    "cs": "Hovězí nudlová polévka",
+    "pl": "Zupa z makaronem i wołowiną",
+    "el": "Σούπα με νουντλς και μοσχάρι",
+    "tr": "Dana etli erişte çorbası",
+    "nl": "Noedelsoep met rundvlees",
+    "da": "Nudelsuppe med oksekød",
+    "nb": "Nudelsuppe med storfekjøtt",
+    "sv": "Nudelsoppa med nötkött",
+    "fi": "Naudanliha-nuudelikeitto"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "台北市萬華區西寧南路70號B1之15室",
+   "latitude": null,
+   "longitude": null,
+   "family": "noodle",
+   "depth": 3.5,
+   "kick": 3,
+   "axes": {
+    "noodleBite": 4,
+    "broth": 3
+   },
+   "confidence": "medium",
+   "signature": {
+    "ko": "훙사오 우육면(손으로 뽑은 넓은 면)",
+    "en": "Red-braised beef noodles with hand-made wide noodles",
+    "ja": "紅焼牛肉麺（手打ち幅広麺）",
+    "zh-Hans": "红烧牛肉面（手工宽面）",
+    "zh-Hant": "紅燒牛肉麵（手工寬麵）",
+    "th": "ก๋วยเตี๋ยวเนื้อตุ๋นน้ำแดง เส้นกว้างทำมือ",
+    "vi": "Mì bò kho đỏ sợi to làm tay",
+    "id": "Mi sapi rebus merah dengan mi lebar buatan tangan",
+    "es": "Fideos de ternera estofada en rojo con fideo ancho artesanal",
+    "fr": "Nouilles au bœuf braisé rouge, nouilles larges faites main",
+    "it": "Noodles di manzo brasato rosso con tagliatelle fatte a mano",
+    "pt-BR": "Macarrão de carne cozida no molho vermelho com massa larga artesanal",
+    "de": "Rot geschmortes Rindfleisch mit handgemachten breiten Nudeln",
+    "ru": "Лапша с говядиной, тушённой «по-красному», с широкой домашней лапшой",
+    "cs": "Nudle s hovězím dušeným načerveno, ručně dělané široké nudle",
+    "pl": "Makaron z wołowiną duszoną na czerwono, szerokie ręcznie robione kluski",
+    "el": "Νουντλς με κοκκινιστό μοσχάρι και χειροποίητα φαρδιά ζυμαρικά",
+    "tr": "Kırmızı soslu dana ve el yapımı geniş erişte",
+    "nl": "Roodgestoofd rundvlees met handgemaakte brede noedels",
+    "da": "Rødbraiseret oksekød med håndlavede brede nudler",
+    "nb": "Rødbraisert storfekjøtt med håndlagde brede nudler",
+    "sv": "Rödbräserat nötkött med handgjorda breda nudlar",
+    "fi": "Punaisena haudutettua naudanlihaa ja käsin tehtyjä leveitä nuudeleita"
+   },
+   "notes": {
+    "ko": [
+     "손으로 뽑은 넓은 면은 쫄깃하고 탄탄하면서도 딱딱하지 않으며, 뜨거운 국물에 오래 두어도 퍼지지 않는다.",
+     "훙사오 국물은 소뼈 향이 나지만 누린내가 없고, 예전보다 맑아져 기름지지 않다.",
+     "양지는 부드럽게 조렸고 힘줄과 양도 손질이 잘 되어 있다."
+    ],
+    "en": [
+     "The hand-made wide noodles are chewy and firm without being hard, and do not go soft even after sitting in the hot broth.",
+     "The red-braised broth carries a beef-bone aroma without gaminess, and it has become clearer and less oily than it once was.",
+     "The brisket is braised tender, and the tendon and tripe are handled well too."
+    ],
+    "ja": [
+     "手打ちの幅広麺はコシがあってしっかりしているが硬くなく、熱いスープに長く浸かってものびない。",
+     "紅焼スープは牛骨の香りがあるのに臭みがなく、以前より澄んで脂っこくない。",
+     "牛バラは柔らかく煮込まれ、すじやセンマイの下ごしらえも行き届いている。"
+    ],
+    "zh-Hans": [
+     "手工宽面扎实有嚼劲却不硬，泡在热汤里久了也不软烂。",
+     "红烧汤头有牛骨香但不骚，近年更为澄清，不会太油。",
+     "牛腩炖得软嫩，牛筋和牛肚也处理得不错。"
+    ],
+    "zh-Hant": [
+     "手工寬麵紮實有嚼勁卻不硬，泡在熱湯裡久了也不軟爛。",
+     "紅燒湯頭有牛骨香但不騷，近年更為澄清，不會太油。",
+     "牛腩燉得軟嫩，牛筋和牛肚也處理得不錯。"
+    ],
+    "th": [
+     "เส้นกว้างทำมือเหนียวแน่นแต่ไม่แข็ง แช่ในน้ำซุปร้อนนานก็ไม่เละ",
+     "น้ำซุปตุ๋นน้ำแดงหอมกระดูกวัวแต่ไม่สาบ และใสขึ้นกว่าเดิมจึงไม่มัน",
+     "เนื้อท้องวัวตุ๋นจนนุ่ม เอ็นและผ้าขี้ริ้วก็จัดการมาดี"
+    ],
+    "vi": [
+     "Sợi mì to làm tay dai chắc mà không cứng, ngâm lâu trong nước dùng nóng cũng không nhũn.",
+     "Nước dùng kho đỏ thơm mùi xương bò mà không hôi, nay trong hơn trước nên không ngấy.",
+     "Nạm bò hầm mềm, gân và lá sách cũng được sơ chế kỹ."
+    ],
+    "id": [
+     "Mi lebar buatan tangan kenyal dan padat tanpa keras, dan tidak lembek walau lama terendam kuah panas.",
+     "Kuah rebus merahnya beraroma tulang sapi tanpa bau prengus, dan kini lebih bening serta tidak berminyak.",
+     "Sandung lamurnya direbus empuk, urat dan babatnya juga diolah dengan baik."
+    ],
+    "es": [
+     "Los fideos anchos artesanales son elásticos y firmes sin ser duros, y no se ablandan aunque reposen en el caldo caliente.",
+     "El caldo estofado en rojo huele a hueso de ternera sin notas fuertes, y hoy es más limpio y menos graso que antes.",
+     "La falda está tierna, y el tendón y la tripa también están bien trabajados."
+    ],
+    "fr": [
+     "Les nouilles larges faites main sont fermes et élastiques sans être dures, et ne ramollissent pas même en restant dans le bouillon chaud.",
+     "Le bouillon braisé rouge sent l'os de bœuf sans odeur forte, et il est devenu plus clair et moins gras qu'autrefois.",
+     "La poitrine de bœuf est braisée tendre, et le tendon comme les tripes sont bien préparés."
+    ],
+    "it": [
+     "Le tagliatelle fatte a mano sono sode e tenaci senza essere dure, e non scuociono anche restando nel brodo caldo.",
+     "Il brodo brasato rosso profuma di ossa di manzo senza odori forti, ed è diventato più limpido e meno grasso di un tempo.",
+     "Il petto è brasato tenero, e tendini e trippa sono ben trattati."
+    ],
+    "pt-BR": [
+     "O macarrão largo artesanal é firme e elástico sem ser duro, e não amolece mesmo ficando no caldo quente.",
+     "O caldo vermelho tem aroma de osso bovino sem cheiro forte, e hoje é mais claro e menos gorduroso que antes.",
+     "O peito é cozido até ficar macio, e o tendão e a tripa também são bem preparados."
+    ],
+    "de": [
+     "Die handgemachten breiten Nudeln sind bissfest und kräftig, ohne hart zu sein, und werden auch in der heißen Brühe nicht weich.",
+     "Die rot geschmorte Brühe duftet nach Rinderknochen ohne strengen Beigeschmack und ist heute klarer und weniger fettig als früher.",
+     "Die Rinderbrust ist zart geschmort, Sehnen und Pansen sind ebenfalls gut zubereitet."
+    ],
+    "ru": [
+     "Широкая домашняя лапша упругая и плотная, но не жёсткая, и не разваривается даже в горячем бульоне.",
+     "Бульон «по-красному» пахнет говяжьими костями без резкого запаха и стал прозрачнее и менее жирным, чем раньше.",
+     "Грудинка протушена до мягкости, сухожилия и рубец тоже хорошо обработаны."
+    ],
+    "cs": [
+     "Ručně dělané široké nudle jsou pevné a pružné, ale ne tvrdé, a v horkém vývaru se nerozvaří.",
+     "Vývar dušený načerveno voní hovězími kostmi bez nepříjemného pachu a je dnes čiřejší a méně mastný než dřív.",
+     "Hovězí hrudí je dušené doměkka a šlachy i dršťky jsou dobře připravené."
+    ],
+    "pl": [
+     "Szerokie ręcznie robione kluski są sprężyste i zwarte, ale nie twarde, i nie rozmiękają nawet w gorącym bulionie.",
+     "Bulion duszony na czerwono pachnie wołowymi kośćmi bez nieprzyjemnej nuty i jest dziś klarowniejszy i mniej tłusty niż kiedyś.",
+     "Mostek jest duszony do miękkości, a ścięgna i flaki też są dobrze przyrządzone."
+    ],
+    "el": [
+     "Τα χειροποίητα φαρδιά ζυμαρικά είναι σφιχτά και μαστιχωτά χωρίς να είναι σκληρά, και δεν λασπώνουν ακόμη κι αν μείνουν στον καυτό ζωμό.",
+     "Ο κοκκινιστός ζωμός μυρίζει μοσχαρίσιο κόκαλο χωρίς βαριά οσμή, και σήμερα είναι πιο διαυγής και λιγότερο λιπαρός από παλιά.",
+     "Το στήθος είναι μαγειρεμένο τρυφερό, ενώ οι τένοντες και ο πατσάς είναι επίσης καλά δουλεμένοι."
+    ],
+    "tr": [
+     "El yapımı geniş erişteler sert olmadan diri ve çiğnemeliktir, sıcak et suyunda uzun kalsa da lapalaşmaz.",
+     "Kırmızı haşlama et suyu dana kemiği kokar ama ağır koku yoktur, eskisine göre daha berrak ve daha az yağlıdır.",
+     "Döş yumuşacık haşlanmıştır, kiriş ve işkembe de iyi hazırlanmıştır."
+    ],
+    "nl": [
+     "De handgemaakte brede noedels zijn stevig en veerkrachtig zonder hard te zijn, en worden niet slap, ook niet na lang in de hete bouillon.",
+     "De roodgestoofde bouillon ruikt naar runderbot zonder sterke bijsmaak en is nu helderder en minder vet dan vroeger.",
+     "De runderborst is mals gestoofd, en pees en pens zijn ook goed bereid."
+    ],
+    "da": [
+     "De håndlavede brede nudler er faste og seje uden at være hårde, og de bliver ikke bløde, selv når de ligger i den varme bouillon.",
+     "Den rødbraiserede bouillon dufter af oksekødsben uden stram smag og er i dag klarere og mindre fed end før.",
+     "Oksebrystet er braiseret mørt, og sener og kallun er også godt tilberedt."
+    ],
+    "nb": [
+     "De håndlagde brede nudlene er faste og seige uten å være harde, og blir ikke bløte selv etter en stund i den varme kraften.",
+     "Den rødbraiserte kraften dufter av storfebein uten ram smak og er i dag klarere og mindre fet enn før.",
+     "Brystet er braisert mørt, og sener og vom er også godt tilberedt."
+    ],
+    "sv": [
+     "De handgjorda breda nudlarna är fasta och sega utan att vara hårda, och blir inte mjuka ens efter en stund i den heta buljongen.",
+     "Den rödbräserade buljongen doftar av nötben utan stark bismak och är i dag klarare och mindre flottig än förr.",
+     "Bringan är bräserad mör, och senor och kalvkrös är också väl tillagade."
+    ],
+    "fi": [
+     "Käsin tehdyt leveät nuudelit ovat napakoita ja sitkeitä mutta eivät kovia, eivätkä pehmene kuumassa liemessäkään.",
+     "Punaisena haudutettu liemi tuoksuu naudan luilta ilman väkevää sivumakua ja on nykyään kirkkaampi ja vähemmän rasvainen kuin ennen.",
+     "Rinta on haudutettu mureaksi, ja jänteet sekä pötsi on käsitelty hyvin."
+    ]
+   },
+   "sources": [
+    "https://supertaste.tvbs.com.tw/hot/336023",
+    "https://supertaste.tvbs.com.tw/food/350856",
+    "https://supertaste.tvbs.com.tw/esg/360513"
+   ]
+  },
+  {
+   "id": "taipei-tien-hsia-san-chueh",
+   "language": "zh-Hant",
+   "name": {
+    "en": "Tien Hsia San Chueh",
+    "zh-Hant": "天下三絕",
+    "ko": "톈샤싼줴"
+   },
+   "city": {
+    "en": "Taipei",
+    "ko": "타이베이",
+    "zh-Hant": "臺北",
+    "ru": "Тайбэй",
+    "cs": "Tchaj-pej",
+    "pl": "Tajpej",
+    "el": "Ταϊπέι",
+    "tr": "Taipei",
+    "es": "Taipéi",
+    "fr": "Taipei",
+    "it": "Taipei",
+    "pt-BR": "Taipé",
+    "de": "Taipeh",
+    "nl": "Taipei",
+    "da": "Taipei",
+    "nb": "Taipei",
+    "sv": "Taipei",
+    "fi": "Taipei",
+    "ja": "台北",
+    "zh-Hans": "台北",
+    "th": "ไทเป",
+    "vi": "Đài Bắc",
+    "id": "Taipei"
+   },
+   "cuisine": {
+    "ko": "우육면",
+    "en": "Beef noodle soup",
+    "ja": "牛肉麺",
+    "zh-Hans": "牛肉面",
+    "zh-Hant": "牛肉麵",
+    "th": "ก๋วยเตี๋ยวเนื้อ",
+    "vi": "Mì bò",
+    "id": "Mi sapi berkuah",
+    "es": "Sopa de fideos con ternera",
+    "fr": "Soupe de nouilles au bœuf",
+    "it": "Zuppa di noodles al manzo",
+    "pt-BR": "Sopa de macarrão com carne",
+    "de": "Rindfleischnudelsuppe",
+    "ru": "Суп-лапша с говядиной",
+    "cs": "Hovězí nudlová polévka",
+    "pl": "Zupa z makaronem i wołowiną",
+    "el": "Σούπα με νουντλς και μοσχάρι",
+    "tr": "Dana etli erişte çorbası",
+    "nl": "Noedelsoep met rundvlees",
+    "da": "Nudelsuppe med oksekød",
+    "nb": "Nudelsuppe med storfekjøtt",
+    "sv": "Nudelsoppa med nötkött",
+    "fi": "Naudanliha-nuudelikeitto"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "台北市大安區仁愛路四段27巷3號",
+   "latitude": 25.0387522,
+   "longitude": 121.5452682,
+   "family": "noodle",
+   "depth": 3,
+   "kick": 2,
+   "axes": {
+    "noodleBite": 3,
+    "broth": 3
+   },
+   "confidence": "medium",
+   "signature": {
+    "ko": "톈샤싼줴 우육면(꼬리 · 힘줄 · 사태 · 사태심)",
+    "en": "Tien Hsia San Chueh beef noodles (tail, tendon, shank and shank heart)",
+    "ja": "天下三絶牛肉麺（テール・すじ・すね・すね芯）",
+    "zh-Hans": "天下三绝牛肉面（牛尾、牛筋、牛腱、腱心）",
+    "zh-Hant": "天下三絕牛肉麵（牛尾、牛筋、牛腱、腱心）",
+    "th": "ก๋วยเตี๋ยวเนื้อเทียนเซี่ยซานเจวี๋ย (หาง เอ็น น่อง แกนน่อง)",
+    "vi": "Mì bò Thiên Hạ Tam Tuyệt (đuôi, gân, bắp, lõi bắp)",
+    "id": "Mi sapi Tien Hsia San Chueh (buntut, urat, sengkel, inti sengkel)",
+    "es": "Fideos de ternera Tien Hsia San Chueh (rabo, tendón, morcillo y corazón de morcillo)",
+    "fr": "Nouilles au bœuf Tien Hsia San Chueh (queue, tendon, jarret et cœur de jarret)",
+    "it": "Noodles al manzo Tien Hsia San Chueh (coda, tendine, stinco e cuore di stinco)",
+    "pt-BR": "Macarrão de carne Tien Hsia San Chueh (rabo, tendão, músculo e miolo do músculo)",
+    "de": "Tien-Hsia-San-Chueh-Rindfleischnudeln (Schwanz, Sehne, Wade, Wadenkern)",
+    "ru": "Лапша с говядиной «Тянься саньцзюэ» (хвост, сухожилие, голяшка, сердцевина голяшки)",
+    "cs": "Hovězí nudle Tien Hsia San Chueh (ohon, šlacha, kližka, jádro kližky)",
+    "pl": "Makaron z wołowiną Tien Hsia San Chueh (ogon, ścięgno, pręga, rdzeń pręgi)",
+    "el": "Νουντλς με μοσχάρι Tien Hsia San Chueh (ουρά, τένοντας, κότσι, καρδιά κότσιου)",
+    "tr": "Tien Hsia San Chueh dana erişte (kuyruk, kiriş, incik, incik özü)",
+    "nl": "Tien Hsia San Chueh-rundernoedels (staart, pees, schenkel, schenkelkern)",
+    "da": "Tien Hsia San Chueh-oksenudler (hale, sene, skank, skankkerne)",
+    "nb": "Tien Hsia San Chueh-storfenudler (hale, sene, skank, skankkjerne)",
+    "sv": "Tien Hsia San Chueh-nötnudlar (svans, sena, lägg, läggkärna)",
+    "fi": "Tien Hsia San Chueh -naudannuudelit (häntä, jänne, potka, potkan ydin)"
+   },
+   "notes": {
+    "ko": [
+     "양파 두 가지와 토마토 네 가지, 소뼈를 여덟 시간 끓인 국물은 맑고 단맛이 돌며, 흔한 간장 국물과 달리 짜지 않다.",
+     "꼬리 · 힘줄 · 사태 · 사태심 네 부위를 한 그릇에 담는다.",
+     "1센티미터 두께의 사태와 사태심은 입에서 녹듯 부드럽다."
+    ],
+    "en": [
+     "The broth, simmered eight hours from two kinds of onion, four kinds of tomato and beef bones, is clean and sweet, and unlike a typical soy base it is not salty.",
+     "One bowl brings together four cuts: tail, tendon, shank and shank heart.",
+     "The shank and shank heart, cut a centimetre thick, are meltingly tender."
+    ],
+    "ja": [
+     "2種の玉ねぎと4種のトマト、牛骨を8時間煮たスープは澄んだ甘みがあり、よくある醤油スープと違って塩辛くない。",
+     "テール・すじ・すね・すね芯の4部位を一杯に盛る。",
+     "厚さ1センチのすねとすね芯は、とろけるように柔らかい。"
+    ],
+    "zh-Hans": [
+     "汤头用两种洋葱、四种番茄及牛骨熬煮八小时，清甜回甘，与一般酱油汤底不同，不会死咸。",
+     "一碗综合牛尾、牛筋、牛腱、腱心肉四种部位。",
+     "至少一厘米厚的牛腱和腱心肉入口即化般软嫩。"
+    ],
+    "zh-Hant": [
+     "湯頭用兩種洋蔥、四種番茄及牛骨熬煮八小時，清甜回甘，與一般醬油湯底不同，不會死鹹。",
+     "一碗綜合牛尾、牛筋、牛腱、腱心肉四種部位。",
+     "至少一公分厚的牛腱和腱心肉入口即化般軟嫩。"
+    ],
+    "th": [
+     "น้ำซุปจากหอมใหญ่สองชนิด มะเขือเทศสี่ชนิด และกระดูกวัว เคี่ยวแปดชั่วโมง ใสหวานชุ่มคอ ไม่เค็มแบบซุปซีอิ๊วทั่วไป",
+     "ในชามเดียวมีสี่ส่วน คือ หาง เอ็น น่อง และแกนน่อง",
+     "น่องและแกนน่องหนาหนึ่งเซนติเมตรนุ่มจนแทบละลาย"
+    ],
+    "vi": [
+     "Nước dùng hầm tám tiếng từ hai loại hành tây, bốn loại cà chua và xương bò, thanh ngọt, không mặn gắt như nước dùng nước tương thông thường.",
+     "Một tô gồm bốn phần: đuôi, gân, bắp và lõi bắp.",
+     "Bắp và lõi bắp dày một centimet mềm như tan trong miệng."
+    ],
+    "id": [
+     "Kuahnya, dari dua jenis bawang bombai, empat jenis tomat dan tulang sapi yang direbus delapan jam, segar dan manis, tidak asin seperti kuah kecap biasa.",
+     "Satu mangkuk berisi empat bagian: buntut, urat, sengkel dan inti sengkel.",
+     "Sengkel dan inti sengkel setebal satu sentimeter lembut seperti lumer."
+    ],
+    "es": [
+     "El caldo, cocido ocho horas con dos tipos de cebolla, cuatro de tomate y huesos de ternera, es limpio y dulce y, a diferencia de un caldo de soja típico, no resulta salado.",
+     "Un mismo cuenco reúne cuatro cortes: rabo, tendón, morcillo y corazón de morcillo.",
+     "El morcillo y su corazón, de un centímetro de grosor, se deshacen de tiernos."
+    ],
+    "fr": [
+     "Le bouillon, mijoté huit heures avec deux sortes d'oignon, quatre de tomate et des os de bœuf, est net et doux et, contrairement à un bouillon au soja classique, n'est pas salé.",
+     "Un même bol réunit quatre morceaux : queue, tendon, jarret et cœur de jarret.",
+     "Le jarret et son cœur, épais d'un centimètre, sont fondants."
+    ],
+    "it": [
+     "Il brodo, cotto otto ore con due tipi di cipolla, quattro di pomodoro e ossa di manzo, è pulito e dolce e, a differenza del solito brodo alla soia, non è salato.",
+     "Una sola ciotola riunisce quattro tagli: coda, tendine, stinco e cuore di stinco.",
+     "Stinco e cuore di stinco, spessi un centimetro, si sciolgono in bocca."
+    ],
+    "pt-BR": [
+     "O caldo, cozido oito horas com dois tipos de cebola, quatro de tomate e ossos bovinos, é limpo e adocicado e, ao contrário do caldo de shoyu comum, não é salgado.",
+     "Uma tigela reúne quatro cortes: rabo, tendão, músculo e miolo do músculo.",
+     "O músculo e o miolo, com um centímetro de espessura, derretem de tão macios."
+    ],
+    "de": [
+     "Die Brühe, acht Stunden aus zwei Zwiebel- und vier Tomatensorten und Rinderknochen gekocht, ist klar und süßlich und anders als eine übliche Sojabrühe nicht salzig.",
+     "Eine Schüssel vereint vier Teile: Schwanz, Sehne, Wade und Wadenkern.",
+     "Wade und Wadenkern, einen Zentimeter dick, sind butterzart."
+    ],
+    "ru": [
+     "Бульон, восемь часов варящийся из двух сортов лука, четырёх сортов томатов и говяжьих костей, чистый и сладковатый и, в отличие от обычного соевого, не солёный.",
+     "В одной миске четыре части: хвост, сухожилие, голяшка и сердцевина голяшки.",
+     "Голяшка и её сердцевина толщиной в сантиметр тают во рту."
+    ],
+    "cs": [
+     "Vývar vařený osm hodin ze dvou druhů cibule, čtyř druhů rajčat a hovězích kostí je čistý a nasládlý a na rozdíl od běžného sójového není slaný.",
+     "Jedna miska spojuje čtyři části: ohon, šlachu, kližku a jádro kližky.",
+     "Kližka a její jádro, silné centimetr, jsou úplně měkké."
+    ],
+    "pl": [
+     "Bulion gotowany osiem godzin z dwóch rodzajów cebuli, czterech rodzajów pomidorów i kości wołowych jest czysty i słodkawy, a w odróżnieniu od zwykłego sojowego nie jest słony.",
+     "Jedna miska łączy cztery części: ogon, ścięgno, pręgę i rdzeń pręgi.",
+     "Pręga i jej rdzeń grubości centymetra rozpływają się w ustach."
+    ],
+    "el": [
+     "Ο ζωμός, βρασμένος οκτώ ώρες με δύο είδη κρεμμυδιού, τέσσερα είδη ντομάτας και μοσχαρίσια κόκαλα, είναι καθαρός και γλυκός και, αντίθετα με τον συνηθισμένο ζωμό σόγιας, δεν είναι αλμυρός.",
+     "Ένα μπολ συνδυάζει τέσσερα κομμάτια: ουρά, τένοντα, κότσι και καρδιά κότσιου.",
+     "Το κότσι και η καρδιά του, πάχους ενός εκατοστού, λιώνουν από τρυφερότητα."
+    ],
+    "tr": [
+     "İki tür soğan, dört tür domates ve dana kemiğiyle sekiz saat kaynatılan et suyu berrak ve tatlıdır; sıradan soya bazlı suyun aksine tuzlu değildir.",
+     "Bir kâsede dört parça bir arada: kuyruk, kiriş, incik ve incik özü.",
+     "Bir santim kalınlığındaki incik ve incik özü ağızda dağılacak kadar yumuşaktır."
+    ],
+    "nl": [
+     "De bouillon, acht uur getrokken van twee soorten ui, vier soorten tomaat en runderbotten, is helder en zoet en, anders dan een gewone sojabouillon, niet zout.",
+     "Eén kom combineert vier delen: staart, pees, schenkel en schenkelkern.",
+     "De schenkel en schenkelkern van een centimeter dik zijn boterzacht."
+    ],
+    "da": [
+     "Bouillonen, kogt i otte timer på to slags løg, fire slags tomater og okseben, er ren og sødlig og, i modsætning til en almindelig sojabouillon, ikke salt.",
+     "Én skål samler fire udskæringer: hale, sene, skank og skankkerne.",
+     "Skank og skankkerne, en centimeter tykke, er smørbløde."
+    ],
+    "nb": [
+     "Kraften, kokt i åtte timer på to slags løk, fire slags tomater og storfebein, er ren og søtlig og, i motsetning til en vanlig soyakraft, ikke salt.",
+     "Én bolle samler fire stykker: hale, sene, skank og skankkjerne.",
+     "Skanken og skankkjernen, en centimeter tykke, er smørmyke."
+    ],
+    "sv": [
+     "Buljongen, kokt i åtta timmar på två sorters lök, fyra sorters tomat och nötben, är ren och söt och, till skillnad från en vanlig sojabuljong, inte salt.",
+     "En skål samlar fyra delar: svans, sena, lägg och läggkärna.",
+     "Lägg och läggkärna, en centimeter tjocka, är smörmjuka."
+    ],
+    "fi": [
+     "Kahdesta sipulilajista, neljästä tomaattilajista ja naudanluista kahdeksan tuntia keitetty liemi on puhdas ja makea, eikä se ole suolainen kuten tavallinen soijaliemi.",
+     "Samassa kulhossa on neljä osaa: häntä, jänne, potka ja potkan ydin.",
+     "Sentin paksuinen potka ja sen ydin ovat sulavan mureita."
+    ]
+   },
+   "sources": [
+    "https://supertaste.tvbs.com.tw/food/337924",
+    "https://supertaste.tvbs.com.tw/food/350856",
+    "https://supertaste.tvbs.com.tw/esg/360513"
+   ]
+  },
+  {
+   "id": "taipei-chung-chia-sheng-jian-bao",
+   "language": "zh-Hant",
+   "name": {
+    "en": "Chung Chia Sheng Jian Bao",
+    "zh-Hant": "鍾家原上海生煎包",
+    "ko": "중자 상하이 성젠바오"
+   },
+   "city": {
+    "en": "Taipei",
+    "ko": "타이베이",
+    "zh-Hant": "臺北",
+    "ru": "Тайбэй",
+    "cs": "Tchaj-pej",
+    "pl": "Tajpej",
+    "el": "Ταϊπέι",
+    "tr": "Taipei",
+    "es": "Taipéi",
+    "fr": "Taipei",
+    "it": "Taipei",
+    "pt-BR": "Taipé",
+    "de": "Taipeh",
+    "nl": "Taipei",
+    "da": "Taipei",
+    "nb": "Taipei",
+    "sv": "Taipei",
+    "fi": "Taipei",
+    "ja": "台北",
+    "zh-Hans": "台北",
+    "th": "ไทเป",
+    "vi": "Đài Bắc",
+    "id": "Taipei"
+   },
+   "cuisine": {
+    "ko": "성젠바오(군만두식 찐빵)",
+    "en": "Pan-fried buns (sheng jian bao)",
+    "ja": "生煎包（焼き小籠包）",
+    "zh-Hans": "生煎包",
+    "zh-Hant": "生煎包",
+    "th": "ซาลาเปาทอด (เซิงเจียนเปา)",
+    "vi": "Bánh bao áp chảo (sinh tiên bao)",
+    "id": "Bakpao goreng (sheng jian bao)",
+    "es": "Bollos a la plancha (sheng jian bao)",
+    "fr": "Brioches poêlées (sheng jian bao)",
+    "it": "Panini saltati in padella (sheng jian bao)",
+    "pt-BR": "Pãezinhos fritos na chapa (sheng jian bao)",
+    "de": "Gebratene Teigtaschen (Sheng Jian Bao)",
+    "ru": "Жареные булочки (шэнцзянь бао)",
+    "cs": "Smažené plněné bulky (sheng jian bao)",
+    "pl": "Smażone bułeczki (sheng jian bao)",
+    "el": "Τηγανητά ψωμάκια (σενγκ τζιάν μπάο)",
+    "tr": "Tavada kızarmış çörek (sheng jian bao)",
+    "nl": "Gebakken broodjes (sheng jian bao)",
+    "da": "Pandestegte boller (sheng jian bao)",
+    "nb": "Pannestekte boller (sheng jian bao)",
+    "sv": "Stekta bullar (sheng jian bao)",
+    "fi": "Paistetut täytesämpylät (sheng jian bao)"
+   },
+   "symbol": "frying.pan.fill",
+   "address": "台北市士林區小東街38號",
+   "latitude": null,
+   "longitude": null,
+   "family": "basic",
+   "depth": 3,
+   "kick": 2,
+   "axes": {},
+   "confidence": "medium",
+   "signature": {
+    "ko": "고기 성젠바오",
+    "en": "Pork sheng jian bao",
+    "ja": "肉の生煎包",
+    "zh-Hans": "鲜肉生煎包",
+    "zh-Hant": "鮮肉生煎包",
+    "th": "เซิงเจียนเปาไส้หมู",
+    "vi": "Bánh bao áp chảo nhân thịt",
+    "id": "Sheng jian bao isi babi",
+    "es": "Sheng jian bao de cerdo",
+    "fr": "Sheng jian bao au porc",
+    "it": "Sheng jian bao al maiale",
+    "pt-BR": "Sheng jian bao de porco",
+    "de": "Sheng Jian Bao mit Schweinefleisch",
+    "ru": "Шэнцзянь бао со свининой",
+    "cs": "Sheng jian bao s vepřovým",
+    "pl": "Sheng jian bao z wieprzowiną",
+    "el": "Σενγκ τζιάν μπάο με χοιρινό",
+    "tr": "Domuz etli sheng jian bao",
+    "nl": "Sheng jian bao met varkensvlees",
+    "da": "Sheng jian bao med svinekød",
+    "nb": "Sheng jian bao med svinekjøtt",
+    "sv": "Sheng jian bao med fläsk",
+    "fi": "Porsas-sheng jian bao"
+   },
+   "notes": {
+    "ko": [
+     "밀가루만 발효시켜 손으로 빚은 껍질은 자연스러운 밀 향과 쫄깃함이 있고, 바닥은 살짝 노릇하지만 바삭할 정도는 아니다.",
+     "고기소는 질 좋은 살코기를 써서 맛이 실하고, 육즙에서 싼싱 파 향이 난다.",
+     "양배추 소는 단맛이 자연스럽고 산뜻해 기름지지 않다."
+    ],
+    "en": [
+     "The skin, hand-made from plain fermented flour, has a natural wheat aroma and some chew, and its base is lightly golden rather than crisp.",
+     "The pork filling uses good lean meat and tastes solid, its juices scented with Sanxing scallion.",
+     "The cabbage filling has a natural sweetness and feels light rather than oily."
+    ],
+    "ja": [
+     "小麦粉だけを発酵させて手でこねた皮は、自然な小麦の香りと弾力があり、底はうっすら焼き色がつくがカリカリまではいかない。",
+     "肉餡は質の良い赤身を使い、味がしっかりしていて、肉汁に三星ネギの香りがする。",
+     "キャベツ餡は自然な甘みがあり、さっぱりして脂っこくない。"
+    ],
+    "zh-Hans": [
+     "外皮以纯面粉发酵手工揉成，有自然面香和些许韧性，底部微微焦黄但不到脆。",
+     "鲜肉馅选用较好的上肉，鲜美实在，肉汁带有三星葱的香气。",
+     "高丽菜馅有自然的甜味，清爽不油腻。"
+    ],
+    "zh-Hant": [
+     "外皮以純麵粉發酵手工揉成，有自然麵香和些許韌性，底部微微焦黃但不到脆。",
+     "鮮肉餡選用較好的上肉，鮮美實在，肉汁帶有三星蔥的香氣。",
+     "高麗菜餡有自然的甜味，清爽不油膩。"
+    ],
+    "th": [
+     "แป้งหมักจากแป้งสาลีล้วนนวดด้วยมือ หอมกลิ่นข้าวสาลีและหนึบเล็กน้อย ก้นเหลืองอ่อนแต่ยังไม่กรอบ",
+     "ไส้หมูใช้เนื้อแดงคุณภาพดี รสแน่น น้ำหมูหอมต้นหอมซานซิง",
+     "ไส้กะหล่ำปลีหวานธรรมชาติ สดชื่นไม่เลี่ยน"
+    ],
+    "vi": [
+     "Vỏ bánh làm tay từ bột mì lên men thuần, có mùi lúa mì tự nhiên và hơi dai, đáy vàng nhẹ nhưng chưa giòn.",
+     "Nhân thịt dùng thịt nạc ngon, vị đậm đà, nước thịt thơm hành Tam Tinh.",
+     "Nhân bắp cải ngọt tự nhiên, thanh mát không ngấy."
+    ],
+    "id": [
+     "Kulitnya, dari tepung terigu yang difermentasi dan diuleni tangan, beraroma gandum alami dan agak kenyal, bagian bawahnya kuning tipis tapi tidak renyah.",
+     "Isi babinya memakai daging tanpa lemak yang bagus, rasanya mantap, sarinya harum daun bawang Sanxing.",
+     "Isi kolnya manis alami, segar dan tidak berminyak."
+    ],
+    "es": [
+     "La masa, solo harina fermentada y amasada a mano, tiene un aroma natural a trigo y algo de elasticidad, y la base queda ligeramente dorada sin llegar a crujir.",
+     "El relleno de cerdo usa carne magra de calidad, sabe contundente y su jugo huele a cebolleta de Sanxing.",
+     "El relleno de col tiene un dulzor natural y es ligero, nada graso."
+    ],
+    "fr": [
+     "La pâte, de farine seule fermentée et pétrie à la main, a un parfum naturel de blé et un peu de mâche, et le dessous est légèrement doré sans être croustillant.",
+     "La farce au porc, faite de maigre de qualité, a du goût, et son jus sent la ciboule de Sanxing.",
+     "La farce au chou a une douceur naturelle et reste légère, sans gras."
+    ],
+    "it": [
+     "L'impasto, solo farina fermentata e lavorata a mano, ha un naturale profumo di grano e una certa tenacità, e il fondo è appena dorato senza diventare croccante.",
+     "Il ripieno di maiale usa carne magra di qualità, è saporito e il succo profuma di cipollotto di Sanxing.",
+     "Il ripieno di cavolo ha una dolcezza naturale ed è leggero, per nulla unto."
+    ],
+    "pt-BR": [
+     "A massa, só farinha fermentada e sovada à mão, tem aroma natural de trigo e alguma elasticidade, e o fundo fica levemente dourado sem chegar a crocante.",
+     "O recheio de porco usa carne magra de qualidade, tem sabor firme e o caldo perfuma de cebolinha de Sanxing.",
+     "O recheio de repolho tem doçura natural e é leve, nada gorduroso."
+    ],
+    "de": [
+     "Der Teig aus reinem fermentiertem Mehl, von Hand geknetet, duftet natürlich nach Weizen und hat etwas Biss; der Boden ist leicht gebräunt, aber nicht knusprig.",
+     "Die Schweinefleischfüllung aus gutem magerem Fleisch schmeckt kräftig, ihr Saft duftet nach Sanxing-Frühlingszwiebeln.",
+     "Die Kohlfüllung ist natürlich süß und leicht, gar nicht fettig."
+    ],
+    "ru": [
+     "Тесто только из муки, заквашенное и замешанное вручную, пахнет пшеницей и слегка упругое, а дно чуть золотистое, но не хрустящее.",
+     "Начинка из хорошей постной свинины сытная на вкус, а её сок пахнет луком из Саньсина.",
+     "Капустная начинка с естественной сладостью, лёгкая и не жирная."
+    ],
+    "cs": [
+     "Těsto jen z kvašené mouky, hnětené ručně, voní přirozeně pšenicí a je trochu pružné; spodek je lehce zlatavý, ale ne křupavý.",
+     "Vepřová náplň z kvalitního libového masa je chuťově plná a šťáva voní jarní cibulkou ze Sanxingu.",
+     "Zelná náplň je přirozeně sladká, svěží a nemastná."
+    ],
+    "pl": [
+     "Ciasto tylko z mąki, fermentowane i wyrabiane ręcznie, pachnie naturalnie pszenicą i jest lekko sprężyste, a spód jest lekko złocisty, ale nie chrupiący.",
+     "Nadzienie z dobrej chudej wieprzowiny ma wyrazisty smak, a sok pachnie szczypiorem z Sanxing.",
+     "Nadzienie z kapusty jest naturalnie słodkie, lekkie i nietłuste."
+    ],
+    "el": [
+     "Η ζύμη, μόνο από αλεύρι ζυμωμένο στο χέρι, έχει φυσικό άρωμα σιταριού και λίγη ελαστικότητα, ενώ ο πάτος είναι ελαφρά χρυσαφένιος χωρίς να γίνεται τραγανός.",
+     "Η γέμιση χοιρινού με καλό άπαχο κρέας έχει γεμάτη γεύση και ο ζουμός της μυρίζει φρέσκο κρεμμυδάκι Σανσίνγκ.",
+     "Η γέμιση λάχανου έχει φυσική γλύκα και είναι ελαφριά, καθόλου λιπαρή."
+    ],
+    "tr": [
+     "Yalnızca mayalanmış undan elde yoğrulan hamur doğal buğday kokusu taşır ve biraz diridir; tabanı hafif kızarır ama çıtır olmaz.",
+     "Domuz içi kaliteli yağsız etten yapılır, tadı doyurucudur ve suyu Sanxing yeşil soğanı kokar.",
+     "Lahana içi doğal tatlılıkta, ferah ve yağsızdır."
+    ],
+    "nl": [
+     "Het deeg, alleen gerezen bloem met de hand gekneed, heeft een natuurlijke tarwegeur en wat beet; de bodem is licht goudbruin maar niet krokant.",
+     "De vulling van goed mager varkensvlees smaakt stevig en het vocht geurt naar Sanxing-lente-ui.",
+     "De koolvulling is van nature zoet, fris en niet vet."
+    ],
+    "da": [
+     "Dejen, kun hævet mel æltet i hånden, dufter naturligt af hvede og har lidt sejhed; bunden er let gylden, men ikke sprød.",
+     "Svinekødsfyldet af godt magert kød smager kraftigt, og saften dufter af Sanxing-forårsløg.",
+     "Kålfyldet er naturligt sødt, friskt og ikke fedt."
+    ],
+    "nb": [
+     "Deigen, bare hevet mel eltet for hånd, dufter naturlig av hvete og er litt seig; bunnen er lett gyllen, men ikke sprø.",
+     "Svinekjøttfyllet av godt magert kjøtt smaker kraftig, og saften dufter av Sanxing-vårløk.",
+     "Kålfyllet er naturlig søtt, friskt og ikke fett."
+    ],
+    "sv": [
+     "Degen, bara jäst mjöl knådat för hand, doftar naturligt av vete och har lite seghet; botten är lätt gyllene men inte krispig.",
+     "Fläskfyllningen av bra magert kött smakar fylligt och saften doftar av Sanxing-vårlök.",
+     "Kålfyllningen är naturligt söt, fräsch och inte flottig."
+    ],
+    "fi": [
+     "Pelkästä hapatetusta jauhosta käsin vaivattu taikina tuoksuu luonnollisesti vehnältä ja on hieman sitkeä; pohja on kevyesti kullanruskea mutta ei rapea.",
+     "Porsastäyte hyvästä vähärasvaisesta lihasta on maukas, ja sen liemi tuoksuu Sanxingin kevätsipulilta.",
+     "Kaalitäyte on luonnostaan makea, raikas eikä rasvainen."
+    ]
+   },
+   "sources": [
+    "https://supertaste.tvbs.com.tw/food/333815",
+    "https://supertaste.tvbs.com.tw/food/350856",
+    "https://supertaste.tvbs.com.tw/esg/360513"
+   ]
   }
  ]
 }
