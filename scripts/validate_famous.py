@@ -115,8 +115,10 @@ for path in files:
         if not str(p.get("symbol", "")).strip():
             err(where, "symbol 없음")
 
-# 근거 장부 — 2026-12-05 뒤에 조사한 파일은 집마다 근거가 있어야 한다 (scripts/famous-places/research/<슬러그>.json)
-EVIDENCE_FROM = "2026-12-05"
+# 근거 장부 — 2026-12-04 부터 조사한 파일은 집마다 근거가 있어야 한다 (scripts/famous-places/research/<슬러그>.json)
+EVIDENCE_FROM = "2026-12-04"
+# 장부가 생기기 전에 사람이 다시 걸러 남긴 집 (research/vet-*.json 에 근거)
+EVIDENCE_EXEMPT = {"hong-kong-lau-sum-kee", "macau-lord-stows-bakery", "macau-tai-lei-loi-kei"}
 RESEARCH = os.path.join(os.path.dirname(__file__), "famous-places", "research")
 for path in files:
     fname = os.path.basename(path)
@@ -128,14 +130,13 @@ for path in files:
         continue
     slug = fname[len("famous-"):-len(".json")]
     epath = os.path.join(RESEARCH, slug + ".json")
-    if not os.path.exists(epath):
-        err(fname, f"근거 장부 없음: scripts/famous-places/research/{slug}.json")
-        continue
-    try:
-        ev = json.load(open(epath, encoding="utf-8"))
-    except Exception as e:  # noqa: BLE001
-        err(fname, f"근거 장부를 읽지 못함: {e}")
-        continue
+    ev = {}
+    if os.path.exists(epath):
+        try:
+            ev = json.load(open(epath, encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            err(fname, f"근거 장부를 읽지 못함: {e}")
+            continue
 
     def proof(where, label, item, sources, need_date=False):
         if not isinstance(item, dict) or not str(item.get("quote", "")).strip() or not str(item.get("url", "")).startswith("http"):
@@ -149,6 +150,8 @@ for path in files:
 
     for p in data.get("places", []):
         where = f"{fname} {p.get('id')}"
+        if p.get("id") in EVIDENCE_EXEMPT:
+            continue
         e = ev.get(p.get("id"))
         if not isinstance(e, dict):
             err(where, "근거 장부에 이 집이 없음")
