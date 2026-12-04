@@ -3,13 +3,19 @@
 //  인생 맛집
 //
 //  유명한 식당의 맛 — 공개된 평을 여러 곳 읽고 맛의 특징만 우리 말로 새로 쓴 것.
-//  리뷰 원문은 담지 않고 출처 링크만 둔다. 도시마다 JSON 하나(`Resources/FamousPlaces/famous-<도시>.json`).
+//  리뷰 원문은 담지 않고 출처 링크만 둔다.
 //
 //  맛 지도의 같은 두 축(진하기 · 자극, 1~5)으로 매겨 두어, 내 입맛 점(`TastePoint.mine`)과 가까운 집부터 보여 준다.
-//  ⚠️ 서버 없이 앱에 실린 자료다. 새 도시는 파일을 더하면 저절로 읽힌다.
+//
+//  자료는 앱에 싣지 않는다 — 도시마다 JSON 하나가 GitHub Pages 에 있고(`docs/famous/<도시>.json`, 목록은 index.json),
+//  지도가 그 도시에 가거나 내 식당이 있는 도시만 내려받아 둔다(`FamousStore`). 한국 사람이 상하이 맛집까지 들고 있을 까닭이 없다.
+//  앱에 실린 것은 첫 실행 때 보여 줄 맛보기뿐(`Resources/FamousPlaces/famous-starter.json`, 도시마다 한 곳).
+//  자료를 만드는 법: scripts/famous-places/GUIDE.md
 //
 
 import Foundation
+import CoreLocation
+import Observation
 
 struct FamousPlace: Codable, Identifiable, Hashable {
     /// 언어별 글. 지금 언어가 없으면 영어, 그것도 없으면 아무거나.
@@ -75,11 +81,20 @@ struct FamousPlace: Codable, Identifiable, Hashable {
     }
 }
 
+extension FamousPlace {
+    /// 지도에 찍을 수 있는 좌표. 자료에 없거나 이상하면 nil — 그런 집은 목록에만 보인다.
+    var coordinate: CLLocationCoordinate2D? {
+        guard let latitude, let longitude else { return nil }
+        let c = CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+        return c.isMappable ? c : nil
+    }
+}
+
+/// 앱에 실린 맛보기 — 첫 실행(온보딩)에서 네트워크 없이도 보여 줄 것.
 enum FamousPlaces {
     private struct File: Decodable { let places: [FamousPlace] }
 
-    /// 앱에 실린 모든 도시. 한 번만 읽는다.
-    static let all: [FamousPlace] = {
+    static let starter: [FamousPlace] = {
         let urls = Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: nil)?
             .filter { $0.lastPathComponent.hasPrefix("famous-") } ?? []
         return urls.flatMap { url -> [FamousPlace] in
@@ -88,14 +103,159 @@ enum FamousPlaces {
         }
     }()
 
-    /// 내 입맛과 가까운 집부터.
-    static func nearest(to me: TastePoint) -> [FamousPlace] {
-        all.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
+    /// 맛보기에서 가까운 집부터, 한 도시에서 하나씩. 내 언어권 도시를 먼저 세운다.
+    static func nearest(to me: TastePoint, distinctCities count: Int) -> [FamousPlace] {
+        let sorted = starter.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
+        let mine = sorted.filter { $0.language == FamousPlace.appLanguage }
+        var seen = Set<String>()
+        return (mine + sorted).filter { seen.insert($0.cityKey).inserted }.prefix(count).map { $0 }
+    }
+}
+
+// MARK: - 필요할 때 불러오기
+
+/// 자료가 있는 도시 하나 (index.json).
+struct FamousCity: Codable, Identifiable, Hashable {
+    let slug: String
+    let name: FamousPlace.Text
+    let language: String?
+    let count: Int
+    let latitude: Double
+    let longitude: Double
+    /// 자료를 마지막으로 고친 날. 내려받은 것과 다르면 다시 받는다.
+    let updated: String
+
+    var id: String { slug }
+    var displayName: String { name.localized }
+    var location: CLLocation { CLLocation(latitude: latitude, longitude: longitude) }
+}
+
+/// 도시별 유명 식당을 필요할 때 내려받아 기기에 둔다.
+/// 불러오는 때: 지도가 그 도시 가까이 갔을 때, 내가 저장한 식당이 그 도시에 있을 때, 도시 목록에서 직접 골랐을 때.
+@MainActor
+@Observable
+final class FamousStore {
+    static let shared = FamousStore()
+
+    /// 자료가 있는 도시들. 한 번도 못 받았으면 비어 있다.
+    private(set) var cities: [FamousCity] = []
+    /// 불러온 도시의 식당 (도시 슬러그 → 식당).
+    private(set) var loaded: [String: [FamousPlace]] = [:]
+    private(set) var loading: Set<String> = []
+    /// 불러온 모든 식당.
+    private(set) var places: [FamousPlace] = []
+
+    private static let base = URL(string: "https://m1zz.github.io/RestaurantMap/famous/")!
+    /// 도시 한가운데에서 이 거리 안이면 그 도시로 친다.
+    private static let reach: CLLocationDistance = 60_000
+    private static let stampsKey = "famous.loadedStamps"
+    private static let hiddenKey = "famous.hiddenCities"
+    private static let indexCheckedKey = "famous.indexChecked"
+
+    private struct Index: Codable { let cities: [FamousCity] }
+    private struct File: Decodable { let places: [FamousPlace] }
+
+    private let folder: URL
+    /// 도시 슬러그 → 내려받은 자료의 날짜.
+    private var stamps: [String: String]
+    private var failed: Set<String> = []
+    /// 일부러 지운 도시 — 직접 다시 고르기 전에는 저절로 받지 않는다.
+    private var hidden: Set<String>
+
+    private init() {
+        let support = (try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true))
+            ?? FileManager.default.temporaryDirectory
+        folder = support.appendingPathComponent("FamousPlaces", isDirectory: true)
+        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        stamps = UserDefaults.standard.dictionary(forKey: Self.stampsKey) as? [String: String] ?? [:]
+        hidden = Set(UserDefaults.standard.stringArray(forKey: Self.hiddenKey) ?? [])
+        if let data = try? Data(contentsOf: file("index")), let index = try? JSONDecoder().decode(Index.self, from: data) {
+            cities = index.cities
+        }
+        for slug in stamps.keys {
+            if let data = try? Data(contentsOf: file(slug)), let decoded = try? JSONDecoder().decode(File.self, from: data) {
+                loaded[slug] = decoded.places
+            }
+        }
+        places = loaded.values.flatMap { $0 }
     }
 
-    /// 가까운 집부터, 한 도시에서 하나씩 — 처음 보여 줄 때 한 나라에 몰리지 않게.
-    static func nearest(to me: TastePoint, distinctCities count: Int) -> [FamousPlace] {
-        var seen = Set<String>()
-        return nearest(to: me).filter { seen.insert($0.cityKey).inserted }.prefix(count).map { $0 }
+    private func file(_ name: String) -> URL { folder.appendingPathComponent("\(name).json") }
+
+    func isLoaded(_ city: FamousCity) -> Bool { loaded[city.slug] != nil }
+
+    /// 내 입맛과 가까운 집부터 — 불러온 도시 안에서.
+    func nearest(to me: TastePoint) -> [FamousPlace] {
+        places.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
+    }
+
+    /// 도시 목록을 새로 받는다(여섯 시간에 한 번). 이미 불러온 도시의 자료가 바뀌었으면 다시 받는다.
+    func refreshIndex(force: Bool = false) async {
+        let checked = UserDefaults.standard.double(forKey: Self.indexCheckedKey)
+        if !force, !cities.isEmpty, Date().timeIntervalSince1970 - checked < 6 * 3600 { return }
+        guard let data = await fetch("index"), let index = try? JSONDecoder().decode(Index.self, from: data) else { return }
+        try? data.write(to: file("index"), options: .atomic)
+        UserDefaults.standard.set(Date().timeIntervalSince1970, forKey: Self.indexCheckedKey)
+        cities = index.cities
+        failed = []
+        for city in index.cities where loaded[city.slug] != nil && stamps[city.slug] != city.updated {
+            await load(city)
+        }
+    }
+
+    /// 이 자리들 가까이에 있는 도시를 불러온다. 이미 불러왔거나 방금 실패한 도시는 건너뛴다.
+    func loadNear(_ coordinates: [CLLocationCoordinate2D]) async {
+        let spots = coordinates.filter(\.isMappable).map { CLLocation(latitude: $0.latitude, longitude: $0.longitude) }
+        guard !spots.isEmpty else { return }
+        if cities.isEmpty { await refreshIndex() }
+        for city in cities where loaded[city.slug] == nil && !loading.contains(city.slug)
+            && !failed.contains(city.slug) && !hidden.contains(city.slug) {
+            let center = city.location
+            if spots.contains(where: { $0.distance(from: center) <= Self.reach }) {
+                await load(city)
+            }
+        }
+    }
+
+    /// 한 도시를 내려받아 기기에 둔다. 됐으면 true.
+    @discardableResult
+    func load(_ city: FamousCity) async -> Bool {
+        guard !loading.contains(city.slug) else { return false }
+        loading.insert(city.slug)
+        defer { loading.remove(city.slug) }
+        guard let data = await fetch(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) else {
+            failed.insert(city.slug)
+            return false
+        }
+        try? data.write(to: file(city.slug), options: .atomic)
+        loaded[city.slug] = decoded.places
+        stamps[city.slug] = city.updated
+        hidden.remove(city.slug)
+        save()
+        return true
+    }
+
+    /// 불러온 도시를 기기에서 지운다.
+    func unload(_ city: FamousCity) {
+        loaded[city.slug] = nil
+        stamps[city.slug] = nil
+        hidden.insert(city.slug)
+        try? FileManager.default.removeItem(at: file(city.slug))
+        save()
+    }
+
+    private func save() {
+        places = loaded.values.flatMap { $0 }
+        UserDefaults.standard.set(stamps, forKey: Self.stampsKey)
+        UserDefaults.standard.set(Array(hidden), forKey: Self.hiddenKey)
+    }
+
+    private func fetch(_ name: String) async -> Data? {
+        var request = URLRequest(url: Self.base.appendingPathComponent("\(name).json"))
+        request.timeoutInterval = 20
+        request.cachePolicy = .reloadIgnoringLocalCacheData
+        guard let (data, response) = try? await URLSession.shared.data(for: request),
+              (response as? HTTPURLResponse)?.statusCode == 200 else { return nil }
+        return data
     }
 }

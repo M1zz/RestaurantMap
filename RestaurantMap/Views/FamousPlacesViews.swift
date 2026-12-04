@@ -10,48 +10,140 @@ import SwiftUI
 import SwiftData
 import MapKit
 
-/// 취향 탭의 한 칸: 가까운 다섯 곳과 '모두 보기'.
+/// 취향 탭의 한 칸: 불러온 도시에서 가까운 다섯 곳 · '모두 보기' · '도시 고르기'.
 struct FamousPlacesSection: View {
     /// 나의 입맛. 모르면 맛을 적는 법을 한 줄로 말한다.
     let me: TastePoint?
     @State private var opened: FamousPlace?
+    @State private var store = FamousStore.shared
 
     var body: some View {
-        if !FamousPlaces.all.isEmpty {
-            Section {
-                if let me {
-                    ForEach(FamousPlaces.nearest(to: me).prefix(5)) { place in
+        Section {
+            if let me {
+                if store.places.isEmpty {
+                    Text("지도를 옮기거나 도시를 고르면 그곳의 유명 식당을 불러와요.", comment: "Famous restaurants: nothing loaded yet")
+                        .foregroundStyle(.secondary)
+                } else {
+                    ForEach(store.nearest(to: me).prefix(5)) { place in
                         Button { opened = place } label: { FamousPlaceRow(place: place) }
                             .buttonStyle(.plain)
                     }
                     NavigationLink("모두 보기") { FamousPlacesList(me: me) }
-                } else {
-                    Text("방문할 때 진하기와 자극을 적거나 '내가 생각하는 나'를 찍으면, 입맛이 비슷한 유명 식당을 보여 줘요.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
                 }
-            } header: {
-                Text("입맛이 비슷한 유명 식당", comment: "Section: famous restaurants whose taste is close to mine")
-            } footer: {
-                Text("공개된 평을 여러 곳 읽고 맛의 특징만 새로 정리했어요.", comment: "Footer: how famous restaurant notes were made")
+            } else {
+                Text("방문할 때 진하기와 자극을 적거나 '내가 생각하는 나'를 찍으면, 입맛이 비슷한 유명 식당을 보여 줘요.")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
             }
-            .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
+            NavigationLink { FamousCitiesList() } label: {
+                Text("도시 고르기", comment: "Famous restaurants: choose which cities to load")
+            }
+        } header: {
+            Text("입맛이 비슷한 유명 식당", comment: "Section: famous restaurants whose taste is close to mine")
+        } footer: {
+            Text("공개된 평을 여러 곳 읽고 맛의 특징만 새로 정리했어요.", comment: "Footer: how famous restaurant notes were made")
         }
+        .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
+        .task { await store.refreshIndex() }
     }
 }
 
-/// 가까운 순서의 전체 목록.
+/// 가까운 순서의 전체 목록 — 불러온 도시 안에서.
 struct FamousPlacesList: View {
     let me: TastePoint
     @State private var opened: FamousPlace?
+    @State private var store = FamousStore.shared
 
     var body: some View {
-        List(FamousPlaces.nearest(to: me)) { place in
+        List(store.nearest(to: me)) { place in
             Button { opened = place } label: { FamousPlaceRow(place: place) }
                 .buttonStyle(.plain)
         }
         .navigationTitle(Text("입맛이 비슷한 유명 식당"))
         .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
+    }
+}
+
+/// 자료가 있는 도시들 — 눌러서 불러오거나 기기에서 지운다.
+struct FamousCitiesList: View {
+    @State private var store = FamousStore.shared
+    @State private var failed = false
+
+    private var cities: [FamousCity] {
+        store.cities.sorted { $0.displayName.localizedStandardCompare($1.displayName) == .orderedAscending }
+    }
+
+    var body: some View {
+        List {
+            Section {
+                ForEach(cities) { city in
+                    Button { toggle(city) } label: {
+                        HStack {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(verbatim: city.displayName).foregroundStyle(.primary)
+                                Text("\(city.count)곳").foregroundStyle(.secondary)
+                            }
+                            Spacer(minLength: 0)
+                            if store.loading.contains(city.slug) {
+                                ProgressView()
+                            } else if store.isLoaded(city) {
+                                Image(systemName: "checkmark.circle.fill").foregroundStyle(.tint)
+                                    .accessibilityLabel(Text("불러옴", comment: "Accessibility: this city's famous restaurants are loaded"))
+                            } else {
+                                Image(systemName: "arrow.down.circle").foregroundStyle(.secondary)
+                                    .accessibilityHidden(true)
+                            }
+                        }
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+            } footer: {
+                Text("불러온 도시의 유명 식당만 지도와 목록에 보여요. 지도를 그 도시로 옮기거나 그 도시에 저장한 식당이 있으면 저절로 불러와요.",
+                     comment: "Footer: how famous restaurants are loaded per city")
+            }
+        }
+        .overlay {
+            if store.cities.isEmpty {
+                ContentUnavailableView {
+                    Label { Text("도시 목록을 불러오지 못했어요", comment: "Famous cities list failed to load") } icon: { Image(systemName: "wifi.slash") }
+                } actions: {
+                    Button("다시 시도") { Task { await store.refreshIndex(force: true) } }
+                }
+            }
+        }
+        .navigationTitle(Text("도시 고르기", comment: "Famous restaurants: choose which cities to load"))
+        .task { await store.refreshIndex() }
+        .refreshable { await store.refreshIndex(force: true) }
+        .alert(Text("불러오지 못했어요. 연결을 확인해 주세요.", comment: "Alert: famous city download failed"), isPresented: $failed) {
+            Button("확인", role: .cancel) {}
+        }
+    }
+
+    private func toggle(_ city: FamousCity) {
+        if store.isLoaded(city) {
+            store.unload(city)
+        } else {
+            Task { if await !store.load(city) { failed = true } }
+        }
+    }
+}
+
+/// 지도 위의 유명 식당 핀 — 저장한 식당(도장)과 구별되는 작은 리본.
+struct FamousPinView: View {
+    let place: FamousPlace
+    let onTap: () -> Void
+
+    var body: some View {
+        ZStack {
+            Circle().fill(.white).frame(width: 30, height: 30)
+            Image(systemName: "rosette")
+                .font(.system(size: 17, weight: .semibold))
+                .foregroundStyle(.orange)
+        }
+        .shadow(radius: 2)
+        .accessibleTap(onTap)
+        .accessibilityLabel(Text(verbatim: place.displayName))
     }
 }
 
