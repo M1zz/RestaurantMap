@@ -115,6 +115,56 @@ for path in files:
         if not str(p.get("symbol", "")).strip():
             err(where, "symbol 없음")
 
+# 근거 장부 — 2026-12-05 뒤에 조사한 파일은 집마다 근거가 있어야 한다 (scripts/famous-places/research/<슬러그>.json)
+EVIDENCE_FROM = "2026-12-05"
+RESEARCH = os.path.join(os.path.dirname(__file__), "famous-places", "research")
+for path in files:
+    fname = os.path.basename(path)
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        continue
+    if str(data.get("researchedAt", "")) < EVIDENCE_FROM:
+        continue
+    slug = fname[len("famous-"):-len(".json")]
+    epath = os.path.join(RESEARCH, slug + ".json")
+    if not os.path.exists(epath):
+        err(fname, f"근거 장부 없음: scripts/famous-places/research/{slug}.json")
+        continue
+    try:
+        ev = json.load(open(epath, encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        err(fname, f"근거 장부를 읽지 못함: {e}")
+        continue
+
+    def proof(where, label, item, sources, need_date=False):
+        if not isinstance(item, dict) or not str(item.get("quote", "")).strip() or not str(item.get("url", "")).startswith("http"):
+            return err(where, f"근거 없음: {label} (url · quote)")
+        if len(str(item["quote"]).split()) > 40:
+            err(where, f"{label} 인용이 너무 김 — 근거가 되는 한두 구절만")
+        if sources is not None and item["url"] not in sources:
+            err(where, f"{label} 근거 링크가 sources 에 없음")
+        if need_date and not str(item.get("date", "")).strip():
+            err(where, f"{label} 근거에 날짜 없음")
+
+    for p in data.get("places", []):
+        where = f"{fname} {p.get('id')}"
+        e = ev.get(p.get("id"))
+        if not isinstance(e, dict):
+            err(where, "근거 장부에 이 집이 없음")
+            continue
+        srcs = p.get("sources") or []
+        proof(where, "오래 인정받음(longevity)", e.get("longevity"), None)
+        proof(where, "지금 영업(open)", e.get("open"), None, need_date=True)
+        proof(where, "대표 메뉴(signature)", e.get("signature"), srcs)
+        proof(where, "주소(address)", e.get("address"), None)
+        n = len((p.get("notes") or {}).get("en") or [])
+        en = e.get("notes") or []
+        if len(en) != n:
+            err(where, f"notes 문장 {n}개인데 근거는 {len(en)}개 — 문장마다 하나씩")
+        for i, item in enumerate(en):
+            proof(where, f"notes[{i}]", item, srcs)
+
 for w in warnings:
     print("△", w)
 for e in errors:

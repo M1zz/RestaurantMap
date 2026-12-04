@@ -1,0 +1,341 @@
+[
+ {
+  "id": "macau-a-vencedora",
+  "verdict": "drop",
+  "reason": "1918년부터 이어 온 람(Lam) 집안의 영업은 2023년 11월 후계자 없이 끝났고, 2024년 7월부터는 집안 사람이 아닌 새 운영자(Simon Chan)가 가게를 빌려 같은 이름으로 다시 열었다. 운영자가 바뀐 뒤의 맛을 확인해 주는 독립 평을 하나도 읽지 못했으므로 '오래 인정받은 집'으로 싣기에는 근거가 모자란다(판단이 갈릴 수 있는 경계 사례).",
+  "longevity": "1918년 창업(람 집안 3대) · 2023-11-10 폐업 · 2024-07-01 새 운영자가 임차해 재개업",
+  "longevity_url": "https://macaupostdaily.com/news/21962",
+  "open_evidence": "2024-07-02 Macau Post Daily·Macao News 재개업 보도(2년 넘음). 그 뒤로는 2025-09-14 HungryGoWhere 글에 민치 MOP 65로 실려 있으나 호텔 협찬(hosted) 여행 글이라 출처로는 치지 않음 https://hungrygowhere.com/what-to-eat/macau-restaurants-food-guide/",
+  "sources": [
+   "https://macaonews.org/food-drink/macau-a-vencedora-macao-closed/",
+   "https://macaupostdaily.com/news/21962",
+   "https://macaonews.org/food-drink/macau-a-vencedora-reopening-macao-2/",
+   "https://www.timeout.com/macau/restaurants/off-the-eaten-path-the-best-restaurants-in-macau-outside-the-casinos"
+  ],
+  "fixes": {
+   "name.zh-Hant": "坤記餐室",
+   "sources": "cathaypacific.com(항공사 콘텐츠 마케팅)·travel2next.com(여행 목록 글) 빼기"
+  },
+  "note_issues": [
+   "중국어 상호 '勝利茶餐廳'은 틀림 — Macau Post Daily·Macao News 모두 '坤記'(Kuan Kei)로 적는다.",
+   "민치를 '간장으로 볶아 짭짤하고 살짝 달큼하다'는 맛 설명은 읽은 출처 어디에도 없다(출처들은 민치를 '다진 고기 요리'로만 소개). 달걀프라이·밥 얘기도 출처 없음.",
+   "JSON 의 맛 설명과 출처(Time Out 2020 등)는 모두 운영자가 바뀌기 전 글이다."
+  ],
+  "unverified": [
+   "번지: Time Out(2020)은 264 Rua do Campo, Macao News(2023) 지도 링크는 258 Rua do Campo — 어느 쪽인지 확정 못 함",
+   "새 운영자 아래에서 주방장·레시피가 그대로인지(운영자 본인 말로 '직원 다수 유지·메뉴 동일'뿐)",
+   "재개업 뒤(2025~2026) 독립 평"
+  ]
+ },
+ {
+  "id": "macau-lord-stows-bakery",
+  "verdict": "keep",
+  "reason": "1989년 콜로안에서 문을 연 본점이고, AFP(2019)·CGTN(2019)·미쉐린(2025)이 같은 에그타르트를 여러 해에 걸쳐 평가했다. 미쉐린 가이드에 현재 실려 있어 영업도 확인된다.",
+  "longevity": "1989년 창업(앤드루 스토, 콜로안)",
+  "longevity_url": "https://www.taipeitimes.com/News/feat/archives/2019/06/10/2003716638",
+  "open_evidence": "미쉐린 'Best places for Macau food' 2025-11-08 갱신본에 본점(1 Rua do Tassara)으로 실림 https://guide.michelin.com/my/en/best-of/best-places-for-macau-food-macau · 미쉐린 식당 페이지(추천)도 살아 있음 https://guide.michelin.com/hk/zh_HK/macau-region/macau/restaurant/lord-stow-s-bakery-rua-do-tassara",
+  "sources": [
+   "https://guide.michelin.com/my/en/best-of/best-places-for-macau-food-macau",
+   "https://www.taipeitimes.com/News/feat/archives/2019/06/10/2003716638",
+   "https://news.cgtn.com/news/2019-12-18/A-foodie-tour-of-Macao-Savor-the-authentic-flavors-of-Macao-MwF3hzEcUM/index.html",
+   "https://guide.michelin.com/hk/zh_HK/macau-region/macau/restaurant/lord-stow-s-bakery-rua-do-tassara"
+  ],
+  "fixes": {
+   "address": "1 Rua do Tassara, Coloane Town Square, Coloane, Macau (路環市中心戴紳禮街1號)",
+   "sources": "travel2next.com 빼고 위 출처로 교체(fodors.com 은 403 으로 읽지 못함)"
+  },
+  "note_issues": [
+   "주소 철자: 'Rua da Tassara' → 미쉐린 표기는 'Rua do Tassara'.",
+   "맛 설명(바삭한 껍질 · 부드러운 커스터드 · 그을린 윗면 · 과하지 않은 단맛)은 AFP·CGTN·미쉐린과 일치. 문제 없음."
+  ],
+  "unverified": [
+   "fodors.com 페이지 내용(접속 차단)"
+  ]
+ },
+ {
+  "id": "macau-tai-lei-loi-kei",
+  "verdict": "keep",
+  "reason": "1968년 창업이 SCMP(2026)·CGTN(2019)에서 확인되고, SCMP 가 2008년과 2026년에 모두 포크찹 번의 대표 집으로 다뤘다. 다만 원래 자리(巴波沙總督街 18號)에서 옮겼고 이전 뒤 맛이 떨어졌다는 이용자 평도 있어 주소를 고쳐야 한다.",
+  "longevity": "1968년 창업(타이파)",
+  "longevity_url": "https://www.scmp.com/lifestyle/food-drink/article/3340130/history-macaus-famous-pork-chop-bun-and-where-eat-authentic-classic",
+  "open_evidence": "SCMP 2026-01-18 기사가 현재형으로 소개 https://www.scmp.com/lifestyle/food-drink/article/3340130/history-macaus-famous-pork-chop-bun-and-where-eat-authentic-classic · 2025-05-03 개인 블로그가 본점(告利雅施利華街35號) 방문기 게재 https://www.bring-you.info/zh-tw/tai-lei-loi-kei-restaurant",
+  "sources": [
+   "https://www.scmp.com/lifestyle/food-drink/article/3340130/history-macaus-famous-pork-chop-bun-and-where-eat-authentic-classic",
+   "https://www.scmp.com/article/656447/cafe-tei-lei-loi-kei-going-hot-pork-buns",
+   "https://news.cgtn.com/news/2019-12-18/A-foodie-tour-of-Macao-Savor-the-authentic-flavors-of-Macao-MwF3hzEcUM/index.html"
+  ],
+  "fixes": {
+   "address": "35 Rua Correia da Silva, Taipa, Macau (氹仔告利雅施利華街35號)",
+   "sources": "cathaypacific.com · travel2next.com 빼고 위 3곳으로 교체"
+  },
+  "note_issues": [
+   "주소 'Taipa Village' 만 적혀 있음 — 본점은 告利雅施利華街 35號. OpenRice 는 옛 가게(巴波沙總督街18號)를 '已搬遷'으로 표시한다.",
+   "맛 설명(양념한 돼지고기 · 겉이 바삭한 빵 · 부드럽고 육즙 있는 고기)은 SCMP 2026·CGTN 2019 와 일치. '튀긴다(fried)'는 CGTN 표현과 맞고, SCMP 는 양념에 브랜디가 들어간다고 적는다.",
+   "OpenRice 이용자 평(2018·2023)에는 이전 뒤 '미리 만들어 둔 것 같다 · 값에 비해 못하다'는 불만이 있다 — 싣더라도 confidence 는 medium 이하가 맞다."
+  ],
+  "unverified": [
+   "본점 주소는 편집 기사에서가 아니라 블로그(2025) · Taipa Village 안내 사이트 · OpenRice 이전 표시로만 확인",
+   "이전한 정확한 해(OpenRice 평으로는 2016~2018년 사이)",
+   "SCMP 기사 2건은 사이트 차단(403)으로 r.jina.ai 리더를 거쳐 본문을 읽음"
+  ]
+ },
+ {
+  "id": "macau-wong-chi-kei",
+  "verdict": "keep",
+  "reason": "1946년 둥관 창업 · 1959년 마카오 이전 · 2000년 세나도 광장 지점 개점이 정부(IPIM) 자료와 프로머스에서 확인되고, 2019년 독립 평과 2025년 이용자 평이 같은 면 · 완탕을 칭찬한다. 2025년 9월 평까지 있어 영업 중이다.",
+  "longevity": "1946년 창업(광둥 둥관) · 1959년 마카오 이전 · 세나도 광장점 2000년 개점",
+  "longevity_url": "https://macaoideas.ipim.gov.mo/en/dynamic/view/165",
+  "open_evidence": "OpenRice 議事亭前地17號 지점에 2025-09-16 · 2025-08-30 · 2025-05-19 이용자 평 https://www.openrice.com/zh/macau/r-%E9%BB%83%E6%9E%9D%E8%A8%98-%E6%96%B0%E9%A6%AC%E8%B7%AF-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-%E7%B2%A5%E5%93%81-r25018/",
+  "sources": [
+   "https://macaoideas.ipim.gov.mo/en/dynamic/view/165",
+   "https://www.frommers.com/destinations/macau/restaurants/wong-chi-kei-congee--noodle",
+   "https://www.hungryonion.org/t/macau-wantan-noodles-at-wong-chi-kei-senado-square/18842"
+  ],
+  "fixes": {
+   "address": "17 Largo do Senado, Macau (議事亭前地17號)",
+   "sources": "trip.com(예약 사이트) 빼기 · guide.michelin.com/mo/en/best-of/best-street-food-macau 는 이 집을 다루지 않으므로 빼기"
+  },
+  "note_issues": [
+   "JSON 출처로 적힌 미쉐린 'best street food Macau' 페이지에는 Wong Chi Kei 가 없다(2025-05-16 갱신본 9곳 확인) — 잘못 붙은 출처.",
+   "'국물은 맑고 가볍다'는 설명은 읽은 편집 출처에 없다(프로머스는 맛 묘사 없음, Hungry Onion 은 면의 가는 결과 큰 새우 완탕만 언급). OpenRice 2025 이용자 평은 '국물이 달고 새우 맛이 진하다'고 적어 오히려 다르다.",
+   "대표 메뉴 새우알 비빔면(蝦子撈麵)은 IPIM 자료와 OpenRice 대표 메뉴로 확인됨. '가늘고 탄력 있는 면'은 Hungry Onion 의 '아주 가는 결'과 맞는다."
+  ],
+  "unverified": [
+   "미쉐린 등재 이력(확인되는 페이지 없음)",
+   "프로머스 글의 작성 연도(날짜 없음, 주소를 '17 Largo do Seal'로 오기)",
+   "官也街 지점 폐점(블로그 한 곳의 말)"
+  ]
+ },
+ {
+  "id": "macau-yee-shun-milk-company",
+  "verdict": "keep",
+  "reason": "미쉐린 가이드에 지금 실려 있고(新馬路 381號), 2019년 Goldthread · CGTN 과 2025년 미쉐린이 6년 간격으로 같은 우유 푸딩을 평가했다. 다만 창업 연도는 출처마다 100년 · 150년 · 200년으로 달라 확정할 수 없다.",
+  "longevity": "창업 연도 미확인(미쉐린 '100년 넘음', Goldthread '150년 넘게', CGTN '200년 넘음') — 2019년과 2025년의 독립 평이 같은 맛을 칭찬",
+  "longevity_url": "https://guide.michelin.com/mo/en/best-of/best-street-food-macau",
+  "open_evidence": "미쉐린 'Best street food Macau' 2025-05-16 갱신본에 381 Avenida de Almeida Ribeiro 로 실림 https://guide.michelin.com/mo/en/best-of/best-street-food-macau · 미쉐린 식당 페이지도 살아 있음 https://guide.michelin.com/hk/zh_HK/macau-region/macau/restaurant/yi-shun-macau",
+  "sources": [
+   "https://guide.michelin.com/hk/zh_HK/macau-region/macau/restaurant/yi-shun-macau",
+   "https://guide.michelin.com/mo/en/best-of/best-street-food-macau",
+   "https://www.goldthread2.com/food/5-street-snacks-highlight-macaus-portuguese-legacy/article/3034782",
+   "https://news.cgtn.com/news/2019-12-18/A-foodie-tour-of-Macao-Savor-the-authentic-flavors-of-Macao-MwF3hzEcUM/index.html"
+  ],
+  "fixes": {
+   "address": "381 Avenida de Almeida Ribeiro, Macau (澳門新馬路381號)",
+   "sources": "macau.com(여행사 목록) · weekendnotes.com(403, 이용자 투고 사이트) · travel2next.com 빼고 위 출처로 교체"
+  },
+  "note_issues": [
+   "'생강 즙을 넣은 것은 호불호가 있어 기본이 무난하다'는 근거 없음 — 미쉐린은 오히려 薑汁撞奶(생강 우유 푸딩)와 雙皮燉奶를 함께 이 집 대표로 꼽는다. 이 문장은 빼거나 '생강 우유 푸딩도 대표 메뉴'로 바꿔야 한다.",
+   "'차게 먹는 쪽이 깔끔하다'도 읽은 출처에 없다.",
+   "'매끈하고 단맛이 가볍다'는 CGTN(2019)의 '부드럽고 지나치게 달거나 진하지 않다'와 일치.",
+   "미쉐린의 중국어 표기는 '義順鮮奶'. JSON 의 '義順牛奶公司'는 블로그 · 여행 사이트에서 널리 쓰이는 이름이지만 미쉐린 표기와 다르다."
+  ],
+  "unverified": [
+   "창업 연도",
+   "어느 점포가 본점인지 — Goldthread(2019)는 1-7 Rua Leste do Mercado de São Domingos 를 적었고, 4travel 검색 요약에는 381 호점이 '이전'했다는 표시가 있었다(페이지는 읽지 못함)",
+   "중국어 상호 '義順牛奶公司'를 편집 출처에서 직접 확인하지 못함",
+   "미쉐린에 몇 해째 실렸는지"
+  ]
+ },
+ {
+  "id": "macau-chan-seng-kei",
+  "verdict": "keep",
+  "reason": "미쉐린 빕 구르망에 2021 · 2022 · 2024 · 2025 · 2026년판 모두 오른 것을 읽어 확인했고, 미쉐린 설명으로 80년 넘게 영업한 집이다. 위치는 구시가가 아니라 콜로안(路環)이 맞다.",
+  "longevity": "80년 넘게 영업(미쉐린 설명, 창업 연도는 미기재) · 빕 구르망 2021 · 2022 · 2024 · 2025 · 2026",
+  "longevity_url": "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2021-bib-gourmand-selection",
+  "open_evidence": "2026-03-19 미쉐린 2026년판 전체 목록의 마카오 빕 구르망 13곳에 포함 https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+  "sources": [
+   "https://guide.michelin.com/en/macau-region/macau/restaurant/chan-seng-kei",
+   "https://guide.michelin.com/mo/en/best-of/best-street-food-macau",
+   "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2022-bib-gourmand-selection",
+   "https://macaudailytimes.com.mo/11-local-establishments-recognized-by-michelin-one-new-entrant.html"
+  ],
+  "fixes": {
+   "address": "21 Rua Caetano, Coloane, Macau (路環計單奴街21號)",
+   "sources": "enprimeurclub.com(읽지 않음 · 성격 불명) 빼고 위 출처로 교체"
+  },
+  "note_issues": [
+   "중국어 상호 陳勝記 · 주소 路環計單奴街21號 는 미쉐린 중국어 페이지로 확인(맞음). 위치 논란은 콜로안으로 정리.",
+   "'갓 데친 듯' · '따뜻한 파 기름을 끼얹어'는 출처에 없는 묘사 — 미쉐린은 '황금빛, 부드러운 살, 탱글한 껍질, 진한 감칠맛과 파 향'이라고만 쓴다. '황금빛'과 '갓 데친 듯'은 어긋날 수 있다.",
+   "해산물이 중심 · 귤껍질 오리(陳皮鴨)는 미쉐린과 일치(오리는 10시간 넘게 걸려 미리 주문 권장)."
+  ],
+  "unverified": [
+   "2023년판 빕 구르망(검색 요약으로만 봄, 페이지 미열람)",
+   "정확한 창업 연도(미쉐린 두 페이지가 '80년 넘음'과 '70년 넘음'으로 다름)"
+  ]
+ },
+ {
+  "id": "macau-kapok",
+  "verdict": "keep",
+  "reason": "빕 구르망에 2024(신규) · 2025 · 2026년판 3년 연속 오른 것을 읽어 확인했고, OpenRice 에 2009년 편집 기사와 '수십 년 된 집'이라는 2025년 평이 있어 새로 뜬 집이 아니다. 다만 기준(3년)에 딱 걸치고 창업 연도는 못 찾았다.",
+  "longevity": "빕 구르망 2024 · 2025 · 2026 3년 연속 · 창업 연도 미확인(OpenRice 에 2009년 기사, 2025년 평은 '개업 수십 년')",
+  "longevity_url": "https://macaudailytimes.com.mo/michelin-guide-adds-three-new-restaurants-in-macau-to-bib-gourmand-award.html",
+  "open_evidence": "2026-03-19 미쉐린 2026년판 빕 구르망 목록 포함 https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list · OpenRice 2025-11-23 이용자 평",
+  "sources": [
+   "https://guide.michelin.com/hk/zh_HK/macau-region/macau/restaurant/kapok",
+   "https://macaudailytimes.com.mo/michelin-guide-adds-three-new-restaurants-in-macau-to-bib-gourmand-award.html",
+   "https://macaudailytimes.com.mo/11-local-establishments-recognized-by-michelin-one-new-entrant.html",
+   "https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list"
+  ],
+  "fixes": {
+   "name.zh-Hant": "六棉酒家",
+   "address": "60 Rua de Hong Chau, Taipa, Macau (氹仔杭州街60號)",
+   "signature.en": "Stuffed green chillies in soy sauce (minced dace filling)"
+  },
+  "note_issues": [
+   "중국어 상호 '木棉'은 틀림 — 미쉐린 중국어 페이지와 OpenRice 모두 '六棉酒家'.",
+   "'겉이 노릇하게 부쳐져 매운맛이 순하다'는 출처에 없음. 미쉐린은 '豉油皇釀青尖椒'(간장 양념, 갓 다진 잉어과 생선살(鯪魚)을 채워 탱글한 식감)라고만 쓴다 — 조리법 · 매운 정도는 확인 불가.",
+   "하가우에 돼지 지방 · 오래 끓인 탕(老火湯)은 미쉐린과 일치. 미쉐린은 倫教白糖糕(흰 설탕 떡)과 해산물도 꼽는다.",
+   "JSON 출처 둘 다 미쉐린 페이지 — 신문(Macau Daily Times) 하나를 더하는 편이 낫다."
+  ],
+  "unverified": [
+   "창업 연도",
+   "GUIDE 의 '3년 넘게'를 '3년 초과'로 읽으면 기준 미달(정확히 3개 판)"
+  ]
+ },
+ {
+  "id": "macau-restaurante-litoral",
+  "verdict": "keep",
+  "reason": "본점은 1995년, 타이파 지점은 2008년에 열었고(Macao News), 타이파 지점이 빕 구르망에 2024 · 2025 · 2026년판 연속으로 올랐다. 미쉐린 페이지에 주소 · 영업시간이 살아 있어 타이파 지점의 존재와 영업이 확인된다.",
+  "longevity": "본점 1995년 창업 · 타이파 지점 2008년 개점 · 타이파 지점 빕 구르망 2024~2026",
+  "longevity_url": "https://macaonews.org/fooddrinks/top-5-restaurants-in-macao-for-macanese-food/",
+  "open_evidence": "2026-03-19 미쉐린 2026년판 빕 구르망 목록에 'Restaurant Litoral (Taipa)' https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+  "sources": [
+   "https://guide.michelin.com/en/macau-region/macau/restaurant/restaurant-litoral-taipa",
+   "https://macaonews.org/fooddrinks/top-5-restaurants-in-macao-for-macanese-food/",
+   "https://www.timeout.com/macau/restaurants/off-the-eaten-path-the-best-restaurants-in-macau-outside-the-casinos",
+   "https://macaudailytimes.com.mo/michelin-guide-adds-three-new-restaurants-in-macau-to-bib-gourmand-award.html"
+  ],
+  "fixes": {
+   "address": "53-57 Rua do Regedor, Block 4, Wai Chin Kok, Taipa, Macau (氹仔舊城區地堡街第四座偉展閣53-57號地下)",
+   "name.zh-Hant": "海灣餐廳",
+   "signature.en": "African chicken (with coconut and caramelised onion)",
+   "sources": "travel2next.com 빼기"
+  },
+  "note_issues": [
+   "소스를 '코코넛 밀크, 마늘, 버터, 파프리카'로 적었는데 읽은 출처에는 없다 — 미쉐린은 '코코넛과 캐러멜화한 양파를 얹은 아프리카 치킨'이라고 쓴다. 버터 · 파프리카 · 마늘은 근거 없음.",
+   "'걸쭉하고 진하다' · '쌀밥이나 빵과 소스를 끝까지 먹는다'도 출처 없음.",
+   "이 집은 지점이다(본점은 바라 지구 Rua do Almirante Sérgio). GUIDE 는 '본점만'이라 하지만 미쉐린 빕은 타이파 지점에 붙어 있다 — 주인이 판단할 점.",
+   "미쉐린이 꼽는 다른 메뉴: 돼지고기 조개 볶음(Carne Alentejana), 세라두라."
+  ],
+  "unverified": [
+   "프로머스 리뷰는 본점(261A Rua do Almirante Sérgio) 것이라 타이파 지점 평으로 쓰지 않음",
+   "본점이 지금도 영업하는지는 따로 확인하지 않음"
+  ]
+ },
+ {
+  "id": "macau-castico",
+  "verdict": "keep",
+  "reason": "빕 구르망에 2021 · 2022 · 2024 · 2025 · 2026년판 모두 오른 것을 읽어 확인했다. 다만 상호는 'O Castiço'이고, 대표 메뉴로 적힌 오리밥은 어느 출처에도 없어 고쳐야 한다.",
+  "longevity": "빕 구르망 2021 · 2022 · 2024 · 2025 · 2026(창업 연도 미확인, 미쉐린은 '오래 단골을 모아 온 집, 지금은 작고한 주인의 아들이 운영')",
+  "longevity_url": "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2021-bib-gourmand-selection",
+  "open_evidence": "2026-03-19 미쉐린 2026년판 빕 구르망 목록 포함 https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list · 미쉐린 best-of 2025-11-08 갱신본에도 실림",
+  "sources": [
+   "https://guide.michelin.com/mo/en/macau-region/macau/restaurant/o-castico",
+   "https://guide.michelin.com/my/en/best-of/best-places-for-macau-food-macau",
+   "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2022-bib-gourmand-selection",
+   "https://macaudailytimes.com.mo/11-local-establishments-recognized-by-michelin-one-new-entrant.html"
+  ],
+  "fixes": {
+   "name.en": "O Castiço",
+   "name.pt-BR": "O Castiço",
+   "address": "65B Rua Direita Carlos Eugénio, Taipa, Macau (氹仔施督憲正街65號B)",
+   "signature.en": "Stewed pork with clams and diced potato",
+   "signature.ko": "돼지고기 조개 볶음(깍둑 감자 곁들임)",
+   "sources": "travel2next.com · cathaypacific.com 빼기"
+  },
+  "note_issues": [
+   "대표 메뉴 '오리고기 쌀밥(arroz de pato)'은 미쉐린 페이지 어디에도 없다 — 미쉐린이 대표로 꼽는 것은 돼지고기 조개 볶음(豬肉粒炒蜆)과 주문 즉시 튀기는 바칼랴우(대구) 튀김(겉은 바삭, 속은 부드러움).",
+   "notes 의 '오븐에 바삭하게 구운 오리와 밥…' 문장 전체가 근거 없음 — 다시 써야 한다.",
+   "'소박한 접시, 값이 부담스럽지 않다'는 미쉐린의 '가정식, 저렴한 값'과 일치. 테이블 5개뿐이라 예약 · 미리 주문 권장(미쉐린 중국어판).",
+   "주소가 'Taipa Village'로만 적혀 있음."
+  ],
+  "unverified": [
+   "창업 연도",
+   "2023년판 빕 구르망(검색 요약으로만 봄)"
+  ]
+ },
+ {
+  "id": "macau-espaco-lisboa",
+  "verdict": "drop",
+  "reason": "읽을 수 있었던 편집 출처가 날짜 없는 프로머스 리뷰 하나뿐이고, 창업 연도도 최근 2년 안의 영업 증거도 찾지 못했다. 미쉐린 2026년판 마카오 목록에도 없다.",
+  "longevity": "확인 못 함(창업 연도 · 연속 가이드 등재 모두 근거 없음)",
+  "longevity_url": "",
+  "open_evidence": "없음 — 2025~2026년 날짜가 찍힌 글이나 공식 채널을 찾지 못함",
+  "sources": [
+   "https://www.frommers.com/destinations/macau/restaurants/restaurante-espaco-lisboa/"
+  ],
+  "fixes": {
+   "address": "8 Rua das Gaivotas, Coloane Village, Macau (프로머스 표기 — 다시 실을 때만)"
+  },
+  "note_issues": [
+   "JSON 출처 둘(cathaypacific.com · travel2next.com) 모두 기준상 출처로 칠 수 없는 글이다.",
+   "'소스가 다른 집보다 달큼하고 부드럽다'는 근거 없음 — 프로머스는 오히려 '매콤한 아프리카 치킨(마늘 · 양파 · 고추 · 생강 · 코코넛 밀크)'이라고 쓴다.",
+   "오리 쌀밥은 프로머스에 없음(조개 볶음 · 포르투갈 소시지 · 해산물 스튜를 꼽음)."
+  ],
+  "unverified": [
+   "창업 연도",
+   "현재 영업 여부",
+   "SCMP 2008-08-15 기사는 유료 벽으로 앞부분만 읽혀 이 집 대목을 보지 못함",
+   "Fodor's · Lonely Planet · Macau Lifestyle 페이지는 403/404"
+  ]
+ },
+ {
+  "id": "macau-jade-dragon",
+  "verdict": "keep",
+  "reason": "2012년 개점, 미쉐린 1스타(2014) → 2스타(2016) → 3스타(2019)로 올랐고 2024 · 2026년판에서도 3스타인 것을 읽어 확인했다. 중국어 상호는 '譽瓏軒'으로 고쳐야 한다.",
+  "longevity": "2012년 개점 · 미쉐린 2014년판부터 별(1스타 2014, 2스타 2016, 3스타 2019~) · 2026년판 3스타",
+  "longevity_url": "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2019-selection",
+  "open_evidence": "2026-03-19 미쉐린 2026년판 전체 목록에 마카오 3스타 2곳 중 하나 https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+  "sources": [
+   "https://guide.michelin.com/mo/en/macau-region/macau/restaurant/jade-dragon",
+   "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2019-selection",
+   "https://100toptables.scmp.com/restaurants-profile-2026/jade-dragon",
+   "https://macaonews.org/food-drink/macau-michelin-guide-2024-restaurants-hong-kong-macao/"
+  ],
+  "fixes": {
+   "name.zh-Hant": "譽瓏軒",
+   "address": "2F, The Shops at the Boulevard, City of Dreams, Estrada do Istmo, Cotai, Macau (路氹連貫公路新濠天地新濠大道2樓)",
+   "sources": "timeout.com 2016년 글은 'Advertising' 표시가 붙은 홍보성 글로 보여 빼고 미쉐린 2019년판 발표 기사로 교체"
+  },
+  "note_issues": [
+   "중국어 상호 '譽龍軒'은 틀림 — 미쉐린 중국어 페이지는 '譽瓏軒'.",
+   "대표 메뉴 털게살 딤섬은 SCMP 100 Top Tables 2026('steamed kegani crabmeat dumpling')로 확인됨.",
+   "'향이 은은하고 단맛이 맑으며 피가 얇아 속살의 결이 느껴진다'는 맛 묘사는 어느 출처에도 없다(출처들은 메뉴 이름만 든다).",
+   "이베리코 돼지고기는 Time Out 2016(홍보성)에만 나온다. 미쉐린 현재 설명은 여지나무 장작 구이(荔枝木燒味) · 제철 보양 탕 · 매운 소갈비를 꼽는다 — '보양 탕'은 일치."
+  ],
+  "unverified": [
+   "2020~2023 · 2025년판의 별 수(2019 · 2024 · 2026년판만 읽음; 운영사 자료의 '7년 연속'은 자사 발표라 치지 않음)",
+   "SCMP · Macau Business · GGRAsia · Asgam 기사는 403"
+  ]
+ },
+ {
+  "id": "macau-the-eight",
+  "verdict": "keep",
+  "reason": "미쉐린 2019년판에서 3스타였고, 2024년판에 2스타로 내려간 뒤 2026년판에도 2스타로 실려 있다. SCMP 100 Top Tables 에도 2013~2025년 내내 올랐다.",
+  "longevity": "미쉐린 3스타(2019년판 확인, 2023년판까지) → 2스타(2024~2026년판) · SCMP 100 Top Tables 2013~2025 연속",
+  "longevity_url": "https://macaonews.org/food-drink/macau-michelin-guide-2024-restaurants-hong-kong-macao/",
+  "open_evidence": "2026-03-19 미쉐린 2026년판 전체 목록에 마카오 2스타로 포함 https://guide.michelin.com/hk/en/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+  "sources": [
+   "https://guide.michelin.com/en/macau-region/macau/restaurant/the-eight",
+   "https://100toptables.scmp.com/restaurants-profile-2026/the-eight",
+   "https://macaonews.org/food-drink/macau-michelin-guide-2024-restaurants-hong-kong-macao/",
+   "https://guide.michelin.com/mo/en/article/news-and-views/michelin-guide-hong-kong-macau-2019-selection"
+  ],
+  "fixes": {
+   "address": "2F, Grand Lisboa Hotel, Avenida de Lisboa, Macau (澳門葡京路新葡京酒店2樓)",
+   "sources": "hungrygowhere.com 글은 '호텔이 숙박을 제공(hosted)'했다고 밝힌 글이라 빼고, travel2next.com 도 빼고 위 출처로 교체"
+  },
+  "note_issues": [
+   "중국어 상호 '8餐廳'은 미쉐린 중국어 페이지로 확인(맞음).",
+   "대표 메뉴 금붕어 모양 새우 딤섬은 SCMP 100 Top Tables('Cristal blue shrimp 금붕어 모양 찐 만두')로 확인됨.",
+   "한국어 notes 의 '쏨뱅이'는 오역 — 출처는 grouper(garoupa, 東星斑 = 바리 · 능성어류)다. '검은콩과 마늘을 곁들인 찐 그루퍼(능성어)'로 고쳐야 한다.",
+   "'껍질이 얇고 속이 탱글해 담백하고 맑은 맛' · '부드럽고 깔끔하다'는 맛 묘사는 편집 출처에 없다(SCMP · 미쉐린은 메뉴와 모양만 든다).",
+   "JSON 의 기존 출처 2곳은 둘 다 기준 미달이었다."
+  ],
+  "unverified": [
+   "3스타를 처음 받은 해와 2020~2022년판 별 수(2019년판 3스타, 2024년 기사 속 '작년 3스타'만 읽음)",
+   "2025년판 별 수",
+   "개점 연도"
+  ]
+ }
+]

@@ -11,8 +11,9 @@
 
 ## 차례
 - [x] 홍콩 (hong-kong) — 2026-12-04 · 9곳
-- [x] 마카오 (macau) — 2026-12-04 · 12곳
+- [x] 마카오 (macau) — 2026-12-04 · 2곳 (다시 걸러 10곳 뺌)
 - [ ] 타이베이 (taipei)
+- [ ] 마카오 다시 (macau) — `research/vet-macau.json` 에 확인된 상호 · 주소 · 출처가 있다. 맛 설명이 지어낸 것이라 뺀 8곳(Wong Chi Kei · Yee Shun · Chan Seng Kei · Kapok · Litoral · O Castiço · Jade Dragon · The Eight)을 출처에 있는 말만으로 다시 써서 `famous-macau.json` 에 더한다. A Vencedora(2024년 운영자 바뀜) · Espaço Lisboa(근거 없음)는 넣지 않는다
 - [ ] 상하이 (shanghai)
 - [ ] 베이징 (beijing)
 - [ ] 광저우 (guangzhou)
