@@ -10,65 +10,119 @@
 - 세계 24개 시장 두 곳씩 (`famous-world.json`) — 아래 도시를 새로 할 때 이 파일의 같은 도시 집과 겹치지 않게
 
 ## 차례
+
+앱이 지원하는 나라를 돌아가며 한 도시씩(한 나라에 몰리지 않게). 2시간마다 맨 위 하나.
+
 - [x] 홍콩 (hong-kong) — 2026-12-04 · 1곳 (다시 걸러 8곳 뺌)
 - [x] 마카오 (macau) — 2026-12-04 · 2곳 (다시 걸러 10곳 뺌)
 - [ ] 홍콩 다시 (hong-kong) — `research/vet-hong-kong.json` 에 확인된 연혁 · 주소 · 출처 · 고친 글(ko · en)이 있다. 맛 설명이 출처와 달라 뺀 7곳(Tim Ho Wan 삼수이포 · Kam's Roast Goose · Yat Lok · Kau Kee · Kung Wo · Kam Wah · Australia Dairy Company)을 출처에 있는 말만으로 다시 써서 `famous-hong-kong.json` 에 더하고, 그 뒤 새 집을 더 찾는다. Mido Cafe(맛보다 인테리어로 이름남)는 넣지 않는다. Australia Dairy Company 는 영업 확인을 한 번 더
-- [ ] 타이베이 (taipei)
 - [ ] 마카오 다시 (macau) — `research/vet-macau.json` 에 확인된 상호 · 주소 · 출처가 있다. 맛 설명이 지어낸 것이라 뺀 8곳(Wong Chi Kei · Yee Shun · Chan Seng Kei · Kapok · Litoral · O Castiço · Jade Dragon · The Eight)을 출처에 있는 말만으로 다시 써서 `famous-macau.json` 에 더한다. A Vencedora(2024년 운영자 바뀜) · Espaço Lisboa(근거 없음)는 넣지 않는다
-- [ ] 상하이 (shanghai)
-- [ ] 베이징 (beijing)
-- [ ] 광저우 (guangzhou)
-- [ ] 청두 (chengdu)
-- [ ] 싱가포르 (singapore)
-- [ ] 오사카 (osaka)
-- [ ] 교토 (kyoto)
-- [ ] 후쿠오카 (fukuoka)
-- [ ] 방콕 (bangkok)
-- [ ] 제주 (jeju)
-- [ ] 쿠알라룸푸르 (kuala-lumpur)
-- [ ] 하노이 (hanoi)
-- [ ] 호찌민 (ho-chi-minh-city)
-- [ ] 선전 (shenzhen)
-- [ ] 타이난 (tainan)
-- [ ] 삿포로 (sapporo)
-- [ ] 다낭 (da-nang)
-- [ ] 발리 (bali)
-- [ ] 자카르타 (jakarta)
-- [ ] 뉴욕 (new-york)
-- [ ] 런던 (london)
-- [ ] 파리 (paris)
-- [ ] 로스앤젤레스 (los-angeles)
-- [ ] 샌프란시스코 (san-francisco)
-- [ ] 로마 (rome)
-- [ ] 바르셀로나 (barcelona)
-- [ ] 마드리드 (madrid)
-- [ ] 이스탄불 (istanbul)
-- [ ] 베를린 (berlin)
-- [ ] 암스테르담 (amsterdam)
-- [ ] 리스본 (lisbon)
-- [ ] 멕시코시티 (mexico-city)
-- [ ] 상파울루 (sao-paulo)
-- [ ] 시드니 (sydney)
-- [ ] 멜버른 (melbourne)
-- [ ] 전주 (jeonju)
-- [ ] 대구 (daegu)
-- [ ] 나고야 (nagoya)
-- [ ] 오키나와 나하 (naha)
-- [ ] 시안 (xian)
-- [ ] 항저우 (hangzhou)
-- [ ] 마닐라 (manila)
-- [ ] 두바이 (dubai)
-- [ ] 비엔나 (vienna)
-- [ ] 프라하 (prague)
-- [ ] 코펜하겐 (copenhagen)
-- [ ] 스톡홀름 (stockholm)
-- [ ] 아테네 (athens)
-- [ ] 바르샤바 (warsaw)
-- [ ] 헬싱키 (helsinki)
-- [ ] 오슬로 (oslo)
-- [ ] 밀라노 (milan)
-- [ ] 리옹 (lyon)
-- [ ] 시카고 (chicago)
-- [ ] 토론토 (toronto)
-- [ ] 리마 (lima)
-- [ ] 부에노스아이레스 (buenos-aires)
+- [ ] 제주 (jeju) — 한국
+- [ ] 오사카 (osaka) — 일본
+- [ ] 타이베이 (taipei) — 중화권
+- [ ] 방콕 (bangkok) — 태국
+- [ ] 하노이 (hanoi) — 베트남
+- [ ] 자카르타 (jakarta) — 인도네시아
+- [ ] 뉴욕 (new-york) — 영어권
+- [ ] 마드리드 (madrid) — 스페인어권
+- [ ] 파리 (paris) — 프랑스
+- [ ] 로마 (rome) — 이탈리아
+- [ ] 상파울루 (sao-paulo) — 브라질 · 포르투갈
+- [ ] 베를린 (berlin) — 독일어권
+- [ ] 모스크바 (moscow) — 러시아
+- [ ] 프라하 (prague) — 체코
+- [ ] 바르샤바 (warsaw) — 폴란드
+- [ ] 아테네 (athens) — 그리스
+- [ ] 이스탄불 (istanbul) — 튀르키예
+- [ ] 암스테르담 (amsterdam) — 네덜란드
+- [ ] 코펜하겐 (copenhagen) — 북유럽
+- [ ] 전주 (jeonju) — 한국
+- [ ] 교토 (kyoto) — 일본
+- [ ] 상하이 (shanghai) — 중화권
+- [ ] 치앙마이 (chiang-mai) — 태국
+- [ ] 호찌민 (ho-chi-minh-city) — 베트남
+- [ ] 발리 (bali) — 인도네시아
+- [ ] 런던 (london) — 영어권
+- [ ] 바르셀로나 (barcelona) — 스페인어권
+- [ ] 리옹 (lyon) — 프랑스
+- [ ] 밀라노 (milan) — 이탈리아
+- [ ] 리우데자네이루 (rio-de-janeiro) — 브라질 · 포르투갈
+- [ ] 뮌헨 (munich) — 독일어권
+- [ ] 상트페테르부르크 (saint-petersburg) — 러시아
+- [ ] 브르노 (brno) — 체코
+- [ ] 크라쿠프 (krakow) — 폴란드
+- [ ] 테살로니키 (thessaloniki) — 그리스
+- [ ] 가지안테프 (gaziantep) — 튀르키예
+- [ ] 로테르담 (rotterdam) — 네덜란드
+- [ ] 스톡홀름 (stockholm) — 북유럽
+- [ ] 대구 (daegu) — 한국
+- [ ] 후쿠오카 (fukuoka) — 일본
+- [ ] 베이징 (beijing) — 중화권
+- [ ] 푸껫 (phuket) — 태국
+- [ ] 다낭 (da-nang) — 베트남
+- [ ] 욕야카르타 (yogyakarta) — 인도네시아
+- [ ] 로스앤젤레스 (los-angeles) — 영어권
+- [ ] 산세바스티안 (san-sebastian) — 스페인어권
+- [ ] 마르세유 (marseille) — 프랑스
+- [ ] 나폴리 (naples) — 이탈리아
+- [ ] 리스본 (lisbon) — 브라질 · 포르투갈
+- [ ] 함부르크 (hamburg) — 독일어권
+- [ ] 이즈미르 (izmir) — 튀르키예
+- [ ] 오슬로 (oslo) — 북유럽
+- [ ] 광주 (gwangju) — 한국
+- [ ] 삿포로 (sapporo) — 일본
+- [ ] 광저우 (guangzhou) — 중화권
+- [ ] 후에 (hue) — 베트남
+- [ ] 반둥 (bandung) — 인도네시아
+- [ ] 샌프란시스코 (san-francisco) — 영어권
+- [ ] 세비야 (seville) — 스페인어권
+- [ ] 보르도 (bordeaux) — 프랑스
+- [ ] 피렌체 (florence) — 이탈리아
+- [ ] 포르투 (porto) — 브라질 · 포르투갈
+- [ ] 프랑크푸르트 (frankfurt) — 독일어권
+- [ ] 헬싱키 (helsinki) — 북유럽
+- [ ] 인천 (incheon) — 한국
+- [ ] 나고야 (nagoya) — 일본
+- [ ] 청두 (chengdu) — 중화권
+- [ ] 호이안 (hoi-an) — 베트남
+- [ ] 수라바야 (surabaya) — 인도네시아
+- [ ] 시카고 (chicago) — 영어권
+- [ ] 발렌시아 (valencia) — 스페인어권
+- [ ] 니스 (nice) — 프랑스
+- [ ] 볼로냐 (bologna) — 이탈리아
+- [ ] 빈 (vienna) — 독일어권
+- [ ] 대전 (daejeon) — 한국
+- [ ] 고베 (kobe) — 일본
+- [ ] 타이난 (tainan) — 중화권
+- [ ] 뉴올리언스 (new-orleans) — 영어권
+- [ ] 멕시코시티 (mexico-city) — 스페인어권
+- [ ] 베네치아 (venice) — 이탈리아
+- [ ] 강릉 (gangneung) — 한국
+- [ ] 요코하마 (yokohama) — 일본
+- [ ] 선전 (shenzhen) — 중화권
+- [ ] 싱가포르 (singapore) — 영어권
+- [ ] 경주 (gyeongju) — 한국
+- [ ] 히로시마 (hiroshima) — 일본
+- [ ] 항저우 (hangzhou) — 중화권
+- [ ] 시드니 (sydney) — 영어권
+- [ ] 속초 (sokcho) — 한국
+- [ ] 가나자와 (kanazawa) — 일본
+- [ ] 시안 (xian) — 중화권
+- [ ] 멜버른 (melbourne) — 영어권
+- [ ] 통영 (tongyeong) — 한국
+- [ ] 나하 (naha) — 일본
+- [ ] 충칭 (chongqing) — 중화권
+- [ ] 토론토 (toronto) — 영어권
+- [ ] 여수 (yeosu) — 한국
+- [ ] 센다이 (sendai) — 일본
+- [ ] 난징 (nanjing) — 중화권
+- [ ] 에든버러 (edinburgh) — 영어권
+- [ ] 춘천 (chuncheon) — 한국
+- [ ] 나라 (nara) — 일본
+- [ ] 쑤저우 (suzhou) — 중화권
+- [ ] 더블린 (dublin) — 영어권
+- [ ] 수원 (suwon) — 한국
+- [ ] 가오슝 (kaohsiung) — 중화권
+- [ ] 안동 (andong) — 한국
+- [ ] 타이중 (taichung) — 중화권
+- [ ] 목포 (mokpo) — 한국
