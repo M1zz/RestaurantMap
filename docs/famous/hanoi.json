@@ -1,0 +1,442 @@
+{
+  "city": "hanoi",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "hanoi-bun-cha-huong-lien",
+      "language": "vi",
+      "name": {
+        "vi": "Bún Chả Hương Liên",
+        "en": "Bun Cha Huong Lien",
+        "ko": "분짜 흐엉리엔"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "ru": "Ханой",
+        "cs": "Hanoj",
+        "pl": "Hanoi",
+        "el": "Ανόι",
+        "tr": "Hanoi",
+        "es": "Hanói",
+        "fr": "Hanoï",
+        "it": "Hanoi",
+        "pt-BR": "Hanói",
+        "de": "Hanoi",
+        "nl": "Hanoi",
+        "da": "Hanoi",
+        "nb": "Hanoi",
+        "sv": "Hanoi",
+        "fi": "Hanoi",
+        "ja": "ハノイ",
+        "zh-Hans": "河内",
+        "zh-Hant": "河內",
+        "th": "ฮานอย",
+        "id": "Hanoi"
+      },
+      "cuisine": {
+        "vi": "Bún chả",
+        "en": "Bun cha (grilled pork with noodles)",
+        "ko": "분짜",
+        "ru": "Бун ча (свинина на гриле с лапшой)",
+        "cs": "Bun cha (grilované vepřové s nudlemi)",
+        "pl": "Bun cha (grillowana wieprzowina z makaronem)",
+        "el": "Μπουν τσα (ψητό χοιρινό με νουντλς)",
+        "tr": "Bun cha (erişteli ızgara domuz)",
+        "es": "Bun cha (cerdo a la parrilla con fideos)",
+        "fr": "Bun cha (porc grillé et vermicelles)",
+        "it": "Bun cha (maiale grigliato con noodles)",
+        "pt-BR": "Bun cha (porco grelhado com macarrão de arroz)",
+        "de": "Bun Cha (gegrilltes Schweinefleisch mit Nudeln)",
+        "nl": "Bun cha (gegrild varkensvlees met noedels)",
+        "da": "Bun cha (grillet svinekød med nudler)",
+        "nb": "Bun cha (grillet svinekjøtt med nudler)",
+        "sv": "Bun cha (grillat fläsk med nudlar)",
+        "fi": "Bun cha (grillattu porsas ja nuudelit)",
+        "ja": "ブンチャー（焼き豚とつけ麺）",
+        "zh-Hans": "烤肉米线",
+        "zh-Hant": "烤肉米線",
+        "th": "บุ๋นจ๋า (หมูย่างกับเส้นขนมจีน)",
+        "id": "Bun cha (babi bakar dengan bihun)"
+      },
+      "symbol": "flame.fill",
+      "address": "24 Lê Văn Hưu, Hai Bà Trưng, Hà Nội",
+      "latitude": 21.01805,
+      "longitude": 105.85388,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 4.5,
+        "fat": 3.5,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "숯불에 구운 떡갈비와 삼겹살에서 연기 향과 살짝 캐러멜 같은 단맛이 난다.",
+          "찍어 먹는 국물은 가볍고 은근히 달며 피시소스와 식초가 새콤짭짤하게 받친다.",
+          "생허브와 차가운 쌀국수가 고기의 기름기를 산뜻하게 덜어 준다."
+        ],
+        "en": [
+          "Charcoal-grilled patties and pork belly bring smoke and a light caramelized sweetness.",
+          "The dipping broth is light and gently sweet, with fish sauce and vinegar for tang.",
+          "Fresh herbs and cold rice noodles lighten the pork fat."
+        ],
+        "ru": [
+          "Котлетки и свиная грудинка на углях дают дымок и лёгкую карамельную сладость.",
+          "Бульон для макания лёгкий и мягко сладкий, кислинку добавляют рыбный соус и уксус.",
+          "Свежая зелень и холодная рисовая лапша облегчают свиной жир."
+        ],
+        "cs": [
+          "Placičky a bůček grilované na dřevěném uhlí přinášejí kouř a lehkou karamelovou sladkost.",
+          "Omáčka k namáčení je lehká a jemně sladká, s rybí omáčkou a octem pro kyselost.",
+          "Čerstvé bylinky a studené rýžové nudle odlehčí vepřový tuk."
+        ],
+        "pl": [
+          "Kotleciki i boczek grillowane na węglu drzewnym dają dym i lekką karmelową słodycz.",
+          "Bulion do maczania jest lekki i delikatnie słodki, z sosem rybnym i octem dla kwaskowości.",
+          "Świeże zioła i zimny makaron ryżowy odciążają wieprzowy tłuszcz."
+        ],
+        "el": [
+          "Τα μπιφτεκάκια και η πανσέτα ψημένα στα κάρβουνα φέρνουν καπνό και μια ελαφριά καραμελωμένη γλύκα.",
+          "Ο ζωμός για βούτηγμα είναι ελαφρύς και ήπια γλυκός, με σάλτσα ψαριού και ξίδι για ξινάδα.",
+          "Τα φρέσκα μυρωδικά και τα κρύα νουντλς ρυζιού ελαφραίνουν το λίπος του χοιρινού."
+        ],
+        "tr": [
+          "Kömürde ızgara edilen köfteler ve domuz göğsü duman ve hafif karamelize bir tatlılık getiriyor.",
+          "Batırma suyu hafif ve yumuşak tatlı; balık sosu ve sirke ekşilik katıyor.",
+          "Taze otlar ve soğuk pirinç eriştesi domuz yağını hafifletiyor."
+        ],
+        "es": [
+          "Las hamburguesitas y la panceta a la brasa aportan humo y un ligero dulzor caramelizado.",
+          "El caldo para mojar es ligero y suavemente dulce, con salsa de pescado y vinagre que le dan un punto ácido.",
+          "Las hierbas frescas y los fideos de arroz fríos aligeran la grasa del cerdo."
+        ],
+        "fr": [
+          "Les galettes de porc et la poitrine grillées au charbon apportent fumée et légère douceur caramélisée.",
+          "Le bouillon pour tremper est léger et doucement sucré, avec nuoc-mâm et vinaigre pour l'acidité.",
+          "Les herbes fraîches et les vermicelles de riz froids allègent le gras du porc."
+        ],
+        "it": [
+          "Polpette e pancetta di maiale grigliate sulla brace portano fumo e una leggera dolcezza caramellata.",
+          "Il brodo da intingere è leggero e appena dolce, con salsa di pesce e aceto per l'acidità.",
+          "Erbe fresche e noodles di riso freddi alleggeriscono il grasso del maiale."
+        ],
+        "pt-BR": [
+          "Os bolinhos e a barriga de porco grelhados no carvão trazem fumaça e um leve dulçor caramelizado.",
+          "O caldo para molhar é leve e levemente adocicado, com molho de peixe e vinagre dando acidez.",
+          "Ervas frescas e macarrão de arroz frio aliviam a gordura do porco."
+        ],
+        "de": [
+          "Über Holzkohle gegrillte Frikadellen und Schweinebauch bringen Rauch und eine leicht karamellige Süße.",
+          "Die Dipbrühe ist leicht und sanft süß, mit Fischsauce und Essig für Säure.",
+          "Frische Kräuter und kalte Reisnudeln machen das Schweinefett leichter."
+        ],
+        "nl": [
+          "Op houtskool gegrilde burgertjes en buikspek brengen rook en een lichte, gekarameliseerde zoetheid.",
+          "De dipbouillon is licht en zacht zoet, met vissaus en azijn voor het zuur.",
+          "Verse kruiden en koude rijstnoedels maken het varkensvet lichter."
+        ],
+        "da": [
+          "Trækulsgrillede frikadeller og flæsk giver røg og en let karamelliseret sødme.",
+          "Dyppebouillonen er let og mildt sød, med fiskesauce og eddike til syre.",
+          "Friske krydderurter og kolde risnudler letter svinefedtet."
+        ],
+        "nb": [
+          "Trekullgrillede kjøttkaker og sideflesk gir røyk og en lett karamellisert sødme.",
+          "Dippekraften er lett og mildt søt, med fiskesaus og eddik for syre.",
+          "Friske urter og kalde risnudler letter svinefettet."
+        ],
+        "sv": [
+          "Kolgrillade färsbiffar och sidfläsk ger rök och en lätt karamelliserad sötma.",
+          "Doppbuljongen är lätt och milt söt, med fisksås och ättika för syra.",
+          "Färska örter och kalla risnudlar lättar upp fläskfettet."
+        ],
+        "fi": [
+          "Hiilillä grillatut pihvit ja porsaankylki tuovat savua ja kevyttä karamellisoitunutta makeutta.",
+          "Dippiliemi on kevyt ja miedon makea, ja kalakastike ja etikka tuovat happamuutta.",
+          "Tuoreet yrtit ja kylmät riisinuudelit keventävät porsaan rasvaa."
+        ],
+        "ja": [
+          "炭火で焼いたつくねと豚バラが、燻した香りと軽いカラメルの甘みを運ぶ。",
+          "つけ汁は軽くほんのり甘く、ヌックマムと酢で酸味が立つ。",
+          "生のハーブと冷たい米麺が豚の脂を軽くする。"
+        ],
+        "zh-Hans": [
+          "炭烤肉饼和五花肉带着烟熏味和淡淡的焦糖甜。",
+          "蘸汁清淡微甜，用鱼露和醋带出酸味。",
+          "新鲜香草和冰凉的米线让猪油不显腻。"
+        ],
+        "zh-Hant": [
+          "炭烤肉餅和五花肉帶著煙燻香與淡淡焦糖甜味。",
+          "沾汁清淡微甜，魚露和醋帶出酸味。",
+          "新鮮香草和冰涼米線讓豬油感變輕。"
+        ],
+        "th": [
+          "หมูบดปั้นและหมูสามชั้นย่างถ่านให้กลิ่นควันและความหวานคาราเมลบางๆ",
+          "น้ำจิ้มรสเบาหวานอ่อน มีน้ำปลาและน้ำส้มสายชูให้ความเปรี้ยว",
+          "ผักสมุนไพรสดและเส้นขนมจีนเย็นช่วยให้มันหมูเบาลง"
+        ],
+        "vi": [
+          "Chả viên và ba chỉ nướng than mang mùi khói và vị ngọt caramel nhẹ.",
+          "Nước chấm nhẹ và ngọt dịu, có nước mắm và giấm cho vị chua.",
+          "Rau thơm và bún nguội giúp bớt ngấy mỡ heo."
+        ],
+        "id": [
+          "Patty dan samcan babi yang dibakar di atas arang membawa aroma asap dan manis karamel yang ringan.",
+          "Kuah celupnya ringan dan sedikit manis, dengan kecap ikan dan cuka untuk rasa asam.",
+          "Daun-daunan segar dan bihun dingin meringankan lemak babinya."
+        ]
+      },
+      "signature": {
+        "vi": "Combo Obama (bún chả, nem hải sản, bia Hà Nội)",
+        "en": "Obama combo (bun cha, seafood roll, Hanoi beer)",
+        "ko": "오바마 콤보 (분짜·해산물 넴·하노이 맥주)",
+        "ru": "Сет «Обама» (бун ча, ролл с морепродуктами, пиво «Ханой»)",
+        "cs": "Obama menu (bun cha, závitek s mořskými plody, hanojské pivo)",
+        "pl": "Zestaw Obamy (bun cha, sajgonka z owocami morza, piwo Hanoi)",
+        "el": "Μενού Ομπάμα (μπουν τσα, ρολό θαλασσινών, μπίρα Ανόι)",
+        "tr": "Obama menüsü (bun cha, deniz ürünlü rulo, Hanoi birası)",
+        "es": "Combo Obama (bun cha, rollito de marisco y cerveza Hanoi)",
+        "fr": "Menu Obama (bun cha, nem aux fruits de mer, bière Hanoi)",
+        "it": "Menu Obama (bun cha, involtino di mare, birra Hanoi)",
+        "pt-BR": "Combo Obama (bun cha, rolinho de frutos do mar, cerveja Hanoi)",
+        "de": "Obama-Kombi (Bun Cha, Meeresfrüchterolle, Hanoi-Bier)",
+        "nl": "Obama-combo (bun cha, zeevruchtenrol, Hanoi-bier)",
+        "da": "Obama-menuen (bun cha, skaldyrsrulle, Hanoi-øl)",
+        "nb": "Obama-menyen (bun cha, sjømatrull, Hanoi-øl)",
+        "sv": "Obama-menyn (bun cha, skaldjursrulle, Hanoi-öl)",
+        "fi": "Obama-setti (bun cha, äyriäisrulla, Hanoi-olut)",
+        "ja": "オバマセット（ブンチャー、海鮮揚げ春巻き、ハノイビール）",
+        "zh-Hans": "奥巴马套餐（烤肉米线·海鲜春卷·河内啤酒）",
+        "zh-Hant": "歐巴馬套餐（烤肉米線、海鮮春捲、河內啤酒）",
+        "th": "ชุดโอบามา (บุ๋นจ๋า ปอเปี๊ยะทะเล และเบียร์ฮานอย)",
+        "id": "Paket Obama (bun cha, lumpia seafood, bir Hanoi)"
+      },
+      "sources": [
+        "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien",
+        "https://danielfooddiary.com/2025/12/11/bunchahuonglien/",
+        "https://joinpearl.co/restaurants/hanoi/bun-cha-huong-lien-hai-ba-trung"
+      ]
+    },
+    {
+      "id": "hanoi-pho-gia-truyen-bat-dan",
+      "language": "vi",
+      "name": {
+        "vi": "Phở Gia Truyền Bát Đàn",
+        "en": "Pho Gia Truyen Bat Dan",
+        "ko": "퍼 자쭈옌 밧단"
+      },
+      "city": {
+        "en": "Hanoi",
+        "ko": "하노이",
+        "vi": "Hà Nội",
+        "ru": "Ханой",
+        "cs": "Hanoj",
+        "pl": "Hanoi",
+        "el": "Ανόι",
+        "tr": "Hanoi",
+        "es": "Hanói",
+        "fr": "Hanoï",
+        "it": "Hanoi",
+        "pt-BR": "Hanói",
+        "de": "Hanoi",
+        "nl": "Hanoi",
+        "da": "Hanoi",
+        "nb": "Hanoi",
+        "sv": "Hanoi",
+        "fi": "Hanoi",
+        "ja": "ハノイ",
+        "zh-Hans": "河内",
+        "zh-Hant": "河內",
+        "th": "ฮานอย",
+        "id": "Hanoi"
+      },
+      "cuisine": {
+        "vi": "Phở bò",
+        "en": "Beef pho",
+        "ko": "소고기 쌀국수",
+        "ru": "Фо с говядиной",
+        "cs": "Hovězí pho",
+        "pl": "Pho wołowe",
+        "el": "Φο με βοδινό",
+        "tr": "Dana etli pho",
+        "es": "Pho de ternera",
+        "fr": "Phở au bœuf",
+        "it": "Pho di manzo",
+        "pt-BR": "Pho de carne bovina",
+        "de": "Pho mit Rindfleisch",
+        "nl": "Pho met rundvlees",
+        "da": "Pho med oksekød",
+        "nb": "Pho med storfekjøtt",
+        "sv": "Pho med nötkött",
+        "fi": "Naudanliha-pho",
+        "ja": "牛肉のフォー",
+        "zh-Hans": "牛肉河粉",
+        "zh-Hant": "牛肉河粉",
+        "th": "เฝอเนื้อ",
+        "id": "Pho sapi"
+      },
+      "symbol": "mug.fill",
+      "address": "49 Bát Đàn, Hoàn Kiếm, Hà Nội",
+      "latitude": 21.03364,
+      "longitude": 105.84638,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 3.0,
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "소뼈를 오래 고아 국물이 맑고 조미료 없이 뼈와 피시소스에서 나온 단맛이 은은하다.",
+          "쌀국수는 퍼지지 않고 살짝 쫄깃하게 씹힌다.",
+          "얇게 썬 생고기, 양지, 차돌을 고를 수 있고 꽈이를 적셔 먹으면 고소함이 더해진다."
+        ],
+        "en": [
+          "Long-simmered beef bones give a clear broth with a soft sweetness from bones and fish sauce, no MSG.",
+          "The rice noodles hold their shape with a gentle chew.",
+          "Choose rare beef, flank or brisket, and dunk quay crullers for extra richness."
+        ],
+        "ru": [
+          "Говяжьи кости долго варят, бульон прозрачный, с мягкой сладостью от костей и рыбного соуса, без глутамата.",
+          "Рисовая лапша держит форму и слегка упругая.",
+          "Можно выбрать полусырую говядину, пашину или грудинку, а пончики куай макают в бульон для насыщенности."
+        ],
+        "cs": [
+          "Dlouho vařené hovězí kosti dávají čirý vývar s měkkou sladkostí z kostí a rybí omáčky, bez glutamátu.",
+          "Rýžové nudle drží tvar a jsou jemně pružné.",
+          "Na výběr je syrové hovězí, bok nebo hrudí a namáčení smažených quẩy přidá plnost."
+        ],
+        "pl": [
+          "Długo gotowane kości wołowe dają klarowny bulion o miękkiej słodyczy z kości i sosu rybnego, bez glutaminianu.",
+          "Makaron ryżowy trzyma kształt i jest delikatnie sprężysty.",
+          "Można wybrać surową wołowinę, łatę albo mostek, a maczane pączki quay dodają pełni."
+        ],
+        "el": [
+          "Κόκαλα βοδινού σιγοβρασμένα πολλές ώρες δίνουν διαυγή ζωμό με απαλή γλύκα από τα κόκαλα και τη σάλτσα ψαριού, χωρίς γλουταμινικό.",
+          "Τα νουντλς ρυζιού κρατούν το σχήμα τους με ήπια μάσηση.",
+          "Μπορείτε να διαλέξετε ωμό βοδινό, λάπα ή στήθος, και να βουτήξετε κουάι για περισσότερο πλούτο."
+        ],
+        "tr": [
+          "Uzun süre kaynatılan dana kemikleri berrak bir su veriyor; kemik ve balık sosundan gelen yumuşak bir tatlılık var, MSG yok.",
+          "Pirinç erişteleri şeklini koruyor, hafif çiğnemelik.",
+          "Az pişmiş dana, böğür ya da döş seçilebiliyor; daha fazla zenginlik için quẩy hamur kızartması batırılıyor."
+        ],
+        "es": [
+          "Los huesos de ternera cocidos largo rato dan un caldo claro con un dulzor suave que sale del hueso y la salsa de pescado, sin glutamato.",
+          "Los fideos de arroz mantienen la forma y tienen un mordisco suave.",
+          "Se puede elegir ternera poco hecha, falda o pecho, y mojar churros quay para más untuosidad."
+        ],
+        "fr": [
+          "Les os de bœuf mijotés longuement donnent un bouillon clair à la douceur légère venue des os et du nuoc-mâm, sans glutamate.",
+          "Les nouilles de riz tiennent bien, avec une mâche douce.",
+          "On choisit bœuf saignant, flanchet ou poitrine, et on y trempe des beignets quay pour plus de richesse."
+        ],
+        "it": [
+          "Le ossa di manzo cotte a lungo danno un brodo limpido con una dolcezza morbida che viene da ossa e salsa di pesce, senza glutammato.",
+          "I noodles di riso tengono la forma, con una leggera masticabilità.",
+          "Si sceglie tra manzo al sangue, pancia o punta di petto, e si intingono i quẩy fritti per avere più ricchezza."
+        ],
+        "pt-BR": [
+          "Ossos de boi cozidos longamente dão um caldo claro, com um dulçor suave vindo dos ossos e do molho de peixe, sem glutamato.",
+          "O macarrão de arroz mantém a forma, com uma leve elasticidade.",
+          "Dá para escolher carne malpassada, fraldinha ou peito, e mergulhar os bolinhos fritos quay deixa tudo mais rico."
+        ],
+        "de": [
+          "Lange ausgekochte Rinderknochen ergeben eine klare Brühe mit sanfter Süße aus Knochen und Fischsauce, ohne Glutamat.",
+          "Die Reisnudeln behalten ihre Form und haben sanften Biss.",
+          "Man wählt rohes Rindfleisch, Flanke oder Brust und tunkt Quẩy-Krapfen ein für mehr Fülle."
+        ],
+        "nl": [
+          "Lang getrokken runderbotten geven een heldere bouillon met een zachte zoetheid van botten en vissaus, zonder ve-tsin.",
+          "De rijstnoedels houden hun vorm en hebben een zachte beet.",
+          "Kies rosé rundvlees, flank of borst, en doop quay-soepstengels erin voor extra rijkheid."
+        ],
+        "da": [
+          "Længe kogte okseben giver en klar bouillon med en blød sødme fra ben og fiskesauce, uden MSG.",
+          "Risnudlerne holder formen med en blid bid.",
+          "Vælg rosa oksekød, flanke eller bryst, og dyp quay-crullere i for ekstra fylde."
+        ],
+        "nb": [
+          "Lenge kokte storfebein gir en klar kraft med en myk sødme fra bein og fiskesaus, uten MSG.",
+          "Risnudlene holder formen og har en mild tyggemotstand.",
+          "Velg rosa storfekjøtt, flanke eller bryst, og dypp quay-smultringer i for ekstra fylde."
+        ],
+        "sv": [
+          "Långkokta nötben ger en klar buljong med en mjuk sötma från ben och fisksås, utan MSG.",
+          "Risnudlarna håller formen och har ett milt tuggmotstånd.",
+          "Välj rosa nötkött, flankstek eller bringa, och doppa quay-munkar för extra fyllighet."
+        ],
+        "fi": [
+          "Pitkään keitetyt naudanluut antavat kirkkaan liemen, jossa on luiden ja kalakastikkeen pehmeää makeutta ilman glutamaattia.",
+          "Riisinuudelit pitävät muotonsa, ja niissä on lempeää purutuntumaa.",
+          "Valitse raaka naudanliha, kuve tai rinta, ja kasta quay-munkkeja liemeen lisätäyteläisyyden saamiseksi."
+        ],
+        "ja": [
+          "牛骨を長時間煮出した澄んだスープで、骨とヌックマムのやわらかな甘みがあり、化学調味料は使わない。",
+          "米麺は形が崩れず、やさしいコシがある。",
+          "レアの牛肉、フランク、ブリスケットから選び、揚げパンのクワイを浸すとコクが増す。"
+        ],
+        "zh-Hans": [
+          "长时间熬煮的牛骨汤清澈，骨头和鱼露带来柔和的甜，不加味精。",
+          "河粉不易断，口感柔中带韧。",
+          "可选生牛肉、牛腩或牛胸，蘸油条吃更香浓。"
+        ],
+        "zh-Hant": [
+          "長時間熬煮的牛骨帶出清澈湯頭，骨頭和魚露的甜味柔和，不加味精。",
+          "河粉不易爛，帶溫和的嚼勁。",
+          "可選生牛肉、牛腩或牛胸，泡入油條更添濃郁。"
+        ],
+        "th": [
+          "กระดูกวัวเคี่ยวนานให้น้ำซุปใส หวานนุ่มจากกระดูกและน้ำปลา ไม่ใส่ผงชูรส",
+          "เส้นก๋วยเตี๋ยวคงรูป เคี้ยวหนึบเบาๆ",
+          "เลือกได้ทั้งเนื้อลวก เนื้อน่อง หรือเนื้อเสือร้องไห้ และจุ่มปาท่องโก๋เพิ่มความมัน"
+        ],
+        "vi": [
+          "Xương bò ninh lâu cho nước dùng trong, ngọt dịu từ xương và nước mắm, không dùng mì chính.",
+          "Bánh phở giữ được hình dạng, dai nhẹ.",
+          "Chọn tái, nạm hoặc gầu, và chấm quẩy để thêm béo."
+        ],
+        "id": [
+          "Tulang sapi yang direbus lama menghasilkan kuah bening dengan manis lembut dari tulang dan kecap ikan, tanpa MSG.",
+          "Mi berasnya tetap utuh dengan kekenyalan yang lembut.",
+          "Pilih daging sapi setengah matang, sengkel, atau sandung lamur, lalu celupkan cakwe quay untuk rasa lebih kaya."
+        ]
+      },
+      "signature": {
+        "vi": "Phở tái nạm",
+        "en": "Pho with rare beef and flank",
+        "ko": "퍼 따이남 (생고기·양지 쌀국수)",
+        "ru": "Фо с полусырой говядиной и пашиной",
+        "cs": "Pho se syrovým hovězím a bokem",
+        "pl": "Pho z surową wołowiną i mięsem z łaty",
+        "el": "Φο με ωμό βοδινό και λάπα",
+        "tr": "Az pişmiş dana ve böğürlü pho",
+        "es": "Pho con ternera poco hecha y falda",
+        "fr": "Phở au bœuf saignant et flanchet",
+        "it": "Pho con manzo al sangue e pancia",
+        "pt-BR": "Pho com carne malpassada e fraldinha",
+        "de": "Pho mit rohem Rindfleisch und Flanke",
+        "nl": "Pho met rosé rundvlees en flank",
+        "da": "Pho med rosa oksekød og flanke",
+        "nb": "Pho med rosa storfekjøtt og flanke",
+        "sv": "Pho med rosa nötkött och flankstek",
+        "fi": "Pho raa'alla naudanlihalla ja kuvella",
+        "ja": "レア牛肉とフランクのフォー",
+        "zh-Hans": "生牛肉牛腩河粉",
+        "zh-Hant": "生牛肉與牛腩河粉",
+        "th": "เฝอเนื้อลวกและเนื้อน่อง",
+        "id": "Pho dengan sapi setengah matang dan sengkel"
+      },
+      "sources": [
+        "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+        "https://mia.vn/cam-nang-du-lich/pho-bat-dan-pho-gia-truyen-100-nam-tuoi-tai-ha-noi-2638"
+      ]
+    }
+  ]
+}

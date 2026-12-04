@@ -1,0 +1,436 @@
+{
+  "city": "osaka",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "osaka-kushikatsu-daruma-shinsekai",
+      "language": "ja",
+      "name": {
+        "ja": "元祖串かつ だるま 新世界総本店",
+        "en": "Kushikatsu Daruma Shinsekai Main Store",
+        "ko": "쿠시카츠 다루마 신세카이 총본점"
+      },
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      },
+      "cuisine": {
+        "ja": "串かつ",
+        "en": "Kushikatsu (fried skewers)",
+        "ko": "쿠시카츠 (꼬치 튀김)",
+        "ru": "Кусикацу (жареные шашлычки)",
+        "cs": "Kushikatsu (smažené špízy)",
+        "pl": "Kushikatsu (smażone szaszłyki)",
+        "el": "Κουσικάτσου (τηγανητά σουβλάκια)",
+        "tr": "Kushikatsu (kızarmış şiş)",
+        "es": "Kushikatsu (brochetas fritas)",
+        "fr": "Kushikatsu (brochettes frites)",
+        "it": "Kushikatsu (spiedini fritti)",
+        "pt-BR": "Kushikatsu (espetinhos empanados)",
+        "de": "Kushikatsu (frittierte Spieße)",
+        "nl": "Kushikatsu (gefrituurde spiesjes)",
+        "da": "Kushikatsu (friterede spyd)",
+        "nb": "Kushikatsu (frityrstekte spyd)",
+        "sv": "Kushikatsu (friterade spett)",
+        "fi": "Kushikatsu (friteeratut vartaat)",
+        "zh-Hans": "炸串",
+        "zh-Hant": "炸串",
+        "th": "คุชิคัตสึ (ของทอดเสียบไม้)",
+        "vi": "Kushikatsu (xiên chiên)",
+        "id": "Kushikatsu (sate goreng tepung)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "大阪府大阪市浪速区恵美須東2-3-9",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "고운 빵가루 튀김옷이 얇고 바삭해 기름지게 남지 않는다.",
+          "공용 소스는 우스터 같은 새콤짭짤함에 단맛이 살짝 붙어 한 번만 찍어도 맛이 산다.",
+          "무한 제공 양배추가 튀김의 기름기를 씻어 내 균형을 맞춘다."
+        ],
+        "en": [
+          "Fine panko makes a thin, crisp coat that doesn't leave things greasy.",
+          "The shared sauce is tangy and salty like Worcestershire with a touch of sweetness, so one dip is enough.",
+          "Free raw cabbage rinses away the frying oil and keeps the balance."
+        ],
+        "ru": [
+          "Мелкая панировка панко даёт тонкую хрустящую корочку без лишнего жира.",
+          "Общий соус кисло-солёный, как вустерский, с ноткой сладости, так что макнуть хватит один раз.",
+          "Бесплатная сырая капуста смывает масло от жарки и держит баланс."
+        ],
+        "cs": [
+          "Jemná strouhanka panko dělá tenký, křupavý obal, po kterém nezůstává mastnota.",
+          "Společná omáčka je kyselá a slaná jako worcester s trochou sladkosti, takže stačí namočit jednou.",
+          "Syrové zelí zdarma spláchne olej ze smažení a drží rovnováhu."
+        ],
+        "pl": [
+          "Drobne panko tworzy cienką, chrupiącą panierkę, po której nie zostaje tłustość.",
+          "Wspólny sos jest kwaskowo-słony jak worcestershire, z nutą słodyczy, więc wystarczy zamoczyć raz.",
+          "Darmowa surowa kapusta zmywa olej ze smażenia i utrzymuje równowagę."
+        ],
+        "el": [
+          "Το ψιλό πάνκο δίνει λεπτή, τραγανή κρούστα που δεν αφήνει λιπαρότητα.",
+          "Η κοινή σάλτσα είναι ξινή και αλμυρή σαν Worcestershire, με λίγη γλύκα, έτσι μία βουτιά αρκεί.",
+          "Το δωρεάν ωμό λάχανο ξεπλένει το λάδι του τηγανίσματος και κρατά την ισορροπία."
+        ],
+        "tr": [
+          "İnce panko, yağ bırakmayan ince ve çıtır bir kaplama oluşturuyor.",
+          "Ortak sos Worcestershire gibi ekşi ve tuzlu, biraz da tatlı; bir kez batırmak yetiyor.",
+          "İkram edilen çiğ lahana kızartma yağını alıp dengeyi koruyor."
+        ],
+        "es": [
+          "El pan rallado fino forma un rebozado delgado y crujiente que no deja sensación grasienta.",
+          "La salsa compartida es ácida y salada, como una Worcestershire con un toque dulce, así que basta con mojar una vez.",
+          "La col cruda, gratis, se lleva el aceite de la fritura y mantiene el equilibrio."
+        ],
+        "fr": [
+          "Une chapelure fine forme un enrobage mince et croustillant qui ne laisse pas de gras.",
+          "La sauce commune est acidulée et salée comme une Worcestershire, avec une pointe de sucre : un seul trempage suffit.",
+          "Le chou cru offert à volonté efface l'huile de friture et garde l'équilibre."
+        ],
+        "it": [
+          "Il panko fine crea una panatura sottile e croccante che non lascia untuosità.",
+          "La salsa in comune è acidula e salata come una Worcestershire, con un tocco di dolce, quindi basta un'intinta.",
+          "Il cavolo crudo gratuito sgrassa dalla frittura e mantiene l'equilibrio."
+        ],
+        "pt-BR": [
+          "A farinha panko fina forma uma casquinha fina e crocante que não deixa a comida gordurosa.",
+          "O molho compartilhado é ácido e salgado como o inglês, com um toque doce, então basta mergulhar uma vez.",
+          "O repolho cru à vontade tira o óleo da fritura e mantém o equilíbrio."
+        ],
+        "de": [
+          "Feines Panko ergibt eine dünne, knusprige Hülle, die nichts fettig zurücklässt.",
+          "Die gemeinsame Sauce ist säuerlich und salzig wie Worcestershire mit etwas Süße, einmal Eintunken genügt.",
+          "Kostenloser roher Kohl spült das Frittierfett weg und hält die Balance."
+        ],
+        "nl": [
+          "Fijn panko geeft een dun, krokant jasje dat niet vettig aanvoelt.",
+          "De gedeelde saus is friszuur en zout zoals worcestersaus, met een vleugje zoet, dus één keer dopen is genoeg.",
+          "Gratis rauwe kool spoelt het frituurvet weg en houdt het in balans."
+        ],
+        "da": [
+          "Fin panko giver en tynd, sprød skorpe, der ikke efterlader fedtede fingre.",
+          "Den fælles sauce er syrlig og salt som worcestershiresauce med en anelse sødme, så én dypning er nok.",
+          "Gratis rå spidskål skyller frituremadens fedme væk og holder balancen."
+        ],
+        "nb": [
+          "Fin panko gir et tynt, sprøtt lag som ikke blir fett.",
+          "Den felles sausen er syrlig og salt som worcestershiresaus med et snev av sødme, så én dypp er nok.",
+          "Gratis rå kål skyller vekk frityroljen og holder balansen."
+        ],
+        "sv": [
+          "Fin panko ger ett tunt, krispigt hölje som inte blir flottigt.",
+          "Den gemensamma såsen är syrlig och salt som worcestershiresås med en touch av sötma, så ett dopp räcker.",
+          "Gratis rå kål sköljer bort frityroljan och håller balansen."
+        ],
+        "fi": [
+          "Hieno panko tekee ohuen, rapean kuoren, joka ei jätä rasvaista oloa.",
+          "Yhteinen kastike on kirpeä ja suolainen kuin worcestershirekastike, ja siinä on ripaus makeutta, joten yksi kastaminen riittää.",
+          "Ilmainen raaka kaali huuhtoo paistorasvan pois ja pitää tasapainon."
+        ],
+        "ja": [
+          "細かいパン粉で衣は薄くカリッとし、油っぽさが残らない。",
+          "共用のソースはウスターソースのような酸味と塩気にほのかな甘みがあり、一度づけで十分。",
+          "無料の生キャベツが揚げ油を洗い流し、口のバランスを保つ。"
+        ],
+        "zh-Hans": [
+          "细面包糠炸出薄而脆的外衣，吃完不腻。",
+          "共用的酱汁像伍斯特酱一样酸咸，略带甜，蘸一次就够。",
+          "免费的生卷心菜能冲掉炸油，保持平衡。"
+        ],
+        "zh-Hant": [
+          "細麵包粉裹出薄脆外衣，吃完不會油膩。",
+          "共用醬汁像伍斯特醬般酸鹹，帶一點甜，沾一次就夠。",
+          "免費的生高麗菜能洗去炸油，維持平衡。"
+        ],
+        "th": [
+          "เกล็ดขนมปังละเอียดทำให้แป้งบางและกรอบ ไม่อมน้ำมัน",
+          "ซอสใช้ร่วมกันมีรสเปรี้ยวเค็มแบบวูสเตอร์และหวานนิดๆ จุ่มครั้งเดียวก็พอ",
+          "กะหล่ำปลีสดที่ให้ฟรีช่วยล้างน้ำมันและรักษาสมดุล"
+        ],
+        "vi": [
+          "Vụn bánh mì panko mịn tạo lớp áo mỏng, giòn, không để lại cảm giác ngấy dầu.",
+          "Sốt dùng chung chua và mặn như sốt Worcestershire, thoảng ngọt, nên chấm một lần là đủ.",
+          "Bắp cải sống miễn phí giúp trôi dầu chiên và giữ cân bằng."
+        ],
+        "id": [
+          "Panko halus membentuk balutan tipis dan renyah yang tidak meninggalkan rasa berminyak.",
+          "Saus bersamanya asam dan asin seperti Worcestershire dengan sedikit manis, jadi cukup sekali celup.",
+          "Kubis mentah gratis membilas minyak goreng dan menjaga keseimbangan."
+        ]
+      },
+      "signature": {
+        "ja": "元祖串かつ（牛）",
+        "en": "Original beef kushikatsu",
+        "ko": "원조 소고기 쿠시카츠",
+        "ru": "Фирменный кусикацу из говядины",
+        "cs": "Původní hovězí kushikatsu",
+        "pl": "Oryginalne kushikatsu z wołowiny",
+        "el": "Το αυθεντικό κουσικάτσου βοδινού",
+        "tr": "Orijinal dana kushikatsu",
+        "es": "Kushikatsu de ternera original",
+        "fr": "Kushikatsu de bœuf original",
+        "it": "Kushikatsu di manzo originale",
+        "pt-BR": "Kushikatsu de carne bovina original",
+        "de": "Original-Kushikatsu vom Rind",
+        "nl": "Originele kushikatsu van rundvlees",
+        "da": "Original kushikatsu af oksekød",
+        "nb": "Original kushikatsu av storfe",
+        "sv": "Original-kushikatsu på nötkött",
+        "fi": "Alkuperäinen naudanliha-kushikatsu",
+        "zh-Hans": "元祖牛肉炸串",
+        "zh-Hant": "元祖牛肉炸串",
+        "th": "คุชิคัตสึเนื้อวัวสูตรต้นตำรับ",
+        "vi": "Kushikatsu bò nguyên bản",
+        "id": "Kushikatsu sapi orisinal"
+      },
+      "sources": [
+        "https://www.gltjp.com/en/directory/item/11883",
+        "https://www.migrationology.com/kushikatsu-daruma-osaka/",
+        "https://gltjp.com/en/article/item/11970"
+      ]
+    },
+    {
+      "id": "osaka-okonomiyaki-mizuno",
+      "language": "ja",
+      "name": {
+        "ja": "お好み焼 美津の",
+        "en": "Okonomiyaki Mizuno",
+        "ko": "오코노미야키 미즈노"
+      },
+      "city": {
+        "en": "Osaka",
+        "ko": "오사카",
+        "ja": "大阪",
+        "ru": "Осака",
+        "cs": "Ósaka",
+        "pl": "Osaka",
+        "el": "Οσάκα",
+        "tr": "Osaka",
+        "es": "Osaka",
+        "fr": "Osaka",
+        "it": "Osaka",
+        "pt-BR": "Osaka",
+        "de": "Osaka",
+        "nl": "Osaka",
+        "da": "Osaka",
+        "nb": "Osaka",
+        "sv": "Osaka",
+        "fi": "Osaka",
+        "zh-Hans": "大阪",
+        "zh-Hant": "大阪",
+        "th": "โอซาก้า",
+        "vi": "Osaka",
+        "id": "Osaka"
+      },
+      "cuisine": {
+        "ja": "お好み焼き",
+        "en": "Okonomiyaki",
+        "ko": "오코노미야키",
+        "ru": "Окономияки",
+        "cs": "Okonomiyaki",
+        "pl": "Okonomiyaki",
+        "el": "Οκονομιγιάκι",
+        "tr": "Okonomiyaki",
+        "es": "Okonomiyaki",
+        "fr": "Okonomiyaki",
+        "it": "Okonomiyaki",
+        "pt-BR": "Okonomiyaki",
+        "de": "Okonomiyaki",
+        "nl": "Okonomiyaki",
+        "da": "Okonomiyaki",
+        "nb": "Okonomiyaki",
+        "sv": "Okonomiyaki",
+        "fi": "Okonomiyaki",
+        "zh-Hans": "大阪烧",
+        "zh-Hant": "大阪燒",
+        "th": "โอโคโนมิยากิ",
+        "vi": "Okonomiyaki",
+        "id": "Okonomiyaki"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "大阪府大阪市中央区道頓堀1-4-15",
+      "latitude": 34.66839,
+      "longitude": 135.50323,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "마를 갈아 넣은 반죽이라 겉은 철판에서 바삭하고 속은 폭신하게 부푼다.",
+          "돼지고기와 오징어·새우·가리비 같은 해산물이 고소한 감칠맛을 겹겹이 쌓는다.",
+          "달큰한 소스와 마요네즈, 가쓰오부시가 짭짤하게 마무리하지만 반죽 자체는 무겁지 않다."
+        ],
+        "en": [
+          "Grated mountain yam in the batter keeps the outside crisp from the griddle and the inside airy.",
+          "Pork with squid, prawn and scallop stack up layers of savory flavor.",
+          "Sweet sauce, mayo and bonito finish it salty, yet the batter itself stays light."
+        ],
+        "ru": [
+          "Тёртый горный ямс в тесте делает корочку с плиты хрустящей, а середину воздушной.",
+          "Свинина с кальмаром, креветками и гребешками слой за слоем наращивает пикантный вкус.",
+          "Сладкий соус, майонез и стружка бонито дают солёный финиш, но само тесто остаётся лёгким."
+        ],
+        "cs": [
+          "Nastrouhaný horský jam v těstě drží povrch z plotny křupavý a vnitřek vzdušný.",
+          "Vepřové s olihní, krevetami a hřebenatkou vrství chutné umami.",
+          "Sladká omáčka, majonéza a bonito ji zakončí slaně, samotné těsto ale zůstává lehké."
+        ],
+        "pl": [
+          "Tarte yamaimo w cieście sprawia, że z zewnątrz placek jest chrupiący z płyty, a w środku puszysty.",
+          "Wieprzowina z kałamarnicą, krewetkami i przegrzebkami nakłada kolejne warstwy umami.",
+          "Słodki sos, majonez i płatki bonito wykańczają go słono, a samo ciasto pozostaje lekkie."
+        ],
+        "el": [
+          "Τριμμένο γιαμ βουνού στο κουρκούτι κρατά το εξωτερικό τραγανό από την πλάκα και το εσωτερικό αέρινο.",
+          "Χοιρινό με καλαμάρι, γαρίδα και χτένι χτίζουν στρώσεις γευστικότητας.",
+          "Η γλυκιά σάλτσα, η μαγιονέζα και το μπονίτο το κλείνουν αλμυρό, αλλά το ίδιο το κουρκούτι μένει ελαφρύ."
+        ],
+        "tr": [
+          "Hamura rendelenen dağ patatesi, saçta pişen dışı çıtır, içi havadar tutuyor.",
+          "Domuz eti, kalamar, karides ve deniz tarağı lezzet katmanları oluşturuyor.",
+          "Tatlı sos, mayonez ve palamut gevreği tuzlu bitirse de hamurun kendisi hafif kalıyor."
+        ],
+        "es": [
+          "El ñame rallado en la masa deja el exterior crujiente por la plancha y el interior esponjoso.",
+          "El cerdo con calamar, gamba y vieira va sumando capas de sabor sabroso.",
+          "La salsa dulce, la mayonesa y el bonito seco lo rematan con un toque salado, aunque la masa en sí sigue siendo ligera."
+        ],
+        "fr": [
+          "L'igname râpée dans la pâte garde l'extérieur croustillant sur la plaque et l'intérieur aérien.",
+          "Le porc, avec calamar, crevette et Saint-Jacques, superpose les couches de saveur.",
+          "Sauce sucrée, mayonnaise et bonite séchée finissent sur une note salée, mais la pâte elle-même reste légère."
+        ],
+        "it": [
+          "Lo yam grattugiato nella pastella lascia l'esterno croccante dalla piastra e l'interno arioso.",
+          "Maiale con calamaro, gambero e capasanta sovrappongono strati di sapore.",
+          "Salsa dolce, maionese e bonito chiudono sul salato, ma la pastella in sé resta leggera."
+        ],
+        "pt-BR": [
+          "O inhame ralado na massa deixa o exterior crocante na chapa e o interior aerado.",
+          "Porco com lula, camarão e vieira somam camadas de sabor.",
+          "Molho doce, maionese e katsuobushi terminam salgados, mas a massa em si continua leve."
+        ],
+        "de": [
+          "Geriebene Yamswurzel im Teig hält ihn außen knusprig von der Platte und innen luftig.",
+          "Schweinefleisch mit Tintenfisch, Garnele und Jakobsmuschel schichtet würzige Aromen übereinander.",
+          "Süße Sauce, Mayo und Bonito sorgen für einen salzigen Abschluss, der Teig selbst bleibt aber leicht."
+        ],
+        "nl": [
+          "Geraspte bergyam in het beslag houdt de buitenkant krokant van de bakplaat en de binnenkant luchtig.",
+          "Varkensvlees met inktvis, garnaal en sint-jakobsschelp stapelt laagjes hartige smaak op elkaar.",
+          "Zoete saus, mayo en bonito maken het zout af, maar het beslag zelf blijft licht."
+        ],
+        "da": [
+          "Revet bjergyam i dejen holder ydersiden sprød fra stegepladen og indersiden luftig.",
+          "Svinekød med blæksprutte, rejer og kammuslinger lægger krydret smag i lag.",
+          "Sød sauce, mayo og bonito slutter salt af, men selve dejen forbliver let."
+        ],
+        "nb": [
+          "Revet fjellyams i røren holder utsiden sprø fra stekeplaten og innsiden luftig.",
+          "Svinekjøtt med blekksprut, reker og kamskjell bygger opp lag på lag med umami.",
+          "Søt saus, majones og bonito avslutter salt, men selve røren holdes lett."
+        ],
+        "sv": [
+          "Riven bergsjams i smeten håller utsidan krispig från stekhällen och insidan luftig.",
+          "Fläsk med bläckfisk, räka och pilgrimsmussla bygger upp lager av umami.",
+          "Söt sås, majonnäs och bonito avslutar salt, men själva smeten förblir lätt."
+        ],
+        "fi": [
+          "Taikinaan raastettu vuorijamssi pitää pinnan paistolevyltä rapeana ja sisuksen ilmavana.",
+          "Porsas, kalmari, katkarapu ja kampasimpukka kerrostavat suolaista umamia.",
+          "Makea kastike, majoneesi ja bonito viimeistelevät suolaisesti, mutta itse taikina pysyy kevyenä."
+        ],
+        "ja": [
+          "生地にすりおろした山芋を入れ、鉄板で外はカリッと、中はふんわり仕上げる。",
+          "豚肉にイカ、エビ、ホタテが重なり、旨みが層になる。",
+          "甘いソース、マヨネーズ、かつお節で塩気のある仕上がりだが、生地自体は軽い。"
+        ],
+        "zh-Hans": [
+          "面糊里加了山药泥，外面在铁板上煎得酥脆，里面蓬松。",
+          "猪肉加上鱿鱼、虾和扇贝，鲜味层层叠加。",
+          "甜酱、蛋黄酱和木鱼花让收尾偏咸，面糊本身却依然轻盈。"
+        ],
+        "zh-Hant": [
+          "麵糊裡加了山藥泥，鐵板煎得外脆、內裡蓬鬆。",
+          "豬肉加上花枝、大蝦、干貝，疊出層層鮮味。",
+          "甜醬、美乃滋和柴魚讓收尾偏鹹，但麵糊本身依然輕盈。"
+        ],
+        "th": [
+          "ใส่มันยามะขูดในแป้ง ด้านนอกกรอบจากกระทะเหล็ก ด้านในโปร่งเบา",
+          "หมูกับปลาหมึก กุ้ง และหอยเชลล์ ซ้อนรสกลมกล่อมเป็นชั้นๆ",
+          "ซอสหวาน มายองเนส และปลาโอแห้ง ทำให้จบรสเค็ม แต่ตัวแป้งยังเบา"
+        ],
+        "vi": [
+          "Khoai mỡ Nhật bào trong bột giúp bên ngoài giòn nhờ chảo gang, bên trong xốp nhẹ.",
+          "Thịt heo cùng mực, tôm và sò điệp chồng lớp vị đậm đà.",
+          "Sốt ngọt, mayonnaise và cá bào kết thúc vị mặn, nhưng bản thân phần bột vẫn nhẹ."
+        ],
+        "id": [
+          "Parutan ubi gunung dalam adonan membuat luarnya renyah dari wajan datar dan dalamnya ringan.",
+          "Babi dengan cumi, udang, dan kerang simping menumpuk lapisan rasa gurih.",
+          "Saus manis, mayones, dan serutan cakalang mengakhirinya dengan asin, tetapi adonannya sendiri tetap ringan."
+        ]
+      },
+      "signature": {
+        "ja": "山芋焼・美津の焼",
+        "en": "Yamaimo-yaki and Mizuno-yaki",
+        "ko": "야마이모야키·미즈노야키",
+        "ru": "Ямаимо-яки и Мидзуно-яки",
+        "cs": "Yamaimo-yaki a Mizuno-yaki",
+        "pl": "Yamaimo-yaki i Mizuno-yaki",
+        "el": "Γιαμαΐμο-γιάκι και Μιζούνο-γιάκι",
+        "tr": "Yamaimo-yaki ve Mizuno-yaki",
+        "es": "Yamaimo-yaki y Mizuno-yaki",
+        "fr": "Yamaimo-yaki et Mizuno-yaki",
+        "it": "Yamaimo-yaki e Mizuno-yaki",
+        "pt-BR": "Yamaimo-yaki e Mizuno-yaki",
+        "de": "Yamaimo-yaki und Mizuno-yaki",
+        "nl": "Yamaimo-yaki en Mizuno-yaki",
+        "da": "Yamaimo-yaki og Mizuno-yaki",
+        "nb": "Yamaimo-yaki og Mizuno-yaki",
+        "sv": "Yamaimo-yaki och Mizuno-yaki",
+        "fi": "Yamaimo-yaki ja Mizuno-yaki",
+        "zh-Hans": "山药烧·美津之烧",
+        "zh-Hant": "山藥燒與美津の燒",
+        "th": "ยามาอิโมะยากิ และมิซุโนะยากิ",
+        "vi": "Yamaimo-yaki và Mizuno-yaki",
+        "id": "Yamaimo-yaki dan Mizuno-yaki"
+      },
+      "sources": [
+        "https://explore.osaka/food/okonomiyaki-mizuno/",
+        "https://concreteplayground.com/osaka/restaurants/okonomiyaki-mizuno",
+        "https://ordinarypatrons.com/2020/03/30/okonomiyaki-mizuno-osaka-review/"
+      ]
+    }
+  ]
+}

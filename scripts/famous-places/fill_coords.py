@@ -12,7 +12,7 @@ import glob, json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
-DATA = os.path.join(ROOT, "RestaurantMap", "Resources", "FamousPlaces")
+DATA = os.path.join(ROOT, "docs", "famous")
 LOG = os.path.join(HERE, "research", "coords.json")
 
 
@@ -45,8 +45,8 @@ def korea(place, key):
 
 
 only = set(sys.argv[1:])
-files = [f for f in sorted(glob.glob(os.path.join(DATA, "famous-*.json")))
-         if not only or os.path.basename(f)[7:-5] in only]
+files = [f for f in sorted(glob.glob(os.path.join(DATA, "*.json")))
+         if os.path.basename(f) != "index.json" and (not only or os.path.basename(f)[:-5] in only)]
 key = kakao_key()
 log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
 found, apple = {}, []

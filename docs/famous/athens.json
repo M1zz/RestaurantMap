@@ -1,0 +1,440 @@
+{
+  "city": "athens",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "athens-kostas",
+      "language": "el",
+      "name": {
+        "el": "Κώστας",
+        "en": "Kostas (Agia Irini)",
+        "ko": "코스타스 수블라키"
+      },
+      "city": {
+        "en": "Athens",
+        "ko": "아테네",
+        "el": "Αθήνα",
+        "ru": "Афины",
+        "cs": "Athény",
+        "pl": "Ateny",
+        "tr": "Atina",
+        "es": "Atenas",
+        "fr": "Athènes",
+        "it": "Atene",
+        "pt-BR": "Atenas",
+        "de": "Athen",
+        "nl": "Athene",
+        "da": "Athen",
+        "nb": "Athen",
+        "sv": "Aten",
+        "fi": "Ateena",
+        "ja": "アテネ",
+        "zh-Hans": "雅典",
+        "zh-Hant": "雅典",
+        "th": "เอเธนส์",
+        "vi": "Athens",
+        "id": "Athena"
+      },
+      "cuisine": {
+        "el": "Σουβλάκι",
+        "en": "Souvlaki",
+        "ko": "수블라키",
+        "ru": "Сувлаки",
+        "cs": "Suvlaki",
+        "pl": "Souvlaki",
+        "tr": "Suvlaki",
+        "es": "Souvlaki",
+        "fr": "Souvlaki",
+        "it": "Souvlaki",
+        "pt-BR": "Souvlaki",
+        "de": "Souvlaki",
+        "nl": "Souvlaki",
+        "da": "Souvlaki",
+        "nb": "Souvlaki",
+        "sv": "Souvlaki",
+        "fi": "Souvlaki",
+        "ja": "スブラキ",
+        "zh-Hans": "希腊烤肉串",
+        "zh-Hant": "希臘烤肉串",
+        "th": "ซูฟลากี",
+        "vi": "Souvlaki",
+        "id": "Souvlaki"
+      },
+      "symbol": "flame.fill",
+      "address": "Πλατεία Αγίας Ειρήνης 2, Αθήνα",
+      "latitude": null,
+      "longitude": null,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 3.5,
+      "axes": {
+        "fat": 2.5,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "양념하지 않은 돼지 다리살 꼬치와 향신료를 아낀 소고기 패티라 고기 맛이 담백하고 정직하다.",
+          "비법 빨간 소스가 맵싸하면서 살짝 달고, 끝에 약한 화끈함이 남는다.",
+          "그때 썬 토마토, 양파, 파슬리와 살짝 구운 폭신한 피타가 맛을 가볍게 받친다."
+        ],
+        "en": [
+          "Unmarinated pork-leg skewers and lightly spiced beef patties give a clean, honest meat flavor.",
+          "The secret red sauce is spicy with a hint of sweetness and leaves a mild burn.",
+          "Freshly sliced tomato, onion, parsley and a lightly toasted, fluffy pita keep it light."
+        ],
+        "ru": [
+          "Шашлычки из немаринованной свиной ноги и слегка пряные говяжьи котлетки дают чистый, честный мясной вкус.",
+          "Секретный красный соус острый, с намёком на сладость, и оставляет лёгкое жжение.",
+          "Свежие помидоры, лук, петрушка и слегка поджаренная пышная пита сохраняют лёгкость."
+        ],
+        "cs": [
+          "Špízy z nemarinované vepřové kýty a lehce kořeněné hovězí placičky dávají čistou, poctivou masovou chuť.",
+          "Tajná červená omáčka je pálivá s náznakem sladkosti a zanechá mírné pálení.",
+          "Čerstvě krájené rajče, cibule, petržel a lehce opečená nadýchaná pita drží vše lehké."
+        ],
+        "pl": [
+          "Niemarynowane szaszłyki z wieprzowej szynki i lekko przyprawione kotleciki wołowe dają czysty, uczciwy smak mięsa.",
+          "Tajemniczy czerwony sos jest ostry z nutą słodyczy i zostawia łagodne pieczenie.",
+          "Świeżo krojone pomidory, cebula, natka i lekko przypieczona, puszysta pita utrzymują lekkość."
+        ],
+        "el": [
+          "Καλαμάκια από χοιρινό μπούτι χωρίς μαρινάδα και ελαφρά μπαχαρένια μπιφτεκάκια βοδινού δίνουν καθαρή, τίμια γεύση κρέατος.",
+          "Η μυστική κόκκινη σάλτσα είναι καυτερή με μια υποψία γλύκας και αφήνει ένα ήπιο κάψιμο.",
+          "Φρεσκοκομμένη ντομάτα, κρεμμύδι, μαϊντανός και μια ελαφρά ψημένη, αφράτη πίτα το κρατούν ελαφρύ."
+        ],
+        "tr": [
+          "Marine edilmemiş domuz but şişleri ve hafif baharatlı dana köfteleri temiz, yalın bir et tadı veriyor.",
+          "Gizli tarifli kırmızı sos hafif tatlı bir acılıkta ve hafif bir yanma bırakıyor.",
+          "Taze dilimlenmiş domates, soğan, maydanoz ve hafifçe kızartılmış yumuşak pide onu hafif tutuyor."
+        ],
+        "es": [
+          "Las brochetas de pierna de cerdo sin adobar y las hamburguesitas de ternera poco especiadas dan un sabor a carne limpio y honesto.",
+          "La salsa roja secreta pica con un toque dulce y deja un ardor suave.",
+          "El tomate, la cebolla y el perejil recién cortados y una pita esponjosa, apenas tostada, lo mantienen ligero."
+        ],
+        "fr": [
+          "Des brochettes de cuisse de porc non marinées et des galettes de bœuf peu épicées donnent un goût de viande net et franc.",
+          "La sauce rouge secrète est relevée, avec une pointe de sucre, et laisse une légère brûlure.",
+          "Tomate, oignon et persil tranchés minute et une pita moelleuse à peine grillée gardent l'ensemble léger."
+        ],
+        "it": [
+          "Spiedini di coscia di maiale non marinati e polpette di manzo poco speziate danno un sapore di carne pulito e onesto.",
+          "La salsa rossa segreta è piccante con un accenno di dolce e lascia un leggero bruciore.",
+          "Pomodoro, cipolla e prezzemolo tagliati al momento e una pita soffice appena tostata lo mantengono leggero."
+        ],
+        "pt-BR": [
+          "Espetinhos de pernil de porco sem marinada e hambúrgueres de carne bovina pouco condimentados dão um sabor de carne limpo e honesto.",
+          "O molho vermelho secreto é picante, com um toque doce, e deixa um ardor leve.",
+          "Tomate, cebola e salsinha cortados na hora e uma pita fofa levemente tostada deixam tudo leve."
+        ],
+        "de": [
+          "Unmarinierte Spieße aus Schweinekeule und sparsam gewürzte Rindfleischfrikadellen geben einen klaren, ehrlichen Fleischgeschmack.",
+          "Die geheime rote Sauce ist scharf mit einem Hauch Süße und hinterlässt ein leichtes Brennen.",
+          "Frisch geschnittene Tomate, Zwiebel, Petersilie und eine leicht geröstete, fluffige Pita halten es leicht."
+        ],
+        "nl": [
+          "Ongemarineerde spiesjes van varkensbout en licht gekruide gehaktburgertjes van rund geven een zuivere, eerlijke vleessmaak.",
+          "De geheime rode saus is pittig met een vleugje zoet en laat een milde gloed achter.",
+          "Vers gesneden tomaat, ui, peterselie en een licht geroosterde, luchtige pita houden het licht."
+        ],
+        "da": [
+          "Umarinerede spyd af svinekølle og let krydrede bøffer af oksekød giver en ren, ærlig kødsmag.",
+          "Den hemmelige røde sauce er stærk med et strejf af sødme og efterlader en mild brænden.",
+          "Friskskåret tomat, løg, persille og en let ristet, luftig pita holder det let."
+        ],
+        "nb": [
+          "Umarinerte spyd av svinelår og lett krydrede kjøttkaker av storfe gir en ren, ærlig kjøttsmak.",
+          "Den hemmelige røde sausen er sterk med et snev av sødme og etterlater en mild brenning.",
+          "Nyskåret tomat, løk, persille og en lett ristet, luftig pita holder det lett."
+        ],
+        "sv": [
+          "Omarinerade spett av fläsklägg och lätt kryddade nötfärsbiffar ger en ren, ärlig köttsmak.",
+          "Den hemliga röda såsen är stark med en antydan av sötma och lämnar en mild sveda.",
+          "Nyskivad tomat, lök, persilja och en lätt rostad, luftig pita håller det lätt."
+        ],
+        "fi": [
+          "Marinoimattomat porsaanpaistivartaat ja kevyesti maustetut naudanlihapihvit antavat puhtaan, rehellisen lihan maun.",
+          "Salainen punainen kastike on tulinen, siinä on häivähdys makeutta, ja se jättää miedon poltteen.",
+          "Juuri leikattu tomaatti, sipuli, persilja ja kevyesti paahdettu, ilmava pita pitävät kokonaisuuden kevyenä."
+        ],
+        "ja": [
+          "漬け込まない豚もも肉の串と、軽くスパイスを効かせた牛のパティで、すっきりと素直な肉の味。",
+          "秘伝の赤いソースは辛くてほのかに甘く、穏やかなひりひり感が残る。",
+          "切りたてのトマト、玉ねぎ、パセリと、軽く焼いたふんわりしたピタで軽く食べられる。"
+        ],
+        "zh-Hans": [
+          "不腌制的猪腿肉串和香料放得少的牛肉饼，肉味干净实在。",
+          "秘制红酱辣中带一丝甜，留下温和的灼热感。",
+          "现切的番茄、洋葱、欧芹和稍烤过的松软皮塔饼让它保持清爽。"
+        ],
+        "zh-Hant": [
+          "不醃的豬腿肉串和微帶香料的牛肉餅，肉味乾淨實在。",
+          "祕製紅醬辣中帶點甜，留下溫和的辣感。",
+          "現切的番茄、洋蔥、巴西里，配上微烤蓬鬆的皮塔餅，吃來輕盈。"
+        ],
+        "th": [
+          "เนื้อขาหมูเสียบไม้ที่ไม่หมักและเนื้อวัวบดปั้นใส่เครื่องเทศเบาๆ ให้รสเนื้อสะอาดตรงไปตรงมา",
+          "ซอสแดงสูตรลับเผ็ด หวานนิดๆ และทิ้งความร้อนอ่อนๆ ไว้",
+          "มะเขือเทศ หอมใหญ่ และพาร์สลีย์หั่นสด กับพิตาปิ้งเบาๆ ฟูนุ่ม ทำให้ยังเบา"
+        ],
+        "vi": [
+          "Xiên thịt đùi heo không ướp và chả bò ít gia vị cho vị thịt sạch, mộc.",
+          "Sốt đỏ bí truyền cay, thoảng ngọt, để lại vị cay nhẹ.",
+          "Cà chua, hành tây, mùi tây vừa thái và bánh pita nướng nhẹ, xốp giữ món ăn nhẹ nhàng."
+        ],
+        "id": [
+          "Tusuk paha babi tanpa marinasi dan patty sapi berempah ringan memberi rasa daging yang bersih dan jujur.",
+          "Saus merah rahasianya pedas dengan sedikit manis dan meninggalkan rasa panas ringan.",
+          "Tomat, bawang bombai, dan peterseli yang baru diiris serta pita empuk yang dipanggang ringan membuatnya tetap ringan."
+        ]
+      },
+      "signature": {
+        "el": "Σουβλάκι με κόκκινη σάλτσα",
+        "en": "Pork souvlaki with red sauce",
+        "ko": "빨간 소스 돼지고기 수블라키",
+        "ru": "Свиной сувлаки с красным соусом",
+        "cs": "Vepřové suvlaki s červenou omáčkou",
+        "pl": "Souvlaki wieprzowe z czerwonym sosem",
+        "tr": "Kırmızı soslu domuz suvlaki",
+        "es": "Souvlaki de cerdo con salsa roja",
+        "fr": "Souvlaki de porc à la sauce rouge",
+        "it": "Souvlaki di maiale con salsa rossa",
+        "pt-BR": "Souvlaki de porco com molho vermelho",
+        "de": "Schweine-Souvlaki mit roter Sauce",
+        "nl": "Varkenssouvlaki met rode saus",
+        "da": "Souvlaki af svinekød med rød sauce",
+        "nb": "Souvlaki av svin med rød saus",
+        "sv": "Fläsksouvlaki med röd sås",
+        "fi": "Porsassouvlaki punaisella kastikkeella",
+        "ja": "赤いソースの豚肉スブラキ",
+        "zh-Hans": "红酱猪肉烤肉串",
+        "zh-Hant": "紅醬豬肉烤串",
+        "th": "ซูฟลากีหมูกับซอสแดง",
+        "vi": "Souvlaki heo sốt đỏ",
+        "id": "Souvlaki babi dengan saus merah"
+      },
+      "sources": [
+        "https://www.tovima.com/food/inside-kostas-athens-legendary-souvlaki-shop-since-1946/",
+        "https://www.touchscreentravels.com/apps/athens-best/28511/kosta",
+        "https://www.thisisathens.org/restaurants/kostas-agias-irinis"
+      ]
+    },
+    {
+      "id": "athens-diporto",
+      "language": "el",
+      "name": {
+        "el": "Δίπορτο",
+        "en": "Diporto",
+        "ko": "디포르토"
+      },
+      "city": {
+        "en": "Athens",
+        "ko": "아테네",
+        "el": "Αθήνα",
+        "ru": "Афины",
+        "cs": "Athény",
+        "pl": "Ateny",
+        "tr": "Atina",
+        "es": "Atenas",
+        "fr": "Athènes",
+        "it": "Atene",
+        "pt-BR": "Atenas",
+        "de": "Athen",
+        "nl": "Athene",
+        "da": "Athen",
+        "nb": "Athen",
+        "sv": "Aten",
+        "fi": "Ateena",
+        "ja": "アテネ",
+        "zh-Hans": "雅典",
+        "zh-Hant": "雅典",
+        "th": "เอเธนส์",
+        "vi": "Athens",
+        "id": "Athena"
+      },
+      "cuisine": {
+        "el": "Παραδοσιακό κουτούκι",
+        "en": "Traditional basement taverna",
+        "ko": "그리스 지하 선술집 가정식",
+        "ru": "Традиционная таверна в подвале",
+        "cs": "Tradiční sklepní taverna",
+        "pl": "Tradycyjna tawerna w piwnicy",
+        "tr": "Geleneksel bodrum tavernası",
+        "es": "Taberna tradicional en un sótano",
+        "fr": "Taverne traditionnelle en sous-sol",
+        "it": "Taverna tradizionale in un seminterrato",
+        "pt-BR": "Taverna tradicional de porão",
+        "de": "Traditionelle Kellertaverne",
+        "nl": "Traditionele taverne in een kelder",
+        "da": "Traditionel kældertaverna",
+        "nb": "Tradisjonell kjellertaverna",
+        "sv": "Traditionell källartaverna",
+        "fi": "Perinteinen kellaritaverna",
+        "ja": "伝統的な地下のタベルナ",
+        "zh-Hans": "希腊地下小酒馆家常菜",
+        "zh-Hant": "希臘傳統地下小酒館",
+        "th": "ทาเวอร์นาใต้ดินแบบดั้งเดิม",
+        "vi": "Quán taverna tầng hầm truyền thống",
+        "id": "Taverna bawah tanah tradisional"
+      },
+      "symbol": "wineglass.fill",
+      "address": "Σωκράτους 9 & Θεάτρου, 105 52 Αθήνα",
+      "latitude": 37.9807336,
+      "longitude": 23.7258352,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "메뉴 없이 그날 만든 몇 가지만 내는 소박한 요리로, 올리브유를 넉넉히 두르고 간을 확실히 한다.",
+          "병아리콩·콩 요리는 부드럽고 고소하며, 정어리는 레몬과 오레가노로 산뜻하게 굽는다.",
+          "매운 페페론치니를 얹은 샐러드와 송진 향의 탁한 레치나가 기름진 맛을 씻어 준다."
+        ],
+        "en": [
+          "No menu, just a few dishes cooked that day, generously oiled and firmly salted.",
+          "Chickpea and bean dishes are soft and nutty, and sardines are grilled bright with lemon and oregano.",
+          "A salad with hot pepperoncini and cloudy, pine-scented retsina wash the oil away."
+        ],
+        "ru": [
+          "Меню нет, только несколько блюд, приготовленных в этот день, щедро политых маслом и уверенно посоленных.",
+          "Нут и фасоль мягкие и ореховые, а сардины жарят ярко, с лимоном и орегано.",
+          "Салат с острыми пеперончини и мутная, пахнущая сосной рецина смывают масло."
+        ],
+        "cs": [
+          "Bez jídelního lístku, jen pár jídel uvařených ten den, štědře olejovaných a pořádně osolených.",
+          "Jídla z cizrny a fazolí jsou měkká a oříšková a sardinky se grilují svěže s citronem a oreganem.",
+          "Salát s pálivými pepperoncini a zakalená retsina s vůní pryskyřice spláchnou olej."
+        ],
+        "pl": [
+          "Nie ma karty, tylko kilka dań ugotowanych tego dnia, hojnie polanych oliwą i solidnie posolonych.",
+          "Dania z ciecierzycy i fasoli są miękkie i orzechowe, a sardynki grillowane jasno, z cytryną i oregano.",
+          "Sałatka z ostrymi peperoncini i mętna, żywiczna retsina spłukują oliwę."
+        ],
+        "el": [
+          "Δεν υπάρχει κατάλογος, μόνο λίγα πιάτα της ημέρας, με γενναιόδωρο λάδι και σταθερό αλάτι.",
+          "Τα πιάτα με ρεβίθια και φασόλια είναι μαλακά με γεύση ξηρών καρπών, και οι σαρδέλες ψήνονται φωτεινές με λεμόνι και ρίγανη.",
+          "Μια σαλάτα με καυτερά πεπερονσίνι και θολή ρετσίνα με άρωμα πεύκου ξεπλένουν το λάδι."
+        ],
+        "tr": [
+          "Menü yok; o gün pişen birkaç yemek var, bol zeytinyağlı ve tuzu belirgin.",
+          "Nohut ve fasulye yemekleri yumuşak ve fındıksı; sardalyeler limon ve kekikle canlı bir şekilde ızgara ediliyor.",
+          "Acı peperoncinili salata ve bulanık, çam kokulu retsina yağı alıyor."
+        ],
+        "es": [
+          "Sin carta, solo unos pocos platos cocinados ese día, con aceite generoso y bien de sal.",
+          "Los garbanzos y las alubias son tiernos y sabrosos, y las sardinas se asan con un toque vivo de limón y orégano.",
+          "Una ensalada con pepperoncini picantes y un retsina turbio con aroma a pino se llevan el aceite."
+        ],
+        "fr": [
+          "Pas de carte, juste quelques plats cuisinés du jour, généreusement huilés et bien salés.",
+          "Les plats de pois chiches et de haricots sont fondants et goûteux, et les sardines sont grillées avec citron et origan.",
+          "Une salade aux pepperoncini piquants et un retsina trouble aux notes de pin effacent l'huile."
+        ],
+        "it": [
+          "Niente menu, solo pochi piatti cucinati in giornata, con olio abbondante e sale deciso.",
+          "Ceci e fagioli sono morbidi e dal sapore tostato, e le sardine sono grigliate vivaci con limone e origano.",
+          "Un'insalata con peperoncini piccanti e una retsina torbida, che sa di pino, lavano via l'olio."
+        ],
+        "pt-BR": [
+          "Não há cardápio, só alguns pratos feitos no dia, com bastante azeite e sal firme.",
+          "Os pratos de grão-de-bico e feijão são macios e com sabor tostado, e as sardinhas são grelhadas com limão e orégano, bem frescas.",
+          "Uma salada com pepperoncini picante e a retsina turva com aroma de pinho limpam a gordura."
+        ],
+        "de": [
+          "Keine Karte, nur ein paar am Tag gekochte Gerichte, großzügig mit Öl und kräftig gesalzen.",
+          "Kichererbsen- und Bohnengerichte sind weich und nussig, Sardinen werden frisch mit Zitrone und Oregano gegrillt.",
+          "Ein Salat mit scharfen Peperoncini und trüber, nach Kiefer duftender Retsina spülen das Öl weg."
+        ],
+        "nl": [
+          "Geen menukaart, alleen een paar gerechten van die dag, royaal met olie en stevig gezouten.",
+          "Gerechten met kikkererwten en bonen zijn zacht en nootachtig, en sardines worden fris gegrild met citroen en oregano.",
+          "Een salade met hete pepperoncini en troebele, naar dennenhars geurende retsina spoelen de olie weg."
+        ],
+        "da": [
+          "Intet menukort, kun et par retter kogt samme dag, generøst med olie og godt saltet.",
+          "Retter med kikærter og bønner er bløde og nøddeagtige, og sardiner grilles friske med citron og oregano.",
+          "En salat med stærke pepperoncini og grumset retsina med duft af fyrreharpiks skyller olien væk."
+        ],
+        "nb": [
+          "Ingen meny, bare noen få retter laget samme dag, rause med olje og godt saltet.",
+          "Retter med kikerter og bønner er myke og nøtteaktige, og sardiner grilles friske med sitron og oregano.",
+          "En salat med sterke pepperoncini og grumsete retsina med duft av furukvae skyller bort oljen."
+        ],
+        "sv": [
+          "Ingen meny, bara några rätter lagade samma dag, generöst oljade och ordentligt saltade.",
+          "Rätter med kikärtor och bönor är mjuka och nötiga, och sardiner grillas friska med citron och oregano.",
+          "En sallad med heta pepperoncini och grumlig retsina som doftar tallkåda sköljer bort oljan."
+        ],
+        "fi": [
+          "Ei ruokalistaa, vain muutama päivän ruoka, runsaalla öljyllä ja reilusti suolattuna.",
+          "Kikherne- ja papuruoat ovat pehmeitä ja pähkinäisiä, ja sardiinit grillataan raikkaiksi sitruunan ja oreganon kanssa.",
+          "Salaatti tulisten pepperoncinien kanssa ja samea, männynpihkalta tuoksuva retsina huuhtovat öljyn pois."
+        ],
+        "ja": [
+          "メニューはなく、その日に作った数品だけで、オリーブオイルはたっぷり、塩はしっかり。",
+          "ひよこ豆や豆の料理は柔らかく香ばしく、イワシはレモンとオレガノで明るく焼き上げる。",
+          "辛いペペロンチーニのサラダと、白く濁った松脂の香りのレツィーナが油を流してくれる。"
+        ],
+        "zh-Hans": [
+          "没有菜单，只有当天做的几道菜，油放得多，盐下得足。",
+          "鹰嘴豆和豆子菜软而香，沙丁鱼用柠檬和牛至烤得明快。",
+          "配辣味腌辣椒的沙拉和浑浊带松香的松香葡萄酒冲掉了油腻。"
+        ],
+        "zh-Hant": [
+          "沒有菜單，只有當天煮的幾道菜，油放得多、鹽下得重。",
+          "鷹嘴豆和豆類料理軟而香，沙丁魚以檸檬和奧勒岡烤得清亮。",
+          "加了辣味醃辣椒的沙拉和混濁帶松香的松脂酒能洗去油膩。"
+        ],
+        "th": [
+          "ไม่มีเมนู มีเพียงไม่กี่จานที่ทำในวันนั้น ใส่น้ำมันเยอะและเค็มชัด",
+          "จานถั่วลูกไก่และถั่วนุ่มหอมมัน และปลาซาร์ดีนย่างได้รสสดจากเลมอนและออริกาโน",
+          "สลัดกับพริกเปปเปอโรนชีนีเผ็ด และเรตซีนาขุ่นกลิ่นสน ช่วยล้างน้ำมัน"
+        ],
+        "vi": [
+          "Không có thực đơn, chỉ vài món nấu trong ngày, nhiều dầu và nêm mặn rõ.",
+          "Món đậu gà và đậu mềm, bùi, cá mòi nướng tươi vị với chanh và oregano.",
+          "Salad với ớt pepperoncini cay và rượu retsina đục thơm mùi nhựa thông giúp trôi dầu."
+        ],
+        "id": [
+          "Tanpa menu, hanya beberapa hidangan yang dimasak hari itu, berminyak banyak dan asinnya tegas.",
+          "Hidangan buncis dan kacang lembut dan gurih, dan sarden dibakar segar dengan lemon dan oregano.",
+          "Salad dengan pepperoncini pedas dan retsina keruh beraroma pinus membilas minyaknya."
+        ]
+      },
+      "signature": {
+        "el": "Ρεβιθάδα",
+        "en": "Chickpea soup",
+        "ko": "병아리콩 수프",
+        "ru": "Суп из нута",
+        "cs": "Cizrnová polévka",
+        "pl": "Zupa z ciecierzycy",
+        "tr": "Nohut çorbası",
+        "es": "Sopa de garbanzos",
+        "fr": "Soupe de pois chiches",
+        "it": "Zuppa di ceci",
+        "pt-BR": "Sopa de grão-de-bico",
+        "de": "Kichererbsensuppe",
+        "nl": "Kikkererwtensoep",
+        "da": "Kikærtesuppe",
+        "nb": "Kikertsuppe",
+        "sv": "Kikärtssoppa",
+        "fi": "Kikhernekeitto",
+        "ja": "ひよこ豆のスープ",
+        "zh-Hans": "鹰嘴豆汤",
+        "zh-Hant": "鷹嘴豆湯",
+        "th": "ซุปถั่วลูกไก่",
+        "vi": "Súp đậu gà",
+        "id": "Sup buncis"
+      },
+      "sources": [
+        "https://seasonedtraveller.com/places/athens-worst-kept-secret-underground-restaurant-diporto",
+        "https://sg.news.yahoo.com/tiny-taverna-athens-inspired-londons-160005012.html",
+        "https://mesprestiges.com/en/athens/places/diporto-athens",
+        "https://www.greekgastronomyguide.gr/en/item/taverna-to-diporto-athens/"
+      ]
+    }
+  ]
+}

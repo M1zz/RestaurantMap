@@ -4367,6 +4367,438 @@
         "https://san-tatsu.jp/articles/527/",
         "https://sauna-ikitai.com/restaurants/2552"
       ]
+    },
+    {
+      "id": "tokyo-sushi-dai",
+      "language": "ja",
+      "name": {
+        "ja": "寿司大",
+        "en": "Sushi Dai",
+        "ko": "스시다이"
+      },
+      "city": {
+        "en": "Tokyo",
+        "ko": "도쿄",
+        "ja": "東京",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo"
+      },
+      "cuisine": {
+        "ja": "寿司（おまかせ）",
+        "en": "Sushi omakase",
+        "ko": "스시 오마카세",
+        "ru": "Суши омакасе",
+        "cs": "Sushi omakase",
+        "pl": "Sushi omakase",
+        "el": "Σούσι ομακάσε",
+        "tr": "Suşi omakase",
+        "es": "Omakase de sushi",
+        "fr": "Omakase de sushis",
+        "it": "Omakase di sushi",
+        "pt-BR": "Omakase de sushi",
+        "de": "Sushi-Omakase",
+        "nl": "Sushi-omakase",
+        "da": "Sushi-omakase",
+        "nb": "Sushi-omakase",
+        "sv": "Sushi-omakase",
+        "fi": "Sushi-omakase",
+        "zh-Hans": "寿司无菜单料理",
+        "zh-Hant": "壽司無菜單料理",
+        "th": "ซูชิโอมากาเสะ",
+        "vi": "Sushi omakase",
+        "id": "Omakase sushi"
+      },
+      "symbol": "fish.fill",
+      "address": "東京都江東区豊洲6-5-1 東京都中央卸売市場豊洲市場内6街区 水産仲卸売場棟3F",
+      "latitude": 35.64448,
+      "longitude": 139.78209,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "aging": 1.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "시장 안 가게라 생선이 갓 들어온 맛이고 살에 은은한 단맛이 돈다.",
+          "오토로와 성게는 크림처럼 녹고, 조개와 살아 있는 새우는 아삭하게 씹힌다.",
+          "밥은 향이 좋고 살짝 쫀득해 생선 맛을 앞에 세운다."
+        ],
+        "en": [
+          "Being inside the market, the fish tastes just-landed with a gentle sweetness in the flesh.",
+          "Otoro and uni melt like cream, while clam and live prawn bring a crisp bite.",
+          "The rice is fragrant and slightly chewy, letting the fish lead."
+        ],
+        "ru": [
+          "Ресторан стоит прямо на рынке, рыба на вкус будто только что выловлена, с мягкой сладостью мяса.",
+          "Оторо и морской ёж тают, как крем, а моллюски и живые креветки дают хрустящую упругость.",
+          "Рис ароматный и слегка упругий, ведёт рыба."
+        ],
+        "cs": [
+          "Podnik je přímo na trhu, takže ryba chutná jako čerstvě vylovená, s jemnou sladkostí masa.",
+          "Otoro a ježovky se rozplývají jako krém, zatímco škeble a živé krevety přinášejí křupavý skus.",
+          "Rýže je voňavá a lehce pružná a nechává vést rybu."
+        ],
+        "pl": [
+          "Lokal jest na targu, więc ryba smakuje jak prosto z połowu, z delikatną słodyczą mięsa.",
+          "Otoro i jeżowiec rozpływają się jak krem, a małże i żywe krewetki dają chrupkość.",
+          "Ryż jest aromatyczny i lekko sprężysty, zostawiając prowadzenie rybie."
+        ],
+        "el": [
+          "Καθώς βρίσκεται μέσα στην αγορά, το ψάρι έχει γεύση φρεσκοψαρεμένου, με ήπια γλύκα στη σάρκα.",
+          "Το οτόρο και ο αχινός λιώνουν σαν κρέμα, ενώ το όστρακο και η ζωντανή γαρίδα δίνουν τραγανή μπουκιά.",
+          "Το ρύζι είναι αρωματικό και ελαφρώς μαστιχωτό, αφήνοντας το ψάρι να πρωταγωνιστεί."
+        ],
+        "tr": [
+          "Balık halinin içinde olduğundan balık yeni karaya çıkmış gibi, etinde yumuşak bir tatlılık var.",
+          "Otoro ve deniz kestanesi krema gibi eriyor; midye ve canlı karides ise kıtır bir ısırık getiriyor.",
+          "Pirinç kokulu ve hafif çiğnemelik, öne balığı çıkarıyor."
+        ],
+        "es": [
+          "Al estar dentro del mercado, el pescado sabe a recién descargado, con un dulzor suave en la carne.",
+          "El otoro y el erizo se funden como una crema, mientras que la almeja y la gamba viva aportan un mordisco crujiente.",
+          "El arroz es aromático y algo elástico, y deja que mande el pescado."
+        ],
+        "fr": [
+          "Installé dans le marché, il sert un poisson au goût de pêche du jour, à la chair doucement sucrée.",
+          "L'otoro et l'oursin fondent comme de la crème, tandis que les coquillages et la crevette vivante croquent sous la dent.",
+          "Le riz est parfumé et légèrement collant, laissant le poisson mener."
+        ],
+        "it": [
+          "Trovandosi dentro il mercato, il pesce sa di appena sbarcato, con una dolcezza delicata nella carne.",
+          "Otoro e ricci di mare si sciolgono come crema, mentre vongole e gambero vivo danno un morso croccante.",
+          "Il riso è profumato e leggermente tenace, e lascia il ruolo principale al pesce."
+        ],
+        "pt-BR": [
+          "Por ficar dentro do mercado, o peixe tem gosto de recém-chegado, com um dulçor suave na carne.",
+          "O otoro e o ouriço derretem como creme, enquanto o marisco e o camarão vivo trazem uma mordida crocante.",
+          "O arroz é perfumado e levemente elástico, deixando o peixe liderar."
+        ],
+        "de": [
+          "Weil das Lokal im Markt liegt, schmeckt der Fisch wie frisch angelandet, mit sanfter Süße im Fleisch.",
+          "Otoro und Seeigel schmelzen wie Sahne, Muschel und lebende Garnele haben knackigen Biss.",
+          "Der Reis ist aromatisch und leicht klebrig und lässt dem Fisch den Vortritt."
+        ],
+        "nl": [
+          "Omdat het in de markt zit, smaakt de vis vers aangeland, met een zachte zoetheid in het vlees.",
+          "Otoro en zee-egel smelten als room, terwijl schelpdier en levende garnaal een knapperige beet geven.",
+          "De rijst is geurig en licht stevig, zodat de vis de hoofdrol houdt."
+        ],
+        "da": [
+          "Fordi den ligger på markedet, smager fisken nyfanget med en blid sødme i kødet.",
+          "Otoro og søpindsvin smelter som fløde, mens musling og levende rejer giver sprødt bid.",
+          "Risen er duftende og let sej og lader fisken føre an."
+        ],
+        "nb": [
+          "Fordi den ligger inne på markedet, smaker fisken nylandet, med en mild sødme i kjøttet.",
+          "Otoro og kråkebolle smelter som krem, mens skjell og levende reker gir sprø tyggemotstand.",
+          "Risen er duftende og litt seig og lar fisken lede an."
+        ],
+        "sv": [
+          "Eftersom den ligger inne på marknaden smakar fisken nyss landad, med en mild sötma i köttet.",
+          "Otoro och sjöborre smälter som grädde, medan mussla och levande räka ger ett krispigt tuggmotstånd.",
+          "Riset är doftande och lite segt och låter fisken leda."
+        ],
+        "fi": [
+          "Koska paikka on torin sisällä, kala maistuu juuri saapuneelta, ja lihassa on lempeä makeus.",
+          "Otoro ja merisiili sulavat kuin kerma, kun taas simpukka ja elävä katkarapu tuovat rapeaa purutuntumaa.",
+          "Riisi on tuoksuvaa ja hieman sitkeää, ja se antaa kalan olla pääosassa."
+        ],
+        "ja": [
+          "市場の中にあるので、魚は揚がったばかりの味で、身にやさしい甘みがある。",
+          "大トロやウニはクリームのようにとろけ、貝や活け車海老は歯切れのよい食感。",
+          "シャリは香りがよく少し粘りがあり、魚を引き立てる。"
+        ],
+        "zh-Hans": [
+          "开在市场里，鱼吃起来像刚上岸，肉里带着淡淡的甜。",
+          "大腹和海胆像奶油一样化开，蛤蜊和活虾则爽脆。",
+          "米饭香而略带嚼劲，让鱼唱主角。"
+        ],
+        "zh-Hant": [
+          "店就在市場裡，魚吃來像剛上岸，魚肉帶溫和甜味。",
+          "大腹和海膽像鮮奶油般化開，貝類和活蝦則有爽脆口感。",
+          "醋飯香且略有嚼勁，讓魚當主角。"
+        ],
+        "th": [
+          "อยู่ในตลาด ปลาจึงรสเหมือนเพิ่งขึ้นจากน้ำ เนื้อมีความหวานอ่อนๆ",
+          "โอโทโระและอูนิละลายเหมือนครีม ส่วนหอยและกุ้งเป็นๆ ให้สัมผัสกรอบเด้ง",
+          "ข้าวหอมและหนึบเล็กน้อย ปล่อยให้ปลานำ"
+        ],
+        "vi": [
+          "Nằm ngay trong chợ nên cá như vừa cập bến, thịt cá ngọt dịu.",
+          "Otoro và nhum biển tan như kem, còn nghêu và tôm sống cho độ giòn sần sật.",
+          "Cơm thơm và hơi dai, để cá dẫn dắt."
+        ],
+        "id": [
+          "Karena berada di dalam pasar, ikannya terasa seperti baru didaratkan dengan manis lembut pada dagingnya.",
+          "Otoro dan uni lumer seperti krim, sementara kerang dan udang hidup memberi gigitan renyah.",
+          "Nasinya harum dan sedikit kenyal, membiarkan ikannya yang memimpin."
+        ]
+      },
+      "signature": {
+        "ja": "おまかせセット（大トロ・金目鯛ほか）",
+        "en": "Omakase set with otoro and kinmedai",
+        "ko": "오마카세 세트 (오토로·금눈돔)",
+        "ru": "Сет омакасе с оторо и кинмэдаем",
+        "cs": "Omakase s otoro a kinmedai",
+        "pl": "Omakase z otoro i kinmedai",
+        "el": "Ομακάσε με οτόρο και κινμεντάι",
+        "tr": "Otoro ve kinmedai'li omakase menüsü",
+        "es": "Menú omakase con otoro y kinmedai",
+        "fr": "Omakase avec otoro et kinmedai",
+        "it": "Omakase con otoro e kinmedai",
+        "pt-BR": "Omakase com otoro e kinmedai",
+        "de": "Omakase-Set mit Otoro und Kinmedai",
+        "nl": "Omakase met otoro en kinmedai",
+        "da": "Omakase med otoro og kinmedai",
+        "nb": "Omakase med otoro og kinmedai",
+        "sv": "Omakase med otoro och kinmedai",
+        "fi": "Omakase, jossa otoroa ja kinmedaita",
+        "zh-Hans": "无菜单套餐（大腹·金目鲷）",
+        "zh-Hant": "無菜單套餐（大腹、金目鯛）",
+        "th": "ชุดโอมากาเสะกับโอโทโระและคินเมได",
+        "vi": "Set omakase có otoro và cá kinmedai",
+        "id": "Set omakase dengan otoro dan kinmedai"
+      },
+      "sources": [
+        "https://www.gltjp.com/en/directory/item/17059/",
+        "https://www.gltjp.com/ja/directory/item/17059/",
+        "https://middleclass.sg/treats/sushi-dai-tokyo/"
+      ]
+    },
+    {
+      "id": "tokyo-den",
+      "language": "ja",
+      "name": {
+        "ja": "傳",
+        "en": "Den",
+        "ko": "덴"
+      },
+      "city": {
+        "en": "Tokyo",
+        "ko": "도쿄",
+        "ja": "東京",
+        "ru": "Токио",
+        "cs": "Tokio",
+        "pl": "Tokio",
+        "el": "Τόκιο",
+        "tr": "Tokyo",
+        "es": "Tokio",
+        "fr": "Tokyo",
+        "it": "Tokyo",
+        "pt-BR": "Tóquio",
+        "de": "Tokio",
+        "nl": "Tokio",
+        "da": "Tokyo",
+        "nb": "Tokyo",
+        "sv": "Tokyo",
+        "fi": "Tokio",
+        "zh-Hans": "东京",
+        "zh-Hant": "東京",
+        "th": "โตเกียว",
+        "vi": "Tokyo",
+        "id": "Tokyo"
+      },
+      "cuisine": {
+        "ja": "創作日本料理（コース）",
+        "en": "Creative Japanese tasting menu",
+        "ko": "창작 일식 코스",
+        "ru": "Креативная японская кухня, дегустационное меню",
+        "cs": "Kreativní japonská kuchyně, degustační menu",
+        "pl": "Kreatywne japońskie menu degustacyjne",
+        "el": "Δημιουργικό ιαπωνικό μενού γευσιγνωσίας",
+        "tr": "Yaratıcı Japon tadım menüsü",
+        "es": "Menú degustación de cocina japonesa creativa",
+        "fr": "Menu dégustation japonais créatif",
+        "it": "Menu degustazione giapponese creativo",
+        "pt-BR": "Menu degustação japonês criativo",
+        "de": "Kreatives japanisches Degustationsmenü",
+        "nl": "Creatief Japans proeverijmenu",
+        "da": "Kreativ japansk smagsmenu",
+        "nb": "Kreativ japansk smaksmeny",
+        "sv": "Kreativ japansk avsmakningsmeny",
+        "fi": "Luova japanilainen maistelumenu",
+        "zh-Hans": "创意日料套餐",
+        "zh-Hant": "創意日本料理套餐",
+        "th": "คอร์สอาหารญี่ปุ่นสร้างสรรค์",
+        "vi": "Thực đơn nếm thử Nhật sáng tạo",
+        "id": "Menu degustasi Jepang kreatif"
+      },
+      "symbol": "fork.knife",
+      "address": "東京都渋谷区神宮前2-3-18 建築家会館 B1F",
+      "latitude": 35.67321,
+      "longitude": 139.712697,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "가이세키 틀에 장난기를 얹었지만 맛의 바탕은 제철 재료와 은근한 감칠맛이다.",
+          "푸아그라 모나카처럼 진한 기름진 맛을 과일 잼과 절임의 새콤함으로 끊어 준다.",
+          "채소 샐러드는 튀기고 절이고 데친 조각마다 식감과 간이 달라 지루하지 않다."
+        ],
+        "en": [
+          "Kaiseki with a playful streak, but the base is seasonal produce and quiet umami.",
+          "Rich bites like the foie gras monaka are cut by fruit jam and the tang of pickles.",
+          "The vegetable salad changes texture and seasoning piece by piece: fried, pickled, boiled."
+        ],
+        "ru": [
+          "Кайсэки с игривой ноткой, но в основе сезонные продукты и тихий умами.",
+          "Насыщенные закуски вроде монаки с фуа-гра оттеняют фруктовый джем и кислинка солений.",
+          "В овощном салате каждый кусочек приготовлен по-своему: жареный, маринованный, отварной, с разной текстурой и приправой."
+        ],
+        "cs": [
+          "Kaiseki s hravou notou, základem jsou ale sezonní suroviny a tichá umami.",
+          "Plná sousta jako monaka s foie gras odlehčí ovocný džem a kyselost nakládané zeleniny.",
+          "Zeleninový salát mění texturu a dochucení kousek po kousku: smažené, nakládané, vařené."
+        ],
+        "pl": [
+          "Kaiseki z żartobliwym zacięciem, ale bazą są sezonowe produkty i ciche umami.",
+          "Bogate kęsy, jak monaka z foie gras, przełamują owocowy dżem i kwaskowość pikli.",
+          "Sałatka warzywna zmienia teksturę i przyprawy z kawałka na kawałek: smażone, marynowane, gotowane."
+        ],
+        "el": [
+          "Καϊσέκι με παιχνιδιάρικη διάθεση, αλλά η βάση είναι εποχικά προϊόντα και ήσυχο ούμαμι.",
+          "Πλούσιες μπουκιές, όπως το μονάκα με φουά γκρα, ισορροπούν με μαρμελάδα φρούτων και την ξινάδα των τουρσιών.",
+          "Η σαλάτα λαχανικών αλλάζει υφή και καρύκευμα κομμάτι-κομμάτι: τηγανητό, τουρσί, βραστό."
+        ],
+        "tr": [
+          "Oyunbaz bir kaiseki, ama temeli mevsim ürünleri ve sakin bir umami.",
+          "Kaz ciğerli monaka gibi zengin lokmalar meyve reçeli ve turşu ekşiliğiyle dengeleniyor.",
+          "Sebze salatasında doku ve baharat parçadan parçaya değişiyor: kızarmış, turşu, haşlanmış."
+        ],
+        "es": [
+          "Es un kaiseki con un punto juguetón, pero la base es el producto de temporada y un umami discreto.",
+          "Bocados untuosos como el monaka de foie gras se cortan con mermelada de fruta y la acidez de los encurtidos.",
+          "En la ensalada de verduras, cada pieza cambia de textura y sazonado: frita, encurtida, hervida."
+        ],
+        "fr": [
+          "Un kaiseki espiègle, mais la base reste le produit de saison et un umami discret.",
+          "Les bouchées riches, comme le monaka au foie gras, sont coupées par une confiture de fruits et l'acidité de légumes marinés.",
+          "La salade de légumes change de texture et d'assaisonnement à chaque morceau : frit, mariné, blanchi."
+        ],
+        "it": [
+          "È un kaiseki con un lato giocoso, ma la base sono prodotti di stagione e un umami discreto.",
+          "Bocconi ricchi come il monaka al foie gras sono tagliati da confettura di frutta e dall'acidità dei sottaceti.",
+          "L'insalata di verdure cambia consistenza e sapidità pezzo per pezzo: fritto, in salamoia, bollito."
+        ],
+        "pt-BR": [
+          "É um kaiseki com um lado brincalhão, mas a base são produtos da estação e um umami discreto.",
+          "Bocados ricos, como o monaka de foie gras, são cortados por geleia de fruta e pela acidez de conservas.",
+          "A salada de legumes muda de textura e tempero a cada pedaço: frito, em conserva, cozido."
+        ],
+        "de": [
+          "Kaiseki mit verspielter Note, doch die Basis sind saisonale Produkte und leises Umami.",
+          "Gehaltvolle Happen wie das Foie-gras-Monaka werden von Fruchtkonfitüre und der Säure von Eingelegtem durchbrochen.",
+          "Der Gemüsesalat wechselt Textur und Würze von Stück zu Stück: frittiert, eingelegt, gekocht."
+        ],
+        "nl": [
+          "Kaiseki met een speelse inslag, maar de basis is seizoensproduct en rustige umami.",
+          "Rijke happen zoals de foie-gras-monaka worden gebroken door fruitjam en het zuur van ingemaakte groenten.",
+          "De groentesalade wisselt per stuk van textuur en kruiding: gefrituurd, ingelegd, gekookt."
+        ],
+        "da": [
+          "Kaiseki med et legende tvist, men grundlaget er sæsonens råvarer og stille umami.",
+          "Fyldige bidder som foie gras-monakaen brydes af frugtsyltetøj og syrlige pickles.",
+          "Grøntsagssalaten skifter tekstur og krydring fra stykke til stykke: friteret, syltet, kogt."
+        ],
+        "nb": [
+          "Kaiseki med et lekent preg, men grunnlaget er sesongens råvarer og stille umami.",
+          "Fyldige biter som foie gras-monakaen brytes av fruktsyltetøy og syrlige pickles.",
+          "Grønnsakssalaten skifter tekstur og krydring fra bit til bit: frityrstekt, syltet, kokt."
+        ],
+        "sv": [
+          "Kaiseki med en lekfull ådra, men grunden är säsongens råvaror och stilla umami.",
+          "Fylliga tuggor som foie gras-monakan bryts av fruktsylt och syrliga pickles.",
+          "Grönsakssalladen skiftar textur och kryddning bit för bit: friterad, inlagd, kokt."
+        ],
+        "fi": [
+          "Kaisekia leikkisällä otteella, mutta pohjana ovat kauden raaka-aineet ja hiljainen umami.",
+          "Täyteläisiä suupaloja, kuten hanhenmaksamonakaa, katkaisevat hedelmähillo ja säilykkeiden happamuus.",
+          "Kasvissalaatin suutuntuma ja maustus vaihtuvat pala palalta: friteerattu, säilötty, keitetty."
+        ],
+        "ja": [
+          "遊び心のある懐石だが、土台は旬の素材と静かな旨み。",
+          "フォアグラ最中のような濃厚な一品は、果物のジャムや漬物の酸味で締める。",
+          "野菜のサラダは揚げる、漬ける、茹でると一つずつ食感と味付けが変わる。"
+        ],
+        "zh-Hans": [
+          "怀石料理带点玩心，底子却是时令食材和安静的鲜味。",
+          "鹅肝最中这样浓郁的一口，用果酱和腌菜的酸来化解。",
+          "蔬菜沙拉每一块的口感和调味都不同：炸的、腌的、煮的。"
+        ],
+        "zh-Hant": [
+          "是帶點玩心的懷石，但基底仍是當季食材與沉穩的鮮味。",
+          "鵝肝最中這類濃郁的一口，以果醬和醃菜的酸味化解。",
+          "蔬菜沙拉每一塊的口感和調味都不同：炸的、醃的、燙的。"
+        ],
+        "th": [
+          "เป็นไคเซกิที่มีความขี้เล่น แต่พื้นฐานคือวัตถุดิบตามฤดูกาลและอูมามิแบบเงียบๆ",
+          "คำที่เข้มข้นอย่างโมนากะฟัวกราส์ถูกตัดด้วยแยมผลไม้และความเปรี้ยวของผักดอง",
+          "สลัดผักเปลี่ยนสัมผัสและการปรุงไปทีละชิ้น ทั้งทอด ดอง และต้ม"
+        ],
+        "vi": [
+          "Kaiseki có nét tinh nghịch, nhưng nền tảng là nông sản theo mùa và vị umami lặng lẽ.",
+          "Những miếng béo như monaka gan ngỗng được cắt vị bằng mứt trái cây và vị chua của đồ muối.",
+          "Món salad rau đổi kết cấu và cách nêm theo từng miếng: chiên, muối, luộc."
+        ],
+        "id": [
+          "Kaiseki yang jenaka, tetapi dasarnya hasil bumi musiman dan umami yang tenang.",
+          "Gigitan kaya rasa seperti monaka foie gras diimbangi selai buah dan asamnya acar.",
+          "Salad sayurnya berganti tekstur dan bumbu di setiap potong: digoreng, diacar, direbus."
+        ]
+      },
+      "signature": {
+        "ja": "デンタッキー（手羽先の詰め物揚げ）",
+        "en": "Dentucky Fried Chicken (stuffed wing)",
+        "ko": "덴터키 프라이드치킨 (속을 채운 닭날개)",
+        "ru": "Dentucky Fried Chicken (фаршированное крылышко)",
+        "cs": "Dentucky Fried Chicken (plněné křídlo)",
+        "pl": "Dentucky Fried Chicken (faszerowane skrzydełko)",
+        "el": "Dentucky Fried Chicken (γεμιστή φτερούγα)",
+        "tr": "Dentucky Fried Chicken (doldurulmuş kanat)",
+        "es": "Dentucky Fried Chicken (alita rellena)",
+        "fr": "Dentucky Fried Chicken (aile farcie)",
+        "it": "Dentucky Fried Chicken (ala ripiena)",
+        "pt-BR": "Dentucky Fried Chicken (asa de frango recheada)",
+        "de": "Dentucky Fried Chicken (gefüllter Flügel)",
+        "nl": "Dentucky Fried Chicken (gevulde kippenvleugel)",
+        "da": "Dentucky Fried Chicken (fyldt kyllingevinge)",
+        "nb": "Dentucky Fried Chicken (fylt kyllingvinge)",
+        "sv": "Dentucky Fried Chicken (fylld kycklingvinge)",
+        "fi": "Dentucky Fried Chicken (täytetty kanansiipi)",
+        "zh-Hans": "Dentucky Fried Chicken（酿鸡翅）",
+        "zh-Hant": "Dentucky炸雞（填餡雞翅）",
+        "th": "เดนทักกี้ฟรายด์ชิกเก้น (ปีกไก่สอดไส้)",
+        "vi": "Dentucky Fried Chicken (cánh gà nhồi)",
+        "id": "Dentucky Fried Chicken (sayap isi)"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/tokyo-region/tokyo/restaurant/den",
+        "https://www.the50.com/asia/en/the-list/den.html",
+        "https://www.timeout.com/tokyo/restaurants/den"
+      ]
     }
   ]
 }

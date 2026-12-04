@@ -1,0 +1,441 @@
+{
+  "city": "amsterdam",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "amsterdam-winkel-43",
+      "language": "nl",
+      "name": {
+        "nl": "Café Winkel 43",
+        "en": "Winkel 43",
+        "ko": "빙컬 43"
+      },
+      "city": {
+        "en": "Amsterdam",
+        "ko": "암스테르담",
+        "nl": "Amsterdam",
+        "ru": "Амстердам",
+        "cs": "Amsterdam",
+        "pl": "Amsterdam",
+        "el": "Άμστερνταμ",
+        "tr": "Amsterdam",
+        "es": "Ámsterdam",
+        "fr": "Amsterdam",
+        "it": "Amsterdam",
+        "pt-BR": "Amsterdã",
+        "de": "Amsterdam",
+        "da": "Amsterdam",
+        "nb": "Amsterdam",
+        "sv": "Amsterdam",
+        "fi": "Amsterdam",
+        "ja": "アムステルダム",
+        "zh-Hans": "阿姆斯特丹",
+        "zh-Hant": "阿姆斯特丹",
+        "th": "อัมสเตอร์ดัม",
+        "vi": "Amsterdam",
+        "id": "Amsterdam"
+      },
+      "cuisine": {
+        "nl": "Appeltaart en café",
+        "en": "Dutch apple pie café",
+        "ko": "네덜란드 사과파이 카페",
+        "ru": "Кафе с голландским яблочным пирогом",
+        "cs": "Kavárna s holandským jablečným koláčem",
+        "pl": "Holenderska kawiarnia z szarlotką",
+        "el": "Ολλανδικό καφέ με μηλόπιτα",
+        "tr": "Hollanda elmalı turta kafesi",
+        "es": "Cafetería de tarta de manzana holandesa",
+        "fr": "Café à tarte aux pommes néerlandaise",
+        "it": "Caffè della torta di mele olandese",
+        "pt-BR": "Café de torta de maçã holandesa",
+        "de": "Niederländisches Apfelkuchen-Café",
+        "da": "Café med hollandsk æbletærte",
+        "nb": "Kafé med nederlandsk eplekake",
+        "sv": "Kafé med holländsk äppelpaj",
+        "fi": "Hollantilaisen omenapiirakan kahvila",
+        "ja": "オランダのアップルパイのカフェ",
+        "zh-Hans": "荷兰苹果派咖啡馆",
+        "zh-Hant": "荷蘭蘋果派咖啡館",
+        "th": "คาเฟ่พายแอปเปิ้ลดัตช์",
+        "vi": "Quán cà phê bánh táo Hà Lan",
+        "id": "Kafe pai apel Belanda"
+      },
+      "symbol": "birthday.cake.fill",
+      "address": "Noordermarkt 43, 1015 NA Amsterdam",
+      "latitude": 52.379084,
+      "longitude": 4.886234,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.0,
+        "heaviness": 3.5,
+        "acidity": 2.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "두툼한 크러스트는 바삭하면서도 촉촉하게 부서져 크럼블에 가깝다.",
+          "사과 속은 달면서도 새콤해 지나치게 달지 않고 계피가 은은하다.",
+          "살짝만 단 생크림을 듬뿍 얹어 묵직한 한 조각을 가볍게 받쳐 준다."
+        ],
+        "en": [
+          "The thick crust is crisp yet moist and crumbles almost like a crumble.",
+          "The apple filling is sweet with a sour edge, never cloying, with gentle cinnamon.",
+          "A big cloud of lightly sweetened cream lightens the hefty slice."
+        ],
+        "ru": [
+          "Толстое тесто хрустящее, но влажное, и крошится почти как крамбл.",
+          "Яблочная начинка сладкая с кислинкой, не приторная, с мягкой корицей.",
+          "Большое облако слегка подслащённых сливок облегчает увесистый кусок."
+        ],
+        "cs": [
+          "Silné těsto je křupavé, a přitom vláčné a drobí se skoro jako drobenka.",
+          "Jablečná náplň je sladká s kyselým nádechem, nikdy přeslazená, s jemnou skořicí.",
+          "Velký oblak lehce oslazené šlehačky odlehčí vydatný kousek."
+        ],
+        "pl": [
+          "Gruby spód jest chrupiący, a zarazem wilgotny i kruszy się niemal jak kruszonka.",
+          "Nadzienie jabłkowe jest słodkie z kwaśną nutą, nigdy mdlące, z delikatnym cynamonem.",
+          "Duży obłok lekko słodzonej śmietany odciąża solidny kawałek."
+        ],
+        "el": [
+          "Η χοντρή κρούστα είναι τραγανή αλλά υγρή και θρυμματίζεται σχεδόν σαν crumble.",
+          "Η γέμιση μήλου είναι γλυκιά με ξινή αιχμή, ποτέ βαριά, με ήπια κανέλα.",
+          "Ένα μεγάλο σύννεφο ελαφρά γλυκιάς σαντιγί ελαφραίνει το χορταστικό κομμάτι."
+        ],
+        "tr": [
+          "Kalın hamur çıtır ama nemli ve neredeyse crumble gibi ufalanıyor.",
+          "Elmalı iç harç ekşi bir uçla tatlı, asla bayıltmıyor; tarçını yumuşak.",
+          "Hafif şekerli büyük bir krem şanti bulutu bu iri dilimi hafifletiyor."
+        ],
+        "es": [
+          "La masa gruesa es crujiente pero jugosa, y se desmorona casi como un crumble.",
+          "El relleno de manzana es dulce con un punto ácido, nunca empalagoso, con una canela suave.",
+          "Una gran nube de nata montada poco azucarada aligera la contundente porción."
+        ],
+        "fr": [
+          "La pâte épaisse est croustillante mais moelleuse et s'effrite presque comme un crumble.",
+          "La garniture aux pommes est sucrée avec une pointe acide, jamais écœurante, et une cannelle discrète.",
+          "Un gros nuage de crème peu sucrée allège cette part copieuse."
+        ],
+        "it": [
+          "La crosta spessa è croccante ma umida e si sbriciola quasi come un crumble.",
+          "Il ripieno di mele è dolce con una punta acida, mai stucchevole, con cannella discreta.",
+          "Una grande nuvola di panna appena zuccherata alleggerisce la fetta abbondante."
+        ],
+        "pt-BR": [
+          "A massa grossa é crocante, mas úmida, e se desmancha quase como um crumble.",
+          "O recheio de maçã é doce com um fundo ácido, nunca enjoativo, com canela suave.",
+          "Uma nuvem generosa de chantili pouco doce alivia a fatia robusta."
+        ],
+        "de": [
+          "Der dicke Boden ist knusprig und doch saftig und zerbröselt fast wie Streusel.",
+          "Die Apfelfüllung ist süß mit säuerlicher Note, nie zu süß, mit sanftem Zimt.",
+          "Eine große Haube leicht gesüßter Sahne macht das mächtige Stück leichter."
+        ],
+        "nl": [
+          "De dikke korst is krokant maar smeuïg en brokkelt bijna als een crumble.",
+          "De appelvulling is zoet met een zuur randje, nooit mierzoet, met zachte kaneel.",
+          "Een grote wolk licht gezoete slagroom maakt het stevige stuk lichter."
+        ],
+        "da": [
+          "Den tykke bund er sprød, men saftig og smuldrer næsten som en crumble.",
+          "Æblefyldet er sødt med en syrlig kant, aldrig kvalmende, og med mild kanel.",
+          "En stor sky af let sødet flødeskum letter det solide stykke."
+        ],
+        "nb": [
+          "Den tykke bunnen er sprø, men saftig og smuldrer nesten som en crumble.",
+          "Eplefyllet er søtt med en syrlig kant, aldri kvalmt, og med mild kanel.",
+          "En stor sky av lett søtet krem letter det solide stykket."
+        ],
+        "sv": [
+          "Den tjocka botten är krispig men saftig och smular nästan som en smulpaj.",
+          "Äppelfyllningen är söt med en syrlig kant, aldrig kväljande, och med mild kanel.",
+          "Ett stort moln av lätt sötad vispgrädde lättar upp den rejäla biten."
+        ],
+        "fi": [
+          "Paksu pohja on rapea mutta mehevä ja murenee lähes kuin murupaistos.",
+          "Omenatäyte on makea ja hapahko, ei koskaan äitelä, ja kaneli on hienovaraista.",
+          "Iso pilvi kevyesti makeutettua kermavaahtoa keventää tuhtia palaa."
+        ],
+        "ja": [
+          "厚い生地はカリッとしつつしっとりして、クランブルのようにほろほろ崩れる。",
+          "りんごのフィリングは甘さに酸味があってくどくなく、シナモンはやさしい。",
+          "甘さを抑えたクリームをたっぷり添えて、ずっしりした一切れを軽くする。"
+        ],
+        "zh-Hans": [
+          "厚厚的酥皮脆而湿润，几乎像金宝酥一样碎开。",
+          "苹果馅甜中带酸，不腻，肉桂味温和。",
+          "一大朵微甜的鲜奶油让厚实的一块变得轻松。"
+        ],
+        "zh-Hant": [
+          "厚實的派皮酥脆又濕潤，幾乎像奶酥般鬆散。",
+          "蘋果餡甜中帶酸，不膩口，肉桂味溫和。",
+          "一大朵微甜鮮奶油讓份量十足的派吃來輕盈些。"
+        ],
+        "th": [
+          "แป้งหนากรอบแต่ชุ่ม และร่วนเกือบเหมือนครัมเบิล",
+          "ไส้แอปเปิ้ลหวานมีปลายเปรี้ยว ไม่เลี่ยน กับกลิ่นอบเชยอ่อนๆ",
+          "ครีมหวานน้อยก้อนโตช่วยให้พายชิ้นใหญ่เบาลง"
+        ],
+        "vi": [
+          "Lớp vỏ dày giòn mà ẩm, vụn ra gần như crumble.",
+          "Nhân táo ngọt pha chút chua, không gây ngán, thoảng quế nhẹ.",
+          "Một đám kem tươi lớn ít ngọt làm nhẹ miếng bánh đầy đặn."
+        ],
+        "id": [
+          "Kulit pai yang tebal renyah tetapi lembap dan rapuh hampir seperti crumble.",
+          "Isian apelnya manis dengan sedikit asam, tidak bikin enek, dengan kayu manis yang lembut.",
+          "Gumpalan besar krim kocok yang manisnya ringan meringankan potongan pai yang besar."
+        ]
+      },
+      "signature": {
+        "nl": "Appeltaart met slagroom",
+        "en": "Apple pie with whipped cream",
+        "ko": "생크림 곁들인 사과파이",
+        "ru": "Яблочный пирог со взбитыми сливками",
+        "cs": "Jablečný koláč se šlehačkou",
+        "pl": "Szarlotka z bitą śmietaną",
+        "el": "Μηλόπιτα με σαντιγί",
+        "tr": "Krem şantili elmalı turta",
+        "es": "Tarta de manzana con nata montada",
+        "fr": "Tarte aux pommes et crème fouettée",
+        "it": "Torta di mele con panna montata",
+        "pt-BR": "Torta de maçã com chantili",
+        "de": "Apfelkuchen mit Schlagsahne",
+        "da": "Æbletærte med flødeskum",
+        "nb": "Eplekake med krem",
+        "sv": "Äppelpaj med vispgrädde",
+        "fi": "Omenapiirakka ja kermavaahto",
+        "ja": "ホイップクリーム添えのアップルパイ",
+        "zh-Hans": "苹果派配鲜奶油",
+        "zh-Hant": "蘋果派佐鮮奶油",
+        "th": "พายแอปเปิ้ลกับวิปครีม",
+        "vi": "Bánh táo với kem tươi",
+        "id": "Pai apel dengan krim kocok"
+      },
+      "sources": [
+        "https://wanderlog.com/place/details/82064/café-winkel-43",
+        "https://foodnouveau.com/?p=3079",
+        "https://mesprestiges.com/en/amsterdam/places/winkel-43",
+        "https://www.iamsterdam.com/en/see-and-do/restaurant-and-bars/best-appeltaart-in-amsterdam"
+      ]
+    },
+    {
+      "id": "amsterdam-de-kas",
+      "language": "nl",
+      "name": {
+        "nl": "Restaurant De Kas",
+        "en": "De Kas",
+        "ko": "더 카스"
+      },
+      "city": {
+        "en": "Amsterdam",
+        "ko": "암스테르담",
+        "nl": "Amsterdam",
+        "ru": "Амстердам",
+        "cs": "Amsterdam",
+        "pl": "Amsterdam",
+        "el": "Άμστερνταμ",
+        "tr": "Amsterdam",
+        "es": "Ámsterdam",
+        "fr": "Amsterdam",
+        "it": "Amsterdam",
+        "pt-BR": "Amsterdã",
+        "de": "Amsterdam",
+        "da": "Amsterdam",
+        "nb": "Amsterdam",
+        "sv": "Amsterdam",
+        "fi": "Amsterdam",
+        "ja": "アムステルダム",
+        "zh-Hans": "阿姆斯特丹",
+        "zh-Hant": "阿姆斯特丹",
+        "th": "อัมสเตอร์ดัม",
+        "vi": "Amsterdam",
+        "id": "Amsterdam"
+      },
+      "cuisine": {
+        "nl": "Biologisch kasmenu",
+        "en": "Greenhouse farm-to-table menu",
+        "ko": "온실 채소 코스",
+        "ru": "Меню прямо из оранжереи",
+        "cs": "Menu ze skleníku, z farmy na stůl",
+        "pl": "Menu farm-to-table ze szklarni",
+        "el": "Μενού από το θερμοκήπιο στο πιάτο",
+        "tr": "Seradan sofraya menü",
+        "es": "Menú de invernadero, del huerto a la mesa",
+        "fr": "Menu de la serre à l'assiette",
+        "it": "Menu dalla serra, dal campo alla tavola",
+        "pt-BR": "Menu da horta à mesa, com estufa própria",
+        "de": "Farm-to-Table-Menü aus dem Gewächshaus",
+        "da": "Menu fra eget drivhus",
+        "nb": "Meny fra eget drivhus",
+        "sv": "Meny från eget växthus",
+        "fi": "Oman kasvihuoneen menu",
+        "ja": "温室直送のファーム・トゥ・テーブル",
+        "zh-Hans": "温室农场直送套餐",
+        "zh-Hant": "溫室產地直送套餐",
+        "th": "เมนูจากเรือนกระจกสู่โต๊ะอาหาร",
+        "vi": "Thực đơn từ nông trại nhà kính",
+        "id": "Menu farm-to-table rumah kaca"
+      },
+      "symbol": "leaf.fill",
+      "address": "Kamerlingh Onneslaan 3, 1097 DE Amsterdam",
+      "latitude": 52.3522847,
+      "longitude": 4.9302753,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "아침에 딴 채소가 주인공이라 재료 맛이 선명하고 가볍다.",
+          "단맛과 신맛을 맞추는 솜씨가 돋보이고 소스는 은은하게 받친다.",
+          "버터밀크·염소치즈 크림 같은 부드러운 소스로 고소함을 더한다."
+        ],
+        "en": [
+          "Vegetables picked that morning lead, so flavors are vivid and light.",
+          "Sweet and sour are balanced deftly, with subtle sauces in support.",
+          "Soft sauces like buttermilk or goat's cheese cream add a mellow richness."
+        ],
+        "ru": [
+          "Ведут овощи, собранные утром, поэтому вкусы яркие и лёгкие.",
+          "Сладкое и кислое уравновешены умело, тонкие соусы их поддерживают.",
+          "Мягкие соусы, например на пахте или крем из козьего сыра, добавляют округлой насыщенности."
+        ],
+        "cs": [
+          "Vede zelenina natrhaná ráno, takže chutě jsou živé a lehké.",
+          "Sladkost a kyselost jsou obratně vyvážené a podporují je jemné omáčky.",
+          "Měkké omáčky jako podmáslí nebo krém z kozího sýra přidávají vláčnou plnost."
+        ],
+        "pl": [
+          "Prowadzą warzywa zebrane tego ranka, więc smaki są żywe i lekkie.",
+          "Słodycz i kwaśność są zgrabnie zrównoważone, a subtelne sosy je wspierają.",
+          "Miękkie sosy, jak maślankowy czy krem z koziego sera, dodają łagodnej pełni."
+        ],
+        "el": [
+          "Πρωταγωνιστούν λαχανικά μαζεμένα το ίδιο πρωί, έτσι οι γεύσεις είναι ζωντανές και ελαφριές.",
+          "Το γλυκό και το ξινό ισορροπούν επιδέξια, με διακριτικές σάλτσες στο πλάι.",
+          "Απαλές σάλτσες, όπως το βουτυρόγαλα ή η κρέμα κατσικίσιου τυριού, προσθέτουν ήπιο πλούτο."
+        ],
+        "tr": [
+          "O sabah toplanan sebzeler başrolde, bu yüzden tatlar canlı ve hafif.",
+          "Tatlı ve ekşi ustalıkla dengeleniyor, arkada narin soslar destekliyor.",
+          "Ayran ya da keçi peyniri kreması gibi yumuşak soslar yumuşak bir zenginlik katıyor."
+        ],
+        "es": [
+          "Mandan las verduras recogidas esa mañana, así que los sabores son vivos y ligeros.",
+          "Lo dulce y lo ácido se equilibran con soltura, con salsas sutiles de apoyo.",
+          "Salsas suaves, como la de suero de mantequilla o la crema de queso de cabra, aportan una untuosidad amable."
+        ],
+        "fr": [
+          "Les légumes cueillis le matin même mènent, les saveurs sont donc vives et légères.",
+          "Le sucré et l'acide sont équilibrés avec adresse, soutenus par des sauces discrètes.",
+          "Des sauces douces comme le babeurre ou la crème de chèvre ajoutent une rondeur moelleuse."
+        ],
+        "it": [
+          "Protagoniste sono le verdure raccolte la mattina stessa, quindi i sapori sono vivi e leggeri.",
+          "Dolce e acido sono bilanciati con mano sicura, sostenuti da salse discrete.",
+          "Salse morbide come il latticello o la crema di formaggio di capra aggiungono una ricchezza rotonda."
+        ],
+        "pt-BR": [
+          "Legumes colhidos naquela manhã são os protagonistas, então os sabores são vivos e leves.",
+          "O doce e o ácido são equilibrados com habilidade, com molhos sutis de apoio.",
+          "Molhos suaves, como de leitelho ou creme de queijo de cabra, acrescentam uma riqueza macia."
+        ],
+        "de": [
+          "Am Morgen geerntetes Gemüse steht im Mittelpunkt, daher sind die Aromen lebendig und leicht.",
+          "Süße und Säure werden geschickt ausbalanciert, dezente Saucen unterstützen.",
+          "Sanfte Saucen wie Buttermilch oder Ziegenkäsecreme bringen eine milde Fülle."
+        ],
+        "nl": [
+          "Groenten die die ochtend zijn geplukt staan voorop, dus de smaken zijn levendig en licht.",
+          "Zoet en zuur worden behendig in balans gebracht, met subtiele sauzen ter ondersteuning.",
+          "Zachte sauzen zoals karnemelk of geitenkaasroom voegen een milde rijkheid toe."
+        ],
+        "da": [
+          "Grøntsager plukket samme morgen fører an, så smagene er livlige og lette.",
+          "Sødt og surt afbalanceres behændigt med diskrete saucer som støtte.",
+          "Bløde saucer som kærnemælk eller gedeostecreme tilføjer en mild fylde."
+        ],
+        "nb": [
+          "Grønnsaker plukket samme morgen leder an, så smakene er livlige og lette.",
+          "Søtt og surt balanseres behendig, med diskré sauser som støtte.",
+          "Myke sauser som kjernemelk eller geitostkrem gir en mild fylde."
+        ],
+        "sv": [
+          "Grönsaker plockade samma morgon leder, så smakerna är livfulla och lätta.",
+          "Sött och surt balanseras skickligt, med diskreta såser som stöd.",
+          "Mjuka såser som kärnmjölk eller getostkräm tillför en mild fyllighet."
+        ],
+        "fi": [
+          "Samana aamuna poimitut kasvikset ovat pääosassa, joten maut ovat eloisia ja kevyitä.",
+          "Makea ja hapan tasapainotetaan taitavasti, ja hienovaraiset kastikkeet tukevat niitä.",
+          "Pehmeät kastikkeet, kuten piimä tai vuohenjuustokreemi, tuovat lempeää täyteläisyyttä."
+        ],
+        "ja": [
+          "その朝摘んだ野菜が主役で、味は鮮やかで軽い。",
+          "甘みと酸味を巧みに釣り合わせ、控えめなソースが支える。",
+          "バターミルクや山羊のチーズのクリームのようなやわらかなソースが、まろやかなコクを添える。"
+        ],
+        "zh-Hans": [
+          "以当天早上采摘的蔬菜为主，味道鲜明轻盈。",
+          "甜和酸平衡得巧妙，细致的酱汁在旁衬托。",
+          "酪乳或山羊奶酪奶油这类柔和的酱汁添了圆润的丰腴。"
+        ],
+        "zh-Hant": [
+          "以當天早上採收的蔬菜為主，味道鮮明而輕盈。",
+          "甜與酸平衡得巧妙，細膩的醬汁在旁輔助。",
+          "白脫牛奶或山羊起司奶油這類柔和醬汁，增添圓潤的濃郁。"
+        ],
+        "th": [
+          "ผักที่เก็บเมื่อเช้าเป็นตัวนำ รสจึงสดชัดและเบา",
+          "สมดุลหวานเปรี้ยวได้อย่างชำนาญ มีซอสละเอียดอ่อนคอยเสริม",
+          "ซอสนุ่มอย่างบัตเตอร์มิลค์หรือครีมชีสนมแพะเพิ่มความเข้มข้นแบบกลมกล่อม"
+        ],
+        "vi": [
+          "Rau hái sáng cùng ngày dẫn dắt nên hương vị tươi rõ và nhẹ.",
+          "Ngọt và chua được cân bằng khéo léo, có các loại sốt tinh tế hỗ trợ.",
+          "Sốt mềm như buttermilk hay kem phô mai dê thêm độ béo dịu."
+        ],
+        "id": [
+          "Sayuran yang dipetik pagi itu memimpin, jadi rasanya hidup dan ringan.",
+          "Manis dan asam diseimbangkan dengan cekatan, didukung saus yang halus.",
+          "Saus lembut seperti buttermilk atau krim keju kambing menambah kekayaan rasa yang lembut."
+        ]
+      },
+      "signature": {
+        "nl": "Seizoensmenu uit eigen kas",
+        "en": "Seasonal menu from its own greenhouse",
+        "ko": "자체 온실 제철 코스",
+        "ru": "Сезонное меню из собственной оранжереи",
+        "cs": "Sezonní menu z vlastního skleníku",
+        "pl": "Sezonowe menu z własnej szklarni",
+        "el": "Εποχικό μενού από το δικό του θερμοκήπιο",
+        "tr": "Kendi serasından mevsim menüsü",
+        "es": "Menú de temporada de su propio invernadero",
+        "fr": "Menu de saison de sa propre serre",
+        "it": "Menu di stagione dalla serra di proprietà",
+        "pt-BR": "Menu da estação da própria estufa",
+        "de": "Saisonales Menü aus dem eigenen Gewächshaus",
+        "da": "Sæsonmenu fra eget drivhus",
+        "nb": "Sesongmeny fra eget drivhus",
+        "sv": "Säsongsmeny från eget växthus",
+        "fi": "Kauden menu omasta kasvihuoneesta",
+        "ja": "自家温室の季節のコース",
+        "zh-Hans": "自家温室时令套餐",
+        "zh-Hant": "自家溫室當季套餐",
+        "th": "เมนูตามฤดูกาลจากเรือนกระจกของร้าน",
+        "vi": "Thực đơn theo mùa từ nhà kính riêng",
+        "id": "Menu musiman dari rumah kaca sendiri"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/noord-holland/amsterdam/restaurant/de-kas",
+        "https://theinfatuation.com/amsterdam/reviews/de-kas",
+        "https://www.happycow.net/reviews/de-kas-amsterdam-10629"
+      ]
+    }
+  ]
+}

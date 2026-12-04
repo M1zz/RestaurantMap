@@ -1,0 +1,435 @@
+{
+  "city": "moscow",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "moscow-cafe-pushkin",
+      "language": "ru",
+      "name": {
+        "ru": "Кафе «Пушкинъ»",
+        "en": "Café Pushkin",
+        "ko": "카페 푸시킨"
+      },
+      "city": {
+        "en": "Moscow",
+        "ko": "모스크바",
+        "ru": "Москва",
+        "cs": "Moskva",
+        "pl": "Moskwa",
+        "el": "Μόσχα",
+        "tr": "Moskova",
+        "es": "Moscú",
+        "fr": "Moscou",
+        "it": "Mosca",
+        "pt-BR": "Moscou",
+        "de": "Moskau",
+        "nl": "Moskou",
+        "da": "Moskva",
+        "nb": "Moskva",
+        "sv": "Moskva",
+        "fi": "Moskova",
+        "ja": "モスクワ",
+        "zh-Hans": "莫斯科",
+        "zh-Hant": "莫斯科",
+        "th": "มอสโก",
+        "vi": "Moskva",
+        "id": "Moskwa"
+      },
+      "cuisine": {
+        "ru": "Классическая русская кухня",
+        "en": "Classic Russian cuisine",
+        "ko": "러시아 정통 요리",
+        "cs": "Klasická ruská kuchyně",
+        "pl": "Klasyczna kuchnia rosyjska",
+        "el": "Κλασική ρωσική κουζίνα",
+        "tr": "Klasik Rus mutfağı",
+        "es": "Cocina rusa clásica",
+        "fr": "Cuisine russe classique",
+        "it": "Cucina russa classica",
+        "pt-BR": "Cozinha russa clássica",
+        "de": "Klassische russische Küche",
+        "nl": "Klassieke Russische keuken",
+        "da": "Klassisk russisk køkken",
+        "nb": "Klassisk russisk mat",
+        "sv": "Klassiskt ryskt kök",
+        "fi": "Klassinen venäläinen keittiö",
+        "ja": "クラシックなロシア料理",
+        "zh-Hans": "经典俄罗斯菜",
+        "zh-Hant": "俄羅斯傳統料理",
+        "th": "อาหารรัสเซียคลาสสิก",
+        "vi": "Ẩm thực Nga cổ điển",
+        "id": "Masakan Rusia klasik"
+      },
+      "symbol": "fork.knife",
+      "address": "Тверской бульвар, 26А, Москва",
+      "latitude": 55.7634115,
+      "longitude": 37.6046705,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "펠메니는 통통하고 즙이 많으며 버섯 국물과 걸쭉한 사워크림이 더해져 묵직하다.",
+          "포자르스키 커틀릿은 크림과 화이트와인을 넣은 버섯 소스, 마늘·타임 감자와 나와 버터리하고 든든하다.",
+          "디저트 쪽은 랴젠카 아이스크림처럼 은은한 산미로 무거운 식사를 정리한다."
+        ],
+        "en": [
+          "Pelmeni are plump and juicy, made heavier by mushroom broth and thick sour cream.",
+          "The Pozharsky cutlet comes with a cream-and-white-wine mushroom sauce and garlic-thyme potatoes, buttery and filling.",
+          "Desserts such as ryazhenka ice cream close the heavy meal with a gentle tartness."
+        ],
+        "ru": [
+          "Пельмени пухлые и сочные, а грибной бульон и густая сметана делают их ещё сытнее.",
+          "Пожарскую котлету подают с грибным соусом на сливках и белом вине и картофелем с чесноком и тимьяном, сливочно и сытно.",
+          "Десерты вроде мороженого из ряженки завершают тяжёлый обед мягкой кислинкой."
+        ],
+        "cs": [
+          "Pelmeně jsou baculaté a šťavnaté a houbový vývar s hustou zakysanou smetanou je činí těžšími.",
+          "Požarská kotleta přichází s houbovou omáčkou se smetanou a bílým vínem a s brambory s česnekem a tymiánem, máslová a sytá.",
+          "Dezerty jako zmrzlina z rjaženky uzavřou těžké jídlo jemnou kyselostí."
+        ],
+        "pl": [
+          "Pielmienie są pulchne i soczyste, a bulion grzybowy i gęsta śmietana czynią je cięższymi.",
+          "Kotlet pożarski podaje się z sosem grzybowym ze śmietanką i białym winem oraz ziemniakami z czosnkiem i tymiankiem, maślany i sycący.",
+          "Desery, jak lody z riażenki, zamykają ciężki posiłek łagodną kwaskowością."
+        ],
+        "el": [
+          "Τα πελμένι είναι αφράτα και ζουμερά, και ο ζωμός μανιταριών με την πηχτή ξινή κρέμα τα κάνουν πιο βαριά.",
+          "Η κοτολέτα Ποζάρσκι έρχεται με σάλτσα μανιταριών με κρέμα και λευκό κρασί και πατάτες με σκόρδο και θυμάρι, βουτυράτη και χορταστική.",
+          "Επιδόρπια όπως το παγωτό ριαζένκα κλείνουν το βαρύ γεύμα με μια ήπια ξινάδα."
+        ],
+        "tr": [
+          "Pelmeni dolgun ve sulu; mantar suyu ve koyu ekşi krema onu daha da ağırlaştırıyor.",
+          "Pojarski köftesi kremalı ve beyaz şaraplı mantar sosu, sarımsaklı-kekikli patatesle geliyor; tereyağlı ve doyurucu.",
+          "Ryajenka dondurması gibi tatlılar ağır yemeği yumuşak bir ekşilikle kapatıyor."
+        ],
+        "es": [
+          "Los pelmeni son rollizos y jugosos, y el caldo de setas y la nata agria espesa los hacen más contundentes.",
+          "La chuleta Pozharsky llega con una salsa de setas con nata y vino blanco y patatas al ajo y tomillo, mantecosa y saciante.",
+          "Postres como el helado de ryazhenka cierran la comida contundente con una acidez suave."
+        ],
+        "fr": [
+          "Les pelmeni sont dodus et juteux, alourdis par un bouillon aux champignons et une crème aigre épaisse.",
+          "La côtelette Pojarski est servie avec une sauce aux champignons à la crème et au vin blanc et des pommes de terre ail-thym, beurrée et nourrissante.",
+          "Les desserts, comme la glace à la ryazhenka, closent ce repas copieux sur une légère acidité."
+        ],
+        "it": [
+          "I pelmeni sono pieni e succosi, resi più pesanti dal brodo di funghi e dalla panna acida densa.",
+          "La cotoletta Pozharsky arriva con una salsa di funghi alla panna e vino bianco e patate all'aglio e timo, burrosa e sostanziosa.",
+          "Dessert come il gelato al ryazhenka chiudono il pasto pesante con una leggera acidità."
+        ],
+        "pt-BR": [
+          "Os pelmeni são gordinhos e suculentos, e ficam mais pesados com caldo de cogumelos e creme azedo espesso.",
+          "A costeleta Pozharsky vem com molho de cogumelos com creme e vinho branco e batatas com alho e tomilho, amanteigada e sustentosa.",
+          "Sobremesas como o sorvete de ryazhenka fecham a refeição pesada com uma acidez suave."
+        ],
+        "de": [
+          "Die Pelmeni sind prall und saftig, Pilzbrühe und dicke Smetana machen sie schwerer.",
+          "Das Poscharski-Kotelett kommt mit Pilzsauce aus Sahne und Weißwein und Knoblauch-Thymian-Kartoffeln, buttrig und sättigend.",
+          "Desserts wie Rjaschenka-Eis schließen das schwere Essen mit sanfter Säure ab."
+        ],
+        "nl": [
+          "De pelmeni zijn vol en sappig, en worden zwaarder door paddenstoelenbouillon en dikke zure room.",
+          "De Pozjarski-kotelet komt met een paddenstoelensaus van room en witte wijn en aardappelen met knoflook en tijm, boterig en vullend.",
+          "Desserts zoals ijs van rjazjenka sluiten de zware maaltijd af met een zachte frisheid."
+        ],
+        "da": [
+          "Pelmeni er fyldige og saftige og bliver tungere med svampebouillon og tyk creme fraiche.",
+          "Pozjarskij-koteletten serveres med svampesauce af fløde og hvidvin og kartofler med hvidløg og timian, smøragtig og mættende.",
+          "Desserter som is af rjazjenka afslutter det tunge måltid med en blid syrlighed."
+        ],
+        "nb": [
+          "Pelmeni er fyldige og saftige og blir tyngre med soppkraft og tykk rømme.",
+          "Pozjarskij-koteletten kommer med soppsaus av fløte og hvitvin og poteter med hvitløk og timian, smøraktig og mettende.",
+          "Desserter som is av rjazjenka avslutter det tunge måltidet med en mild syrlighet."
+        ],
+        "sv": [
+          "Pelmeni är fylliga och saftiga och blir mäktigare med svampbuljong och tjock gräddfil.",
+          "Pozjarskij-kotletten serveras med en svampsås på grädde och vitt vin samt potatis med vitlök och timjan, smörig och mättande.",
+          "Desserter som glass på rjazjenka avslutar den tunga måltiden med en mild syrlighet."
+        ],
+        "fi": [
+          "Pelmenit ovat pulleita ja meheviä, ja sieniliemi ja paksu smetana tekevät niistä raskaampia.",
+          "Požarski-kotletin kanssa tulee kerma-valkoviinisienikastike sekä valkosipuli-timjamiperunat, voinen ja täyttävä annos.",
+          "Jälkiruoat, kuten rjaženkajäätelö, päättävät raskaan aterian lempeään happamuuteen."
+        ],
+        "ja": [
+          "ペリメニはふっくらとジューシーで、きのこのブイヨンと濃いサワークリームでさらに重くなる。",
+          "ポジャルスキー・カツレツはクリームと白ワインのきのこソース、ニンニクとタイムのじゃがいもが添えられ、バターが効いて食べごたえがある。",
+          "リャジェンカのアイスクリームのようなデザートが、やさしい酸味で重い食事を締める。"
+        ],
+        "zh-Hans": [
+          "俄式饺子饱满多汁，配蘑菇汤和浓稠酸奶油更显厚重。",
+          "波扎尔斯基肉饼配奶油白葡萄酒蘑菇酱和蒜香百里香土豆，黄油味足，很顶饱。",
+          "烤奶冰淇淋这类甜点以温和的微酸为厚重的一餐收尾。"
+        ],
+        "zh-Hant": [
+          "俄式餃子飽滿多汁，加上蘑菇湯和濃稠酸奶油更顯厚重。",
+          "波扎爾斯基肉餅佐鮮奶油白酒蘑菇醬和蒜香百里香馬鈴薯，奶油香濃又飽足。",
+          "烤發酵乳冰淇淋等甜點，以溫和的酸味為厚重的一餐收尾。"
+        ],
+        "th": [
+          "เปลเมนีอวบและฉ่ำ หนักขึ้นด้วยน้ำซุปเห็ดและซาวร์ครีมข้น",
+          "คัตเล็ตโปซาร์สกีมากับซอสเห็ดครีมไวน์ขาวและมันฝรั่งกระเทียมไธม์ มันเนยและอิ่มท้อง",
+          "ของหวานอย่างไอศกรีมเรียเซนกาปิดท้ายมื้อหนักด้วยความเปรี้ยวอ่อนๆ"
+        ],
+        "vi": [
+          "Pelmeni căng tròn và mọng nước, thêm phần đậm nhờ nước dùng nấm và kem chua đặc.",
+          "Chả Pozharsky ăn kèm sốt nấm kem và rượu vang trắng cùng khoai tây tỏi húng tây, béo bơ và no bụng.",
+          "Món tráng miệng như kem ryazhenka khép lại bữa ăn nặng bằng vị chua nhẹ."
+        ],
+        "id": [
+          "Pelmeni-nya montok dan juicy, makin berat dengan kaldu jamur dan krim asam yang kental.",
+          "Kotelet Pozharsky disajikan dengan saus jamur krim dan anggur putih serta kentang bawang putih dan timi, bermentega dan mengenyangkan.",
+          "Hidangan penutup seperti es krim ryazhenka menutup santapan berat dengan asam yang lembut."
+        ]
+      },
+      "signature": {
+        "ru": "Пожарская котлета",
+        "en": "Pozharsky cutlet",
+        "ko": "포자르스키 커틀릿",
+        "cs": "Požarská kotleta",
+        "pl": "Kotlet pożarski",
+        "el": "Κοτολέτα Ποζάρσκι",
+        "tr": "Pojarski köftesi",
+        "es": "Chuleta Pozharsky",
+        "fr": "Côtelette Pojarski",
+        "it": "Cotoletta Pozharsky",
+        "pt-BR": "Costeleta Pozharsky",
+        "de": "Poscharski-Kotelett",
+        "nl": "Pozjarski-kotelet",
+        "da": "Pozjarskij-kotelet",
+        "nb": "Pozjarskij-kotelett",
+        "sv": "Pozjarskij-kotlett",
+        "fi": "Požarski-kotletti",
+        "ja": "ポジャルスキー・カツレツ",
+        "zh-Hans": "波扎尔斯基肉饼",
+        "zh-Hant": "波扎爾斯基肉餅",
+        "th": "คัตเล็ตโปซาร์สกี",
+        "vi": "Chả Pozharsky",
+        "id": "Kotelet Pozharsky"
+      },
+      "sources": [
+        "https://style.rbc.ru/impressions/571791009a7947760a920d48",
+        "https://snob.ru/food/istoriya-kafe-pushkin-arhitekturnyj-skandal-vysokaya-kuhnya-i-pozhar/",
+        "https://t-j.ru/rekomenduiu-pushkin-v-moskve/"
+      ]
+    },
+    {
+      "id": "moscow-white-rabbit",
+      "language": "ru",
+      "name": {
+        "ru": "White Rabbit (Белый кролик)",
+        "en": "White Rabbit",
+        "ko": "화이트 래빗"
+      },
+      "city": {
+        "en": "Moscow",
+        "ko": "모스크바",
+        "ru": "Москва",
+        "cs": "Moskva",
+        "pl": "Moskwa",
+        "el": "Μόσχα",
+        "tr": "Moskova",
+        "es": "Moscú",
+        "fr": "Moscou",
+        "it": "Mosca",
+        "pt-BR": "Moscou",
+        "de": "Moskau",
+        "nl": "Moskou",
+        "da": "Moskva",
+        "nb": "Moskva",
+        "sv": "Moskva",
+        "fi": "Moskova",
+        "ja": "モスクワ",
+        "zh-Hans": "莫斯科",
+        "zh-Hant": "莫斯科",
+        "th": "มอสโก",
+        "vi": "Moskva",
+        "id": "Moskwa"
+      },
+      "cuisine": {
+        "ru": "Современная русская кухня, дегустационное меню",
+        "en": "Modern Russian tasting menu",
+        "ko": "모던 러시아 코스",
+        "cs": "Moderní ruská kuchyně, degustační menu",
+        "pl": "Nowoczesna kuchnia rosyjska, menu degustacyjne",
+        "el": "Σύγχρονο ρωσικό μενού γευσιγνωσίας",
+        "tr": "Modern Rus tadım menüsü",
+        "es": "Menú degustación de cocina rusa moderna",
+        "fr": "Menu dégustation russe moderne",
+        "it": "Menu degustazione russo moderno",
+        "pt-BR": "Menu degustação russo moderno",
+        "de": "Modernes russisches Degustationsmenü",
+        "nl": "Modern Russisch proeverijmenu",
+        "da": "Moderne russisk smagsmenu",
+        "nb": "Moderne russisk smaksmeny",
+        "sv": "Modern rysk avsmakningsmeny",
+        "fi": "Moderni venäläinen maistelumenu",
+        "ja": "モダンロシア料理のコース",
+        "zh-Hans": "现代俄餐套餐",
+        "zh-Hant": "現代俄羅斯套餐",
+        "th": "คอร์สอาหารรัสเซียสมัยใหม่",
+        "vi": "Thực đơn nếm thử Nga hiện đại",
+        "id": "Menu degustasi Rusia modern"
+      },
+      "symbol": "fork.knife",
+      "address": "Смоленская площадь, 3, Смоленский пассаж, 16 этаж, Москва",
+      "latitude": 55.7474711,
+      "longitude": 37.5812532,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "러시아 식재료를 쓰되 소렐·구스베리 같은 신맛으로 대구 스튜나 간 요리의 기름짐을 끊어 준다.",
+          "장작 화덕에 구운 양배추 파이와 캐비아, 훈연 바비큐에서 스모키함과 짭짤한 바다맛이 겹친다.",
+          "코코넛으로 만든 '살로'나 튀긴 헤이즐넛을 얹은 사워크림처럼 단짠을 섞는 장난스러운 접시가 많다."
+        ],
+        "en": [
+          "Russian ingredients are paired with sour accents like sorrel and gooseberry that cut rich cod stew or liver.",
+          "A wood-oven cabbage pie with caviar and a smoky barbecue course layer smoke with briny depth.",
+          "Playful plates such as coconut 'salo' or sour cream with fried hazelnuts mix sweet and salty."
+        ],
+        "ru": [
+          "Русские продукты сочетаются с кислыми акцентами вроде щавеля и крыжовника, которые прорезают жирное рагу из трески или печень.",
+          "Капустный пирог из дровяной печи с икрой и дымное барбекю наслаивают копчёность на солоноватую морскую глубину.",
+          "Много озорных блюд, вроде «сала» из кокоса или сметаны с жареным фундуком, где сладкое смешано с солёным."
+        ],
+        "cs": [
+          "Ruské suroviny se párují s kyselými akcenty jako šťovík a angrešt, které utnou plnost tresčího ragú nebo jater.",
+          "Zelný koláč z pece na dřevo s kaviárem a kouřový chod z barbecue vrství kouř se slanou mořskou hloubkou.",
+          "Hravé talíře jako kokosové „salo“ nebo zakysaná smetana se smaženými lískovými ořechy mísí sladké a slané."
+        ],
+        "pl": [
+          "Rosyjskie składniki łączy się z kwaśnymi akcentami, jak szczaw i agrest, które przełamują tłusty gulasz z dorsza czy wątróbkę.",
+          "Pieróg z kapustą z pieca opalanego drewnem z kawiorem i dymne danie z grilla nakładają dym na słoną głębię morza.",
+          "Żartobliwe talerze, jak kokosowe „sało” czy śmietana z prażonymi orzechami laskowymi, mieszają słodycz ze słonością."
+        ],
+        "el": [
+          "Τα ρωσικά υλικά συνδυάζονται με ξινές πινελιές, όπως λάπαθο και φραγκοστάφυλο, που κόβουν το βάρος ενός στιφάδου μπακαλιάρου ή του συκωτιού.",
+          "Μια πίτα λάχανου από ξυλόφουρνο με χαβιάρι και ένα καπνιστό πιάτο μπάρμπεκιου στρώνουν τον καπνό με αλμυρό βάθος.",
+          "Παιχνιδιάρικα πιάτα, όπως το «σάλο» από καρύδα ή η ξινή κρέμα με τηγανητά φουντούκια, μπλέκουν γλυκό και αλμυρό."
+        ],
+        "tr": [
+          "Rus malzemeleri, zengin morina yahnisini ya da ciğeri kesen kuzukulağı ve bektaşi üzümü gibi ekşi dokunuşlarla eşleşiyor.",
+          "Odun fırınında havyarlı lahana böreği ve isli mangal tabağı dumanla deniz tuzluluğunu üst üste bindiriyor.",
+          "Hindistancevizinden 'salo' ya da kızarmış fındıklı ekşi krema gibi oyunbaz tabaklar tatlıyla tuzluyu karıştırıyor."
+        ],
+        "es": [
+          "Los ingredientes rusos se combinan con toques ácidos, como la acedera o la grosella espinosa, que cortan la untuosidad de un guiso de bacalao o del hígado.",
+          "Una empanada de col al horno de leña con caviar y un pase de barbacoa ahumada superponen el humo y una profundidad salina.",
+          "Platos juguetones, como un «salo» de coco o nata agria con avellanas fritas, mezclan lo dulce y lo salado."
+        ],
+        "fr": [
+          "Les produits russes sont associés à des touches acides comme l'oseille et la groseille à maquereau, qui coupent un ragoût de cabillaud riche ou le foie.",
+          "Une tourte au chou cuite au four à bois avec caviar et un plat de barbecue fumé superposent fumée et profondeur iodée.",
+          "Des assiettes ludiques, comme un « salo » à la noix de coco ou une crème aigre aux noisettes frites, mêlent sucré et salé."
+        ],
+        "it": [
+          "Gli ingredienti russi sono abbinati a note acide come acetosa e uva spina, che tagliano la ricchezza dello stufato di merluzzo o del fegato.",
+          "Un pasticcio di cavolo cotto nel forno a legna con caviale e una portata di barbecue affumicato sovrappongono fumo e profondità salmastra.",
+          "Piatti giocosi come il 'salo' di cocco o la panna acida con nocciole fritte mescolano dolce e salato."
+        ],
+        "pt-BR": [
+          "Ingredientes russos ganham toques ácidos, como azedinha e groselha-espinhosa, que cortam o ensopado de bacalhau ou o fígado.",
+          "Uma torta de repolho assada no forno a lenha com caviar e um prato de churrasco defumado somam fumaça e um sabor salgado de mar.",
+          "Pratos divertidos, como o 'salo' de coco ou o creme azedo com avelãs fritas, misturam doce e salgado."
+        ],
+        "de": [
+          "Russische Zutaten werden mit sauren Akzenten wie Sauerampfer und Stachelbeere kombiniert, die gehaltvollen Kabeljau-Eintopf oder Leber durchbrechen.",
+          "Eine Kohlpastete aus dem Holzofen mit Kaviar und ein rauchiger Barbecue-Gang schichten Rauch über salzige Meerestiefe.",
+          "Verspielte Teller wie Kokos-Salo oder Smetana mit frittierten Haselnüssen mischen Süß und Salzig."
+        ],
+        "nl": [
+          "Russische ingrediënten worden gecombineerd met zure accenten zoals zuring en kruisbes, die door rijke kabeljauwstoof of lever snijden.",
+          "Een koolpastei uit de houtoven met kaviaar en een rokerige barbecuegang stapelen rook op ziltige diepte.",
+          "Speelse borden zoals kokos-'salo' of zure room met gebakken hazelnoten mengen zoet en zout."
+        ],
+        "da": [
+          "Russiske råvarer parres med syrlige accenter som syre og stikkelsbær, der skærer igennem fyldig torskegryde eller lever.",
+          "En kåltærte fra brændeovnen med kaviar og en røget barbecueret lægger røg over saltvandsdybde.",
+          "Legende tallerkener som kokos-'salo' eller creme fraiche med stegte hasselnødder blander sødt og salt."
+        ],
+        "nb": [
+          "Russiske råvarer kombineres med syrlige innslag som syre og stikkelsbær, som skjærer gjennom fyldig torskegryte eller lever.",
+          "En kålpai fra vedovnen med kaviar og en røykaktig grillrett legger røyk over saltvannsdybde.",
+          "Lekne tallerkener som kokos-'salo' eller rømme med stekte hasselnøtter blander søtt og salt."
+        ],
+        "sv": [
+          "Ryska råvaror paras med syrliga inslag som syra och krusbär, som skär igenom fyllig torskgryta eller lever.",
+          "En kålpaj från vedugnen med kaviar och en rökig grillrätt lägger rök över havssälta och djup.",
+          "Lekfulla tallrikar som kokos-'salo' eller gräddfil med stekta hasselnötter blandar sött och salt."
+        ],
+        "fi": [
+          "Venäläisiä raaka-aineita yhdistetään happamiin vivahteisiin, kuten suolaheinään ja karviaiseen, jotka leikkaavat täyteläistä turskapataa tai maksaa.",
+          "Puu-uunissa paistettu kaalipiiras kaviaarin kera ja savuinen grilliruoka kerrostavat savua ja meren suolaista syvyyttä.",
+          "Leikkisät annokset, kuten kookos-'salo' tai smetana paahdettujen hasselpähkinöiden kera, sekoittavat makeaa ja suolaista."
+        ],
+        "ja": [
+          "ロシアの素材に、スイバやグーズベリーのような酸味を合わせ、濃厚なタラの煮込みやレバーを切る。",
+          "キャビアをのせた薪窯のキャベツパイや燻香のあるバーベキューの皿が、燻香と潮の深みを重ねる。",
+          "ココナッツの「サーロ」や揚げヘーゼルナッツのサワークリームなど、遊び心のある皿が甘さと塩気を混ぜる。"
+        ],
+        "zh-Hans": [
+          "俄罗斯食材搭配酸模、醋栗等酸味，化解浓郁的炖鳕鱼或肝。",
+          "柴火炉烤的鱼子酱卷心菜派和烟熏烧烤菜，把烟熏和咸鲜叠在一起。",
+          "椰子“腌猪油”、酸奶油配炸榛子这类俏皮的菜甜咸交织。"
+        ],
+        "zh-Hant": [
+          "俄羅斯食材搭配酸模、醋栗等酸味，化解濃郁的鱈魚燉菜或肝臟。",
+          "柴窯烤的魚子醬高麗菜派和煙燻燒烤菜色，疊出煙燻感與海味的深度。",
+          "椰子做的「醃豬脂」或酸奶油配炸榛果這類玩心之作，甜鹹交融。"
+        ],
+        "th": [
+          "วัตถุดิบรัสเซียจับคู่กับความเปรี้ยวอย่างซอร์เรลและกูสเบอร์รี มาตัดสตูว์ปลาค็อดหรือตับที่เข้มข้น",
+          "พายกะหล่ำปลีอบเตาฟืนกับคาเวียร์และคอร์สบาร์บีคิวรมควัน ซ้อนกลิ่นควันกับรสเค็มทะเลที่ลึก",
+          "จานขี้เล่นอย่าง 'ซาโล' มะพร้าว หรือซาวร์ครีมกับเฮเซลนัตทอด ผสมหวานกับเค็ม"
+        ],
+        "vi": [
+          "Nguyên liệu Nga được kết hợp với các điểm chua như rau chua me và quả lý gai, cắt bớt độ béo của món cá tuyết hầm hay gan.",
+          "Bánh bắp cải nướng lò củi với trứng cá muối và một món nướng xông khói chồng lớp mùi khói lên vị mặn mòi sâu.",
+          "Những đĩa tinh nghịch như 'salo' dừa hay kem chua với hạt phỉ rang pha trộn ngọt và mặn."
+        ],
+        "id": [
+          "Bahan-bahan Rusia dipadukan dengan aksen asam seperti sorrel dan gooseberry yang memotong rebusan ikan kod atau hati yang kaya rasa.",
+          "Pai kubis oven kayu bakar dengan kaviar dan hidangan barbekyu berasap menumpuk aroma asap dengan kedalaman rasa laut.",
+          "Hidangan jenaka seperti 'salo' kelapa atau krim asam dengan hazelnut goreng memadukan manis dan asin."
+        ]
+      },
+      "signature": {
+        "ru": "Борщ с карасём",
+        "en": "Borscht with crucian carp",
+        "ko": "붕어 보르시",
+        "cs": "Boršč s karasem",
+        "pl": "Barszcz z karasiem",
+        "el": "Μπορς με πεταλούδα",
+        "tr": "Havuz balıklı borş",
+        "es": "Borsch con carpa",
+        "fr": "Bortsch au carassin",
+        "it": "Boršč con carassio",
+        "pt-BR": "Borscht com carpa",
+        "de": "Borschtsch mit Karausche",
+        "nl": "Borsjtsj met kroeskarper",
+        "da": "Borsjtj med karusse",
+        "nb": "Borsjtsj med karuss",
+        "sv": "Borsjtj med ruda",
+        "fi": "Borssikeitto ja ruutana",
+        "ja": "フナのボルシチ",
+        "zh-Hans": "鲫鱼罗宋汤",
+        "zh-Hant": "鯽魚羅宋湯",
+        "th": "บอร์ชกับปลาครูเชียนคาร์พ",
+        "vi": "Súp borscht với cá diếc",
+        "id": "Borscht dengan ikan mas crucian"
+      },
+      "sources": [
+        "https://www.arabnews.com/food-health/mukhin-plays-moscows-mad-hatter-at-white-rabbit-1448401",
+        "https://msk1.ru/text/culture/2026/11/15/76733276/"
+      ]
+    }
+  ]
+}

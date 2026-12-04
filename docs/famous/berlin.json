@@ -1,0 +1,439 @@
+{
+  "city": "berlin",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "berlin-konnopkes-imbiss",
+      "language": "de",
+      "name": {
+        "de": "Konnopke's Imbiß",
+        "en": "Konnopke's Imbiss",
+        "ko": "코놉케스 임비스"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "de": "Currywurst-Imbiss",
+        "en": "Currywurst stand",
+        "ko": "커리부어스트 노점",
+        "ru": "Киоск с карривурстом",
+        "cs": "Stánek s currywurst",
+        "pl": "Budka z currywurst",
+        "el": "Περίπτερο με currywurst",
+        "tr": "Currywurst büfesi",
+        "es": "Puesto de currywurst",
+        "fr": "Stand de currywurst",
+        "it": "Chiosco di currywurst",
+        "pt-BR": "Quiosque de currywurst",
+        "nl": "Currywurstkraam",
+        "da": "Currywurst-bod",
+        "nb": "Currywurst-kiosk",
+        "sv": "Currywurst-kiosk",
+        "fi": "Currywurst-koju",
+        "ja": "カリーヴルストの屋台",
+        "zh-Hans": "咖喱香肠小摊",
+        "zh-Hant": "咖哩香腸小攤",
+        "th": "แผงเคอร์รีเวิสต์",
+        "vi": "Quầy currywurst",
+        "id": "Kedai currywurst"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Schönhauser Allee 44b, 10435 Berlin",
+      "latitude": 52.5404746,
+      "longitude": 13.412219,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.5,
+        "meatiness": 2.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "껍질 없는 소시지를 돼지기름에 구워 겉은 고소하고 속은 부드럽다.",
+          "집안 비법 토마토소스는 달고 과일 향이 나는 쪽이다.",
+          "커리 가루가 단맛을 받쳐 주고 매운 정도는 골라서 올릴 수 있다."
+        ],
+        "en": [
+          "Skinless sausage fried in lard is savory outside and soft inside.",
+          "The family tomato sauce leans sweet and fruity.",
+          "Curry powder balances the sweetness, with heat you can choose."
+        ],
+        "ru": [
+          "Колбаса без оболочки, жаренная на смальце, пикантная снаружи и мягкая внутри.",
+          "Семейный томатный соус сладковатый и фруктовый.",
+          "Порошок карри уравновешивает сладость, остроту можно выбрать."
+        ],
+        "cs": [
+          "Párek bez střívka smažený na sádle je zvenku pikantní a uvnitř měkký.",
+          "Rodinná rajčatová omáčka je spíš sladká a ovocná.",
+          "Kari koření vyvažuje sladkost a pálivost si lze zvolit."
+        ],
+        "pl": [
+          "Kiełbasa bez osłonki smażona na smalcu jest wytrawna z zewnątrz i miękka w środku.",
+          "Rodzinny sos pomidorowy jest raczej słodki i owocowy.",
+          "Curry w proszku równoważy słodycz, a ostrość można wybrać."
+        ],
+        "el": [
+          "Το λουκάνικο χωρίς πέτσα, τηγανισμένο σε λαρδί, είναι γευστικό απ' έξω και μαλακό μέσα.",
+          "Η οικογενειακή σάλτσα ντομάτας γέρνει προς το γλυκό και φρουτώδες.",
+          "Η σκόνη κάρι ισορροπεί τη γλύκα, με καυτερό βαθμό της επιλογής σας."
+        ],
+        "tr": [
+          "Domuz yağında kızartılan kabuksuz sosisin dışı lezzetli, içi yumuşak.",
+          "Ailenin domates sosu tatlı ve meyvemsi tarafta.",
+          "Köri tozu tatlılığı dengeliyor; acılığı seçebiliyorsunuz."
+        ],
+        "es": [
+          "La salchicha sin piel, frita en manteca, queda sabrosa por fuera y tierna por dentro.",
+          "La salsa de tomate de la familia tira a dulce y afrutada.",
+          "El curry en polvo equilibra el dulzor, con un picante a elegir."
+        ],
+        "fr": [
+          "La saucisse sans boyau, frite au saindoux, est savoureuse dehors et tendre dedans.",
+          "La sauce tomate de la maison penche vers le sucré et le fruité.",
+          "La poudre de curry équilibre le sucre, avec un piquant au choix."
+        ],
+        "it": [
+          "La salsiccia senza budello, fritta nello strutto, è saporita fuori e morbida dentro.",
+          "La salsa di pomodoro di famiglia tende al dolce e al fruttato.",
+          "Il curry in polvere bilancia la dolcezza, con un piccante a scelta."
+        ],
+        "pt-BR": [
+          "A salsicha sem pele, frita na banha, fica saborosa por fora e macia por dentro.",
+          "O molho de tomate da família puxa para o doce e o frutado.",
+          "O curry em pó equilibra o doce, e a picância é você quem escolhe."
+        ],
+        "de": [
+          "Die in Schmalz gebratene Wurst ohne Darm ist außen würzig und innen weich.",
+          "Die Tomatensauce nach Familienrezept ist eher süß und fruchtig.",
+          "Currypulver gleicht die Süße aus, die Schärfe kann man wählen."
+        ],
+        "nl": [
+          "Worst zonder vel, gebakken in reuzel, is hartig van buiten en zacht vanbinnen.",
+          "De tomatensaus volgens familierecept is eerder zoet en fruitig.",
+          "Kerriepoeder brengt de zoetheid in balans, met pit naar keuze."
+        ],
+        "da": [
+          "Pølse uden skind, stegt i svinefedt, er krydret udenpå og blød indeni.",
+          "Familiens tomatsauce hælder mod det søde og frugtige.",
+          "Karrypulver afbalancerer sødmen, og du vælger selv styrken."
+        ],
+        "nb": [
+          "Pølse uten skinn, stekt i smult, er smaksrik utenpå og myk inni.",
+          "Familiens tomatsaus heller mot det søte og fruktige.",
+          "Karri balanserer sødmen, og du velger selv styrken."
+        ],
+        "sv": [
+          "Skinnfri korv stekt i ister är smakrik utanpå och mjuk inuti.",
+          "Familjens tomatsås lutar åt det söta och fruktiga.",
+          "Curry balanserar sötman, och du väljer själv hettan."
+        ],
+        "fi": [
+          "Laardissa paistettu kuoreton makkara on ulkoa suolainen ja sisältä pehmeä.",
+          "Suvun oma tomaattikastike kallistuu makeaan ja hedelmäiseen.",
+          "Curryjauhe tasapainottaa makeutta, ja tulisuuden saa valita."
+        ],
+        "ja": [
+          "ラードで揚げた皮なしソーセージは、外が香ばしく中は柔らかい。",
+          "家伝のトマトソースは甘く、フルーティー寄り。",
+          "カレー粉が甘さと釣り合いを取り、辛さは選べる。"
+        ],
+        "zh-Hans": [
+          "用猪油炸的无肠衣香肠外面香，里面软。",
+          "家传番茄酱偏甜，带果香。",
+          "咖喱粉平衡了甜味，辣度可以自选。"
+        ],
+        "zh-Hant": [
+          "用豬油炸的無腸衣香腸，外香內軟。",
+          "家傳番茄醬偏甜，帶水果味。",
+          "咖哩粉平衡甜味，辣度可以自己選。"
+        ],
+        "th": [
+          "ไส้กรอกแบบไม่มีหนังหุ้มทอดในน้ำมันหมู ด้านนอกหอม ด้านในนุ่ม",
+          "ซอสมะเขือเทศสูตรครอบครัวค่อนไปทางหวานและมีรสผลไม้",
+          "ผงกะหรี่ช่วยสมดุลความหวาน และเลือกระดับความเผ็ดได้"
+        ],
+        "vi": [
+          "Xúc xích không vỏ chiên mỡ heo, bên ngoài thơm đậm, bên trong mềm.",
+          "Sốt cà chua công thức gia đình thiên về ngọt và vị trái cây.",
+          "Bột cà ri cân lại vị ngọt, độ cay tùy chọn."
+        ],
+        "id": [
+          "Sosis tanpa selongsong yang digoreng dengan lemak babi gurih di luar dan lembut di dalam.",
+          "Saus tomat resep keluarganya cenderung manis dan bernuansa buah.",
+          "Bubuk kari menyeimbangkan manisnya, dengan tingkat pedas yang bisa dipilih."
+        ]
+      },
+      "signature": {
+        "de": "Currywurst ohne Darm",
+        "en": "Skinless currywurst",
+        "ko": "껍질 없는 커리부어스트",
+        "ru": "Карривурст без оболочки",
+        "cs": "Currywurst bez střívka",
+        "pl": "Currywurst bez osłonki",
+        "el": "Currywurst χωρίς πέτσα",
+        "tr": "Kabuksuz currywurst",
+        "es": "Currywurst sin piel",
+        "fr": "Currywurst sans boyau",
+        "it": "Currywurst senza budello",
+        "pt-BR": "Currywurst sem pele",
+        "nl": "Currywurst zonder vel",
+        "da": "Currywurst uden skind",
+        "nb": "Currywurst uten skinn",
+        "sv": "Currywurst utan skinn",
+        "fi": "Kuoreton currywurst",
+        "ja": "皮なしカリーヴルスト",
+        "zh-Hans": "无肠衣咖喱香肠",
+        "zh-Hant": "無腸衣咖哩香腸",
+        "th": "เคอร์รีเวิสต์แบบไม่มีหนังหุ้ม",
+        "vi": "Currywurst không vỏ",
+        "id": "Currywurst tanpa selongsong"
+      },
+      "sources": [
+        "https://www.berliner-zeitung.de/article/bei-konnopkes-an-der-eberswalder-schmeckt-berlin-noch-wie-frueher-2360190",
+        "https://www.berliner-kurier.de/berlin/95-jahre-konnopkes-hier-schreibt-berlin-wurst-geschichte-li.2360274",
+        "https://www.top10berlin.de/de/cat/essen-267/currywurstbuden-414/konnopkes-imbiss-69"
+      ]
+    },
+    {
+      "id": "berlin-tim-raue",
+      "language": "de",
+      "name": {
+        "de": "Tim Raue",
+        "en": "Tim Raue",
+        "ko": "팀 라우에"
+      },
+      "city": {
+        "de": "Berlin",
+        "en": "Berlin",
+        "ko": "베를린",
+        "ru": "Берлин",
+        "cs": "Berlín",
+        "pl": "Berlin",
+        "el": "Βερολίνο",
+        "tr": "Berlin",
+        "es": "Berlín",
+        "fr": "Berlin",
+        "it": "Berlino",
+        "pt-BR": "Berlim",
+        "nl": "Berlijn",
+        "da": "Berlin",
+        "nb": "Berlin",
+        "sv": "Berlin",
+        "fi": "Berliini",
+        "ja": "ベルリン",
+        "zh-Hans": "柏林",
+        "zh-Hant": "柏林",
+        "th": "เบอร์ลิน",
+        "vi": "Berlin",
+        "id": "Berlin"
+      },
+      "cuisine": {
+        "de": "Europäisch-asiatisches Menü",
+        "en": "Asian-inspired tasting menu (Michelin 2 stars)",
+        "ko": "아시안 퓨전 코스 (미쉐린 2스타)",
+        "ru": "Дегустационное меню в азиатском духе (две звезды Michelin)",
+        "cs": "Degustační menu inspirované Asií (dvě michelinské hvězdy)",
+        "pl": "Menu degustacyjne inspirowane Azją (2 gwiazdki Michelin)",
+        "el": "Μενού γευσιγνωσίας με ασιατικές επιρροές (2 αστέρια Michelin)",
+        "tr": "Asya esintili tadım menüsü (2 Michelin yıldızı)",
+        "es": "Menú degustación de inspiración asiática (dos estrellas Michelin)",
+        "fr": "Menu dégustation d'inspiration asiatique (deux étoiles Michelin)",
+        "it": "Menu degustazione di ispirazione asiatica (due stelle Michelin)",
+        "pt-BR": "Menu degustação de inspiração asiática (duas estrelas Michelin)",
+        "nl": "Aziatisch geïnspireerd proeverijmenu (twee Michelinsterren)",
+        "da": "Asiatisk inspireret smagsmenu (to Michelin-stjerner)",
+        "nb": "Asiatisk inspirert smaksmeny (to Michelin-stjerner)",
+        "sv": "Asiatiskt inspirerad avsmakningsmeny (två Michelinstjärnor)",
+        "fi": "Aasialaisvaikutteinen maistelumenu (kaksi Michelin-tähteä)",
+        "ja": "アジアの影響を受けたコース（ミシュラン二つ星）",
+        "zh-Hans": "亚洲风味套餐（米其林二星）",
+        "zh-Hant": "亞洲風味套餐（米其林二星）",
+        "th": "คอร์สอาหารแรงบันดาลใจเอเชีย (มิชลิน 2 ดาว)",
+        "vi": "Thực đơn nếm thử cảm hứng châu Á (2 sao Michelin)",
+        "id": "Menu degustasi bernuansa Asia (2 bintang Michelin)"
+      },
+      "symbol": "fork.knife",
+      "address": "Rudi-Dutschke-Straße 26, 10969 Berlin",
+      "latitude": 52.506979,
+      "longitude": 13.3915317,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "아시아 요리처럼 단맛·신맛·매운맛을 한 접시에 강하게 겹친다.",
+          "와사비와 미소 같은 재료로 맛이 힘차고 또렷하다.",
+          "밥·면·빵 없이 내 재료 맛이 앞에 선다."
+        ],
+        "en": [
+          "Like Asian cooking, sweet, sour and spicy are layered boldly on one plate.",
+          "Wasabi and miso make the flavors forceful and distinct.",
+          "No rice, noodles or bread, so the main ingredients stay up front."
+        ],
+        "ru": [
+          "Как в азиатской кухне, сладкое, кислое и острое смело наслаиваются на одной тарелке.",
+          "Васаби и мисо делают вкусы напористыми и отчётливыми.",
+          "Нет ни риса, ни лапши, ни хлеба, поэтому главные продукты остаются на первом плане."
+        ],
+        "cs": [
+          "Jako v asijské kuchyni se na jednom talíři odvážně vrství sladká, kyselá a pálivá chuť.",
+          "Wasabi a miso dělají chutě důraznými a zřetelnými.",
+          "Bez rýže, nudlí a chleba, takže hlavní suroviny zůstávají v popředí."
+        ],
+        "pl": [
+          "Jak w kuchni azjatyckiej, słodycz, kwaśność i ostrość nakładają się odważnie na jednym talerzu.",
+          "Wasabi i miso sprawiają, że smaki są mocne i wyraźne.",
+          "Nie ma ryżu, makaronu ani pieczywa, więc główne składniki pozostają na pierwszym planie."
+        ],
+        "el": [
+          "Όπως στην ασιατική κουζίνα, το γλυκό, το ξινό και το καυτερό στρώνονται τολμηρά στο ίδιο πιάτο.",
+          "Το γουασάμπι και το μίσο κάνουν τις γεύσεις δυναμικές και ξεκάθαρες.",
+          "Δεν υπάρχει ρύζι, νουντλς ή ψωμί, έτσι τα κύρια υλικά μένουν μπροστά."
+        ],
+        "tr": [
+          "Asya mutfağında olduğu gibi tatlı, ekşi ve acı tek tabakta cesurca üst üste biniyor.",
+          "Wasabi ve miso tatları güçlü ve belirgin kılıyor.",
+          "Pilav, erişte ya da ekmek yok; bu yüzden ana malzemeler önde kalıyor."
+        ],
+        "es": [
+          "Como en la cocina asiática, lo dulce, lo ácido y lo picante se superponen con audacia en un mismo plato.",
+          "El wasabi y el miso dan sabores enérgicos y bien definidos.",
+          "No hay arroz, fideos ni pan, así que los ingredientes principales quedan en primer plano."
+        ],
+        "fr": [
+          "Comme dans la cuisine asiatique, sucré, acide et piquant se superposent franchement dans une même assiette.",
+          "Le wasabi et le miso rendent les saveurs puissantes et nettes.",
+          "Ni riz, ni nouilles, ni pain : les produits principaux restent au premier plan."
+        ],
+        "it": [
+          "Come nella cucina asiatica, dolce, acido e piccante si sovrappongono con decisione nello stesso piatto.",
+          "Wasabi e miso rendono i sapori potenti e netti.",
+          "Niente riso, noodles o pane, quindi gli ingredienti principali restano in primo piano."
+        ],
+        "pt-BR": [
+          "Como na cozinha asiática, doce, ácido e picante se sobrepõem com ousadia no mesmo prato.",
+          "Wasabi e missô deixam os sabores fortes e bem definidos.",
+          "Não há arroz, massa nem pão, então os ingredientes principais ficam em primeiro plano."
+        ],
+        "de": [
+          "Wie in der asiatischen Küche werden Süße, Säure und Schärfe kräftig auf einem Teller geschichtet.",
+          "Wasabi und Miso machen die Aromen kraftvoll und klar.",
+          "Es gibt weder Reis noch Nudeln oder Brot, daher bleiben die Hauptzutaten im Vordergrund."
+        ],
+        "nl": [
+          "Net als in de Aziatische keuken worden zoet, zuur en pittig gedurfd op één bord gestapeld.",
+          "Wasabi en miso maken de smaken krachtig en uitgesproken.",
+          "Geen rijst, noedels of brood, dus de hoofdingrediënten blijven vooraan staan."
+        ],
+        "da": [
+          "Som i det asiatiske køkken lægges sødt, surt og stærkt modigt i lag på én tallerken.",
+          "Wasabi og miso gør smagene kraftfulde og tydelige.",
+          "Ingen ris, nudler eller brød, så hovedråvarerne bliver i forgrunden."
+        ],
+        "nb": [
+          "Som i asiatisk mat legges søtt, surt og sterkt dristig lagvis på én tallerken.",
+          "Wasabi og miso gjør smakene kraftige og tydelige.",
+          "Ingen ris, nudler eller brød, så hovedråvarene blir stående i front."
+        ],
+        "sv": [
+          "Som i det asiatiska köket läggs sött, surt och starkt djärvt i lager på en och samma tallrik.",
+          "Wasabi och miso gör smakerna kraftfulla och tydliga.",
+          "Inget ris, inga nudlar och inget bröd, så huvudråvarorna står kvar i förgrunden."
+        ],
+        "fi": [
+          "Aasialaisen keittiön tapaan makea, hapan ja tulinen kerrostetaan rohkeasti samalle lautaselle.",
+          "Wasabi ja miso tekevät mauista voimakkaita ja selkeitä.",
+          "Ei riisiä, nuudeleita eikä leipää, joten pääraaka-aineet pysyvät etualalla."
+        ],
+        "ja": [
+          "アジアの料理のように、一皿に甘味・酸味・辛味を大胆に重ねる。",
+          "わさびと味噌で、味は力強くはっきりしている。",
+          "米や麺、パンを出さないので、主役の素材が前に立ち続ける。"
+        ],
+        "zh-Hans": [
+          "像亚洲菜一样，甜、酸、辣大胆地叠在同一盘里。",
+          "芥末和味噌让味道强烈而分明。",
+          "不配米饭、面条或面包，主食材始终在前。"
+        ],
+        "zh-Hant": [
+          "像亞洲料理一樣，甜、酸、辣大膽地疊在同一盤。",
+          "山葵和味噌讓味道強烈而分明。",
+          "不供應米飯、麵或麵包，主食材始終站在前面。"
+        ],
+        "th": [
+          "เหมือนอาหารเอเชีย มีทั้งหวาน เปรี้ยว และเผ็ดซ้อนกันอย่างกล้าในจานเดียว",
+          "วาซาบิและมิโซะทำให้รสชาติแรงและชัด",
+          "ไม่มีข้าว เส้น หรือขนมปัง วัตถุดิบหลักจึงอยู่ด้านหน้า"
+        ],
+        "vi": [
+          "Giống ẩm thực châu Á, ngọt, chua, cay được xếp lớp mạnh mẽ trên cùng một đĩa.",
+          "Wasabi và miso làm hương vị mạnh và rõ nét.",
+          "Không có cơm, mì hay bánh mì nên nguyên liệu chính luôn ở hàng đầu."
+        ],
+        "id": [
+          "Seperti masakan Asia, manis, asam, dan pedas ditumpuk dengan berani dalam satu piring.",
+          "Wasabi dan miso membuat rasanya kuat dan tegas.",
+          "Tanpa nasi, mi, atau roti, jadi bahan utamanya tetap di depan."
+        ]
+      },
+      "signature": {
+        "de": "Wasabi Kaisergranat",
+        "en": "Wasabi langoustine",
+        "ko": "와사비 랑구스틴",
+        "ru": "Лангустин с васаби",
+        "cs": "Humrík s wasabi",
+        "pl": "Langustynka z wasabi",
+        "el": "Καραβίδα με γουασάμπι",
+        "tr": "Wasabili langustin",
+        "es": "Cigala con wasabi",
+        "fr": "Langoustine au wasabi",
+        "it": "Scampi al wasabi",
+        "pt-BR": "Lagostim com wasabi",
+        "nl": "Langoustine met wasabi",
+        "da": "Jomfruhummer med wasabi",
+        "nb": "Sjøkreps med wasabi",
+        "sv": "Havskräfta med wasabi",
+        "fi": "Wasabi-keisarihummeri",
+        "ja": "わさびのラングスティーヌ",
+        "zh-Hans": "芥末海螯虾",
+        "zh-Hant": "山葵海螯蝦",
+        "th": "แลงกูสทีนวาซาบิ",
+        "vi": "Tôm hùm Na Uy wasabi",
+        "id": "Langoustine wasabi"
+      },
+      "sources": [
+        "https://guide.michelin.com/de/de/berlin-region/berlin/restaurant/tim-raue",
+        "https://www.visitberlin.de/en/restaurant-tim-raue",
+        "https://www.timeout.com/berlin/restaurants/tim-raue"
+      ]
+    }
+  ]
+}

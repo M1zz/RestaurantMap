@@ -1,0 +1,436 @@
+{
+  "city": "new-york",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "newyork-katzs-delicatessen",
+      "language": "en",
+      "name": {
+        "en": "Katz's Delicatessen",
+        "ko": "카츠 델리카트슨"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York"
+      },
+      "cuisine": {
+        "en": "Jewish deli (pastrami)",
+        "ko": "유대식 델리 (파스트라미)",
+        "ru": "Еврейский деликатесный магазин (пастрами)",
+        "cs": "Židovské lahůdkářství (pastrami)",
+        "pl": "Żydowskie delikatesy (pastrami)",
+        "el": "Εβραϊκό ντελικατέσεν (παστράμι)",
+        "tr": "Yahudi şarküterisi (pastrami)",
+        "es": "Deli judío (pastrami)",
+        "fr": "Deli juif (pastrami)",
+        "it": "Gastronomia ebraica (pastrami)",
+        "pt-BR": "Deli judaica (pastrami)",
+        "de": "Jüdisches Deli (Pastrami)",
+        "nl": "Joodse deli (pastrami)",
+        "da": "Jødisk deli (pastrami)",
+        "nb": "Jødisk deli (pastrami)",
+        "sv": "Judisk deli (pastrami)",
+        "fi": "Juutalainen deli (pastrami)",
+        "ja": "ユダヤ系デリ（パストラミ）",
+        "zh-Hans": "犹太熟食店（熏牛肉）",
+        "zh-Hant": "猶太熟食店（煙燻牛肉）",
+        "th": "เดลีสไตล์ยิว (พาสตรามี)",
+        "vi": "Quán deli Do Thái (pastrami)",
+        "id": "Deli Yahudi (pastrami)"
+      },
+      "symbol": "fork.knife",
+      "address": "205 E Houston St, New York, NY 10002",
+      "latitude": 40.7223431,
+      "longitude": -73.987353,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.5,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "오래 염장하고 훈연한 파스트라미라 짭짤하고 향신료 향이 진하다.",
+          "살코기와 기름진 부위가 섞여 결대로 부드럽게 풀리고 육즙이 많다.",
+          "새콤하고 아삭한 피클과 머스터드가 묵직함을 끊어 준다."
+        ],
+        "en": [
+          "Long-cured, smoked pastrami is salty and deeply spiced.",
+          "Lean and fatty brisket together pull apart tenderly and stay very juicy.",
+          "Sour, crunchy pickles and mustard cut through the heaviness."
+        ],
+        "ru": [
+          "Пастрами долго солят и коптят, она солёная и щедро пряная.",
+          "Постная и жирная грудинка вместе нежно распадаются и остаются очень сочными.",
+          "Кислые хрустящие огурцы и горчица прорезают тяжесть."
+        ],
+        "cs": [
+          "Dlouho naložené a uzené pastrami je slané a výrazně kořeněné.",
+          "Libové i tučné hrudí se spolu jemně rozpadá a zůstává velmi šťavnaté.",
+          "Kyselé, křupavé okurky a hořčice odlehčí tíhu."
+        ],
+        "pl": [
+          "Długo peklowane i wędzone pastrami jest słone i mocno przyprawione.",
+          "Chuda i tłusta część mostka razem łatwo się rozchodzą i pozostają bardzo soczyste.",
+          "Kwaśne, chrupiące ogórki i musztarda przełamują ciężar."
+        ],
+        "el": [
+          "Το παστράμι, που ωριμάζει πολύ καιρό και καπνίζεται, είναι αλμυρό και έντονα μπαχαρένιο.",
+          "Άπαχο και λιπαρό στήθος μαζί ξεφτίζουν τρυφερά και μένουν πολύ ζουμερά.",
+          "Τα ξινά, τραγανά τουρσιά και η μουστάρδα κόβουν το βάρος."
+        ],
+        "tr": [
+          "Uzun süre salamura edilip tütsülenen pastırma tuzlu ve yoğun baharatlı.",
+          "Yağsız ve yağlı döş bir arada, yumuşakça ayrılıyor ve çok sulu kalıyor.",
+          "Ekşi, kıtır turşular ve hardal ağırlığı kesiyor."
+        ],
+        "es": [
+          "El pastrami, curado durante mucho tiempo y ahumado, es salado y muy especiado.",
+          "La falda, con partes magras y grasas, se deshace con ternura y es muy jugosa.",
+          "Los pepinillos ácidos y crujientes y la mostaza cortan la contundencia."
+        ],
+        "fr": [
+          "Longuement saumuré puis fumé, le pastrami est salé et très épicé.",
+          "Morceaux maigres et gras de poitrine se défont tendrement et restent très juteux.",
+          "Les pickles acidulés et croquants et la moutarde allègent l'ensemble."
+        ],
+        "it": [
+          "Il pastrami, stagionato a lungo e affumicato, è salato e intensamente speziato.",
+          "Punta di petto magra e grassa insieme si sfilaccia tenera e resta molto succosa.",
+          "Sottaceti aciduli e croccanti e senape tagliano la pesantezza."
+        ],
+        "pt-BR": [
+          "O pastrami, curado por longo tempo e defumado, é salgado e bem condimentado.",
+          "Partes magras e gordas do peito se desfazem macias e ficam muito suculentas.",
+          "Picles ácidos e crocantes e mostarda cortam o peso."
+        ],
+        "de": [
+          "Lange gepökeltes, geräuchertes Pastrami ist salzig und kräftig gewürzt.",
+          "Magere und fette Rinderbrust zusammen zerfallen zart und bleiben sehr saftig.",
+          "Saure, knackige Gewürzgurken und Senf durchbrechen die Schwere."
+        ],
+        "nl": [
+          "Lang gepekelde, gerookte pastrami is zout en stevig gekruid.",
+          "Mager en vet borststuk samen trekken mals uit elkaar en blijven heel sappig.",
+          "Zure, knapperige augurken en mosterd snijden door de zwaarte."
+        ],
+        "da": [
+          "Længe saltet, røget pastrami er salt og kraftigt krydret.",
+          "Magert og fedt bryst sammen trækkes mørt fra hinanden og forbliver meget saftigt.",
+          "Syrlige, sprøde pickles og sennep skærer igennem tyngden."
+        ],
+        "nb": [
+          "Lenge saltet, røkt pastrami er salt og kraftig krydret.",
+          "Magert og fett bryst sammen trekkes mørt fra hverandre og holder seg svært saftig.",
+          "Syrlige, sprø sylteagurker og sennep skjærer gjennom tyngden."
+        ],
+        "sv": [
+          "Länge rimmad, rökt pastrami är salt och kraftigt kryddad.",
+          "Magert och fett bringkött tillsammans faller mört isär och håller sig mycket saftigt.",
+          "Syrliga, knapriga pickles och senap skär igenom tyngden."
+        ],
+        "fi": [
+          "Pitkään suolattu ja savustettu pastrami on suolaista ja voimakkaasti maustettua.",
+          "Vähärasvainen ja rasvainen rinta yhdessä hajoavat mureasti ja pysyvät hyvin mehukkaina.",
+          "Happamat, rapeat suolakurkut ja sinappi leikkaavat raskautta."
+        ],
+        "ja": [
+          "長く塩漬けして燻製にしたパストラミは、塩気が強くスパイスの香りが濃い。",
+          "赤身と脂の多い部位が混ざり、繊維に沿って柔らかくほぐれ、肉汁が多い。",
+          "酸っぱくてシャキッとしたピクルスとマスタードが重さを断つ。"
+        ],
+        "zh-Hans": [
+          "长时间腌制再烟熏的熏牛肉咸香，香料味浓。",
+          "瘦肉和肥肉一起的牛胸肉顺着纹理软软散开，汁水很多。",
+          "酸脆的腌黄瓜和芥末酱化解了厚重。"
+        ],
+        "zh-Hant": [
+          "長時間醃漬再煙燻的煙燻牛肉，鹹香且香料味濃。",
+          "瘦肉和肥肉一起，順著紋理軟嫩散開，肉汁豐富。",
+          "酸脆的醃黃瓜和芥末醬能化解厚重感。"
+        ],
+        "th": [
+          "พาสตรามีที่หมักเกลือนานแล้วรมควัน รสเค็มและเครื่องเทศเข้มข้น",
+          "เนื้อหน้าอกทั้งส่วนเนื้อแดงและส่วนติดมันฉีกออกได้นุ่มและฉ่ำมาก",
+          "แตงกวาดองเปรี้ยวกรอบและมัสตาร์ดช่วยตัดความหนัก"
+        ],
+        "vi": [
+          "Pastrami ướp muối lâu và hun khói nên mặn mà, đậm mùi gia vị.",
+          "Phần nạc và phần mỡ của ức bò hòa vào nhau, xé ra mềm và rất mọng nước.",
+          "Dưa muối chua giòn và mù tạt giúp bớt ngấy."
+        ],
+        "id": [
+          "Pastrami yang diasinkan lama lalu diasap terasa asin dan kaya rempah.",
+          "Sandung lamur bagian tanpa lemak dan berlemak bersama-sama terurai lembut dan tetap sangat juicy.",
+          "Acar yang asam dan renyah serta mustard memotong rasa beratnya."
+        ]
+      },
+      "signature": {
+        "en": "Pastrami on rye",
+        "ko": "호밀빵 파스트라미 샌드위치",
+        "ru": "Пастрами на ржаном хлебе",
+        "cs": "Pastrami na žitném chlebu",
+        "pl": "Pastrami na chlebie żytnim",
+        "el": "Παστράμι σε ψωμί σίκαλης",
+        "tr": "Çavdar ekmeğinde pastrami",
+        "es": "Sándwich de pastrami en pan de centeno",
+        "fr": "Pastrami sur pain de seigle",
+        "it": "Pastrami su pane di segale",
+        "pt-BR": "Sanduíche de pastrami no pão de centeio",
+        "de": "Pastrami auf Roggenbrot",
+        "nl": "Pastrami op roggebrood",
+        "da": "Pastrami på rugbrød",
+        "nb": "Pastrami på rugbrød",
+        "sv": "Pastrami på rågbröd",
+        "fi": "Pastrami ruisleivällä",
+        "ja": "ライ麦パンのパストラミサンド",
+        "zh-Hans": "黑麦面包熏牛肉三明治",
+        "zh-Hant": "黑麥麵包煙燻牛肉三明治",
+        "th": "แซนด์วิชพาสตรามีขนมปังไรย์",
+        "vi": "Bánh mì lúa mạch đen kẹp pastrami",
+        "id": "Pastrami di roti gandum hitam"
+      },
+      "sources": [
+        "https://www.timeout.com/newyork/restaurants/katzs-delicatessen",
+        "https://www.yahoo.com/news/ate-nycs-most-famous-sandwich-162121079.html",
+        "https://www.6sqft.com/best-pastrami-spots-in-nyc/"
+      ]
+    },
+    {
+      "id": "newyork-le-bernardin",
+      "language": "en",
+      "name": {
+        "en": "Le Bernardin",
+        "ko": "르 베르나르댕"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York"
+      },
+      "cuisine": {
+        "en": "French seafood (Michelin 3 stars)",
+        "ko": "프렌치 해산물 (미쉐린 3스타)",
+        "ru": "Французская рыбная кухня (три звезды Michelin)",
+        "cs": "Francouzské mořské plody (tři michelinské hvězdy)",
+        "pl": "Francuska kuchnia rybna (3 gwiazdki Michelin)",
+        "el": "Γαλλικά θαλασσινά (3 αστέρια Michelin)",
+        "tr": "Fransız deniz ürünleri (3 Michelin yıldızı)",
+        "es": "Cocina francesa de pescado y marisco (tres estrellas Michelin)",
+        "fr": "Cuisine française de la mer (trois étoiles Michelin)",
+        "it": "Cucina di mare francese (tre stelle Michelin)",
+        "pt-BR": "Frutos do mar à francesa (três estrelas Michelin)",
+        "de": "Französische Fischküche (3 Michelin-Sterne)",
+        "nl": "Franse viskeuken (drie Michelinsterren)",
+        "da": "Fransk fiskekøkken (tre Michelin-stjerner)",
+        "nb": "Fransk sjømat (tre Michelin-stjerner)",
+        "sv": "Franska skaldjur och fisk (tre Michelinstjärnor)",
+        "fi": "Ranskalainen kala- ja äyriäiskeittiö (kolme Michelin-tähteä)",
+        "ja": "フレンチの魚介料理（ミシュラン三つ星）",
+        "zh-Hans": "法式海鲜（米其林三星）",
+        "zh-Hant": "法式海鮮（米其林三星）",
+        "th": "อาหารทะเลฝรั่งเศส (มิชลิน 3 ดาว)",
+        "vi": "Hải sản kiểu Pháp (3 sao Michelin)",
+        "id": "Hidangan laut Prancis (3 bintang Michelin)"
+      },
+      "symbol": "fish.fill",
+      "address": "155 W 51st St, New York, NY 10019",
+      "latitude": 40.7613945,
+      "longitude": -73.981691,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "생선은 날것에 가깝거나 살짝만 익혀 맛이 깨끗하고 담백하다.",
+          "성게·버터·푸아그라 같은 소스가 곁에서 부드러운 풍미를 더한다.",
+          "간은 절제돼 있고 시트러스·폰즈 같은 산미로 가볍게 마무리한다."
+        ],
+        "en": [
+          "Fish is served almost raw or barely cooked, so it tastes clean and delicate.",
+          "Sauces of uni, butter or foie gras add soft richness alongside.",
+          "Seasoning is restrained, finished lightly with citrus or ponzu acidity."
+        ],
+        "ru": [
+          "Рыбу подают почти сырой или едва приготовленной, вкус чистый и деликатный.",
+          "Соусы из морского ежа, сливочного масла или фуа-гра добавляют мягкой насыщенности.",
+          "Приправы сдержанные, в конце лёгкая кислинка цитрусов или понзу."
+        ],
+        "cs": [
+          "Ryba se podává téměř syrová nebo jen sotva tepelně upravená, takže chutná čistě a jemně.",
+          "Omáčky z ježovek, másla nebo foie gras k tomu přidávají měkkou plnost.",
+          "Dochucení je zdrženlivé, na konci lehce zakončené kyselostí citrusů nebo ponzu."
+        ],
+        "pl": [
+          "Ryby podaje się niemal surowe lub ledwie ścięte, więc smakują czysto i delikatnie.",
+          "Sosy z jeżowca, masła czy foie gras dodają obok miękkiej pełni.",
+          "Przyprawy są powściągliwe, a całość wykańcza lekka kwasowość cytrusów albo ponzu."
+        ],
+        "el": [
+          "Το ψάρι σερβίρεται σχεδόν ωμό ή μόλις μαγειρεμένο, έτσι η γεύση του είναι καθαρή και λεπτή.",
+          "Σάλτσες με αχινό, βούτυρο ή φουά γκρα προσθέτουν απαλό πλούτο.",
+          "Το καρύκευμα είναι συγκρατημένο και κλείνει ελαφρά με οξύτητα εσπεριδοειδών ή πονζού."
+        ],
+        "tr": [
+          "Balık neredeyse çiğ ya da çok az pişmiş geliyor, bu yüzden tadı temiz ve narin.",
+          "Deniz kestanesi, tereyağı ya da kaz ciğerinden soslar yumuşak bir zenginlik katıyor.",
+          "Baharat ölçülü; narenciye ya da ponzu ekşiliğiyle hafifçe tamamlanıyor."
+        ],
+        "es": [
+          "El pescado se sirve casi crudo o apenas cocinado, así que sabe limpio y delicado.",
+          "Salsas de erizo, mantequilla o foie gras aportan a su lado una untuosidad suave.",
+          "El sazonado es contenido y se remata con un toque ácido de cítricos o ponzu."
+        ],
+        "fr": [
+          "Le poisson est servi presque cru ou à peine cuit, d'où un goût net et délicat.",
+          "Des sauces à l'oursin, au beurre ou au foie gras ajoutent à côté une richesse douce.",
+          "L'assaisonnement est retenu, conclu légèrement par l'acidité d'agrumes ou de ponzu."
+        ],
+        "it": [
+          "Il pesce arriva quasi crudo o appena cotto, quindi il gusto è pulito e delicato.",
+          "Salse di ricci di mare, burro o foie gras aggiungono una ricchezza morbida.",
+          "La sapidità è misurata, chiusa con leggerezza dall'acidità di agrumi o ponzu."
+        ],
+        "pt-BR": [
+          "O peixe é servido quase cru ou apenas levemente cozido, com sabor limpo e delicado.",
+          "Molhos de ouriço, manteiga ou foie gras acrescentam uma riqueza suave.",
+          "O tempero é contido, finalizado de leve com a acidez de cítricos ou ponzu."
+        ],
+        "de": [
+          "Fisch kommt fast roh oder nur kurz gegart, daher schmeckt er klar und fein.",
+          "Saucen aus Seeigel, Butter oder Foie gras geben sanfte Fülle dazu.",
+          "Gewürzt wird zurückhaltend, mit leichter Säure von Zitrus oder Ponzu zum Abschluss."
+        ],
+        "nl": [
+          "Vis wordt bijna rauw of nauwelijks gegaard geserveerd, dus het smaakt zuiver en verfijnd.",
+          "Sauzen van zee-egel, boter of foie gras voegen er zachte rijkheid aan toe.",
+          "De kruiding is ingetogen en wordt licht afgemaakt met het zuur van citrus of ponzu."
+        ],
+        "da": [
+          "Fisken serveres næsten rå eller knap tilberedt, så den smager rent og fint.",
+          "Saucer af søpindsvin, smør eller foie gras tilføjer blød fylde.",
+          "Krydringen er afdæmpet og afsluttes let med syre fra citrus eller ponzu."
+        ],
+        "nb": [
+          "Fisken serveres nesten rå eller knapt tilberedt, så den smaker rent og delikat.",
+          "Sauser av kråkebolle, smør eller foie gras gir myk fylde ved siden av.",
+          "Krydringen er behersket og avsluttes lett med syre fra sitrus eller ponzu."
+        ],
+        "sv": [
+          "Fisken serveras nästan rå eller knappt tillagad, så den smakar rent och delikat.",
+          "Såser av sjöborre, smör eller foie gras tillför mjuk fyllighet vid sidan.",
+          "Kryddningen är återhållsam och avslutas lätt med syra från citrus eller ponzu."
+        ],
+        "fi": [
+          "Kala tarjoillaan lähes raakana tai tuskin kypsennettynä, joten se maistuu puhtaalta ja hienovaraiselta.",
+          "Merisiili-, voi- tai hanhenmaksakastikkeet tuovat rinnalle pehmeää täyteläisyyttä.",
+          "Maustus on hillittyä, ja se viimeistellään kevyesti sitrushedelmän tai ponzun hapolla."
+        ],
+        "ja": [
+          "魚はほぼ生か、ごく軽く火を通して出されるので、すっきりと繊細な味。",
+          "ウニやバター、フォアグラのソースがやわらかなコクを添える。",
+          "味付けは控えめで、柑橘やポン酢の酸味で軽く仕上げる。"
+        ],
+        "zh-Hans": [
+          "鱼几乎生吃或只稍稍做熟，味道干净细腻。",
+          "海胆、黄油或鹅肝做的酱汁在一旁添了柔和的丰腴。",
+          "调味克制，最后用柑橘或柚子醋的酸味轻轻收尾。"
+        ],
+        "zh-Hant": [
+          "魚幾乎生食或只稍微加熱，味道乾淨細緻。",
+          "海膽、奶油或鵝肝醬汁在一旁添上柔和的濃郁。",
+          "調味克制，最後以柑橘或柚子醋的酸味輕輕收尾。"
+        ],
+        "th": [
+          "ปลาเสิร์ฟแทบดิบหรือสุกเพียงเล็กน้อย รสจึงสะอาดและละเอียดอ่อน",
+          "ซอสจากหอยเม่น เนย หรือฟัวกราส์ เพิ่มความเข้มข้นแบบนุ่มนวล",
+          "ปรุงรสอย่างยับยั้ง ปิดท้ายเบาๆ ด้วยความเปรี้ยวของส้มหรือพอนสึ"
+        ],
+        "vi": [
+          "Cá được dọn gần như sống hoặc chín rất tái nên vị sạch và tinh tế.",
+          "Sốt nhum biển, bơ hay gan ngỗng đi kèm thêm độ béo dịu.",
+          "Nêm nếm tiết chế, kết thúc nhẹ nhàng bằng vị chua của cam chanh hoặc ponzu."
+        ],
+        "id": [
+          "Ikan disajikan nyaris mentah atau dimasak sebentar saja, jadi rasanya bersih dan halus.",
+          "Saus uni, mentega, atau foie gras menambah kekayaan rasa yang lembut di sampingnya.",
+          "Bumbunya tertahan, diakhiri ringan dengan asam jeruk atau ponzu."
+        ]
+      },
+      "signature": {
+        "en": "Pounded yellowfin tuna with foie gras",
+        "ko": "푸아그라를 올린 얇게 편 참치",
+        "ru": "Отбитый тунец с фуа-гра",
+        "cs": "Naklepaný tuňák žlutoploutvý s foie gras",
+        "pl": "Rozbity tuńczyk żółtopłetwy z foie gras",
+        "el": "Χτυπημένος τόνος κιτρινόπτερος με φουά γκρα",
+        "tr": "Kaz ciğerli dövülmüş sarı yüzgeçli ton balığı",
+        "es": "Atún de aleta amarilla laminado con foie gras",
+        "fr": "Thon albacore aplati au foie gras",
+        "it": "Tonno pinna gialla battuto con foie gras",
+        "pt-BR": "Atum albacora batido com foie gras",
+        "de": "Plattierter Gelbflossenthun mit Foie gras",
+        "nl": "Platgeslagen geelvintonijn met foie gras",
+        "da": "Banket gulfinnet tun med foie gras",
+        "nb": "Banket gulfinnet tunfisk med foie gras",
+        "sv": "Bankad gulfenad tonfisk med foie gras",
+        "fi": "Ohueksi nuijittu keltaevätonnikala ja hanhenmaksa",
+        "ja": "キハダマグロのたたきとフォアグラ",
+        "zh-Hans": "鹅肝配薄片黄鳍金枪鱼",
+        "zh-Hant": "鮪魚薄片佐鵝肝",
+        "th": "ทูน่าครีบเหลืองทุบบางกับฟัวกราส์",
+        "vi": "Cá ngừ vây vàng dần mỏng với gan ngỗng",
+        "id": "Tuna sirip kuning pipih dengan foie gras"
+      },
+      "sources": [
+        "https://guide.michelin.com/us/en/new-york-state/new-york/restaurant/le-bernardin",
+        "https://www.theinfatuation.com/new-york/reviews/le-bernardin"
+      ]
+    }
+  ]
+}

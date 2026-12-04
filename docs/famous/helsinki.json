@@ -1,0 +1,434 @@
+{
+  "city": "helsinki",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "helsinki-sea-horse",
+      "language": "fi",
+      "name": {
+        "fi": "Ravintola Sea Horse",
+        "en": "Sea Horse",
+        "ko": "시 호스"
+      },
+      "city": {
+        "en": "Helsinki",
+        "ko": "헬싱키",
+        "fi": "Helsinki",
+        "ru": "Хельсинки",
+        "cs": "Helsinky",
+        "pl": "Helsinki",
+        "el": "Ελσίνκι",
+        "tr": "Helsinki",
+        "es": "Helsinki",
+        "fr": "Helsinki",
+        "it": "Helsinki",
+        "pt-BR": "Helsinque",
+        "de": "Helsinki",
+        "nl": "Helsinki",
+        "da": "Helsinki",
+        "nb": "Helsingfors",
+        "sv": "Helsingfors",
+        "ja": "ヘルシンキ",
+        "zh-Hans": "赫尔辛基",
+        "zh-Hant": "赫爾辛基",
+        "th": "เฮลซิงกิ",
+        "vi": "Helsinki",
+        "id": "Helsinki"
+      },
+      "cuisine": {
+        "fi": "Suomalainen kotiruoka",
+        "en": "Classic Finnish home cooking",
+        "ko": "핀란드 가정식",
+        "ru": "Классическая финская домашняя кухня",
+        "cs": "Klasická finská domácí kuchyně",
+        "pl": "Klasyczna fińska kuchnia domowa",
+        "el": "Κλασική φινλανδική σπιτική κουζίνα",
+        "tr": "Klasik Fin ev yemekleri",
+        "es": "Cocina casera finlandesa clásica",
+        "fr": "Cuisine familiale finlandaise classique",
+        "it": "Cucina casalinga finlandese classica",
+        "pt-BR": "Comida caseira finlandesa clássica",
+        "de": "Klassische finnische Hausmannskost",
+        "nl": "Klassieke Finse huiskeuken",
+        "da": "Klassisk finsk hjemmemad",
+        "nb": "Klassisk finsk husmannskost",
+        "sv": "Klassisk finsk husmanskost",
+        "ja": "クラシックなフィンランドの家庭料理",
+        "zh-Hans": "芬兰经典家常菜",
+        "zh-Hant": "芬蘭傳統家常菜",
+        "th": "อาหารบ้านฟินแลนด์แบบคลาสสิก",
+        "vi": "Món nhà nấu Phần Lan cổ điển",
+        "id": "Masakan rumahan Finlandia klasik"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Kapteeninkatu 11, 00140 Helsinki",
+      "latitude": 60.1587642,
+      "longitude": 24.9465562,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "튀긴 발트해 청어는 겉이 바삭하고 속이 촉촉하며 간이 꽤 세다.",
+          "버터 맛 매시와 새콤한 오이 피클이 짠맛과 기름기를 덜어 준다.",
+          "곁들이는 요리들도 그레이비와 크림을 넉넉히 쓴 묵직한 옛날식 맛이다."
+        ],
+        "en": [
+          "Fried Baltic herring is crisp outside, moist inside and fairly well salted.",
+          "Buttery mash and sour pickled cucumber ease the salt and oil.",
+          "The other classics lean on gravy and cream for a hearty, old-school richness."
+        ],
+        "ru": [
+          "Жареная салака хрустящая снаружи, сочная внутри и довольно солёная.",
+          "Сливочное пюре и кислые маринованные огурцы смягчают соль и жир.",
+          "Другая классика опирается на подливу и сливки, давая сытную старомодную насыщенность."
+        ],
+        "cs": [
+          "Smažené baltské sledě jsou zvenku křupavé, uvnitř šťavnaté a dost slané.",
+          "Máslová kaše a kyselé nakládané okurky zmírní sůl a olej.",
+          "Ostatní klasiky stojí na omáčce z výpeku a smetaně a mají sytou, starosvětskou plnost."
+        ],
+        "pl": [
+          "Smażone śledzie bałtyckie są chrupiące z zewnątrz, wilgotne w środku i dość mocno posolone.",
+          "Maślane purée i kwaśne ogórki konserwowe łagodzą sól i tłuszcz.",
+          "Inne klasyki opierają się na sosie pieczeniowym i śmietanie, dając treściwą, staroświecką pełnię."
+        ],
+        "el": [
+          "Η τηγανητή ρέγγα της Βαλτικής είναι τραγανή απ' έξω, ζουμερή μέσα και αρκετά αλμυρή.",
+          "Ο βουτυράτος πουρές και το ξινό αγγουράκι τουρσί μαλακώνουν το αλάτι και το λάδι.",
+          "Τα υπόλοιπα κλασικά στηρίζονται σε σάλτσα κρέατος και κρέμα, για χορταστικό, παλιού τύπου πλούτο."
+        ],
+        "tr": [
+          "Kızarmış Baltık ringasının dışı çıtır, içi nemli ve tuzu oldukça belirgin.",
+          "Tereyağlı patates püresi ve ekşi salatalık turşusu tuzu ve yağı yumuşatıyor.",
+          "Diğer klasikler doyurucu, eski usul bir zenginlik için sos ve kremaya yaslanıyor."
+        ],
+        "es": [
+          "El arenque del Báltico frito es crujiente por fuera, jugoso por dentro y bastante salado.",
+          "El puré con mantequilla y el pepino encurtido ácido suavizan la sal y el aceite.",
+          "Los demás clásicos se apoyan en la salsa de asado y la nata para una untuosidad contundente y a la antigua."
+        ],
+        "fr": [
+          "Le hareng de la Baltique frit est croustillant dehors, moelleux dedans et assez salé.",
+          "La purée au beurre et le concombre aigre-doux atténuent le sel et le gras.",
+          "Les autres classiques misent sur la sauce et la crème, pour une richesse copieuse à l'ancienne."
+        ],
+        "it": [
+          "Le aringhe del Baltico fritte sono croccanti fuori, umide dentro e piuttosto salate.",
+          "Il purè al burro e i cetrioli in salamoia acidi attenuano sale e olio.",
+          "Gli altri classici si appoggiano a sughi e panna per una ricchezza sostanziosa e d'altri tempi."
+        ],
+        "pt-BR": [
+          "O arenque-do-báltico frito é crocante por fora, úmido por dentro e bem salgado.",
+          "O purê amanteigado e o pepino em conserva ácido aliviam o sal e a gordura.",
+          "Os outros clássicos se apoiam em gravy e creme, com uma riqueza farta, à moda antiga."
+        ],
+        "de": [
+          "Gebratener Ostseehering ist außen knusprig, innen saftig und recht kräftig gesalzen.",
+          "Buttriges Püree und saure Gewürzgurke mildern Salz und Fett.",
+          "Die anderen Klassiker setzen auf Bratensauce und Sahne und sind deftig und altmodisch gehaltvoll."
+        ],
+        "nl": [
+          "Gebakken Oostzeeharing is krokant van buiten, sappig vanbinnen en vrij goed gezouten.",
+          "Boterige puree en zure augurk temperen het zout en het vet.",
+          "De andere klassiekers leunen op jus en room voor een stevige, ouderwetse rijkheid."
+        ],
+        "da": [
+          "Stegte østersøsild er sprøde udenpå, saftige indeni og ret godt saltede.",
+          "Smøragtig kartoffelmos og syltede agurker dæmper saltet og fedtet.",
+          "De andre klassikere læner sig op ad sky og fløde for en solid, gammeldags fylde."
+        ],
+        "nb": [
+          "Stekt østersjøsild er sprø utenpå, saftig inni og ganske godt saltet.",
+          "Smøraktig potetmos og syrlig syltet agurk demper salt og fett.",
+          "De andre klassikerne lener seg på saus og fløte for en solid, gammeldags fylde."
+        ],
+        "sv": [
+          "Stekt strömming är krispig utanpå, saftig inuti och ganska ordentligt saltad.",
+          "Smörigt potatismos och syrlig inlagd gurka mildrar salt och fett.",
+          "De andra klassikerna lutar sig mot sky och grädde för en rejäl, gammaldags fyllighet."
+        ],
+        "fi": [
+          "Paistetut silakat ovat ulkoa rapeita, sisältä meheviä ja melko reilusti suolattuja.",
+          "Voinen perunamuusi ja hapan suolakurkku tasoittavat suolaa ja rasvaa.",
+          "Muut klassikot nojaavat kastikkeeseen ja kermaan, mikä antaa tuhdin, vanhanaikaisen täyteläisyyden."
+        ],
+        "ja": [
+          "バルトニシンのフライは外がカリッと中はしっとりし、塩気はかなりしっかり。",
+          "バターの効いたマッシュポテトと酸っぱいきゅうりのピクルスが塩気と油を和らげる。",
+          "ほかの定番料理もグレイビーやクリームに頼った、食べごたえのある昔ながらのコク。"
+        ],
+        "zh-Hans": [
+          "炸波罗的海鲱鱼外脆内润，盐下得相当足。",
+          "黄油土豆泥和酸黄瓜缓和了咸和油。",
+          "其他经典菜靠肉汁和奶油，是扎实老派的浓郁。"
+        ],
+        "zh-Hant": [
+          "煎波羅的海鯡魚外酥內潤，鹹度頗足。",
+          "奶油馬鈴薯泥和酸黃瓜能緩和鹹味與油膩。",
+          "其他經典菜靠肉汁醬和鮮奶油，帶來飽足的古早濃郁。"
+        ],
+        "th": [
+          "ปลาเฮร์ริงบอลติกทอดกรอบนอก ชุ่มใน และเค็มค่อนข้างชัด",
+          "มันบดเนยและแตงกวาดองเปรี้ยวช่วยลดความเค็มและความมัน",
+          "อาหารคลาสสิกจานอื่นพึ่งเกรวี่และครีม ได้ความเข้มข้นอิ่มท้องแบบดั้งเดิม"
+        ],
+        "vi": [
+          "Cá trích Baltic chiên giòn ngoài, ẩm trong và khá mặn.",
+          "Khoai tây nghiền bơ và dưa chuột muối chua làm dịu vị mặn và dầu.",
+          "Các món kinh điển khác dựa vào nước sốt thịt và kem cho độ béo đầy đặn kiểu xưa."
+        ],
+        "id": [
+          "Ikan haring Baltik goreng renyah di luar, lembap di dalam, dan cukup asin.",
+          "Kentang tumbuk bermentega dan acar mentimun yang asam meredakan asin dan minyaknya.",
+          "Hidangan klasik lainnya mengandalkan saus daging dan krim untuk rasa kaya ala lama yang mengenyangkan."
+        ]
+      },
+      "signature": {
+        "fi": "Paistetut silakat",
+        "en": "Pan-fried Baltic herring",
+        "ko": "발트해 청어 튀김",
+        "ru": "Жареная салака",
+        "cs": "Smažené baltské sledě",
+        "pl": "Smażone śledzie bałtyckie",
+        "el": "Ρέγγα της Βαλτικής στο τηγάνι",
+        "tr": "Tavada Baltık ringası",
+        "es": "Arenque del Báltico a la sartén",
+        "fr": "Hareng de la Baltique poêlé",
+        "it": "Aringhe del Baltico in padella",
+        "pt-BR": "Arenque-do-báltico frito na frigideira",
+        "de": "Gebratener Ostseehering",
+        "nl": "Gebakken Oostzeeharing",
+        "da": "Stegte østersøsild",
+        "nb": "Stekt østersjøsild",
+        "sv": "Stekt strömming",
+        "ja": "バルトニシンのフライ",
+        "zh-Hans": "煎波罗的海鲱鱼",
+        "zh-Hant": "煎波羅的海鯡魚",
+        "th": "ปลาเฮร์ริงบอลติกทอดกระทะ",
+        "vi": "Cá trích Baltic áp chảo",
+        "id": "Haring Baltik goreng"
+      },
+      "sources": [
+        "https://www.seahorse.fi/en/our-menu/",
+        "https://www.timeout.com/helsinki/restaurants/sea-horse"
+      ]
+    },
+    {
+      "id": "helsinki-palace",
+      "language": "fi",
+      "name": {
+        "fi": "Ravintola Palace",
+        "en": "Palace",
+        "ko": "팰리스"
+      },
+      "city": {
+        "en": "Helsinki",
+        "ko": "헬싱키",
+        "fi": "Helsinki",
+        "ru": "Хельсинки",
+        "cs": "Helsinky",
+        "pl": "Helsinki",
+        "el": "Ελσίνκι",
+        "tr": "Helsinki",
+        "es": "Helsinki",
+        "fr": "Helsinki",
+        "it": "Helsinki",
+        "pt-BR": "Helsinque",
+        "de": "Helsinki",
+        "nl": "Helsinki",
+        "da": "Helsinki",
+        "nb": "Helsingfors",
+        "sv": "Helsingfors",
+        "ja": "ヘルシンキ",
+        "zh-Hans": "赫尔辛基",
+        "zh-Hant": "赫爾辛基",
+        "th": "เฮลซิงกิ",
+        "vi": "Helsinki",
+        "id": "Helsinki"
+      },
+      "cuisine": {
+        "fi": "Moderni maistelumenu",
+        "en": "Modern tasting menu",
+        "ko": "모던 코스",
+        "ru": "Современная кухня, дегустационное меню",
+        "cs": "Moderní degustační menu",
+        "pl": "Nowoczesne menu degustacyjne",
+        "el": "Σύγχρονο μενού γευσιγνωσίας",
+        "tr": "Modern tadım menüsü",
+        "es": "Menú degustación moderno",
+        "fr": "Menu dégustation moderne",
+        "it": "Menu degustazione moderno",
+        "pt-BR": "Menu degustação moderno",
+        "de": "Modernes Degustationsmenü",
+        "nl": "Modern proeverijmenu",
+        "da": "Moderne smagsmenu",
+        "nb": "Moderne smaksmeny",
+        "sv": "Modern avsmakningsmeny",
+        "ja": "モダンなコース",
+        "zh-Hans": "现代套餐",
+        "zh-Hant": "現代套餐",
+        "th": "คอร์สอาหารสมัยใหม่",
+        "vi": "Thực đơn nếm thử hiện đại",
+        "id": "Menu degustasi modern"
+      },
+      "symbol": "fork.knife",
+      "address": "Eteläranta 10, 00130 Helsinki",
+      "latitude": 60.1653036,
+      "longitude": 24.9523857,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "버터 소스와 캐비아, 진한 육수를 아낌없이 써서 전체적으로 풍성하다.",
+          "폰즈·레몬·베르쥐 같은 산미를 사이사이 넣어 무거움을 끊어 준다.",
+          "단맛 디저트에도 소금을 더해 짠맛과 크림의 균형을 맞춘다."
+        ],
+        "en": [
+          "Butter sauces, caviar and deep broths make the menu rich overall.",
+          "Ponzu, lemon and verjus are slotted in to cut through the weight.",
+          "Even desserts get salt to balance the cream and sweetness."
+        ],
+        "ru": [
+          "Сливочные соусы, икра и глубокие бульоны делают меню в целом насыщенным.",
+          "Понзу, лимон и вержус вставлены, чтобы прорезать тяжесть.",
+          "Даже в десерты добавляют соль, чтобы уравновесить сливки и сладость."
+        ],
+        "cs": [
+          "Máslové omáčky, kaviár a hluboké vývary dělají menu celkově plným.",
+          "Ponzu, citron a verjus jsou zařazené, aby tíhu utnuly.",
+          "I dezerty dostávají sůl, aby vyvážila smetanu a sladkost."
+        ],
+        "pl": [
+          "Sosy maślane, kawior i głębokie wywary sprawiają, że menu jest ogólnie bogate.",
+          "Ponzu, cytryna i verjus pojawiają się po to, by przełamać ciężar.",
+          "Nawet desery dostają sól, która równoważy śmietankę i słodycz."
+        ],
+        "el": [
+          "Οι σάλτσες βουτύρου, το χαβιάρι και οι βαθιοί ζωμοί κάνουν το μενού συνολικά πλούσιο.",
+          "Πονζού, λεμόνι και αγουρίδα μπαίνουν ενδιάμεσα για να κόψουν το βάρος.",
+          "Ακόμη και τα επιδόρπια παίρνουν αλάτι για να ισορροπήσουν την κρέμα και τη γλύκα."
+        ],
+        "tr": [
+          "Tereyağlı soslar, havyar ve derin et suları menüyü genel olarak zengin kılıyor.",
+          "Ağırlığı kesmek için araya ponzu, limon ve koruk suyu yerleştiriliyor.",
+          "Tatlılara bile krema ve şekeri dengelemek için tuz ekleniyor."
+        ],
+        "es": [
+          "Las salsas de mantequilla, el caviar y los caldos intensos hacen que el menú sea untuoso en conjunto.",
+          "El ponzu, el limón y el agraz se intercalan para cortar el peso.",
+          "Hasta los postres llevan sal para equilibrar la nata y el dulzor."
+        ],
+        "fr": [
+          "Sauces au beurre, caviar et bouillons profonds rendent le menu riche dans l'ensemble.",
+          "Ponzu, citron et verjus sont glissés entre les plats pour alléger le tout.",
+          "Même les desserts reçoivent du sel pour équilibrer la crème et le sucre."
+        ],
+        "it": [
+          "Salse al burro, caviale e brodi profondi rendono il menu ricco nel complesso.",
+          "Ponzu, limone e agresto vengono inseriti per tagliare il peso.",
+          "Anche i dessert ricevono un po' di sale per bilanciare panna e dolcezza."
+        ],
+        "pt-BR": [
+          "Molhos de manteiga, caviar e caldos profundos deixam o menu rico no geral.",
+          "Ponzu, limão e verjus entram no meio para cortar o peso.",
+          "Até as sobremesas levam sal para equilibrar o creme e o doce."
+        ],
+        "de": [
+          "Buttersaucen, Kaviar und tiefe Brühen machen das Menü insgesamt gehaltvoll.",
+          "Ponzu, Zitrone und Verjus werden eingestreut, um die Schwere zu durchbrechen.",
+          "Selbst Desserts bekommen Salz, um Sahne und Süße auszugleichen."
+        ],
+        "nl": [
+          "Botersauzen, kaviaar en diepe bouillons maken het menu over het geheel rijk.",
+          "Ponzu, citroen en verjus worden ingezet om door de zwaarte te snijden.",
+          "Zelfs de desserts krijgen zout om room en zoetheid in balans te brengen."
+        ],
+        "da": [
+          "Smørsaucer, kaviar og dybe bouillons gør menuen fyldig hele vejen igennem.",
+          "Ponzu, citron og verjus er sat ind for at skære igennem tyngden.",
+          "Selv desserterne får salt for at afbalancere fløden og sødmen."
+        ],
+        "nb": [
+          "Smørsauser, kaviar og dype kraftbuljonger gjør menyen fyldig totalt sett.",
+          "Ponzu, sitron og verjus er satt inn for å skjære gjennom tyngden.",
+          "Selv dessertene får salt for å balansere krem og sødme."
+        ],
+        "sv": [
+          "Smörsåser, kaviar och djupa buljonger gör menyn fyllig överlag.",
+          "Ponzu, citron och verjus är inlagda för att skära igenom tyngden.",
+          "Även desserterna får salt för att balansera grädden och sötman."
+        ],
+        "fi": [
+          "Voikastikkeet, kaviaari ja syvät liemet tekevät menusta kaikkiaan täyteläisen.",
+          "Ponzua, sitruunaa ja verjusta on sijoitettu väliin keventämään raskautta.",
+          "Jälkiruokiinkin lisätään suolaa tasapainottamaan kermaa ja makeutta."
+        ],
+        "ja": [
+          "バターソース、キャビア、深いブイヨンで、全体に濃厚なコース。",
+          "ポン酢、レモン、ヴェルジュを挟んで重さを断つ。",
+          "デザートにも塩を使い、クリームと甘さの釣り合いを取る。"
+        ],
+        "zh-Hans": [
+          "黄油酱汁、鱼子酱和浓汤让整个菜单偏浓郁。",
+          "其间穿插柚子醋、柠檬和酸葡萄汁来化解厚重。",
+          "连甜点也加了盐，以平衡奶油和甜味。"
+        ],
+        "zh-Hant": [
+          "奶油醬、魚子醬和濃厚高湯，讓整套菜偏濃郁。",
+          "柚子醋、檸檬和酸葡萄汁穿插其中，化解厚重。",
+          "連甜點都加鹽，平衡鮮奶油與甜味。"
+        ],
+        "th": [
+          "ซอสเนย คาเวียร์ และน้ำซุปเข้มข้น ทำให้เมนูโดยรวมหนักแน่น",
+          "มีพอนสึ เลมอน และแวร์จุส แทรกมาตัดความหนัก",
+          "แม้แต่ของหวานก็ใส่เกลือเพื่อสมดุลครีมและความหวาน"
+        ],
+        "vi": [
+          "Sốt bơ, trứng cá muối và nước dùng sâu vị làm cả thực đơn khá béo.",
+          "Ponzu, chanh và verjus được đặt xen vào để cắt bớt độ nặng.",
+          "Ngay cả tráng miệng cũng có muối để cân bằng kem và vị ngọt."
+        ],
+        "id": [
+          "Saus mentega, kaviar, dan kaldu yang dalam membuat menunya kaya rasa secara keseluruhan.",
+          "Ponzu, lemon, dan verjus diselipkan untuk memotong rasa beratnya.",
+          "Hidangan penutup pun diberi garam untuk menyeimbangkan krim dan manisnya."
+        ]
+      },
+      "signature": {
+        "fi": "Kuningasrapu, voikastike ja kaviaari",
+        "en": "King crab with butter sauce and caviar",
+        "ko": "버터 소스 킹크랩과 캐비아",
+        "ru": "Камчатский краб со сливочным соусом и икрой",
+        "cs": "Královský krab s máslovou omáčkou a kaviárem",
+        "pl": "Krab królewski z sosem maślanym i kawiorem",
+        "el": "Βασιλικό καβούρι με σάλτσα βουτύρου και χαβιάρι",
+        "tr": "Tereyağı soslu ve havyarlı kral yengeci",
+        "es": "Cangrejo real con salsa de mantequilla y caviar",
+        "fr": "Crabe royal sauce au beurre et caviar",
+        "it": "Granchio reale con salsa al burro e caviale",
+        "pt-BR": "Caranguejo-real com molho de manteiga e caviar",
+        "de": "Königskrabbe mit Buttersauce und Kaviar",
+        "nl": "Koningskrab met botersaus en kaviaar",
+        "da": "Kongekrabbe med smørsauce og kaviar",
+        "nb": "Kongekrabbe med smørsaus og kaviar",
+        "sv": "Kungskrabba med smörsås och kaviar",
+        "ja": "タラバガニのバターソース、キャビア添え",
+        "zh-Hans": "黄油酱帝王蟹配鱼子酱",
+        "zh-Hant": "帝王蟹佐奶油醬與魚子醬",
+        "th": "ปูคิงแครบกับซอสเนยและคาเวียร์",
+        "vi": "Cua hoàng đế sốt bơ và trứng cá muối",
+        "id": "Kepiting raja dengan saus mentega dan kaviar"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/uusimaa/helsinki/restaurant/palace",
+        "https://andershusa.com/review-palace-helsinki-finlands-only-two-michelin-starred-restaurant/"
+      ]
+    }
+  ]
+}

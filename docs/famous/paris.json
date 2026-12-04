@@ -1,0 +1,437 @@
+{
+  "city": "paris",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "paris-bouillon-chartier",
+      "language": "fr",
+      "name": {
+        "fr": "Bouillon Chartier Grands Boulevards",
+        "en": "Bouillon Chartier",
+        "ko": "부이용 샤르티에"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris"
+      },
+      "cuisine": {
+        "fr": "Cuisine traditionnelle française (bouillon)",
+        "en": "Traditional French bouillon",
+        "ko": "프랑스 가정식 (부이용)",
+        "ru": "Традиционный французский бульон",
+        "cs": "Tradiční francouzský bouillon",
+        "pl": "Tradycyjny francuski bouillon",
+        "el": "Παραδοσιακό γαλλικό μπουγιόν",
+        "tr": "Geleneksel Fransız bouillon",
+        "es": "Cocina tradicional francesa (bouillon)",
+        "it": "Cucina tradizionale francese (bouillon)",
+        "pt-BR": "Cozinha tradicional francesa (bouillon)",
+        "de": "Traditionelle französische Küche (Bouillon)",
+        "nl": "Traditionele Franse bouillon",
+        "da": "Traditionel fransk bouillon",
+        "nb": "Tradisjonell fransk bouillon",
+        "sv": "Traditionell fransk bouillon",
+        "fi": "Perinteinen ranskalainen bouillon",
+        "ja": "伝統的なフランスのブイヨン食堂",
+        "zh-Hans": "法式传统平价餐馆",
+        "zh-Hant": "法式傳統平價食堂",
+        "th": "บูยงฝรั่งเศสแบบดั้งเดิม",
+        "vi": "Quán bouillon Pháp truyền thống",
+        "id": "Bouillon Prancis tradisional"
+      },
+      "symbol": "fork.knife",
+      "address": "7 rue du Faubourg Montmartre, 75009 Paris",
+      "latitude": 48.8719356,
+      "longitude": 2.3430137,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "꾸밈없는 프랑스 가정식이라 간이 무난하고 익숙하다.",
+          "달걀 마요는 마요네즈가 되직하고 머스터드가 살짝 톡 쏜다.",
+          "오래 익힌 고기는 부드럽고 비네그레트·후추 소스가 맛을 세운다."
+        ],
+        "en": [
+          "Plain French home cooking with familiar, middle-of-the-road seasoning.",
+          "The egg mayo has a thick mayonnaise with a light mustard bite.",
+          "Slow-cooked meats are tender, lifted by vinaigrette or pepper sauce."
+        ],
+        "ru": [
+          "Простая французская домашняя кухня с привычными, умеренными приправами.",
+          "В яйце под майонезом густой майонез с лёгкой горчичной остротой.",
+          "Мясо долгого томления нежное, его оживляют винегрет или перечный соус."
+        ],
+        "cs": [
+          "Prostá francouzská domácí kuchyně se známým, středně výrazným dochucením.",
+          "Vejce v majonéze má hustou majonézu s lehkým hořčičným štípnutím.",
+          "Pomalu vařená masa jsou měkká a oživí je vinaigretta nebo pepřová omáčka."
+        ],
+        "pl": [
+          "Prosta francuska kuchnia domowa o znajomych, umiarkowanych przyprawach.",
+          "Jajka w majonezie mają gęsty majonez z lekką musztardową nutą.",
+          "Długo gotowane mięsa są miękkie, a ożywia je winegret albo sos pieprzowy."
+        ],
+        "el": [
+          "Απλή γαλλική σπιτική κουζίνα με γνώριμο, μετριοπαθές καρύκευμα.",
+          "Τα αυγά μαγιονέζα έχουν πηχτή μαγιονέζα με ελαφριά πίκα μουστάρδας.",
+          "Τα σιγομαγειρεμένα κρέατα είναι τρυφερά και ζωντανεύουν με βινεγκρέτ ή σάλτσα πιπεριού."
+        ],
+        "tr": [
+          "Tanıdık, ortalama baharatlı sade Fransız ev yemekleri.",
+          "Mayonezli yumurtanın mayonezi koyu ve hafif hardal keskinliğinde.",
+          "Ağır ateşte pişen etler yumuşak; vinegret ya da karabiber sosuyla canlanıyor."
+        ],
+        "es": [
+          "Cocina casera francesa sencilla, con un sazonado conocido y equilibrado.",
+          "El huevo con mayonesa lleva una mayonesa espesa con un ligero picor de mostaza.",
+          "Las carnes guisadas a fuego lento son tiernas y se realzan con vinagreta o salsa de pimienta."
+        ],
+        "fr": [
+          "Une cuisine familiale française sans fioritures, à l'assaisonnement familier et consensuel.",
+          "L'œuf mayo a une mayonnaise épaisse avec une légère pointe de moutarde.",
+          "Les viandes mijotées sont tendres, relevées par une vinaigrette ou une sauce au poivre."
+        ],
+        "it": [
+          "Cucina casalinga francese semplice, con una sapidità familiare e senza eccessi.",
+          "L'uovo con maionese ha una maionese densa e una leggera punta di senape.",
+          "Le carni cotte a lungo sono tenere, ravvivate da vinaigrette o salsa al pepe."
+        ],
+        "pt-BR": [
+          "Comida caseira francesa simples, com tempero familiar e equilibrado.",
+          "O ovo com maionese leva uma maionese espessa com um leve toque picante de mostarda.",
+          "As carnes cozidas lentamente são macias, realçadas por vinagrete ou molho de pimenta-do-reino."
+        ],
+        "de": [
+          "Schlichte französische Hausmannskost mit vertrauter, unaufgeregter Würze.",
+          "Das Ei mit Mayonnaise hat eine dicke Mayonnaise mit leichtem Senfbiss.",
+          "Langsam gegartes Fleisch ist zart und wird von Vinaigrette oder Pfeffersauce gehoben."
+        ],
+        "nl": [
+          "Eenvoudige Franse huiskeuken met vertrouwde, gemiddelde kruiding.",
+          "Het ei met mayo heeft een dikke mayonaise met een licht mosterdbeetje.",
+          "Langzaam gegaard vlees is mals en wordt opgefrist met vinaigrette of pepersaus."
+        ],
+        "da": [
+          "Enkel fransk hjemmemad med velkendt, midt-på-vejen-krydring.",
+          "Æg med mayo har en tyk mayonnaise med et let bid af sennep.",
+          "Langtidstilberedt kød er mørt og løftes af vinaigrette eller pebersauce."
+        ],
+        "nb": [
+          "Enkel fransk husmannskost med kjent, middels krydring.",
+          "Egg med majones har en tykk majones med et lett bitt av sennep.",
+          "Langtidskokt kjøtt er mørt og løftes av vinaigrette eller peppersaus."
+        ],
+        "sv": [
+          "Enkel fransk husmanskost med välbekant, mittemellan-kryddning.",
+          "Ägg med majonnäs har en tjock majonnäs med ett lätt senapsbett.",
+          "Långkokt kött är mört och lyfts av vinägrett eller pepparsås."
+        ],
+        "fi": [
+          "Yksinkertaista ranskalaista kotiruokaa tutulla, keskitien maustuksella.",
+          "Munamajoneesissa on paksu majoneesi, jossa on kevyt sinapin pistävyys.",
+          "Hitaasti kypsennetyt lihat ovat mureita, ja vinegretti tai pippurikastike piristää niitä."
+        ],
+        "ja": [
+          "飾り気のないフランスの家庭料理で、味付けは馴染みのある中庸なもの。",
+          "ウフマヨは濃いマヨネーズに、マスタードの軽い辛みがある。",
+          "じっくり火を入れた肉は柔らかく、ヴィネグレットやペッパーソースが引き立てる。"
+        ],
+        "zh-Hans": [
+          "朴素的法国家常菜，调味熟悉、不偏不倚。",
+          "蛋黄酱鸡蛋的蛋黄酱浓稠，带一点芥末的冲。",
+          "慢炖的肉很软，用油醋汁或胡椒酱提味。"
+        ],
+        "zh-Hant": [
+          "樸實的法國家常菜，調味熟悉、不偏不倚。",
+          "蛋美乃滋用的是濃稠美乃滋，帶一點芥末的嗆味。",
+          "慢燉的肉很軟嫩，靠油醋醬或胡椒醬提味。"
+        ],
+        "th": [
+          "อาหารบ้านฝรั่งเศสเรียบง่าย ปรุงรสกลางๆ แบบคุ้นเคย",
+          "ไข่มาโยใช้มายองเนสข้น มีความฉุนของมัสตาร์ดเบาๆ",
+          "เนื้อที่ตุ๋นช้านุ่ม ได้วินีเกรตหรือซอสพริกไทยช่วยชูรส"
+        ],
+        "vi": [
+          "Món ăn gia đình Pháp giản dị, nêm vừa phải, quen thuộc.",
+          "Trứng sốt mayonnaise có lớp sốt dày, thoảng vị hăng của mù tạt.",
+          "Thịt hầm lâu mềm, được nâng vị bằng sốt vinaigrette hoặc sốt tiêu."
+        ],
+        "id": [
+          "Masakan rumahan Prancis yang sederhana dengan bumbu yang akrab dan tidak berlebihan.",
+          "Telur mayonya berlapis mayones kental dengan sedikit gigitan mustard.",
+          "Daging yang dimasak lama terasa empuk, disegarkan dengan vinaigrette atau saus lada."
+        ]
+      },
+      "signature": {
+        "fr": "Œuf mayonnaise",
+        "en": "Egg mayonnaise",
+        "ko": "달걀 마요네즈",
+        "ru": "Яйцо под майонезом",
+        "cs": "Vejce v majonéze",
+        "pl": "Jajka w majonezie",
+        "el": "Αυγά μαγιονέζα",
+        "tr": "Mayonezli yumurta",
+        "es": "Huevo con mayonesa",
+        "it": "Uovo con maionese",
+        "pt-BR": "Ovo com maionese",
+        "de": "Ei mit Mayonnaise",
+        "nl": "Ei met mayonaise",
+        "da": "Æg med mayonnaise",
+        "nb": "Egg med majones",
+        "sv": "Ägg med majonnäs",
+        "fi": "Kananmuna ja majoneesi",
+        "ja": "ウフマヨ（ゆで卵のマヨネーズ）",
+        "zh-Hans": "蛋黄酱鸡蛋",
+        "zh-Hant": "水煮蛋佐美乃滋",
+        "th": "ไข่มายองเนส",
+        "vi": "Trứng sốt mayonnaise",
+        "id": "Telur mayones"
+      },
+      "sources": [
+        "https://www.yonder.fr/les-tops/restaurants/meilleurs-bouillons-paris",
+        "https://www.lesrestos.com/critiques/tous-les-gouts/passionnement/article/bouillon-chartier-75009",
+        "https://www.timeout.fr/paris/restaurant/bouillon-chartier",
+        "https://en.wikipedia.org/wiki/Chez_Chartier"
+      ]
+    },
+    {
+      "id": "paris-septime",
+      "language": "fr",
+      "name": {
+        "fr": "Septime",
+        "en": "Septime",
+        "ko": "셉팀"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris"
+      },
+      "cuisine": {
+        "fr": "Cuisine moderne, menu surprise",
+        "en": "Modern French tasting menu",
+        "ko": "모던 프렌치 코스",
+        "ru": "Современная французская кухня, дегустационное меню",
+        "cs": "Moderní francouzská kuchyně, degustační menu",
+        "pl": "Nowoczesna kuchnia francuska, menu degustacyjne",
+        "el": "Σύγχρονο γαλλικό μενού γευσιγνωσίας",
+        "tr": "Modern Fransız tadım menüsü",
+        "es": "Menú degustación de cocina francesa moderna",
+        "it": "Menu degustazione francese moderno",
+        "pt-BR": "Menu degustação francês moderno",
+        "de": "Modernes französisches Degustationsmenü",
+        "nl": "Modern Frans proeverijmenu",
+        "da": "Moderne fransk smagsmenu",
+        "nb": "Moderne fransk smaksmeny",
+        "sv": "Modern fransk avsmakningsmeny",
+        "fi": "Moderni ranskalainen maistelumenu",
+        "ja": "モダンフレンチのコース",
+        "zh-Hans": "现代法餐套餐",
+        "zh-Hant": "現代法式套餐",
+        "th": "คอร์สอาหารฝรั่งเศสสมัยใหม่",
+        "vi": "Thực đơn nếm thử Pháp hiện đại",
+        "id": "Menu degustasi Prancis modern"
+      },
+      "symbol": "leaf.fill",
+      "address": "80 rue de Charonne, 75011 Paris",
+      "latitude": 48.8536026,
+      "longitude": 2.3809558,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "채소가 중심이라 제철 재료 맛이 또렷하고 가볍다.",
+          "간은 분명하게 하되 꾸밈없이 직선적이다.",
+          "버터·골수의 고소함에 베리 산미나 훈연 향을 얹어 균형을 맞춘다."
+        ],
+        "en": [
+          "Vegetable-led cooking keeps seasonal flavors clear and light.",
+          "Seasoning is confident but direct and unfussy.",
+          "Butter or marrow richness is balanced with berry acidity or smoky accents."
+        ],
+        "ru": [
+          "В центре овощи, поэтому сезонные вкусы ясные и лёгкие.",
+          "Приправы уверенные, но прямые и без излишеств.",
+          "Насыщенность сливочного масла или костного мозга уравновешивают ягодная кислинка или дымные акценты."
+        ],
+        "cs": [
+          "Kuchyně postavená na zelenině drží sezonní chutě zřetelné a lehké.",
+          "Dochucení je sebejisté, ale přímé a bez okolků.",
+          "Plnost másla nebo kostní dřeně vyvažuje kyselost bobulí či kouřové tóny."
+        ],
+        "pl": [
+          "Kuchnia oparta na warzywach sprawia, że sezonowe smaki są wyraźne i lekkie.",
+          "Przyprawy są pewne, ale bezpośrednie i bez udziwnień.",
+          "Pełnię masła czy szpiku równoważy kwasowość owoców jagodowych albo dymne akcenty."
+        ],
+        "el": [
+          "Η μαγειρική με επίκεντρο τα λαχανικά κρατά τις εποχικές γεύσεις καθαρές και ελαφριές.",
+          "Το καρύκευμα είναι σίγουρο, αλλά ευθύ και χωρίς περιττά.",
+          "Ο πλούτος του βουτύρου ή του μεδουλιού ισορροπεί με οξύτητα από μούρα ή καπνιστές νότες."
+        ],
+        "tr": [
+          "Sebze ağırlıklı mutfak mevsim tatlarını net ve hafif tutuyor.",
+          "Baharat kendinden emin ama yalın ve süssüz.",
+          "Tereyağı ya da ilik zenginliği, orman meyvesi ekşiliği ya da isli dokunuşlarla dengeleniyor."
+        ],
+        "es": [
+          "La cocina gira en torno a la verdura, así que los sabores de temporada son nítidos y ligeros.",
+          "El sazonado es decidido, pero directo y sin artificios.",
+          "La untuosidad de la mantequilla o el tuétano se equilibra con la acidez de los frutos rojos o con notas ahumadas."
+        ],
+        "fr": [
+          "Une cuisine centrée sur le légume, qui garde les saveurs de saison nettes et légères.",
+          "L'assaisonnement est assumé, mais direct et sans chichis.",
+          "La rondeur du beurre ou de la moelle est équilibrée par l'acidité de baies ou des touches fumées."
+        ],
+        "it": [
+          "Una cucina centrata sulle verdure mantiene i sapori di stagione netti e leggeri.",
+          "La sapidità è decisa ma diretta e senza fronzoli.",
+          "La rotondità di burro o midollo è bilanciata dall'acidità dei frutti di bosco o da note affumicate."
+        ],
+        "pt-BR": [
+          "A cozinha centrada nos legumes deixa os sabores da estação nítidos e leves.",
+          "O tempero é seguro, mas direto e sem rodeios.",
+          "A untuosidade da manteiga ou do tutano é equilibrada com a acidez de frutas vermelhas ou toques defumados."
+        ],
+        "de": [
+          "Gemüsebetonte Küche hält die saisonalen Aromen klar und leicht.",
+          "Gewürzt wird selbstbewusst, aber direkt und ohne Umschweife.",
+          "Die Fülle von Butter oder Knochenmark wird durch Beerensäure oder Rauchakzente ausgeglichen."
+        ],
+        "nl": [
+          "Een keuken rond groenten houdt de seizoenssmaken helder en licht.",
+          "De kruiding is zelfverzekerd, maar direct en zonder franje.",
+          "De rijkheid van boter of merg wordt in balans gebracht met het zuur van bessen of rokerige accenten."
+        ],
+        "da": [
+          "Et grøntsagsdrevet køkken holder sæsonens smage klare og lette.",
+          "Krydringen er selvsikker, men direkte og uden dikkedarer.",
+          "Fylden fra smør eller marv afbalanceres med syre fra bær eller røgede accenter."
+        ],
+        "nb": [
+          "Et grønnsaksdrevet kjøkken holder sesongens smaker klare og lette.",
+          "Krydringen er selvsikker, men direkte og uten dikkedarer.",
+          "Fylde fra smør eller marg balanseres med syre fra bær eller røykaktige innslag."
+        ],
+        "sv": [
+          "Ett grönsaksdrivet kök håller säsongens smaker klara och lätta.",
+          "Kryddningen är självsäker men rak och okonstlad.",
+          "Fyllighet från smör eller märg balanseras med syra från bär eller rökiga inslag."
+        ],
+        "fi": [
+          "Kasvisvetoinen ruoka pitää kauden maut kirkkaina ja kevyinä.",
+          "Maustus on itsevarmaa mutta suoraa ja konstailematonta.",
+          "Voin tai ytimen täyteläisyyttä tasapainottaa marjojen happamuus tai savuiset vivahteet."
+        ],
+        "ja": [
+          "野菜が主役の料理で、季節の味がはっきりと軽やか。",
+          "味付けは迷いがないが、率直で飾らない。",
+          "バターや骨髄のコクを、ベリーの酸味や燻した香りで釣り合わせる。"
+        ],
+        "zh-Hans": [
+          "以蔬菜为主的料理，时令味道清晰轻盈。",
+          "调味有把握，但直接、不繁复。",
+          "黄油或骨髓的丰腴，用莓果的酸或烟熏点缀来平衡。"
+        ],
+        "zh-Hant": [
+          "以蔬菜為主的料理，當季味道清楚而輕盈。",
+          "調味有自信，但直接、不繁複。",
+          "奶油或骨髓的濃郁，以莓果的酸或煙燻感平衡。"
+        ],
+        "th": [
+          "ปรุงโดยมีผักเป็นหลัก รสตามฤดูกาลจึงชัดและเบา",
+          "ปรุงรสอย่างมั่นใจ แต่ตรงไปตรงมาและไม่ซับซ้อน",
+          "ความมันของเนยหรือไขกระดูกถูกสมดุลด้วยความเปรี้ยวของเบอร์รีหรือกลิ่นควัน"
+        ],
+        "vi": [
+          "Lấy rau củ làm chính nên vị theo mùa rõ ràng và nhẹ nhàng.",
+          "Nêm nếm tự tin nhưng thẳng thắn, không cầu kỳ.",
+          "Độ béo của bơ hay tủy xương được cân lại bằng vị chua của quả mọng hoặc chút khói."
+        ],
+        "id": [
+          "Masakan yang berpusat pada sayur membuat rasa musiman tetap jelas dan ringan.",
+          "Bumbunya percaya diri, tetapi lugas dan tidak rumit.",
+          "Kekayaan rasa mentega atau sumsum diimbangi asam buah beri atau sentuhan asap."
+        ]
+      },
+      "signature": {
+        "fr": "Menu surprise de saison",
+        "en": "Seasonal surprise menu",
+        "ko": "제철 서프라이즈 코스",
+        "ru": "Сезонное меню-сюрприз",
+        "cs": "Sezonní menu s překvapením",
+        "pl": "Sezonowe menu niespodzianka",
+        "el": "Εποχικό μενού-έκπληξη",
+        "tr": "Mevsimlik sürpriz menü",
+        "es": "Menú sorpresa de temporada",
+        "it": "Menu a sorpresa di stagione",
+        "pt-BR": "Menu surpresa da estação",
+        "de": "Saisonales Überraschungsmenü",
+        "nl": "Seizoensgebonden verrassingsmenu",
+        "da": "Sæsonens overraskelsesmenu",
+        "nb": "Sesongens overraskelsesmeny",
+        "sv": "Säsongens överraskningsmeny",
+        "fi": "Kauden yllätysmenu",
+        "ja": "季節のおまかせコース",
+        "zh-Hans": "时令惊喜套餐",
+        "zh-Hant": "當季驚喜套餐",
+        "th": "เมนูเซอร์ไพรส์ตามฤดูกาล",
+        "vi": "Thực đơn bất ngờ theo mùa",
+        "id": "Menu kejutan musiman"
+      },
+      "sources": [
+        "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
+        "https://www.the50.com/the-list/septime.html",
+        "https://www.timeout.com/paris/en/restaurants/septime"
+      ]
+    }
+  ]
+}

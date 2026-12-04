@@ -1,0 +1,441 @@
+{
+  "city": "rome",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "rome-roscioli",
+      "language": "it",
+      "name": {
+        "it": "Roscioli Salumeria con Cucina",
+        "en": "Roscioli",
+        "ko": "로숄리"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "it": "Cucina romana e salumeria",
+        "en": "Roman pasta and deli",
+        "ko": "로마 파스타 · 살루메리아",
+        "ru": "Римская паста и гастрономия",
+        "cs": "Římské těstoviny a lahůdky",
+        "pl": "Rzymski makaron i delikatesy",
+        "el": "Ρωμαϊκά ζυμαρικά και ντελικατέσεν",
+        "tr": "Roma usulü makarna ve şarküteri",
+        "es": "Pasta romana y charcutería",
+        "fr": "Pâtes romaines et salumeria",
+        "pt-BR": "Massas romanas e salumeria",
+        "de": "Römische Pasta und Feinkost",
+        "nl": "Romeinse pasta en delicatessen",
+        "da": "Romersk pasta og delikatesse",
+        "nb": "Romersk pasta og delikatesse",
+        "sv": "Romersk pasta och delikatess",
+        "fi": "Roomalainen pasta ja herkkukauppa",
+        "ja": "ローマのパスタとデリ",
+        "zh-Hans": "罗马意面与熟食店",
+        "zh-Hant": "羅馬麵食與熟食鋪",
+        "th": "พาสตาโรมันและเดลี",
+        "vi": "Mì Ý kiểu Roma và cửa hàng đồ nguội",
+        "id": "Pasta dan deli Roma"
+      },
+      "symbol": "fork.knife",
+      "address": "Via dei Giubbonari 21, 00186 Roma",
+      "latitude": 41.89422,
+      "longitude": 12.4742602,
+      "family": "noodle",
+      "depth": 4.5,
+      "kick": 3.5,
+      "axes": {
+        "broth": 4.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "크림 없이 달걀과 치즈로 만든 소스가 진하고 매끈하다.",
+          "페코리노의 짠맛과 여러 후추의 알싸함이 또렷하게 올라온다.",
+          "겉은 바삭하고 속은 부드러운 관찰레가 고소한 기름 맛을 더한다."
+        ],
+        "en": [
+          "Made with egg and cheese, no cream, the sauce is rich and silky.",
+          "Salty pecorino and a mix of peppers come through sharply.",
+          "Guanciale, crisp outside and soft inside, adds savory fat."
+        ],
+        "ru": [
+          "Соус готовят на яйцах и сыре, без сливок, он насыщенный и шелковистый.",
+          "Солёный пекорино и смесь перцев звучат резко.",
+          "Гуанчиале, хрустящее снаружи и мягкое внутри, добавляет пикантного жира."
+        ],
+        "cs": [
+          "Omáčka z vajec a sýra, bez smetany, je plná a hedvábná.",
+          "Slané pecorino a směs pepřů se projevují ostře.",
+          "Guanciale, zvenku křupavé a uvnitř měkké, přidává chutný tuk."
+        ],
+        "pl": [
+          "Sos z jajek i sera, bez śmietany, jest pełny i jedwabisty.",
+          "Słone pecorino i mieszanka pieprzu wybrzmiewają ostro.",
+          "Guanciale, chrupiące z zewnątrz i miękkie w środku, dodaje wytrawnego tłuszczu."
+        ],
+        "el": [
+          "Φτιαγμένη με αυγό και τυρί, χωρίς κρέμα, η σάλτσα είναι πλούσια και μεταξένια.",
+          "Το αλμυρό πεκορίνο και ένα μείγμα πιπεριών βγαίνουν έντονα.",
+          "Το γκουαντσάλε, τραγανό απ' έξω και μαλακό μέσα, προσθέτει γευστικό λίπος."
+        ],
+        "tr": [
+          "Krema değil yumurta ve peynirle yapıldığı için sos zengin ve ipeksi.",
+          "Tuzlu pecorino ve karışık biberler keskin biçimde hissediliyor.",
+          "Dışı çıtır, içi yumuşak guanciale lezzetli bir yağ katıyor."
+        ],
+        "es": [
+          "Se hace con huevo y queso, sin nata, y la salsa queda untuosa y sedosa.",
+          "El pecorino salado y una mezcla de pimientas se notan con fuerza.",
+          "El guanciale, crujiente por fuera y tierno por dentro, aporta una grasa sabrosa."
+        ],
+        "fr": [
+          "Faite d'œuf et de fromage, sans crème, la sauce est riche et soyeuse.",
+          "Le pecorino salé et un mélange de poivres ressortent avec mordant.",
+          "Le guanciale, croustillant dehors et fondant dedans, apporte un gras savoureux."
+        ],
+        "it": [
+          "Fatta con uova e formaggio, senza panna, la salsa è ricca e setosa.",
+          "Il pecorino salato e un mix di pepi si sentono in modo netto.",
+          "Il guanciale, croccante fuori e morbido dentro, aggiunge un grasso saporito."
+        ],
+        "pt-BR": [
+          "Feito com ovo e queijo, sem creme, o molho é encorpado e sedoso.",
+          "O pecorino salgado e uma mistura de pimentas aparecem com nitidez.",
+          "O guanciale, crocante por fora e macio por dentro, acrescenta uma gordura saborosa."
+        ],
+        "de": [
+          "Mit Ei und Käse statt Sahne zubereitet, ist die Sauce vollmundig und seidig.",
+          "Salziger Pecorino und eine Pfeffermischung kommen deutlich durch.",
+          "Guanciale, außen knusprig und innen weich, bringt würziges Fett dazu."
+        ],
+        "nl": [
+          "Gemaakt met ei en kaas, zonder room, is de saus vol en zijdezacht.",
+          "Zoute pecorino en een mix van pepers komen scherp door.",
+          "Guanciale, krokant van buiten en zacht vanbinnen, voegt hartig vet toe."
+        ],
+        "da": [
+          "Lavet med æg og ost uden fløde er saucen fyldig og silkeblød.",
+          "Salt pecorino og en blanding af peber træder skarpt frem.",
+          "Guanciale, sprød udenpå og blød indeni, tilføjer krydret fedme."
+        ],
+        "nb": [
+          "Laget med egg og ost, uten fløte, er sausen fyldig og silkemyk.",
+          "Salt pecorino og en blanding av pepper kommer skarpt fram.",
+          "Guanciale, sprø utenpå og myk inni, gir smaksrikt fett."
+        ],
+        "sv": [
+          "Gjord på ägg och ost, utan grädde, är såsen fyllig och sidenlen.",
+          "Salt pecorino och en blandning av peppar kommer fram skarpt.",
+          "Guanciale, krispig utanpå och mjuk inuti, tillför smakrikt fett."
+        ],
+        "fi": [
+          "Kananmunasta ja juustosta ilman kermaa tehty kastike on täyteläinen ja silkkinen.",
+          "Suolainen pecorino ja pippurisekoitus tuntuvat terävinä.",
+          "Ulkoa rapea ja sisältä pehmeä guanciale tuo suolaista rasvaa."
+        ],
+        "ja": [
+          "生クリームを使わず卵とチーズで作るソースは、濃厚でなめらか。",
+          "塩気のあるペコリーノと数種の胡椒がはっきりと効いている。",
+          "外はカリッと中は柔らかいグアンチャーレが、旨みのある脂を加える。"
+        ],
+        "zh-Hans": [
+          "只用蛋和奶酪、不加奶油，酱汁浓郁丝滑。",
+          "咸的佩科里诺奶酪和几种混合胡椒味道鲜明。",
+          "外脆内软的风干猪脸肉添了咸香的油脂。"
+        ],
+        "zh-Hant": [
+          "只用雞蛋和起司、不加鮮奶油，醬汁濃郁滑順。",
+          "鹹的佩科里諾起司和綜合胡椒味道鮮明。",
+          "外脆內軟的醃豬頰肉添上鹹香油脂。"
+        ],
+        "th": [
+          "ใช้ไข่และชีส ไม่ใส่ครีม ซอสจึงเข้มข้นและเนียนลื่น",
+          "เปโกริโนเค็มและพริกไทยหลายชนิดผสมกันให้รสชัดคม",
+          "กวนชาเลกรอบนอกนุ่มใน เพิ่มไขมันรสกลมกล่อม"
+        ],
+        "vi": [
+          "Làm bằng trứng và phô mai, không dùng kem, nên sốt béo và mượt.",
+          "Phô mai pecorino mặn và hỗn hợp tiêu hiện lên sắc nét.",
+          "Guanciale giòn ngoài mềm trong thêm vị mỡ đậm đà."
+        ],
+        "id": [
+          "Dibuat dengan telur dan keju tanpa krim, sausnya kaya dan lembut seperti sutra.",
+          "Pecorino yang asin dan campuran lada terasa tajam.",
+          "Guanciale yang renyah di luar dan lembut di dalam menambah lemak yang gurih."
+        ]
+      },
+      "signature": {
+        "it": "Spaghettone alla carbonara",
+        "en": "Carbonara",
+        "ko": "카르보나라",
+        "ru": "Карбонара",
+        "cs": "Carbonara",
+        "pl": "Carbonara",
+        "el": "Καρμπονάρα",
+        "tr": "Carbonara",
+        "es": "Spaghettone a la carbonara",
+        "fr": "Carbonara",
+        "pt-BR": "Carbonara",
+        "de": "Carbonara",
+        "nl": "Carbonara",
+        "da": "Carbonara",
+        "nb": "Carbonara",
+        "sv": "Carbonara",
+        "fi": "Carbonara",
+        "ja": "カルボナーラ",
+        "zh-Hans": "卡邦尼意面",
+        "zh-Hant": "培根蛋麵",
+        "th": "คาร์โบนารา",
+        "vi": "Carbonara",
+        "id": "Carbonara"
+      },
+      "sources": [
+        "https://guide.michelin.com/it/it/lazio/roma/ristorante/roscioli",
+        "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "https://www.theinfatuation.com/rome/reviews/roscioli"
+      ]
+    },
+    {
+      "id": "rome-armando-al-pantheon",
+      "language": "it",
+      "name": {
+        "it": "Armando al Pantheon",
+        "en": "Armando al Pantheon",
+        "ko": "아르만도 알 판테온"
+      },
+      "city": {
+        "it": "Roma",
+        "en": "Rome",
+        "ko": "로마",
+        "ru": "Рим",
+        "cs": "Řím",
+        "pl": "Rzym",
+        "el": "Ρώμη",
+        "tr": "Roma",
+        "es": "Roma",
+        "fr": "Rome",
+        "pt-BR": "Roma",
+        "de": "Rom",
+        "nl": "Rome",
+        "da": "Rom",
+        "nb": "Roma",
+        "sv": "Rom",
+        "fi": "Rooma",
+        "ja": "ローマ",
+        "zh-Hans": "罗马",
+        "zh-Hant": "羅馬",
+        "th": "โรม",
+        "vi": "Roma",
+        "id": "Roma"
+      },
+      "cuisine": {
+        "it": "Trattoria romana",
+        "en": "Roman trattoria",
+        "ko": "로마식 트라토리아",
+        "ru": "Римская траттория",
+        "cs": "Římská trattoria",
+        "pl": "Rzymska trattoria",
+        "el": "Ρωμαϊκή τρατορία",
+        "tr": "Roma trattoriası",
+        "es": "Trattoria romana",
+        "fr": "Trattoria romaine",
+        "pt-BR": "Trattoria romana",
+        "de": "Römische Trattoria",
+        "nl": "Romeinse trattoria",
+        "da": "Romersk trattoria",
+        "nb": "Romersk trattoria",
+        "sv": "Romersk trattoria",
+        "fi": "Roomalainen trattoria",
+        "ja": "ローマのトラットリア",
+        "zh-Hans": "罗马式家常餐馆",
+        "zh-Hant": "羅馬家常小館",
+        "th": "ทรัตตอเรียโรมัน",
+        "vi": "Quán trattoria kiểu Roma",
+        "id": "Trattoria Roma"
+      },
+      "symbol": "fork.knife",
+      "address": "Salita de' Crescenzi 31, 00186 Roma",
+      "latitude": 41.8990605,
+      "longitude": 12.476199,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "broth": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "관찰레로 만든 소스라 고기 맛이 진하고 짭짤하다.",
+          "굵게 부순 볶은 후추와 넉넉한 페코리노가 맛을 세게 잡는다.",
+          "파스타에 바삭한 관찰레 조각이 붙어 씹는 재미가 있다."
+        ],
+        "en": [
+          "Guanciale-based sauces taste meaty, deep and salty.",
+          "Toasted, coarsely crushed pepper and plenty of pecorino give a firm punch.",
+          "Crisp guanciale bits cling to the pasta for texture."
+        ],
+        "ru": [
+          "Соусы на основе гуанчиале мясные, глубокие и солёные.",
+          "Поджаренный крупно молотый перец и много пекорино дают уверенный удар вкуса.",
+          "Хрустящие кусочки гуанчиале цепляются за пасту и добавляют текстуры."
+        ],
+        "cs": [
+          "Omáčky na bázi guanciale chutnají masitě, hluboce a slaně.",
+          "Opražený, nahrubo drcený pepř a hodně pecorina dávají pevný úder.",
+          "Křupavé kousky guanciale ulpívají na těstovinách a dodávají texturu."
+        ],
+        "pl": [
+          "Sosy na bazie guanciale smakują mięsnie, głęboko i słono.",
+          "Prażony, grubo tłuczony pieprz i dużo pecorino dają solidne uderzenie.",
+          "Chrupiące kawałki guanciale oblepiają makaron i dodają tekstury."
+        ],
+        "el": [
+          "Οι σάλτσες με βάση το γκουαντσάλε έχουν γεύση κρέατος, βαθιά και αλμυρή.",
+          "Το καβουρδισμένο, χοντροκομμένο πιπέρι και το άφθονο πεκορίνο δίνουν σταθερή ένταση.",
+          "Τραγανά κομματάκια γκουαντσάλε κολλούν στα ζυμαρικά και δίνουν υφή."
+        ],
+        "tr": [
+          "Guanciale bazlı soslar etli, derin ve tuzlu.",
+          "Kavrulmuş, iri çekilmiş karabiber ve bol pecorino sıkı bir vuruş veriyor.",
+          "Çıtır guanciale parçaları makarnaya yapışıp doku katıyor."
+        ],
+        "es": [
+          "Las salsas a base de guanciale saben a carne, profundas y saladas.",
+          "La pimienta tostada y molida gruesa y el pecorino abundante dan un golpe firme.",
+          "Los trocitos crujientes de guanciale se pegan a la pasta y dan textura."
+        ],
+        "fr": [
+          "Les sauces à base de guanciale ont un goût de viande profond et salé.",
+          "Un poivre torréfié grossièrement concassé et beaucoup de pecorino donnent du caractère.",
+          "Des morceaux croustillants de guanciale s'accrochent aux pâtes et apportent de la texture."
+        ],
+        "it": [
+          "I sughi a base di guanciale hanno un sapore di carne profondo e sapido.",
+          "Pepe tostato e pestato grosso e abbondante pecorino danno una spinta decisa.",
+          "Pezzetti di guanciale croccante restano attaccati alla pasta e danno consistenza."
+        ],
+        "pt-BR": [
+          "Os molhos à base de guanciale têm sabor de carne profundo e salgado.",
+          "Pimenta-do-reino tostada e moída grosseiramente e bastante pecorino dão um sabor firme.",
+          "Pedacinhos crocantes de guanciale grudam na massa e dão textura."
+        ],
+        "de": [
+          "Saucen auf Guanciale-Basis schmecken fleischig, tief und salzig.",
+          "Gerösteter, grob zerstoßener Pfeffer und reichlich Pecorino geben ordentlich Kraft.",
+          "Knusprige Guanciale-Stückchen haften an der Pasta und sorgen für Biss."
+        ],
+        "nl": [
+          "Sauzen op basis van guanciale smaken vlezig, diep en zout.",
+          "Geroosterde, grof gestoten peper en flink wat pecorino geven een stevige stoot.",
+          "Krokante stukjes guanciale kleven aan de pasta voor textuur."
+        ],
+        "da": [
+          "Saucer med guanciale smager kødfuldt, dybt og salt.",
+          "Ristet, groftstødt peber og rigeligt pecorino giver et fast slag.",
+          "Sprøde stykker guanciale hænger fast i pastaen og giver tekstur."
+        ],
+        "nb": [
+          "Sauser med guanciale smaker kjøttfullt, dypt og salt.",
+          "Ristet, grovknust pepper og rikelig med pecorino gir et fast slag.",
+          "Sprø biter av guanciale henger ved pastaen og gir tekstur."
+        ],
+        "sv": [
+          "Såser på guanciale smakar köttigt, djupt och salt.",
+          "Rostad, grovkrossad peppar och rikligt med pecorino ger en fast smäll.",
+          "Krispiga bitar guanciale fastnar på pastan och ger textur."
+        ],
+        "fi": [
+          "Guancialepohjaiset kastikkeet maistuvat lihaisilta, syviltä ja suolaisilta.",
+          "Paahdettu, karkeaksi rouhittu pippuri ja runsas pecorino antavat napakan iskun.",
+          "Rapeat guancialepalat tarttuvat pastaan ja tuovat suutuntumaa."
+        ],
+        "ja": [
+          "グアンチャーレを使ったソースは肉の味が深く、塩気がある。",
+          "炒って粗く砕いた胡椒とたっぷりのペコリーノが、しっかりした力強さを出す。",
+          "カリッとしたグアンチャーレのかけらがパスタに絡み、食感を添える。"
+        ],
+        "zh-Hans": [
+          "以风干猪脸肉为底的酱汁肉味深沉，偏咸。",
+          "烘过的粗磨胡椒和大量佩科里诺奶酪味道扎实有劲。",
+          "酥脆的猪脸肉碎粘在意面上，添了口感。"
+        ],
+        "zh-Hant": [
+          "以醃豬頰肉為底的醬汁，肉味深厚而鹹。",
+          "烘過的粗粒胡椒和大量佩科里諾起司，味道紮實有勁。",
+          "酥脆的豬頰肉碎黏在麵上，增添口感。"
+        ],
+        "th": [
+          "ซอสที่ใช้กวนชาเลเป็นฐานมีรสเนื้อ ลึก และเค็ม",
+          "พริกไทยคั่วบดหยาบและเปโกริโนเยอะๆ ให้รสหนักแน่น",
+          "กวนชาเลกรอบชิ้นเล็กเกาะเส้นพาสตา เพิ่มสัมผัส"
+        ],
+        "vi": [
+          "Các loại sốt nền guanciale đậm vị thịt, sâu và mặn.",
+          "Tiêu rang giã thô và nhiều pecorino cho vị mạnh rõ ràng.",
+          "Những mẩu guanciale giòn bám vào mì tạo thêm kết cấu."
+        ],
+        "id": [
+          "Saus berbasis guanciale terasa berdaging, dalam, dan asin.",
+          "Lada sangrai yang ditumbuk kasar dan pecorino yang berlimpah memberi rasa yang mantap.",
+          "Potongan guanciale renyah menempel pada pasta untuk tekstur."
+        ]
+      },
+      "signature": {
+        "it": "Rigatoni all'amatriciana",
+        "en": "Rigatoni amatriciana",
+        "ko": "리가토니 아마트리치아나",
+        "ru": "Ригатони аматричана",
+        "cs": "Rigatoni all'amatriciana",
+        "pl": "Rigatoni all'amatriciana",
+        "el": "Ριγκατόνι αματριτσάνα",
+        "tr": "Rigatoni amatriciana",
+        "es": "Rigatoni a la amatriciana",
+        "fr": "Rigatoni all'amatriciana",
+        "pt-BR": "Rigatoni à amatriciana",
+        "de": "Rigatoni all'amatriciana",
+        "nl": "Rigatoni all'amatriciana",
+        "da": "Rigatoni all'amatriciana",
+        "nb": "Rigatoni all'amatriciana",
+        "sv": "Rigatoni all'amatriciana",
+        "fi": "Rigatoni all'amatriciana",
+        "ja": "リガトーニのアマトリチャーナ",
+        "zh-Hans": "阿马特里切酱水管面",
+        "zh-Hant": "阿瑪翠斯麵管",
+        "th": "ริกาโตนีอามาตริชานา",
+        "vi": "Rigatoni amatriciana",
+        "id": "Rigatoni amatriciana"
+      },
+      "sources": [
+        "https://theinfatuation.com/rome/reviews/armando-al-pantheon",
+        "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "https://guide.michelin.com/ch/it/lazio/roma/ristorante/da-armando-al-pantheon",
+        "https://visitrome.com/rome/restaurants/armando-al-pantheon"
+      ]
+    }
+  ]
+}

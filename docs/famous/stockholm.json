@@ -1,0 +1,438 @@
+{
+  "city": "stockholm",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "stockholm-pelikan",
+      "language": "sv",
+      "name": {
+        "sv": "Pelikan",
+        "en": "Pelikan",
+        "ko": "펠리칸"
+      },
+      "city": {
+        "en": "Stockholm",
+        "ko": "스톡홀름",
+        "sv": "Stockholm",
+        "ru": "Стокгольм",
+        "cs": "Stockholm",
+        "pl": "Sztokholm",
+        "el": "Στοκχόλμη",
+        "tr": "Stockholm",
+        "es": "Estocolmo",
+        "fr": "Stockholm",
+        "it": "Stoccolma",
+        "pt-BR": "Estocolmo",
+        "de": "Stockholm",
+        "nl": "Stockholm",
+        "da": "Stockholm",
+        "nb": "Stockholm",
+        "fi": "Tukholma",
+        "ja": "ストックホルム",
+        "zh-Hans": "斯德哥尔摩",
+        "zh-Hant": "斯德哥爾摩",
+        "th": "สตอกโฮล์ม",
+        "vi": "Stockholm",
+        "id": "Stockholm"
+      },
+      "cuisine": {
+        "sv": "Svensk husmanskost",
+        "en": "Swedish home cooking",
+        "ko": "스웨덴 가정식",
+        "ru": "Шведская домашняя кухня",
+        "cs": "Švédská domácí kuchyně",
+        "pl": "Szwedzka kuchnia domowa",
+        "el": "Σουηδική σπιτική κουζίνα",
+        "tr": "İsveç ev yemekleri",
+        "es": "Cocina casera sueca",
+        "fr": "Cuisine familiale suédoise",
+        "it": "Cucina casalinga svedese",
+        "pt-BR": "Comida caseira sueca",
+        "de": "Schwedische Hausmannskost",
+        "nl": "Zweedse huiskeuken",
+        "da": "Svensk husmandskost",
+        "nb": "Svensk husmannskost",
+        "fi": "Ruotsalainen kotiruoka",
+        "ja": "スウェーデンの家庭料理",
+        "zh-Hans": "瑞典家常菜",
+        "zh-Hant": "瑞典家常菜",
+        "th": "อาหารบ้านสวีเดน",
+        "vi": "Món nhà nấu Thụy Điển",
+        "id": "Masakan rumahan Swedia"
+      },
+      "symbol": "fork.knife",
+      "address": "Blekingegatan 40, 116 62 Stockholm",
+      "latitude": 59.3105695,
+      "longitude": 18.0761722,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "손으로 빚은 미트볼은 촘촘하고 꽤 짭짤하다.",
+          "크림 그레이비는 살짝 달고 진득해 버터 맛 매시와 잘 붙는다.",
+          "달콤한 링곤베리와 오이 피클이 짠맛과 기름기를 정리해 준다."
+        ],
+        "en": [
+          "Hand-rolled meatballs are dense and fairly salty.",
+          "The cream gravy is slightly sweet and sticky, clinging to buttery mash.",
+          "Sweet lingonberries and pickled cucumber tidy up the salt and fat."
+        ],
+        "ru": [
+          "Тефтели катают вручную, они плотные и довольно солёные.",
+          "Сливочная подлива чуть сладкая и тягучая и обволакивает масляное пюре.",
+          "Сладкая брусника и маринованные огурцы уравновешивают соль и жир."
+        ],
+        "cs": [
+          "Ručně tvarované masové kuličky jsou husté a dost slané.",
+          "Smetanová omáčka je lehce nasládlá a lepivá a drží se na máslové kaši.",
+          "Sladké brusinky a nakládané okurky srovnají sůl a tuk."
+        ],
+        "pl": [
+          "Ręcznie formowane klopsiki są zbite i dość słone.",
+          "Sos śmietanowy jest lekko słodki i kleisty, oblepia maślane purée.",
+          "Słodkie borówki i ogórki konserwowe porządkują sól i tłuszcz."
+        ],
+        "el": [
+          "Τα κεφτεδάκια, πλασμένα στο χέρι, είναι πυκνά και αρκετά αλμυρά.",
+          "Η σάλτσα κρέμας είναι ελαφρώς γλυκιά και κολλώδης και αγκαλιάζει τον βουτυράτο πουρέ.",
+          "Τα γλυκά βακκίνια και το αγγουράκι τουρσί ισορροπούν το αλάτι και το λίπος."
+        ],
+        "tr": [
+          "Elde yuvarlanan köfteler yoğun ve oldukça tuzlu.",
+          "Kremalı sos hafif tatlı ve yapışkan, tereyağlı patates püresine sarılıyor.",
+          "Tatlı yaban mersini ve salatalık turşusu tuzu ve yağı toparlıyor."
+        ],
+        "es": [
+          "Las albóndigas, hechas a mano, son densas y bastante saladas.",
+          "La salsa de nata es algo dulce y densa, y se pega al puré con mantequilla.",
+          "Los arándanos rojos dulces y el pepino encurtido equilibran la sal y la grasa."
+        ],
+        "fr": [
+          "Les boulettes roulées à la main sont denses et assez salées.",
+          "La sauce à la crème est légèrement sucrée et nappante, et s'accroche à la purée au beurre.",
+          "Les airelles sucrées et le concombre mariné remettent de l'ordre dans le sel et le gras."
+        ],
+        "it": [
+          "Le polpette fatte a mano sono compatte e piuttosto salate.",
+          "Il sugo alla panna è leggermente dolce e denso, e si attacca al purè al burro.",
+          "Mirtilli rossi dolci e cetrioli in salamoia mettono ordine tra sale e grasso."
+        ],
+        "pt-BR": [
+          "As almôndegas enroladas à mão são densas e bem salgadas.",
+          "O molho de creme é levemente doce e grudento, e se agarra ao purê amanteigado.",
+          "As lingonberries doces e o pepino em conserva equilibram o sal e a gordura."
+        ],
+        "de": [
+          "Handgerollte Fleischbällchen sind dicht und recht salzig.",
+          "Die Sahnesauce ist leicht süß und sämig und haftet am buttrigen Püree.",
+          "Süße Preiselbeeren und eingelegte Gurke gleichen Salz und Fett aus."
+        ],
+        "nl": [
+          "Met de hand gerolde gehaktballetjes zijn compact en vrij zout.",
+          "De roomjus is licht zoet en plakkerig en hecht zich aan de boterige puree.",
+          "Zoete vossenbessen en ingelegde komkommer ruimen het zout en vet op."
+        ],
+        "da": [
+          "Håndrullede kødboller er kompakte og ret salte.",
+          "Flødesovsen er let sød og klæbrig og hænger fast i den smøragtige kartoffelmos.",
+          "Søde tyttebær og syltede agurker rydder op i saltet og fedtet."
+        ],
+        "nb": [
+          "Håndrullede kjøttboller er kompakte og ganske salte.",
+          "Fløtesausen er lett søt og klissete og fester seg til den smøraktige potetmosen.",
+          "Søte tyttebær og syltet agurk rydder opp i salt og fett."
+        ],
+        "sv": [
+          "Handrullade köttbullar är kompakta och ganska salta.",
+          "Gräddsåsen är lätt söt och klibbig och fäster vid det smöriga potatismoset.",
+          "Söta lingon och pressgurka rensar upp efter salt och fett."
+        ],
+        "fi": [
+          "Käsin pyöritellyt lihapullat ovat tiiviitä ja melko suolaisia.",
+          "Kermakastike on hieman makea ja tahmea, ja se tarttuu voiseen perunamuusiin.",
+          "Makeat puolukat ja säilötty kurkku siistivät suolan ja rasvan."
+        ],
+        "ja": [
+          "手で丸めたミートボールは身が詰まっていて、塩気はやや強め。",
+          "クリームグレイビーは少し甘く粘りがあり、バターの効いたマッシュポテトに絡む。",
+          "甘いリンゴンベリーときゅうりのピクルスが塩気と脂を整える。"
+        ],
+        "zh-Hans": [
+          "手搓肉丸紧实，偏咸。",
+          "奶油肉汁略甜、略黏，挂在黄油土豆泥上。",
+          "甜的越橘和腌黄瓜收拾了咸和油。"
+        ],
+        "zh-Hant": [
+          "手搓肉丸紮實，鹹度頗足。",
+          "奶油肉汁醬微甜濃稠，裹在奶油馬鈴薯泥上。",
+          "甜越橘和醃黃瓜收拾了鹹味和油膩。"
+        ],
+        "th": [
+          "มีตบอลปั้นมือแน่นและค่อนข้างเค็ม",
+          "เกรวี่ครีมหวานนิดๆ และเหนียวข้น เกาะมันบดเนย",
+          "ลิงกอนเบอร์รีหวานและแตงกวาดองช่วยเก็บความเค็มและความมัน"
+        ],
+        "vi": [
+          "Thịt viên vo tay chắc và khá mặn.",
+          "Sốt kem hơi ngọt và sánh, bám vào khoai tây nghiền bơ.",
+          "Quả lingonberry ngọt và dưa chuột muối làm gọn vị mặn và béo."
+        ],
+        "id": [
+          "Bakso yang dibentuk tangan padat dan cukup asin.",
+          "Saus krimnya sedikit manis dan lengket, menempel pada kentang tumbuk bermentega.",
+          "Lingonberry yang manis dan acar mentimun merapikan asin dan lemaknya."
+        ]
+      },
+      "signature": {
+        "sv": "Köttbullar med gräddsås och lingon",
+        "en": "Swedish meatballs with cream sauce and lingonberries",
+        "ko": "크림소스 미트볼과 링곤베리",
+        "ru": "Шведские тефтели в сливочном соусе с брусникой",
+        "cs": "Švédské masové kuličky se smetanovou omáčkou a brusinkami",
+        "pl": "Szwedzkie klopsiki w sosie śmietanowym z borówkami",
+        "el": "Σουηδικά κεφτεδάκια με σάλτσα κρέμας και βακκίνια",
+        "tr": "Kremalı soslu ve yaban mersinli İsveç köftesi",
+        "es": "Albóndigas suecas con salsa de nata y arándanos rojos",
+        "fr": "Boulettes suédoises, sauce à la crème et airelles",
+        "it": "Polpette svedesi con salsa alla panna e mirtilli rossi",
+        "pt-BR": "Almôndegas suecas com molho de creme e lingonberries",
+        "de": "Schwedische Fleischbällchen mit Sahnesauce und Preiselbeeren",
+        "nl": "Zweedse gehaktballetjes met roomsaus en vossenbessen",
+        "da": "Svenske kødboller med flødesauce og tyttebær",
+        "nb": "Svenske kjøttboller med fløtesaus og tyttebær",
+        "fi": "Lihapullat, kermakastike ja puolukka",
+        "ja": "ミートボールのクリームソース、リンゴンベリー添え",
+        "zh-Hans": "奶油酱瑞典肉丸配越橘",
+        "zh-Hant": "肉丸佐奶油醬與越橘",
+        "th": "มีตบอลสวีเดนกับซอสครีมและลิงกอนเบอร์รี",
+        "vi": "Thịt viên Thụy Điển sốt kem và lingonberry",
+        "id": "Bakso Swedia dengan saus krim dan lingonberry"
+      },
+      "sources": [
+        "https://www.migrationology.com/swedish-food-restaurant-pelikan/",
+        "https://www.timeout.com/stockholm/restaurants/best-stockholm-restaurants-for-meatballs",
+        "https://www.visitstockholm.com/o/pelikan"
+      ]
+    },
+    {
+      "id": "stockholm-ekstedt",
+      "language": "sv",
+      "name": {
+        "sv": "Ekstedt",
+        "en": "Ekstedt",
+        "ko": "엑스테드"
+      },
+      "city": {
+        "en": "Stockholm",
+        "ko": "스톡홀름",
+        "sv": "Stockholm",
+        "ru": "Стокгольм",
+        "cs": "Stockholm",
+        "pl": "Sztokholm",
+        "el": "Στοκχόλμη",
+        "tr": "Stockholm",
+        "es": "Estocolmo",
+        "fr": "Stockholm",
+        "it": "Stoccolma",
+        "pt-BR": "Estocolmo",
+        "de": "Stockholm",
+        "nl": "Stockholm",
+        "da": "Stockholm",
+        "nb": "Stockholm",
+        "fi": "Tukholma",
+        "ja": "ストックホルム",
+        "zh-Hans": "斯德哥尔摩",
+        "zh-Hant": "斯德哥爾摩",
+        "th": "สตอกโฮล์ม",
+        "vi": "Stockholm",
+        "id": "Stockholm"
+      },
+      "cuisine": {
+        "sv": "Nordisk mat över öppen eld",
+        "en": "Nordic open-fire cooking",
+        "ko": "장작불 노르딕 코스",
+        "ru": "Северная кухня на открытом огне",
+        "cs": "Severská kuchyně na otevřeném ohni",
+        "pl": "Nordycka kuchnia na otwartym ogniu",
+        "el": "Σκανδιναβική μαγειρική σε ανοιχτή φωτιά",
+        "tr": "İskandinav açık ateş mutfağı",
+        "es": "Cocina nórdica al fuego de leña",
+        "fr": "Cuisine nordique au feu de bois",
+        "it": "Cucina nordica sul fuoco vivo",
+        "pt-BR": "Cozinha nórdica no fogo a lenha",
+        "de": "Nordische Küche über offenem Feuer",
+        "nl": "Noordse keuken op open vuur",
+        "da": "Nordisk madlavning over åben ild",
+        "nb": "Nordisk matlaging over åpen ild",
+        "fi": "Pohjoismainen avotuliruoka",
+        "ja": "北欧の直火料理",
+        "zh-Hans": "北欧柴火料理",
+        "zh-Hant": "北歐柴火料理",
+        "th": "อาหารนอร์ดิกปรุงบนไฟเปิด",
+        "vi": "Ẩm thực Bắc Âu nấu trên lửa củi",
+        "id": "Masakan api terbuka Nordik"
+      },
+      "symbol": "flame.fill",
+      "address": "Humlegårdsgatan 17, 114 46 Stockholm",
+      "latitude": 59.3367688,
+      "longitude": 18.0747963,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "전기 없이 장작불·화덕으로만 익혀 모든 접시에 연기 향이 짙게 밴다.",
+          "자작나무·건초·노간주로 불 향을 바꿔 가며 재료마다 다른 훈연을 입힌다.",
+          "순록·오리 같은 진한 고기에 비트·허브 소스를 더해 묵직함을 덜어 낸다."
+        ],
+        "en": [
+          "Everything is cooked over wood fire with no electricity, so smoke runs through every plate.",
+          "Birch, hay and juniper vary the smoke from one ingredient to the next.",
+          "Rich meats like reindeer and duck are lifted with beetroot and herb sauces."
+        ],
+        "ru": [
+          "Всё готовят на дровах, без электричества, поэтому дымок проходит через каждое блюдо.",
+          "Берёза, сено и можжевельник меняют характер дыма от продукта к продукту.",
+          "Насыщенное мясо вроде оленины и утки оживляют соусы из свёклы и трав."
+        ],
+        "cs": [
+          "Vše se připravuje na ohni ze dřeva bez elektřiny, takže kouř prostupuje každý talíř.",
+          "Bříza, seno a jalovec mění kouř od jedné suroviny ke druhé.",
+          "Plná masa jako sob a kachnu oživují omáčky z červené řepy a bylinek."
+        ],
+        "pl": [
+          "Wszystko gotuje się na ogniu z drewna, bez prądu, więc dym przewija się przez każdy talerz.",
+          "Brzoza, siano i jałowiec zmieniają charakter dymu w zależności od składnika.",
+          "Bogate mięsa, jak renifer i kaczka, ożywiają sosy z buraków i ziół."
+        ],
+        "el": [
+          "Όλα μαγειρεύονται σε φωτιά από ξύλα χωρίς ρεύμα, έτσι ο καπνός διατρέχει κάθε πιάτο.",
+          "Η σημύδα, το σανό και ο άρκευθος αλλάζουν τον καπνό από υλικό σε υλικό.",
+          "Πλούσια κρέατα, όπως ο τάρανδος και η πάπια, ζωντανεύουν με σάλτσες παντζαριού και μυρωδικών."
+        ],
+        "tr": [
+          "Her şey elektrik kullanılmadan odun ateşinde pişiyor, bu yüzden her tabakta duman var.",
+          "Huş, saman ve ardıç, dumanı malzemeden malzemeye değiştiriyor.",
+          "Ren geyiği ve ördek gibi zengin etler pancar ve ot soslarıyla canlanıyor."
+        ],
+        "es": [
+          "Todo se cocina con fuego de leña, sin electricidad, así que el humo recorre cada plato.",
+          "El abedul, el heno y el enebro varían el ahumado de un ingrediente a otro.",
+          "Las carnes intensas, como el reno y el pato, se aligeran con salsas de remolacha y hierbas."
+        ],
+        "fr": [
+          "Tout est cuit au feu de bois, sans électricité, si bien que la fumée traverse chaque assiette.",
+          "Bouleau, foin et genévrier font varier la fumée d'un produit à l'autre.",
+          "Les viandes riches comme le renne et le canard sont allégées par des sauces à la betterave et aux herbes."
+        ],
+        "it": [
+          "Tutto è cotto sul fuoco di legna, senza elettricità, quindi il fumo attraversa ogni piatto.",
+          "Betulla, fieno e ginepro cambiano il fumo da un ingrediente all'altro.",
+          "Carni ricche come renna e anatra sono alleggerite da salse di barbabietola ed erbe."
+        ],
+        "pt-BR": [
+          "Tudo é cozido no fogo a lenha, sem eletricidade, então a fumaça atravessa todos os pratos.",
+          "Bétula, feno e zimbro variam a fumaça de um ingrediente para outro.",
+          "Carnes ricas, como rena e pato, ganham leveza com molhos de beterraba e de ervas."
+        ],
+        "de": [
+          "Alles wird ohne Strom über Holzfeuer gegart, daher zieht sich Rauch durch jeden Teller.",
+          "Birke, Heu und Wacholder verändern den Rauch von Zutat zu Zutat.",
+          "Gehaltvolles Fleisch wie Rentier und Ente wird mit Rote-Bete- und Kräutersaucen aufgefrischt."
+        ],
+        "nl": [
+          "Alles wordt zonder elektriciteit op houtvuur bereid, dus rook loopt door elk bord.",
+          "Berk, hooi en jeneverbes laten de rook per ingrediënt verschillen.",
+          "Rijk vlees zoals rendier en eend wordt opgefrist met sauzen van biet en kruiden."
+        ],
+        "da": [
+          "Alt tilberedes over brændeild uden elektricitet, så røgen går igen i hver tallerken.",
+          "Birk, hø og enebær varierer røgen fra råvare til råvare.",
+          "Fyldigt kød som rensdyr og and løftes med saucer af rødbede og krydderurter."
+        ],
+        "nb": [
+          "Alt tilberedes over vedild uten strøm, så røyken går igjen i hver tallerken.",
+          "Bjørk, høy og einer varierer røyken fra råvare til råvare.",
+          "Fyldig kjøtt som reinsdyr og and løftes med sauser av rødbete og urter."
+        ],
+        "sv": [
+          "Allt lagas över vedeld utan elektricitet, så röken går igen i varje tallrik.",
+          "Björk, hö och en varierar röken från råvara till råvara.",
+          "Fylligt kött som ren och anka lyfts med såser på rödbeta och örter."
+        ],
+        "fi": [
+          "Kaikki valmistetaan puutulella ilman sähköä, joten savu kulkee jokaisen annoksen läpi.",
+          "Koivu, heinä ja kataja vaihtelevat savua raaka-aineesta toiseen.",
+          "Täyteläisiä lihoja, kuten poroa ja ankkaa, raikastetaan punajuuri- ja yrttikastikkeilla."
+        ],
+        "ja": [
+          "電気を使わずすべて薪火で調理するので、どの皿にも燻香が通っている。",
+          "白樺、干し草、ジュニパーで、素材ごとに燻香を変える。",
+          "トナカイや鴨のような濃厚な肉を、ビーツやハーブのソースで軽くする。"
+        ],
+        "zh-Hans": [
+          "不用电，全部用柴火烹调，每道菜都带着烟熏。",
+          "桦木、干草和杜松让每种食材的烟熏各不相同。",
+          "驯鹿、鸭这类浓郁的肉用甜菜根和香草酱汁提亮。"
+        ],
+        "zh-Hant": [
+          "全部以柴火烹調、不用電，每道菜都有煙燻味。",
+          "樺木、乾草和杜松讓煙燻味依食材而變化。",
+          "馴鹿、鴨肉這類濃郁的肉，以甜菜根和香草醬汁提味。"
+        ],
+        "th": [
+          "ทุกอย่างปรุงบนไฟฟืนโดยไม่ใช้ไฟฟ้า กลิ่นควันจึงอยู่ในทุกจาน",
+          "ไม้เบิร์ช ฟาง และจูนิเปอร์ เปลี่ยนกลิ่นควันไปตามวัตถุดิบแต่ละอย่าง",
+          "เนื้อเข้มข้นอย่างกวางเรนเดียร์และเป็ดถูกชูรสด้วยซอสบีตรูตและสมุนไพร"
+        ],
+        "vi": [
+          "Mọi thứ nấu trên lửa củi, không dùng điện, nên khói thấm vào từng đĩa.",
+          "Gỗ bạch dương, cỏ khô và cây bách xù thay đổi mùi khói theo từng nguyên liệu.",
+          "Thịt béo như tuần lộc và vịt được làm tươi vị bằng sốt củ dền và thảo mộc."
+        ],
+        "id": [
+          "Semuanya dimasak di atas api kayu tanpa listrik, jadi aroma asap terasa di setiap piring.",
+          "Kayu birch, jerami, dan juniper membuat aroma asapnya berbeda dari satu bahan ke bahan lain.",
+          "Daging yang kaya rasa seperti rusa kutub dan bebek disegarkan dengan saus bit dan daun-daunan."
+        ]
+      },
+      "signature": {
+        "sv": "Enrökt rensadel med rödbetssås",
+        "en": "Juniper-smoked reindeer saddle with beetroot sauce",
+        "ko": "노간주 훈연 순록 등심과 비트 소스",
+        "ru": "Оленье седло, копчённое на можжевельнике, со свекольным соусом",
+        "cs": "Sobí hřbet uzený na jalovci s omáčkou z červené řepy",
+        "pl": "Comber z renifera wędzony jałowcem z sosem z buraków",
+        "el": "Σέλα ταράνδου καπνισμένη με άρκευθο και σάλτσα παντζαριού",
+        "tr": "Pancar soslu, ardıçla tütsülenmiş ren geyiği sırtı",
+        "es": "Lomo de reno ahumado con enebro y salsa de remolacha",
+        "fr": "Selle de renne fumée au genévrier, sauce à la betterave",
+        "it": "Sella di renna affumicata al ginepro con salsa di barbabietola",
+        "pt-BR": "Lombo de rena defumado com zimbro e molho de beterraba",
+        "de": "Mit Wacholder geräucherter Rentierrücken mit Rote-Bete-Sauce",
+        "nl": "Met jeneverbes gerookte rendierrug met bietensaus",
+        "da": "Enebærrøget rensdyrryg med rødbedesauce",
+        "nb": "Einerrøkt reinsdyrsadel med rødbetsaus",
+        "fi": "Katajalla savustettu poronselkä ja punajuurikastike",
+        "ja": "ジュニパーで燻したトナカイの鞍下肉、ビーツソース",
+        "zh-Hans": "杜松烟熏驯鹿脊肉配甜菜根酱",
+        "zh-Hant": "杜松煙燻馴鹿里肌佐甜菜根醬",
+        "th": "สันกวางเรนเดียร์รมควันจูนิเปอร์กับซอสบีตรูต",
+        "vi": "Thăn lưng tuần lộc hun khói bách xù với sốt củ dền",
+        "id": "Punggung rusa kutub asap juniper dengan saus bit"
+      },
+      "sources": [
+        "https://guide.michelin.com/se/en/stockholm-region/stockholm/restaurant/ekstedt",
+        "https://www.timeout.com/stockholm/restaurants/ekstedt",
+        "https://www.stockholm-spirit.com/guides/michelin-stockholm-overview/"
+      ]
+    }
+  ]
+}

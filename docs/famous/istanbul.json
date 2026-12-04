@@ -1,0 +1,439 @@
+{
+  "city": "istanbul",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "istanbul-karakoy-gulluoglu",
+      "language": "tr",
+      "name": {
+        "tr": "Karaköy Güllüoğlu",
+        "en": "Karaköy Güllüoğlu",
+        "ko": "카라쾨이 귈뤼오울루"
+      },
+      "city": {
+        "en": "Istanbul",
+        "ko": "이스탄불",
+        "tr": "İstanbul",
+        "ru": "Стамбул",
+        "cs": "Istanbul",
+        "pl": "Stambuł",
+        "el": "Κωνσταντινούπολη",
+        "es": "Estambul",
+        "fr": "Istanbul",
+        "it": "Istanbul",
+        "pt-BR": "Istambul",
+        "de": "Istanbul",
+        "nl": "Istanbul",
+        "da": "Istanbul",
+        "nb": "Istanbul",
+        "sv": "Istanbul",
+        "fi": "Istanbul",
+        "ja": "イスタンブール",
+        "zh-Hans": "伊斯坦布尔",
+        "zh-Hant": "伊斯坦堡",
+        "th": "อิสตันบูล",
+        "vi": "Istanbul",
+        "id": "Istanbul"
+      },
+      "cuisine": {
+        "tr": "Baklava",
+        "en": "Baklava",
+        "ko": "바클라바",
+        "ru": "Пахлава",
+        "cs": "Baklava",
+        "pl": "Baklawa",
+        "el": "Μπακλαβάς",
+        "es": "Baklava",
+        "fr": "Baklava",
+        "it": "Baklava",
+        "pt-BR": "Baklava",
+        "de": "Baklava",
+        "nl": "Baklava",
+        "da": "Baklava",
+        "nb": "Baklava",
+        "sv": "Baklava",
+        "fi": "Baklava",
+        "ja": "バクラヴァ",
+        "zh-Hans": "果仁蜜饼",
+        "zh-Hant": "果仁蜜餅",
+        "th": "บักลาวา",
+        "vi": "Baklava",
+        "id": "Baklava"
+      },
+      "symbol": "birthday.cake.fill",
+      "address": "Kemankeş Karamustafa Paşa Mah. Kemankeş Cad. No:67, Karaköy, Beyoğlu/İstanbul",
+      "latitude": 41.0248853,
+      "longitude": 28.9809581,
+      "family": "sweet",
+      "depth": 3.5,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 4.5,
+        "heaviness": 3.5,
+        "acidity": 1.0
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "얇은 반죽 겹이 바삭하고, 버터와 시럽으로 윤기가 돌 만큼 촉촉하다.",
+          "선명한 초록 피스타치오가 고소함을 또렷하게 채운다.",
+          "시럽이 진해서 달게 느끼는 사람이 많아 차와 함께 몇 조각씩 먹기 좋다."
+        ],
+        "en": [
+          "Thin layers stay crisp while butter and syrup leave them glossy and moist.",
+          "Bright green pistachio fills it with a clear, nutty richness.",
+          "The syrup is intense and many find it very sweet, so a few pieces with tea is ideal."
+        ],
+        "ru": [
+          "Тонкие слои остаются хрустящими, а масло и сироп делают их блестящими и влажными.",
+          "Ярко-зелёная фисташка наполняет её чистой ореховой насыщенностью.",
+          "Сироп интенсивный, многим пахлава кажется очень сладкой, поэтому идеально взять пару кусочков к чаю."
+        ],
+        "cs": [
+          "Tenké vrstvy zůstávají křupavé, zatímco máslo a sirup je nechávají lesklé a vláčné.",
+          "Jasně zelené pistácie ji plní zřetelnou oříškovou plností.",
+          "Sirup je intenzivní a mnohým připadá velmi sladký, ideální je proto jen pár kousků s čajem."
+        ],
+        "pl": [
+          "Cienkie warstwy ciasta pozostają chrupiące, a masło i syrop czynią je lśniącymi i wilgotnymi.",
+          "Jaskrawozielone pistacje wypełniają ją wyraźną, orzechową pełnią.",
+          "Syrop jest intensywny i wielu uważa ją za bardzo słodką, więc najlepiej zjeść kilka kawałków do herbaty."
+        ],
+        "el": [
+          "Τα λεπτά φύλλα μένουν τραγανά, ενώ το βούτυρο και το σιρόπι τα αφήνουν γυαλιστερά και υγρά.",
+          "Το έντονα πράσινο φιστίκι το γεμίζει με καθαρό πλούτο ξηρών καρπών.",
+          "Το σιρόπι είναι έντονο και πολλοί το βρίσκουν πολύ γλυκό, οπότε λίγα κομμάτια με τσάι είναι το ιδανικό."
+        ],
+        "tr": [
+          "İnce katlar çıtırlığını korurken tereyağı ve şerbet onları parlak ve nemli bırakıyor.",
+          "Parlak yeşil Antep fıstığı belirgin, fındıksı bir zenginlikle dolduruyor.",
+          "Şerbeti yoğun ve çoğu kişiye çok tatlı geliyor; birkaç dilimi çayla yemek ideal."
+        ],
+        "es": [
+          "Las finas capas se mantienen crujientes, mientras la mantequilla y el almíbar las dejan brillantes y jugosas.",
+          "El pistacho verde intenso lo llena de un sabor a fruto seco claro y rico.",
+          "El almíbar es intenso y a muchos les resulta muy dulce, así que lo ideal es tomar unas pocas piezas con té."
+        ],
+        "fr": [
+          "Les fines couches restent croustillantes tandis que le beurre et le sirop les rendent brillantes et moelleuses.",
+          "La pistache d'un vert vif apporte une richesse noisettée bien nette.",
+          "Le sirop est intense et beaucoup le trouvent très sucré : quelques morceaux avec un thé, c'est l'idéal."
+        ],
+        "it": [
+          "Gli strati sottili restano croccanti, mentre burro e sciroppo li rendono lucidi e umidi.",
+          "Il pistacchio verde brillante lo riempie di una ricchezza netta e tostata.",
+          "Lo sciroppo è intenso e molti lo trovano molto dolce, quindi l'ideale è qualche pezzo con il tè."
+        ],
+        "pt-BR": [
+          "As camadas finas continuam crocantes, enquanto a manteiga e a calda as deixam brilhantes e úmidas.",
+          "O pistache verde vivo dá uma riqueza tostada bem nítida.",
+          "A calda é intensa e muita gente acha muito doce, então o ideal são alguns pedaços com chá."
+        ],
+        "de": [
+          "Die dünnen Teigschichten bleiben knusprig, Butter und Sirup machen sie glänzend und saftig.",
+          "Leuchtend grüne Pistazien füllen sie mit klarer, nussiger Fülle.",
+          "Der Sirup ist intensiv und vielen sehr süß, ein paar Stücke zum Tee sind ideal."
+        ],
+        "nl": [
+          "De dunne laagjes blijven krokant, terwijl boter en siroop ze glanzend en sappig maken.",
+          "Felgroene pistache vult het met een heldere, nootachtige rijkheid.",
+          "De siroop is intens en velen vinden het erg zoet, dus een paar stukjes bij de thee is ideaal."
+        ],
+        "da": [
+          "De tynde lag forbliver sprøde, mens smør og sirup gør dem blanke og saftige.",
+          "Klar grøn pistacie fylder den med en tydelig, nøddeagtig fylde.",
+          "Siruppen er intens, og mange synes, den er meget sød, så et par stykker til te er ideelt."
+        ],
+        "nb": [
+          "De tynne lagene holder seg sprø, mens smør og sirup gjør dem blanke og saftige.",
+          "Knallgrønn pistasj fyller den med en klar, nøtteaktig fylde.",
+          "Sirupen er intens, og mange synes den er svært søt, så noen få biter til te er ideelt."
+        ],
+        "sv": [
+          "De tunna lagren förblir krispiga medan smör och sirap gör dem blanka och saftiga.",
+          "Klargrön pistasch fyller den med en tydlig, nötig fyllighet.",
+          "Sirapen är intensiv och många tycker att den är mycket söt, så några bitar till te är idealiskt."
+        ],
+        "fi": [
+          "Ohuet kerrokset pysyvät rapeina, kun taas voi ja siirappi tekevät niistä kiiltäviä ja meheviä.",
+          "Kirkkaanvihreä pistaasi täyttää sen selkeällä, pähkinäisellä täyteläisyydellä.",
+          "Siirappi on voimakasta, ja monen mielestä baklava on hyvin makeaa, joten muutama pala teen kanssa on ihanteellinen."
+        ],
+        "ja": [
+          "薄い層はパリッとしたまま、バターとシロップで艶やかにしっとりしている。",
+          "鮮やかな緑のピスタチオが、はっきりした香ばしいコクで満たす。",
+          "シロップが濃く、とても甘いと感じる人が多いので、お茶と一緒に数切れがちょうどいい。"
+        ],
+        "zh-Hans": [
+          "薄薄的酥皮保持酥脆，黄油和糖浆让它油亮湿润。",
+          "鲜绿的开心果填满其中，坚果香清晰浓郁。",
+          "糖浆很浓，许多人觉得非常甜，配茶吃几块正好。"
+        ],
+        "zh-Hant": [
+          "薄薄的酥皮保持酥脆，奶油和糖漿讓它油亮濕潤。",
+          "翠綠的開心果填滿其中，堅果香清楚而濃郁。",
+          "糖漿濃烈，很多人覺得非常甜，配茶吃幾塊最理想。"
+        ],
+        "th": [
+          "แป้งบางเป็นชั้นยังกรอบ ขณะที่เนยและน้ำเชื่อมทำให้เงาและชุ่ม",
+          "พิสตาชิโอสีเขียวสดเติมความหอมมันที่ชัดเจน",
+          "น้ำเชื่อมเข้มข้น หลายคนว่าหวานมาก กินสองสามชิ้นกับชาจึงลงตัวที่สุด"
+        ],
+        "vi": [
+          "Các lớp vỏ mỏng vẫn giòn, trong khi bơ và siro làm chúng bóng và ẩm.",
+          "Hạt dẻ cười xanh tươi lấp đầy với vị bùi béo rõ ràng.",
+          "Siro rất đậm và nhiều người thấy quá ngọt, nên vài miếng với trà là lý tưởng."
+        ],
+        "id": [
+          "Lapisan tipisnya tetap renyah sementara mentega dan sirup membuatnya mengilap dan lembap.",
+          "Pistachio hijau cerah mengisinya dengan rasa gurih yang jelas.",
+          "Sirupnya pekat dan banyak orang merasa sangat manis, jadi beberapa potong dengan teh adalah yang paling pas."
+        ]
+      },
+      "signature": {
+        "tr": "Fıstıklı baklava",
+        "en": "Pistachio baklava",
+        "ko": "피스타치오 바클라바",
+        "ru": "Фисташковая пахлава",
+        "cs": "Pistáciová baklava",
+        "pl": "Baklawa z pistacjami",
+        "el": "Μπακλαβάς με φιστίκι",
+        "es": "Baklava de pistacho",
+        "fr": "Baklava à la pistache",
+        "it": "Baklava al pistacchio",
+        "pt-BR": "Baklava de pistache",
+        "de": "Pistazien-Baklava",
+        "nl": "Baklava met pistache",
+        "da": "Baklava med pistacie",
+        "nb": "Baklava med pistasj",
+        "sv": "Baklava med pistasch",
+        "fi": "Pistaasibaklava",
+        "ja": "ピスタチオのバクラヴァ",
+        "zh-Hans": "开心果果仁蜜饼",
+        "zh-Hant": "開心果果仁蜜餅",
+        "th": "บักลาวาพิสตาชิโอ",
+        "vi": "Baklava hạt dẻ cười",
+        "id": "Baklava pistachio"
+      },
+      "sources": [
+        "https://www.tripexpert.com/istanbul/restaurants/karakoy-gulluoglu",
+        "https://yemek.com/avrupa-yakasinda-en-iyi-baklava-nerede-yenir/"
+      ]
+    },
+    {
+      "id": "istanbul-ciya-sofrasi",
+      "language": "tr",
+      "name": {
+        "tr": "Çiya Sofrası",
+        "en": "Çiya Sofrası",
+        "ko": "치야 소프라스"
+      },
+      "city": {
+        "en": "Istanbul",
+        "ko": "이스탄불",
+        "tr": "İstanbul",
+        "ru": "Стамбул",
+        "cs": "Istanbul",
+        "pl": "Stambuł",
+        "el": "Κωνσταντινούπολη",
+        "es": "Estambul",
+        "fr": "Istanbul",
+        "it": "Istanbul",
+        "pt-BR": "Istambul",
+        "de": "Istanbul",
+        "nl": "Istanbul",
+        "da": "Istanbul",
+        "nb": "Istanbul",
+        "sv": "Istanbul",
+        "fi": "Istanbul",
+        "ja": "イスタンブール",
+        "zh-Hans": "伊斯坦布尔",
+        "zh-Hant": "伊斯坦堡",
+        "th": "อิสตันบูล",
+        "vi": "Istanbul",
+        "id": "Istanbul"
+      },
+      "cuisine": {
+        "tr": "Anadolu yöresel mutfağı",
+        "en": "Regional Anatolian cuisine",
+        "ko": "아나톨리아 향토 요리",
+        "ru": "Региональная анатолийская кухня",
+        "cs": "Regionální anatolská kuchyně",
+        "pl": "Regionalna kuchnia anatolijska",
+        "el": "Τοπική κουζίνα της Ανατολίας",
+        "es": "Cocina regional de Anatolia",
+        "fr": "Cuisine régionale anatolienne",
+        "it": "Cucina regionale anatolica",
+        "pt-BR": "Cozinha regional da Anatólia",
+        "de": "Regionale anatolische Küche",
+        "nl": "Regionale Anatolische keuken",
+        "da": "Regionalt anatolsk køkken",
+        "nb": "Regional anatolsk mat",
+        "sv": "Regional anatolisk mat",
+        "fi": "Anatolian alueellinen keittiö",
+        "ja": "アナトリアの郷土料理",
+        "zh-Hans": "安纳托利亚地方菜",
+        "zh-Hant": "安納托利亞地方料理",
+        "th": "อาหารพื้นถิ่นอานาโตเลีย",
+        "vi": "Ẩm thực vùng miền Anatolia",
+        "id": "Masakan daerah Anatolia"
+      },
+      "symbol": "leaf.fill",
+      "address": "Caferağa Mah. Güneşlibahçe Sok. No:43, Kadıköy, İstanbul",
+      "latitude": 40.9893469,
+      "longitude": 29.0244294,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "지역에서 가져온 낯선 허브와 곡물을 써서 향이 다채롭고 계절마다 맛이 바뀐다.",
+          "석류 당밀을 넣은 가지·렌틸 스튜나 새콤한 수프, 피클이 많아 신맛이 자주 등장한다.",
+          "요거트와 민트가 상큼하게 받치고, 디저트는 견과를 채운 설탕절임 채소처럼 진하게 달다."
+        ],
+        "en": [
+          "Unfamiliar regional herbs and grains make the flavors varied, and the menu shifts with the seasons.",
+          "Sourness appears often, from the pomegranate-molasses eggplant-lentil stew to tart soups and pickles.",
+          "Yogurt and mint add freshness, while desserts like nut-stuffed candied vegetables are intensely sweet."
+        ],
+        "ru": [
+          "Незнакомые региональные травы и крупы делают вкусы разнообразными, а меню меняется по сезонам.",
+          "Кислинка встречается часто: от рагу из баклажанов и чечевицы с гранатовой патокой до кислых супов и солений.",
+          "Йогурт и мята добавляют свежести, а десерты вроде засахаренных овощей с ореховой начинкой очень сладкие."
+        ],
+        "cs": [
+          "Neznámé regionální bylinky a obiloviny dělají chutě pestrými a nabídka se mění podle sezony.",
+          "Kyselost se objevuje často, od dušeného lilku s čočkou a granátovou melasou po kyselé polévky a nakládanou zeleninu.",
+          "Jogurt a máta přidávají svěžest, zatímco dezerty jako kandovaná zelenina plněná ořechy jsou velmi sladké."
+        ],
+        "pl": [
+          "Mało znane regionalne zioła i zboża dają różnorodne smaki, a karta zmienia się z porami roku.",
+          "Kwaśność pojawia się często, od gulaszu z bakłażana i soczewicy z melasą z granatów po kwaskowe zupy i pikle.",
+          "Jogurt i mięta dodają świeżości, a desery, jak kandyzowane warzywa nadziewane orzechami, są intensywnie słodkie."
+        ],
+        "el": [
+          "Άγνωστα τοπικά χόρτα και δημητριακά κάνουν τις γεύσεις ποικίλες, και το μενού αλλάζει με τις εποχές.",
+          "Η ξινάδα εμφανίζεται συχνά, από το στιφάδο μελιτζάνας με φακές και πετιμέζι ροδιού μέχρι τις ξινές σούπες και τα τουρσιά.",
+          "Το γιαούρτι και ο δυόσμος προσθέτουν φρεσκάδα, ενώ επιδόρπια όπως τα ζαχαρωμένα λαχανικά γεμιστά με ξηρούς καρπούς είναι έντονα γλυκά."
+        ],
+        "tr": [
+          "Az bilinen yöresel otlar ve tahıllar tatları çeşitlendiriyor, menü de mevsime göre değişiyor.",
+          "Nar ekşili patlıcan-mercimek yemeğinden ekşi çorbalara ve turşulara kadar ekşilik sık karşılaşılıyor.",
+          "Yoğurt ve nane ferahlık katıyor; cevizle doldurulmuş sebze tatlısı gibi tatlılar ise yoğun biçimde tatlı."
+        ],
+        "es": [
+          "Hierbas y cereales regionales poco conocidos dan sabores variados, y la carta cambia con las estaciones.",
+          "La acidez aparece a menudo, desde el guiso de berenjena y lentejas con melaza de granada hasta las sopas ácidas y los encurtidos.",
+          "El yogur y la menta aportan frescor, mientras que postres como las verduras confitadas rellenas de frutos secos son muy dulces."
+        ],
+        "fr": [
+          "Des herbes et céréales régionales peu connues varient les saveurs, et la carte change avec les saisons.",
+          "L'acidité revient souvent, du ragoût d'aubergine et de lentilles à la mélasse de grenade aux soupes acidulées et aux pickles.",
+          "Le yaourt et la menthe apportent de la fraîcheur, tandis que des desserts comme les légumes confits farcis aux noix sont très sucrés."
+        ],
+        "it": [
+          "Erbe e cereali regionali poco conosciuti rendono i sapori vari, e il menu cambia con le stagioni.",
+          "L'acidità ricorre spesso, dallo stufato di melanzane e lenticchie con melassa di melograno alle zuppe acidule e ai sottaceti.",
+          "Yogurt e menta danno freschezza, mentre dessert come le verdure candite ripiene di frutta secca sono intensamente dolci."
+        ],
+        "pt-BR": [
+          "Ervas e grãos regionais pouco conhecidos deixam os sabores variados, e o cardápio muda com as estações.",
+          "A acidez aparece com frequência, do ensopado de berinjela e lentilha com melaço de romã às sopas ácidas e conservas.",
+          "Iogurte e hortelã trazem frescor, enquanto sobremesas como legumes cristalizados recheados com nozes são intensamente doces."
+        ],
+        "de": [
+          "Unbekannte regionale Kräuter und Getreide machen die Aromen vielfältig, und die Karte wechselt mit den Jahreszeiten.",
+          "Säure taucht oft auf, vom Auberginen-Linsen-Eintopf mit Granatapfelsirup bis zu sauren Suppen und Eingelegtem.",
+          "Joghurt und Minze bringen Frische, Desserts wie mit Nüssen gefülltes kandiertes Gemüse sind dagegen intensiv süß."
+        ],
+        "nl": [
+          "Onbekende regionale kruiden en granen maken de smaken gevarieerd, en de kaart wisselt met de seizoenen.",
+          "Zuur komt vaak terug, van de stoofpot van aubergine en linzen met granaatappelmelasse tot zure soepen en ingemaakte groenten.",
+          "Yoghurt en munt geven frisheid, terwijl desserts zoals gekonfijte groenten met notenvulling intens zoet zijn."
+        ],
+        "da": [
+          "Ukendte regionale urter og kornsorter gør smagene varierede, og menuen skifter med årstiderne.",
+          "Syrlighed dukker ofte op, fra gryden med aubergine og linser i granatæblesirup til syrlige supper og pickles.",
+          "Yoghurt og mynte giver friskhed, mens desserter som kandiserede grøntsager fyldt med nødder er intenst søde."
+        ],
+        "nb": [
+          "Ukjente regionale urter og kornsorter gjør smakene varierte, og menyen skifter med årstidene.",
+          "Syrlighet dukker ofte opp, fra gryta med aubergine og linser i granateplesirup til syrlige supper og pickles.",
+          "Yoghurt og mynte gir friskhet, mens desserter som kandiserte grønnsaker fylt med nøtter er intenst søte."
+        ],
+        "sv": [
+          "Okända regionala örter och sädesslag gör smakerna varierade, och menyn skiftar med årstiderna.",
+          "Syrlighet dyker ofta upp, från grytan på aubergine och linser med granatäpplesirap till syrliga soppor och pickles.",
+          "Yoghurt och mynta ger friskhet, medan desserter som kanderade grönsaker fyllda med nötter är intensivt söta."
+        ],
+        "fi": [
+          "Tuntemattomat paikalliset yrtit ja viljat tekevät mauista monipuolisia, ja ruokalista vaihtuu vuodenaikojen mukaan.",
+          "Happamuus toistuu usein, granaattiomenasiirapilla maustetusta munakoiso-linssipadasta happamiin keittoihin ja säilykkeisiin.",
+          "Jogurtti ja minttu tuovat raikkautta, kun taas jälkiruoat, kuten pähkinöillä täytetyt sokeroidut kasvikset, ovat voimakkaan makeita."
+        ],
+        "ja": [
+          "馴染みのない地方のハーブや穀物で味は多彩で、メニューは季節ごとに変わる。",
+          "ザクロ糖蜜を使ったナスとレンズ豆の煮込みから、酸味のあるスープや漬物まで、酸味がよく登場する。",
+          "ヨーグルトとミントが爽やかさを添え、ナッツを詰めた野菜の砂糖煮のようなデザートは強烈に甘い。"
+        ],
+        "zh-Hans": [
+          "不常见的地方香草和谷物让味道多样，菜单随季节变化。",
+          "酸味常常出现，从石榴糖蜜茄子扁豆炖菜到酸汤和腌菜。",
+          "酸奶和薄荷添了清爽，坚果馅蜜饯蔬菜这类甜点则甜得浓烈。"
+        ],
+        "zh-Hant": [
+          "陌生的地方香草和穀物讓味道多變，菜單隨季節更換。",
+          "酸味常出現，從石榴糖蜜茄子扁豆燉菜到酸湯和醃菜。",
+          "優格和薄荷增添清新，而填堅果的蜜漬蔬菜這類甜點則甜得濃烈。"
+        ],
+        "th": [
+          "สมุนไพรและธัญพืชพื้นถิ่นที่ไม่คุ้นเคยทำให้รสหลากหลาย และเมนูเปลี่ยนไปตามฤดูกาล",
+          "ความเปรี้ยวปรากฏบ่อย ตั้งแต่สตูว์มะเขือม่วงถั่วเลนทิลกับกากน้ำทับทิม ไปจนถึงซุปเปรี้ยวและผักดอง",
+          "โยเกิร์ตและมินต์เพิ่มความสดชื่น ส่วนของหวานอย่างผักเชื่อมยัดไส้ถั่วหวานจัด"
+        ],
+        "vi": [
+          "Thảo mộc và ngũ cốc địa phương lạ lẫm làm hương vị đa dạng, thực đơn thay đổi theo mùa.",
+          "Vị chua xuất hiện thường xuyên, từ món cà tím hầm đậu lăng với mật lựu đến súp chua và đồ muối.",
+          "Sữa chua và bạc hà thêm tươi mát, còn tráng miệng như rau củ ngào đường nhồi hạt thì ngọt đậm."
+        ],
+        "id": [
+          "Rempah dan biji-bijian daerah yang jarang dikenal membuat rasanya beragam, dan menunya berganti mengikuti musim.",
+          "Rasa asam sering muncul, dari rebusan terung dan lentil dengan molase delima hingga sup dan acar yang asam.",
+          "Yoghurt dan mint menambah kesegaran, sementara hidangan penutup seperti sayur manisan isi kacang sangat manis."
+        ]
+      },
+      "signature": {
+        "tr": "Mualle",
+        "en": "Mualle (eggplant-lentil stew with pomegranate molasses)",
+        "ko": "무알레 (석류 당밀 가지·렌틸 스튜)",
+        "ru": "Муалле (рагу из баклажанов и чечевицы с гранатовой патокой)",
+        "cs": "Mualle (lilek s čočkou a granátovou melasou)",
+        "pl": "Mualle (gulasz z bakłażana i soczewicy z melasą z granatów)",
+        "el": "Μουαλλέ (στιφάδο μελιτζάνας με φακές και πετιμέζι ροδιού)",
+        "es": "Mualle (guiso de berenjena y lentejas con melaza de granada)",
+        "fr": "Mualle (ragoût d'aubergine et lentilles à la mélasse de grenade)",
+        "it": "Mualle (stufato di melanzane e lenticchie con melassa di melograno)",
+        "pt-BR": "Mualle (ensopado de berinjela e lentilha com melaço de romã)",
+        "de": "Mualle (Auberginen-Linsen-Eintopf mit Granatapfelsirup)",
+        "nl": "Mualle (stoofpot van aubergine en linzen met granaatappelmelasse)",
+        "da": "Mualle (gryde med aubergine og linser i granatæblesirup)",
+        "nb": "Mualle (gryte med aubergine og linser i granateplesirup)",
+        "sv": "Mualle (gryta på aubergine och linser med granatäpplesirap)",
+        "fi": "Mualle (munakoiso-linssipata granaattiomenasiirapilla)",
+        "ja": "ムアッレ（ザクロ糖蜜のナスとレンズ豆の煮込み）",
+        "zh-Hans": "穆阿莱（石榴糖蜜茄子扁豆炖菜）",
+        "zh-Hant": "石榴糖蜜茄子扁豆燉菜",
+        "th": "มูอัลเล (สตูว์มะเขือม่วงถั่วเลนทิลกับกากน้ำทับทิม)",
+        "vi": "Mualle (cà tím hầm đậu lăng với mật lựu)",
+        "id": "Mualle (rebusan terung dan lentil dengan molase delima)"
+      },
+      "sources": [
+        "https://www.timeout.com/istanbul/restaurants/ciya-sofrasi",
+        "https://katieparla.com/ciya-sofrasi/",
+        "https://www.yonder.fr/cityguides/istanbul/restaurants/ciya-sofrasy"
+      ]
+    }
+  ]
+}

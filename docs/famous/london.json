@@ -1,0 +1,436 @@
+{
+  "city": "london",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "london-poppies-fish-and-chips",
+      "language": "en",
+      "name": {
+        "en": "Poppies Fish & Chips (Spitalfields)",
+        "ko": "포피스 피시 앤 칩스 (스피탈필즈)"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던",
+        "ru": "Лондон",
+        "cs": "Londýn",
+        "pl": "Londyn",
+        "el": "Λονδίνο",
+        "tr": "Londra",
+        "es": "Londres",
+        "fr": "Londres",
+        "it": "Londra",
+        "pt-BR": "Londres",
+        "de": "London",
+        "nl": "Londen",
+        "da": "London",
+        "nb": "London",
+        "sv": "London",
+        "fi": "Lontoo",
+        "ja": "ロンドン",
+        "zh-Hans": "伦敦",
+        "zh-Hant": "倫敦",
+        "th": "ลอนดอน",
+        "vi": "London",
+        "id": "London"
+      },
+      "cuisine": {
+        "en": "Fish and chips",
+        "ko": "피시 앤 칩스",
+        "ru": "Фиш-энд-чипс",
+        "cs": "Fish and chips",
+        "pl": "Fish and chips",
+        "el": "Fish and chips",
+        "tr": "Fish and chips",
+        "es": "Fish and chips",
+        "fr": "Fish and chips",
+        "it": "Fish and chips",
+        "pt-BR": "Fish and chips",
+        "de": "Fish and Chips",
+        "nl": "Fish and chips",
+        "da": "Fish and chips",
+        "nb": "Fish and chips",
+        "sv": "Fish and chips",
+        "fi": "Fish and chips",
+        "ja": "フィッシュ・アンド・チップス",
+        "zh-Hans": "炸鱼薯条",
+        "zh-Hant": "炸魚薯條",
+        "th": "ฟิชแอนด์ชิปส์",
+        "vi": "Cá và khoai tây chiên",
+        "id": "Fish and chips"
+      },
+      "symbol": "fish.fill",
+      "address": "6-8 Hanbury St, London E1 6QR",
+      "latitude": 51.5203791,
+      "longitude": -0.0644495,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "주문하면 바로 튀겨 튀김옷이 얇고 바삭하며 느끼하지 않다.",
+          "대구 살은 촉촉하고 신선해 담백한 맛이 살아 있다.",
+          "몰트 식초와 으깬 완두콩이 기름진 맛에 산미와 고소함을 더한다."
+        ],
+        "en": [
+          "Fried to order, the batter is thin, crisp and not greasy.",
+          "The cod is moist and fresh, keeping a clean flavor.",
+          "Malt vinegar and mushy peas add tang and earthiness against the fry."
+        ],
+        "ru": [
+          "Рыбу жарят под заказ, кляр тонкий, хрустящий и не жирный.",
+          "Треска сочная и свежая, с чистым вкусом.",
+          "Солодовый уксус и гороховое пюре добавляют к жареному кислинку и землистые ноты."
+        ],
+        "cs": [
+          "Smaží se na objednávku, těstíčko je tenké, křupavé a nemastné.",
+          "Treska je šťavnatá a čerstvá, s čistou chutí.",
+          "Sladový ocet a hrachová kaše přidávají ke smaženému kyselost a zemitost."
+        ],
+        "pl": [
+          "Smażona na zamówienie panierka jest cienka, chrupiąca i nietłusta.",
+          "Dorsz jest soczysty i świeży, zachowuje czysty smak.",
+          "Ocet słodowy i purée z groszku dodają kwaskowości i ziemistości, równoważąc smażenie."
+        ],
+        "el": [
+          "Τηγανίζεται την ώρα της παραγγελίας, και το κουρκούτι είναι λεπτό, τραγανό και όχι λιπαρό.",
+          "Ο μπακαλιάρος είναι ζουμερός και φρέσκος, με καθαρή γεύση.",
+          "Το ξίδι βύνης και ο πουρές αρακά προσθέτουν ξινάδα και γήινη γεύση απέναντι στο τηγανητό."
+        ],
+        "tr": [
+          "Siparişe göre kızartılıyor; hamuru ince, çıtır ve yağsız.",
+          "Morina nemli ve taze, temiz tadını koruyor.",
+          "Malt sirkesi ve ezilmiş bezelye kızartmaya ekşilik ve topraksı bir tat katıyor."
+        ],
+        "es": [
+          "Se fríe al momento, con un rebozado fino, crujiente y nada grasiento.",
+          "El bacalao es jugoso y fresco, y mantiene un sabor limpio.",
+          "El vinagre de malta y el puré de guisantes aportan acidez y un toque terroso frente a la fritura."
+        ],
+        "fr": [
+          "Frite à la commande, la pâte est fine, croustillante et pas grasse.",
+          "Le cabillaud est moelleux et frais, avec un goût net.",
+          "Le vinaigre de malt et la purée de petits pois apportent acidité et rondeur face à la friture."
+        ],
+        "it": [
+          "Fritta al momento, la pastella è sottile, croccante e non unta.",
+          "Il merluzzo è umido e fresco e mantiene un sapore pulito.",
+          "L'aceto di malto e la purea di piselli aggiungono acidità e note terrose contro la frittura."
+        ],
+        "pt-BR": [
+          "Frita na hora, a massa é fina, crocante e não fica gordurosa.",
+          "O bacalhau é úmido e fresco e mantém um sabor limpo.",
+          "O vinagre de malte e o purê de ervilhas trazem acidez e um toque terroso contra a fritura."
+        ],
+        "de": [
+          "Frisch auf Bestellung frittiert, ist der Teig dünn, knusprig und nicht fettig.",
+          "Der Kabeljau ist saftig und frisch und schmeckt klar.",
+          "Malzessig und Erbsenpüree bringen Säure und Erdigkeit gegen das Frittierte."
+        ],
+        "nl": [
+          "Op bestelling gefrituurd is het beslag dun, krokant en niet vettig.",
+          "De kabeljauw is sappig en vers en houdt een zuivere smaak.",
+          "Moutazijn en mushy peas geven zuur en aardsheid tegenover het gefrituurde."
+        ],
+        "da": [
+          "Friteret på bestilling er dejen tynd, sprød og ikke fedtet.",
+          "Torsken er saftig og frisk og bevarer en ren smag.",
+          "Malteddike og mushy peas giver syre og jordede toner over for det friterede."
+        ],
+        "nb": [
+          "Frityrstekt på bestilling er røren tynn, sprø og ikke fet.",
+          "Torsken er saftig og fersk og beholder en ren smak.",
+          "Malteddik og mushy peas gir syre og jordtoner mot det frityrstekte."
+        ],
+        "sv": [
+          "Friterad på beställning är smeten tunn, krispig och inte flottig.",
+          "Torsken är saftig och färsk och behåller en ren smak.",
+          "Maltvinäger och mushy peas ger syra och jordighet mot det friterade."
+        ],
+        "fi": [
+          "Tilauksesta friteerattuna taikina on ohut, rapea eikä rasvainen.",
+          "Turska on mehevää ja tuoretta ja säilyttää puhtaan maun.",
+          "Mallasetikka ja hernemuhennos tuovat happamuutta ja maanläheisyyttä friteeratun vastapainoksi."
+        ],
+        "ja": [
+          "注文ごとに揚げるので、衣は薄くカリッとして油っぽくない。",
+          "タラはしっとりと新鮮で、すっきりした味を保っている。",
+          "モルトビネガーとマッシーピーが、揚げ物に酸味と素朴な風味を添える。"
+        ],
+        "zh-Hans": [
+          "现点现炸，面衣薄脆，不油腻。",
+          "鳕鱼湿润新鲜，味道干净。",
+          "麦芽醋和豌豆泥为油炸添了酸味和朴实的豆香。"
+        ],
+        "zh-Hant": [
+          "現點現炸，麵衣薄脆不油膩。",
+          "鱈魚濕潤新鮮，保有乾淨的味道。",
+          "麥芽醋和豌豆泥帶來酸味和樸實的土香，平衡油炸感。"
+        ],
+        "th": [
+          "ทอดตามสั่ง แป้งบาง กรอบ และไม่อมน้ำมัน",
+          "ปลาค็อดชุ่มและสด รสยังสะอาด",
+          "น้ำส้มมอลต์และมัชชีพีส์เพิ่มความเปรี้ยวและรสดินมาตัดของทอด"
+        ],
+        "vi": [
+          "Chiên khi khách gọi nên lớp bột mỏng, giòn và không ngấy dầu.",
+          "Cá tuyết ẩm và tươi, giữ vị thanh.",
+          "Giấm mạch nha và đậu Hà Lan nghiền thêm vị chua và mộc, cân lại món chiên."
+        ],
+        "id": [
+          "Digoreng saat dipesan, balutan tepungnya tipis, renyah, dan tidak berminyak.",
+          "Ikan kodnya lembap dan segar, dengan rasa yang tetap bersih.",
+          "Cuka malt dan mushy peas menambah asam dan rasa membumi untuk mengimbangi gorengan."
+        ]
+      },
+      "signature": {
+        "en": "Cod and chips with mushy peas",
+        "ko": "대구 피시 앤 칩스와 으깬 완두콩",
+        "ru": "Треска с картошкой и гороховым пюре",
+        "cs": "Treska s hranolky a hrachovou kaší",
+        "pl": "Dorsz z frytkami i purée z groszku",
+        "el": "Μπακαλιάρος με πατάτες και πουρέ αρακά",
+        "tr": "Ezme bezelyeli morina ve patates kızartması",
+        "es": "Bacalao con patatas fritas y puré de guisantes",
+        "fr": "Fish and chips de cabillaud et purée de petits pois",
+        "it": "Merluzzo con patatine e purea di piselli",
+        "pt-BR": "Bacalhau com fritas e purê de ervilhas",
+        "de": "Kabeljau mit Pommes und Mushy Peas",
+        "nl": "Kabeljauw met friet en mushy peas",
+        "da": "Torsk med pommes frites og mushy peas",
+        "nb": "Torsk med pommes frites og mushy peas",
+        "sv": "Torsk med pommes och mushy peas",
+        "fi": "Turska ja ranskalaiset hernemuhennoksen kera",
+        "ja": "タラのフィッシュ・アンド・チップス、マッシーピー添え",
+        "zh-Hans": "鳕鱼炸鱼薯条配豌豆泥",
+        "zh-Hant": "鱈魚炸魚薯條佐豌豆泥",
+        "th": "ปลาค็อดทอดกับมันฝรั่งทอดและมัชชีพีส์",
+        "vi": "Cá tuyết, khoai tây chiên và đậu Hà Lan nghiền",
+        "id": "Ikan kod dan kentang goreng dengan mushy peas"
+      },
+      "sources": [
+        "https://theinfatuation.com/london/reviews/poppies-fish-chips",
+        "https://www.hungryonion.org/t/london-fish-and-chips-from-poppies-spitalfields/14192",
+        "https://globetotting.com/poppies-fish-and-chips-london-review/"
+      ]
+    },
+    {
+      "id": "london-st-john",
+      "language": "en",
+      "name": {
+        "en": "St. JOHN (Smithfield)",
+        "ko": "세인트 존 (스미스필드)"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던",
+        "ru": "Лондон",
+        "cs": "Londýn",
+        "pl": "Londyn",
+        "el": "Λονδίνο",
+        "tr": "Londra",
+        "es": "Londres",
+        "fr": "Londres",
+        "it": "Londra",
+        "pt-BR": "Londres",
+        "de": "London",
+        "nl": "Londen",
+        "da": "London",
+        "nb": "London",
+        "sv": "London",
+        "fi": "Lontoo",
+        "ja": "ロンドン",
+        "zh-Hans": "伦敦",
+        "zh-Hant": "倫敦",
+        "th": "ลอนดอน",
+        "vi": "London",
+        "id": "London"
+      },
+      "cuisine": {
+        "en": "British nose-to-tail (Michelin star)",
+        "ko": "영국식 노즈 투 테일 (미쉐린 1스타)",
+        "ru": "Британская кухня «от носа до хвоста» (звезда Michelin)",
+        "cs": "Britská kuchyně celého zvířete (michelinská hvězda)",
+        "pl": "Brytyjska kuchnia nose-to-tail (gwiazdka Michelin)",
+        "el": "Βρετανική κουζίνα nose-to-tail (αστέρι Michelin)",
+        "tr": "İngiliz burundan kuyruğa mutfağı (Michelin yıldızı)",
+        "es": "Cocina británica de casquería (una estrella Michelin)",
+        "fr": "Cuisine britannique « nose to tail » (étoilée Michelin)",
+        "it": "Cucina britannica nose-to-tail (una stella Michelin)",
+        "pt-BR": "Cozinha britânica nose-to-tail (uma estrela Michelin)",
+        "de": "Britische Nose-to-Tail-Küche (Michelin-Stern)",
+        "nl": "Britse nose-to-tail (Michelinster)",
+        "da": "Britisk nose-to-tail (Michelin-stjerne)",
+        "nb": "Britisk nose-to-tail (Michelin-stjerne)",
+        "sv": "Brittisk nose-to-tail (Michelinstjärna)",
+        "fi": "Brittiläinen nose-to-tail (Michelin-tähti)",
+        "ja": "英国のノーズ・トゥ・テイル料理（ミシュラン一つ星）",
+        "zh-Hans": "英式从头吃到尾（米其林一星）",
+        "zh-Hant": "英式從頭吃到尾料理（米其林一星）",
+        "th": "อาหารอังกฤษแบบใช้ทุกส่วน (มิชลิน 1 ดาว)",
+        "vi": "Ẩm thực Anh dùng trọn con vật (sao Michelin)",
+        "id": "Masakan Inggris nose-to-tail (bintang Michelin)"
+      },
+      "symbol": "fork.knife",
+      "address": "26 St John Street, London EC1M 4AY",
+      "latitude": 51.5204809,
+      "longitude": -0.1012748,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 3.0,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "골수·간·혀 같은 내장 부위를 써서 맛이 진하고 묵직하다.",
+          "장식 없이 투박하게 내지만 간은 섬세하게 맞춘다.",
+          "홀스래디시 같은 매운 곁들임이 기름진 맛을 깔끔하게 정리한다."
+        ],
+        "en": [
+          "Bone marrow, liver and tongue give gutsy, heavy flavors.",
+          "Plating is plain, but seasoning is handled with care.",
+          "Sharp sides like horseradish clean up the richness."
+        ],
+        "ru": [
+          "Костный мозг, печень и язык дают смелые, тяжёлые вкусы.",
+          "Подача простая, но приправы выверены тщательно.",
+          "Острые гарниры вроде хрена снимают жирность."
+        ],
+        "cs": [
+          "Kostní dřeň, játra a jazyk dávají odvážné, těžké chutě.",
+          "Servírování je prosté, ale dochucení je pečlivé.",
+          "Ostré přílohy jako křen pročistí plnost."
+        ],
+        "pl": [
+          "Szpik, wątróbka i ozór dają wyraziste, ciężkie smaki.",
+          "Podanie jest proste, ale przyprawianie staranne.",
+          "Ostre dodatki, jak chrzan, oczyszczają z tłustości."
+        ],
+        "el": [
+          "Το μεδούλι, το συκώτι και η γλώσσα δίνουν δυναμικές, βαριές γεύσεις.",
+          "Η παρουσίαση είναι απλή, αλλά το καρύκευμα γίνεται με προσοχή.",
+          "Αιχμηρά συνοδευτικά, όπως το χρένο, καθαρίζουν το βάρος."
+        ],
+        "tr": [
+          "Kemik iliği, ciğer ve dil cesur ve ağır tatlar veriyor.",
+          "Sunum sade, ama baharat özenle ayarlanmış.",
+          "Bayır turpu gibi keskin garnitürler ağırlığı temizliyor."
+        ],
+        "es": [
+          "El tuétano, el hígado y la lengua dan sabores rotundos y contundentes.",
+          "La presentación es sencilla, pero el punto de sal se cuida mucho.",
+          "Acompañamientos punzantes, como el rábano picante, limpian la untuosidad."
+        ],
+        "fr": [
+          "Moelle, foie et langue donnent des saveurs franches et puissantes.",
+          "Le dressage est simple, mais l'assaisonnement est soigné.",
+          "Des accompagnements piquants comme le raifort nettoient le gras."
+        ],
+        "it": [
+          "Midollo, fegato e lingua danno sapori decisi e pesanti.",
+          "L'impiattamento è semplice, ma la sapidità è curata.",
+          "Contorni pungenti come il rafano ripuliscono la ricchezza."
+        ],
+        "pt-BR": [
+          "Tutano, fígado e língua dão sabores intensos e pesados.",
+          "A apresentação é simples, mas o tempero é feito com cuidado.",
+          "Acompanhamentos ardidos, como a raiz-forte, limpam a untuosidade."
+        ],
+        "de": [
+          "Knochenmark, Leber und Zunge sorgen für deftige, schwere Aromen.",
+          "Angerichtet wird schlicht, gewürzt aber mit Sorgfalt.",
+          "Scharfe Beilagen wie Meerrettich nehmen der Fülle die Schwere."
+        ],
+        "nl": [
+          "Merg, lever en tong geven stevige, zware smaken.",
+          "De opmaak is eenvoudig, maar de kruiding is met zorg gedaan.",
+          "Scherpe bijgerechten zoals mierikswortel ruimen de rijkheid op."
+        ],
+        "da": [
+          "Benmarv, lever og tunge giver kraftige, tunge smage.",
+          "Anretningen er enkel, men krydringen er omhyggelig.",
+          "Skarpt tilbehør som peberrod rydder op i fedmen."
+        ],
+        "nb": [
+          "Benmarg, lever og tunge gir kraftige, tunge smaker.",
+          "Anretningen er enkel, men krydringen er gjort med omhu.",
+          "Skarpt tilbehør som pepperrot rydder opp i fyldigheten."
+        ],
+        "sv": [
+          "Benmärg, lever och tunga ger kraftiga, tunga smaker.",
+          "Upplägget är enkelt, men kryddningen sköts omsorgsfullt.",
+          "Skarpa tillbehör som pepparrot bryter fylligheten."
+        ],
+        "fi": [
+          "Luuydin, maksa ja kieli antavat rohkeita, raskaita makuja.",
+          "Annokset ovat pelkistettyjä, mutta maustaminen on huolellista.",
+          "Terävät lisukkeet, kuten piparjuuri, keventävät täyteläisyyttä."
+        ],
+        "ja": [
+          "骨髄、レバー、タンが力強く重い味を出す。",
+          "盛り付けは素朴だが、味付けは丁寧に整えられている。",
+          "ホースラディッシュのような鋭い付け合わせが濃厚さをすっきりさせる。"
+        ],
+        "zh-Hans": [
+          "骨髓、肝和牛舌带来浓烈厚重的味道。",
+          "摆盘朴素，调味却很用心。",
+          "辣根这类冲鼻的配菜让浓腻收得干净。"
+        ],
+        "zh-Hant": [
+          "骨髓、肝和舌頭帶來粗獷厚重的味道。",
+          "擺盤樸素，調味卻很用心。",
+          "辣根這類嗆辣配菜能清掉濃膩。"
+        ],
+        "th": [
+          "ไขกระดูก ตับ และลิ้น ให้รสจัดจ้านและหนักแน่น",
+          "การจัดจานเรียบง่าย แต่ปรุงรสอย่างใส่ใจ",
+          "เครื่องเคียงรสฉุนอย่างฮอร์สแรดิชช่วยเก็บความเลี่ยน"
+        ],
+        "vi": [
+          "Tủy xương, gan và lưỡi cho vị mạnh và nặng.",
+          "Trình bày đơn giản nhưng nêm nếm rất cẩn thận.",
+          "Món kèm sắc vị như cải ngựa giúp làm sạch độ béo."
+        ],
+        "id": [
+          "Sumsum tulang, hati, dan lidah memberi rasa yang nendang dan berat.",
+          "Penyajiannya sederhana, tetapi bumbunya diolah dengan cermat.",
+          "Pendamping yang tajam seperti lobak pedas membersihkan rasa berlemak."
+        ]
+      },
+      "signature": {
+        "en": "Roast bone marrow",
+        "ko": "구운 소 골수",
+        "ru": "Запечённый костный мозг",
+        "cs": "Pečená kostní dřeň",
+        "pl": "Pieczony szpik kostny",
+        "el": "Ψητό μεδούλι",
+        "tr": "Fırınlanmış kemik iliği",
+        "es": "Tuétano asado",
+        "fr": "Os à moelle rôti",
+        "it": "Midollo arrosto",
+        "pt-BR": "Tutano assado",
+        "de": "Geröstetes Knochenmark",
+        "nl": "Geroosterd merg",
+        "da": "Ristet benmarv",
+        "nb": "Ovnsstekt benmarg",
+        "sv": "Rostad benmärg",
+        "fi": "Paahdettu luuydin",
+        "ja": "ローストした骨髄",
+        "zh-Hans": "烤牛骨髓",
+        "zh-Hant": "烤牛骨髓",
+        "th": "ไขกระดูกอบ",
+        "vi": "Tủy xương nướng",
+        "id": "Sumsum tulang panggang"
+      },
+      "sources": [
+        "https://guide.michelin.com/gb/en/greater-london/london/restaurant/st-john",
+        "https://www.timeout.com/london/restaurants/st-john"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""유명 식당 JSON 검사 — RestaurantMap/Resources/FamousPlaces/famous-*.json
+"""유명 식당 JSON 검사 — docs/famous/<도시>.json (GitHub Pages 로 나가 앱이 필요할 때 내려받는다)
 
 앱(FamousPlace.swift)이 읽는 꼴과 맞는지, 24개 언어(en-GB 는 en 으로 침)가 다 있는지,
 식당 id · 같은 집이 파일끼리 겹치지 않는지 본다. 문제가 있으면 0 아닌 값으로 끝난다.
@@ -12,7 +12,7 @@ import math
 import os
 import sys
 
-ROOT = os.path.join(os.path.dirname(__file__), "..", "RestaurantMap", "Resources", "FamousPlaces")
+ROOT = os.path.join(os.path.dirname(__file__), "..", "docs", "famous")
 LANGS = ["ko", "en", "ja", "zh-Hans", "zh-Hant", "th", "vi", "id", "es", "fr", "it", "pt-BR",
          "de", "ru", "cs", "pl", "el", "tr", "nl", "da", "nb", "sv", "fi"]
 FAMILY_AXES = {
@@ -48,7 +48,7 @@ def scale(where, field, v):
 
 
 ids, keys = {}, {}
-files = sorted(glob.glob(os.path.join(ROOT, "famous-*.json")))
+files = sorted(f for f in glob.glob(os.path.join(ROOT, "*.json")) if os.path.basename(f) != "index.json")
 total = 0
 for path in files:
     fname = os.path.basename(path)
@@ -115,20 +115,25 @@ for path in files:
         if not str(p.get("symbol", "")).strip():
             err(where, "symbol 없음")
 
-# 근거 장부 — 2026-12-04 부터 조사한 파일은 집마다 근거가 있어야 한다 (scripts/famous-places/research/<슬러그>.json)
-EVIDENCE_FROM = "2026-12-04"
-# 장부가 생기기 전에 사람이 다시 걸러 남긴 집 (research/vet-*.json 에 근거)
-EVIDENCE_EXEMPT = {"hong-kong-lau-sum-kee", "macau-lord-stows-bakery", "macau-tai-lei-loi-kei"}
+# 근거 장부 — 2026-12-04 부터 조사한 집은 근거가 있어야 한다 (scripts/famous-places/research/<슬러그>.json)
 RESEARCH = os.path.join(os.path.dirname(__file__), "famous-places", "research")
+try:
+    LEGACY = set(json.load(open(os.path.join(RESEARCH, "legacy-ids.json"), encoding="utf-8")))
+except Exception:  # noqa: BLE001
+    LEGACY = set()
 for path in files:
     fname = os.path.basename(path)
     try:
         data = json.load(open(path, encoding="utf-8"))
     except Exception:  # noqa: BLE001
         continue
-    if str(data.get("researchedAt", "")) < EVIDENCE_FROM:
-        continue
-    slug = fname[len("famous-"):-len(".json")]
+    slug = fname[:-len(".json")]
+    if data.get("city") != slug:
+        err(fname, f"city 가 파일 이름과 다름: {data.get('city')!r}")
+    c = data.get("center")
+    has_center = isinstance(c, dict) and isinstance(c.get("latitude"), (int, float)) and isinstance(c.get("longitude"), (int, float))
+    if not has_center and not any(p.get("latitude") is not None for p in data.get("places", [])):
+        err(fname, "도시 자리를 알 수 없음 — center {latitude, longitude} 를 넣는다")
     epath = os.path.join(RESEARCH, slug + ".json")
     ev = {}
     if os.path.exists(epath):
@@ -150,7 +155,7 @@ for path in files:
 
     for p in data.get("places", []):
         where = f"{fname} {p.get('id')}"
-        if p.get("id") in EVIDENCE_EXEMPT:
+        if p.get("id") in LEGACY:
             continue
         e = ev.get(p.get("id"))
         if not isinstance(e, dict):

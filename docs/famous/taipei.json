@@ -1,0 +1,436 @@
+{
+  "city": "taipei",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "taipei-fu-hang-soy-milk",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "阜杭豆漿",
+        "en": "Fu Hang Soy Milk",
+        "ko": "푸항더우장"
+      },
+      "city": {
+        "en": "Taipei",
+        "ko": "타이베이",
+        "zh-Hant": "臺北",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei"
+      },
+      "cuisine": {
+        "zh-Hant": "台式早餐",
+        "en": "Taiwanese breakfast",
+        "ko": "대만식 아침",
+        "ru": "Тайваньский завтрак",
+        "cs": "Tchajwanská snídaně",
+        "pl": "Tajwańskie śniadanie",
+        "el": "Ταϊβανέζικο πρωινό",
+        "tr": "Tayvan kahvaltısı",
+        "es": "Desayuno taiwanés",
+        "fr": "Petit-déjeuner taïwanais",
+        "it": "Colazione taiwanese",
+        "pt-BR": "Café da manhã taiwanês",
+        "de": "Taiwanesisches Frühstück",
+        "nl": "Taiwanees ontbijt",
+        "da": "Taiwansk morgenmad",
+        "nb": "Taiwansk frokost",
+        "sv": "Taiwanesisk frukost",
+        "fi": "Taiwanilainen aamiainen",
+        "ja": "台湾の朝ごはん",
+        "zh-Hans": "台式早餐",
+        "th": "อาหารเช้าไต้หวัน",
+        "vi": "Bữa sáng kiểu Đài Loan",
+        "id": "Sarapan Taiwan"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "台北市中正區忠孝東路一段108號2樓（華山市場）",
+      "latitude": 25.04421,
+      "longitude": 121.52477,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "화덕에 구운 두툼한 빵은 겉이 바삭하고 깨와 숯 향이 나며 속은 폭신하다.",
+          "짠 더우장은 식초가 들어가 순두부처럼 몽글해지고, 말린 새우와 짜차이가 짭짤한 감칠맛을 준다.",
+          "단 더우장은 콩 맛이 진하고 고소해 기름진 빵과 짝이 맞는다."
+        ],
+        "en": [
+          "The oven-baked thick flatbread is crisp with sesame and charcoal notes, soft inside.",
+          "Savory soy milk curdles like soft tofu with vinegar, while dried shrimp and pickled mustard add salty umami.",
+          "Sweet soy milk is rich and beany, a good match for the toasty bread."
+        ],
+        "ru": [
+          "Толстая лепёшка из печи хрустит, пахнет кунжутом и углём и мягкая внутри.",
+          "Солёное соевое молоко от уксуса сворачивается, как нежный тофу, а сушёные креветки и маринованная горчица добавляют солёного умами.",
+          "Сладкое соевое молоко густое, с бобовым вкусом, оно хорошо идёт к поджаристой лепёшке."
+        ],
+        "cs": [
+          "Silná placka pečená v peci je křupavá, s tóny sezamu a dřevěného uhlí, uvnitř měkká.",
+          "Slané sójové mléko se octem sráží jako měkké tofu a sušené krevety s nakládanou hořčicí přidávají slanou umami.",
+          "Sladké sójové mléko je plné a fazolové, dobře se hodí k opečenému pečivu."
+        ],
+        "pl": [
+          "Gruby placek pieczony w piecu jest chrupiący, z nutą sezamu i węgla, a w środku miękki.",
+          "Wytrawne mleko sojowe pod wpływem octu ścina się jak miękkie tofu, a suszone krewetki i kiszona gorczyca dodają słonego umami.",
+          "Słodkie mleko sojowe jest pełne i fasolowe, dobrze pasuje do przypieczonego placka."
+        ],
+        "el": [
+          "Η χοντρή πίτα, ψημένη στον φούρνο, είναι τραγανή με νότες σουσαμιού και κάρβουνου και μαλακή μέσα.",
+          "Το αλμυρό γάλα σόγιας πήζει σαν μαλακό τόφου με το ξίδι, ενώ οι αποξηραμένες γαρίδες και το τουρσί μουστάρδας προσθέτουν αλμυρό ούμαμι.",
+          "Το γλυκό γάλα σόγιας είναι πλούσιο με γεύση φασολιού και ταιριάζει καλά με το ψημένο ψωμί."
+        ],
+        "tr": [
+          "Fırında pişen kalın yassı ekmek susam ve kömür notalarıyla çıtır, içi yumuşak.",
+          "Tuzlu soya sütü sirkeyle yumuşak tofu gibi kesiliyor; kurutulmuş karides ve hardal turşusu tuzlu bir umami katıyor.",
+          "Tatlı soya sütü zengin ve fasulye tadında, kızarmış ekmekle iyi gidiyor."
+        ],
+        "es": [
+          "El pan plano grueso, horneado en horno de barro, es crujiente, con notas de sésamo y carbón, y tierno por dentro.",
+          "La leche de soja salada se cuaja con vinagre como un tofu sedoso, y las gambas secas y la mostaza encurtida aportan un umami salado.",
+          "La leche de soja dulce es intensa y sabe a soja, y combina bien con el pan tostado."
+        ],
+        "fr": [
+          "La galette épaisse cuite au four est croustillante, avec des notes de sésame et de braise, et moelleuse dedans.",
+          "Le lait de soja salé caille comme un tofu soyeux grâce au vinaigre, tandis que crevettes séchées et moutarde marinée ajoutent un umami salé.",
+          "Le lait de soja sucré est riche et marqué par le soja, parfait avec le pain grillé."
+        ],
+        "it": [
+          "La focaccia spessa cotta in forno è croccante, con note di sesamo e brace, e morbida dentro.",
+          "Il latte di soia salato con l'aceto si rapprende come un tofu morbido, mentre gamberetti secchi e senape in salamoia aggiungono umami salato.",
+          "Il latte di soia dolce è ricco e sa di soia, perfetto con il pane tostato."
+        ],
+        "pt-BR": [
+          "O pão achatado e grosso assado no forno é crocante, com notas de gergelim e carvão, e macio por dentro.",
+          "O leite de soja salgado coalha com vinagre como tofu macio, enquanto camarão seco e mostarda em conserva trazem um umami salgado.",
+          "O leite de soja doce é encorpado e com sabor de soja, bom par para o pão tostado."
+        ],
+        "de": [
+          "Das im Ofen gebackene dicke Fladenbrot ist knusprig mit Sesam- und Holzkohlenoten und innen weich.",
+          "Herzhafte Sojamilch stockt mit Essig wie weicher Tofu, getrocknete Garnelen und eingelegter Senfkohl geben salziges Umami.",
+          "Süße Sojamilch ist vollmundig und bohnig und passt gut zum röstigen Brot."
+        ],
+        "nl": [
+          "Het in de oven gebakken dikke platbrood is krokant met tonen van sesam en houtskool, en zacht vanbinnen.",
+          "Hartige sojamelk schift met azijn tot iets als zachte tofu, terwijl gedroogde garnaaltjes en ingelegde mosterdgroente zoute umami geven.",
+          "Zoete sojamelk is vol en bonig, een goede partner voor het geroosterde brood."
+        ],
+        "da": [
+          "Det ovnbagte tykke fladbrød er sprødt med toner af sesam og trækul og blødt indeni.",
+          "Salt sojamælk skiller med eddike til noget, der ligner blød tofu, mens tørrede rejer og syltet sennepskål giver salt umami.",
+          "Sød sojamælk er fyldig og bønneagtig og passer godt til det ristede brød."
+        ],
+        "nb": [
+          "Det ovnsbakte tykke flatbrødet er sprøtt med toner av sesam og trekull, og mykt inni.",
+          "Salt soyamelk skiller seg med eddik til noe som minner om myk tofu, mens tørkede reker og syltet sennepskål gir salt umami.",
+          "Søt soyamelk er fyldig og bønneaktig og passer godt til det ristede brødet."
+        ],
+        "sv": [
+          "Det ugnsbakade tjocka tunnbrödet är krispigt med toner av sesam och kol, och mjukt inuti.",
+          "Salt sojamjölk ystar sig med ättika till något som liknar mjuk tofu, medan torkade räkor och inlagd senapskål ger salt umami.",
+          "Söt sojamjölk är fyllig och bönig, en bra match till det rostade brödet."
+        ],
+        "fi": [
+          "Uunissa paistettu paksu rieska on rapea, siinä on seesamin ja hiilen sävyjä, ja sisältä se on pehmeä.",
+          "Suolainen soijamaito juoksettuu etikan kanssa pehmeän tofun kaltaiseksi, ja kuivatut katkaravut ja säilötty sinappikaali tuovat suolaista umamia.",
+          "Makea soijamaito on täyteläistä ja papuista, ja se sopii hyvin paahteisen leivän kanssa."
+        ],
+        "ja": [
+          "窯で焼く厚焼き餅は、ごまと炭の香りでパリッとし、中は柔らかい。",
+          "塩味の豆乳は酢で柔らかい豆腐のように固まり、干しエビと漬物の高菜が塩気と旨みを足す。",
+          "甘い豆乳は濃厚で豆の味がし、香ばしいパンによく合う。"
+        ],
+        "zh-Hans": [
+          "炉烤的厚烧饼外脆，带芝麻和炭火香，里面柔软。",
+          "咸豆浆加醋凝成豆花状，虾皮和榨菜添了咸鲜。",
+          "甜豆浆浓郁有豆香，很配焦香的烧饼。"
+        ],
+        "zh-Hant": [
+          "爐烤的厚餅外層酥脆，帶芝麻與炭火香，內裡柔軟。",
+          "鹹豆漿加醋凝成豆花狀，蝦皮和榨菜帶來鹹鮮。",
+          "甜豆漿濃郁有豆香，很配烤得香脆的餅。"
+        ],
+        "th": [
+          "แป้งหนาอบในเตา กรอบด้วยกลิ่นงาและถ่าน ข้างในนุ่ม",
+          "น้ำเต้าหู้รสเค็มจับตัวเป็นก้อนนุ่มคล้ายเต้าหู้อ่อนด้วยน้ำส้มสายชู กุ้งแห้งและผักกาดดองเพิ่มรสเค็มอูมามิ",
+          "น้ำเต้าหู้หวานเข้มข้นและหอมถั่ว เข้ากับแป้งอบหอมๆ"
+        ],
+        "vi": [
+          "Bánh nướng dày nướng lò giòn, thơm mè và mùi than, bên trong mềm.",
+          "Sữa đậu nành mặn đông lại như tàu hũ non nhờ giấm, tôm khô và cải muối thêm vị mặn đậm.",
+          "Sữa đậu nành ngọt béo và đậm mùi đậu, rất hợp với bánh nướng thơm."
+        ],
+        "id": [
+          "Roti pipih tebal yang dipanggang di oven renyah dengan aroma wijen dan arang, lembut di dalam.",
+          "Susu kedelai asin menggumpal seperti tahu sutra karena cuka, sementara ebi dan sawi asin menambah umami yang asin.",
+          "Susu kedelai manisnya kental dan beraroma kacang, cocok dengan rotinya yang harum panggang."
+        ]
+      },
+      "signature": {
+        "zh-Hant": "厚餅夾蛋",
+        "en": "Thick flatbread with egg",
+        "ko": "허우빙자단 (두꺼운 빵 달걀 샌드)",
+        "ru": "Толстая лепёшка с яйцом",
+        "cs": "Silná placka s vejcem",
+        "pl": "Gruby placek z jajkiem",
+        "el": "Χοντρή πίτα με αυγό",
+        "tr": "Yumurtalı kalın yassı ekmek",
+        "es": "Pan plano grueso con huevo",
+        "fr": "Galette épaisse à l'œuf",
+        "it": "Focaccia spessa con uovo",
+        "pt-BR": "Pão achatado grosso com ovo",
+        "de": "Dickes Fladenbrot mit Ei",
+        "nl": "Dik platbrood met ei",
+        "da": "Tykt fladbrød med æg",
+        "nb": "Tykt flatbrød med egg",
+        "sv": "Tjockt tunnbröd med ägg",
+        "fi": "Paksu rieska ja kananmuna",
+        "ja": "厚焼き餅の卵挟み（厚餅夾蛋）",
+        "zh-Hans": "厚饼夹蛋",
+        "th": "แป้งอบหนาใส่ไข่",
+        "vi": "Bánh nướng dày kẹp trứng",
+        "id": "Roti pipih tebal dengan telur"
+      },
+      "sources": [
+        "https://supertaste.tvbs.com.tw/review/319260",
+        "https://wefuntaiwan.com/?p=6879"
+      ]
+    },
+    {
+      "id": "taipei-din-tai-fung-xinyi-road",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "鼎泰豐 信義路",
+        "en": "Din Tai Fung (Xinyi Road)",
+        "ko": "딘타이펑 신이로점"
+      },
+      "city": {
+        "en": "Taipei",
+        "ko": "타이베이",
+        "zh-Hant": "臺北",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei"
+      },
+      "cuisine": {
+        "zh-Hant": "滬菜・小籠包",
+        "en": "Shanghainese, xiaolongbao",
+        "ko": "상하이 요리·샤오룽바오",
+        "ru": "Шанхайская кухня, сяолунбао",
+        "cs": "Šanghajská kuchyně, xiaolongbao",
+        "pl": "Kuchnia szanghajska, xiaolongbao",
+        "el": "Κουζίνα της Σαγκάης, σιαολονγκμπάο",
+        "tr": "Şanghay mutfağı, xiaolongbao",
+        "es": "Cocina de Shanghái, xiaolongbao",
+        "fr": "Cuisine shanghaïenne, xiaolongbao",
+        "it": "Cucina di Shanghai, xiaolongbao",
+        "pt-BR": "Cozinha de Xangai, xiaolongbao",
+        "de": "Shanghaier Küche, Xiaolongbao",
+        "nl": "Shanghainees, xiaolongbao",
+        "da": "Shanghai-køkken, xiaolongbao",
+        "nb": "Shanghai-mat, xiaolongbao",
+        "sv": "Shanghaikök, xiaolongbao",
+        "fi": "Shanghailainen, xiaolongbao",
+        "ja": "上海料理、小籠包",
+        "zh-Hans": "上海菜·小笼包",
+        "th": "อาหารเซี่ยงไฮ้ เสี่ยวหลงเปา",
+        "vi": "Ẩm thực Thượng Hải, tiểu long bao",
+        "id": "Masakan Shanghai, xiaolongbao"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "台北市大安區信義路二段277號",
+      "latitude": 25.03384,
+      "longitude": 121.53206,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "18번 주름 잡은 피가 아주 얇은데도 국물을 넉넉히 품는다.",
+          "돼지고기와 간장, 술로 맛을 낸 국물은 깔끔하고 순해 고기 맛이 또렷하다.",
+          "생강채와 식초를 곁들이면 새콤함이 기름기를 걷어 내고 맛을 정리한다."
+        ],
+        "en": [
+          "The 18-pleat skin is very thin yet still holds plenty of soup.",
+          "The pork, soy and rice-wine soup is clean and gentle, letting the meat come through.",
+          "Ginger and vinegar add a sour edge that lifts the richness."
+        ],
+        "ru": [
+          "Тесто с 18 складками очень тонкое, но держит много бульона.",
+          "Бульон из свинины, соевого соуса и рисового вина чистый и мягкий, мясо хорошо чувствуется.",
+          "Имбирь и уксус добавляют кислинки и освежают насыщенный вкус."
+        ],
+        "cs": [
+          "Těsto s 18 záhyby je velmi tenké, a přesto udrží hodně vývaru.",
+          "Vývar z vepřového, sóji a rýžového vína je čistý a jemný a nechává vyniknout maso.",
+          "Zázvor a ocet přidávají kyselý tón, který plnost odlehčí."
+        ],
+        "pl": [
+          "Ciasto z 18 zakładkami jest bardzo cienkie, a mimo to mieści dużo zupy.",
+          "Zupa z wieprzowiny, sosu sojowego i wina ryżowego jest czysta i łagodna, pozwala wybrzmieć mięsu.",
+          "Imbir i ocet dodają kwaśnego akcentu, który ożywia pełnię smaku."
+        ],
+        "el": [
+          "Το φύλλο με τις 18 πτυχές είναι πολύ λεπτό, αλλά κρατά άφθονη σούπα.",
+          "Η σούπα από χοιρινό, σόγια και κρασί ρυζιού είναι καθαρή και ήπια, αφήνοντας να βγει το κρέας.",
+          "Το τζίντζερ και το ξίδι δίνουν μια ξινή νότα που ελαφραίνει το βάρος."
+        ],
+        "tr": [
+          "18 pilili hamur çok ince olmasına rağmen bol su tutuyor.",
+          "Domuz, soya ve pirinç şarabından yapılan su temiz ve yumuşak, etin tadını öne çıkarıyor.",
+          "Zencefil ve sirke ağırlığı hafifleten ekşi bir dokunuş katıyor."
+        ],
+        "es": [
+          "La masa de 18 pliegues es finísima y aun así retiene mucho caldo.",
+          "El caldo de cerdo, soja y vino de arroz es limpio y suave, y deja que se note la carne.",
+          "El jengibre y el vinagre aportan un punto ácido que aligera la untuosidad."
+        ],
+        "fr": [
+          "La pâte à 18 plis est très fine et retient pourtant beaucoup de bouillon.",
+          "Le bouillon au porc, au soja et au vin de riz est net et doux, laissant passer la viande.",
+          "Le gingembre et le vinaigre apportent une pointe acide qui allège le gras."
+        ],
+        "it": [
+          "La sfoglia con 18 pieghe è sottilissima ma contiene comunque molto brodo.",
+          "Il brodo di maiale, soia e vino di riso è pulito e delicato, e lascia emergere la carne.",
+          "Zenzero e aceto aggiungono una nota acida che alleggerisce la ricchezza."
+        ],
+        "pt-BR": [
+          "A massa de 18 dobras é muito fina, mas ainda segura bastante caldo.",
+          "O caldo de porco, shoyu e vinho de arroz é limpo e suave, deixando a carne aparecer.",
+          "Gengibre e vinagre trazem uma acidez que alivia a gordura."
+        ],
+        "de": [
+          "Die Hülle mit 18 Falten ist sehr dünn und hält dennoch reichlich Suppe.",
+          "Die Suppe aus Schweinefleisch, Soja und Reiswein ist klar und sanft und lässt das Fleisch durchkommen.",
+          "Ingwer und Essig bringen eine säuerliche Note, die die Fülle anhebt."
+        ],
+        "nl": [
+          "Het velletje met achttien plooien is heel dun en houdt toch veel soep vast.",
+          "De soep van varkensvlees, soja en rijstwijn is zuiver en zacht, zodat het vlees doorkomt.",
+          "Gember en azijn voegen een zure rand toe die de rijkheid optilt."
+        ],
+        "da": [
+          "Dejen med 18 folder er meget tynd og holder alligevel på masser af suppe.",
+          "Suppen af svinekød, soja og risvin er ren og blid og lader kødet komme igennem.",
+          "Ingefær og eddike tilføjer en syrlig kant, der løfter fylden."
+        ],
+        "nb": [
+          "Deigen med 18 folder er svært tynn, men holder likevel på mye suppe.",
+          "Suppen av svinekjøtt, soya og risvin er ren og mild, så kjøttet kommer fram.",
+          "Ingefær og eddik gir en syrlig kant som løfter fyldigheten."
+        ],
+        "sv": [
+          "Degen med 18 veck är mycket tunn men rymmer ändå gott om soppa.",
+          "Soppan på fläsk, soja och risvin är ren och mild, så köttet kommer fram.",
+          "Ingefära och ättika ger en syrlig kant som lyfter fylligheten."
+        ],
+        "fi": [
+          "Kahdeksantoista laskoksen kuori on hyvin ohut, mutta pitää silti sisällään runsaasti lientä.",
+          "Porsaasta, soijasta ja riisiviinistä tehty liemi on puhdas ja lempeä, joten lihan maku pääsee esiin.",
+          "Inkivääri ja etikka tuovat hapanta reunaa, joka keventää täyteläisyyttä."
+        ],
+        "ja": [
+          "18の襞を寄せた皮はとても薄いのに、スープをたっぷり包んでいる。",
+          "豚肉、醤油、紹興酒のスープはすっきりと穏やかで、肉の味が通る。",
+          "生姜と黒酢の酸味が濃厚さを引き上げる。"
+        ],
+        "zh-Hans": [
+          "十八褶的皮极薄，却依然兜得住满满的汤汁。",
+          "猪肉、酱油和米酒的汤干净温和，肉味清楚。",
+          "姜丝和醋添了酸味，解了油腻。"
+        ],
+        "zh-Hant": [
+          "十八摺的外皮極薄，卻仍包得住滿滿湯汁。",
+          "豬肉、醬油和米酒調成的湯汁乾淨溫和，吃得出肉味。",
+          "薑絲和醋帶來酸味，提振濃郁感。"
+        ],
+        "th": [
+          "แป้ง 18 จีบบางมาก แต่ยังเก็บน้ำซุปไว้ได้เยอะ",
+          "น้ำซุปจากหมู ซีอิ๊ว และเหล้าข้าวสะอาดและนุ่มนวล ให้รสเนื้อออกมา",
+          "ขิงและน้ำส้มสายชูเพิ่มความเปรี้ยวมาตัดความมัน"
+        ],
+        "vi": [
+          "Vỏ bánh 18 nếp gấp rất mỏng nhưng vẫn chứa nhiều nước súp.",
+          "Nước súp từ thịt heo, nước tương và rượu gạo thanh và dịu, để vị thịt hiện rõ.",
+          "Gừng và giấm thêm vị chua giúp bớt ngấy."
+        ],
+        "id": [
+          "Kulit dengan 18 lipatan sangat tipis tetapi tetap menahan banyak kuah.",
+          "Kuah babi, kecap, dan arak berasnya bersih dan lembut, membiarkan rasa daging muncul.",
+          "Jahe dan cuka menambah sentuhan asam yang menyegarkan rasa berlemak."
+        ]
+      },
+      "signature": {
+        "zh-Hant": "小籠包",
+        "en": "Xiaolongbao",
+        "ko": "샤오룽바오",
+        "ru": "Сяолунбао",
+        "cs": "Xiaolongbao",
+        "pl": "Xiaolongbao",
+        "el": "Σιαολονγκμπάο",
+        "tr": "Xiaolongbao",
+        "es": "Xiaolongbao",
+        "fr": "Xiaolongbao",
+        "it": "Xiaolongbao",
+        "pt-BR": "Xiaolongbao",
+        "de": "Xiaolongbao",
+        "nl": "Xiaolongbao",
+        "da": "Xiaolongbao",
+        "nb": "Xiaolongbao",
+        "sv": "Xiaolongbao",
+        "fi": "Xiaolongbao",
+        "ja": "小籠包",
+        "zh-Hans": "小笼包",
+        "th": "เสี่ยวหลงเปา",
+        "vi": "Tiểu long bao",
+        "id": "Xiaolongbao"
+      },
+      "sources": [
+        "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/din-tai-fung-xinyi-road",
+        "https://guide.michelin.com/tw/en/article/dining-out/5-michelin-listed-restaurants-for-xiao-long-bao-in-taipei",
+        "https://andyhayler.com/restaurant/din-tai-fung-xinyi",
+        "https://supertaste.tvbs.com.tw/esg/360513"
+      ]
+    }
+  ]
+}

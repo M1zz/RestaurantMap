@@ -1,0 +1,440 @@
+{
+  "city": "madrid",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "madrid-sobrino-de-botin",
+      "language": "es",
+      "name": {
+        "es": "Sobrino de Botín",
+        "en": "Sobrino de Botín",
+        "ko": "소브리노 데 보틴"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "es": "Asados castellanos",
+        "en": "Castilian roasts",
+        "ko": "카스티야식 화덕 구이",
+        "ru": "Кастильское жаркое",
+        "cs": "Kastilská pečená masa",
+        "pl": "Kastylijskie mięsa pieczone",
+        "el": "Καστιλιάνικα ψητά",
+        "tr": "Kastilya usulü kızartmalar",
+        "fr": "Rôtis castillans",
+        "it": "Arrosti castigliani",
+        "pt-BR": "Assados castelhanos",
+        "de": "Kastilische Braten",
+        "nl": "Castiliaanse braadgerechten",
+        "da": "Castilianske stege",
+        "nb": "Kastiljanske steker",
+        "sv": "Kastilianska stekar",
+        "fi": "Kastilialaiset paistit",
+        "ja": "カスティーリャのロースト料理",
+        "zh-Hans": "卡斯蒂利亚式烤炉料理",
+        "zh-Hant": "卡斯提亞窯烤料理",
+        "th": "อาหารอบแบบกัสติยา",
+        "vi": "Món quay xứ Castilla",
+        "id": "Panggangan khas Kastilia"
+      },
+      "symbol": "flame.fill",
+      "address": "Calle de Cuchilleros, 17, 28005 Madrid",
+      "latitude": 40.4141745,
+      "longitude": -3.707981,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "doneness": 5.0,
+        "fat": 4.0,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "장작 화덕에서 오래 구운 새끼돼지는 껍질이 바삭하고 속살이 촉촉하다.",
+          "고기는 칼 없이 찢어질 만큼 부드럽고 일반 돼지고기보다 가볍다.",
+          "구운 육즙을 끼얹어 내 간은 순하고 고기 맛이 중심이다."
+        ],
+        "en": [
+          "Suckling pig slow-roasted in a wood oven has crisp skin and juicy flesh.",
+          "The meat pulls apart without a knife and tastes lighter than regular pork.",
+          "Roasting juices are spooned over, so seasoning stays mild and meat-forward."
+        ],
+        "ru": [
+          "Поросёнок, медленно запечённый в дровяной печи, с хрустящей кожей и сочным мясом.",
+          "Мясо отделяется без ножа и на вкус легче обычной свинины.",
+          "Его поливают собственным соком, поэтому приправы мягкие и на первом плане мясо."
+        ],
+        "cs": [
+          "Selátko pomalu pečené v peci na dřevo má křupavou kůži a šťavnaté maso.",
+          "Maso se dá rozebrat bez nože a chutná lehčeji než běžné vepřové.",
+          "Přelévá se výpekem, takže dochucení zůstává mírné a vede maso."
+        ],
+        "pl": [
+          "Prosię pieczone powoli w piecu opalanym drewnem ma chrupiącą skórę i soczyste mięso.",
+          "Mięso rozchodzi się bez noża i smakuje lżej niż zwykła wieprzowina.",
+          "Polewa się je sokiem z pieczenia, więc przyprawy pozostają łagodne, a prowadzi mięso."
+        ],
+        "el": [
+          "Το γουρουνόπουλο, ψημένο αργά σε ξυλόφουρνο, έχει τραγανή πέτσα και ζουμερό κρέας.",
+          "Το κρέας ξεκολλά χωρίς μαχαίρι και είναι πιο ελαφρύ από το συνηθισμένο χοιρινό.",
+          "Περιχύνεται με τους χυμούς του ψησίματος, έτσι το καρύκευμα μένει ήπιο και πρωταγωνιστεί το κρέας."
+        ],
+        "tr": [
+          "Odun fırınında yavaşça kızartılan süt domuzunun derisi çıtır, eti sulu.",
+          "Et bıçak gerektirmeden ayrılıyor ve normal domuz etinden daha hafif.",
+          "Kızartma suyu üzerine gezdiriliyor, bu yüzden baharat hafif kalıyor ve öne et çıkıyor."
+        ],
+        "es": [
+          "El cochinillo, asado despacio en horno de leña, tiene la piel crujiente y la carne jugosa.",
+          "La carne se separa sin cuchillo y resulta más ligera que la del cerdo corriente.",
+          "Se riega con su propio jugo de asado, así que el sazonado es suave y manda la carne."
+        ],
+        "fr": [
+          "Le cochon de lait rôti longuement au four à bois a une peau croustillante et une chair juteuse.",
+          "La viande se détache sans couteau et paraît plus légère qu'un porc ordinaire.",
+          "Il est arrosé de son jus de cuisson, l'assaisonnement reste donc doux et centré sur la viande."
+        ],
+        "it": [
+          "Il maialino da latte cotto a lungo nel forno a legna ha la cotenna croccante e la carne succosa.",
+          "La carne si sfalda senza coltello e risulta più leggera del maiale comune.",
+          "Viene irrorato con il fondo di cottura, quindi la sapidità resta delicata e la carne protagonista."
+        ],
+        "pt-BR": [
+          "O leitão assado lentamente no forno a lenha tem pele crocante e carne suculenta.",
+          "A carne se desfaz sem faca e é mais leve que a carne de porco comum.",
+          "O caldo do assado é regado por cima, então o tempero é suave e a carne é a protagonista."
+        ],
+        "de": [
+          "Das langsam im Holzofen gebratene Spanferkel hat knusprige Haut und saftiges Fleisch.",
+          "Das Fleisch lässt sich ohne Messer zerteilen und schmeckt leichter als gewöhnliches Schweinefleisch.",
+          "Der Bratensaft wird darübergelöffelt, so bleibt die Würze mild und das Fleisch im Mittelpunkt."
+        ],
+        "nl": [
+          "Speenvarken, langzaam geroosterd in een houtoven, heeft een krokant vel en sappig vlees.",
+          "Het vlees valt zonder mes uit elkaar en smaakt lichter dan gewoon varkensvlees.",
+          "Het braadvocht wordt eroverheen geschept, dus de kruiding blijft mild en het vlees staat voorop."
+        ],
+        "da": [
+          "Pattegris, langsomt stegt i brændeovn, har sprød svær og saftigt kød.",
+          "Kødet falder fra hinanden uden kniv og smager lettere end almindeligt svinekød.",
+          "Stegesky øses over, så krydringen forbliver mild og kødet i centrum."
+        ],
+        "nb": [
+          "Pattegris, sakte stekt i vedovn, har sprø svor og saftig kjøtt.",
+          "Kjøttet faller fra hverandre uten kniv og smaker lettere enn vanlig svinekjøtt.",
+          "Stekesjyen øses over, så krydringen holdes mild og kjøttet i sentrum."
+        ],
+        "sv": [
+          "Spädgris som långsamt stekts i vedugn har krispig svål och saftigt kött.",
+          "Köttet faller isär utan kniv och smakar lättare än vanligt fläsk.",
+          "Stekskyn öses över, så kryddningen förblir mild och köttet i fokus."
+        ],
+        "fi": [
+          "Puu-uunissa hitaasti paahdetussa maitoporsaassa on rapea kamara ja mehevä liha.",
+          "Liha irtoaa ilman veistä ja maistuu kevyemmältä kuin tavallinen sianliha.",
+          "Paistoliemi lusikoidaan päälle, joten maustus pysyy miedona ja liha pääosassa."
+        ],
+        "ja": [
+          "薪窯でじっくり焼いた子豚は、皮がパリッと身はジューシー。",
+          "ナイフなしでほぐれ、普通の豚肉より軽い味わい。",
+          "焼き汁を回しかけるので、味付けは穏やかで肉の味が前に出る。"
+        ],
+        "zh-Hans": [
+          "柴火炉慢烤的乳猪皮脆肉多汁。",
+          "不用刀就能撕开，比普通猪肉吃起来清淡。",
+          "浇上烤出来的肉汁，调味温和，以肉味为主。"
+        ],
+        "zh-Hant": [
+          "在柴窯裡慢烤的乳豬，外皮酥脆、肉質多汁。",
+          "不用刀就能撕開，味道比一般豬肉清淡。",
+          "淋上烤出來的肉汁，調味溫和，以肉味為主。"
+        ],
+        "th": [
+          "ลูกหมูอบช้าในเตาฟืน หนังกรอบ เนื้อฉ่ำ",
+          "เนื้อแยกได้โดยไม่ต้องใช้มีด และรสเบากว่าหมูทั่วไป",
+          "ราดน้ำที่ออกมาตอนอบ การปรุงรสจึงอ่อนและเน้นรสเนื้อ"
+        ],
+        "vi": [
+          "Heo sữa quay chậm trong lò củi có da giòn và thịt mọng nước.",
+          "Thịt tách ra không cần dao và nhẹ vị hơn thịt heo thường.",
+          "Nước thịt quay được rưới lên nên vị dịu, đề cao thịt."
+        ],
+        "id": [
+          "Babi guling yang dipanggang perlahan di oven kayu bakar berkulit renyah dengan daging yang juicy.",
+          "Dagingnya terurai tanpa pisau dan terasa lebih ringan daripada daging babi biasa.",
+          "Sari panggangannya disiramkan ke atasnya, jadi bumbunya tetap ringan dan rasa daging yang menonjol."
+        ]
+      },
+      "signature": {
+        "es": "Cochinillo asado",
+        "en": "Roast suckling pig",
+        "ko": "새끼돼지 통구이 (코치니요)",
+        "ru": "Запечённый молочный поросёнок",
+        "cs": "Pečené selátko",
+        "pl": "Pieczone prosię",
+        "el": "Ψητό γουρουνόπουλο",
+        "tr": "Fırında süt domuzu",
+        "fr": "Cochon de lait rôti",
+        "it": "Maialino da latte arrosto (cochinillo)",
+        "pt-BR": "Leitão assado (cochinillo)",
+        "de": "Gebratenes Spanferkel (Cochinillo asado)",
+        "nl": "Geroosterd speenvarken",
+        "da": "Helstegt pattegris",
+        "nb": "Helstekt pattegris",
+        "sv": "Helstekt spädgris",
+        "fi": "Paahdettu maitoporsas",
+        "ja": "子豚の丸焼き",
+        "zh-Hans": "烤乳猪",
+        "zh-Hant": "烤乳豬",
+        "th": "หมูหันอบ",
+        "vi": "Heo sữa quay",
+        "id": "Babi guling panggang"
+      },
+      "sources": [
+        "https://ca.news.yahoo.com/ate-oldest-operating-restaurant-planet-130100284.html",
+        "https://www.directoalpaladar.com/viajes/restaurante-antiguo-mundo-esta-madrid-esto-que-se-come-esto-que-cuesta"
+      ]
+    },
+    {
+      "id": "madrid-casa-lucio",
+      "language": "es",
+      "name": {
+        "es": "Casa Lucio",
+        "en": "Casa Lucio",
+        "ko": "카사 루시오"
+      },
+      "city": {
+        "es": "Madrid",
+        "en": "Madrid",
+        "ko": "마드리드",
+        "ru": "Мадрид",
+        "cs": "Madrid",
+        "pl": "Madryt",
+        "el": "Μαδρίτη",
+        "tr": "Madrid",
+        "fr": "Madrid",
+        "it": "Madrid",
+        "pt-BR": "Madri",
+        "de": "Madrid",
+        "nl": "Madrid",
+        "da": "Madrid",
+        "nb": "Madrid",
+        "sv": "Madrid",
+        "fi": "Madrid",
+        "ja": "マドリード",
+        "zh-Hans": "马德里",
+        "zh-Hant": "馬德里",
+        "th": "มาดริด",
+        "vi": "Madrid",
+        "id": "Madrid"
+      },
+      "cuisine": {
+        "es": "Cocina castellana tradicional",
+        "en": "Traditional Castilian",
+        "ko": "카스티야 전통 요리",
+        "ru": "Традиционная кастильская кухня",
+        "cs": "Tradiční kastilská kuchyně",
+        "pl": "Tradycyjna kuchnia kastylijska",
+        "el": "Παραδοσιακή καστιλιάνικη κουζίνα",
+        "tr": "Geleneksel Kastilya mutfağı",
+        "fr": "Cuisine castillane traditionnelle",
+        "it": "Cucina castigliana tradizionale",
+        "pt-BR": "Cozinha castelhana tradicional",
+        "de": "Traditionelle kastilische Küche",
+        "nl": "Traditioneel Castiliaans",
+        "da": "Traditionelt castiliansk",
+        "nb": "Tradisjonelt kastiljansk",
+        "sv": "Traditionellt kastilianskt",
+        "fi": "Perinteinen kastilialainen",
+        "ja": "伝統的なカスティーリャ料理",
+        "zh-Hans": "卡斯蒂利亚传统菜",
+        "zh-Hant": "卡斯提亞傳統料理",
+        "th": "อาหารกัสติยาแบบดั้งเดิม",
+        "vi": "Ẩm thực Castilla truyền thống",
+        "id": "Masakan Kastilia tradisional"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Calle Cava Baja, 35, 28005 Madrid",
+      "latitude": 40.4120917,
+      "longitude": -3.7096742,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "달걀프라이를 감자 위에서 깨뜨려 노른자가 감자에 고루 스민다.",
+          "감자는 낮은 온도에서 천천히 익혀 부드럽고 고소하다.",
+          "하몽을 곁들이면 짭짤한 맛이 더해지고 나머지 요리도 묵직한 가정식이다."
+        ],
+        "en": [
+          "Fried eggs are broken over the potatoes so the yolk soaks through.",
+          "Potatoes are cooked slowly at low heat, soft and nutty.",
+          "Ham on top adds saltiness, and the rest of the menu is hearty home cooking."
+        ],
+        "ru": [
+          "Яичницу разбивают поверх картофеля, и желток пропитывает его.",
+          "Картофель медленно готовят на слабом огне, он мягкий и ореховый.",
+          "Хамон сверху добавляет солёности, а остальное меню это сытная домашняя еда."
+        ],
+        "cs": [
+          "Volská oka se rozbijí na bramborách, takže je žloutek prosákne.",
+          "Brambory se vaří pomalu na mírném ohni, jsou měkké a oříškové.",
+          "Šunka navrchu přidává slanost a zbytek nabídky je sytá domácí kuchyně."
+        ],
+        "pl": [
+          "Jajka sadzone rozbija się na ziemniakach, tak by żółtko w nie wsiąkło.",
+          "Ziemniaki smaży się powoli na małym ogniu, są miękkie i orzechowe.",
+          "Szynka na wierzchu dodaje słoności, a reszta karty to treściwa kuchnia domowa."
+        ],
+        "el": [
+          "Τηγανητά αυγά σπάνε πάνω στις πατάτες, ώστε ο κρόκος να τις ποτίζει.",
+          "Οι πατάτες μαγειρεύονται αργά σε χαμηλή φωτιά, μαλακές και με γεύση ξηρών καρπών.",
+          "Το ζαμπόν από πάνω προσθέτει αλμύρα, και το υπόλοιπο μενού είναι χορταστική σπιτική κουζίνα."
+        ],
+        "tr": [
+          "Sahanda yumurtalar patateslerin üzerinde kırılıyor ve sarısı patatese işliyor.",
+          "Patatesler kısık ateşte yavaşça pişiyor; yumuşak ve fındıksı.",
+          "Üstündeki jambon tuzluluk katıyor; menünün geri kalanı da doyurucu ev yemekleri."
+        ],
+        "es": [
+          "Los huevos fritos se rompen sobre las patatas para que la yema las empape.",
+          "Las patatas se hacen despacio a fuego bajo y quedan tiernas y sabrosas.",
+          "El jamón por encima aporta un punto salado, y el resto de la carta es cocina casera contundente."
+        ],
+        "fr": [
+          "Les œufs au plat sont crevés sur les pommes de terre pour que le jaune les imprègne.",
+          "Les pommes de terre cuisent lentement à feu doux, fondantes et goûteuses.",
+          "Le jambon posé dessus ajoute du sel, et le reste de la carte est une cuisine familiale copieuse."
+        ],
+        "it": [
+          "Le uova fritte vengono rotte sopra le patate, così il tuorlo le impregna.",
+          "Le patate cuociono lentamente a fuoco basso, morbide e dal sapore tostato.",
+          "Il prosciutto sopra aggiunge sapidità, e il resto del menu è cucina casalinga sostanziosa."
+        ],
+        "pt-BR": [
+          "Os ovos fritos são quebrados sobre as batatas, e a gema escorre por elas.",
+          "As batatas são cozidas lentamente em fogo baixo, macias e com sabor tostado.",
+          "O presunto por cima acrescenta sal, e o resto do cardápio é comida caseira farta."
+        ],
+        "de": [
+          "Spiegeleier werden über den Kartoffeln aufgebrochen, sodass das Eigelb einzieht.",
+          "Die Kartoffeln garen langsam bei niedriger Hitze, weich und nussig.",
+          "Schinken obenauf bringt Salz dazu, und auch der Rest der Karte ist deftige Hausmannskost."
+        ],
+        "nl": [
+          "Gebakken eieren worden over de aardappelen gebroken, zodat de dooier erin trekt.",
+          "De aardappelen worden langzaam op laag vuur gegaard, zacht en nootachtig.",
+          "Ham erbovenop voegt zout toe, en de rest van de kaart is stevige huiskeuken."
+        ],
+        "da": [
+          "Spejlæg brydes over kartoflerne, så blommen trækker ned i dem.",
+          "Kartoflerne steges langsomt ved lav varme og bliver bløde og nøddeagtige.",
+          "Skinke på toppen giver salt, og resten af menuen er solid hjemmemad."
+        ],
+        "nb": [
+          "Speilegg brytes over potetene så plommen trekker inn.",
+          "Potetene stekes sakte på lav varme og blir myke og nøtteaktige.",
+          "Skinke på toppen gir salt, og resten av menyen er solid husmannskost."
+        ],
+        "sv": [
+          "Stekta ägg bryts över potatisen så att gulan sugs in.",
+          "Potatisen steks långsamt på låg värme och blir mjuk och nötig.",
+          "Skinka ovanpå ger sälta, och resten av menyn är rejäl husmanskost."
+        ],
+        "fi": [
+          "Paistetut munat rikotaan perunoiden päälle, jolloin keltuainen imeytyy niihin.",
+          "Perunat kypsennetään hitaasti miedolla lämmöllä pehmeiksi ja pähkinäisiksi.",
+          "Päällä oleva kinkku tuo suolaa, ja muu ruokalista on tuhtia kotiruokaa."
+        ],
+        "ja": [
+          "目玉焼きをじゃがいもの上で崩し、黄身を染み込ませる。",
+          "じゃがいもは低温でじっくり火を通し、柔らかく香ばしい。",
+          "上にのせたハムが塩気を加え、ほかの料理もしっかりした家庭料理。"
+        ],
+        "zh-Hans": [
+          "煎蛋在土豆上弄破，让蛋黄渗进去。",
+          "土豆用小火慢慢煮熟，软而香。",
+          "上面的火腿增添咸味，其他菜也都是扎实的家常菜。"
+        ],
+        "zh-Hant": [
+          "煎蛋在馬鈴薯上弄破，讓蛋黃滲進去。",
+          "馬鈴薯以小火慢慢煮熟，軟而香。",
+          "上面的火腿添上鹹味，其他菜色也是飽足的家常料理。"
+        ],
+        "th": [
+          "ไข่ดาวถูกยีลงบนมันฝรั่งให้ไข่แดงซึมทั่ว",
+          "มันฝรั่งทอดช้าด้วยไฟอ่อน นุ่มและหอมมัน",
+          "แฮมด้านบนเพิ่มความเค็ม ส่วนเมนูอื่นเป็นอาหารบ้านที่อิ่มท้อง"
+        ],
+        "vi": [
+          "Trứng chiên được đập vỡ trên khoai tây để lòng đỏ thấm xuống.",
+          "Khoai tây chiên chậm ở lửa nhỏ, mềm và bùi.",
+          "Jamón bên trên thêm vị mặn, phần còn lại của thực đơn là món nhà nấu đầy đặn."
+        ],
+        "id": [
+          "Telur ceplok dipecah di atas kentang sehingga kuning telurnya meresap.",
+          "Kentangnya dimasak perlahan dengan api kecil, lembut dan gurih.",
+          "Ham di atasnya menambah asin, dan menu lainnya masakan rumahan yang mengenyangkan."
+        ]
+      },
+      "signature": {
+        "es": "Huevos estrellados",
+        "en": "Broken eggs over potatoes",
+        "ko": "우에보스 에스트레야도스 (감자 위 달걀)",
+        "ru": "Разбитые яйца на картофеле (уэвос ротос)",
+        "cs": "Rozbitá vejce na bramborách",
+        "pl": "Rozbite jajka na ziemniakach",
+        "el": "Σπασμένα αυγά πάνω σε πατάτες",
+        "tr": "Patates üzerinde kırık yumurta",
+        "fr": "Huevos estrellados (œufs sur pommes de terre)",
+        "it": "Huevos estrellados (uova rotte sulle patate)",
+        "pt-BR": "Huevos estrellados (ovos quebrados sobre batatas)",
+        "de": "Huevos estrellados (Eier auf Kartoffeln)",
+        "nl": "Gebroken eieren op aardappelen",
+        "da": "Knuste æg over kartofler",
+        "nb": "Knuste egg over poteter",
+        "sv": "Krossade ägg över potatis",
+        "fi": "Rikotut munat perunoiden päällä",
+        "ja": "ウエボス・ロトス（じゃがいもの上で崩した目玉焼き）",
+        "zh-Hans": "土豆碎蛋",
+        "zh-Hant": "馬鈴薯碎蛋",
+        "th": "ไข่ดาวยีบนมันฝรั่งทอด",
+        "vi": "Trứng vỡ trên khoai tây",
+        "id": "Telur pecah di atas kentang"
+      },
+      "sources": [
+        "https://www.elespanol.com/cocinillas/reportajes-gastronomicos/20260625/bar-toda-vida-martinez-almeida-cliente-habitual-huevos-patatas-famosos-mundo/1003744298762_0.html",
+        "https://www.madridcitytourism.com/en/points-of-interest/casa-lucio",
+        "https://www.frommers.com/destinations/madrid/restaurants/casa-lucio",
+        "https://www.hola.com/cocina/noticias/20250609836440/mejores-huevos-fritos-con-patatas/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "city": "bangkok",
+  "researchedAt": "2026-12-02",
+  "places": [
+    {
+      "id": "bangkok-jay-fai",
+      "language": "th",
+      "name": {
+        "th": "ร้านเจ๊ไฝ",
+        "en": "Jay Fai",
+        "ko": "제이파이"
+      },
+      "city": {
+        "en": "Bangkok",
+        "ko": "방콕",
+        "th": "กรุงเทพมหานคร",
+        "ru": "Бангкок",
+        "cs": "Bangkok",
+        "pl": "Bangkok",
+        "el": "Μπανγκόκ",
+        "tr": "Bangkok",
+        "es": "Bangkok",
+        "fr": "Bangkok",
+        "it": "Bangkok",
+        "pt-BR": "Bangkok",
+        "de": "Bangkok",
+        "nl": "Bangkok",
+        "da": "Bangkok",
+        "nb": "Bangkok",
+        "sv": "Bangkok",
+        "fi": "Bangkok",
+        "ja": "バンコク",
+        "zh-Hans": "曼谷",
+        "zh-Hant": "曼谷",
+        "vi": "Bangkok",
+        "id": "Bangkok"
+      },
+      "cuisine": {
+        "th": "สตรีทฟู้ด อาหารไทย",
+        "en": "Thai street food",
+        "ko": "태국 길거리 음식",
+        "ru": "Тайская уличная еда",
+        "cs": "Thajské pouliční jídlo",
+        "pl": "Tajskie jedzenie uliczne",
+        "el": "Ταϊλανδέζικο street food",
+        "tr": "Tayland sokak lezzetleri",
+        "es": "Comida callejera tailandesa",
+        "fr": "Cuisine de rue thaïlandaise",
+        "it": "Cibo di strada thailandese",
+        "pt-BR": "Comida de rua tailandesa",
+        "de": "Thailändisches Streetfood",
+        "nl": "Thais straatvoedsel",
+        "da": "Thailandsk gademad",
+        "nb": "Thailandsk gatemat",
+        "sv": "Thailändsk gatumat",
+        "fi": "Thaimaalainen katuruoka",
+        "ja": "タイの屋台料理",
+        "zh-Hans": "泰国街头小吃",
+        "zh-Hant": "泰式街頭小吃",
+        "vi": "Món ăn đường phố Thái",
+        "id": "Jajanan kaki lima Thailand"
+      },
+      "symbol": "flame.fill",
+      "address": "327 ถนนมหาไชย แขวงสำราญราษฎร์ เขตพระนคร กรุงเทพมหานคร 10200",
+      "latitude": 13.75257,
+      "longitude": 100.5047,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "숯불 웍에서 한 접시씩 볶아 면과 달걀에 불향이 짙게 붙는다.",
+          "게살 오믈렛은 겉이 노릇하고 속은 큼직한 게살이 가득해 단맛이 풍성하다.",
+          "드렁큰 누들과 똠얌은 생고추와 허브로 맵고 시게 치고 들어온다."
+        ],
+        "en": [
+          "Each plate is wok-fried over charcoal, leaving a deep smoky char on noodles and egg.",
+          "The crab omelette is golden outside and packed with big, sweet lumps of crab.",
+          "Drunken noodles and tom yum hit hard with fresh chili, herbs and sourness."
+        ],
+        "ru": [
+          "Каждую порцию жарят в воке на углях, и лапша с яйцом получают глубокий дымный привкус.",
+          "Омлет с крабом золотистый снаружи и набит крупными сладкими кусками краба.",
+          "«Пьяная лапша» и том ям бьют сильно: свежий перец чили, травы и кислинка."
+        ],
+        "cs": [
+          "Každý talíř se smaží ve woku nad dřevěným uhlím a nudle i vejce nesou hlubokou kouřovou spáleninu.",
+          "Krabí omeleta je zvenku zlatavá a plná velkých, sladkých kusů krabího masa.",
+          "Drunken noodles a tom yum udeří čerstvým chilli, bylinkami a kyselostí."
+        ],
+        "pl": [
+          "Każdy talerz smaży się w woku nad węglem drzewnym, co zostawia na makaronie i jajku głęboki, dymny posmak przypieczenia.",
+          "Omlet z krabem jest złocisty z zewnątrz i pełen dużych, słodkich kawałków kraba.",
+          "Drunken noodles i tom yum uderzają mocno świeżym chili, ziołami i kwaśnością."
+        ],
+        "el": [
+          "Κάθε πιάτο τηγανίζεται σε γουόκ πάνω από κάρβουνα και αφήνει βαθύ καπνιστό καψάλισμα στα νουντλς και στο αυγό.",
+          "Η ομελέτα καβουριού είναι χρυσαφένια απ' έξω και γεμάτη μεγάλα, γλυκά κομμάτια καβουριού.",
+          "Τα drunken noodles και η τομ γιαμ χτυπούν δυνατά με φρέσκο τσίλι, μυρωδικά και ξινάδα."
+        ],
+        "tr": [
+          "Her tabak kömür ateşinde wokta pişiyor ve erişteyle yumurtada derin, isli bir kavrulmuşluk bırakıyor.",
+          "Yengeçli omletin dışı altın rengi, içi iri ve tatlı yengeç parçalarıyla dolu.",
+          "Drunken noodles ve tom yum taze biber, otlar ve ekşilikle sert vuruyor."
+        ],
+        "es": [
+          "Cada plato se saltea en un wok al carbón, que deja un intenso tostado ahumado en los fideos y el huevo.",
+          "La tortilla de cangrejo es dorada por fuera y va llena de grandes trozos de cangrejo dulce.",
+          "Los drunken noodles y el tom yum pegan fuerte con guindilla fresca, hierbas y acidez."
+        ],
+        "fr": [
+          "Chaque assiette est sautée au wok sur braise, laissant un goût fumé et grillé profond sur les nouilles et l'œuf.",
+          "L'omelette au crabe est dorée dehors et remplie de gros morceaux de crabe sucrés.",
+          "Les drunken noodles et le tom yum frappent fort avec piment frais, herbes et acidité."
+        ],
+        "it": [
+          "Ogni piatto è saltato nel wok sulla brace, lasciando su noodles e uova un profondo sentore di bruciato.",
+          "L'omelette di granchio è dorata fuori e piena di grossi pezzi di granchio dolce.",
+          "I drunken noodles e il tom yum colpiscono forte con peperoncino fresco, erbe e acidità."
+        ],
+        "pt-BR": [
+          "Cada prato é salteado na wok sobre carvão, deixando um tostado defumado intenso no macarrão e no ovo.",
+          "A omelete de caranguejo é dourada por fora e cheia de pedaços grandes e doces de caranguejo.",
+          "O drunken noodles e o tom yum batem forte com pimenta fresca, ervas e acidez."
+        ],
+        "de": [
+          "Jeder Teller wird im Wok über Holzkohle gebraten, was Nudeln und Ei ein tiefes Röstaroma gibt.",
+          "Das Krabbenomelett ist außen goldbraun und voller großer, süßer Krabbenstücke.",
+          "Drunken Noodles und Tom Yum treffen hart mit frischem Chili, Kräutern und Säure."
+        ],
+        "nl": [
+          "Elk bord wordt in een wok boven houtskool gebakken, wat een diepe, rokerige schroeiing op noedels en ei achterlaat.",
+          "De krabomelet is goudbruin van buiten en zit vol grote, zoete stukken krab.",
+          "Drunken noodles en tom yum komen hard aan met verse chili, kruiden en zuur."
+        ],
+        "da": [
+          "Hver tallerken wokkes over trækul og efterlader en dyb, røget svidning på nudler og æg.",
+          "Krabbeomeletten er gylden udenpå og fyldt med store, søde stykker krabbe.",
+          "Drunken noodles og tom yum rammer hårdt med frisk chili, krydderurter og syre."
+        ],
+        "nb": [
+          "Hver tallerken wokes over trekull og gir en dyp, røykaktig svidd smak på nudler og egg.",
+          "Krabbeomeletten er gyllen utenpå og full av store, søte biter krabbe.",
+          "Drunken noodles og tom yum slår hardt med fersk chili, urter og syre."
+        ],
+        "sv": [
+          "Varje tallrik wokas över kol, vilket ger nudlar och ägg en djup, rökig sveda.",
+          "Krabbomeletten är gyllene utanpå och full av stora, söta bitar krabba.",
+          "Drunken noodles och tom yum slår hårt med färsk chili, örter och syra."
+        ],
+        "fi": [
+          "Jokainen annos wokataan hiilillä, mikä jättää nuudeleihin ja munaan syvän, savuisen kärähdyksen.",
+          "Rapuomeletti on ulkoa kullanruskea ja täynnä suuria, makeita rapupaloja.",
+          "Drunken noodles ja tom yum iskevät kovaa tuoreen chilin, yrttien ja happamuuden voimalla."
+        ],
+        "ja": [
+          "一皿ずつ炭火の中華鍋で炒め、麺や卵に深い焦げの香りが残る。",
+          "カニのオムレツは外が黄金色で、甘いカニの身が大きな塊でぎっしり入っている。",
+          "パッキーマオやトムヤムは、生の唐辛子とハーブ、酸味が強く効いている。"
+        ],
+        "zh-Hans": [
+          "每盘都在炭火上用锅炒，面和蛋带着深沉的焦香锅气。",
+          "蟹肉蛋卷外面金黄，里面塞满大块鲜甜蟹肉。",
+          "醉面和冬阴功以新鲜辣椒、香草和酸味重重出击。"
+        ],
+        "zh-Hant": [
+          "每一盤都用炭火大火快炒，麵和蛋帶著濃厚的鍋氣焦香。",
+          "蟹肉蛋捲外皮金黃，裡頭塞滿大塊鮮甜蟹肉。",
+          "醉麵和冬蔭湯以新鮮辣椒、香草和酸味重重出擊。"
+        ],
+        "th": [
+          "ผัดด้วยกระทะบนเตาถ่านทีละจาน เส้นและไข่จึงได้กลิ่นไหม้หอมควันเข้มข้น",
+          "ไข่เจียวปูเหลืองทองด้านนอก อัดแน่นด้วยเนื้อปูก้อนใหญ่รสหวาน",
+          "ผัดขี้เมาและต้มยำรสจัดด้วยพริกสด สมุนไพร และความเปรี้ยว"
+        ],
+        "vi": [
+          "Mỗi đĩa được xào chảo trên than, để lại mùi khói cháy đậm trên mì và trứng.",
+          "Trứng chiên cua vàng ruộm bên ngoài, đầy những miếng cua to, ngọt.",
+          "Mì xào kiểu say và tom yum mạnh vị với ớt tươi, rau thơm và vị chua."
+        ],
+        "id": [
+          "Setiap piring ditumis di wajan di atas arang, meninggalkan aroma gosong berasap yang dalam pada mi dan telur.",
+          "Omelet kepitingnya keemasan di luar dan penuh bongkahan besar daging kepiting yang manis.",
+          "Mi mabuk dan tom yam menghantam keras dengan cabai segar, rempah, dan asam."
+        ]
+      },
+      "signature": {
+        "th": "ไข่เจียวปู",
+        "en": "Crab omelette",
+        "ko": "게살 오믈렛",
+        "ru": "Омлет с крабом",
+        "cs": "Krabí omeleta",
+        "pl": "Omlet z krabem",
+        "el": "Ομελέτα καβουριού",
+        "tr": "Yengeçli omlet",
+        "es": "Tortilla de cangrejo",
+        "fr": "Omelette au crabe",
+        "it": "Omelette di granchio",
+        "pt-BR": "Omelete de caranguejo",
+        "de": "Krabbenomelett",
+        "nl": "Krabomelet",
+        "da": "Krabbeomelet",
+        "nb": "Krabbeomelett",
+        "sv": "Krabbomelett",
+        "fi": "Rapuomeletti",
+        "ja": "カニのオムレツ",
+        "zh-Hans": "蟹肉蛋卷",
+        "zh-Hant": "蟹肉煎蛋捲",
+        "vi": "Trứng chiên cua",
+        "id": "Omelet kepiting"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/bangkok-region/bangkok/restaurant/jay-fai",
+        "https://guide.michelin.com/th/en/article/people/the-must-try-dishes-at-jay-fai",
+        "https://www.timeout.com/bangkok/restaurants/jay-fai"
+      ]
+    },
+    {
+      "id": "bangkok-thipsamai",
+      "language": "th",
+      "name": {
+        "th": "ทิพย์สมัย ผัดไทยประตูผี",
+        "en": "Thipsamai Pad Thai Pratu Phi",
+        "ko": "팁사마이 팟타이"
+      },
+      "city": {
+        "en": "Bangkok",
+        "ko": "방콕",
+        "th": "กรุงเทพมหานคร",
+        "ru": "Бангкок",
+        "cs": "Bangkok",
+        "pl": "Bangkok",
+        "el": "Μπανγκόκ",
+        "tr": "Bangkok",
+        "es": "Bangkok",
+        "fr": "Bangkok",
+        "it": "Bangkok",
+        "pt-BR": "Bangkok",
+        "de": "Bangkok",
+        "nl": "Bangkok",
+        "da": "Bangkok",
+        "nb": "Bangkok",
+        "sv": "Bangkok",
+        "fi": "Bangkok",
+        "ja": "バンコク",
+        "zh-Hans": "曼谷",
+        "zh-Hant": "曼谷",
+        "vi": "Bangkok",
+        "id": "Bangkok"
+      },
+      "cuisine": {
+        "th": "ผัดไทย",
+        "en": "Pad thai",
+        "ko": "팟타이",
+        "ru": "Пад тай",
+        "cs": "Pad thai",
+        "pl": "Pad thai",
+        "el": "Παντ τάι",
+        "tr": "Pad thai",
+        "es": "Pad thai",
+        "fr": "Pad thaï",
+        "it": "Pad thai",
+        "pt-BR": "Pad thai",
+        "de": "Pad Thai",
+        "nl": "Pad thai",
+        "da": "Pad thai",
+        "nb": "Pad thai",
+        "sv": "Pad thai",
+        "fi": "Pad thai",
+        "ja": "パッタイ",
+        "zh-Hans": "泰式炒河粉",
+        "zh-Hant": "泰式炒河粉",
+        "vi": "Pad thai",
+        "id": "Pad thai"
+      },
+      "symbol": "flame.fill",
+      "address": "313-315 ถนนมหาไชย แขวงสำราญราษฎร์ เขตพระนคร กรุงเทพมหานคร (ตรงข้ามวัดเทพธิดาราม)",
+      "latitude": 13.75276,
+      "longitude": 100.50482,
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "단맛이 먼저 오고 짠맛과 신맛이 뒤따라 맞물리는 팟타이다.",
+          "숯불에 볶아 캐러멜처럼 그을린 향이 돌고, 새우 기름 버전은 고소함이 더 진하다.",
+          "얇은 달걀로 감싼 촉촉한 짠 면이라 테이블 양념으로 신맛을 더해 균형을 맞춘다."
+        ],
+        "en": [
+          "Sweetness leads, then salt and sour follow and lock together.",
+          "Charcoal frying gives a caramelized, slightly burnt aroma; the shrimp-oil version is richer.",
+          "Moist chan noodles come wrapped in thin egg, with table condiments to add more sourness."
+        ],
+        "ru": [
+          "Сначала идёт сладость, затем солёное и кислое, и всё складывается воедино.",
+          "Жарка на углях даёт карамельный, чуть подгоревший аромат, а вариант с креветочным маслом насыщеннее.",
+          "Мягкую лапшу чан заворачивают в тонкий омлет, а кислинки можно добавить приправами со стола."
+        ],
+        "cs": [
+          "Vede sladkost, pak přijde slanost a kyselost a spolu se pevně spojí.",
+          "Smažení na dřevěném uhlí dává karamelovou, lehce připálenou vůni, verze s krevetovým olejem je plnější.",
+          "Vláčné nudle chan přicházejí zabalené v tenkém vejci a na stole jsou přísady pro víc kyselosti."
+        ],
+        "pl": [
+          "Prowadzi słodycz, a za nią idą słoność i kwaśność, które się ze sobą splatają.",
+          "Smażenie na węglu daje karmelizowany, lekko przypalony aromat, a wersja z olejem krewetkowym jest pełniejsza.",
+          "Wilgotny makaron chan podaje się zawinięty w cienki omlet, a przyprawy na stole pozwalają dodać kwaśności."
+        ],
+        "el": [
+          "Μπροστά βγαίνει η γλύκα, και ακολουθούν το αλμυρό και το ξινό, που δένουν μεταξύ τους.",
+          "Το τηγάνισμα στα κάρβουνα δίνει καραμελωμένο, ελαφρώς καμένο άρωμα· η εκδοχή με λάδι γαρίδας είναι πιο πλούσια.",
+          "Τα ζουμερά νουντλς τσαν έρχονται τυλιγμένα σε λεπτό αυγό, με καρυκεύματα στο τραπέζι για περισσότερη ξινάδα."
+        ],
+        "tr": [
+          "Önce tatlılık geliyor, ardından tuz ve ekşilik gelip birbirine kenetleniyor.",
+          "Kömürde pişirmek karamelize, hafif yanık bir aroma veriyor; karides yağlı versiyonu daha zengin.",
+          "Nemli chan erişteleri ince yumurtaya sarılı geliyor; daha fazla ekşilik için masada çeşniler var."
+        ],
+        "es": [
+          "Primero llega el dulzor y después lo salado y lo ácido, que encajan entre sí.",
+          "El salteado al carbón da un aroma caramelizado y algo quemado; la versión con aceite de gamba es más untuosa.",
+          "Los fideos chan, jugosos, vienen envueltos en una fina tortilla, con condimentos en la mesa para añadir más acidez."
+        ],
+        "fr": [
+          "Le sucré mène, puis le salé et l'acide suivent et s'imbriquent.",
+          "La cuisson au charbon donne un arôme caramélisé, un peu brûlé ; la version à l'huile de crevette est plus riche.",
+          "Les nouilles chan moelleuses arrivent enveloppées d'une fine omelette, avec des condiments sur la table pour ajouter de l'acidité."
+        ],
+        "it": [
+          "Apre il dolce, poi seguono salato e acido, che si incastrano tra loro.",
+          "La cottura sulla brace dà un profumo caramellato, quasi bruciato; la versione all'olio di gamberi è più ricca.",
+          "I noodles chan, morbidi, arrivano avvolti in un sottile strato d'uovo, con i condimenti in tavola per aggiungere acidità."
+        ],
+        "pt-BR": [
+          "O doce vem primeiro, depois o salgado e o ácido chegam e se encaixam.",
+          "A fritura no carvão dá um aroma caramelizado, levemente queimado; a versão com óleo de camarão é mais rica.",
+          "O macarrão chan úmido vem envolto em ovo fino, com temperos na mesa para acrescentar acidez."
+        ],
+        "de": [
+          "Die Süße kommt zuerst, dann folgen Salz und Säure und greifen ineinander.",
+          "Das Braten über Holzkohle gibt ein karamellisiertes, leicht angebranntes Aroma, die Variante mit Garnelenöl ist gehaltvoller.",
+          "Saftige Chan-Nudeln kommen in dünnes Ei gewickelt, mit Würzmitteln auf dem Tisch für mehr Säure."
+        ],
+        "nl": [
+          "Zoet voert de boventoon, daarna volgen zout en zuur, die mooi in elkaar grijpen.",
+          "Bakken boven houtskool geeft een gekarameliseerd, licht aangebrand aroma; de versie met garnalenolie is voller.",
+          "Sappige chan-noedels komen gewikkeld in een dun eitje, met smaakmakers op tafel voor extra zuur."
+        ],
+        "da": [
+          "Sødmen fører an, og så følger salt og syre og låser sig fast sammen.",
+          "Stegning over trækul giver en karamelliseret, let brændt aroma, og udgaven med rejeolie er fyldigere.",
+          "Saftige chan-nudler kommer pakket ind i tyndt æg, med krydderier på bordet til mere syre."
+        ],
+        "nb": [
+          "Sødmen leder an, så følger salt og syre og låser seg sammen.",
+          "Steking over trekull gir en karamellisert, lett brent aroma, og versjonen med rekeolje er fyldigere.",
+          "Saftige chan-nudler kommer pakket inn i tynt egg, med smakstilsetninger på bordet for mer syre."
+        ],
+        "sv": [
+          "Sötman leder, sedan följer sälta och syra och låser sig samman.",
+          "Stekning över kol ger en karamelliserad, lätt bränd arom, och varianten med räkolja är fylligare.",
+          "Saftiga chan-nudlar kommer inlindade i tunt ägg, med smaksättare på bordet för mer syra."
+        ],
+        "fi": [
+          "Makeus johtaa, ja suolainen ja hapan seuraavat ja lukittuvat yhteen.",
+          "Hiilillä paistaminen antaa karamellisoituneen, hieman palaneen aromin; katkarapuöljyversio on täyteläisempi.",
+          "Mehevät chan-nuudelit tulevat ohueen munakääreeseen, ja pöydän mausteilla saa lisää happamuutta."
+        ],
+        "ja": [
+          "まず甘みが来て、そこに塩気と酸味が続いてかっちり噛み合う。",
+          "炭火で炒めるのでカラメルのような少し焦げた香りがあり、エビ油入りはさらにコクがある。",
+          "しっとりしたセンチャン麺を薄焼き卵で包み、卓上の調味料で酸味を足せる。"
+        ],
+        "zh-Hans": [
+          "甜味打头，咸和酸随后跟上，紧紧咬合在一起。",
+          "炭火炒出焦糖化、略带焦糊的香气，虾油款更浓郁。",
+          "湿润的金边粉包在薄蛋皮里，可用桌上的调料再加酸。"
+        ],
+        "zh-Hant": [
+          "先是甜味，接著鹹與酸跟上，緊緊結合在一起。",
+          "炭火炒出焦糖化、略帶焦香的味道；蝦油版本更濃郁。",
+          "濕潤的尖竹汶河粉包在薄蛋皮裡，可用桌上調味料再加酸。"
+        ],
+        "th": [
+          "รสหวานนำ แล้วเค็มกับเปรี้ยวตามมาเข้ากันพอดี",
+          "ผัดบนเตาถ่านได้กลิ่นคาราเมลไหม้นิดๆ ส่วนแบบมันกุ้งจะเข้มข้นกว่า",
+          "เส้นจันท์นุ่มชุ่มห่อด้วยไข่แผ่นบาง และเติมความเปรี้ยวได้จากเครื่องปรุงบนโต๊ะ"
+        ],
+        "vi": [
+          "Vị ngọt dẫn đầu, sau đó mặn và chua theo sau, quyện chặt vào nhau.",
+          "Xào trên than cho mùi caramel hơi cháy; bản dầu tôm béo hơn.",
+          "Sợi chan mềm ẩm được gói trong lớp trứng mỏng, có gia vị trên bàn để thêm chua."
+        ],
+        "id": [
+          "Manis memimpin, lalu asin dan asam menyusul dan saling mengunci.",
+          "Menggoreng di atas arang memberi aroma karamel yang sedikit gosong; versi minyak udangnya lebih kaya rasa.",
+          "Mi chan yang lembap dibungkus telur tipis, dengan bumbu meja untuk menambah asam."
+        ]
+      },
+      "signature": {
+        "th": "ผัดไทยมันกุ้งห่อไข่",
+        "en": "Pad thai with shrimp oil wrapped in egg",
+        "ko": "새우기름 달걀말이 팟타이",
+        "ru": "Пад тай на креветочном масле в яичном конверте",
+        "cs": "Pad thai s krevetovým olejem zabalený ve vejci",
+        "pl": "Pad thai z olejem krewetkowym zawinięty w jajko",
+        "el": "Παντ τάι με λάδι γαρίδας τυλιγμένο σε αυγό",
+        "tr": "Yumurtaya sarılı karides yağlı pad thai",
+        "es": "Pad thai con aceite de gamba envuelto en tortilla",
+        "fr": "Pad thaï à l'huile de crevette enveloppé d'omelette",
+        "it": "Pad thai all'olio di gamberi avvolto nell'uovo",
+        "pt-BR": "Pad thai com óleo de camarão envolto em ovo",
+        "de": "Pad Thai mit Garnelenöl im Eimantel",
+        "nl": "Pad thai met garnalenolie, gewikkeld in ei",
+        "da": "Pad thai med rejeolie, pakket ind i æg",
+        "nb": "Pad thai med rekeolje, pakket inn i egg",
+        "sv": "Pad thai med räkolja, inlindad i ägg",
+        "fi": "Katkarapuöljyllä tehty pad thai munakääreessä",
+        "ja": "エビ油のパッタイ卵包み",
+        "zh-Hans": "虾油蛋包泰式炒河粉",
+        "zh-Hant": "蝦油蛋包泰式炒河粉",
+        "vi": "Pad thai dầu tôm gói trứng",
+        "id": "Pad thai minyak udang dibungkus telur"
+      },
+      "sources": [
+        "https://thestandard.co/thipsamai-pad-thai/",
+        "https://www.sanook.com/travel/1402757/",
+        "https://www.wongnai.com/restaurants/2239ot"
+      ]
+    }
+  ]
+}
