@@ -845,6 +845,443 @@
         "https://oggi.jp/194878",
         "https://tabelog.com/en/hyogo/A2801/A280101/28000366/dtlrvwlst/"
       ]
+    },
+    {
+      "id": "kobe-oufuu-ryori-mon",
+      "language": "ja",
+      "name": {
+        "ja": "欧風料理 もん",
+        "en": "Ofu Ryori Mon",
+        "ko": "오후 요리 몬"
+      },
+      "city": {
+        "ko": "고베",
+        "en": "Kobe",
+        "ja": "神戸",
+        "zh-Hans": "神户",
+        "zh-Hant": "神戶",
+        "th": "โกเบ",
+        "vi": "Kobe",
+        "id": "Kobe",
+        "es": "Kobe",
+        "fr": "Kobe",
+        "it": "Kobe",
+        "pt-BR": "Kobe",
+        "de": "Kobe",
+        "ru": "Кобе",
+        "cs": "Kóbe",
+        "pl": "Kobe",
+        "el": "Κόμπε",
+        "tr": "Kobe",
+        "nl": "Kobe",
+        "da": "Kobe",
+        "nb": "Kobe",
+        "sv": "Kobe",
+        "fi": "Kobe"
+      },
+      "cuisine": {
+        "ko": "요쇼쿠 (일본식 양식)",
+        "en": "Yoshoku (Japanese-style Western food)",
+        "ja": "洋食",
+        "zh-Hans": "日式洋食",
+        "zh-Hant": "日式洋食",
+        "th": "โยโชคุ (อาหารตะวันตกสไตล์ญี่ปุ่น)",
+        "vi": "Yoshoku (món Âu kiểu Nhật)",
+        "id": "Yoshoku (masakan Barat ala Jepang)",
+        "es": "Yoshoku (cocina occidental a la japonesa)",
+        "fr": "Yoshoku (cuisine occidentale à la japonaise)",
+        "it": "Yoshoku (cucina occidentale alla giapponese)",
+        "pt-BR": "Yoshoku (comida ocidental à japonesa)",
+        "de": "Yoshoku (westliche Küche auf japanische Art)",
+        "ru": "Ёсёку (западная кухня по-японски)",
+        "cs": "Jóšoku (západní kuchyně po japonsku)",
+        "pl": "Yoshoku (kuchnia zachodnia po japońsku)",
+        "el": "Γιοσόκου (δυτική κουζίνα σε ιαπωνικό ύφος)",
+        "tr": "Yoshoku (Japon usulü Batı yemekleri)",
+        "nl": "Yoshoku (westerse keuken op zijn Japans)",
+        "da": "Yoshoku (vestlig mad på japansk vis)",
+        "nb": "Yoshoku (vestlig mat på japansk vis)",
+        "sv": "Yoshoku (västerländsk mat på japanskt vis)",
+        "fi": "Yoshoku (länsimainen ruoka japanilaisittain)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "兵庫県神戸市中央区北長狭通2-12-12",
+      "latitude": null,
+      "longitude": null,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 2.5,
+        "fat": 2.5,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "고베규 안심 비프카츠는 바삭한 튀김옷과 부드러운 고기가 잘 맞는다.",
+          "2주쯤 끓여 만든 데미글라스 소스를 듬뿍 얹는다.",
+          "메뉴와 조리법, 맛을 1936년 창업 때부터 그대로 지켜 왔다고 한다."
+        ],
+        "en": [
+          "The Kobe beef fillet cutlet pairs a crisp coating with tender meat.",
+          "It comes generously covered in demi-glace sauce simmered for about two weeks.",
+          "The menu, cooking methods and flavours are said to be unchanged since the 1936 opening."
+        ],
+        "ja": [
+          "神戸牛ヒレのビーフカツレツは、サクッとした衣と肉のやわらかさが合う。",
+          "2週間ほど煮込んだデミグラスソースがたっぷりかかる。",
+          "メニュー、調理方法、味は昭和11年の創業当時から変わらず守られているという。"
+        ],
+        "zh-Hans": [
+          "神户牛菲力炸牛排，酥脆的面衣与柔嫩的牛肉相得益彰。",
+          "淋上大量炖煮约两周的多蜜酱汁。",
+          "据说菜单、做法和味道都从1936年创业至今保持不变。"
+        ],
+        "zh-Hant": [
+          "神戶牛菲力炸牛排，酥脆的麵衣與柔嫩的牛肉相得益彰。",
+          "淋上大量燉煮約兩週的多蜜醬汁。",
+          "據說菜單、做法和味道都從1936年創業至今保持不變。"
+        ],
+        "th": [
+          "บีฟคัตเลตเนื้อสันในโกเบ แป้งกรอบเข้ากับเนื้อนุ่ม",
+          "ราดซอสเดมิกลาสที่เคี่ยวราวสองสัปดาห์มาอย่างเต็มที่",
+          "ว่ากันว่าเมนู วิธีปรุง และรสชาติยังคงเหมือนเดิมตั้งแต่เปิดร้านปี 1936"
+        ],
+        "vi": [
+          "Cốt lết thăn bò Kobe có lớp vỏ giòn hợp với thịt mềm.",
+          "Rưới nhiều sốt demi-glace hầm khoảng hai tuần.",
+          "Nghe nói thực đơn, cách nấu và hương vị vẫn giữ nguyên từ khi mở quán năm 1936."
+        ],
+        "id": [
+          "Kutlet has dalam sapi Kobe memadukan balutan renyah dengan daging yang empuk.",
+          "Disiram banyak saus demi-glace yang dimasak sekitar dua minggu.",
+          "Konon menu, cara memasak, dan rasanya tetap sama sejak dibuka pada 1936."
+        ],
+        "es": [
+          "La milanesa de solomillo de Kobe combina un rebozado crujiente con carne tierna.",
+          "Lleva abundante salsa demi-glace cocida durante unas dos semanas.",
+          "Dicen que el menú, la forma de cocinar y el sabor no han cambiado desde su apertura en 1936."
+        ],
+        "fr": [
+          "La côtelette de filet de bœuf de Kobe allie une panure croustillante à une viande tendre.",
+          "Elle est nappée d'une généreuse sauce demi-glace mijotée environ deux semaines.",
+          "Le menu, les méthodes et le goût seraient inchangés depuis l'ouverture en 1936."
+        ],
+        "it": [
+          "La cotoletta di filetto di manzo di Kobe unisce una panatura croccante a carne tenera.",
+          "È ricoperta da abbondante salsa demi-glace cotta per circa due settimane.",
+          "Si dice che menu, metodi di cottura e sapori siano immutati dall'apertura nel 1936."
+        ],
+        "pt-BR": [
+          "O bife à milanesa de filé de Kobe junta empanado crocante e carne macia.",
+          "Vem coberto de molho demi-glace cozido por cerca de duas semanas.",
+          "Dizem que o cardápio, o preparo e o sabor seguem iguais desde a abertura em 1936."
+        ],
+        "de": [
+          "Das Kotelett aus Kobe-Rinderfilet verbindet knusprige Panade mit zartem Fleisch.",
+          "Dazu reichlich Demi-glace, die etwa zwei Wochen lang geköchelt wird.",
+          "Speisekarte, Zubereitung und Geschmack sollen seit der Eröffnung 1936 unverändert sein."
+        ],
+        "ru": [
+          "Котлета из вырезки говядины Кобе сочетает хрустящую панировку с нежным мясом.",
+          "Её щедро поливают соусом деми-гляс, который томят около двух недель.",
+          "Говорят, меню, способы приготовления и вкус не менялись с открытия в 1936 году."
+        ],
+        "cs": [
+          "Řízek z hovězí svíčkové z Kóbe spojuje křupavé obalení s měkkým masem.",
+          "Je štědře přelitý omáčkou demi-glace vařenou asi dva týdny.",
+          "Menu, postupy i chuť prý zůstávají od otevření v roce 1936 stejné."
+        ],
+        "pl": [
+          "Kotlet z polędwicy wołowej z Kobe łączy chrupiącą panierkę z delikatnym mięsem.",
+          "Polewa się go obficie sosem demi-glace gotowanym około dwóch tygodni.",
+          "Podobno menu, sposób przyrządzania i smak nie zmieniły się od otwarcia w 1936 roku."
+        ],
+        "el": [
+          "Η κοτολέτα από φιλέτο βοδινού Κόμπε συνδυάζει τραγανή κρούστα με τρυφερό κρέας.",
+          "Συνοδεύεται από άφθονη σάλτσα demi-glace που σιγοβράζει περίπου δύο εβδομάδες.",
+          "Λέγεται ότι το μενού, οι τρόποι μαγειρέματος και η γεύση μένουν ίδια από το άνοιγμα το 1936."
+        ],
+        "tr": [
+          "Kobe dana bonfilesinden pane, çıtır kaplamayı yumuşak etle buluşturur.",
+          "Üzerine yaklaşık iki hafta pişirilen demi-glace sos bolca dökülür.",
+          "Menünün, pişirme yöntemlerinin ve tadın 1936'daki açılıştan beri değişmediği söylenir."
+        ],
+        "nl": [
+          "De kotelet van Kobe-ossenhaas combineert een krokant korstje met mals vlees.",
+          "Er gaat ruim demi-glace overheen die zo'n twee weken heeft gesudderd.",
+          "Menukaart, bereiding en smaak zouden sinds de opening in 1936 ongewijzigd zijn."
+        ],
+        "da": [
+          "Koteletten af Kobe-oksemørbrad forener en sprød panering med mørt kød.",
+          "Den overhældes rigeligt med demi-glace, der har simret i omkring to uger.",
+          "Menu, tilberedning og smag skulle være uændret siden åbningen i 1936."
+        ],
+        "nb": [
+          "Koteletten av Kobe-oksefilet forener sprø panering med mørt kjøtt.",
+          "Den dekkes rikelig med demi-glace som har småkokt i rundt to uker.",
+          "Menyen, tilberedningen og smaken skal være uendret siden åpningen i 1936."
+        ],
+        "sv": [
+          "Kotletten av Kobe-oxfilé förenar krispig panering med mört kött.",
+          "Den toppas rikligt med demi-glace som puttrat i ungefär två veckor.",
+          "Menyn, tillagningen och smaken sägs vara oförändrade sedan öppningen 1936."
+        ],
+        "fi": [
+          "Kobe-naudan sisäfileestä tehty leike yhdistää rapean kuoren mureaan lihaan.",
+          "Päälle tulee runsaasti noin kaksi viikkoa haudutettua demi-glace-kastiketta.",
+          "Ruokalistan, valmistustapojen ja maun sanotaan pysyneen samoina avajaisista 1936 asti."
+        ]
+      },
+      "signature": {
+        "ko": "비프카츠 (소고기 커틀릿)",
+        "en": "Beef cutlet",
+        "ja": "ビーフカツレツ",
+        "zh-Hans": "炸牛排",
+        "zh-Hant": "炸牛排",
+        "th": "บีฟคัตเลต (เนื้อวัวชุบเกล็ดขนมปังทอด)",
+        "vi": "Bò cốt lết chiên xù",
+        "id": "Kutlet daging sapi",
+        "es": "Milanesa de ternera",
+        "fr": "Côtelette de bœuf panée",
+        "it": "Cotoletta di manzo",
+        "pt-BR": "Bife à milanesa",
+        "de": "Rindfleisch-Kotelett paniert",
+        "ru": "Говяжья котлета в панировке",
+        "cs": "Obalovaný hovězí řízek",
+        "pl": "Kotlet wołowy panierowany",
+        "el": "Πανέ μοσχαρίσια κοτολέτα",
+        "tr": "Dana pane",
+        "nl": "Gepaneerde runderkotelet",
+        "da": "Paneret oksekotelet",
+        "nb": "Panert oksekotelett",
+        "sv": "Panerad oxkotlett",
+        "fi": "Leivitetty naudanleike"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80029523",
+        "https://oggi.jp/146469"
+      ]
+    },
+    {
+      "id": "kobe-grill-miyako",
+      "language": "ja",
+      "name": {
+        "ja": "グリル ミヤコ",
+        "en": "Grill Miyako",
+        "ko": "그릴 미야코"
+      },
+      "city": {
+        "ko": "고베",
+        "en": "Kobe",
+        "ja": "神戸",
+        "zh-Hans": "神户",
+        "zh-Hant": "神戶",
+        "th": "โกเบ",
+        "vi": "Kobe",
+        "id": "Kobe",
+        "es": "Kobe",
+        "fr": "Kobe",
+        "it": "Kobe",
+        "pt-BR": "Kobe",
+        "de": "Kobe",
+        "ru": "Кобе",
+        "cs": "Kóbe",
+        "pl": "Kobe",
+        "el": "Κόμπε",
+        "tr": "Kobe",
+        "nl": "Kobe",
+        "da": "Kobe",
+        "nb": "Kobe",
+        "sv": "Kobe",
+        "fi": "Kobe"
+      },
+      "cuisine": {
+        "ko": "요쇼쿠 (일본식 양식)",
+        "en": "Yoshoku (Japanese-style Western food)",
+        "ja": "洋食",
+        "zh-Hans": "日式洋食",
+        "zh-Hant": "日式洋食",
+        "th": "โยโชคุ (อาหารตะวันตกสไตล์ญี่ปุ่น)",
+        "vi": "Yoshoku (món Âu kiểu Nhật)",
+        "id": "Yoshoku (masakan Barat ala Jepang)",
+        "es": "Yoshoku (cocina occidental a la japonesa)",
+        "fr": "Yoshoku (cuisine occidentale à la japonaise)",
+        "it": "Yoshoku (cucina occidentale alla giapponese)",
+        "pt-BR": "Yoshoku (comida ocidental à japonesa)",
+        "de": "Yoshoku (westliche Küche auf japanische Art)",
+        "ru": "Ёсёку (западная кухня по-японски)",
+        "cs": "Jóšoku (západní kuchyně po japonsku)",
+        "pl": "Yoshoku (kuchnia zachodnia po japońsku)",
+        "el": "Γιοσόκου (δυτική κουζίνα σε ιαπωνικό ύφος)",
+        "tr": "Yoshoku (Japon usulü Batı yemekleri)",
+        "nl": "Yoshoku (westerse keuken op zijn Japans)",
+        "da": "Yoshoku (vestlig mad på japansk vis)",
+        "nb": "Yoshoku (vestlig mat på japansk vis)",
+        "sv": "Yoshoku (västerländsk mat på japanskt vis)",
+        "fi": "Yoshoku (länsimainen ruoka japanilaisittain)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "兵庫県神戸市中央区元町通5-3-5 ヴィラ元町",
+      "latitude": 34.685547,
+      "longitude": 135.1825535,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "doneness": 5.0,
+        "fat": 3.0,
+        "meatiness": 3.5
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "여객선 요리사였던 선대가 들여온 데미글라스 소스를 오랜 세월 이어 붓으며 쓴다.",
+          "약 7시간 끓인 소 혀는 녹을 듯이 부드럽다.",
+          "깊이 있는 소스는 으깬 감자와 섞으면 부드러워진다."
+        ],
+        "en": [
+          "The demi-glace the late founder, a former ship's cook, brought ashore has been topped up and kept going for decades.",
+          "The beef tongue, simmered for about seven hours, is meltingly tender.",
+          "The deep sauce turns mellow when mixed with the mashed potatoes."
+        ],
+        "ja": [
+          "客船コックだった先代が持ち帰ったドゥミグラスソースを継ぎ足して使い続ける。",
+          "約7時間煮込んだ牛タンはとろけるほどのやわらかさ。",
+          "深みのあるソースは、マッシュポテトと絡めるとまろやか。"
+        ],
+        "zh-Hans": [
+          "沿用曾任客轮厨师的前代带回的多蜜酱汁，不断续添使用至今。",
+          "炖煮约7小时的牛舌软嫩得几乎入口即化。",
+          "醇厚的酱汁拌上土豆泥后变得温润。"
+        ],
+        "zh-Hant": [
+          "沿用曾任客輪廚師的前代帶回的多蜜醬汁，不斷續添使用至今。",
+          "燉煮約7小時的牛舌軟嫩得幾乎入口即化。",
+          "醇厚的醬汁拌上馬鈴薯泥後變得溫潤。"
+        ],
+        "th": [
+          "ใช้ซอสเดมิกลาสที่เชฟรุ่นก่อนซึ่งเคยเป็นพ่อครัวเรือโดยสารนำกลับมา เติมต่อเรื่อยมา",
+          "ลิ้นวัวที่ตุ๋นราว 7 ชั่วโมงนุ่มจนแทบละลาย",
+          "ซอสที่ลึกล้ำเมื่อคลุกกับมันบดจะกลมกล่อมขึ้น"
+        ],
+        "vi": [
+          "Sốt demi-glace do đời chủ trước, vốn là đầu bếp tàu khách, mang về vẫn được châm thêm và dùng tiếp.",
+          "Lưỡi bò hầm khoảng 7 tiếng mềm như tan ra.",
+          "Sốt đậm sâu khi trộn với khoai tây nghiền trở nên êm dịu."
+        ],
+        "id": [
+          "Saus demi-glace yang dibawa pulang oleh pemilik terdahulu, mantan juru masak kapal penumpang, terus ditambah dan dipakai.",
+          "Lidah sapi yang dimasak sekitar 7 jam empuk hingga seakan meleleh.",
+          "Saus yang dalam rasanya menjadi lembut saat dicampur kentang tumbuk."
+        ],
+        "es": [
+          "La demi-glace que trajo el anterior dueño, antiguo cocinero de barco, se sigue reponiendo y usando.",
+          "La lengua, cocida unas siete horas, es tan tierna que se deshace.",
+          "La salsa, profunda, se suaviza al mezclarla con el puré de patatas."
+        ],
+        "fr": [
+          "La demi-glace rapportée par l'ancien chef, cuisinier sur un paquebot, est sans cesse complétée et réutilisée.",
+          "La langue, mijotée environ sept heures, est fondante.",
+          "La sauce profonde s'adoucit mêlée à la purée de pommes de terre."
+        ],
+        "it": [
+          "La demi-glace portata dal precedente titolare, ex cuoco di nave, viene rabboccata e usata da allora.",
+          "La lingua, cotta circa sette ore, è tenera da sciogliersi.",
+          "La salsa, profonda, si ammorbidisce mescolata al purè di patate."
+        ],
+        "pt-BR": [
+          "O demi-glace trazido pelo antigo dono, ex-cozinheiro de navio, segue sendo reabastecido e usado.",
+          "A língua, cozida por cerca de sete horas, é macia a ponto de desmanchar.",
+          "O molho encorpado fica suave quando misturado ao purê de batata."
+        ],
+        "de": [
+          "Die Demi-glace, die der frühere Chef als Schiffskoch mitbrachte, wird bis heute nachgefüllt und weiterverwendet.",
+          "Die etwa sieben Stunden geschmorte Zunge ist zart, fast schmelzend.",
+          "Die tiefe Sauce wird mit Kartoffelpüree vermischt mild."
+        ],
+        "ru": [
+          "Деми-гляс, привезённый прежним шефом, бывшим судовым поваром, до сих пор доливают и используют.",
+          "Язык, томлённый около семи часов, нежный до таяния.",
+          "Глубокий соус, смешанный с картофельным пюре, становится мягким."
+        ],
+        "cs": [
+          "Demi-glace, kterou přivezl předchozí šéf, bývalý lodní kuchař, se dodnes doplňuje a používá.",
+          "Jazyk dušený asi sedm hodin je měkký, až se rozplývá.",
+          "Hluboká omáčka se s bramborovou kaší zjemní."
+        ],
+        "pl": [
+          "Demi-glace przywieziony przez poprzedniego szefa, byłego kucharza okrętowego, wciąż się dolewa i używa.",
+          "Ozór duszony około siedmiu godzin jest rozpływająco miękki.",
+          "Głęboki sos po wymieszaniu z purée ziemniaczanym łagodnieje."
+        ],
+        "el": [
+          "Η demi-glace που έφερε ο προηγούμενος σεφ, πρώην μάγειρας πλοίου, συμπληρώνεται και χρησιμοποιείται ακόμα.",
+          "Η γλώσσα, σιγομαγειρεμένη περίπου επτά ώρες, λιώνει από τρυφερότητα.",
+          "Η βαθιά σάλτσα γίνεται απαλή όταν ανακατευτεί με τον πουρέ."
+        ],
+        "tr": [
+          "Eski bir gemi aşçısı olan önceki şefin getirdiği demi-glace, eklenerek kullanılmaya devam ediyor.",
+          "Yaklaşık yedi saat pişirilen dil, eriyecek kadar yumuşak.",
+          "Derin tatlı sos, patates püresiyle karışınca yumuşar."
+        ],
+        "nl": [
+          "De demi-glace die de vorige chef, ooit scheepskok, meebracht, wordt steeds aangevuld en gebruikt.",
+          "De ongeveer zeven uur gestoofde tong is smeltend zacht.",
+          "De diepe saus wordt mild als je hem door de aardappelpuree haalt."
+        ],
+        "da": [
+          "Den demi-glace, som den tidligere kok fra passagerskibe tog med, fyldes fortsat op og bruges.",
+          "Tungen, der har simret omkring syv timer, er smeltende mør.",
+          "Den dybe sauce bliver blød, når den blandes med kartoffelmosen."
+        ],
+        "nb": [
+          "Demi-glacen som den tidligere kokken fra passasjerskip tok med, fylles fortsatt på og brukes.",
+          "Tungen, som har småkokt rundt sju timer, er smeltende mør.",
+          "Den dype sausen blir myk når den blandes med potetmosen."
+        ],
+        "sv": [
+          "Demi-glacen som den förre kocken, tidigare fartygskock, tog med sig fylls fortfarande på och används.",
+          "Tungan, som puttrat omkring sju timmar, är smältande mör.",
+          "Den djupa såsen blir mild när den blandas med potatismoset."
+        ],
+        "fi": [
+          "Entisen laivakokin tuomaa demi-glacea täydennetään ja käytetään yhä.",
+          "Noin seitsemän tuntia haudutettu kieli on sulavan mureaa.",
+          "Syvä kastike pehmenee, kun sen sekoittaa perunamuusiin."
+        ]
+      },
+      "signature": {
+        "ko": "규탄 스튜 (소 혀 스튜)",
+        "en": "Beef tongue stew",
+        "ja": "牛タンシチュー",
+        "zh-Hans": "炖牛舌",
+        "zh-Hant": "燉牛舌",
+        "th": "สตูลิ้นวัว",
+        "vi": "Lưỡi bò hầm",
+        "id": "Semur lidah sapi",
+        "es": "Estofado de lengua de ternera",
+        "fr": "Ragoût de langue de bœuf",
+        "it": "Stufato di lingua di manzo",
+        "pt-BR": "Ensopado de língua bovina",
+        "de": "Rinderzungen-Ragout",
+        "ru": "Тушёный говяжий язык",
+        "cs": "Dušený hovězí jazyk",
+        "pl": "Gulasz z ozora wołowego",
+        "el": "Μοσχαρίσια γλώσσα στιφάδο",
+        "tr": "Dana dili yahnisi",
+        "nl": "Stoofpot van rundertong",
+        "da": "Gryderet af oksetunge",
+        "nb": "Gryte med oksetunge",
+        "sv": "Gryta på oxtunga",
+        "fi": "Haudutettu naudankieli"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/9904",
+        "https://kinarino.jp/cat8/45168",
+        "https://tabelog.com/en/hyogo/A2801/A280102/28000389/dtlrvwlst/"
+      ]
     }
   ]
 }
