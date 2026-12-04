@@ -1,436 +1,854 @@
 {
-  "city": "warsaw",
-  "researchedAt": "2026-12-02",
-  "places": [
-    {
-      "id": "warsaw-bar-prasowy",
-      "language": "pl",
-      "name": {
-        "pl": "Bar Mleczny Prasowy",
-        "en": "Bar Prasowy (milk bar)",
-        "ko": "바르 프라소비"
-      },
-      "city": {
-        "en": "Warsaw",
-        "ko": "바르샤바",
-        "pl": "Warszawa",
-        "ru": "Варшава",
-        "cs": "Varšava",
-        "el": "Βαρσοβία",
-        "tr": "Varşova",
-        "es": "Varsovia",
-        "fr": "Varsovie",
-        "it": "Varsavia",
-        "pt-BR": "Varsóvia",
-        "de": "Warschau",
-        "nl": "Warschau",
-        "da": "Warszawa",
-        "nb": "Warszawa",
-        "sv": "Warszawa",
-        "fi": "Varsova",
-        "ja": "ワルシャワ",
-        "zh-Hans": "华沙",
-        "zh-Hant": "華沙",
-        "th": "วอร์ซอ",
-        "vi": "Warszawa",
-        "id": "Warsawa"
-      },
-      "cuisine": {
-        "pl": "Bar mleczny, kuchnia polska",
-        "en": "Polish milk bar",
-        "ko": "폴란드 밀크바 가정식",
-        "ru": "Польский молочный бар",
-        "cs": "Polský mléčný bar",
-        "el": "Πολωνικό «milk bar»",
-        "tr": "Polonya süt barı",
-        "es": "Bar de leche polaco",
-        "fr": "Bar laitier polonais",
-        "it": "Latteria polacca (bar mleczny)",
-        "pt-BR": "Bar mleczny (restaurante popular polonês)",
-        "de": "Polnische Milchbar",
-        "nl": "Poolse melkbar",
-        "da": "Polsk mælkebar",
-        "nb": "Polsk melkebar",
-        "sv": "Polsk mjölkbar",
-        "fi": "Puolalainen maitobaari",
-        "ja": "ポーランドのミルクバー",
-        "zh-Hans": "波兰牛奶吧家常菜",
-        "zh-Hant": "波蘭牛奶吧家常菜",
-        "th": "มิลค์บาร์โปแลนด์",
-        "vi": "Quán milk bar Ba Lan",
-        "id": "Milk bar Polandia"
-      },
-      "symbol": "frying.pan.fill",
-      "address": "ul. Marszałkowska 10/16, 00-590 Warszawa",
-      "latitude": 52.2157962,
-      "longitude": 21.0205925,
-      "family": "basic",
-      "depth": 2.5,
-      "kick": 1.5,
-      "axes": {},
-      "confidence": "low",
-      "notes": {
-        "ko": [
-          "꾸밈없는 집밥 맛으로, 간이 약해 심심하게 느끼는 사람도 있다.",
-          "차가운 수프는 간은 맞지만 단맛이 꽤 돌고, 팬케이크는 바삭하다 못해 눌을 만큼 기름에 지진다.",
-          "감자 덤플링 같은 반죽 음식은 할머니 손맛처럼 부드럽고 순하다."
-        ],
-        "en": [
-          "Plain home cooking with light seasoning that some find bland.",
-          "The cold soup is properly seasoned but noticeably sweet, and pancakes are fried until crisp, sometimes scorched.",
-          "Dough dishes like potato dumplings are soft and mild, like a grandmother's cooking."
-        ],
-        "ru": [
-          "Простая домашняя еда с лёгкими приправами, некоторым она кажется пресной.",
-          "Холодный суп приправлен как следует, но заметно сладкий, а блины жарят до хруста, иногда до подгорелости.",
-          "Блюда из теста, например картофельные вареники, мягкие и нежные, как у бабушки."
-        ],
-        "cs": [
-          "Prostá domácí kuchyně s lehkým dochucením, které někomu připadá mdlé.",
-          "Studená polévka je správně dochucená, ale znatelně sladká, a palačinky se smaží do křupava, někdy až připálené.",
-          "Těstová jídla jako bramborové pirohy jsou měkká a mírná, jako od babičky."
-        ],
-        "pl": [
-          "Prosta kuchnia domowa o lekkich przyprawach, niektórym wydaje się mdła.",
-          "Chłodnik jest porządnie doprawiony, ale wyraźnie słodki, a naleśniki smaży się na chrupko, czasem aż do przypalenia.",
-          "Dania z ciasta, jak pierogi z ziemniakami, są miękkie i łagodne, jak u babci."
-        ],
-        "el": [
-          "Απλή σπιτική κουζίνα με ελαφρύ καρύκευμα που σε κάποιους φαίνεται άνοστο.",
-          "Η κρύα σούπα είναι σωστά καρυκευμένη αλλά αισθητά γλυκιά, και οι τηγανίτες τηγανίζονται μέχρι να γίνουν τραγανές, μερικές φορές καμένες.",
-          "Τα πιάτα με ζύμη, όπως τα πιερόγκι με πατάτα, είναι μαλακά και ήπια, σαν μαγειρική γιαγιάς."
-        ],
-        "tr": [
-          "Hafif baharatlı sade ev yemekleri; bazılarına yavan geliyor.",
-          "Soğuk çorbanın tuzu yerinde ama belirgin biçimde tatlı; krepler çıtır olana, bazen de yanana kadar kızartılıyor.",
-          "Patatesli pierogi gibi hamur işleri yumuşak ve hafif, büyükanne yemeği gibi."
-        ],
-        "es": [
-          "Cocina casera sencilla y poco sazonada, que a algunos les resulta sosa.",
-          "La sopa fría está bien de sal pero es bastante dulce, y las tortitas se fríen hasta quedar crujientes, a veces algo quemadas.",
-          "Los platos de masa, como las empanadillas de patata, son tiernos y suaves, como los de una abuela."
-        ],
-        "fr": [
-          "Une cuisine familiale simple, à l'assaisonnement léger que certains trouvent fade.",
-          "La soupe froide est correctement assaisonnée mais nettement sucrée, et les galettes sont frites jusqu'à être croustillantes, parfois brûlées.",
-          "Les plats de pâte comme les raviolis à la pomme de terre sont tendres et doux, comme chez une grand-mère."
-        ],
-        "it": [
-          "Cucina casalinga semplice con una sapidità leggera che alcuni trovano insipida.",
-          "La zuppa fredda è condita a dovere ma decisamente dolce, e le frittelle sono fritte fino a diventare croccanti, a volte bruciacchiate.",
-          "I piatti di pasta come i ravioli di patate sono morbidi e delicati, come la cucina di una nonna."
-        ],
-        "pt-BR": [
-          "Comida caseira simples, com tempero leve que alguns acham sem graça.",
-          "A sopa fria vem bem temperada, mas bastante doce, e as panquecas são fritas até ficarem crocantes, às vezes queimadinhas.",
-          "Pratos de massa, como os pierogi de batata, são macios e suaves, como comida de avó."
-        ],
-        "de": [
-          "Schlichte Hausmannskost mit leichter Würze, die manche fade finden.",
-          "Die kalte Suppe ist ordentlich gewürzt, aber merklich süß, und die Pfannkuchen werden knusprig, manchmal fast angebrannt, gebraten.",
-          "Teiggerichte wie Kartoffelpiroggen sind weich und mild, wie bei der Großmutter."
-        ],
-        "nl": [
-          "Eenvoudige huiskeuken met lichte kruiding die sommigen flauw vinden.",
-          "De koude soep is goed op smaak maar duidelijk zoet, en de pannenkoeken worden krokant gebakken, soms aangebrand.",
-          "Deeggerechten zoals aardappeldumplings zijn zacht en mild, zoals bij oma."
-        ],
-        "da": [
-          "Enkel hjemmemad med let krydring, som nogle synes er kedelig.",
-          "Den kolde suppe er ordentligt krydret, men tydeligt sød, og pandekagerne steges sprøde, nogle gange brændte.",
-          "Dejretter som kartoffeldumplings er bløde og milde, som hos bedstemor."
-        ],
-        "nb": [
-          "Enkel husmannskost med lett krydring som noen synes er kjedelig.",
-          "Den kalde suppen er godt krydret, men merkbart søt, og pannekakene stekes sprø, av og til svidde.",
-          "Deigretter som potetdumplings er myke og milde, som hos bestemor."
-        ],
-        "sv": [
-          "Enkel husmanskost med lätt kryddning som vissa tycker är fadd.",
-          "Den kalla soppan är ordentligt kryddad men märkbart söt, och pannkakorna steks krispiga, ibland brända.",
-          "Degrätter som potatisdumplings är mjuka och milda, som hos mormor."
-        ],
-        "fi": [
-          "Yksinkertaista kotiruokaa kevyellä maustuksella, jota jotkut pitävät mauttomana.",
-          "Kylmä keitto on kunnolla maustettu mutta selvästi makea, ja letut paistetaan rapeiksi, joskus kärähtäneiksi.",
-          "Taikinaruoat, kuten perunanyytit, ovat pehmeitä ja mietoja kuin isoäidin tekemät."
-        ],
-        "ja": [
-          "飾り気のない家庭料理で、味付けは薄く、物足りないと感じる人もいる。",
-          "冷製スープは味がしっかりしているがはっきり甘く、パンケーキはカリッと、時に焦げるまで焼かれる。",
-          "じゃがいもの餃子のような生地の料理は柔らかく穏やかで、おばあちゃんの料理のよう。"
-        ],
-        "zh-Hans": [
-          "朴素的家常菜，调味清淡，有人觉得寡淡。",
-          "冷汤调味到位却明显偏甜，煎饼煎得酥脆，有时会焦。",
-          "土豆饺子这类面食软而温和，像奶奶做的饭。"
-        ],
-        "zh-Hant": [
-          "樸實的家常菜，調味清淡，有人覺得淡而無味。",
-          "冷湯調味到位但明顯偏甜，煎餅煎得酥脆，有時會焦。",
-          "馬鈴薯餃子這類麵食柔軟溫和，像外婆做的菜。"
-        ],
-        "th": [
-          "อาหารบ้านเรียบง่าย ปรุงรสอ่อนจนบางคนว่าจืด",
-          "ซุปเย็นปรุงรสพอดีแต่หวานชัด และแพนเค้กทอดจนกรอบ บางทีก็ไหม้",
-          "จานแป้งอย่างเกี๊ยวมันฝรั่งนุ่มและรสอ่อน เหมือนฝีมือคุณยาย"
-        ],
-        "vi": [
-          "Món nhà nấu giản dị, nêm nhẹ đến mức có người thấy nhạt.",
-          "Súp lạnh nêm vừa nhưng ngọt rõ, bánh kếp chiên giòn, đôi khi hơi cháy.",
-          "Các món bột như bánh bao khoai tây mềm và dịu, như bà nấu."
-        ],
-        "id": [
-          "Masakan rumahan sederhana dengan bumbu ringan yang menurut sebagian orang hambar.",
-          "Sup dinginnya berbumbu pas tetapi terasa manis, dan panekuknya digoreng hingga renyah, kadang sampai gosong.",
-          "Hidangan adonan seperti pangsit kentang lembut dan ringan, seperti masakan nenek."
-        ]
-      },
-      "signature": {
-        "pl": "Pierogi ruskie",
-        "en": "Pierogi ruskie (potato-cheese dumplings)",
-        "ko": "피에로기 루스키",
-        "ru": "Вареники по-русски (с картофелем и творогом)",
-        "cs": "Pierogi ruskie (pirohy s bramborem a tvarohem)",
-        "el": "Πιερόγκι ρούσκιε (με πατάτα και τυρί)",
-        "tr": "Pierogi ruskie (patatesli peynirli mantı)",
-        "es": "Pierogi ruskie (empanadillas de patata y queso)",
-        "fr": "Pierogi ruskie (raviolis pomme de terre et fromage)",
-        "it": "Pierogi ruskie (ravioli di patate e formaggio)",
-        "pt-BR": "Pierogi ruskie (pastéis de batata e queijo)",
-        "de": "Pierogi ruskie (Teigtaschen mit Kartoffel und Quark)",
-        "nl": "Pierogi ruskie (dumplings met aardappel en kaas)",
-        "da": "Pierogi ruskie (dumplings med kartoffel og ost)",
-        "nb": "Pierogi ruskie (dumplings med potet og ost)",
-        "sv": "Pierogi ruskie (dumplings med potatis och ost)",
-        "fi": "Pierogi ruskie (peruna-juustonyytit)",
-        "ja": "ピエロギ・ルスキェ（じゃがいもとチーズの餃子）",
-        "zh-Hans": "俄式饺子（土豆奶酪馅）",
-        "zh-Hant": "俄式餃子（馬鈴薯起司餃）",
-        "th": "ปีรอกีรุสกี (เกี๊ยวไส้มันฝรั่งชีส)",
-        "vi": "Pierogi ruskie (bánh bao khoai tây phô mai)",
-        "id": "Pierogi ruskie (pangsit kentang keju)"
-      },
-      "sources": [
-        "https://warsawinsider.pl/prasowy/",
-        "https://warsawfoodie.blogspot.com/2025/01/prasowy-bar-mleczny-marszakowska-1016.html",
-        "https://www.expatolife.com/milk-bars/comment-page-1/"
-      ]
-    },
-    {
-      "id": "warsaw-rozbrat-20",
-      "language": "pl",
-      "name": {
-        "pl": "Rozbrat 20",
-        "en": "Rozbrat 20",
-        "ko": "로즈브라트 20"
-      },
-      "city": {
-        "en": "Warsaw",
-        "ko": "바르샤바",
-        "pl": "Warszawa",
-        "ru": "Варшава",
-        "cs": "Varšava",
-        "el": "Βαρσοβία",
-        "tr": "Varşova",
-        "es": "Varsovia",
-        "fr": "Varsovie",
-        "it": "Varsavia",
-        "pt-BR": "Varsóvia",
-        "de": "Warschau",
-        "nl": "Warschau",
-        "da": "Warszawa",
-        "nb": "Warszawa",
-        "sv": "Warszawa",
-        "fi": "Varsova",
-        "ja": "ワルシャワ",
-        "zh-Hans": "华沙",
-        "zh-Hant": "華沙",
-        "th": "วอร์ซอ",
-        "vi": "Warszawa",
-        "id": "Warsawa"
-      },
-      "cuisine": {
-        "pl": "Nowoczesna kuchnia polska",
-        "en": "Modern Polish cuisine",
-        "ko": "모던 폴란드 요리",
-        "ru": "Современная польская кухня",
-        "cs": "Moderní polská kuchyně",
-        "el": "Σύγχρονη πολωνική κουζίνα",
-        "tr": "Modern Polonya mutfağı",
-        "es": "Cocina polaca moderna",
-        "fr": "Cuisine polonaise moderne",
-        "it": "Cucina polacca moderna",
-        "pt-BR": "Cozinha polonesa moderna",
-        "de": "Moderne polnische Küche",
-        "nl": "Moderne Poolse keuken",
-        "da": "Moderne polsk køkken",
-        "nb": "Moderne polsk mat",
-        "sv": "Modernt polskt kök",
-        "fi": "Moderni puolalainen keittiö",
-        "ja": "モダンポーランド料理",
-        "zh-Hans": "现代波兰菜",
-        "zh-Hant": "現代波蘭料理",
-        "th": "อาหารโปแลนด์สมัยใหม่",
-        "vi": "Ẩm thực Ba Lan hiện đại",
-        "id": "Masakan Polandia modern"
-      },
-      "symbol": "fork.knife",
-      "address": "ul. Rozbrat 20, 00-447 Warszawa",
-      "latitude": 52.2242187,
-      "longitude": 21.0350918,
-      "family": "basic",
-      "depth": 3.5,
-      "kick": 2.5,
-      "axes": {},
-      "confidence": "medium",
-      "notes": {
-        "ko": [
-          "남은 빵으로 우린 콘소메처럼 깊고 진한 국물 맛이 바탕에 있다.",
-          "랑구스틴에 콜라비와 다시마를 맞춰 맑은 감칠맛을 살리고, 마마이트 버터가 짭짤한 풍미를 더한다.",
-          "버섯과 커피를 합친 디저트처럼 흙내음과 쌉쌀함을 단맛에 섞는 조합이 특징이다."
-        ],
-        "en": [
-          "A deep, concentrated broth like the consommé made from unused bread sits at the base.",
-          "Langoustine with kohlrabi and kombu brings clean umami, while Marmite butter adds a salty savoriness.",
-          "Pairings like a mushroom-and-coffee dessert blend earthiness and bitterness into sweetness."
-        ],
-        "ru": [
-          "В основе глубокий концентрированный бульон, например консоме из оставшегося хлеба.",
-          "Лангустин с кольраби и комбу даёт чистый умами, а масло с мармайтом добавляет солёной пикантности.",
-          "Сочетания вроде десерта с грибами и кофе вплетают землистость и горечь в сладость."
-        ],
-        "cs": [
-          "Základem je hluboký, koncentrovaný vývar, jako consommé z nespotřebovaného chleba.",
-          "Humrík s kedlubnou a kombu přináší čistou umami, máslo s Marmite přidává slanou plnost.",
-          "Spojení jako dezert z hub a kávy vmíchává do sladkosti zemitost a hořkost."
-        ],
-        "pl": [
-          "U podstaw leży głęboki, skoncentrowany bulion, jak konsomé z niewykorzystanego chleba.",
-          "Langustynka z kalarepą i kombu daje czyste umami, a masło z marmite dodaje słonej wytrawności.",
-          "Połączenia takie jak deser z grzybami i kawą wplatają w słodycz ziemistość i goryczkę."
-        ],
-        "el": [
-          "Στη βάση βρίσκεται ένας βαθύς, συμπυκνωμένος ζωμός, όπως το κονσομέ από ψωμί που περίσσεψε.",
-          "Η καραβίδα με γογγύλι και κόμπου φέρνει καθαρό ούμαμι, ενώ το βούτυρο Marmite προσθέτει αλμυρή γευστικότητα.",
-          "Συνδυασμοί όπως ένα επιδόρπιο με μανιτάρια και καφέ δένουν τη γήινη γεύση και την πικράδα με τη γλύκα."
-        ],
-        "tr": [
-          "Artan ekmekten yapılan konsome gibi derin, yoğun bir et suyu temeli oluşturuyor.",
-          "Alabaş ve kombulu langustin temiz bir umami getiriyor, Marmite'li tereyağı ise tuzlu bir lezzet katıyor.",
-          "Mantarlı ve kahveli tatlı gibi eşleşmeler topraksılığı ve acılığı tatlılıkla harmanlıyor."
-        ],
-        "es": [
-          "En la base hay un caldo profundo y concentrado, como el consomé hecho con pan que no se ha usado.",
-          "La cigala con colinabo y kombu aporta un umami limpio, y la mantequilla de Marmite suma un toque salado y sabroso.",
-          "Combinaciones como un postre de setas y café mezclan notas terrosas y amargas con el dulzor."
-        ],
-        "fr": [
-          "Un bouillon profond et concentré, comme le consommé tiré de pain invendu, sert de base.",
-          "La langoustine avec chou-rave et kombu apporte un umami net, tandis que le beurre au Marmite ajoute une saveur salée.",
-          "Des associations comme un dessert champignon-café mêlent notes terreuses et amertume à la douceur."
-        ],
-        "it": [
-          "Alla base c'è un brodo profondo e concentrato, come il consommé fatto con il pane avanzato.",
-          "Gli scampi con cavolo rapa e kombu portano un umami pulito, mentre il burro alla Marmite aggiunge una sapidità salata.",
-          "Abbinamenti come il dessert di funghi e caffè fondono note terrose e amare nella dolcezza."
-        ],
-        "pt-BR": [
-          "Um caldo profundo e concentrado, como o consomê feito com pão que sobrou, está na base.",
-          "O lagostim com couve-rábano e kombu traz um umami limpo, enquanto a manteiga de Marmite acrescenta um sabor salgado.",
-          "Combinações como uma sobremesa de cogumelos e café misturam notas terrosas e amargor ao doce."
-        ],
-        "de": [
-          "Eine tiefe, konzentrierte Brühe wie die Consommé aus übrig gebliebenem Brot bildet die Basis.",
-          "Kaisergranat mit Kohlrabi und Kombu bringt klares Umami, Marmite-Butter gibt salzige Würze dazu.",
-          "Kombinationen wie ein Dessert aus Pilzen und Kaffee verbinden Erdigkeit und Bitterkeit mit Süße."
-        ],
-        "nl": [
-          "Een diepe, geconcentreerde bouillon, zoals de consommé van overgebleven brood, vormt de basis.",
-          "Langoustine met koolrabi en kombu brengt zuivere umami, terwijl Marmite-boter zoute hartigheid toevoegt.",
-          "Combinaties zoals een dessert van paddenstoelen en koffie mengen aardsheid en bitterheid door het zoet."
-        ],
-        "da": [
-          "En dyb, koncentreret bouillon, som consomméen lavet af overskudsbrød, ligger i bunden.",
-          "Jomfruhummer med glaskål og kombu giver ren umami, mens Marmite-smør tilføjer salt krydrethed.",
-          "Kombinationer som en dessert med svampe og kaffe blander jordede toner og bitterhed ind i sødmen."
-        ],
-        "nb": [
-          "En dyp, konsentrert kraft, som consommeen laget av ubrukt brød, ligger i bunnen.",
-          "Sjøkreps med kålrabi og kombu gir ren umami, mens Marmite-smør tilfører salt smaksrikdom.",
-          "Kombinasjoner som en dessert med sopp og kaffe blander jordtoner og bitterhet inn i sødmen."
-        ],
-        "sv": [
-          "En djup, koncentrerad buljong, som consommén gjord på överblivet bröd, ligger i botten.",
-          "Havskräfta med kålrabbi och kombu ger ren umami, medan Marmite-smör tillför en salt, smakrik ton.",
-          "Kombinationer som en dessert med svamp och kaffe blandar jordighet och beska i sötman."
-        ],
-        "fi": [
-          "Pohjalla on syvä, tiivis liemi, kuten käyttämättä jääneestä leivästä tehty consommé.",
-          "Keisarihummeri, kyssäkaali ja kombu tuovat puhdasta umamia, ja Marmite-voi lisää suolaista täyteläisyyttä.",
-          "Yhdistelmät, kuten sieni-kahvijälkiruoka, sekoittavat maanläheisyyttä ja katkeruutta makeuteen."
-        ],
-        "ja": [
-          "使わなかったパンで作るコンソメのような、深く凝縮したスープが土台にある。",
-          "コールラビと昆布を合わせたラングスティーヌはすっきりした旨みを、マーマイトバターは塩気のある旨みを加える。",
-          "きのことコーヒーのデザートのような組み合わせで、土の香りと苦みを甘さに溶け込ませる。"
-        ],
-        "zh-Hans": [
-          "用剩余面包熬的清汤这类深沉浓缩的汤是底子。",
-          "海螯虾配苤蓝和昆布带来干净的鲜味，马麦酱黄油则添了咸香。",
-          "蘑菇配咖啡的甜点这类搭配，把土香和苦味融进甜里。"
-        ],
-        "zh-Hant": [
-          "以沒用完的麵包熬成的清湯這類濃縮深厚的湯底為基礎。",
-          "海螯蝦配大頭菜和昆布帶來乾淨的鮮味，馬麥醬奶油則添上鹹香。",
-          "蘑菇咖啡甜點這類組合，把土香和苦味融進甜味裡。"
-        ],
-        "th": [
-          "มีน้ำซุปเข้มข้นลึก อย่างคอนซอมเมที่ทำจากขนมปังเหลือใช้ เป็นพื้น",
-          "แลงกูสทีนกับโคห์ลราบีและคมบุให้อูมามิที่สะอาด ส่วนเนยมาร์ไมต์เพิ่มความเค็มกลมกล่อม",
-          "การจับคู่อย่างของหวานเห็ดกับกาแฟ ผสานรสดินและความขมเข้ากับความหวาน"
-        ],
-        "vi": [
-          "Nền tảng là nước dùng cô đặc, sâu vị như món consommé làm từ bánh mì thừa.",
-          "Tôm hùm Na Uy với su hào và tảo kombu cho vị umami thanh, còn bơ Marmite thêm vị mặn đậm.",
-          "Những kết hợp như món tráng miệng nấm và cà phê hòa vị đất và vị đắng vào vị ngọt."
-        ],
-        "id": [
-          "Kaldu yang dalam dan pekat, seperti konsome dari roti yang tak terpakai, menjadi dasarnya.",
-          "Langoustine dengan kohlrabi dan kombu membawa umami yang bersih, sementara mentega Marmite menambah gurih asin.",
-          "Paduan seperti hidangan penutup jamur dan kopi meleburkan rasa membumi dan pahit ke dalam manis."
-        ]
-      },
-      "signature": {
-        "pl": "Konsomé z chleba",
-        "en": "Bread consommé",
-        "ko": "빵 콘소메",
-        "ru": "Консоме из хлеба",
-        "cs": "Chlebové consommé",
-        "el": "Κονσομέ ψωμιού",
-        "tr": "Ekmek konsomesi",
-        "es": "Consomé de pan",
-        "fr": "Consommé de pain",
-        "it": "Consommé di pane",
-        "pt-BR": "Consomê de pão",
-        "de": "Brot-Consommé",
-        "nl": "Consommé van brood",
-        "da": "Consommé af brød",
-        "nb": "Consommé av brød",
-        "sv": "Consommé på bröd",
-        "fi": "Leipäconsommé",
-        "ja": "パンのコンソメ",
-        "zh-Hans": "面包清汤",
-        "zh-Hant": "麵包清湯",
-        "th": "คอนซอมเมขนมปัง",
-        "vi": "Consommé bánh mì",
-        "id": "Konsome roti"
-      },
-      "sources": [
-        "https://guide.michelin.com/en/masovia/warsaw/restaurant/rozbrat-20",
-        "https://guide.michelin.com/en/article/dining-out/rozbrat-20-the-warsaw-star-s-quest-for-excellence",
-        "https://indagare.com/restaurant/rozbrat-20"
-      ]
-    }
-  ]
+ "city": "warsaw",
+ "researchedAt": "2026-12-04",
+ "center": {
+  "latitude": 52.2318,
+  "longitude": 21.006
+ },
+ "places": [
+  {
+   "id": "warsaw-bar-prasowy",
+   "language": "pl",
+   "name": {
+    "pl": "Bar Mleczny Prasowy",
+    "en": "Bar Prasowy (milk bar)",
+    "ko": "바르 프라소비"
+   },
+   "city": {
+    "en": "Warsaw",
+    "ko": "바르샤바",
+    "pl": "Warszawa",
+    "ru": "Варшава",
+    "cs": "Varšava",
+    "el": "Βαρσοβία",
+    "tr": "Varşova",
+    "es": "Varsovia",
+    "fr": "Varsovie",
+    "it": "Varsavia",
+    "pt-BR": "Varsóvia",
+    "de": "Warschau",
+    "nl": "Warschau",
+    "da": "Warszawa",
+    "nb": "Warszawa",
+    "sv": "Warszawa",
+    "fi": "Varsova",
+    "ja": "ワルシャワ",
+    "zh-Hans": "华沙",
+    "zh-Hant": "華沙",
+    "th": "วอร์ซอ",
+    "vi": "Warszawa",
+    "id": "Warsawa"
+   },
+   "cuisine": {
+    "pl": "Bar mleczny, kuchnia polska",
+    "en": "Polish milk bar",
+    "ko": "폴란드 밀크바 가정식",
+    "ru": "Польский молочный бар",
+    "cs": "Polský mléčný bar",
+    "el": "Πολωνικό «milk bar»",
+    "tr": "Polonya süt barı",
+    "es": "Bar de leche polaco",
+    "fr": "Bar laitier polonais",
+    "it": "Latteria polacca (bar mleczny)",
+    "pt-BR": "Bar mleczny (restaurante popular polonês)",
+    "de": "Polnische Milchbar",
+    "nl": "Poolse melkbar",
+    "da": "Polsk mælkebar",
+    "nb": "Polsk melkebar",
+    "sv": "Polsk mjölkbar",
+    "fi": "Puolalainen maitobaari",
+    "ja": "ポーランドのミルクバー",
+    "zh-Hans": "波兰牛奶吧家常菜",
+    "zh-Hant": "波蘭牛奶吧家常菜",
+    "th": "มิลค์บาร์โปแลนด์",
+    "vi": "Quán milk bar Ba Lan",
+    "id": "Milk bar Polandia"
+   },
+   "symbol": "frying.pan.fill",
+   "address": "ul. Marszałkowska 10/16, 00-590 Warszawa",
+   "latitude": 52.2157962,
+   "longitude": 21.0205925,
+   "family": "basic",
+   "depth": 2.5,
+   "kick": 1.5,
+   "axes": {},
+   "confidence": "low",
+   "notes": {
+    "ko": [
+     "꾸밈없는 집밥 맛으로, 간이 약해 심심하게 느끼는 사람도 있다.",
+     "차가운 수프는 간은 맞지만 단맛이 꽤 돌고, 팬케이크는 바삭하다 못해 눌을 만큼 기름에 지진다.",
+     "감자 덤플링 같은 반죽 음식은 할머니 손맛처럼 부드럽고 순하다."
+    ],
+    "en": [
+     "Plain home cooking with light seasoning that some find bland.",
+     "The cold soup is properly seasoned but noticeably sweet, and pancakes are fried until crisp, sometimes scorched.",
+     "Dough dishes like potato dumplings are soft and mild, like a grandmother's cooking."
+    ],
+    "ru": [
+     "Простая домашняя еда с лёгкими приправами, некоторым она кажется пресной.",
+     "Холодный суп приправлен как следует, но заметно сладкий, а блины жарят до хруста, иногда до подгорелости.",
+     "Блюда из теста, например картофельные вареники, мягкие и нежные, как у бабушки."
+    ],
+    "cs": [
+     "Prostá domácí kuchyně s lehkým dochucením, které někomu připadá mdlé.",
+     "Studená polévka je správně dochucená, ale znatelně sladká, a palačinky se smaží do křupava, někdy až připálené.",
+     "Těstová jídla jako bramborové pirohy jsou měkká a mírná, jako od babičky."
+    ],
+    "pl": [
+     "Prosta kuchnia domowa o lekkich przyprawach, niektórym wydaje się mdła.",
+     "Chłodnik jest porządnie doprawiony, ale wyraźnie słodki, a naleśniki smaży się na chrupko, czasem aż do przypalenia.",
+     "Dania z ciasta, jak pierogi z ziemniakami, są miękkie i łagodne, jak u babci."
+    ],
+    "el": [
+     "Απλή σπιτική κουζίνα με ελαφρύ καρύκευμα που σε κάποιους φαίνεται άνοστο.",
+     "Η κρύα σούπα είναι σωστά καρυκευμένη αλλά αισθητά γλυκιά, και οι τηγανίτες τηγανίζονται μέχρι να γίνουν τραγανές, μερικές φορές καμένες.",
+     "Τα πιάτα με ζύμη, όπως τα πιερόγκι με πατάτα, είναι μαλακά και ήπια, σαν μαγειρική γιαγιάς."
+    ],
+    "tr": [
+     "Hafif baharatlı sade ev yemekleri; bazılarına yavan geliyor.",
+     "Soğuk çorbanın tuzu yerinde ama belirgin biçimde tatlı; krepler çıtır olana, bazen de yanana kadar kızartılıyor.",
+     "Patatesli pierogi gibi hamur işleri yumuşak ve hafif, büyükanne yemeği gibi."
+    ],
+    "es": [
+     "Cocina casera sencilla y poco sazonada, que a algunos les resulta sosa.",
+     "La sopa fría está bien de sal pero es bastante dulce, y las tortitas se fríen hasta quedar crujientes, a veces algo quemadas.",
+     "Los platos de masa, como las empanadillas de patata, son tiernos y suaves, como los de una abuela."
+    ],
+    "fr": [
+     "Une cuisine familiale simple, à l'assaisonnement léger que certains trouvent fade.",
+     "La soupe froide est correctement assaisonnée mais nettement sucrée, et les galettes sont frites jusqu'à être croustillantes, parfois brûlées.",
+     "Les plats de pâte comme les raviolis à la pomme de terre sont tendres et doux, comme chez une grand-mère."
+    ],
+    "it": [
+     "Cucina casalinga semplice con una sapidità leggera che alcuni trovano insipida.",
+     "La zuppa fredda è condita a dovere ma decisamente dolce, e le frittelle sono fritte fino a diventare croccanti, a volte bruciacchiate.",
+     "I piatti di pasta come i ravioli di patate sono morbidi e delicati, come la cucina di una nonna."
+    ],
+    "pt-BR": [
+     "Comida caseira simples, com tempero leve que alguns acham sem graça.",
+     "A sopa fria vem bem temperada, mas bastante doce, e as panquecas são fritas até ficarem crocantes, às vezes queimadinhas.",
+     "Pratos de massa, como os pierogi de batata, são macios e suaves, como comida de avó."
+    ],
+    "de": [
+     "Schlichte Hausmannskost mit leichter Würze, die manche fade finden.",
+     "Die kalte Suppe ist ordentlich gewürzt, aber merklich süß, und die Pfannkuchen werden knusprig, manchmal fast angebrannt, gebraten.",
+     "Teiggerichte wie Kartoffelpiroggen sind weich und mild, wie bei der Großmutter."
+    ],
+    "nl": [
+     "Eenvoudige huiskeuken met lichte kruiding die sommigen flauw vinden.",
+     "De koude soep is goed op smaak maar duidelijk zoet, en de pannenkoeken worden krokant gebakken, soms aangebrand.",
+     "Deeggerechten zoals aardappeldumplings zijn zacht en mild, zoals bij oma."
+    ],
+    "da": [
+     "Enkel hjemmemad med let krydring, som nogle synes er kedelig.",
+     "Den kolde suppe er ordentligt krydret, men tydeligt sød, og pandekagerne steges sprøde, nogle gange brændte.",
+     "Dejretter som kartoffeldumplings er bløde og milde, som hos bedstemor."
+    ],
+    "nb": [
+     "Enkel husmannskost med lett krydring som noen synes er kjedelig.",
+     "Den kalde suppen er godt krydret, men merkbart søt, og pannekakene stekes sprø, av og til svidde.",
+     "Deigretter som potetdumplings er myke og milde, som hos bestemor."
+    ],
+    "sv": [
+     "Enkel husmanskost med lätt kryddning som vissa tycker är fadd.",
+     "Den kalla soppan är ordentligt kryddad men märkbart söt, och pannkakorna steks krispiga, ibland brända.",
+     "Degrätter som potatisdumplings är mjuka och milda, som hos mormor."
+    ],
+    "fi": [
+     "Yksinkertaista kotiruokaa kevyellä maustuksella, jota jotkut pitävät mauttomana.",
+     "Kylmä keitto on kunnolla maustettu mutta selvästi makea, ja letut paistetaan rapeiksi, joskus kärähtäneiksi.",
+     "Taikinaruoat, kuten perunanyytit, ovat pehmeitä ja mietoja kuin isoäidin tekemät."
+    ],
+    "ja": [
+     "飾り気のない家庭料理で、味付けは薄く、物足りないと感じる人もいる。",
+     "冷製スープは味がしっかりしているがはっきり甘く、パンケーキはカリッと、時に焦げるまで焼かれる。",
+     "じゃがいもの餃子のような生地の料理は柔らかく穏やかで、おばあちゃんの料理のよう。"
+    ],
+    "zh-Hans": [
+     "朴素的家常菜，调味清淡，有人觉得寡淡。",
+     "冷汤调味到位却明显偏甜，煎饼煎得酥脆，有时会焦。",
+     "土豆饺子这类面食软而温和，像奶奶做的饭。"
+    ],
+    "zh-Hant": [
+     "樸實的家常菜，調味清淡，有人覺得淡而無味。",
+     "冷湯調味到位但明顯偏甜，煎餅煎得酥脆，有時會焦。",
+     "馬鈴薯餃子這類麵食柔軟溫和，像外婆做的菜。"
+    ],
+    "th": [
+     "อาหารบ้านเรียบง่าย ปรุงรสอ่อนจนบางคนว่าจืด",
+     "ซุปเย็นปรุงรสพอดีแต่หวานชัด และแพนเค้กทอดจนกรอบ บางทีก็ไหม้",
+     "จานแป้งอย่างเกี๊ยวมันฝรั่งนุ่มและรสอ่อน เหมือนฝีมือคุณยาย"
+    ],
+    "vi": [
+     "Món nhà nấu giản dị, nêm nhẹ đến mức có người thấy nhạt.",
+     "Súp lạnh nêm vừa nhưng ngọt rõ, bánh kếp chiên giòn, đôi khi hơi cháy.",
+     "Các món bột như bánh bao khoai tây mềm và dịu, như bà nấu."
+    ],
+    "id": [
+     "Masakan rumahan sederhana dengan bumbu ringan yang menurut sebagian orang hambar.",
+     "Sup dinginnya berbumbu pas tetapi terasa manis, dan panekuknya digoreng hingga renyah, kadang sampai gosong.",
+     "Hidangan adonan seperti pangsit kentang lembut dan ringan, seperti masakan nenek."
+    ]
+   },
+   "signature": {
+    "pl": "Pierogi ruskie",
+    "en": "Pierogi ruskie (potato-cheese dumplings)",
+    "ko": "피에로기 루스키",
+    "ru": "Вареники по-русски (с картофелем и творогом)",
+    "cs": "Pierogi ruskie (pirohy s bramborem a tvarohem)",
+    "el": "Πιερόγκι ρούσκιε (με πατάτα και τυρί)",
+    "tr": "Pierogi ruskie (patatesli peynirli mantı)",
+    "es": "Pierogi ruskie (empanadillas de patata y queso)",
+    "fr": "Pierogi ruskie (raviolis pomme de terre et fromage)",
+    "it": "Pierogi ruskie (ravioli di patate e formaggio)",
+    "pt-BR": "Pierogi ruskie (pastéis de batata e queijo)",
+    "de": "Pierogi ruskie (Teigtaschen mit Kartoffel und Quark)",
+    "nl": "Pierogi ruskie (dumplings met aardappel en kaas)",
+    "da": "Pierogi ruskie (dumplings med kartoffel og ost)",
+    "nb": "Pierogi ruskie (dumplings med potet og ost)",
+    "sv": "Pierogi ruskie (dumplings med potatis och ost)",
+    "fi": "Pierogi ruskie (peruna-juustonyytit)",
+    "ja": "ピエロギ・ルスキェ（じゃがいもとチーズの餃子）",
+    "zh-Hans": "俄式饺子（土豆奶酪馅）",
+    "zh-Hant": "俄式餃子（馬鈴薯起司餃）",
+    "th": "ปีรอกีรุสกี (เกี๊ยวไส้มันฝรั่งชีส)",
+    "vi": "Pierogi ruskie (bánh bao khoai tây phô mai)",
+    "id": "Pierogi ruskie (pangsit kentang keju)"
+   },
+   "sources": [
+    "https://warsawinsider.pl/prasowy/",
+    "https://warsawfoodie.blogspot.com/2025/01/prasowy-bar-mleczny-marszakowska-1016.html",
+    "https://www.expatolife.com/milk-bars/comment-page-1/"
+   ]
+  },
+  {
+   "id": "warsaw-rozbrat-20",
+   "language": "pl",
+   "name": {
+    "pl": "Rozbrat 20",
+    "en": "Rozbrat 20",
+    "ko": "로즈브라트 20"
+   },
+   "city": {
+    "en": "Warsaw",
+    "ko": "바르샤바",
+    "pl": "Warszawa",
+    "ru": "Варшава",
+    "cs": "Varšava",
+    "el": "Βαρσοβία",
+    "tr": "Varşova",
+    "es": "Varsovia",
+    "fr": "Varsovie",
+    "it": "Varsavia",
+    "pt-BR": "Varsóvia",
+    "de": "Warschau",
+    "nl": "Warschau",
+    "da": "Warszawa",
+    "nb": "Warszawa",
+    "sv": "Warszawa",
+    "fi": "Varsova",
+    "ja": "ワルシャワ",
+    "zh-Hans": "华沙",
+    "zh-Hant": "華沙",
+    "th": "วอร์ซอ",
+    "vi": "Warszawa",
+    "id": "Warsawa"
+   },
+   "cuisine": {
+    "pl": "Nowoczesna kuchnia polska",
+    "en": "Modern Polish cuisine",
+    "ko": "모던 폴란드 요리",
+    "ru": "Современная польская кухня",
+    "cs": "Moderní polská kuchyně",
+    "el": "Σύγχρονη πολωνική κουζίνα",
+    "tr": "Modern Polonya mutfağı",
+    "es": "Cocina polaca moderna",
+    "fr": "Cuisine polonaise moderne",
+    "it": "Cucina polacca moderna",
+    "pt-BR": "Cozinha polonesa moderna",
+    "de": "Moderne polnische Küche",
+    "nl": "Moderne Poolse keuken",
+    "da": "Moderne polsk køkken",
+    "nb": "Moderne polsk mat",
+    "sv": "Modernt polskt kök",
+    "fi": "Moderni puolalainen keittiö",
+    "ja": "モダンポーランド料理",
+    "zh-Hans": "现代波兰菜",
+    "zh-Hant": "現代波蘭料理",
+    "th": "อาหารโปแลนด์สมัยใหม่",
+    "vi": "Ẩm thực Ba Lan hiện đại",
+    "id": "Masakan Polandia modern"
+   },
+   "symbol": "fork.knife",
+   "address": "ul. Rozbrat 20, 00-447 Warszawa",
+   "latitude": 52.2242187,
+   "longitude": 21.0350918,
+   "family": "basic",
+   "depth": 3.5,
+   "kick": 2.5,
+   "axes": {},
+   "confidence": "medium",
+   "notes": {
+    "ko": [
+     "남은 빵으로 우린 콘소메처럼 깊고 진한 국물 맛이 바탕에 있다.",
+     "랑구스틴에 콜라비와 다시마를 맞춰 맑은 감칠맛을 살리고, 마마이트 버터가 짭짤한 풍미를 더한다.",
+     "버섯과 커피를 합친 디저트처럼 흙내음과 쌉쌀함을 단맛에 섞는 조합이 특징이다."
+    ],
+    "en": [
+     "A deep, concentrated broth like the consommé made from unused bread sits at the base.",
+     "Langoustine with kohlrabi and kombu brings clean umami, while Marmite butter adds a salty savoriness.",
+     "Pairings like a mushroom-and-coffee dessert blend earthiness and bitterness into sweetness."
+    ],
+    "ru": [
+     "В основе глубокий концентрированный бульон, например консоме из оставшегося хлеба.",
+     "Лангустин с кольраби и комбу даёт чистый умами, а масло с мармайтом добавляет солёной пикантности.",
+     "Сочетания вроде десерта с грибами и кофе вплетают землистость и горечь в сладость."
+    ],
+    "cs": [
+     "Základem je hluboký, koncentrovaný vývar, jako consommé z nespotřebovaného chleba.",
+     "Humrík s kedlubnou a kombu přináší čistou umami, máslo s Marmite přidává slanou plnost.",
+     "Spojení jako dezert z hub a kávy vmíchává do sladkosti zemitost a hořkost."
+    ],
+    "pl": [
+     "U podstaw leży głęboki, skoncentrowany bulion, jak konsomé z niewykorzystanego chleba.",
+     "Langustynka z kalarepą i kombu daje czyste umami, a masło z marmite dodaje słonej wytrawności.",
+     "Połączenia takie jak deser z grzybami i kawą wplatają w słodycz ziemistość i goryczkę."
+    ],
+    "el": [
+     "Στη βάση βρίσκεται ένας βαθύς, συμπυκνωμένος ζωμός, όπως το κονσομέ από ψωμί που περίσσεψε.",
+     "Η καραβίδα με γογγύλι και κόμπου φέρνει καθαρό ούμαμι, ενώ το βούτυρο Marmite προσθέτει αλμυρή γευστικότητα.",
+     "Συνδυασμοί όπως ένα επιδόρπιο με μανιτάρια και καφέ δένουν τη γήινη γεύση και την πικράδα με τη γλύκα."
+    ],
+    "tr": [
+     "Artan ekmekten yapılan konsome gibi derin, yoğun bir et suyu temeli oluşturuyor.",
+     "Alabaş ve kombulu langustin temiz bir umami getiriyor, Marmite'li tereyağı ise tuzlu bir lezzet katıyor.",
+     "Mantarlı ve kahveli tatlı gibi eşleşmeler topraksılığı ve acılığı tatlılıkla harmanlıyor."
+    ],
+    "es": [
+     "En la base hay un caldo profundo y concentrado, como el consomé hecho con pan que no se ha usado.",
+     "La cigala con colinabo y kombu aporta un umami limpio, y la mantequilla de Marmite suma un toque salado y sabroso.",
+     "Combinaciones como un postre de setas y café mezclan notas terrosas y amargas con el dulzor."
+    ],
+    "fr": [
+     "Un bouillon profond et concentré, comme le consommé tiré de pain invendu, sert de base.",
+     "La langoustine avec chou-rave et kombu apporte un umami net, tandis que le beurre au Marmite ajoute une saveur salée.",
+     "Des associations comme un dessert champignon-café mêlent notes terreuses et amertume à la douceur."
+    ],
+    "it": [
+     "Alla base c'è un brodo profondo e concentrato, come il consommé fatto con il pane avanzato.",
+     "Gli scampi con cavolo rapa e kombu portano un umami pulito, mentre il burro alla Marmite aggiunge una sapidità salata.",
+     "Abbinamenti come il dessert di funghi e caffè fondono note terrose e amare nella dolcezza."
+    ],
+    "pt-BR": [
+     "Um caldo profundo e concentrado, como o consomê feito com pão que sobrou, está na base.",
+     "O lagostim com couve-rábano e kombu traz um umami limpo, enquanto a manteiga de Marmite acrescenta um sabor salgado.",
+     "Combinações como uma sobremesa de cogumelos e café misturam notas terrosas e amargor ao doce."
+    ],
+    "de": [
+     "Eine tiefe, konzentrierte Brühe wie die Consommé aus übrig gebliebenem Brot bildet die Basis.",
+     "Kaisergranat mit Kohlrabi und Kombu bringt klares Umami, Marmite-Butter gibt salzige Würze dazu.",
+     "Kombinationen wie ein Dessert aus Pilzen und Kaffee verbinden Erdigkeit und Bitterkeit mit Süße."
+    ],
+    "nl": [
+     "Een diepe, geconcentreerde bouillon, zoals de consommé van overgebleven brood, vormt de basis.",
+     "Langoustine met koolrabi en kombu brengt zuivere umami, terwijl Marmite-boter zoute hartigheid toevoegt.",
+     "Combinaties zoals een dessert van paddenstoelen en koffie mengen aardsheid en bitterheid door het zoet."
+    ],
+    "da": [
+     "En dyb, koncentreret bouillon, som consomméen lavet af overskudsbrød, ligger i bunden.",
+     "Jomfruhummer med glaskål og kombu giver ren umami, mens Marmite-smør tilføjer salt krydrethed.",
+     "Kombinationer som en dessert med svampe og kaffe blander jordede toner og bitterhed ind i sødmen."
+    ],
+    "nb": [
+     "En dyp, konsentrert kraft, som consommeen laget av ubrukt brød, ligger i bunnen.",
+     "Sjøkreps med kålrabi og kombu gir ren umami, mens Marmite-smør tilfører salt smaksrikdom.",
+     "Kombinasjoner som en dessert med sopp og kaffe blander jordtoner og bitterhet inn i sødmen."
+    ],
+    "sv": [
+     "En djup, koncentrerad buljong, som consommén gjord på överblivet bröd, ligger i botten.",
+     "Havskräfta med kålrabbi och kombu ger ren umami, medan Marmite-smör tillför en salt, smakrik ton.",
+     "Kombinationer som en dessert med svamp och kaffe blandar jordighet och beska i sötman."
+    ],
+    "fi": [
+     "Pohjalla on syvä, tiivis liemi, kuten käyttämättä jääneestä leivästä tehty consommé.",
+     "Keisarihummeri, kyssäkaali ja kombu tuovat puhdasta umamia, ja Marmite-voi lisää suolaista täyteläisyyttä.",
+     "Yhdistelmät, kuten sieni-kahvijälkiruoka, sekoittavat maanläheisyyttä ja katkeruutta makeuteen."
+    ],
+    "ja": [
+     "使わなかったパンで作るコンソメのような、深く凝縮したスープが土台にある。",
+     "コールラビと昆布を合わせたラングスティーヌはすっきりした旨みを、マーマイトバターは塩気のある旨みを加える。",
+     "きのことコーヒーのデザートのような組み合わせで、土の香りと苦みを甘さに溶け込ませる。"
+    ],
+    "zh-Hans": [
+     "用剩余面包熬的清汤这类深沉浓缩的汤是底子。",
+     "海螯虾配苤蓝和昆布带来干净的鲜味，马麦酱黄油则添了咸香。",
+     "蘑菇配咖啡的甜点这类搭配，把土香和苦味融进甜里。"
+    ],
+    "zh-Hant": [
+     "以沒用完的麵包熬成的清湯這類濃縮深厚的湯底為基礎。",
+     "海螯蝦配大頭菜和昆布帶來乾淨的鮮味，馬麥醬奶油則添上鹹香。",
+     "蘑菇咖啡甜點這類組合，把土香和苦味融進甜味裡。"
+    ],
+    "th": [
+     "มีน้ำซุปเข้มข้นลึก อย่างคอนซอมเมที่ทำจากขนมปังเหลือใช้ เป็นพื้น",
+     "แลงกูสทีนกับโคห์ลราบีและคมบุให้อูมามิที่สะอาด ส่วนเนยมาร์ไมต์เพิ่มความเค็มกลมกล่อม",
+     "การจับคู่อย่างของหวานเห็ดกับกาแฟ ผสานรสดินและความขมเข้ากับความหวาน"
+    ],
+    "vi": [
+     "Nền tảng là nước dùng cô đặc, sâu vị như món consommé làm từ bánh mì thừa.",
+     "Tôm hùm Na Uy với su hào và tảo kombu cho vị umami thanh, còn bơ Marmite thêm vị mặn đậm.",
+     "Những kết hợp như món tráng miệng nấm và cà phê hòa vị đất và vị đắng vào vị ngọt."
+    ],
+    "id": [
+     "Kaldu yang dalam dan pekat, seperti konsome dari roti yang tak terpakai, menjadi dasarnya.",
+     "Langoustine dengan kohlrabi dan kombu membawa umami yang bersih, sementara mentega Marmite menambah gurih asin.",
+     "Paduan seperti hidangan penutup jamur dan kopi meleburkan rasa membumi dan pahit ke dalam manis."
+    ]
+   },
+   "signature": {
+    "pl": "Konsomé z chleba",
+    "en": "Bread consommé",
+    "ko": "빵 콘소메",
+    "ru": "Консоме из хлеба",
+    "cs": "Chlebové consommé",
+    "el": "Κονσομέ ψωμιού",
+    "tr": "Ekmek konsomesi",
+    "es": "Consomé de pan",
+    "fr": "Consommé de pain",
+    "it": "Consommé di pane",
+    "pt-BR": "Consomê de pão",
+    "de": "Brot-Consommé",
+    "nl": "Consommé van brood",
+    "da": "Consommé af brød",
+    "nb": "Consommé av brød",
+    "sv": "Consommé på bröd",
+    "fi": "Leipäconsommé",
+    "ja": "パンのコンソメ",
+    "zh-Hans": "面包清汤",
+    "zh-Hant": "麵包清湯",
+    "th": "คอนซอมเมขนมปัง",
+    "vi": "Consommé bánh mì",
+    "id": "Konsome roti"
+   },
+   "sources": [
+    "https://guide.michelin.com/en/masovia/warsaw/restaurant/rozbrat-20",
+    "https://guide.michelin.com/en/article/dining-out/rozbrat-20-the-warsaw-star-s-quest-for-excellence",
+    "https://indagare.com/restaurant/rozbrat-20"
+   ]
+  },
+  {
+   "id": "warsaw-zagozdzinski",
+   "language": "pl",
+   "name": {
+    "pl": "Pracownia Cukiernicza „Zagoździński”",
+    "en": "Zagoździński",
+    "ko": "자고지친스키"
+   },
+   "city": {
+    "en": "Warsaw",
+    "ko": "바르샤바",
+    "pl": "Warszawa",
+    "ru": "Варшава",
+    "cs": "Varšava",
+    "el": "Βαρσοβία",
+    "tr": "Varşova",
+    "es": "Varsovia",
+    "fr": "Varsovie",
+    "it": "Varsavia",
+    "pt-BR": "Varsóvia",
+    "de": "Warschau",
+    "nl": "Warschau",
+    "da": "Warszawa",
+    "nb": "Warszawa",
+    "sv": "Warszawa",
+    "fi": "Varsova",
+    "ja": "ワルシャワ",
+    "zh-Hans": "华沙",
+    "zh-Hant": "華沙",
+    "th": "วอร์ซอ",
+    "vi": "Warszawa",
+    "id": "Warsawa"
+   },
+   "cuisine": {
+    "ko": "폴란드 도넛 가게",
+    "en": "Polish doughnut bakery",
+    "ja": "ポーランドのドーナツ店",
+    "zh-Hans": "波兰甜甜圈店",
+    "zh-Hant": "波蘭甜甜圈店",
+    "th": "ร้านโดนัทโปแลนด์",
+    "vi": "Tiệm bánh donut Ba Lan",
+    "id": "Toko donat Polandia",
+    "es": "Pastelería de pączki polacos",
+    "fr": "Pâtisserie de beignets polonais",
+    "it": "Pasticceria di bomboloni polacchi",
+    "pt-BR": "Confeitaria de sonhos poloneses",
+    "de": "Polnische Krapfenbäckerei",
+    "ru": "Польская пончиковая",
+    "cs": "Polská cukrárna s koblihami",
+    "pl": "Pracownia pączków",
+    "el": "Πολωνικό ζαχαροπλαστείο ντόνατ",
+    "tr": "Polonya pişi pastanesi",
+    "nl": "Poolse donutbakkerij",
+    "da": "Polsk bager med berlinere",
+    "nb": "Polsk bakeri med berlinerboller",
+    "sv": "Polskt munkbageri",
+    "fi": "Puolalainen munkkileipomo"
+   },
+   "symbol": "birthday.cake",
+   "address": "ul. Górczewska 15, 01-186 Warszawa",
+   "latitude": 52.2366176,
+   "longitude": 20.9673791,
+   "family": "sweet",
+   "depth": 3.0,
+   "kick": 1.5,
+   "axes": {
+    "sweetness": 3.5,
+    "heaviness": 3.5,
+    "acidity": 2.0
+   },
+   "confidence": "medium",
+   "notes": {
+    "ko": [
+     "손으로 빚어 여러 과일 마멀레이드를 채우고 전통 방식대로 라드에 지진다.",
+     "돼지기름에 튀겨 맛이 더 진하고 깊다는 평이다.",
+     "위에는 설탕 아이싱을 입히고, 둘레에 밝은 띠가 난다."
+    ],
+    "en": [
+     "Made by hand, filled with mixed-fruit marmalade and fried in lard the traditional way.",
+     "Frying in animal fat is said to give a richer, deeper flavour.",
+     "They are topped with icing and show a distinctive pale ring around the middle."
+    ],
+    "ja": [
+     "手作りで、ミックスフルーツのマーマレードを詰め、伝統どおりラードで揚げる。",
+     "動物性の脂で揚げるため、味がより濃く深いと評される。",
+     "上には砂糖の糖衣がかかり、周りに白っぽい帯が出る。"
+    ],
+    "zh-Hans": [
+     "手工制作，填入什锦水果果酱，按传统用猪油炸制。",
+     "据说用动物油炸，味道更浓更有层次。",
+     "表面裹糖霜，腰部有一圈特有的浅色环。"
+    ],
+    "zh-Hant": [
+     "手工製作，填入綜合水果果醬，依傳統用豬油炸。",
+     "據說用動物油炸，味道更濃更有層次。",
+     "表面裹糖霜，腰部有一圈特有的淺色環。"
+    ],
+    "th": [
+     "ปั้นด้วยมือ ใส่แยมผลไม้รวม และทอดในน้ำมันหมูตามแบบดั้งเดิม",
+     "ว่ากันว่าการทอดด้วยไขมันสัตว์ทำให้รสเข้มข้นและลึกขึ้น",
+     "ด้านบนเคลือบน้ำตาลไอซิ่ง และมีแถบสีอ่อนรอบกลางลูก"
+    ],
+    "vi": [
+     "Làm bằng tay, nhân mứt trái cây tổng hợp và chiên trong mỡ lợn theo cách truyền thống.",
+     "Chiên bằng mỡ động vật được cho là cho vị đậm và sâu hơn.",
+     "Mặt trên phủ đường cô, quanh thân có một vòng sáng màu đặc trưng."
+    ],
+    "id": [
+     "Dibuat dengan tangan, diisi selai aneka buah dan digoreng dengan lemak babi secara tradisional.",
+     "Menggoreng dengan lemak hewani disebut memberi rasa lebih kaya dan dalam.",
+     "Bagian atasnya dilapisi gula icing dan ada lingkaran terang khas di sekeliling tengahnya."
+    ],
+    "es": [
+     "Hechos a mano, rellenos de mermelada de varias frutas y fritos en manteca como manda la tradición.",
+     "Se dice que freírlos en grasa animal les da un sabor más rico y profundo.",
+     "Llevan glaseado por encima y un característico anillo claro alrededor."
+    ],
+    "fr": [
+     "Façonnés à la main, fourrés d'une marmelade de fruits mélangés et frits au saindoux à l'ancienne.",
+     "La friture à la graisse animale leur donnerait un goût plus riche et plus profond.",
+     "Ils sont glacés sur le dessus et cerclés d'un anneau clair caractéristique."
+    ],
+    "it": [
+     "Fatti a mano, ripieni di marmellata di frutta mista e fritti nello strutto secondo tradizione.",
+     "Si dice che la frittura nel grasso animale dia un sapore più ricco e profondo.",
+     "Sopra sono glassati e mostrano un caratteristico anello chiaro attorno."
+    ],
+    "pt-BR": [
+     "Feitos à mão, recheados com geleia de frutas variadas e fritos em banha, do jeito tradicional.",
+     "Dizem que fritar em gordura animal dá um sabor mais rico e profundo.",
+     "Levam glacê por cima e um anel claro característico ao redor."
+    ],
+    "de": [
+     "Von Hand geformt, mit Mehrfruchtmarmelade gefüllt und traditionell in Schmalz ausgebacken.",
+     "Das Ausbacken in tierischem Fett soll einen volleren, tieferen Geschmack geben.",
+     "Oben sind sie glasiert, rundherum zeigt sich ein typischer heller Ring."
+    ],
+    "ru": [
+     "Лепят вручную, начиняют мармеладом из разных фруктов и жарят на смальце по традиции.",
+     "Говорят, что жарка на животном жире даёт более насыщенный и глубокий вкус.",
+     "Сверху их покрывают глазурью, а по кругу виден характерный светлый поясок."
+    ],
+    "cs": [
+     "Dělají se ručně, plní se vícedruhovou ovocnou marmeládou a smaží tradičně na sádle.",
+     "Smažení na živočišném tuku jim prý dává plnější a hlubší chuť.",
+     "Nahoře mají polevu a kolem dokola typický světlý proužek."
+    ],
+    "pl": [
+     "Wyrabiane ręcznie, nadziewane wieloowocową marmoladą i smażone tradycyjnie na smalcu.",
+     "Smażenie na tłuszczu zwierzęcym ma dawać pełniejszy, głębszy smak.",
+     "Z wierzchu pokryte lukrem, z charakterystyczną jasną obrączką dookoła."
+    ],
+    "el": [
+     "Φτιάχνονται στο χέρι, γεμίζονται με μαρμελάδα από διάφορα φρούτα και τηγανίζονται παραδοσιακά σε λαρδί.",
+     "Λέγεται ότι το τηγάνισμα σε ζωικό λίπος δίνει πιο πλούσια και βαθιά γεύση.",
+     "Από πάνω έχουν γλάσο και γύρω τους ένα χαρακτηριστικό ανοιχτόχρωμο δαχτυλίδι."
+    ],
+    "tr": [
+     "Elde yapılır, karışık meyve marmelatıyla doldurulur ve geleneksel usulle domuz yağında kızartılır.",
+     "Hayvansal yağda kızartmanın tadı daha zengin ve derin kıldığı söylenir.",
+     "Üstleri şekerli kaplamalıdır ve çevrelerinde kendine özgü açık renkli bir halka vardır."
+    ],
+    "nl": [
+     "Met de hand gemaakt, gevuld met marmelade van gemengd fruit en traditioneel in reuzel gebakken.",
+     "Bakken in dierlijk vet zou een vollere, diepere smaak geven.",
+     "Ze zijn bovenop geglazuurd en hebben rondom een kenmerkende lichte ring."
+    ],
+    "da": [
+     "Formes i hånden, fyldes med blandet frugtmarmelade og steges traditionelt i svinefedt.",
+     "Stegning i animalsk fedt siges at give en fyldigere, dybere smag.",
+     "De har glasur på toppen og en karakteristisk lys ring hele vejen rundt."
+    ],
+    "nb": [
+     "Formes for hånd, fylles med blandet fruktmarmelade og stekes tradisjonelt i smult.",
+     "Steking i animalsk fett sies å gi en fyldigere, dypere smak.",
+     "De har glasur på toppen og en karakteristisk lys ring rundt."
+    ],
+    "sv": [
+     "Formas för hand, fylls med marmelad på blandade frukter och friteras traditionellt i ister.",
+     "Friteringen i animaliskt fett sägs ge en fylligare, djupare smak.",
+     "De är glaserade ovanpå och har en karakteristisk ljus ring runt om."
+    ],
+    "fi": [
+     "Tehdään käsin, täytetään sekahedelmämarmeladilla ja paistetaan perinteiseen tapaan laardissa.",
+     "Eläinrasvassa paistamisen sanotaan antavan täyteläisemmän, syvemmän maun.",
+     "Päällä on sokerikuorrute ja ympärillä tunnusomainen vaalea rengas."
+    ]
+   },
+   "signature": {
+    "ko": "클래식 도넛(폰치키)",
+    "en": "Classic pączki doughnut",
+    "ja": "クラシックなポンチキ",
+    "zh-Hans": "经典波兰甜甜圈（pączek）",
+    "zh-Hant": "經典波蘭甜甜圈（pączek）",
+    "th": "โดนัทปอนช์กีแบบดั้งเดิม",
+    "vi": "Bánh pączki truyền thống",
+    "id": "Pączki klasik",
+    "es": "Pączek clásico",
+    "fr": "Pączek classique",
+    "it": "Pączek classico",
+    "pt-BR": "Pączek clássico",
+    "de": "Klassischer Pączek",
+    "ru": "Классический пончик (пончек)",
+    "cs": "Klasický pączek",
+    "pl": "Klasyczny pączek",
+    "el": "Κλασικό pączek",
+    "tr": "Klasik pączek",
+    "nl": "Klassieke pączek",
+    "da": "Klassisk pączek",
+    "nb": "Klassisk pączek",
+    "sv": "Klassisk pączek",
+    "fi": "Klassinen pączek"
+   },
+   "sources": [
+    "https://www.national-geographic.pl/traveler/smaki-swiata/najlepsze-paczki-w-warszawie-a-moze-i-w-kraju-zajadal-sie-nimi-sam-pilsudski/",
+    "https://warsawinsider.pl/warsaws-best-paczki-for-tlusty-czwartek/",
+    "https://www.se.pl/warszawa/tlusty-czwartek-2026-do-tych-warszawskich-cukierni-ustawia-sie-dlugie-kolejki-ak-6rnr-7wnJ-1Hht.html"
+   ]
+  },
+  {
+   "id": "warsaw-blikle",
+   "language": "pl",
+   "name": {
+    "pl": "A. Blikle",
+    "en": "A. Blikle (Nowy Świat)",
+    "ko": "블리클레"
+   },
+   "city": {
+    "en": "Warsaw",
+    "ko": "바르샤바",
+    "pl": "Warszawa",
+    "ru": "Варшава",
+    "cs": "Varšava",
+    "el": "Βαρσοβία",
+    "tr": "Varşova",
+    "es": "Varsovia",
+    "fr": "Varsovie",
+    "it": "Varsavia",
+    "pt-BR": "Varsóvia",
+    "de": "Warschau",
+    "nl": "Warschau",
+    "da": "Warszawa",
+    "nb": "Warszawa",
+    "sv": "Warszawa",
+    "fi": "Varsova",
+    "ja": "ワルシャワ",
+    "zh-Hans": "华沙",
+    "zh-Hant": "華沙",
+    "th": "วอร์ซอ",
+    "vi": "Warszawa",
+    "id": "Warsawa"
+   },
+   "cuisine": {
+    "ko": "폴란드 제과점",
+    "en": "Polish pastry shop",
+    "ja": "ポーランドの菓子店",
+    "zh-Hans": "波兰甜品店",
+    "zh-Hant": "波蘭甜點店",
+    "th": "ร้านขนมโปแลนด์",
+    "vi": "Tiệm bánh ngọt Ba Lan",
+    "id": "Toko kue Polandia",
+    "es": "Pastelería polaca",
+    "fr": "Pâtisserie polonaise",
+    "it": "Pasticceria polacca",
+    "pt-BR": "Confeitaria polonesa",
+    "de": "Polnische Konditorei",
+    "ru": "Польская кондитерская",
+    "cs": "Polská cukrárna",
+    "pl": "Cukiernia",
+    "el": "Πολωνικό ζαχαροπλαστείο",
+    "tr": "Polonya pastanesi",
+    "nl": "Poolse banketbakkerij",
+    "da": "Polsk konditori",
+    "nb": "Polsk konditori",
+    "sv": "Polskt konditori",
+    "fi": "Puolalainen konditoria"
+   },
+   "symbol": "birthday.cake",
+   "address": "ul. Nowy Świat 33, 00-029 Warszawa",
+   "latitude": 52.2335846,
+   "longitude": 21.0190384,
+   "family": "sweet",
+   "depth": 2.5,
+   "kick": 1.0,
+   "axes": {
+    "sweetness": 3.5,
+    "heaviness": 2.5,
+    "acidity": 2.0
+   },
+   "confidence": "low",
+   "notes": {
+    "ko": [
+     "반죽이 폭신하고 가볍다.",
+     "들장미 열매 잼을 채워 향긋하다."
+    ],
+    "en": [
+     "The dough is fluffy.",
+     "They are filled with rosehip marmalade and smell fragrant."
+    ],
+    "ja": [
+     "生地はふんわりしている。",
+     "ローズヒップのマーマレードが詰まっていて香りがよい。"
+    ],
+    "zh-Hans": [
+     "面团松软。",
+     "内馅是玫瑰果果酱，香气宜人。"
+    ],
+    "zh-Hant": [
+     "麵團鬆軟。",
+     "內餡是玫瑰果果醬，香氣宜人。"
+    ],
+    "th": [
+     "แป้งนุ่มฟู",
+     "ไส้เป็นแยมโรสฮิป หอมกรุ่น"
+    ],
+    "vi": [
+     "Vỏ bánh xốp mềm.",
+     "Nhân mứt quả tầm xuân, thơm dịu."
+    ],
+    "id": [
+     "Adonannya empuk dan mengembang.",
+     "Isinya selai rosehip yang harum."
+    ],
+    "es": [
+     "La masa es esponjosa.",
+     "Van rellenos de mermelada de escaramujo y son fragantes."
+    ],
+    "fr": [
+     "La pâte est moelleuse.",
+     "Ils sont fourrés de confiture d'églantier et parfumés."
+    ],
+    "it": [
+     "L'impasto è soffice.",
+     "Sono ripieni di marmellata di rosa canina e profumati."
+    ],
+    "pt-BR": [
+     "A massa é fofa.",
+     "São recheados com geleia de rosa-mosqueta e perfumados."
+    ],
+    "de": [
+     "Der Teig ist flaumig.",
+     "Sie sind mit Hagebuttenmarmelade gefüllt und duften."
+    ],
+    "ru": [
+     "Тесто пышное.",
+     "Начинка — варенье из шиповника, они ароматные."
+    ],
+    "cs": [
+     "Těsto je nadýchané.",
+     "Jsou plněné šípkovou marmeládou a voní."
+    ],
+    "pl": [
+     "Ciasto jest puszyste.",
+     "Nadziewane marmoladą z dzikiej róży, pachnące."
+    ],
+    "el": [
+     "Η ζύμη είναι αφράτη.",
+     "Γεμίζονται με μαρμελάδα αγριοτριανταφυλλιάς και είναι αρωματικά."
+    ],
+    "tr": [
+     "Hamuru kabarık.",
+     "Kuşburnu marmelatıyla doldurulur, mis kokuludur."
+    ],
+    "nl": [
+     "Het deeg is luchtig.",
+     "Ze zijn gevuld met rozenbottelmarmelade en geurig."
+    ],
+    "da": [
+     "Dejen er luftig.",
+     "De er fyldt med hybenmarmelade og dufter."
+    ],
+    "nb": [
+     "Deigen er luftig.",
+     "De er fylt med nypemarmelade og dufter."
+    ],
+    "sv": [
+     "Degen är fluffig.",
+     "De är fyllda med nyponmarmelad och doftar."
+    ],
+    "fi": [
+     "Taikina on kuohkea.",
+     "Täytteenä on tuoksuvaa ruusunmarjamarmeladia."
+    ]
+   },
+   "signature": {
+    "ko": "장미 잼 도넛",
+    "en": "Rose-jam pączek",
+    "ja": "バラジャムのポンチキ",
+    "zh-Hans": "玫瑰果酱甜甜圈",
+    "zh-Hant": "玫瑰果醬甜甜圈",
+    "th": "โดนัทแยมกุหลาบ",
+    "vi": "Bánh pączki nhân mứt hoa hồng",
+    "id": "Pączek isi selai mawar",
+    "es": "Pączek de mermelada de rosa",
+    "fr": "Pączek à la confiture de rose",
+    "it": "Pączek alla marmellata di rosa",
+    "pt-BR": "Pączek com geleia de rosa",
+    "de": "Pączek mit Rosenkonfitüre",
+    "ru": "Пончик с розовым вареньем",
+    "cs": "Pączek s růžovou marmeládou",
+    "pl": "Pączek z różą",
+    "el": "Pączek με μαρμελάδα τριαντάφυλλου",
+    "tr": "Gül reçelli pączek",
+    "nl": "Pączek met rozenjam",
+    "da": "Pączek med rosensyltetøj",
+    "nb": "Pączek med rosesyltetøy",
+    "sv": "Pączek med rossylt",
+    "fi": "Ruusuhillopączek"
+   },
+   "sources": [
+    "https://www.e15.cz/magazin/a-blikle-narodni-kobliha-1293146",
+    "https://www.se.pl/warszawa/tlusty-czwartek-2026-do-tych-warszawskich-cukierni-ustawia-sie-dlugie-kolejki-ak-6rnr-7wnJ-1Hht.html"
+   ]
+  }
+ ]
 }
