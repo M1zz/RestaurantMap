@@ -1,0 +1,884 @@
+{
+  "city": "kyoto",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 35.0116,
+    "longitude": 135.7681
+  },
+  "places": [
+    {
+      "id": "kyoto-izuu",
+      "language": "ja",
+      "name": {
+        "ja": "いづう",
+        "en": "Izuu",
+        "ko": "이즈우"
+      },
+      "city": {
+        "ko": "교토",
+        "en": "Kyoto",
+        "ja": "京都",
+        "zh-Hans": "京都",
+        "zh-Hant": "京都",
+        "th": "เกียวโต",
+        "vi": "Kyoto",
+        "id": "Kyoto",
+        "es": "Kioto",
+        "fr": "Kyoto",
+        "it": "Kyoto",
+        "pt-BR": "Quioto",
+        "de": "Kyoto",
+        "ru": "Киото",
+        "cs": "Kjóto",
+        "pl": "Kioto",
+        "el": "Κιότο",
+        "tr": "Kyoto",
+        "nl": "Kyoto",
+        "da": "Kyoto",
+        "nb": "Kyoto",
+        "sv": "Kyoto",
+        "fi": "Kioto"
+      },
+      "cuisine": {
+        "ko": "교토식 스시 (고등어 스시)",
+        "en": "Kyoto-style sushi (mackerel sushi)",
+        "ja": "京寿司（鯖寿司）",
+        "zh-Hans": "京都寿司（鲭鱼寿司）",
+        "zh-Hant": "京都壽司（鯖魚壽司）",
+        "th": "ซูชิแบบเกียวโต (ซูชิปลาซาบะ)",
+        "vi": "Sushi kiểu Kyoto (sushi cá thu)",
+        "id": "Sushi gaya Kyoto (sushi makerel)",
+        "es": "Sushi al estilo de Kioto (sushi de caballa)",
+        "fr": "Sushi de Kyoto (sushi de maquereau)",
+        "it": "Sushi di Kyoto (sushi di sgombro)",
+        "pt-BR": "Sushi ao estilo de Quioto (sushi de cavala)",
+        "de": "Sushi nach Kyoto-Art (Makrelen-Sushi)",
+        "ru": "Суши по-киотски (суши со скумбрией)",
+        "cs": "Sushi po kjótsku (sushi s makrelou)",
+        "pl": "Sushi po kiotyjsku (sushi z makrelą)",
+        "el": "Σούσι του Κιότο (σούσι σκουμπρί)",
+        "tr": "Kyoto usulü suşi (uskumru suşisi)",
+        "nl": "Sushi uit Kyoto (makreelsushi)",
+        "da": "Kyoto-sushi (makrelsushi)",
+        "nb": "Kyoto-sushi (makrellsushi)",
+        "sv": "Kyoto-sushi (makrillsushi)",
+        "fi": "Kioton sushi (makrillisushi)"
+      },
+      "symbol": "fish.fill",
+      "address": "京都府京都市東山区八坂新地清本町367",
+      "latitude": 35.0048605,
+      "longitude": 135.7745035,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "aging": 3,
+        "wasabi": 1,
+        "riceSeasoning": 3
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "기름이 오른 고등어를 식초에 절여 쓴다.",
+          "초밥은 입에 닿는 느낌이 산뜻하고 단맛이 은은하다.",
+          "갓 만든 것은 뒷맛이 깔끔하고, 반나절쯤 두면 다시마의 감칠맛이 배어 맛이 풍성해진다."
+        ],
+        "en": [
+          "Fatty mackerel is cured in vinegar.",
+          "The sushi rice feels light in the mouth, with a gentle sweetness.",
+          "Freshly made, it finishes clean; left for about half a day, it takes on umami from the kombu and grows richer."
+        ],
+        "ja": [
+          "脂ののった鯖を酢に漬け込んで使う。",
+          "酢飯は口当たりがさらりとして、甘みがやさしい。",
+          "作りたてはあっさりした後味で、半日ほど置くと昆布の旨味が染みて豊かな味わいになる。"
+        ],
+        "zh-Hans": [
+          "选用肥美的鲭鱼，以醋腌渍。",
+          "醋饭入口清爽，带着柔和的甜味。",
+          "刚做好时余味清爽，放上半天左右，昆布的鲜味渗入，味道更加丰富。"
+        ],
+        "zh-Hant": [
+          "選用肥美的鯖魚，以醋醃漬。",
+          "醋飯入口清爽，帶著柔和的甜味。",
+          "剛做好時餘味清爽，放上半天左右，昆布的鮮味滲入，味道更加豐富。"
+        ],
+        "th": [
+          "ใช้ปลาซาบะที่มีไขมันดี นำไปหมักในน้ำส้มสายชู",
+          "ข้าวซูชิสัมผัสเบาในปาก มีความหวานอ่อนๆ",
+          "ทำเสร็จใหม่ๆ รสจบสะอาด ถ้าวางไว้ราวครึ่งวัน อูมามิจากสาหร่ายคมบุจะซึมเข้าไปจนรสเข้มข้นขึ้น"
+        ],
+        "vi": [
+          "Cá thu béo được ngâm giấm.",
+          "Cơm sushi nhẹ nhàng trong miệng, ngọt dịu.",
+          "Lúc vừa làm xong, hậu vị thanh; để khoảng nửa ngày, vị umami của tảo kombu thấm vào khiến vị đậm đà hơn."
+        ],
+        "id": [
+          "Makerel yang berlemak direndam dalam cuka.",
+          "Nasi sushinya terasa ringan di mulut dengan manis yang lembut.",
+          "Saat baru dibuat, rasa akhirnya bersih; didiamkan sekitar setengah hari, umami dari kombu meresap dan rasanya makin kaya."
+        ],
+        "es": [
+          "La caballa, de buena grasa, se cura en vinagre.",
+          "El arroz se siente ligero en boca, con un dulzor suave.",
+          "Recién hecho deja un final limpio; si se deja reposar medio día, absorbe el umami del alga kombu y gana riqueza."
+        ],
+        "fr": [
+          "Le maquereau, bien gras, est mariné au vinaigre.",
+          "Le riz est léger en bouche, avec une douceur discrète.",
+          "Tout juste préparé, il finit net ; après une demi-journée, il s'imprègne de l'umami du kombu et devient plus riche."
+        ],
+        "it": [
+          "Lo sgombro, ben grasso, viene marinato nell'aceto.",
+          "Il riso è leggero in bocca, con una dolcezza delicata.",
+          "Appena fatto ha un finale pulito; lasciato riposare mezza giornata assorbe l'umami del kombu e diventa più ricco."
+        ],
+        "pt-BR": [
+          "A cavala, bem gordurosa, é curada no vinagre.",
+          "O arroz é leve na boca, com um dulçor suave.",
+          "Feito na hora, termina limpo; depois de meio dia, absorve o umami da alga kombu e fica mais encorpado."
+        ],
+        "de": [
+          "Fette Makrele wird in Essig eingelegt.",
+          "Der Sushireis ist leicht im Mund und dezent süß.",
+          "Frisch gemacht endet er klar; nach etwa einem halben Tag zieht das Umami der Kombu-Alge ein und er wird voller."
+        ],
+        "ru": [
+          "Жирную скумбрию выдерживают в уксусе.",
+          "Рис лёгкий на вкус, с мягкой сладостью.",
+          "Свежеприготовленные суши оставляют чистое послевкусие, а через полдня впитывают умами водоросли комбу и становятся насыщеннее."
+        ],
+        "cs": [
+          "Tučná makrela se nakládá do octa.",
+          "Rýže je v ústech lehká a jemně sladká.",
+          "Čerstvé sushi má čistý dozvuk; po zhruba půl dni nasaje umami z řasy kombu a chuť zplní."
+        ],
+        "pl": [
+          "Tłusta makrela jest marynowana w occie.",
+          "Ryż jest lekki w ustach, z łagodną słodyczą.",
+          "Świeże sushi ma czysty finisz; po mniej więcej pół dnia nasiąka umami z alg kombu i smak robi się pełniejszy."
+        ],
+        "el": [
+          "Το παχύ σκουμπρί μαρινάρεται σε ξίδι.",
+          "Το ρύζι είναι ελαφρύ στο στόμα, με απαλή γλύκα.",
+          "Φρεσκοφτιαγμένο έχει καθαρή επίγευση· αν μείνει περίπου μισή μέρα, απορροφά το ουμάμι του φυκιού κόμπου και γίνεται πιο πλούσιο."
+        ],
+        "tr": [
+          "Yağlı uskumru sirkede bekletiliyor.",
+          "Suşi pirinci ağızda hafif ve yumuşak bir tatlılıkta.",
+          "Taze yapıldığında temiz bitiyor; yarım gün kadar bekletilince kombu yosununun umamisini çekip zenginleşiyor."
+        ],
+        "nl": [
+          "Vette makreel wordt in azijn gemarineerd.",
+          "De sushirijst voelt licht in de mond, met een zachte zoetheid.",
+          "Vers gemaakt is de afdronk schoon; na zo'n halve dag trekt de umami van de kombu erin en wordt het voller."
+        ],
+        "da": [
+          "Fed makrel lægges i eddike.",
+          "Sushirisen føles let i munden med en mild sødme.",
+          "Nylavet slutter den rent; efter en halv dag trækker umamien fra kombutangen ind, og smagen bliver fyldigere."
+        ],
+        "nb": [
+          "Feit makrell legges i eddik.",
+          "Sushirisen er lett i munnen med en mild sødme.",
+          "Nylaget ender den rent; etter en halv dag trekker umamien fra kombutaren inn, og smaken blir fyldigere."
+        ],
+        "sv": [
+          "Fet makrill läggs i vinäger.",
+          "Sushiriset känns lätt i munnen med en mild sötma.",
+          "Nygjord slutar den rent; efter ungefär en halv dag drar den åt sig umami från kombutången och blir fylligare."
+        ],
+        "fi": [
+          "Rasvainen makrilli marinoidaan etikassa.",
+          "Sushiriisi tuntuu suussa kevyeltä, ja siinä on pehmeä makeus.",
+          "Juuri tehtynä jälkimaku on puhdas; noin puolen päivän jälkeen se imee kombulevän umamia ja maku täyteläistyy."
+        ]
+      },
+      "signature": {
+        "ko": "고등어 스가타즈시",
+        "en": "Saba sugata-zushi (whole mackerel sushi)",
+        "ja": "鯖姿寿司",
+        "zh-Hans": "鲭鱼姿寿司",
+        "zh-Hant": "鯖姿壽司",
+        "th": "ซาบะสุงาตะซูชิ (ซูชิปลาซาบะทั้งตัว)",
+        "vi": "Saba sugata-zushi (sushi nguyên con cá thu)",
+        "id": "Saba sugata-zushi (sushi makerel utuh)",
+        "es": "Saba sugata-zushi (sushi de caballa entera)",
+        "fr": "Saba sugata-zushi (sushi au maquereau entier)",
+        "it": "Saba sugata-zushi (sushi di sgombro intero)",
+        "pt-BR": "Saba sugata-zushi (sushi de cavala inteira)",
+        "de": "Saba Sugata-Zushi (Sushi mit ganzer Makrele)",
+        "ru": "Саба сугата-дзуси (суши с целой скумбрией)",
+        "cs": "Saba sugata-zuši (sushi s celou makrelou)",
+        "pl": "Saba sugata-zushi (sushi z całą makrelą)",
+        "el": "Σάμπα σουγκάτα-ζούσι (σούσι με ολόκληρο σκουμπρί)",
+        "tr": "Saba sugata-zushi (bütün uskumru suşisi)",
+        "nl": "Saba sugata-zushi (sushi met hele makreel)",
+        "da": "Saba sugata-zushi (sushi med hel makrel)",
+        "nb": "Saba sugata-zushi (sushi med hel makrell)",
+        "sv": "Saba sugata-zushi (sushi med hel makrill)",
+        "fi": "Saba sugata-zushi (kokonaisen makrillin sushi)"
+      },
+      "sources": [
+        "https://www.keihan.co.jp/navi/famous/famous110.html",
+        "https://rurubu.jp/andmore/spot/80026989",
+        "https://tabelog.com/en/kyoto/A2601/A260301/26000585/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kyoto-shinpuku-saikan",
+      "language": "ja",
+      "name": {
+        "ja": "新福菜館 本店",
+        "en": "Shinpuku Saikan Main Store",
+        "ko": "신푸쿠사이칸 본점"
+      },
+      "city": {
+        "ko": "교토",
+        "en": "Kyoto",
+        "ja": "京都",
+        "zh-Hans": "京都",
+        "zh-Hant": "京都",
+        "th": "เกียวโต",
+        "vi": "Kyoto",
+        "id": "Kyoto",
+        "es": "Kioto",
+        "fr": "Kyoto",
+        "it": "Kyoto",
+        "pt-BR": "Quioto",
+        "de": "Kyoto",
+        "ru": "Киото",
+        "cs": "Kjóto",
+        "pl": "Kioto",
+        "el": "Κιότο",
+        "tr": "Kyoto",
+        "nl": "Kyoto",
+        "da": "Kyoto",
+        "nb": "Kyoto",
+        "sv": "Kyoto",
+        "fi": "Kioto"
+      },
+      "cuisine": {
+        "ko": "교토 라멘 (주카소바)",
+        "en": "Kyoto ramen (chuka soba)",
+        "ja": "京都ラーメン（中華そば）",
+        "zh-Hans": "京都拉面（中华荞麦面）",
+        "zh-Hant": "京都拉麵（中華蕎麥麵）",
+        "th": "ราเมงเกียวโต (จูกะโซบะ)",
+        "vi": "Ramen Kyoto (chuka soba)",
+        "id": "Ramen Kyoto (chuka soba)",
+        "es": "Ramen de Kioto (chuka soba)",
+        "fr": "Ramen de Kyoto (chuka soba)",
+        "it": "Ramen di Kyoto (chuka soba)",
+        "pt-BR": "Lámen de Quioto (chuka soba)",
+        "de": "Kyoto-Ramen (Chuka Soba)",
+        "ru": "Киотский рамен (тюка соба)",
+        "cs": "Kjótský ramen (čuka soba)",
+        "pl": "Ramen z Kioto (chuka soba)",
+        "el": "Ράμεν του Κιότο (τσούκα σόμπα)",
+        "tr": "Kyoto rameni (chuka soba)",
+        "nl": "Kyoto-ramen (chuka soba)",
+        "da": "Kyoto-ramen (chuka soba)",
+        "nb": "Kyoto-ramen (chuka soba)",
+        "sv": "Kyoto-ramen (chuka soba)",
+        "fi": "Kioton ramen (chuka soba)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "京都府京都市下京区東塩小路向畑町569",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "noodleBite": 3,
+        "broth": 4
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "국물은 새까맣지만 보기만큼 짜지 않고 간장 향이 잘 난다.",
+          "의외로 술술 넘어가면서도 깊은 맛이 있어 중간 굵기 면과 잘 어울린다.",
+          "차슈는 돼지고기 맛을 살린 채 간장이 잘 배어 있다."
+        ],
+        "en": [
+          "The broth is jet black but not as salty as it looks, with a strong soy sauce aroma.",
+          "It is surprisingly easy to drink yet full-bodied, and it clings well to the medium-thick noodles.",
+          "The chashu keeps its pork flavor while soaking up plenty of soy sauce."
+        ],
+        "ja": [
+          "スープは真っ黒だが見た目ほどしょっぱくなく、醤油がよく香る。",
+          "意外なほど飲みやすいのにコクがあり、中太麺とよく絡む。",
+          "チャーシューは豚の旨味を残しつつ、醤油の味がよく染みている。"
+        ],
+        "zh-Hans": [
+          "汤头漆黑，却没有看上去那么咸，酱油香气浓郁。",
+          "意外地顺口又有醇厚感，和中粗面很搭。",
+          "叉烧保留了猪肉的鲜味，又吸足了酱油味。"
+        ],
+        "zh-Hant": [
+          "湯頭漆黑，卻沒有看起來那麼鹹，醬油香氣濃郁。",
+          "意外地順口又有醇厚感，和中粗麵很搭。",
+          "叉燒保留了豬肉的鮮味，又吸足了醬油味。"
+        ],
+        "th": [
+          "น้ำซุปดำสนิทแต่ไม่เค็มอย่างที่เห็น หอมกลิ่นโชยุชัดเจน",
+          "ซดง่ายเกินคาดแต่ยังกลมกล่อม เข้ากับเส้นขนาดกลางได้ดี",
+          "ชาชูยังคงรสหมู และซึมซับรสโชยุไว้เต็มที่"
+        ],
+        "vi": [
+          "Nước dùng đen tuyền nhưng không mặn như vẻ ngoài, thơm mùi xì dầu.",
+          "Dễ húp bất ngờ mà vẫn đậm đà, quyện tốt với sợi mì cỡ vừa.",
+          "Thịt chashu giữ được vị heo và thấm đẫm xì dầu."
+        ],
+        "id": [
+          "Kuahnya hitam pekat tetapi tidak seasin kelihatannya, dengan aroma kecap asin yang kuat.",
+          "Ternyata mudah diseruput namun tetap gurih dalam, dan menyatu dengan mi berukuran sedang.",
+          "Chashu-nya tetap terasa rasa babinya sekaligus menyerap banyak kecap asin."
+        ],
+        "es": [
+          "El caldo es negro como la tinta, pero no tan salado como parece, y huele intensamente a salsa de soja.",
+          "Se bebe con sorprendente facilidad sin perder cuerpo, y se adhiere bien a los fideos medianos.",
+          "El chashu conserva el sabor del cerdo y está bien impregnado de soja."
+        ],
+        "fr": [
+          "Le bouillon est d'un noir d'encre mais moins salé qu'il n'y paraît, avec un net parfum de sauce soja.",
+          "Il se boit étonnamment facilement tout en ayant du corps, et accroche bien les nouilles moyennes.",
+          "Le chashu garde le goût du porc tout en étant bien imprégné de soja."
+        ],
+        "it": [
+          "Il brodo è nero come l'inchiostro ma meno salato di quanto sembri, con un forte profumo di salsa di soia.",
+          "Si beve con sorprendente facilità pur avendo corpo, e si lega bene ai noodles di medio spessore.",
+          "Il chashu mantiene il sapore del maiale ed è ben impregnato di soia."
+        ],
+        "pt-BR": [
+          "O caldo é preto como tinta, mas não tão salgado quanto parece, com forte aroma de shoyu.",
+          "É surpreendentemente fácil de tomar e ainda encorpado, e envolve bem o macarrão de espessura média.",
+          "O chashu mantém o sabor do porco e fica bem impregnado de shoyu."
+        ],
+        "de": [
+          "Die Brühe ist pechschwarz, aber nicht so salzig, wie sie aussieht, und duftet deutlich nach Sojasauce.",
+          "Sie lässt sich überraschend leicht trinken, hat aber Tiefe und haftet gut an den mitteldicken Nudeln.",
+          "Das Chashu behält seinen Schweinegeschmack und ist gut mit Sojasauce durchzogen."
+        ],
+        "ru": [
+          "Бульон чёрный как смоль, но не такой солёный, как кажется, и хорошо пахнет соевым соусом.",
+          "Пьётся неожиданно легко, но с глубиной, и хорошо обволакивает лапшу средней толщины.",
+          "Тясю сохраняет вкус свинины и хорошо пропитано соевым соусом."
+        ],
+        "cs": [
+          "Vývar je černý jako inkoust, ale není tak slaný, jak vypadá, a výrazně voní sójovou omáčkou.",
+          "Pije se překvapivě snadno a přitom má plnost a dobře drží na středně silných nudlích.",
+          "Čašu si zachovává chuť vepřového a je dobře nasáklé sójovou omáčkou."
+        ],
+        "pl": [
+          "Bulion jest czarny jak smoła, ale nie tak słony, jak wygląda, i mocno pachnie sosem sojowym.",
+          "Pije się go zaskakująco łatwo, a mimo to ma głębię i dobrze oblepia średnio grube makarony.",
+          "Chashu zachowuje smak wieprzowiny i jest dobrze przesiąknięte sosem sojowym."
+        ],
+        "el": [
+          "Ο ζωμός είναι κατάμαυρος αλλά όχι τόσο αλμυρός όσο δείχνει, με έντονο άρωμα σόγιας.",
+          "Πίνεται εκπληκτικά εύκολα και έχει βάθος, ενώ δένει καλά με τα μεσαίου πάχους νουντλς.",
+          "Το τσάσου κρατά τη γεύση του χοιρινού και είναι καλά εμποτισμένο με σόγια."
+        ],
+        "tr": [
+          "Et suyu simsiyah ama göründüğü kadar tuzlu değil, soya sosu kokusu belirgin.",
+          "Şaşırtıcı derecede kolay içiliyor ama dolgun, orta kalınlıktaki eriştelere iyi tutunuyor.",
+          "Chashu domuz etinin lezzetini korurken soya sosunu iyice çekmiş."
+        ],
+        "nl": [
+          "De bouillon is gitzwart maar minder zout dan hij lijkt, met een duidelijke geur van sojasaus.",
+          "Hij laat zich verrassend makkelijk drinken en heeft toch diepgang, en hecht goed aan de middeldikke noedels.",
+          "De chashu behoudt de smaak van varkensvlees en is goed doortrokken van sojasaus."
+        ],
+        "da": [
+          "Bouillonen er kulsort, men ikke så salt, som den ser ud, og dufter tydeligt af sojasauce.",
+          "Den er overraskende let at drikke, men fyldig, og hænger godt fast i de mellemtykke nudler.",
+          "Chashuen bevarer smagen af svinekød og er godt gennemtrukket af soja."
+        ],
+        "nb": [
+          "Kraften er kullsvart, men ikke så salt som den ser ut, og dufter tydelig av soyasaus.",
+          "Den er overraskende lett å drikke, men fyldig, og fester seg godt til de middels tykke nudlene.",
+          "Chashuen beholder smaken av svinekjøtt og er godt gjennomtrukket av soya."
+        ],
+        "sv": [
+          "Buljongen är kolsvart men inte så salt som den ser ut, och doftar tydligt av sojasås.",
+          "Den är förvånansvärt lätt att dricka men fyllig, och fäster väl vid de mellantjocka nudlarna.",
+          "Chashun behåller smaken av fläsk och är väl genomdragen av soja."
+        ],
+        "fi": [
+          "Liemi on pikimusta mutta ei niin suolainen kuin näyttää, ja siitä tuoksuu selvästi soijakastike.",
+          "Sitä on yllättävän helppo juoda, silti se on täyteläistä ja tarttuu hyvin keskipaksuihin nuudeleihin.",
+          "Chashu säilyttää porsaan maun ja on imenyt runsaasti soijaa."
+        ]
+      },
+      "signature": {
+        "ko": "주카소바",
+        "en": "Chuka soba (soy sauce ramen)",
+        "ja": "中華そば",
+        "zh-Hans": "中华荞麦面（酱油拉面）",
+        "zh-Hant": "中華蕎麥麵（醬油拉麵）",
+        "th": "จูกะโซบะ (ราเมงโชยุ)",
+        "vi": "Chuka soba (ramen xì dầu)",
+        "id": "Chuka soba (ramen kecap asin)",
+        "es": "Chuka soba (ramen de soja)",
+        "fr": "Chuka soba (ramen au soja)",
+        "it": "Chuka soba (ramen alla soia)",
+        "pt-BR": "Chuka soba (lámen de shoyu)",
+        "de": "Chuka Soba (Soja-Ramen)",
+        "ru": "Тюка соба (рамен на соевом соусе)",
+        "cs": "Čuka soba (ramen se sójovou omáčkou)",
+        "pl": "Chuka soba (ramen sojowy)",
+        "el": "Τσούκα σόμπα (ράμεν σόγιας)",
+        "tr": "Chuka soba (soya soslu ramen)",
+        "nl": "Chuka soba (sojaramen)",
+        "da": "Chuka soba (soja-ramen)",
+        "nb": "Chuka soba (soya-ramen)",
+        "sv": "Chuka soba (soja-ramen)",
+        "fi": "Chuka soba (soijaramen)"
+      },
+      "sources": [
+        "https://gigazine.net/news/20140514-shinpukusaikan-real/",
+        "https://rurubu.jp/andmore/spot/80027047",
+        "https://tabelog.com/en/kyoto/A2601/A260101/26000791/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kyoto-inoda-coffee",
+      "language": "ja",
+      "name": {
+        "ja": "イノダコーヒ 本店",
+        "en": "Inoda Coffee Main Store",
+        "ko": "이노다 커피 본점"
+      },
+      "city": {
+        "ko": "교토",
+        "en": "Kyoto",
+        "ja": "京都",
+        "zh-Hans": "京都",
+        "zh-Hant": "京都",
+        "th": "เกียวโต",
+        "vi": "Kyoto",
+        "id": "Kyoto",
+        "es": "Kioto",
+        "fr": "Kyoto",
+        "it": "Kyoto",
+        "pt-BR": "Quioto",
+        "de": "Kyoto",
+        "ru": "Киото",
+        "cs": "Kjóto",
+        "pl": "Kioto",
+        "el": "Κιότο",
+        "tr": "Kyoto",
+        "nl": "Kyoto",
+        "da": "Kyoto",
+        "nb": "Kyoto",
+        "sv": "Kyoto",
+        "fi": "Kioto"
+      },
+      "cuisine": {
+        "ko": "커피 · 킷사텐",
+        "en": "Coffee house (kissaten)",
+        "ja": "喫茶店・コーヒー",
+        "zh-Hans": "咖啡馆（日式喫茶店）",
+        "zh-Hant": "咖啡館（日式喫茶店）",
+        "th": "ร้านกาแฟแบบคิสซาเต็ง",
+        "vi": "Quán cà phê kissaten",
+        "id": "Kedai kopi (kissaten)",
+        "es": "Cafetería (kissaten)",
+        "fr": "Café (kissaten)",
+        "it": "Caffetteria (kissaten)",
+        "pt-BR": "Cafeteria (kissaten)",
+        "de": "Kaffeehaus (Kissaten)",
+        "ru": "Кофейня (киссатэн)",
+        "cs": "Kavárna (kissaten)",
+        "pl": "Kawiarnia (kissaten)",
+        "el": "Καφέ (κισσατέν)",
+        "tr": "Kahvehane (kissaten)",
+        "nl": "Koffiehuis (kissaten)",
+        "da": "Kaffebar (kissaten)",
+        "nb": "Kaffebar (kissaten)",
+        "sv": "Kafé (kissaten)",
+        "fi": "Kahvila (kissaten)"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "京都府京都市中京区堺町通三条下ル道祐町140",
+      "latitude": null,
+      "longitude": null,
+      "family": "drink",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "body": 4,
+        "drinkAcidity": 3
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표 블렌드는 모카를 바탕으로 한 유럽식 강배전으로, 향 · 바디감 · 산미가 고르게 맞춰져 있다.",
+          "융 드립으로 내려 맛이 부드럽고 깊다.",
+          "우유와 설탕을 넣어 내는 것이 이 집 방식인데, 지금은 주문할 때 취향을 묻는다."
+        ],
+        "en": [
+          "The house blend is a dark, European-style roast built on mocha, with aroma, body and acidity in careful balance.",
+          "It is brewed through flannel drip, giving a mellow, deep flavor.",
+          "Serving it with milk and sugar already added is the house style, though staff now ask your preference when you order."
+        ],
+        "ja": [
+          "看板のブレンドはモカをベースにしたヨーロピアンタイプの深煎りで、香り・コク・酸味のバランスが整っている。",
+          "ネルドリップで淹れ、まろやかで深い味わい。",
+          "ミルクと砂糖を入れて出すのがこの店の流儀で、今は注文時に好みを確かめてくれる。"
+        ],
+        "zh-Hans": [
+          "招牌混合豆以摩卡为基础，是欧式深焙，香气、醇厚度与酸味平衡得宜。",
+          "用法兰绒滤布手冲，口感圆润深沉。",
+          "加好牛奶和砂糖再端上是店里的传统做法，现在点单时会先问你的喜好。"
+        ],
+        "zh-Hant": [
+          "招牌綜合豆以摩卡為基礎，是歐式深焙，香氣、醇厚度與酸味平衡得宜。",
+          "以法蘭絨濾布手沖，口感圓潤深沉。",
+          "加好牛奶和砂糖再端上是店裡的傳統做法，現在點餐時會先問你的喜好。"
+        ],
+        "th": [
+          "เบลนด์ประจำร้านเป็นการคั่วเข้มแบบยุโรปที่มีมอคค่าเป็นฐาน กลิ่น บอดี้ และความเปรี้ยวสมดุลกัน",
+          "ดริปด้วยผ้าสักหลาด ได้รสนุ่มและลึก",
+          "การใส่นมและน้ำตาลมาให้เลยเป็นแบบฉบับของร้าน แต่ตอนนี้จะถามความชอบตอนสั่ง"
+        ],
+        "vi": [
+          "Loại pha trộn đặc trưng là rang đậm kiểu châu Âu trên nền mocha, hương, độ đậm và độ chua cân bằng.",
+          "Được pha bằng phin vải flannel, vị êm và sâu.",
+          "Phong cách của quán là cho sẵn sữa và đường, nhưng nay nhân viên sẽ hỏi khẩu vị khi gọi món."
+        ],
+        "id": [
+          "Racikan andalannya adalah sangrai gelap ala Eropa berbasis mocha, dengan aroma, body, dan keasaman yang seimbang.",
+          "Diseduh dengan saringan kain flanel sehingga rasanya lembut dan dalam.",
+          "Gaya kedai ini adalah menyajikan kopi yang sudah diberi susu dan gula, tetapi kini staf menanyakan selera saat memesan."
+        ],
+        "es": [
+          "La mezcla de la casa es un tueste oscuro de estilo europeo con base de moca, con aroma, cuerpo y acidez bien equilibrados.",
+          "Se prepara con filtro de franela y resulta suave y profunda.",
+          "La costumbre de la casa es servirla ya con leche y azúcar, aunque ahora preguntan tu preferencia al pedir."
+        ],
+        "fr": [
+          "Le mélange maison est une torréfaction foncée à l'européenne sur base de moka, où arôme, corps et acidité sont bien équilibrés.",
+          "Il est extrait au filtre en flanelle, ce qui donne un goût rond et profond.",
+          "La tradition de la maison est de le servir déjà avec lait et sucre, mais on vous demande désormais votre préférence à la commande."
+        ],
+        "it": [
+          "La miscela della casa è una tostatura scura all'europea su base moka, con aroma, corpo e acidità ben bilanciati.",
+          "Viene estratta con filtro di flanella, per un gusto morbido e profondo.",
+          "Lo stile della casa è servirla già con latte e zucchero, ma oggi chiedono la tua preferenza quando ordini."
+        ],
+        "pt-BR": [
+          "O blend da casa é uma torra escura ao estilo europeu à base de moca, com aroma, corpo e acidez bem equilibrados.",
+          "É coado em filtro de flanela, o que dá um sabor suave e profundo.",
+          "O costume da casa é servir já com leite e açúcar, mas hoje perguntam sua preferência na hora do pedido."
+        ],
+        "de": [
+          "Die Hausmischung ist eine dunkle Röstung europäischer Art auf Mokka-Basis, mit ausgewogenem Aroma, Körper und Säure.",
+          "Sie wird per Flanellfilter aufgebrüht und schmeckt mild und tief.",
+          "Traditionell kommt sie schon mit Milch und Zucker, heute wird man aber bei der Bestellung nach Wunsch gefragt."
+        ],
+        "ru": [
+          "Фирменная смесь — тёмная обжарка в европейском стиле на основе мокко, с уравновешенными ароматом, телом и кислинкой.",
+          "Её заваривают через фланелевый фильтр, вкус мягкий и глубокий.",
+          "По традиции дома кофе подают уже с молоком и сахаром, но теперь при заказе спрашивают, как вы предпочитаете."
+        ],
+        "cs": [
+          "Domácí směs je tmavé pražení evropského typu na bázi mokky, s vyváženou vůní, tělem i kyselostí.",
+          "Překapává se přes flanelový filtr a chutná jemně a hluboce.",
+          "Tradicí podniku je podávat ji rovnou s mlékem a cukrem, dnes se ale při objednávce zeptají, jak ji chcete."
+        ],
+        "pl": [
+          "Firmowa mieszanka to ciemne palenie w stylu europejskim na bazie mokki, z wyważonym aromatem, body i kwasowością.",
+          "Parzy się ją przez flanelowy filtr, przez co smak jest łagodny i głęboki.",
+          "Zwyczajem lokalu jest podawanie jej od razu z mlekiem i cukrem, ale dziś przy zamówieniu pytają o preferencje."
+        ],
+        "el": [
+          "Το χαρμάνι του σπιτιού είναι σκούρο καβούρδισμα ευρωπαϊκού τύπου με βάση τη μόκα, με ισορροπημένο άρωμα, σώμα και οξύτητα.",
+          "Φτιάχνεται με φίλτρο φανέλας και έχει απαλή, βαθιά γεύση.",
+          "Η παράδοση του μαγαζιού είναι να σερβίρεται ήδη με γάλα και ζάχαρη, όμως σήμερα σε ρωτούν τι προτιμάς όταν παραγγέλνεις."
+        ],
+        "tr": [
+          "Evin harmanı mocha temelli, Avrupa usulü koyu kavrulmuş bir kahve; aroma, gövde ve asidite dengeli.",
+          "Flanel filtreyle demlendiği için yumuşak ve derin bir tadı var.",
+          "Evin usulü sütü ve şekeri koyup getirmek, ama artık sipariş verirken tercihinizi soruyorlar."
+        ],
+        "nl": [
+          "De huismelange is een donkere Europese branding op basis van mokka, met aroma, body en zuren mooi in balans.",
+          "Hij wordt via een flanellen filter gezet en smaakt zacht en diep.",
+          "De traditie van het huis is hem al met melk en suiker te serveren, maar tegenwoordig vragen ze bij het bestellen naar je voorkeur."
+        ],
+        "da": [
+          "Husets blanding er en mørk, europæisk ristning baseret på mokka, med aroma, fylde og syre i balance.",
+          "Den brygges gennem flannelfilter og smager blødt og dybt.",
+          "Husets stil er at servere den med mælk og sukker i, men i dag spørger de om din præference, når du bestiller."
+        ],
+        "nb": [
+          "Husets blanding er en mørk, europeisk brenning basert på mokka, med aroma, fylde og syre i balanse.",
+          "Den brygges gjennom flanellfilter og smaker mykt og dypt.",
+          "Husets stil er å servere den med melk og sukker i, men i dag spør de om hva du foretrekker når du bestiller."
+        ],
+        "sv": [
+          "Husets blandning är en mörk, europeisk rostning baserad på mocka, med arom, fyllighet och syra i balans.",
+          "Den bryggs genom flanellfilter och smakar mjukt och djupt.",
+          "Husets stil är att servera den med mjölk och socker i, men i dag frågar de vad du föredrar när du beställer."
+        ],
+        "fi": [
+          "Talon sekoitus on mokkapohjainen eurooppalainen tumma paahto, jossa aromi, täyteläisyys ja happamuus ovat tasapainossa.",
+          "Se suodatetaan flanellisuodattimen läpi, ja maku on pehmeä ja syvä.",
+          "Talon tapa on tarjoilla se valmiiksi maidon ja sokerin kanssa, mutta nykyään mieltymystä kysytään tilattaessa."
+        ]
+      },
+      "signature": {
+        "ko": "'아라비아의 진주' 블렌드 커피",
+        "en": "Arabia no Shinju (Pearl of Arabia) blend",
+        "ja": "アラビアの真珠",
+        "zh-Hans": "“阿拉伯珍珠”综合咖啡",
+        "zh-Hant": "「阿拉伯珍珠」綜合咖啡",
+        "th": "กาแฟเบลนด์ 'ไข่มุกแห่งอาระเบีย'",
+        "vi": "Cà phê pha trộn 'Ngọc trai Ả Rập'",
+        "id": "Kopi racikan 'Mutiara Arab'",
+        "es": "Mezcla 'Perla de Arabia'",
+        "fr": "Mélange « Perle d'Arabie »",
+        "it": "Miscela 'Perla d'Arabia'",
+        "pt-BR": "Blend 'Pérola da Arábia'",
+        "de": "Mischung „Perle Arabiens“",
+        "ru": "Купаж «Жемчужина Аравии»",
+        "cs": "Směs „Arabská perla“",
+        "pl": "Mieszanka „Perła Arabii”",
+        "el": "Χαρμάνι «Μαργαριτάρι της Αραβίας»",
+        "tr": "'Arabistan İncisi' harmanı",
+        "nl": "Melange 'Parel van Arabië'",
+        "da": "Blandingen 'Arabiens perle'",
+        "nb": "Blandingen «Arabias perle»",
+        "sv": "Blandningen 'Arabiens pärla'",
+        "fi": "'Arabian helmi' -sekoitus"
+      },
+      "sources": [
+        "https://www.keihan.co.jp/navi/famous/famous37.html",
+        "https://ja.kyoto.travel/times/night/article/single.php?id=473",
+        "https://rurubu.jp/andmore/spot/80026639",
+        "https://tabelog.com/en/kyoto/A2601/A260202/26000412/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kyoto-matsuba",
+      "language": "ja",
+      "name": {
+        "ja": "総本家にしんそば 松葉 本店",
+        "en": "Matsuba (Sohonke Nishin Soba) Main Store",
+        "ko": "마쓰바 본점 (니신소바)"
+      },
+      "city": {
+        "ko": "교토",
+        "en": "Kyoto",
+        "ja": "京都",
+        "zh-Hans": "京都",
+        "zh-Hant": "京都",
+        "th": "เกียวโต",
+        "vi": "Kyoto",
+        "id": "Kyoto",
+        "es": "Kioto",
+        "fr": "Kyoto",
+        "it": "Kyoto",
+        "pt-BR": "Quioto",
+        "de": "Kyoto",
+        "ru": "Киото",
+        "cs": "Kjóto",
+        "pl": "Kioto",
+        "el": "Κιότο",
+        "tr": "Kyoto",
+        "nl": "Kyoto",
+        "da": "Kyoto",
+        "nb": "Kyoto",
+        "sv": "Kyoto",
+        "fi": "Kioto"
+      },
+      "cuisine": {
+        "ko": "소바 (청어 메밀국수)",
+        "en": "Soba (herring soba)",
+        "ja": "そば（にしんそば）",
+        "zh-Hans": "荞麦面（鲱鱼荞麦面）",
+        "zh-Hant": "蕎麥麵（鯡魚蕎麥麵）",
+        "th": "โซบะ (โซบะปลาเฮร์ริง)",
+        "vi": "Mì soba (soba cá trích)",
+        "id": "Soba (soba ikan haring)",
+        "es": "Soba (soba con arenque)",
+        "fr": "Soba (soba au hareng)",
+        "it": "Soba (soba con aringa)",
+        "pt-BR": "Soba (soba com arenque)",
+        "de": "Soba (Hering-Soba)",
+        "ru": "Соба (соба с сельдью)",
+        "cs": "Soba (soba se sleděm)",
+        "pl": "Soba (soba ze śledziem)",
+        "el": "Σόμπα (σόμπα με ρέγγα)",
+        "tr": "Soba (ringa balıklı soba)",
+        "nl": "Soba (soba met haring)",
+        "da": "Soba (soba med sild)",
+        "nb": "Soba (soba med sild)",
+        "sv": "Soba (soba med sill)",
+        "fi": "Soba (silakka-soba)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "京都府京都市東山区四条大橋東入ル川端町192",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {
+        "noodleBite": 2,
+        "broth": 2
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "청어는 쉽게 부서지지만 씹는 맛은 탄탄하다.",
+          "청어는 색이 진해 보이지만 맛은 꽤 가볍고 메밀국수와 잘 어울린다.",
+          "국물도 가벼운 편이고 다시 맛이 가장 앞에 선다."
+        ],
+        "en": [
+          "The herring breaks apart easily yet has a solid texture.",
+          "The herring looks dark but tastes fairly light and suits the noodles.",
+          "The broth is on the lighter side too, with dashi the most prominent flavor."
+        ],
+        "ja": [
+          "鰊は簡単にほぐれるが、しっかりした食感がある。",
+          "鰊は色が濃く見えるが味はかなり軽く、そばとよく合う。",
+          "つゆも軽めで、出汁の味がいちばん前に出る。"
+        ],
+        "zh-Hans": [
+          "鲱鱼一咬就散开，口感却很扎实。",
+          "鲱鱼看起来颜色深，味道却相当清淡，与荞麦面很搭。",
+          "汤头也偏清淡，最突出的是高汤的味道。"
+        ],
+        "zh-Hant": [
+          "鯡魚一咬就散開，口感卻很紮實。",
+          "鯡魚看起來顏色深，味道卻相當清淡，與蕎麥麵很搭。",
+          "湯頭也偏清淡，最突出的是高湯的味道。"
+        ],
+        "th": [
+          "ปลาเฮร์ริงแตกออกง่าย แต่เนื้อสัมผัสแน่น",
+          "ปลาเฮร์ริงดูสีเข้มแต่รสค่อนข้างเบา เข้ากับเส้นโซบะดี",
+          "น้ำซุปก็ค่อนข้างเบา รสดาชิเด่นที่สุด"
+        ],
+        "vi": [
+          "Cá trích dễ tách ra nhưng thớ thịt vẫn chắc.",
+          "Cá trích trông sẫm màu nhưng vị khá nhẹ và hợp với sợi soba.",
+          "Nước dùng cũng nhẹ, vị dashi nổi bật nhất."
+        ],
+        "id": [
+          "Ikan haringnya mudah terurai, tetapi teksturnya padat.",
+          "Haringnya tampak gelap tetapi rasanya cukup ringan dan cocok dengan mi soba.",
+          "Kuahnya juga cenderung ringan, dengan rasa dashi yang paling menonjol."
+        ],
+        "es": [
+          "El arenque se deshace con facilidad, pero tiene una textura firme.",
+          "El arenque parece oscuro, pero sabe bastante ligero y combina bien con los fideos.",
+          "El caldo también es ligero, y el sabor del dashi es el que más destaca."
+        ],
+        "fr": [
+          "Le hareng se défait facilement tout en gardant une texture ferme.",
+          "Le hareng paraît sombre mais son goût est assez léger et s'accorde bien aux nouilles.",
+          "Le bouillon est lui aussi plutôt léger, le dashi dominant."
+        ],
+        "it": [
+          "L'aringa si sfalda facilmente ma ha una consistenza soda.",
+          "L'aringa sembra scura ma ha un gusto piuttosto leggero e si sposa bene con i noodles.",
+          "Anche il brodo è leggero, con il dashi in primo piano."
+        ],
+        "pt-BR": [
+          "O arenque se desfaz com facilidade, mas tem textura firme.",
+          "O arenque parece escuro, mas tem sabor bem leve e combina com o macarrão.",
+          "O caldo também é leve, com o dashi em primeiro plano."
+        ],
+        "de": [
+          "Der Hering zerfällt leicht, hat aber eine feste Textur.",
+          "Der Hering sieht dunkel aus, schmeckt aber recht leicht und passt gut zu den Nudeln.",
+          "Auch die Brühe ist eher leicht, im Vordergrund steht das Dashi."
+        ],
+        "ru": [
+          "Сельдь легко распадается, но текстура у неё плотная.",
+          "Сельдь выглядит тёмной, но на вкус довольно лёгкая и хорошо сочетается с лапшой.",
+          "Бульон тоже лёгкий, впереди всего вкус даси."
+        ],
+        "cs": [
+          "Sleď se snadno rozpadá, ale má pevnou texturu.",
+          "Sleď vypadá tmavě, ale chutná docela lehce a k nudlím se hodí.",
+          "Vývar je také spíš lehký a nejvíc v něm vynikne daši."
+        ],
+        "pl": [
+          "Śledź łatwo się rozpada, a mimo to ma zwartą teksturę.",
+          "Śledź wygląda na ciemny, ale smakuje dość lekko i dobrze pasuje do makaronu.",
+          "Bulion też jest raczej lekki, a na pierwszy plan wysuwa się dashi."
+        ],
+        "el": [
+          "Η ρέγγα διαλύεται εύκολα αλλά έχει σφιχτή υφή.",
+          "Η ρέγγα δείχνει σκούρα αλλά η γεύση της είναι αρκετά ελαφριά και ταιριάζει με τα νουντλς.",
+          "Ο ζωμός είναι κι αυτός ελαφρύς, με το ντάσι να ξεχωρίζει περισσότερο."
+        ],
+        "tr": [
+          "Ringa kolayca dağılıyor ama dokusu sıkı.",
+          "Ringa koyu görünse de tadı oldukça hafif ve erişteyle iyi gidiyor.",
+          "Et suyu da hafif; en öne çıkan tat dashi."
+        ],
+        "nl": [
+          "De haring valt makkelijk uit elkaar maar heeft een stevige textuur.",
+          "De haring ziet er donker uit maar smaakt vrij licht en past goed bij de noedels.",
+          "Ook de bouillon is aan de lichte kant, met dashi als meest uitgesproken smaak."
+        ],
+        "da": [
+          "Silden falder let fra hinanden, men har en fast tekstur.",
+          "Silden ser mørk ud, men smager ret let og passer godt til nudlerne.",
+          "Bouillonen er også let, og dashi er den mest fremtrædende smag."
+        ],
+        "nb": [
+          "Silden faller lett fra hverandre, men har fast tekstur.",
+          "Silden ser mørk ut, men smaker ganske lett og passer godt til nudlene.",
+          "Kraften er også lett, og dashi er den tydeligste smaken."
+        ],
+        "sv": [
+          "Sillen faller lätt isär men har en fast textur.",
+          "Sillen ser mörk ut men smakar ganska lätt och passar bra till nudlarna.",
+          "Buljongen är också lätt, med dashi som den tydligaste smaken."
+        ],
+        "fi": [
+          "Silli hajoaa helposti, mutta sen rakenne on tiivis.",
+          "Silli näyttää tummalta mutta maistuu melko kevyeltä ja sopii nuudeleihin.",
+          "Liemikin on kevyehkö, ja dashi maistuu siinä selvimmin."
+        ]
+      },
+      "signature": {
+        "ko": "니신소바 (청어 메밀국수)",
+        "en": "Nishin soba (herring soba)",
+        "ja": "にしんそば",
+        "zh-Hans": "鲱鱼荞麦面",
+        "zh-Hant": "鯡魚蕎麥麵",
+        "th": "นิชินโซบะ (โซบะปลาเฮร์ริง)",
+        "vi": "Nishin soba (soba cá trích)",
+        "id": "Nishin soba (soba ikan haring)",
+        "es": "Nishin soba (soba con arenque)",
+        "fr": "Nishin soba (soba au hareng)",
+        "it": "Nishin soba (soba con aringa)",
+        "pt-BR": "Nishin soba (soba com arenque)",
+        "de": "Nishin Soba (Hering-Soba)",
+        "ru": "Нисин соба (соба с сельдью)",
+        "cs": "Nišin soba (soba se sleděm)",
+        "pl": "Nishin soba (soba ze śledziem)",
+        "el": "Νίσιν σόμπα (σόμπα με ρέγγα)",
+        "tr": "Nishin soba (ringa balıklı soba)",
+        "nl": "Nishin soba (soba met haring)",
+        "da": "Nishin soba (soba med sild)",
+        "nb": "Nishin soba (soba med sild)",
+        "sv": "Nishin soba (soba med sill)",
+        "fi": "Nishin soba (silakka-soba)"
+      },
+      "sources": [
+        "https://soranews24.com/2022/01/28/we-eat-kyotos-best-loved-noodle-dish-at-the-restaurant-that-invented-it/",
+        "https://serai.jp/gourmet/34671",
+        "https://www.gltjp.com/ja/directory/item/13230/"
+      ]
+    }
+  ]
+}
