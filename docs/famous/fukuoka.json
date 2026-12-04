@@ -1,0 +1,874 @@
+{
+  "city": "fukuoka",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 33.5902,
+    "longitude": 130.4017
+  },
+  "places": [
+    {
+      "id": "fukuoka-shin-miura",
+      "language": "ja",
+      "name": {
+        "ja": "新三浦 博多本店",
+        "en": "Shin-Miura Hakata Main Store",
+        "ko": "신미우라 하카타 본점"
+      },
+      "city": {
+        "ko": "후쿠오카",
+        "en": "Fukuoka",
+        "ja": "福岡",
+        "zh-Hans": "福冈",
+        "zh-Hant": "福岡",
+        "th": "ฟุกุโอกะ",
+        "vi": "Fukuoka",
+        "id": "Fukuoka",
+        "es": "Fukuoka",
+        "fr": "Fukuoka",
+        "it": "Fukuoka",
+        "pt-BR": "Fukuoka",
+        "de": "Fukuoka",
+        "ru": "Фукуока",
+        "cs": "Fukuoka",
+        "pl": "Fukuoka",
+        "el": "Φουκουόκα",
+        "tr": "Fukuoka",
+        "nl": "Fukuoka",
+        "da": "Fukuoka",
+        "nb": "Fukuoka",
+        "sv": "Fukuoka",
+        "fi": "Fukuoka"
+      },
+      "cuisine": {
+        "ko": "미즈타키 (닭 전골)",
+        "en": "Mizutaki (chicken hot pot)",
+        "ja": "水炊き",
+        "zh-Hans": "水炊鸡肉锅",
+        "zh-Hant": "水炊雞肉鍋",
+        "th": "มิซุทากิ (หม้อไฟไก่)",
+        "vi": "Mizutaki (lẩu gà)",
+        "id": "Mizutaki (hot pot ayam)",
+        "es": "Mizutaki (olla de pollo)",
+        "fr": "Mizutaki (fondue de poulet)",
+        "it": "Mizutaki (pentola di pollo)",
+        "pt-BR": "Mizutaki (cozido de frango)",
+        "de": "Mizutaki (Hühnereintopf)",
+        "ru": "Мидзутаки (куриный нагэ)",
+        "cs": "Mizutaki (kuřecí hot pot)",
+        "pl": "Mizutaki (kurczak w kociołku)",
+        "el": "Μιζουτάκι (κοτόσουπα σε κατσαρόλα)",
+        "tr": "Mizutaki (tavuklu güveç)",
+        "nl": "Mizutaki (kipstoofpot)",
+        "da": "Mizutaki (kyllingegryde)",
+        "nb": "Mizutaki (kyllinggryte)",
+        "sv": "Mizutaki (kycklinggryta)",
+        "fi": "Mizutaki (kanapata)"
+      },
+      "symbol": "fork.knife",
+      "address": "福岡県福岡市博多区石城町21-12",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "통닭과 닭뼈를 하루 동안 푹 끓인 뽀얀 국물이 특징이다.",
+          "국물은 깨끗하게 뽀얗고 잡내가 전혀 없다.",
+          "쓰쿠네는 폭신하고, 닭고기는 부드러워 뼈에서 쉽게 떨어진다."
+        ],
+        "en": [
+          "The milky white broth, simmered for a whole day from whole chickens and chicken bones, is the hallmark.",
+          "The broth is cleanly clouded and has no gamey smell at all.",
+          "The tsukune meatballs are fluffy, and the chicken is tender enough to slip off the bone."
+        ],
+        "ja": [
+          "丸鶏と鶏ガラを一日かけて炊き込んだ白濁スープが特徴。",
+          "スープはきれいに白濁し、臭みはまったくない。",
+          "つくねはふわふわで、鶏肉はやわらかく骨からすぐに離れる。"
+        ],
+        "zh-Hans": [
+          "用整鸡和鸡骨熬一整天的乳白色汤是它的招牌。",
+          "汤色白得干净，完全没有腥味。",
+          "鸡肉丸松软，鸡肉软嫩，轻轻一碰就脱骨。"
+        ],
+        "zh-Hant": [
+          "用整雞和雞骨熬一整天的乳白色湯是它的招牌。",
+          "湯色白得乾淨，完全沒有腥味。",
+          "雞肉丸鬆軟，雞肉軟嫩，輕輕一碰就脫骨。"
+        ],
+        "th": [
+          "จุดเด่นคือซุปสีขาวขุ่นที่เคี่ยวไก่ทั้งตัวกับโครงไก่นานทั้งวัน",
+          "ซุปขาวขุ่นอย่างสะอาดและไม่มีกลิ่นคาวเลย",
+          "ลูกชิ้นไก่สึคุเนะนุ่มฟู ส่วนเนื้อไก่นุ่มจนหลุดออกจากกระดูกง่าย"
+        ],
+        "vi": [
+          "Điểm đặc trưng là nước dùng trắng đục, ninh cả ngày từ gà nguyên con và xương gà.",
+          "Nước dùng trắng trong trẻo và hoàn toàn không có mùi tanh.",
+          "Viên tsukune xốp mềm, thịt gà mềm đến mức dễ dàng rời khỏi xương."
+        ],
+        "id": [
+          "Ciri khasnya adalah kaldu putih susu yang dimasak seharian dari ayam utuh dan tulang ayam.",
+          "Kaldunya keruh putih yang bersih dan sama sekali tidak amis.",
+          "Bakso tsukune-nya lembut mengembang, dan daging ayamnya empuk hingga mudah lepas dari tulang."
+        ],
+        "es": [
+          "Su sello es un caldo blanco lechoso que se cuece un día entero con pollos enteros y carcasas.",
+          "El caldo es de un blanco limpio y no tiene ningún olor fuerte.",
+          "Las albóndigas tsukune son esponjosas y el pollo, tan tierno que se separa del hueso enseguida."
+        ],
+        "fr": [
+          "Sa marque de fabrique est un bouillon blanc laiteux, mijoté toute une journée avec des poulets entiers et des carcasses.",
+          "Le bouillon est d'un blanc net, sans aucune odeur forte.",
+          "Les boulettes tsukune sont moelleuses et le poulet si tendre qu'il se détache tout de suite de l'os."
+        ],
+        "it": [
+          "Il tratto distintivo è un brodo bianco latteo, cotto un giorno intero con polli interi e carcasse.",
+          "Il brodo è di un bianco pulito e non ha alcun odore sgradevole.",
+          "Le polpette tsukune sono soffici e il pollo è così tenero da staccarsi subito dall'osso."
+        ],
+        "pt-BR": [
+          "A marca da casa é um caldo branco leitoso, cozido o dia inteiro com frangos inteiros e carcaças.",
+          "O caldo é de um branco limpo e não tem nenhum cheiro forte.",
+          "Os bolinhos tsukune são fofos, e o frango é tão macio que solta do osso na hora."
+        ],
+        "de": [
+          "Markenzeichen ist eine milchig-weiße Brühe, einen ganzen Tag aus ganzen Hühnern und Karkassen gekocht.",
+          "Die Brühe ist sauber trüb und hat keinerlei strengen Geruch.",
+          "Die Tsukune-Bällchen sind fluffig, und das Huhn ist so zart, dass es sich sofort vom Knochen löst."
+        ],
+        "ru": [
+          "Главная черта — молочно-белый бульон, который целый день варят из целых кур и куриных костей.",
+          "Бульон чисто-белый и совсем без постороннего запаха.",
+          "Тефтельки цукунэ пышные, а курица такая нежная, что легко отходит от кости."
+        ],
+        "cs": [
+          "Typický je mléčně bílý vývar, vařený celý den z celých kuřat a kuřecích kostí.",
+          "Vývar je čistě zakalený a nemá vůbec žádný pach.",
+          "Kuličky cukune jsou nadýchané a kuře je tak měkké, že samo odchází od kosti."
+        ],
+        "pl": [
+          "Znakiem rozpoznawczym jest mlecznobiały bulion gotowany cały dzień z całych kurczaków i kości.",
+          "Bulion jest czysto biały i nie ma żadnego nieprzyjemnego zapachu.",
+          "Klopsiki tsukune są puszyste, a kurczak tak miękki, że od razu odchodzi od kości."
+        ],
+        "el": [
+          "Χαρακτηριστικό είναι ο γαλακτερός λευκός ζωμός, που βράζει όλη μέρα από ολόκληρα κοτόπουλα και κόκαλα.",
+          "Ο ζωμός είναι καθαρά θολός και δεν έχει καμία βαριά μυρωδιά.",
+          "Τα κεφτεδάκια τσουκούνε είναι αφράτα και το κοτόπουλο τόσο τρυφερό που φεύγει αμέσως από το κόκαλο."
+        ],
+        "tr": [
+          "Alametifarikası, bütün tavuk ve tavuk kemiklerinin bir gün boyunca kaynatıldığı süt beyazı et suyu.",
+          "Et suyu temiz bir beyazlıkta ve hiç ağır kokusu yok.",
+          "Tsukune köfteleri yumuşacık, tavuk ise kemikten hemen ayrılacak kadar yumuşak."
+        ],
+        "nl": [
+          "Het kenmerk is een melkwitte bouillon die een hele dag trekt van hele kippen en karkassen.",
+          "De bouillon is zuiver wit en heeft totaal geen sterke geur.",
+          "De tsukune-balletjes zijn luchtig en de kip is zo mals dat ze zo van het bot valt."
+        ],
+        "da": [
+          "Kendetegnet er en mælkehvid bouillon, kogt en hel dag på hele kyllinger og kyllingeben.",
+          "Bouillonen er rent hvid og har slet ingen stram lugt.",
+          "Tsukune-kødbollerne er luftige, og kyllingen er så mør, at den straks slipper benet."
+        ],
+        "nb": [
+          "Kjennetegnet er en melkehvit buljong som koker en hel dag på hele kyllinger og kyllingbein.",
+          "Buljongen er rent hvit og har ingen vond lukt.",
+          "Tsukune-kjøttbollene er luftige, og kyllingen er så mør at den løsner fra beinet med en gang."
+        ],
+        "sv": [
+          "Kännetecknet är en mjölkvit buljong som kokas en hel dag på hela kycklingar och kycklingben.",
+          "Buljongen är rent vit och har ingen skarp lukt alls.",
+          "Tsukune-köttbullarna är luftiga och kycklingen så mör att den släpper från benet direkt."
+        ],
+        "fi": [
+          "Tunnusmerkki on maidonvalkoinen liemi, jota keitetään koko päivä kokonaisista kanoista ja luista.",
+          "Liemi on puhtaan valkoinen eikä siinä ole lainkaan sivumakua tai hajua.",
+          "Tsukune-pyörykät ovat pehmeitä, ja kana on niin mureaa, että se irtoaa luusta heti."
+        ]
+      },
+      "signature": {
+        "ko": "미즈타키 (닭 전골)",
+        "en": "Mizutaki chicken hot pot",
+        "ja": "水たき",
+        "zh-Hans": "水炊鸡肉锅",
+        "zh-Hant": "水炊雞肉鍋",
+        "th": "มิซุทากิหม้อไฟไก่",
+        "vi": "Lẩu gà mizutaki",
+        "id": "Hot pot ayam mizutaki",
+        "es": "Olla de pollo mizutaki",
+        "fr": "Fondue de poulet mizutaki",
+        "it": "Pentola di pollo mizutaki",
+        "pt-BR": "Cozido de frango mizutaki",
+        "de": "Mizutaki-Hühnereintopf",
+        "ru": "Куриный нагэ мидзутаки",
+        "cs": "Kuřecí hot pot mizutaki",
+        "pl": "Mizutaki z kurczakiem",
+        "el": "Κοτόσουπα μιζουτάκι",
+        "tr": "Mizutaki tavuk güveci",
+        "nl": "Mizutaki-kipstoofpot",
+        "da": "Mizutaki-kyllingegryde",
+        "nb": "Mizutaki-kyllinggryte",
+        "sv": "Mizutaki-kycklinggryta",
+        "fi": "Mizutaki-kanapata"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80115942",
+        "https://macaro-ni.jp/68772"
+      ]
+    },
+    {
+      "id": "fukuoka-karo-no-uron",
+      "language": "ja",
+      "name": {
+        "ja": "かろのうろん",
+        "en": "Karo no Uron",
+        "ko": "가로노우론"
+      },
+      "city": {
+        "ko": "후쿠오카",
+        "en": "Fukuoka",
+        "ja": "福岡",
+        "zh-Hans": "福冈",
+        "zh-Hant": "福岡",
+        "th": "ฟุกุโอกะ",
+        "vi": "Fukuoka",
+        "id": "Fukuoka",
+        "es": "Fukuoka",
+        "fr": "Fukuoka",
+        "it": "Fukuoka",
+        "pt-BR": "Fukuoka",
+        "de": "Fukuoka",
+        "ru": "Фукуока",
+        "cs": "Fukuoka",
+        "pl": "Fukuoka",
+        "el": "Φουκουόκα",
+        "tr": "Fukuoka",
+        "nl": "Fukuoka",
+        "da": "Fukuoka",
+        "nb": "Fukuoka",
+        "sv": "Fukuoka",
+        "fi": "Fukuoka"
+      },
+      "cuisine": {
+        "ko": "하카타 우동",
+        "en": "Hakata udon",
+        "ja": "博多うどん",
+        "zh-Hans": "博多乌冬面",
+        "zh-Hant": "博多烏龍麵",
+        "th": "อุด้งฮากาตะ",
+        "vi": "Udon Hakata",
+        "id": "Udon Hakata",
+        "es": "Udon de Hakata",
+        "fr": "Udon de Hakata",
+        "it": "Udon di Hakata",
+        "pt-BR": "Udon de Hakata",
+        "de": "Hakata-Udon",
+        "ru": "Удон по-хакатски",
+        "cs": "Udon z Hakaty",
+        "pl": "Udon z Hakaty",
+        "el": "Ούντον Χακάτα",
+        "tr": "Hakata udonu",
+        "nl": "Hakata-udon",
+        "da": "Hakata-udon",
+        "nb": "Hakata-udon",
+        "sv": "Hakata-udon",
+        "fi": "Hakatan udon"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "福岡県福岡市博多区上川端町2-1",
+      "latitude": 33.5924605,
+      "longitude": 130.4110124,
+      "family": "noodle",
+      "depth": 2.0,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 2,
+        "broth": 2
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "홋카이도 라우스 다시마와 이리코, 가쓰오부시로 낸 국물은 맛이 연하면서도 깊이가 있고 순하다.",
+          "국물은 달큰하고 풍미가 풍부하며, 손으로 친 면은 부드럽다.",
+          "전날 쳐서 하룻밤 재운 면은 말랑하고 쫄깃하며 목넘김이 좋다."
+        ],
+        "en": [
+          "The broth, made from Rausu kelp from Hokkaido, dried sardines and bonito flakes, is light in color yet deep and gentle.",
+          "The broth is sweet and full of flavor, and the hand-cut noodles are soft.",
+          "Made the day before and rested overnight, the noodles are soft and springy and slide down easily."
+        ],
+        "ja": [
+          "北海道産羅臼昆布といりこ、かつお節でとっただしは、薄口ながら奥行きがあり優しい味。",
+          "だしは甘く風味豊かで、手打ちの麺はやわらかい。",
+          "前日に打って一晩寝かせた麺は、やわらかくもちもちで、のどごしがいい。"
+        ],
+        "zh-Hans": [
+          "用北海道罗臼昆布、小鱼干和柴鱼片熬的汤底，颜色清淡却有层次，口味温和。",
+          "汤头带甜味、香气浓郁，手打的面条很软。",
+          "前一天打好、静置一晚的面条软中带弹，入喉顺滑。"
+        ],
+        "zh-Hant": [
+          "用北海道羅臼昆布、小魚乾和柴魚片熬的湯底，顏色清淡卻有層次，口味溫和。",
+          "湯頭帶甜味、香氣濃郁，手打的麵條很軟。",
+          "前一天打好、靜置一晚的麵條軟中帶彈，入喉順滑。"
+        ],
+        "th": [
+          "น้ำซุปจากสาหร่ายคมบุราอุสุของฮอกไกโด ปลาตัวเล็กตากแห้ง และปลาโอแห้ง รสอ่อนแต่ลึกและนุ่มนวล",
+          "น้ำซุปหวานและหอมกลมกล่อม ส่วนเส้นนวดมือนุ่ม",
+          "เส้นที่นวดไว้ตั้งแต่วันก่อนและพักไว้หนึ่งคืนนุ่มหนึบและลื่นคอ"
+        ],
+        "vi": [
+          "Nước dùng nấu từ tảo bẹ Rausu Hokkaido, cá cơm khô và cá ngừ bào có màu nhạt nhưng sâu vị và dịu nhẹ.",
+          "Nước dùng ngọt, đậm hương, còn sợi mì cán tay thì mềm.",
+          "Sợi mì cán từ hôm trước và để qua đêm nên mềm, dai và trơn khi nuốt."
+        ],
+        "id": [
+          "Kaldu dari kombu Rausu asal Hokkaido, ikan teri kering, dan serutan cakalang berwarna muda namun dalam dan lembut.",
+          "Kaldunya manis dan kaya aroma, sementara mi buatan tangannya lembut.",
+          "Mi yang dibuat sehari sebelumnya dan didiamkan semalam terasa lembut, kenyal, dan mudah ditelan."
+        ],
+        "es": [
+          "El caldo, de alga kombu de Rausu (Hokkaido), sardinillas secas y bonito, es de color claro pero profundo y suave.",
+          "El caldo es dulce y muy sabroso, y los fideos hechos a mano son blandos.",
+          "Los fideos, amasados la víspera y reposados una noche, son tiernos, elásticos y pasan con facilidad."
+        ],
+        "fr": [
+          "Le bouillon, au kombu de Rausu (Hokkaidō), petites sardines séchées et bonite, est clair mais profond et doux.",
+          "Le bouillon est sucré et très parfumé, et les nouilles faites main sont tendres.",
+          "Pétries la veille et reposées une nuit, les nouilles sont souples, élastiques et se laissent avaler facilement."
+        ],
+        "it": [
+          "Il brodo, con alga kombu di Rausu dell'Hokkaido, sardine essiccate e bonito, è chiaro ma profondo e delicato.",
+          "Il brodo è dolce e ricco di sapore, e i noodle fatti a mano sono morbidi.",
+          "Impastati il giorno prima e lasciati riposare una notte, i noodle sono morbidi, elastici e scorrevoli."
+        ],
+        "pt-BR": [
+          "O caldo, de alga kombu de Rausu (Hokkaido), sardinhas secas e bonito, é claro, mas profundo e suave.",
+          "O caldo é adocicado e saboroso, e o macarrão feito à mão é macio.",
+          "Feito na véspera e descansado durante a noite, o macarrão é macio, elástico e desce fácil."
+        ],
+        "de": [
+          "Die Brühe aus Rausu-Kombu aus Hokkaido, getrockneten Sardinen und Bonito ist hell, aber tief und sanft.",
+          "Die Brühe ist süßlich und aromatisch, die handgemachten Nudeln sind weich.",
+          "Am Vortag geknetet und über Nacht geruht, sind die Nudeln weich, elastisch und rutschen leicht."
+        ],
+        "ru": [
+          "Бульон из ламинарии раусу с Хоккайдо, сушёной сардины и кацуобуси светлый, но глубокий и мягкий.",
+          "Бульон сладковатый и ароматный, а лапша ручной работы мягкая.",
+          "Лапшу замешивают накануне и дают ей отлежаться ночь, поэтому она мягкая, упругая и легко глотается."
+        ],
+        "cs": [
+          "Vývar z řasy kombu z Rausu na Hokkaidu, sušených sardinek a bonita je světlý, ale hluboký a jemný.",
+          "Vývar je nasládlý a plný chuti, ručně dělané nudle jsou měkké.",
+          "Nudle zadělané den předem a odležené přes noc jsou měkké, pružné a dobře klouzají."
+        ],
+        "pl": [
+          "Bulion z kombu z Rausu na Hokkaido, suszonych sardynek i bonito jest jasny, ale głęboki i łagodny.",
+          "Bulion jest słodkawy i pełen smaku, a ręcznie robiony makaron miękki.",
+          "Makaron zagnieciony dzień wcześniej i odstawiony na noc jest miękki, sprężysty i gładko się przełyka."
+        ],
+        "el": [
+          "Ο ζωμός από φύκια κόμπου Ράουσου του Χοκάιντο, αποξηραμένες σαρδέλες και παλαμίδα είναι ανοιχτόχρωμος αλλά βαθύς και απαλός.",
+          "Ο ζωμός είναι γλυκός και γευστικός, και τα χειροποίητα νουντλς μαλακά.",
+          "Ζυμωμένα από την προηγούμενη μέρα και ξεκουρασμένα όλη νύχτα, τα νουντλς είναι μαλακά, ελαστικά και κατεβαίνουν εύκολα."
+        ],
+        "tr": [
+          "Hokkaido'nun Rausu kombusu, kurutulmuş sardalya ve bonito ile yapılan et suyu açık renkli ama derin ve yumuşak.",
+          "Et suyu tatlımsı ve lezzet dolu, el yapımı erişte ise yumuşak.",
+          "Bir gün önce yoğrulup bir gece dinlendirilen erişte yumuşak, esnek ve kolay yutuluyor."
+        ],
+        "nl": [
+          "De bouillon van Rausu-kombu uit Hokkaido, gedroogde sardientjes en bonito is licht van kleur maar diep en zacht.",
+          "De bouillon is zoetig en vol smaak, en de handgemaakte noedels zijn zacht.",
+          "De noedels worden de dag ervoor gemaakt en rusten een nacht, waardoor ze zacht, veerkrachtig en soepel zijn."
+        ],
+        "da": [
+          "Bouillonen af Rausu-kombu fra Hokkaido, tørrede sardiner og bonito er lys, men dyb og blid.",
+          "Bouillonen er sødlig og fuld af smag, og de håndlavede nudler er bløde.",
+          "Nudlerne laves dagen før og hviler natten over, så de er bløde, spændstige og glider let ned."
+        ],
+        "nb": [
+          "Buljongen av Rausu-kombu fra Hokkaido, tørket sardin og bonito er lys, men dyp og mild.",
+          "Buljongen er søtlig og full av smak, og de håndlagde nudlene er myke.",
+          "Nudlene lages dagen før og hviler over natten, så de er myke, spenstige og glir lett ned."
+        ],
+        "sv": [
+          "Buljongen på Rausu-kombu från Hokkaido, torkade sardiner och bonito är ljus men djup och mild.",
+          "Buljongen är sötaktig och full av smak, och de handgjorda nudlarna är mjuka.",
+          "Nudlarna görs dagen innan och vilar över natten, så de är mjuka, spänstiga och glider lätt ner."
+        ],
+        "fi": [
+          "Hokkaidon Rausun kombusta, kuivatuista sardiineista ja bonitosta keitetty liemi on vaalea mutta syvä ja lempeä.",
+          "Liemi on makeahko ja täyteläinen, ja käsin tehdyt nuudelit ovat pehmeitä.",
+          "Edellisenä päivänä tehdyt ja yön levänneet nuudelit ovat pehmeitä, joustavia ja liukuvat helposti."
+        ]
+      },
+      "signature": {
+        "ko": "고보텐 우동 (우엉튀김 우동)",
+        "en": "Gobo-ten udon (burdock tempura udon)",
+        "ja": "ごぼう天うろん",
+        "zh-Hans": "炸牛蒡天妇罗乌冬面",
+        "zh-Hant": "炸牛蒡天婦羅烏龍麵",
+        "th": "อุด้งเทมปุระรากโกโบ",
+        "vi": "Udon tempura ngưu bàng",
+        "id": "Udon tempura gobo (akar burdock)",
+        "es": "Udon con tempura de bardana",
+        "fr": "Udon au tempura de bardane",
+        "it": "Udon con tempura di bardana",
+        "pt-BR": "Udon com tempurá de bardana",
+        "de": "Udon mit Klettenwurzel-Tempura",
+        "ru": "Удон с темпурой из лопуха",
+        "cs": "Udon s tempurou z lopuchu",
+        "pl": "Udon z tempurą z łopianu",
+        "el": "Ούντον με τεμπούρα κολλιτσίδας",
+        "tr": "Dulavratotu tempuralı udon",
+        "nl": "Udon met klissenwortel-tempura",
+        "da": "Udon med burrerods-tempura",
+        "nb": "Udon med borrerot-tempura",
+        "sv": "Udon med kardborrerot-tempura",
+        "fi": "Udon ja takiaisjuuritempura"
+      },
+      "sources": [
+        "https://www.crossroadfukuoka.jp/spot/10008",
+        "https://rurubu.jp/andmore/spot/80037891",
+        "https://www.walkerplus.com/article/192436/"
+      ]
+    },
+    {
+      "id": "fukuoka-suzukake",
+      "language": "ja",
+      "name": {
+        "ja": "鈴懸 本店",
+        "en": "Suzukake Main Store",
+        "ko": "스즈카케 본점"
+      },
+      "city": {
+        "ko": "후쿠오카",
+        "en": "Fukuoka",
+        "ja": "福岡",
+        "zh-Hans": "福冈",
+        "zh-Hant": "福岡",
+        "th": "ฟุกุโอกะ",
+        "vi": "Fukuoka",
+        "id": "Fukuoka",
+        "es": "Fukuoka",
+        "fr": "Fukuoka",
+        "it": "Fukuoka",
+        "pt-BR": "Fukuoka",
+        "de": "Fukuoka",
+        "ru": "Фукуока",
+        "cs": "Fukuoka",
+        "pl": "Fukuoka",
+        "el": "Φουκουόκα",
+        "tr": "Fukuoka",
+        "nl": "Fukuoka",
+        "da": "Fukuoka",
+        "nb": "Fukuoka",
+        "sv": "Fukuoka",
+        "fi": "Fukuoka"
+      },
+      "cuisine": {
+        "ko": "화과자",
+        "en": "Wagashi (Japanese confectionery)",
+        "ja": "和菓子",
+        "zh-Hans": "日式和果子",
+        "zh-Hant": "日式和菓子",
+        "th": "ขนมญี่ปุ่นวากาชิ",
+        "vi": "Bánh ngọt Nhật wagashi",
+        "id": "Wagashi (kue Jepang)",
+        "es": "Wagashi (dulces japoneses)",
+        "fr": "Wagashi (confiserie japonaise)",
+        "it": "Wagashi (dolci giapponesi)",
+        "pt-BR": "Wagashi (doces japoneses)",
+        "de": "Wagashi (japanische Süßwaren)",
+        "ru": "Вагаси (японские сладости)",
+        "cs": "Wagaši (japonské cukrovinky)",
+        "pl": "Wagashi (japońskie słodycze)",
+        "el": "Βαγκάσι (ιαπωνικά γλυκά)",
+        "tr": "Wagashi (Japon tatlıları)",
+        "nl": "Wagashi (Japans zoetgoed)",
+        "da": "Wagashi (japansk konfekt)",
+        "nb": "Wagashi (japansk konfekt)",
+        "sv": "Wagashi (japanskt konfekt)",
+        "fi": "Wagashi (japanilaiset makeiset)"
+      },
+      "symbol": "birthday.cake",
+      "address": "福岡県福岡市博多区上川端町12-20 ふくぎん博多ビル 1F",
+      "latitude": null,
+      "longitude": null,
+      "family": "sweet",
+      "depth": 2.0,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 2,
+        "heaviness": 2,
+        "acidity": 1
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "방울 모양 모나카 '스즈노모나카'는 은은한 단맛의 껍질에 달지 않은 통팥소를 넣어 팥 맛이 살아 있다.",
+          "모나카 껍질은 니가타산 찹쌀 '고가네모치'로 만들어 고소하다.",
+          "'스즈노마루모치'는 사가산 찹쌀로 만든 쫀득한 껍질을 한 장씩 구워 혀에 닿는 감촉이 섬세하다."
+        ],
+        "en": [
+          "The bell-shaped Suzu no Monaka pairs a naturally sweet shell with a not-too-sweet chunky bean paste, so the bean flavor comes through.",
+          "The monaka shell, made from Koganemochi glutinous rice from Niigata, is toasty.",
+          "Suzu no Marumochi has a chewy skin of Saga glutinous rice, baked one sheet at a time for a delicate feel on the tongue."
+        ],
+        "ja": [
+          "鈴の形の「鈴乃最中」は、自然な甘みの皮に甘さ控えめの粒あんで、豆の風味が生きている。",
+          "最中の皮は新潟産のもち米「こがねもち」を使い、香ばしい。",
+          "「鈴乃〇餅」は佐賀県産のもち米を使ったもっちりした皮を一枚ずつ焼き上げ、舌触りが繊細。"
+        ],
+        "zh-Hans": [
+          "铃铛形的「铃乃最中」外皮带自然甜味，夹着不太甜的颗粒红豆馅，豆香鲜明。",
+          "最中外皮用新潟产糯米「こがねもち」制成，香气焦香。",
+          "「铃乃〇饼」用佐贺产糯米做成软糯的外皮，一片片烤制，口感细腻。"
+        ],
+        "zh-Hant": [
+          "鈴鐺形的「鈴乃最中」外皮帶自然甜味，夾著不太甜的顆粒紅豆餡，豆香鮮明。",
+          "最中外皮用新潟產糯米「こがねもち」製成，香氣焦香。",
+          "「鈴乃〇餅」用佐賀產糯米做成軟糯的外皮，一片片烤製，口感細膩。"
+        ],
+        "th": [
+          "โมนากะรูประฆัง 'สุซุโนะโมนากะ' แป้งหวานธรรมชาติ ไส้ถั่วแดงบดหยาบไม่หวานมาก จึงได้รสถั่วชัด",
+          "แป้งโมนากะทำจากข้าวเหนียว 'โคกาเนะโมจิ' ของนีงาตะ จึงหอมกรุ่น",
+          "'สุซุโนะมารุโมจิ' แป้งข้าวเหนียวจากซากะเหนียวนุ่ม อบทีละแผ่น สัมผัสบนลิ้นละเอียดอ่อน"
+        ],
+        "vi": [
+          "Bánh monaka hình chuông 'Suzu no Monaka' có vỏ ngọt tự nhiên, nhân đậu đỏ nguyên hạt ít ngọt nên giữ rõ vị đậu.",
+          "Vỏ monaka làm từ gạo nếp Koganemochi của Niigata nên thơm mùi nướng.",
+          "'Suzu no Marumochi' có vỏ nếp Saga dẻo, nướng từng tấm một nên chạm lưỡi rất tinh tế."
+        ],
+        "id": [
+          "Monaka berbentuk lonceng 'Suzu no Monaka' berkulit manis alami dengan isian kacang merah kasar yang tidak terlalu manis, sehingga rasa kacangnya terasa.",
+          "Kulit monaka dibuat dari beras ketan Koganemochi asal Niigata, sehingga harum panggang.",
+          "'Suzu no Marumochi' berkulit ketan Saga yang kenyal, dipanggang selembar demi selembar sehingga terasa halus di lidah."
+        ],
+        "es": [
+          "El monaka con forma de campana, Suzu no Monaka, une una oblea de dulzor natural y pasta de judía con grano poco dulce, de modo que se nota la judía.",
+          "La oblea del monaka, de arroz glutinoso Koganemochi de Niigata, sabe a tostado.",
+          "El Suzu no Marumochi tiene una masa elástica de arroz glutinoso de Saga, horneada lámina a lámina, de textura delicada en la lengua."
+        ],
+        "fr": [
+          "Le monaka en forme de clochette, Suzu no Monaka, associe une coque au sucre naturel et une pâte de haricots en grains peu sucrée, qui laisse le goût du haricot.",
+          "La coque du monaka, en riz gluant Koganemochi de Niigata, a un goût grillé.",
+          "Le Suzu no Marumochi a une pâte moelleuse de riz gluant de Saga, cuite feuille par feuille, délicate en bouche."
+        ],
+        "it": [
+          "Il monaka a forma di campanella, Suzu no Monaka, unisce una cialda dalla dolcezza naturale a una pasta di fagioli in grani poco zuccherata, che lascia sentire il fagiolo.",
+          "La cialda del monaka, di riso glutinoso Koganemochi di Niigata, ha un sapore tostato.",
+          "Il Suzu no Marumochi ha una sfoglia elastica di riso glutinoso di Saga, cotta un foglio alla volta, delicata al palato."
+        ],
+        "pt-BR": [
+          "O monaka em forma de sino, Suzu no Monaka, junta uma casquinha de doçura natural e pasta de feijão em grãos pouco doce, que deixa o feijão aparecer.",
+          "A casquinha do monaka, de arroz glutinoso Koganemochi de Niigata, tem sabor tostado.",
+          "O Suzu no Marumochi tem uma massa elástica de arroz glutinoso de Saga, assada folha por folha, delicada na língua."
+        ],
+        "de": [
+          "Das glockenförmige Suzu no Monaka verbindet eine natürlich süße Hülle mit wenig gesüßter, stückiger Bohnenpaste, sodass die Bohne durchkommt.",
+          "Die Monaka-Hülle aus Koganemochi-Klebreis aus Niigata schmeckt geröstet.",
+          "Suzu no Marumochi hat eine zähe Hülle aus Klebreis aus Saga, Blatt für Blatt gebacken, zart auf der Zunge."
+        ],
+        "ru": [
+          "Монака в форме колокольчика «Судзу-но монака» — естественно сладкая вафля и не слишком сладкая паста из цельной фасоли, вкус бобов хорошо слышен.",
+          "Вафля монака из клейкого риса «коганэмоти» из Ниигаты имеет поджаристый аромат.",
+          "У «Судзу-но марумоти» тягучее тесто из клейкого риса из Саги, его выпекают по одному листу, и на языке оно очень нежное."
+        ],
+        "cs": [
+          "Monaka ve tvaru zvonečku Suzu no Monaka spojuje přirozeně sladkou oplatku s málo slazenou zrnitou fazolovou pastou, takže je cítit fazole.",
+          "Oplatka monaky z lepkavé rýže Koganemoči z Niigaty chutná opečeně.",
+          "Suzu no Marumoči má pružné těsto z lepkavé rýže ze Sagy, pečené plátek po plátku, jemné na jazyku."
+        ],
+        "pl": [
+          "Monaka w kształcie dzwoneczka, Suzu no Monaka, łączy naturalnie słodki wafel z mało słodką pastą z całych fasolek, więc czuć fasolę.",
+          "Wafel monaki z kleistego ryżu Koganemochi z Niigaty ma przypieczony smak.",
+          "Suzu no Marumochi ma ciągnące ciasto z kleistego ryżu z Sagi, pieczone płatek po płatku, delikatne na języku."
+        ],
+        "el": [
+          "Το μονάκα σε σχήμα κουδουνιού, Σούζου νο Μονάκα, ενώνει φύλλο με φυσική γλύκα και λίγο γλυκιά πάστα από ολόκληρα φασόλια, ώστε να νιώθεις το φασόλι.",
+          "Το φύλλο του μονάκα, από κολλώδες ρύζι Κογκανεμότσι της Νιιγκάτα, έχει ψημένο άρωμα.",
+          "Το Σούζου νο Μαρουμότσι έχει ελαστικό φύλλο από κολλώδες ρύζι της Σάγκα, ψημένο ένα-ένα, λεπτό στη γλώσσα."
+        ],
+        "tr": [
+          "Çan şeklindeki Suzu no Monaka, doğal tatlılıktaki kabuğu az şekerli taneli fasulye ezmesiyle birleştiriyor; fasulyenin tadı belli oluyor.",
+          "Monaka kabuğu Niigata'nın Koganemochi yapışkan pirincinden yapılıyor ve kızarmış bir aroması var.",
+          "Suzu no Marumochi'nin Saga yapışkan pirincinden esnek hamuru tek tek pişiriliyor ve dilde narin bir doku bırakıyor."
+        ],
+        "nl": [
+          "De belvormige Suzu no Monaka combineert een natuurlijk zoete wafel met weinig zoete, grove bonenpasta, zodat de boon goed doorkomt.",
+          "De monakawafel van Koganemochi-kleefrijst uit Niigata smaakt geroosterd.",
+          "Suzu no Marumochi heeft een taai deeg van kleefrijst uit Saga, vel voor vel gebakken, fijn op de tong."
+        ],
+        "da": [
+          "Den klokkeformede Suzu no Monaka forener en naturligt sød skal med en lidt sød, grov bønnepasta, så bønnesmagen står tydeligt.",
+          "Monakaskallen af Koganemochi-klæbris fra Niigata smager ristet.",
+          "Suzu no Marumochi har en sej skal af klæbris fra Saga, bagt én plade ad gangen og fin på tungen."
+        ],
+        "nb": [
+          "Den bjelleformede Suzu no Monaka kombinerer et naturlig søtt skall med lite søt, grov bønnepasta, så bønnesmaken kommer frem.",
+          "Monakaskallet av Koganemochi-klebris fra Niigata smaker ristet.",
+          "Suzu no Marumochi har et seigt skall av klebris fra Saga, stekt ett ark om gangen og fint på tungen."
+        ],
+        "sv": [
+          "Den klockformade Suzu no Monaka förenar ett naturligt sött skal med en inte så söt, grov bönpasta, så bönsmaken märks.",
+          "Monakaskalet av Koganemochi-klibbris från Niigata smakar rostat.",
+          "Suzu no Marumochi har ett segt skal av klibbris från Saga, gräddat ett blad i taget och fint mot tungan."
+        ],
+        "fi": [
+          "Kellonmuotoinen Suzu no Monaka yhdistää luonnollisen makean kuoren ja vähän makeutetun karkean papusoseen, joten pavun maku erottuu.",
+          "Monakan kuori tehdään Niigatan Koganemochi-tahmeariisistä, ja se maistuu paahteiselta.",
+          "Suzu no Marumochin sitkeä kuori on Sagan tahmeariisiä, paistettu levy kerrallaan, ja se tuntuu kielellä hienolta."
+        ]
+      },
+      "signature": {
+        "ko": "스즈노모나카 (방울 모양 모나카)",
+        "en": "Suzu no Monaka (bell-shaped monaka)",
+        "ja": "鈴乃最中",
+        "zh-Hans": "铃乃最中（铃铛形最中饼）",
+        "zh-Hant": "鈴乃最中（鈴鐺形最中餅）",
+        "th": "สุซุโนะโมนากะ (โมนากะรูประฆัง)",
+        "vi": "Suzu no Monaka (bánh monaka hình chuông)",
+        "id": "Suzu no Monaka (monaka berbentuk lonceng)",
+        "es": "Suzu no Monaka (monaka en forma de campana)",
+        "fr": "Suzu no Monaka (monaka en forme de clochette)",
+        "it": "Suzu no Monaka (monaka a forma di campanella)",
+        "pt-BR": "Suzu no Monaka (monaka em forma de sino)",
+        "de": "Suzu no Monaka (glockenförmiges Monaka)",
+        "ru": "Судзу-но монака (монака в форме колокольчика)",
+        "cs": "Suzu no Monaka (monaka ve tvaru zvonečku)",
+        "pl": "Suzu no Monaka (monaka w kształcie dzwoneczka)",
+        "el": "Σούζου νο Μονάκα (μονάκα σε σχήμα κουδουνιού)",
+        "tr": "Suzu no Monaka (çan şeklinde monaka)",
+        "nl": "Suzu no Monaka (belvormige monaka)",
+        "da": "Suzu no Monaka (klokkeformet monaka)",
+        "nb": "Suzu no Monaka (bjelleformet monaka)",
+        "sv": "Suzu no Monaka (klockformad monaka)",
+        "fi": "Suzu no Monaka (kellonmuotoinen monaka)"
+      },
+      "sources": [
+        "https://www.walkerplus.com/article/114797/",
+        "https://macaro-ni.jp/22088"
+      ]
+    },
+    {
+      "id": "fukuoka-brasileiro",
+      "language": "ja",
+      "name": {
+        "ja": "ブラジレイロ",
+        "en": "Brasileiro",
+        "ko": "브라질레이로"
+      },
+      "city": {
+        "ko": "후쿠오카",
+        "en": "Fukuoka",
+        "ja": "福岡",
+        "zh-Hans": "福冈",
+        "zh-Hant": "福岡",
+        "th": "ฟุกุโอกะ",
+        "vi": "Fukuoka",
+        "id": "Fukuoka",
+        "es": "Fukuoka",
+        "fr": "Fukuoka",
+        "it": "Fukuoka",
+        "pt-BR": "Fukuoka",
+        "de": "Fukuoka",
+        "ru": "Фукуока",
+        "cs": "Fukuoka",
+        "pl": "Fukuoka",
+        "el": "Φουκουόκα",
+        "tr": "Fukuoka",
+        "nl": "Fukuoka",
+        "da": "Fukuoka",
+        "nb": "Fukuoka",
+        "sv": "Fukuoka",
+        "fi": "Fukuoka"
+      },
+      "cuisine": {
+        "ko": "킷사텐 · 양식",
+        "en": "Kissaten café & yoshoku",
+        "ja": "喫茶・洋食",
+        "zh-Hans": "老派咖啡馆・日式西餐",
+        "zh-Hant": "老派咖啡館・日式西餐",
+        "th": "คาเฟ่คิสสะเต็นและอาหารโยโชกุ",
+        "vi": "Quán cà phê kissaten & món Âu kiểu Nhật",
+        "id": "Kafe kissaten & yoshoku",
+        "es": "Cafetería kissaten y yoshoku",
+        "fr": "Café kissaten et yōshoku",
+        "it": "Caffè kissaten e yoshoku",
+        "pt-BR": "Café kissaten e yoshoku",
+        "de": "Kissaten-Café & Yōshoku",
+        "ru": "Кафе-киссатэн и ёсёку",
+        "cs": "Kavárna kissaten a jóšoku",
+        "pl": "Kawiarnia kissaten i yōshoku",
+        "el": "Καφέ κισατέν και γιόσοκου",
+        "tr": "Kissaten kafe ve yoshoku",
+        "nl": "Kissaten-café & yoshoku",
+        "da": "Kissaten-café og yoshoku",
+        "nb": "Kissaten-kafé og yoshoku",
+        "sv": "Kissaten-kafé och yoshoku",
+        "fi": "Kissaten-kahvila ja yōshoku"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "福岡県福岡市博多区店屋町1-20",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "민치카츠레츠는 고운 빵가루를 입혀 겉이 바삭하다.",
+          "육즙 많은 고기가 은은한 데미글라스 소스와 잘 어울린다.",
+          "곁들인 겨자의 알싸한 매운맛이 전체 맛을 또렷하게 잡아 준다."
+        ],
+        "en": [
+          "The minced-meat cutlet is coated in fine breadcrumbs, so the outside is crisp.",
+          "The juicy meat goes well with the refined demi-glace sauce.",
+          "A dab of mustard adds a sharp heat that tightens the whole dish."
+        ],
+        "ja": [
+          "ミンチカツレツは細かめのパン粉をまとい、周りはサクサク。",
+          "ジューシーな肉が上品なデミグラスソースとよく合う。",
+          "添えたからしのピリッとした辛みが全体の味を引き締める。"
+        ],
+        "zh-Hans": [
+          "炸肉饼裹着细面包糠，外层酥脆。",
+          "多汁的肉馅和雅致的多蜜酱很搭。",
+          "配的芥末带一点辛辣，让整道菜的味道更利落。"
+        ],
+        "zh-Hant": [
+          "炸肉餅裹著細麵包粉，外層酥脆。",
+          "多汁的肉餡和雅緻的多蜜醬很搭。",
+          "配的芥末帶一點辛辣，讓整道菜的味道更俐落。"
+        ],
+        "th": [
+          "มินซ์คัตสึเลตสึชุบเกล็ดขนมปังละเอียด ผิวนอกจึงกรอบ",
+          "เนื้อฉ่ำเข้ากันดีกับซอสเดมิกลาสรสละมุน",
+          "มัสตาร์ดที่เสิร์ฟคู่ให้ความเผ็ดซ่าช่วยให้รสทั้งจานคมชัดขึ้น"
+        ],
+        "vi": [
+          "Miếng cốt lết thịt xay phủ vụn bánh mì mịn nên lớp ngoài giòn.",
+          "Thịt mọng nước rất hợp với sốt demi-glace thanh nhã.",
+          "Chút mù tạt kèm theo cho vị cay the làm cả món thêm sắc nét."
+        ],
+        "id": [
+          "Kroket daging cincangnya berbalut remah roti halus sehingga bagian luarnya renyah.",
+          "Dagingnya yang juicy cocok dengan saus demi-glace yang halus.",
+          "Sedikit mustard memberi pedas tajam yang membuat seluruh rasanya lebih tegas."
+        ],
+        "es": [
+          "La chuleta de carne picada va rebozada con pan rallado fino, así que por fuera cruje.",
+          "La carne jugosa casa bien con una salsa demi-glace fina.",
+          "Un poco de mostaza aporta un picor vivo que afina todo el plato."
+        ],
+        "fr": [
+          "La côtelette de viande hachée est panée d'une chapelure fine, d'où une surface croustillante.",
+          "La viande juteuse s'accorde bien avec une sauce demi-glace raffinée.",
+          "Une pointe de moutarde apporte un piquant vif qui resserre tout le plat."
+        ],
+        "it": [
+          "La cotoletta di carne macinata è impanata con pangrattato fine, quindi fuori è croccante.",
+          "La carne succosa si sposa bene con una raffinata salsa demi-glace.",
+          "Un tocco di senape dà un piccante vivace che dà nerbo all'intero piatto."
+        ],
+        "pt-BR": [
+          "A costeleta de carne moída é empanada com farinha fina, por isso a casca é crocante.",
+          "A carne suculenta combina bem com o molho demi-glace refinado.",
+          "Um pouco de mostarda traz uma ardência viva que dá firmeza ao prato todo."
+        ],
+        "de": [
+          "Das Hackfleischkotelett ist mit feinem Paniermehl umhüllt und außen knusprig.",
+          "Das saftige Fleisch passt gut zur feinen Demi-Glace.",
+          "Ein Klecks Senf bringt eine scharfe Note, die das ganze Gericht strafft."
+        ],
+        "ru": [
+          "Котлета из фарша обвалена в мелкой панировке, поэтому снаружи хрустит.",
+          "Сочное мясо хорошо сочетается с изящным соусом деми-глас.",
+          "Немного горчицы даёт острую нотку, которая собирает вкус всего блюда."
+        ],
+        "cs": [
+          "Řízek z mletého masa je obalený v jemné strouhance, takže je zvenku křupavý.",
+          "Šťavnaté maso se dobře hodí k jemné omáčce demi-glace.",
+          "Trocha hořčice přidá ostrou pálivost, která celé jídlo zpevní."
+        ],
+        "pl": [
+          "Kotlet z mielonego mięsa jest panierowany w drobnej bułce tartej, więc z zewnątrz chrupie.",
+          "Soczyste mięso dobrze pasuje do delikatnego sosu demi-glace.",
+          "Odrobina musztardy dodaje ostrości, która spina smak całego dania."
+        ],
+        "el": [
+          "Η κοτολέτα από κιμά είναι παναρισμένη με ψιλή φρυγανιά, γι' αυτό είναι τραγανή απ' έξω.",
+          "Το ζουμερό κρέας ταιριάζει με τη φίνα σάλτσα demi-glace.",
+          "Λίγη μουστάρδα δίνει μια κοφτερή καυτερή νότα που δένει όλο το πιάτο."
+        ],
+        "tr": [
+          "Kıyma kotlet ince galeta ununa bulandığı için dışı çıtır.",
+          "Sulu et, zarif demi-glace sosla çok iyi uyuşuyor.",
+          "Yanındaki hardalın keskin acılığı bütün tabağın tadını toparlıyor."
+        ],
+        "nl": [
+          "De gehaktkotelet is gepaneerd met fijn paneermeel en is daardoor krokant aan de buitenkant.",
+          "Het sappige vlees past goed bij de verfijnde demi-glace.",
+          "Een beetje mosterd geeft een scherpe pit die het hele gerecht aanscherpt."
+        ],
+        "da": [
+          "Hakkekoteletten er paneret i fint rasp, så den er sprød udenpå.",
+          "Det saftige kød passer godt til den fine demi-glace.",
+          "En smule sennep giver en skarp styrke, der strammer hele retten op."
+        ],
+        "nb": [
+          "Kjøttdeigkoteletten er panert i fin griljermel, så den er sprø utenpå.",
+          "Det saftige kjøttet passer godt til den fine demi-glace-sausen.",
+          "Litt sennep gir en skarp styrke som strammer opp hele retten."
+        ],
+        "sv": [
+          "Färsschnitzeln är panerad i fint ströbröd, så den är krispig utanpå.",
+          "Det saftiga köttet passar bra till den fina demi-glace-såsen.",
+          "Lite senap ger en skarp hetta som stramar upp hela rätten."
+        ],
+        "fi": [
+          "Jauhelihakotletti on leivitetty hienolla korppujauholla, joten pinta on rapea.",
+          "Mehukas liha sopii hyvin hienostuneeseen demi-glace-kastikkeeseen.",
+          "Tilkka sinappia tuo terävää tulisuutta, joka ryhdistää koko annoksen."
+        ]
+      },
+      "signature": {
+        "ko": "민치카츠레츠 (다진 고기 커틀릿)",
+        "en": "Mince cutlet (minchi katsuretsu)",
+        "ja": "ミンチカツレツ",
+        "zh-Hans": "炸肉饼",
+        "zh-Hant": "炸肉餅",
+        "th": "มินซ์คัตสึเลตสึ (คัตเลตเนื้อบด)",
+        "vi": "Cốt lết thịt xay (minchi katsuretsu)",
+        "id": "Kroket daging cincang (minchi katsuretsu)",
+        "es": "Chuleta de carne picada (minchi katsuretsu)",
+        "fr": "Côtelette de viande hachée (minchi katsuretsu)",
+        "it": "Cotoletta di carne macinata (minchi katsuretsu)",
+        "pt-BR": "Costeleta de carne moída (minchi katsuretsu)",
+        "de": "Hackfleischkotelett (Minchi-Katsuretsu)",
+        "ru": "Котлета из фарша (минти кацурэцу)",
+        "cs": "Řízek z mletého masa (minči kacurecu)",
+        "pl": "Kotlet z mielonego mięsa (minchi katsuretsu)",
+        "el": "Κοτολέτα κιμά (μίντσι κατσουρέτσου)",
+        "tr": "Kıyma kotlet (minchi katsuretsu)",
+        "nl": "Gehaktkotelet (minchi katsuretsu)",
+        "da": "Hakkekotelet (minchi katsuretsu)",
+        "nb": "Kjøttdeigkotelett (minchi katsuretsu)",
+        "sv": "Färsschnitzel (minchi katsuretsu)",
+        "fi": "Jauhelihakotletti (minchi katsuretsu)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/8840",
+        "https://www.fukuoka-now.com/en/cafe-brasileiro/"
+      ]
+    }
+  ]
+}
