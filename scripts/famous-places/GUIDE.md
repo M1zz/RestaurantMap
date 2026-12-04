@@ -10,15 +10,15 @@
 - 슬러그: 영어 소문자, 낱말 사이는 `-` (예: `hong-kong`, `ho-chi-minh-city`).
 - **그 도시 파일이 이미 있으면**(세계 맛보기로 두 곳씩 들어 있는 도시가 많다) 새로 만들지 말고 거기에 더한다. 이미 있는 집은 건드리지 않고 겹치지 않게.
 - 도시 파일을 고친 뒤에는 `python3 scripts/famous-places/build_index.py` 로 `index.json` 을 다시 만들어 함께 커밋한다.
-- 집 좌표는 클라우드 조사에서는 비워 둔다(맥에서 `fill_coords.py` 가 Apple 지도로 채운다).
+- 집 좌표: 지도에 핀으로 보이려면 있어야 한다. OpenStreetMap 에서 찾는다 — `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=3&q=<현지 상호> <도시>` 를 열어, 결과의 이름이 그 집 상호와 맞고 종류가 식당 · 카페 · 술집 · 빵집이며 주소(동네 · 길)가 맞을 때만 그 lat · lon 을 넣는다. 안 나오거나 조금이라도 애매하면 둘 다 null(맥에서 `fill_coords.py` 가 나중에 채운다). 한 집에 한 번만 묻고, 길 · 동네 한가운데 좌표는 넣지 않는다.
 
 ## 한 번에 하는 일
 
-1. main 을 최신으로 받는다. `scripts/famous-places/QUEUE.md` 의 차례에서 맨 위의 `- [ ]` 하나를 고른다.
+1. main 을 최신으로 받는다. `scripts/famous-places/QUEUE.md` 에서 **내가 맡은 줄**(A~F)의 맨 위 `- [ ]` 하나를 고른다.
 2. 그 도시의 이름난 집 8~15곳을 조사해 `docs/famous/<슬러그>.json` 에 넣는다(없으면 새로, 있으면 더한다).
 3. `python3 scripts/validate_famous.py` 가 `문제 0개` 로 끝날 때까지 고친다. 그다음 `python3 scripts/famous-places/build_index.py`.
 4. QUEUE.md 의 그 도시를 `- [x] 도시 (슬러그) — 날짜 · N곳` 으로 바꾼다.
-5. 도시 파일 · 근거 장부 · index.json · QUEUE.md 를 한 커밋으로 **main 에 바로 푸시한다**(PR 없음). 푸시가 밀리면 `git pull --rebase` 뒤 `build_index.py` 를 다시 돌리고 푸시.
+5. 도시 파일 · 근거 장부 · index.json · QUEUE.md 를 한 커밋으로 **main 에 바로 푸시한다**(PR 없음). 다른 줄이 동시에 푸시한다 — 밀리면 `git pull --rebase`(index.json 이 부딪치면 아무 쪽이나 받고) 뒤 `build_index.py` 를 다시 돌려 커밋에 넣고 푸시. 될 때까지 되풀이.
 
 ## 근거 장부 — 지어내지 않는다
 
