@@ -757,7 +757,7 @@ struct RestaurantDetailView: View {
         .padding(.horizontal, 16)
         .padding(.top, 10)
         .padding(.bottom, 8)
-        .background(.paper)
+        .paperPage()
     }
 
     private func deleteRestaurant() {

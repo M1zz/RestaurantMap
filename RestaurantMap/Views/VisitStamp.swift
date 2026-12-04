@@ -189,9 +189,22 @@ extension View {
         #endif
     }
 
-    /// 목록 · 폼의 바탕을 한지색으로.
-    func paperBackground() -> some View {
+    /// 목록 · 폼의 바탕을 한지색으로. Vision Pro 는 창이 유리라 칠하지 않는다 — 칠하면 창이 불투명한 검은 판이 된다.
+    @ViewBuilder func paperBackground() -> some View {
+        #if os(visionOS)
+        self
+        #else
         scrollContentBackground(.hidden).background(Color.paper)
+        #endif
+    }
+
+    /// 목록이 아닌 화면의 한지색 바탕. Vision Pro 에서는 유리 그대로.
+    @ViewBuilder func paperPage() -> some View {
+        #if os(visionOS)
+        self
+        #else
+        background(Color.paper)
+        #endif
     }
 }
 

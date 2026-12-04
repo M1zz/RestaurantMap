@@ -50,7 +50,7 @@ struct WelcomeView: View {
         }
         .frame(maxWidth: 520)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color.paper)
+        .paperPage()
         .interactiveDismissDisabled()
     }
 

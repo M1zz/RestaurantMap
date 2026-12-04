@@ -50,7 +50,7 @@ struct PaywallView: View {
                 .frame(maxWidth: .infinity)
             }
             .inlineNavigationTitle()
-            .background(Color.paper)
+            .paperPage()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("나중에") { dismiss() }
