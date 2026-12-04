@@ -99,7 +99,7 @@
 - [x] 타이베이 (taipei) — 2026-12-04 · 7곳
 - [x] 방콕 (bangkok) — 2026-12-04 · 10곳
 - [x] 하노이 (hanoi) — 2026-12-04 · 8곳
-- [ ] 상하이 (shanghai)
+- [x] 상하이 (shanghai) — 2026-12-04 · 6곳
 - [ ] 자카르타 (jakarta)
 - [ ] 베이징 (beijing)
 - [ ] 호찌민 (ho-chi-minh-city)
