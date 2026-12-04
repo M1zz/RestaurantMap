@@ -103,7 +103,7 @@
 - [x] 자카르타 (jakarta) — 2026-12-04 · 8곳
 - [x] 베이징 (beijing) — 2026-12-04 · 7곳
 - [x] 호찌민 (ho-chi-minh-city) — 2026-12-04 · 4곳
-- [ ] 광저우 (guangzhou)
+- [x] 광저우 (guangzhou) — 2026-12-04 · 0곳 (근거 부족)
 - [ ] 치앙마이 (chiang-mai)
 - [ ] 청두 (chengdu)
 - [ ] 발리 (bali)
