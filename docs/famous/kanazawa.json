@@ -1,0 +1,798 @@
+{
+  "city": "kanazawa",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 36.5613,
+    "longitude": 136.6562
+  },
+  "places": [
+    {
+      "id": "kanazawa-turban-curry-sohonten",
+      "language": "ja",
+      "name": {
+        "ja": "ターバンカレー 総本店",
+        "en": "Turban Curry Sohonten",
+        "ko": "터번 카레 총본점"
+      },
+      "city": {
+        "ko": "가나자와",
+        "en": "Kanazawa",
+        "ja": "金沢",
+        "zh-Hans": "金泽",
+        "zh-Hant": "金澤",
+        "th": "คานาซาวะ",
+        "vi": "Kanazawa",
+        "id": "Kanazawa",
+        "es": "Kanazawa",
+        "fr": "Kanazawa",
+        "it": "Kanazawa",
+        "pt-BR": "Kanazawa",
+        "de": "Kanazawa",
+        "ru": "Канадзава",
+        "cs": "Kanazawa",
+        "pl": "Kanazawa",
+        "el": "Καναζάβα",
+        "tr": "Kanazawa",
+        "nl": "Kanazawa",
+        "da": "Kanazawa",
+        "nb": "Kanazawa",
+        "sv": "Kanazawa",
+        "fi": "Kanazawa"
+      },
+      "cuisine": {
+        "ko": "가나자와 카레",
+        "en": "Kanazawa curry",
+        "ja": "金沢カレー",
+        "zh-Hans": "金泽咖喱",
+        "zh-Hant": "金澤咖哩",
+        "th": "แกงกะหรี่สไตล์คานาซาวะ",
+        "vi": "Cà ri kiểu Kanazawa",
+        "id": "Kari Kanazawa",
+        "es": "Curry de Kanazawa",
+        "fr": "Curry de Kanazawa",
+        "it": "Curry di Kanazawa",
+        "pt-BR": "Curry de Kanazawa",
+        "de": "Kanazawa-Curry",
+        "ru": "Карри по-канадзавски",
+        "cs": "Kari po kanazawsku",
+        "pl": "Curry z Kanazawy",
+        "el": "Κάρι Καναζάβα",
+        "tr": "Kanazawa usulü köri",
+        "nl": "Kanazawa-curry",
+        "da": "Kanazawa-karry",
+        "nb": "Kanazawa-karri",
+        "sv": "Kanazawacurry",
+        "fi": "Kanazawan curry"
+      },
+      "symbol": "fork.knife",
+      "address": "石川県金沢市広坂1-1-48 ウナシンビル 1F",
+      "latitude": 36.561922,
+      "longitude": 136.6551677,
+      "family": "basic",
+      "depth": 4.5,
+      "kick": 3,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "루는 20가지 넘는 향신료를 쓴 중간 매운맛으로, 깊은 감칠맛이 있다.",
+          "갓 튀긴 돈가스는 바삭하다.",
+          "입안에 감칠맛이 천천히 퍼진다."
+        ],
+        "en": [
+          "The roux uses more than 20 spices, is medium-hot and has deep richness.",
+          "The freshly fried cutlet is crisp.",
+          "Savoriness spreads slowly through the mouth."
+        ],
+        "ja": [
+          "ルウは20種以上のスパイスを使った中辛で、深いコクがある。",
+          "揚げたてのカツはサクッとしている。",
+          "口の中にじんわりとうま味が広がる。"
+        ],
+        "zh-Hans": [
+          "咖喱酱用了20多种香料，中辣，味道浓郁醇厚。",
+          "现炸的猪排口感酥脆。",
+          "鲜味在口中慢慢散开。"
+        ],
+        "zh-Hant": [
+          "咖哩醬用了20多種香料，中辣，味道濃郁醇厚。",
+          "現炸的豬排口感酥脆。",
+          "鮮味在口中慢慢散開。"
+        ],
+        "th": [
+          "รูใช้เครื่องเทศกว่า 20 ชนิด เผ็ดกลาง และเข้มข้นกลมกล่อม",
+          "หมูทอดที่เพิ่งทอดเสร็จกรอบ",
+          "รสอูมามิค่อยๆ แผ่ไปทั่วปาก"
+        ],
+        "vi": [
+          "Sốt roux dùng hơn 20 loại gia vị, cay vừa và đậm đà sâu.",
+          "Miếng cốt lết vừa chiên giòn rụm.",
+          "Vị umami lan dần trong miệng."
+        ],
+        "id": [
+          "Roux-nya memakai lebih dari 20 rempah, pedas sedang dan gurih mendalam.",
+          "Katsu yang baru digoreng terasa renyah.",
+          "Rasa gurih perlahan menyebar di mulut."
+        ],
+        "es": [
+          "El roux lleva más de 20 especias, es de picor medio y tiene un sabor profundo.",
+          "La chuleta recién frita queda crujiente.",
+          "El sabor umami se extiende poco a poco por la boca."
+        ],
+        "fr": [
+          "Le roux réunit plus de 20 épices, moyennement piquant et d'une grande profondeur.",
+          "La côtelette tout juste frite est croustillante.",
+          "L'umami se diffuse lentement en bouche."
+        ],
+        "it": [
+          "Il roux usa più di 20 spezie, è mediamente piccante e ha un gusto profondo.",
+          "La cotoletta appena fritta è croccante.",
+          "L'umami si diffonde lentamente in bocca."
+        ],
+        "pt-BR": [
+          "O roux leva mais de 20 especiarias, é de picância média e tem sabor profundo.",
+          "A costeleta recém-frita é crocante.",
+          "O umami se espalha devagar pela boca."
+        ],
+        "de": [
+          "Die Mehlschwitze enthält über 20 Gewürze, ist mittelscharf und hat tiefe Würze.",
+          "Das frisch frittierte Kotelett ist knusprig.",
+          "Umami breitet sich langsam im Mund aus."
+        ],
+        "ru": [
+          "Ру из более чем 20 специй, средней остроты, с глубоким насыщенным вкусом.",
+          "Только что обжаренная котлета хрустит.",
+          "Вкус умами медленно разливается во рту."
+        ],
+        "cs": [
+          "Jíška obsahuje přes 20 koření, je středně pálivá a má hlubokou chuť.",
+          "Čerstvě osmažený řízek je křupavý.",
+          "Umami se v ústech pomalu rozlévá."
+        ],
+        "pl": [
+          "Zasmażka ma ponad 20 przypraw, jest średnio ostra i ma głęboki smak.",
+          "Świeżo usmażony kotlet jest chrupiący.",
+          "Umami powoli rozchodzi się w ustach."
+        ],
+        "el": [
+          "Το ρου έχει πάνω από 20 μπαχαρικά, είναι μέτρια καυτερό και με βαθιά γεύση.",
+          "Η φρεσκοτηγανισμένη κοτολέτα είναι τραγανή.",
+          "Το ουμάμι απλώνεται σιγά σιγά στο στόμα."
+        ],
+        "tr": [
+          "Roux 20'den fazla baharatla yapılır, orta acılıkta ve derin lezzetlidir.",
+          "Yeni kızarmış pirzola çıtırdır.",
+          "Umami ağızda yavaş yavaş yayılır."
+        ],
+        "nl": [
+          "De roux bevat meer dan 20 specerijen, is middelpittig en diep van smaak.",
+          "De vers gefrituurde kotelet is krokant.",
+          "Umami verspreidt zich langzaam in de mond."
+        ],
+        "da": [
+          "Roux'en har over 20 krydderier, er middelstærk og har dyb fylde.",
+          "Den nystegte kotelet er sprød.",
+          "Umamien breder sig langsomt i munden."
+        ],
+        "nb": [
+          "Rouxen har over 20 krydder, er middels sterk og har dyp fylde.",
+          "Den nystekte koteletten er sprø.",
+          "Umamien sprer seg langsomt i munnen."
+        ],
+        "sv": [
+          "Rouxen har över 20 kryddor, är mellanstark och har djup fyllighet.",
+          "Den nyfriterade kotletten är krispig.",
+          "Umamin sprider sig långsamt i munnen."
+        ],
+        "fi": [
+          "Roux sisältää yli 20 maustetta, on keskitulinen ja syvän täyteläinen.",
+          "Juuri paistettu leike on rapea.",
+          "Umami leviää hitaasti suuhun."
+        ]
+      },
+      "signature": {
+        "ko": "L세트 카레 (돈가스 · 소시지 · 새우튀김 카레)",
+        "en": "L-set curry (curry with cutlet, sausage and fried shrimp)",
+        "ja": "Lセットカレー",
+        "zh-Hans": "L套餐咖喱（猪排、香肠、炸虾）",
+        "zh-Hant": "L套餐咖哩（豬排、香腸、炸蝦）",
+        "th": "แกงกะหรี่เซ็ต L (หมูทอด ไส้กรอก กุ้งทอด)",
+        "vi": "Cà ri set L (cốt lết, xúc xích, tôm chiên)",
+        "id": "Kari set L (katsu, sosis, udang goreng)",
+        "es": "Curry set L (chuleta, salchicha y gamba frita)",
+        "fr": "Curry set L (côtelette, saucisse, crevette frite)",
+        "it": "Curry set L (cotoletta, salsiccia, gambero fritto)",
+        "pt-BR": "Curry set L (costeleta, salsicha e camarão frito)",
+        "de": "L-Set-Curry (Kotelett, Wurst, frittierte Garnele)",
+        "ru": "Карри L-сет (котлета, сосиска, жареная креветка)",
+        "cs": "Kari L-set (řízek, klobása, smažená kreveta)",
+        "pl": "Curry zestaw L (kotlet, kiełbaska, smażona krewetka)",
+        "el": "Κάρι σετ L (κοτολέτα, λουκάνικο, τηγανητή γαρίδα)",
+        "tr": "L set köri (pirzola, sosis, kızarmış karides)",
+        "nl": "L-set-curry (kotelet, worst, gefrituurde garnaal)",
+        "da": "L-sæt-karry (kotelet, pølse, friteret reje)",
+        "nb": "L-sett-karri (kotelett, pølse, frityrstekt reke)",
+        "sv": "L-set-curry (kotlett, korv, friterad räka)",
+        "fi": "L-setti-curry (leike, makkara, friteerattu katkarapu)"
+      },
+      "sources": [
+        "https://plus.rurubu.jp/article/bh2-ufykoc0o",
+        "https://rurubu.jp/andmore/article/14697?page=2",
+        "https://tabelog.com/en/ishikawa/A1701/A170101/17001277/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kanazawa-grill-otsuka",
+      "language": "ja",
+      "name": {
+        "ja": "グリルオーツカ",
+        "en": "Grill Otsuka",
+        "ko": "그릴 오쓰카"
+      },
+      "city": {
+        "ko": "가나자와",
+        "en": "Kanazawa",
+        "ja": "金沢",
+        "zh-Hans": "金泽",
+        "zh-Hant": "金澤",
+        "th": "คานาซาวะ",
+        "vi": "Kanazawa",
+        "id": "Kanazawa",
+        "es": "Kanazawa",
+        "fr": "Kanazawa",
+        "it": "Kanazawa",
+        "pt-BR": "Kanazawa",
+        "de": "Kanazawa",
+        "ru": "Канадзава",
+        "cs": "Kanazawa",
+        "pl": "Kanazawa",
+        "el": "Καναζάβα",
+        "tr": "Kanazawa",
+        "nl": "Kanazawa",
+        "da": "Kanazawa",
+        "nb": "Kanazawa",
+        "sv": "Kanazawa",
+        "fi": "Kanazawa"
+      },
+      "cuisine": {
+        "ko": "경양식",
+        "en": "Yoshoku (Japanese-style Western food)",
+        "ja": "洋食",
+        "zh-Hans": "日式西餐",
+        "zh-Hant": "日式西餐",
+        "th": "อาหารตะวันตกสไตล์ญี่ปุ่น (โยโชกุ)",
+        "vi": "Món Âu kiểu Nhật (yoshoku)",
+        "id": "Masakan Barat ala Jepang (yoshoku)",
+        "es": "Yoshoku (cocina occidental a la japonesa)",
+        "fr": "Yoshoku (cuisine occidentale à la japonaise)",
+        "it": "Yoshoku (cucina occidentale alla giapponese)",
+        "pt-BR": "Yoshoku (comida ocidental à japonesa)",
+        "de": "Yoshoku (westliche Küche auf japanische Art)",
+        "ru": "Ёсёку (западная кухня по-японски)",
+        "cs": "Jóšoku (západní kuchyně po japonsku)",
+        "pl": "Yoshoku (kuchnia zachodnia po japońsku)",
+        "el": "Γιοσόκου (δυτική κουζίνα με ιαπωνικό τρόπο)",
+        "tr": "Yoshoku (Japon usulü Batı yemekleri)",
+        "nl": "Yoshoku (westers eten op Japanse wijze)",
+        "da": "Yoshoku (vestlig mad på japansk vis)",
+        "nb": "Yoshoku (vestlig mat på japansk vis)",
+        "sv": "Yoshoku (västerländsk mat på japanskt vis)",
+        "fi": "Yoshoku (länsimainen ruoka japanilaiseen tapaan)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "石川県金沢市片町2-9-15",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "폭신하게 구운 달걀 위에 해산물 튀김을 올리고, 직접 만든 타르타르소스와 케첩소스 두 가지를 뿌린다.",
+          "폭신한 달걀에 새우튀김과 직접 만든 타르타르소스가 듬뿍 올라간다."
+        ],
+        "en": [
+          "Fluffy cooked egg is topped with fried seafood and two sauces: house-made tartar and ketchup.",
+          "Fried shrimp and plenty of house-made tartar sauce sit on the soft, fluffy egg."
+        ],
+        "ja": [
+          "ふんわり焼いた玉子に魚介フライをのせ、自家製タルタルソースとケチャップソースの2種をかける。",
+          "ふわふわの卵にエビフライと自家製タルタルソースがたっぷりのる。"
+        ],
+        "zh-Hans": [
+          "松软的煎蛋上放着炸海鲜，淋上自制塔塔酱和番茄酱两种酱汁。",
+          "蓬松的鸡蛋上铺着炸虾和满满的自制塔塔酱。"
+        ],
+        "zh-Hant": [
+          "鬆軟的煎蛋上放著炸海鮮，淋上自製塔塔醬和番茄醬兩種醬汁。",
+          "蓬鬆的雞蛋上鋪著炸蝦和滿滿的自製塔塔醬。"
+        ],
+        "th": [
+          "ไข่ที่ทอดจนฟูโปะด้วยซีฟู้ดทอด ราดซอสสองแบบคือทาร์ทาร์ทำเองกับซอสมะเขือเทศ",
+          "บนไข่นุ่มฟูมีกุ้งทอดและซอสทาร์ทาร์ทำเองเต็มๆ"
+        ],
+        "vi": [
+          "Trứng chiên xốp mềm phủ hải sản chiên, rưới hai loại sốt: tartar nhà làm và tương cà.",
+          "Trên lớp trứng mềm xốp là tôm chiên và nhiều sốt tartar nhà làm."
+        ],
+        "id": [
+          "Telur yang dimasak lembut diberi gorengan seafood dan dua saus: tartar buatan sendiri dan saus tomat.",
+          "Udang goreng dan banyak saus tartar buatan sendiri ditaruh di atas telur yang lembut."
+        ],
+        "es": [
+          "Sobre un huevo esponjoso va marisco frito con dos salsas: tártara casera y kétchup.",
+          "Gambas fritas y abundante salsa tártara casera cubren el huevo esponjoso."
+        ],
+        "fr": [
+          "Un œuf moelleux est garni de fruits de mer frits et de deux sauces : tartare maison et ketchup.",
+          "Crevettes frites et généreuse sauce tartare maison recouvrent l'œuf moelleux."
+        ],
+        "it": [
+          "Sull'uovo soffice si mettono frutti di mare fritti con due salse: tartara fatta in casa e ketchup.",
+          "Gamberi fritti e abbondante salsa tartara della casa coprono l'uovo soffice."
+        ],
+        "pt-BR": [
+          "Sobre o ovo fofinho vão frutos do mar fritos e dois molhos: tártaro caseiro e ketchup.",
+          "Camarão frito e bastante molho tártaro caseiro cobrem o ovo fofinho."
+        ],
+        "de": [
+          "Auf lockerem Ei liegen frittierte Meeresfrüchte mit zwei Saucen: hausgemachte Remoulade und Ketchup.",
+          "Frittierte Garnelen und reichlich hausgemachte Remoulade liegen auf dem fluffigen Ei."
+        ],
+        "ru": [
+          "Пышный омлет покрыт жареными морепродуктами и двумя соусами — домашним тартаром и кетчупом.",
+          "На воздушном яйце — жареные креветки и много домашнего соуса тартар."
+        ],
+        "cs": [
+          "Na nadýchaném vejci leží smažené mořské plody se dvěma omáčkami: domácí tatarkou a kečupem.",
+          "Na nadýchaném vejci jsou smažené krevety a hodně domácí tatarské omáčky."
+        ],
+        "pl": [
+          "Na puszystym jajku leżą smażone owoce morza z dwoma sosami: domowym tatarskim i keczupem.",
+          "Na puszystym jajku leżą smażone krewetki i dużo domowego sosu tatarskiego."
+        ],
+        "el": [
+          "Πάνω σε αφράτο αυγό μπαίνουν τηγανητά θαλασσινά με δύο σάλτσες: σπιτική ταρτάρ και κέτσαπ.",
+          "Τηγανητές γαρίδες και άφθονη σπιτική σάλτσα ταρτάρ καλύπτουν το αφράτο αυγό."
+        ],
+        "tr": [
+          "Yumuşacık yumurtanın üstüne kızarmış deniz ürünleri konur, ev yapımı tartar ve ketçap olmak üzere iki sos dökülür.",
+          "Yumuşacık yumurtanın üstünde kızarmış karides ve bolca ev yapımı tartar sos var."
+        ],
+        "nl": [
+          "Op luchtig ei liggen gefrituurde zeevruchten met twee sauzen: huisgemaakte tartaar en ketchup.",
+          "Gefrituurde garnalen en veel huisgemaakte tartaarsaus liggen op het luchtige ei."
+        ],
+        "da": [
+          "Det luftige æg toppes med friturestegte skaldyr og to saucer: hjemmelavet tatar og ketchup.",
+          "Friturestegte rejer og masser af hjemmelavet tatarsauce ligger på det luftige æg."
+        ],
+        "nb": [
+          "Det luftige egget toppes med frityrstekt sjømat og to sauser: hjemmelaget tartar og ketchup.",
+          "Frityrstekte reker og mye hjemmelaget tartarsaus ligger på det luftige egget."
+        ],
+        "sv": [
+          "Det luftiga ägget toppas med friterade skaldjur och två såser: hemgjord tartar och ketchup.",
+          "Friterade räkor och rikligt med hemgjord tartarsås ligger på det luftiga ägget."
+        ],
+        "fi": [
+          "Kuohkean munan päälle tulee friteerattuja mereneläviä ja kaksi kastiketta: talon tartarkastike ja ketsuppi.",
+          "Kuohkean munan päällä on friteerattuja katkarapuja ja runsaasti talon tartarkastiketta."
+        ]
+      },
+      "signature": {
+        "ko": "한톤라이스 (오므라이스 위 해산물 튀김)",
+        "en": "Hanton rice (omelet rice topped with fried seafood)",
+        "ja": "ハントンライス",
+        "zh-Hans": "汉顿饭（炸海鲜蛋包饭）",
+        "zh-Hant": "漢頓飯（炸海鮮蛋包飯）",
+        "th": "ข้าวฮันตง (ข้าวห่อไข่โปะซีฟู้ดทอด)",
+        "vi": "Cơm Hanton (cơm trứng phủ hải sản chiên)",
+        "id": "Nasi Hanton (nasi telur dengan seafood goreng)",
+        "es": "Arroz Hanton (arroz con tortilla y marisco frito)",
+        "fr": "Riz Hanton (riz omelette garni de fruits de mer frits)",
+        "it": "Riso Hanton (riso con omelette e frittura di mare)",
+        "pt-BR": "Arroz Hanton (arroz com omelete e frutos do mar fritos)",
+        "de": "Hanton-Reis (Omelettreis mit frittierten Meeresfrüchten)",
+        "ru": "Рис хантон (омурайсу с жареными морепродуктами)",
+        "cs": "Rýže hanton (omeletová rýže se smaženými plody moře)",
+        "pl": "Ryż hanton (ryż z omletem i smażonymi owocami morza)",
+        "el": "Ρύζι χαντόν (ομελέτα-ρύζι με τηγανητά θαλασσινά)",
+        "tr": "Hanton pilavı (kızarmış deniz ürünlü omletli pilav)",
+        "nl": "Hanton-rijst (omeletrijst met gefrituurde zeevruchten)",
+        "da": "Hanton-ris (omeletris med friturestegte skaldyr)",
+        "nb": "Hanton-ris (omelettris med frityrstekt sjømat)",
+        "sv": "Hanton-ris (omelettris med friterade skaldjur)",
+        "fi": "Hanton-riisi (munakasriisi friteeratuin merenelävin)"
+      },
+      "sources": [
+        "https://plus.rurubu.jp/article/bh2-ufykoc0o",
+        "https://rurubu.jp/andmore/article/14697?page=2",
+        "https://tabelog.com/en/ishikawa/A1701/A170101/17000706/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kanazawa-kadocho-sohonten",
+      "language": "ja",
+      "name": {
+        "ja": "加登長 総本店",
+        "en": "Kadocho Sohonten",
+        "ko": "가도초 총본점"
+      },
+      "city": {
+        "ko": "가나자와",
+        "en": "Kanazawa",
+        "ja": "金沢",
+        "zh-Hans": "金泽",
+        "zh-Hant": "金澤",
+        "th": "คานาซาวะ",
+        "vi": "Kanazawa",
+        "id": "Kanazawa",
+        "es": "Kanazawa",
+        "fr": "Kanazawa",
+        "it": "Kanazawa",
+        "pt-BR": "Kanazawa",
+        "de": "Kanazawa",
+        "ru": "Канадзава",
+        "cs": "Kanazawa",
+        "pl": "Kanazawa",
+        "el": "Καναζάβα",
+        "tr": "Kanazawa",
+        "nl": "Kanazawa",
+        "da": "Kanazawa",
+        "nb": "Kanazawa",
+        "sv": "Kanazawa",
+        "fi": "Kanazawa"
+      },
+      "cuisine": {
+        "ko": "우동",
+        "en": "Udon",
+        "ja": "うどん",
+        "zh-Hans": "乌冬面",
+        "zh-Hant": "烏龍麵",
+        "th": "อุด้ง",
+        "vi": "Mì udon",
+        "id": "Udon",
+        "es": "Udon",
+        "fr": "Udon",
+        "it": "Udon",
+        "pt-BR": "Udon",
+        "de": "Udon",
+        "ru": "Удон",
+        "cs": "Udon",
+        "pl": "Udon",
+        "el": "Ούντον",
+        "tr": "Udon",
+        "nl": "Udon",
+        "da": "Udon",
+        "nb": "Udon",
+        "sv": "Udon",
+        "fi": "Udon"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "石川県金沢市下近江町42",
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 2,
+        "broth": 2.5
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "다누키 우동은 잘게 썬 얇은 유부에 칡 앙카케를 끼얹은 교토식이다.",
+          "앙카케는 조금 단 오노 간장과 약간의 설탕으로 맛을 내 부드럽고 순하다."
+        ],
+        "en": [
+          "The tanuki udon is Kyoto-style: thin strips of fried tofu under a kudzu-thickened sauce.",
+          "The sauce is seasoned with slightly sweet Ono soy sauce and a little sugar, giving a mellow, gentle taste."
+        ],
+        "ja": [
+          "たぬきうどんは刻んだ薄揚げに葛あんをかけた京風。",
+          "あんは甘めの大野醤油と砂糖少々で、まろやかでやさしい味わい。"
+        ],
+        "zh-Hans": [
+          "狸乌冬是京都风味，切碎的薄油豆腐上浇葛粉芡汁。",
+          "芡汁用略甜的大野酱油和少许砂糖调味，口味醇和温柔。"
+        ],
+        "zh-Hant": [
+          "狸烏龍麵是京都風味，切碎的薄油豆腐上澆葛粉芡汁。",
+          "芡汁用略甜的大野醬油和少許砂糖調味，口味醇和溫柔。"
+        ],
+        "th": [
+          "ทานูกิอุด้งเป็นแบบเกียวโต ราดซอสข้นแป้งคุซุบนเต้าหู้ทอดแผ่นบางหั่นฝอย",
+          "ซอสปรุงด้วยโชยุโอโนะรสหวานนิดๆ กับน้ำตาลเล็กน้อย ได้รสกลมกล่อมนุ่มนวล"
+        ],
+        "vi": [
+          "Udon tanuki kiểu Kyoto: đậu phụ chiên mỏng thái sợi, rưới sốt sánh bột sắn dây.",
+          "Sốt nêm bằng xì dầu Ono hơi ngọt và chút đường, vị dịu và êm."
+        ],
+        "id": [
+          "Udon tanuki ala Kyoto: irisan tipis tahu goreng disiram saus kental tepung kudzu.",
+          "Sausnya dibumbui kecap Ono yang agak manis dan sedikit gula, rasanya lembut."
+        ],
+        "es": [
+          "El udon tanuki es al estilo de Kioto: tiras finas de tofu frito bajo una salsa espesada con kuzu.",
+          "La salsa lleva soja Ono algo dulce y un poco de azúcar, con un sabor suave y redondo."
+        ],
+        "fr": [
+          "Le udon tanuki est à la mode de Kyoto : fines lanières de tofu frit nappées d'une sauce liée au kuzu.",
+          "La sauce, assaisonnée de sauce soja d'Ono un peu sucrée et d'un soupçon de sucre, est douce et ronde."
+        ],
+        "it": [
+          "L'udon tanuki è in stile Kyoto: strisce sottili di tofu fritto sotto una salsa addensata con kuzu.",
+          "La salsa è condita con salsa di soia di Ono un po' dolce e poco zucchero, dal gusto morbido e delicato."
+        ],
+        "pt-BR": [
+          "O udon tanuki é ao estilo de Kyoto: tiras finas de tofu frito sob um molho engrossado com kuzu.",
+          "O molho leva shoyu de Ono levemente doce e um pouco de açúcar, com sabor suave e redondo."
+        ],
+        "de": [
+          "Die Tanuki-Udon sind nach Kyoto-Art: feine Streifen frittierter Tofu unter einer mit Kuzu gebundenen Sauce.",
+          "Die Sauce ist mit leicht süßer Ono-Sojasauce und etwas Zucker abgeschmeckt und schmeckt mild und sanft."
+        ],
+        "ru": [
+          "Танукі-удон по-киотски: тонкие полоски жареного тофу под соусом, загущённым кудзу.",
+          "Соус приправлен сладковатым соевым соусом Оно и щепоткой сахара, вкус мягкий и округлый."
+        ],
+        "cs": [
+          "Tanuki udon po kjótsku: tenké proužky smaženého tofu pod omáčkou zahuštěnou kudzu.",
+          "Omáčka je dochucená nasládlou sójovou omáčkou z Óna a trochou cukru, chuť je jemná a vláčná."
+        ],
+        "pl": [
+          "Udon tanuki po kiotyjsku: cienkie paski smażonego tofu pod sosem zagęszczonym kudzu.",
+          "Sos doprawiony lekko słodkim sosem sojowym z Ōno i odrobiną cukru ma łagodny, okrągły smak."
+        ],
+        "el": [
+          "Το τανούκι ούντον είναι αλά Κιότο: λεπτές λωρίδες τηγανητού τόφου κάτω από σάλτσα δεμένη με κούζου.",
+          "Η σάλτσα έχει γλυκίζουσα σόγια Όνο και λίγη ζάχαρη, με απαλή, στρογγυλή γεύση."
+        ],
+        "tr": [
+          "Tanuki udon Kyoto usulüdür: ince doğranmış kızarmış tofunun üstüne kuzu ile koyulaştırılmış sos dökülür.",
+          "Sos hafif tatlı Ono soya sosu ve biraz şekerle tatlandırılır, yumuşak ve yuvarlak bir tadı vardır."
+        ],
+        "nl": [
+          "De tanuki-udon is op Kyoto-wijze: dunne reepjes gefrituurde tofu onder een met kuzu gebonden saus.",
+          "De saus is op smaak gebracht met licht zoete Ono-sojasaus en wat suiker en smaakt mild en zacht."
+        ],
+        "da": [
+          "Tanuki-udon på Kyoto-vis: tynde strimler friteret tofu under en sauce jævnet med kuzu.",
+          "Saucen smages til med let sød Ono-sojasauce og lidt sukker og er mild og blød i smagen."
+        ],
+        "nb": [
+          "Tanuki-udon på Kyoto-vis: tynne strimler frityrstekt tofu under en saus jevnet med kuzu.",
+          "Sausen smakes til med lett søt Ono-soyasaus og litt sukker og er mild og myk i smaken."
+        ],
+        "sv": [
+          "Tanuki-udon på Kyoto-vis: tunna strimlor friterad tofu under en sås redd med kuzu.",
+          "Såsen smaksätts med lätt söt Ono-soja och lite socker och är mild och rund i smaken."
+        ],
+        "fi": [
+          "Tanuki-udon on Kioton tyyliin: ohuita friteeratun tofun suikaleita kuzulla suurustetun kastikkeen alla.",
+          "Kastike maustetaan hieman makealla Onon soijakastikkeella ja ripauksella sokeria, maku on pehmeä ja lempeä."
+        ]
+      },
+      "signature": {
+        "ko": "다누키 우동 (유부 앙카케 우동)",
+        "en": "Tanuki udon (udon with fried tofu in thickened sauce)",
+        "ja": "たぬきうどん",
+        "zh-Hans": "狸乌冬（油豆腐芡汁乌冬）",
+        "zh-Hant": "狸烏龍麵（油豆腐芡汁烏龍麵）",
+        "th": "ทานูกิอุด้ง (อุด้งเต้าหู้ทอดราดซอสข้น)",
+        "vi": "Udon tanuki (udon đậu phụ chiên, sốt sánh)",
+        "id": "Udon tanuki (udon tahu goreng bersaus kental)",
+        "es": "Udon tanuki (con tofu frito y salsa espesa)",
+        "fr": "Udon tanuki (tofu frit, sauce liée)",
+        "it": "Udon tanuki (con tofu fritto e salsa addensata)",
+        "pt-BR": "Udon tanuki (com tofu frito e molho espesso)",
+        "de": "Tanuki-Udon (mit frittiertem Tofu in gebundener Sauce)",
+        "ru": "Тануки-удон (с жареным тофу в густом соусе)",
+        "cs": "Tanuki udon (se smaženým tofu v zahuštěné omáčce)",
+        "pl": "Udon tanuki (ze smażonym tofu w gęstym sosie)",
+        "el": "Τανούκι ούντον (με τηγανητό τόφου σε δεμένη σάλτσα)",
+        "tr": "Tanuki udon (kızarmış tofulu, koyu soslu)",
+        "nl": "Tanuki-udon (met gefrituurde tofu in gebonden saus)",
+        "da": "Tanuki-udon (med friteret tofu i jævnet sauce)",
+        "nb": "Tanuki-udon (med frityrstekt tofu i jevnet saus)",
+        "sv": "Tanuki-udon (med friterad tofu i redd sås)",
+        "fi": "Tanuki-udon (friteerattua tofua suurustetussa kastikkeessa)"
+      },
+      "sources": [
+        "https://plus.rurubu.jp/article/bh2-ufykoc0o",
+        "https://rurubu.jp/andmore/article/14697?page=2",
+        "https://tabelog.com/en/ishikawa/A1701/A170101/17002606/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kanazawa-oden-sanko-honten",
+      "language": "ja",
+      "name": {
+        "ja": "おでん居酒屋 三幸 本店",
+        "en": "Oden Izakaya Sanko Honten",
+        "ko": "오뎅 이자카야 산코 본점"
+      },
+      "city": {
+        "ko": "가나자와",
+        "en": "Kanazawa",
+        "ja": "金沢",
+        "zh-Hans": "金泽",
+        "zh-Hant": "金澤",
+        "th": "คานาซาวะ",
+        "vi": "Kanazawa",
+        "id": "Kanazawa",
+        "es": "Kanazawa",
+        "fr": "Kanazawa",
+        "it": "Kanazawa",
+        "pt-BR": "Kanazawa",
+        "de": "Kanazawa",
+        "ru": "Канадзава",
+        "cs": "Kanazawa",
+        "pl": "Kanazawa",
+        "el": "Καναζάβα",
+        "tr": "Kanazawa",
+        "nl": "Kanazawa",
+        "da": "Kanazawa",
+        "nb": "Kanazawa",
+        "sv": "Kanazawa",
+        "fi": "Kanazawa"
+      },
+      "cuisine": {
+        "ko": "가나자와 오뎅",
+        "en": "Kanazawa oden",
+        "ja": "金沢おでん",
+        "zh-Hans": "金泽关东煮",
+        "zh-Hant": "金澤關東煮",
+        "th": "โอเด้งสไตล์คานาซาวะ",
+        "vi": "Oden kiểu Kanazawa",
+        "id": "Oden Kanazawa",
+        "es": "Oden de Kanazawa",
+        "fr": "Oden de Kanazawa",
+        "it": "Oden di Kanazawa",
+        "pt-BR": "Oden de Kanazawa",
+        "de": "Kanazawa-Oden",
+        "ru": "Одэн по-канадзавски",
+        "cs": "Oden po kanazawsku",
+        "pl": "Oden z Kanazawy",
+        "el": "Όντεν Καναζάβα",
+        "tr": "Kanazawa usulü oden",
+        "nl": "Kanazawa-oden",
+        "da": "Kanazawa-oden",
+        "nb": "Kanazawa-oden",
+        "sv": "Kanazawaoden",
+        "fi": "Kanazawan oden"
+      },
+      "symbol": "mug.fill",
+      "address": "石川県金沢市片町1-10-3",
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "오사카 요정에서 수련한 주인이 뽑는 국물은 색이 옅지만 감칠맛이 확실한 간사이식이다.",
+          "국물이 담백하고 품위 있어 가니멘에서는 게 풍미가 두드러진다."
+        ],
+        "en": [
+          "The broth, made by an owner trained at an Osaka ryotei, is Kansai-style: pale in color yet firmly savory.",
+          "Because the broth is refined, the crab flavor stands out in the kani-men."
+        ],
+        "ja": [
+          "大阪の料亭で修業した大将がひくだしは、淡い色合いながらうま味のしっかりした関西風。",
+          "だしが上品なので、カニ面ではカニの風味が際立つ。"
+        ],
+        "zh-Hans": [
+          "在大阪料亭修业的店主熬的高汤是关西风味，颜色清淡而鲜味十足。",
+          "高汤清雅，所以蟹面里的蟹味格外突出。"
+        ],
+        "zh-Hant": [
+          "在大阪料亭修業的店主熬的高湯是關西風味，顏色清淡而鮮味十足。",
+          "高湯清雅，所以蟹面裡的蟹味格外突出。"
+        ],
+        "th": [
+          "น้ำซุปที่เจ้าของซึ่งเคยฝึกที่ร้านเรียวเทในโอซาก้าเคี่ยว เป็นแบบคันไซ สีอ่อนแต่อูมามิชัด",
+          "น้ำซุปรสละมุน รสปูในคานิเมงจึงเด่นชัด"
+        ],
+        "vi": [
+          "Nước dùng do chủ quán từng học nghề ở nhà hàng ryotei Osaka nấu theo kiểu Kansai: màu nhạt nhưng đậm umami.",
+          "Vì nước dùng thanh tao nên vị cua trong món kani-men nổi bật."
+        ],
+        "id": [
+          "Kaldu buatan pemilik yang berlatih di ryotei Osaka bergaya Kansai: warnanya pucat namun gurihnya mantap.",
+          "Karena kaldunya halus, rasa kepiting dalam kani-men menonjol."
+        ],
+        "es": [
+          "El caldo, del dueño formado en un ryotei de Osaka, es al estilo de Kansai: pálido pero con umami firme.",
+          "Como el caldo es fino, el sabor del cangrejo destaca en el kani-men."
+        ],
+        "fr": [
+          "Le bouillon, préparé par un patron formé dans un ryotei d'Osaka, est de style Kansai : pâle mais bien savoureux.",
+          "Le bouillon étant raffiné, le goût du crabe ressort dans le kani-men."
+        ],
+        "it": [
+          "Il brodo, del titolare formatosi in un ryotei di Osaka, è in stile Kansai: chiaro ma ricco di umami.",
+          "Poiché il brodo è raffinato, nel kani-men risalta il sapore del granchio."
+        ],
+        "pt-BR": [
+          "O caldo, do dono que treinou num ryotei de Osaka, é estilo Kansai: claro, mas com umami firme.",
+          "Como o caldo é refinado, o sabor do caranguejo se destaca no kani-men."
+        ],
+        "de": [
+          "Die Brühe des in einem Ryotei in Osaka ausgebildeten Wirts ist nach Kansai-Art: hell, aber kräftig umami.",
+          "Weil die Brühe fein ist, tritt der Krabbengeschmack im Kani-men hervor."
+        ],
+        "ru": [
+          "Бульон хозяина, учившегося в рётэе Осаки, — в стиле Кансай: светлый, но с ярким умами.",
+          "Бульон деликатный, поэтому в кани-мэн хорошо слышен вкус краба."
+        ],
+        "cs": [
+          "Vývar majitele vyučeného v ósackém rjótei je v kansajském stylu: světlý, ale s výrazným umami.",
+          "Protože je vývar jemný, v kani-men vyniká chuť kraba."
+        ],
+        "pl": [
+          "Bulion właściciela, który szkolił się w ryōtei w Osace, jest w stylu Kansai: jasny, lecz z wyraźnym umami.",
+          "Bulion jest delikatny, więc w kani-men wybija się smak kraba."
+        ],
+        "el": [
+          "Ο ζωμός του ιδιοκτήτη, που εκπαιδεύτηκε σε ριοτέι της Οσάκα, είναι αλά Κανσάι: ανοιχτόχρωμος αλλά με σταθερό ουμάμι.",
+          "Επειδή ο ζωμός είναι φίνος, η γεύση του καβουριού ξεχωρίζει στο κάνι-μεν."
+        ],
+        "tr": [
+          "Osaka'da bir ryotei'de yetişen sahibin yaptığı et suyu Kansai usulüdür: rengi açık ama umamisi belirgindir.",
+          "Et suyu zarif olduğu için kani-men'de yengeç tadı öne çıkar."
+        ],
+        "nl": [
+          "De bouillon van de eigenaar, opgeleid in een ryotei in Osaka, is Kansai-stijl: licht van kleur maar stevig umami.",
+          "Doordat de bouillon verfijnd is, springt de krabsmaak eruit in de kani-men."
+        ],
+        "da": [
+          "Bouillonen fra ejeren, der er uddannet på en ryotei i Osaka, er i Kansai-stil: lys i farven, men med fast umami.",
+          "Fordi bouillonen er fin, træder krabbesmagen frem i kani-men."
+        ],
+        "nb": [
+          "Kraften til eieren, som er utdannet på en ryotei i Osaka, er i Kansai-stil: lys i fargen, men med fast umami.",
+          "Fordi kraften er fin, trer krabbesmaken fram i kani-men."
+        ],
+        "sv": [
+          "Buljongen från ägaren, utbildad på en ryotei i Osaka, är i Kansai-stil: ljus men med fast umami.",
+          "Eftersom buljongen är fin framträder krabbsmaken i kani-men."
+        ],
+        "fi": [
+          "Osakalaisessa ryoteissa oppinsa saaneen omistajan liemi on Kansain tyyliin: vaalea mutta selvästi umaminen.",
+          "Koska liemi on hienostunut, rapu maistuu selvästi kani-menissä."
+        ]
+      },
+      "signature": {
+        "ko": "가니멘 (게딱지에 살과 알을 채운 오뎅)",
+        "en": "Kani-men (crab shell filled with meat and roe, simmered in oden broth)",
+        "ja": "カニ面",
+        "zh-Hans": "蟹面（蟹壳填满蟹肉蟹籽的关东煮）",
+        "zh-Hant": "蟹面（蟹殼填滿蟹肉蟹籽的關東煮）",
+        "th": "คานิเมง (กระดองปูยัดเนื้อและไข่ปูในน้ำโอเด้ง)",
+        "vi": "Kani-men (mai cua nhồi thịt và trứng cua, nấu trong nước oden)",
+        "id": "Kani-men (cangkang kepiting berisi daging dan telur, direbus dalam kaldu oden)",
+        "es": "Kani-men (caparazón de cangrejo relleno de carne y huevas, en caldo de oden)",
+        "fr": "Kani-men (carapace de crabe garnie de chair et d'œufs, mijotée dans le bouillon d'oden)",
+        "it": "Kani-men (carapace di granchio ripiena di polpa e uova, nel brodo di oden)",
+        "pt-BR": "Kani-men (casco de caranguejo recheado de carne e ovas, no caldo de oden)",
+        "de": "Kani-men (Krabbenpanzer mit Fleisch und Rogen, in Oden-Brühe)",
+        "ru": "Кани-мэн (панцирь краба с мясом и икрой в бульоне одэн)",
+        "cs": "Kani-men (krabí krunýř plněný masem a jikrami, v oden vývaru)",
+        "pl": "Kani-men (pancerz kraba z mięsem i ikrą w bulionie oden)",
+        "el": "Κάνι-μεν (καβούκι καβουριού γεμιστό με ψίχα και αυγά, σε ζωμό όντεν)",
+        "tr": "Kani-men (eti ve yumurtasıyla doldurulmuş yengeç kabuğu, oden suyunda)",
+        "nl": "Kani-men (krabbenschild gevuld met vlees en kuit, in oden-bouillon)",
+        "da": "Kani-men (krabbeskjold fyldt med kød og rogn, i oden-bouillon)",
+        "nb": "Kani-men (krabbeskall fylt med kjøtt og rogn, i oden-kraft)",
+        "sv": "Kani-men (krabbskal fyllt med kött och rom, i odenbuljong)",
+        "fi": "Kani-men (ravun kuori täytettynä lihalla ja mädillä, oden-liemessä)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/14697?page=2",
+        "https://www.kanazawa-kankoukyoukai.or.jp/article/detail_490.html",
+        "https://rurubu.jp/andmore/spot/80016661"
+      ]
+    }
+  ]
+}
