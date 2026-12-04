@@ -1,0 +1,1254 @@
+{
+  "city": "sydney",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": -33.8732,
+    "longitude": 151.2061
+  },
+  "places": [
+    {
+      "id": "sydney-beppis",
+      "language": "en",
+      "name": {
+        "en": "Beppi's",
+        "ko": "베피스"
+      },
+      "cuisine": {
+        "ko": "이탈리아 요리",
+        "en": "Italian",
+        "ja": "イタリア料理",
+        "zh-Hans": "意大利菜",
+        "zh-Hant": "義大利菜",
+        "th": "อาหารอิตาเลียน",
+        "vi": "Món Ý",
+        "id": "Masakan Italia",
+        "es": "Cocina italiana",
+        "fr": "Cuisine italienne",
+        "it": "Cucina italiana",
+        "pt-BR": "Cozinha italiana",
+        "de": "Italienische Küche",
+        "ru": "Итальянская кухня",
+        "cs": "Italská kuchyně",
+        "pl": "Kuchnia włoska",
+        "el": "Ιταλική κουζίνα",
+        "tr": "İtalyan mutfağı",
+        "nl": "Italiaanse keuken",
+        "da": "Italiensk køkken",
+        "nb": "Italiensk mat",
+        "sv": "Italienskt kök",
+        "fi": "Italialainen keittiö"
+      },
+      "signature": {
+        "ko": "주파 디 코체(홍합 · 조개 수프)",
+        "en": "Zuppa di cozze",
+        "ja": "ズッパ・ディ・コッツェ（ムール貝とアサリのスープ）",
+        "zh-Hans": "意式贻贝蛤蜊汤",
+        "zh-Hant": "義式淡菜蛤蜊湯",
+        "th": "ซุปปา ดิ ค็อตเซ (ซุปหอยแมลงภู่และหอยลาย)",
+        "vi": "Zuppa di cozze (súp vẹm và nghêu)",
+        "id": "Zuppa di cozze (sup kerang)",
+        "es": "Zuppa di cozze",
+        "fr": "Zuppa di cozze",
+        "it": "Zuppa di cozze",
+        "pt-BR": "Zuppa di cozze",
+        "de": "Zuppa di cozze",
+        "ru": "Дзуппа ди коцце (суп из мидий и вонголе)",
+        "cs": "Zuppa di cozze (polévka ze slávek a škeblí)",
+        "pl": "Zuppa di cozze (zupa z małży)",
+        "el": "Ζούπα ντι κότσε (σούπα με μύδια και αχιβάδες)",
+        "tr": "Zuppa di cozze (midye ve istiridye çorbası)",
+        "nl": "Zuppa di cozze",
+        "da": "Zuppa di cozze",
+        "nb": "Zuppa di cozze",
+        "sv": "Zuppa di cozze",
+        "fi": "Zuppa di cozze (simpukkakeitto)"
+      },
+      "symbol": "fork.knife",
+      "address": "21 Yurong St, Darlinghurst NSW 2010",
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "홍합과 조개를 마늘 · 올리브유 · 화이트 와인 · 토마토 조금으로 익힌 단순한 요리가 오래도록 메뉴에 있다.",
+          "메밀 라비올리에 구운 호박과 아마레티를 채우고 태운 버터와 세이지를 곁들인다.",
+          "디저트 바나나 수플레는 구름처럼 가볍고, 편안하면서도 세련됐다."
+        ],
+        "en": [
+          "A simple dish of mussels and clams cooked with garlic, olive oil, white wine and a little tomato has been on the menu for as long as anyone remembers.",
+          "Buckwheat ravioli are filled with roasted pumpkin and amaretti and served with burnt butter and sage.",
+          "The banana soufflé for dessert is cloud-like, both comforting and refined."
+        ],
+        "ja": [
+          "ムール貝とアサリをにんにく、オリーブオイル、白ワイン、少しのトマトで煮た素朴な一皿が、ずっと前からメニューにある。",
+          "そば粉のラビオリにローストしたかぼちゃとアマレッティを詰め、焦がしバターとセージを添える。",
+          "デザートのバナナスフレは雲のように軽く、ほっとする味でありながら洗練されている。"
+        ],
+        "zh-Hans": [
+          "用大蒜、橄榄油、白葡萄酒和少许番茄烹煮贻贝和蛤蜊的简单菜肴，一直都在菜单上。",
+          "荞麦意式饺子里包着烤南瓜和杏仁饼，配焦黄油和鼠尾草。",
+          "甜点香蕉舒芙蕾轻盈如云，既让人安心又精致。"
+        ],
+        "zh-Hant": [
+          "用大蒜、橄欖油、白酒和少許番茄烹煮淡菜和蛤蜊的簡單菜餚，一直都在菜單上。",
+          "蕎麥義式餃子裡包著烤南瓜和杏仁餅，配焦化奶油和鼠尾草。",
+          "甜點香蕉舒芙蕾輕盈如雲，既讓人安心又精緻。"
+        ],
+        "th": [
+          "จานเรียบง่ายของหอยแมลงภู่และหอยลายปรุงกับกระเทียม น้ำมันมะกอก ไวน์ขาว และมะเขือเทศเล็กน้อย อยู่ในเมนูมานานแสนนาน",
+          "ราวีโอลีแป้งบัควีตสอดไส้ฟักทองอบและอะมาเร็ตตี เสิร์ฟกับเนยเคี่ยวจนเป็นสีน้ำตาลและเสจ",
+          "ซูเฟล่กล้วยของหวานเบาเหมือนก้อนเมฆ ทั้งอบอุ่นใจและประณีต"
+        ],
+        "vi": [
+          "Món vẹm và nghêu nấu đơn giản với tỏi, dầu ô liu, rượu vang trắng và chút cà chua đã có trong thực đơn từ rất lâu.",
+          "Ravioli bột kiều mạch nhồi bí đỏ nướng và bánh amaretti, ăn kèm bơ cháy và lá xô thơm.",
+          "Món tráng miệng soufflé chuối nhẹ như mây, vừa dễ chịu vừa tinh tế."
+        ],
+        "id": [
+          "Hidangan sederhana kerang hijau dan kerang yang dimasak dengan bawang putih, minyak zaitun, anggur putih, dan sedikit tomat sudah lama ada di menu.",
+          "Ravioli soba diisi labu panggang dan amaretti, disajikan dengan mentega cokelat dan sage.",
+          "Soufflé pisang untuk hidangan penutup ringan seperti awan, menenangkan sekaligus halus."
+        ],
+        "es": [
+          "Un plato sencillo de mejillones y almejas cocinados con ajo, aceite de oliva, vino blanco y un poco de tomate está en la carta desde siempre.",
+          "Los ravioli de trigo sarraceno van rellenos de calabaza asada y amaretti y se sirven con mantequilla tostada y salvia.",
+          "De postre, el soufflé de plátano es ligero como una nube, reconfortante y refinado a la vez."
+        ],
+        "fr": [
+          "Un plat simple de moules et de palourdes cuites à l'ail, à l'huile d'olive, au vin blanc et avec un peu de tomate figure à la carte depuis toujours.",
+          "Les raviolis au sarrasin sont farcis de potiron rôti et d'amaretti, servis avec un beurre noisette et de la sauge.",
+          "En dessert, le soufflé à la banane est aérien comme un nuage, à la fois réconfortant et raffiné."
+        ],
+        "it": [
+          "Un piatto semplice di cozze e vongole cotte con aglio, olio d'oliva, vino bianco e un po' di pomodoro è in menu da sempre.",
+          "I ravioli di grano saraceno sono ripieni di zucca arrosto e amaretti e serviti con burro bruciato e salvia.",
+          "Il soufflé alla banana del dessert è soffice come una nuvola, confortante e raffinato insieme."
+        ],
+        "pt-BR": [
+          "Um prato simples de mexilhões e vôngoles cozidos com alho, azeite, vinho branco e um pouco de tomate está no cardápio desde sempre.",
+          "Os ravióli de trigo-sarraceno são recheados com abóbora assada e amaretti e servidos com manteiga queimada e sálvia.",
+          "O suflê de banana da sobremesa é leve como uma nuvem, reconfortante e refinado ao mesmo tempo."
+        ],
+        "de": [
+          "Ein schlichtes Gericht aus Miesmuscheln und Venusmuscheln, gegart mit Knoblauch, Olivenöl, Weißwein und etwas Tomate, steht seit jeher auf der Karte.",
+          "Buchweizen-Ravioli sind mit geröstetem Kürbis und Amaretti gefüllt und werden mit brauner Butter und Salbei serviert.",
+          "Das Bananensoufflé zum Dessert ist wolkenleicht, tröstlich und zugleich raffiniert."
+        ],
+        "ru": [
+          "Простое блюдо из мидий и вонголе, приготовленных с чесноком, оливковым маслом, белым вином и небольшим количеством томата, стоит в меню с давних пор.",
+          "Гречневые равиоли с начинкой из печёной тыквы и амаретти подают с жжёным маслом и шалфеем.",
+          "Банановое суфле на десерт лёгкое, как облако, — уютное и изысканное одновременно."
+        ],
+        "cs": [
+          "Jednoduchý pokrm ze slávek a škeblí vařených s česnekem, olivovým olejem, bílým vínem a trochou rajčat je na lístku odjakživa.",
+          "Pohankové ravioli jsou plněné pečenou dýní a amaretti a podávají se s opečeným máslem a šalvějí.",
+          "Banánové suflé jako dezert je lehké jako obláček, zároveň útěšné i vytříbené."
+        ],
+        "pl": [
+          "Proste danie z małży i wenusek duszonych z czosnkiem, oliwą, białym winem i odrobiną pomidorów jest w karcie od zawsze.",
+          "Gryczane ravioli nadziewane pieczoną dynią i amaretti podaje się z palonym masłem i szałwią.",
+          "Bananowe suflet na deser jest lekkie jak chmurka, kojące i wyrafinowane zarazem."
+        ],
+        "el": [
+          "Ένα απλό πιάτο με μύδια και αχιβάδες μαγειρεμένα με σκόρδο, ελαιόλαδο, λευκό κρασί και λίγη ντομάτα βρίσκεται στο μενού από πάντα.",
+          "Τα ραβιόλια από φαγόπυρο γεμίζονται με ψητή κολοκύθα και αμαρέτι και σερβίρονται με καμένο βούτυρο και φασκόμηλο.",
+          "Το σουφλέ μπανάνας για επιδόρπιο είναι αέρινο σαν σύννεφο, παρηγορητικό και εκλεπτυσμένο μαζί."
+        ],
+        "tr": [
+          "Sarımsak, zeytinyağı, beyaz şarap ve biraz domatesle pişirilen sade bir midye ve istiridye yemeği çok uzun zamandır menüde.",
+          "Karabuğday raviolisi fırınlanmış balkabağı ve amaretti ile doldurulur, yanık tereyağı ve adaçayı ile servis edilir.",
+          "Tatlı olarak muzlu sufle bulut gibi hafif, hem içi rahatlatan hem de zarif."
+        ],
+        "nl": [
+          "Een eenvoudig gerecht van mosselen en venusschelpen, gegaard met knoflook, olijfolie, witte wijn en een beetje tomaat, staat al sinds mensenheugenis op de kaart.",
+          "Boekweitravioli zijn gevuld met geroosterde pompoen en amaretti en worden geserveerd met bruine boter en salie.",
+          "Het banaansoufflé als dessert is luchtig als een wolk, troostend en verfijnd tegelijk."
+        ],
+        "da": [
+          "En enkel ret af blåmuslinger og hjertemuslinger kogt med hvidløg, olivenolie, hvidvin og lidt tomat har stået på menuen i umindelige tider.",
+          "Boghvederavioli er fyldt med ristet græskar og amaretti og serveres med brunet smør og salvie.",
+          "Banansoufflén til dessert er let som en sky, både trøstende og raffineret."
+        ],
+        "nb": [
+          "En enkel rett med blåskjell og muslinger kokt med hvitløk, olivenolje, hvitvin og litt tomat har stått på menyen i uminnelige tider.",
+          "Bokhveteravioli er fylt med ristet gresskar og amaretti og serveres med brunet smør og salvie.",
+          "Banansuffléen til dessert er lett som en sky, både trøstende og raffinert."
+        ],
+        "sv": [
+          "En enkel rätt med blåmusslor och venusmusslor kokta med vitlök, olivolja, vitt vin och lite tomat har stått på menyn sedan urminnes tider.",
+          "Bovetevravioli är fyllda med rostad pumpa och amaretti och serveras med brynt smör och salvia.",
+          "Banansufflén till efterrätt är lätt som ett moln, både tröstande och förfinad."
+        ],
+        "fi": [
+          "Yksinkertainen sinisimpukka- ja simpukkaruoka, joka on keitetty valkosipulin, oliiviöljyn, valkoviinin ja pienen tomaattimäärän kanssa, on ollut listalla aina.",
+          "Tattariraviolit täytetään paahdetulla kurpitsalla ja amarettikekseillä ja tarjoillaan ruskistetun voin ja salvian kanssa.",
+          "Jälkiruoaksi tarjottava banaanikohokas on pilvenkevyt, yhtä aikaa lohdullinen ja hienostunut."
+        ]
+      },
+      "sources": [
+        "https://www.broadsheet.com.au/sydney/darlinghurst/restaurants/beppis",
+        "https://www.broadsheet.com.au/sydney/food-and-drink/article/sydney-classics-beppis",
+        "https://www.timeout.com/sydney/restaurants/the-best-italian-restaurants-in-sydney"
+      ],
+      "city": {
+        "ko": "시드니",
+        "en": "Sydney",
+        "ja": "シドニー",
+        "zh-Hans": "悉尼",
+        "zh-Hant": "雪梨",
+        "th": "ซิดนีย์",
+        "vi": "Sydney",
+        "id": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "it": "Sydney",
+        "pt-BR": "Sydney",
+        "de": "Sydney",
+        "ru": "Сидней",
+        "cs": "Sydney",
+        "pl": "Sydney",
+        "el": "Σίδνεϊ",
+        "tr": "Sidney",
+        "nl": "Sydney",
+        "da": "Sydney",
+        "nb": "Sydney",
+        "sv": "Sydney",
+        "fi": "Sydney"
+      }
+    },
+    {
+      "id": "sydney-bill-and-tonis",
+      "language": "en",
+      "name": {
+        "en": "Bill & Toni's",
+        "ko": "빌 앤 토니스"
+      },
+      "cuisine": {
+        "ko": "이탈리아 가정식",
+        "en": "Home-style Italian",
+        "ja": "イタリア家庭料理",
+        "zh-Hans": "意式家常菜",
+        "zh-Hant": "義式家常菜",
+        "th": "อาหารอิตาเลียนแบบบ้าน ๆ",
+        "vi": "Món Ý kiểu gia đình",
+        "id": "Masakan rumahan Italia",
+        "es": "Cocina casera italiana",
+        "fr": "Cuisine familiale italienne",
+        "it": "Cucina casalinga italiana",
+        "pt-BR": "Comida caseira italiana",
+        "de": "Italienische Hausmannskost",
+        "ru": "Итальянская домашняя кухня",
+        "cs": "Italská domácí kuchyně",
+        "pl": "Włoska kuchnia domowa",
+        "el": "Ιταλική σπιτική κουζίνα",
+        "tr": "İtalyan ev yemekleri",
+        "nl": "Italiaanse huiskeuken",
+        "da": "Italiensk hjemmemad",
+        "nb": "Italiensk husmannskost",
+        "sv": "Italiensk husmanskost",
+        "fi": "Italialainen kotiruoka"
+      },
+      "signature": {
+        "ko": "스파게티 볼로네제",
+        "en": "Spaghetti bolognese",
+        "ja": "スパゲッティ・ボロネーゼ",
+        "zh-Hans": "肉酱意面",
+        "zh-Hant": "肉醬義大利麵",
+        "th": "สปาเกตตีโบโลเนส",
+        "vi": "Mì Ý sốt bò bằm",
+        "id": "Spageti bolognese",
+        "es": "Espaguetis a la boloñesa",
+        "fr": "Spaghetti bolognaise",
+        "it": "Spaghetti alla bolognese",
+        "pt-BR": "Espaguete à bolonhesa",
+        "de": "Spaghetti Bolognese",
+        "ru": "Спагетти болоньезе",
+        "cs": "Špagety bolognese",
+        "pl": "Spaghetti bolognese",
+        "el": "Σπαγγέτι μπολονέζ",
+        "tr": "Bolonez soslu spagetti",
+        "nl": "Spaghetti bolognese",
+        "da": "Spaghetti bolognese",
+        "nb": "Spaghetti bolognese",
+        "sv": "Spaghetti bolognese",
+        "fi": "Spaghetti bolognese"
+      },
+      "symbol": "fork.knife",
+      "address": "72-74 Stanley St, Darlinghurst NSW 2010",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "스파게티 볼로네제는 남은 것을 싸 갈 만큼 산더미처럼 나온다.",
+          "송아지 슈니첼에는 볼로네제 소스와 녹은 치즈가 얹혀 나온다.",
+          "아래층 카페에서는 진하고 믿음직한 아라비카 커피를 뽑는다."
+        ],
+        "en": [
+          "The spaghetti bolognese arrives piled so high that you can take leftovers home.",
+          "The veal schnitzel comes topped with bolognese sauce and melted cheese.",
+          "The café downstairs pulls reliable, robust shots of Arabica."
+        ],
+        "ja": [
+          "スパゲッティ・ボロネーゼは山のように盛られて出てきて、残りを持ち帰れるほどだ。",
+          "仔牛のシュニッツェルにはボロネーゼソースと溶けたチーズがのってくる。",
+          "階下のカフェでは、安定した力強いアラビカのエスプレッソを淹れる。"
+        ],
+        "zh-Hans": [
+          "肉酱意面堆得像小山一样，吃不完还能打包带走。",
+          "炸小牛肉排上浇着肉酱和融化的芝士。",
+          "楼下的咖啡馆萃取稳定而浓郁的阿拉比卡咖啡。"
+        ],
+        "zh-Hant": [
+          "肉醬義大利麵堆得像小山一樣，吃不完還能打包帶走。",
+          "炸小牛肉排上淋著肉醬和融化的起司。",
+          "樓下的咖啡館萃取穩定而濃郁的阿拉比卡咖啡。"
+        ],
+        "th": [
+          "สปาเกตตีโบโลเนสมาเป็นกองสูงจนห่อที่เหลือกลับบ้านได้",
+          "ชนิทเซลเนื้อลูกวัวราดซอสโบโลเนสและชีสละลาย",
+          "คาเฟ่ชั้นล่างชงช็อตกาแฟอาราบิก้าที่เข้มและไว้ใจได้"
+        ],
+        "vi": [
+          "Mì Ý sốt bò bằm được dọn ra cao như núi, đủ để mang phần thừa về nhà.",
+          "Schnitzel bê được phủ sốt bò bằm và phô mai tan chảy.",
+          "Quán cà phê tầng dưới pha những shot Arabica đậm và ổn định."
+        ],
+        "id": [
+          "Spageti bolognese datang menggunung sampai sisanya bisa dibawa pulang.",
+          "Schnitzel daging anak sapi disajikan dengan saus bolognese dan keju leleh di atasnya.",
+          "Kafe di lantai bawah menyeduh shot arabika yang kuat dan konsisten."
+        ],
+        "es": [
+          "Los espaguetis a la boloñesa llegan en una montaña tan alta que sobra para llevar a casa.",
+          "El escalope de ternera llega cubierto de salsa boloñesa y queso fundido.",
+          "En el café de abajo sacan cafés de arábica robustos y fiables."
+        ],
+        "fr": [
+          "Les spaghetti bolognaise arrivent en montagne, si bien qu'on peut emporter les restes.",
+          "Le schnitzel de veau arrive nappé de sauce bolognaise et de fromage fondu.",
+          "Au café du rez-de-chaussée, on tire des expressos d'arabica corsés et réguliers."
+        ],
+        "it": [
+          "Gli spaghetti alla bolognese arrivano in una montagna tale che si possono portare a casa gli avanzi.",
+          "La cotoletta di vitello arriva coperta di ragù alla bolognese e formaggio fuso.",
+          "Al bar del piano di sotto si estraggono caffè di arabica robusti e affidabili."
+        ],
+        "pt-BR": [
+          "O espaguete à bolonhesa chega numa montanha tão alta que dá para levar as sobras para casa.",
+          "O schnitzel de vitela vem coberto com molho à bolonhesa e queijo derretido.",
+          "No café do andar de baixo, tiram doses de arábica encorpadas e confiáveis."
+        ],
+        "de": [
+          "Die Spaghetti Bolognese kommen als Berg auf den Tisch, sodass man Reste mit nach Hause nehmen kann.",
+          "Das Kalbsschnitzel kommt mit Bolognesesauce und geschmolzenem Käse.",
+          "Im Café im Erdgeschoss gibt es kräftige, verlässliche Arabica-Shots."
+        ],
+        "ru": [
+          "Спагетти болоньезе приносят такой горой, что остатки можно забрать домой.",
+          "Шницель из телятины подают с соусом болоньезе и расплавленным сыром.",
+          "В кафе внизу варят крепкий и стабильный эспрессо из арабики."
+        ],
+        "cs": [
+          "Špagety bolognese přicházejí v takové hoře, že si zbytek můžete odnést domů.",
+          "Telecí řízek přichází přelitý boloňskou omáčkou a roztaveným sýrem.",
+          "V kavárně v přízemí připravují spolehlivé, silné espresso z arabiky."
+        ],
+        "pl": [
+          "Spaghetti bolognese przychodzi w takiej górze, że resztę można zabrać do domu.",
+          "Sznycel cielęcy podawany jest z sosem bolońskim i roztopionym serem.",
+          "W kawiarni na dole parzą mocne, niezawodne espresso z arabiki."
+        ],
+        "el": [
+          "Το σπαγγέτι μπολονέζ έρχεται σε τέτοιο βουνό που τα υπόλοιπα τα παίρνεις σπίτι.",
+          "Το μοσχαρίσιο σνίτσελ έρχεται με σάλτσα μπολονέζ και λιωμένο τυρί από πάνω.",
+          "Στο καφέ του ισογείου βγάζουν δυνατούς, σταθερούς καφέδες άραμπικα."
+        ],
+        "tr": [
+          "Bolonez soslu spagetti öyle dağ gibi gelir ki artanını eve götürebilirsiniz.",
+          "Dana şnitzel, üzerinde bolonez sos ve erimiş peynirle gelir.",
+          "Alt kattaki kafe sağlam ve gövdeli Arabica shotları çeker."
+        ],
+        "nl": [
+          "De spaghetti bolognese komt als een berg op tafel, zodat je restjes mee naar huis kunt nemen.",
+          "De kalfsschnitzel wordt geserveerd met bolognesesaus en gesmolten kaas erop.",
+          "In het café beneden worden krachtige, betrouwbare arabica-shots gezet."
+        ],
+        "da": [
+          "Spaghetti bolognese kommer i et bjerg så stort, at man kan tage resterne med hjem.",
+          "Kalveschnitzlen serveres med bolognesesauce og smeltet ost på toppen.",
+          "I caféen nedenunder brygger de kraftige, pålidelige shots af arabica."
+        ],
+        "nb": [
+          "Spaghetti bolognese kommer i et fjell så stort at man kan ta med restene hjem.",
+          "Kalveschnitzelen serveres med bolognesesaus og smeltet ost på toppen.",
+          "I kafeen nede lager de kraftige, pålitelige shots av arabica."
+        ],
+        "sv": [
+          "Spaghetti bolognese kommer i ett berg så stort att man kan ta med resterna hem.",
+          "Kalvschnitzeln serveras med bolognesesås och smält ost ovanpå.",
+          "I kaféet på nedervåningen drar de kraftfulla, pålitliga shots av arabica."
+        ],
+        "fi": [
+          "Spaghetti bolognese tuodaan pöytään niin korkeana kasana, että tähteet voi viedä kotiin.",
+          "Vasikanleike tarjoillaan bolognesekastikkeen ja sulatetun juuston kanssa.",
+          "Alakerran kahvilassa uutetaan vahvoja, tasalaatuisia arabica-espressoja."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/sydney/restaurants/the-best-italian-restaurants-in-sydney",
+        "https://www.broadsheet.com.au/sydney/darlinghurst/restaurants/bill-tonis",
+        "https://www.broadsheet.com.au/sydney/food-and-drink/article/sydney-classic-bill-tonis"
+      ],
+      "city": {
+        "ko": "시드니",
+        "en": "Sydney",
+        "ja": "シドニー",
+        "zh-Hans": "悉尼",
+        "zh-Hant": "雪梨",
+        "th": "ซิดนีย์",
+        "vi": "Sydney",
+        "id": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "it": "Sydney",
+        "pt-BR": "Sydney",
+        "de": "Sydney",
+        "ru": "Сидней",
+        "cs": "Sydney",
+        "pl": "Sydney",
+        "el": "Σίδνεϊ",
+        "tr": "Sidney",
+        "nl": "Sydney",
+        "da": "Sydney",
+        "nb": "Sydney",
+        "sv": "Sydney",
+        "fi": "Sydney"
+      }
+    },
+    {
+      "id": "sydney-fratelli-paradiso",
+      "language": "en",
+      "name": {
+        "en": "Fratelli Paradiso",
+        "ko": "프라텔리 파라디소"
+      },
+      "cuisine": {
+        "ko": "이탈리아 요리",
+        "en": "Italian",
+        "ja": "イタリア料理",
+        "zh-Hans": "意大利菜",
+        "zh-Hant": "義大利菜",
+        "th": "อาหารอิตาเลียน",
+        "vi": "Món Ý",
+        "id": "Masakan Italia",
+        "es": "Cocina italiana",
+        "fr": "Cuisine italienne",
+        "it": "Cucina italiana",
+        "pt-BR": "Cozinha italiana",
+        "de": "Italienische Küche",
+        "ru": "Итальянская кухня",
+        "cs": "Italská kuchyně",
+        "pl": "Kuchnia włoska",
+        "el": "Ιταλική κουζίνα",
+        "tr": "İtalyan mutfağı",
+        "nl": "Italiaanse keuken",
+        "da": "Italiensk køkken",
+        "nb": "Italiensk mat",
+        "sv": "Italienskt kök",
+        "fi": "Italialainen keittiö"
+      },
+      "signature": {
+        "ko": "라자네타 볼로네제",
+        "en": "Lasagnetta bolognese",
+        "ja": "ラザニエッタ・ボロネーゼ",
+        "zh-Hans": "肉酱小千层面",
+        "zh-Hant": "肉醬小千層麵",
+        "th": "ลาซันเญตตาโบโลเนส",
+        "vi": "Lasagnetta sốt bò bằm",
+        "id": "Lasagnetta bolognese",
+        "es": "Lasagnetta a la boloñesa",
+        "fr": "Lasagnetta bolognaise",
+        "it": "Lasagnetta alla bolognese",
+        "pt-BR": "Lasagnetta à bolonhesa",
+        "de": "Lasagnetta Bolognese",
+        "ru": "Лазаньетта болоньезе",
+        "cs": "Lasagnetta bolognese",
+        "pl": "Lasagnetta bolognese",
+        "el": "Λαζανιέτα μπολονέζ",
+        "tr": "Bolonez soslu lasagnetta",
+        "nl": "Lasagnetta bolognese",
+        "da": "Lasagnetta bolognese",
+        "nb": "Lasagnetta bolognese",
+        "sv": "Lasagnetta bolognese",
+        "fi": "Lasagnetta bolognese"
+      },
+      "symbol": "fork.knife",
+      "address": "12-16 Challis Ave, Potts Point NSW 2011",
+      "latitude": -33.8688512,
+      "longitude": 151.2252177,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "1인분 라자네타는 가장자리가 물결진 면 사이로 볼로네제가 터질 듯 가득 찼다.",
+          "1킬로그램 비스테카 피오렌티나는 겉은 구릿빛으로 그을고 썰면 가운데가 짙은 분홍빛이다.",
+          "오징어 링은 밀가루를 묻혀 가볍게 튀기고 루콜라와 레몬을 곁들인다."
+        ],
+        "en": [
+          "The single-serve lasagnetta has curly-edged pasta sheets barely holding in a bursting core of bolognese.",
+          "The one-kilo bistecca Fiorentina has a bronze char outside and a deep blush of pink at the heart of each slice.",
+          "Calamari rings are floured, lightly fried and served with rocket and lemon."
+        ],
+        "ja": [
+          "一人前のラザニエッタは、縁が波打つパスタの間からボロネーゼがはち切れんばかりに詰まっている。",
+          "1キロのビステッカ・フィオレンティーナは表面が銅色に焼け、切ると中心が濃いピンク色だ。",
+          "イカのリングは粉をはたいて軽く揚げ、ルッコラとレモンを添える。"
+        ],
+        "zh-Hans": [
+          "一人份的小千层面，波浪边的面皮几乎包不住满溢的肉酱。",
+          "一公斤的佛罗伦萨牛排外表烤成古铜色，切开后中心是深粉红色。",
+          "鱿鱼圈裹粉后轻炸，配芝麻菜和柠檬。"
+        ],
+        "zh-Hant": [
+          "一人份的小千層麵，波浪邊的麵皮幾乎包不住滿溢的肉醬。",
+          "一公斤的佛羅倫斯牛排外表烤成古銅色，切開後中心是深粉紅色。",
+          "魷魚圈裹粉後輕炸，配芝麻菜和檸檬。"
+        ],
+        "th": [
+          "ลาซันเญตตาจานเดี่ยวมีแผ่นพาสต้าขอบหยักที่แทบจะเก็บไส้โบโลเนสแน่น ๆ ไว้ไม่อยู่",
+          "บิสเต็กกาฟิออเรนตินาหนึ่งกิโลกรัมด้านนอกไหม้เป็นสีทองแดง และเนื้อตรงกลางแต่ละชิ้นเป็นสีชมพูเข้ม",
+          "ปลาหมึกวงคลุกแป้งทอดเบา ๆ เสิร์ฟกับร็อกเก็ตและมะนาวเหลือง"
+        ],
+        "vi": [
+          "Phần lasagnetta một người có những lá mì viền gợn sóng gần như không giữ nổi lớp sốt bò bằm đầy ắp bên trong.",
+          "Món bistecca Fiorentina một ký có lớp vỏ cháy màu đồng bên ngoài, còn giữa mỗi lát hồng đậm.",
+          "Mực vòng được lăn bột, chiên nhẹ và ăn kèm rau rocket với chanh vàng."
+        ],
+        "id": [
+          "Lasagnetta porsi tunggal punya lembaran pasta bertepi keriting yang nyaris tak sanggup menahan isian bolognese yang penuh.",
+          "Bistecca Fiorentina satu kilo berkerak gosong berwarna perunggu di luar dan merah muda pekat di tengah tiap irisan.",
+          "Cincin cumi dibalut tepung, digoreng ringan, dan disajikan dengan arugula serta lemon."
+        ],
+        "es": [
+          "La lasagnetta individual tiene láminas de bordes rizados que apenas contienen un relleno rebosante de boloñesa.",
+          "La bistecca fiorentina de un kilo tiene una costra bronceada por fuera y un rosa intenso en el centro de cada loncha.",
+          "Las anillas de calamar se enharinan, se fríen ligeramente y se sirven con rúcula y limón."
+        ],
+        "fr": [
+          "La lasagnetta individuelle a des feuilles aux bords ondulés qui retiennent à peine un cœur débordant de bolognaise.",
+          "La bistecca fiorentina d'un kilo a une croûte couleur bronze et un cœur d'un rose profond à chaque tranche.",
+          "Les anneaux de calamar sont farinés, légèrement frits et servis avec de la roquette et du citron."
+        ],
+        "it": [
+          "La lasagnetta monoporzione ha sfoglie dai bordi ondulati che trattengono a stento un cuore traboccante di ragù.",
+          "La bistecca alla fiorentina da un chilo ha una crosta color bronzo fuori e un rosa intenso al cuore di ogni fetta.",
+          "Gli anelli di calamaro sono infarinati, fritti leggeri e serviti con rucola e limone."
+        ],
+        "pt-BR": [
+          "A lasagnetta individual tem folhas de bordas onduladas que mal seguram o recheio transbordante de bolonhesa.",
+          "A bistecca fiorentina de um quilo tem crosta cor de bronze por fora e um rosa intenso no centro de cada fatia.",
+          "Os anéis de lula são passados na farinha, levemente fritos e servidos com rúcula e limão-siciliano."
+        ],
+        "de": [
+          "Die Lasagnetta für eine Person hat gewellte Nudelplatten, die einen überquellenden Bolognese-Kern kaum zusammenhalten.",
+          "Die Ein-Kilo-Bistecca-Fiorentina hat außen eine bronzefarbene Kruste und in jeder Scheibe einen tiefrosa Kern.",
+          "Calamari-Ringe werden bemehlt, leicht frittiert und mit Rucola und Zitrone serviert."
+        ],
+        "ru": [
+          "В порционной лазаньетте волнистые листы пасты едва удерживают щедрую начинку болоньезе.",
+          "Килограммовая бистекка по-флорентийски снаружи покрыта бронзовой корочкой, а в центре каждого ломтика насыщенно-розовая.",
+          "Кольца кальмара обваливают в муке, слегка обжаривают и подают с рукколой и лимоном."
+        ],
+        "cs": [
+          "Porce lasagnetty má vlnité pláty těstovin, které stěží udrží přetékající boloňskou náplň.",
+          "Kilová bistecca fiorentina má zvenku bronzovou kůrčičku a uprostřed každého plátku sytě růžovou barvu.",
+          "Kroužky kalamárů se obalí v mouce, lehce osmaží a podávají s rukolou a citronem."
+        ],
+        "pl": [
+          "Porcja lasagnetty ma faliste płaty makaronu, które ledwo utrzymują pękające od sosu bolońskiego wnętrze.",
+          "Kilogramowa bistecca fiorentina ma z zewnątrz brązową skórkę, a w środku każdego plastra głęboko różowy kolor.",
+          "Krążki kalmarów obtacza się w mące, lekko smaży i podaje z rukolą i cytryną."
+        ],
+        "el": [
+          "Η ατομική λαζανιέτα έχει φύλλα με κυματιστές άκρες που μόλις συγκρατούν τη γέμιση μπολονέζ που ξεχειλίζει.",
+          "Η μπιστέκα φιορεντίνα του ενός κιλού έχει χάλκινη κρούστα απ' έξω και βαθύ ροζ στην καρδιά κάθε φέτας.",
+          "Τα δαχτυλίδια καλαμαριού αλευρώνονται, τηγανίζονται ελαφρά και σερβίρονται με ρόκα και λεμόνι."
+        ],
+        "tr": [
+          "Tek kişilik lasagnetta'nın kıvrık kenarlı hamur yaprakları, taşmak üzere olan bolonez dolguyu zor tutar.",
+          "Bir kiloluk bistecca fiorentina'nın dışı bronz renkte kızarmış, her dilimin ortası koyu pembedir.",
+          "Kalamar halkaları una bulanır, hafifçe kızartılır ve roka ile limonla servis edilir."
+        ],
+        "nl": [
+          "De lasagnetta voor één heeft gekrulde pastavellen die een uitpuilende kern van bolognese nauwelijks binnenhouden.",
+          "De bistecca fiorentina van een kilo heeft een bronzen korst en een diep roze kern in elke plak.",
+          "Inktvisringen worden met bloem bestoven, licht gefrituurd en geserveerd met rucola en citroen."
+        ],
+        "da": [
+          "Den enkelte lasagnetta har krusede pastaplader, der knap kan holde på det bugnende bolognesefyld.",
+          "Den kilotunge bistecca fiorentina har en bronzefarvet skorpe og en dybt lyserød kerne i hver skive.",
+          "Blæksprutteringe vendes i mel, friteres let og serveres med rucola og citron."
+        ],
+        "nb": [
+          "Den enkle lasagnettaen har krusete pastaplater som så vidt holder på det bugnende bolognesefyllet.",
+          "Den kilotunge bistecca fiorentinaen har en bronsefarget skorpe og en dyp rosa kjerne i hver skive.",
+          "Blekksprutringer vendes i mel, frityrstekes lett og serveres med ruccola og sitron."
+        ],
+        "sv": [
+          "Den enskilda lasagnettan har krusiga pastaplattor som knappt håller inne den bågnande bolognesefyllningen.",
+          "Den kilotunga bistecca fiorentinan har en bronsfärgad skorpa och en djupt rosa kärna i varje skiva.",
+          "Bläckfiskringar vänds i mjöl, friteras lätt och serveras med ruccola och citron."
+        ],
+        "fi": [
+          "Yhden hengen lasagnetan kiharareunaiset pastalevyt pitävät tuskin sisällään pursuavaa bolognesetäytettä.",
+          "Kilon bistecca fiorentinassa on ulkona pronssinen paistopinta ja jokaisen viipaleen keskellä syvä vaaleanpunainen sävy.",
+          "Kalmarirenkaat jauhotetaan, paistetaan kevyesti ja tarjoillaan rucolan ja sitruunan kanssa."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/sydney/restaurants/fratelli-paradiso",
+        "https://www.broadsheet.com.au/sydney/potts-point/restaurants/fratelli-paradiso",
+        "https://www.timeout.com/sydney/restaurants/the-best-italian-restaurants-in-sydney"
+      ],
+      "city": {
+        "ko": "시드니",
+        "en": "Sydney",
+        "ja": "シドニー",
+        "zh-Hans": "悉尼",
+        "zh-Hant": "雪梨",
+        "th": "ซิดนีย์",
+        "vi": "Sydney",
+        "id": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "it": "Sydney",
+        "pt-BR": "Sydney",
+        "de": "Sydney",
+        "ru": "Сидней",
+        "cs": "Sydney",
+        "pl": "Sydney",
+        "el": "Σίδνεϊ",
+        "tr": "Sidney",
+        "nl": "Sydney",
+        "da": "Sydney",
+        "nb": "Sydney",
+        "sv": "Sydney",
+        "fi": "Sydney"
+      }
+    },
+    {
+      "id": "sydney-seans",
+      "language": "en",
+      "name": {
+        "en": "Sean's",
+        "ko": "션스"
+      },
+      "cuisine": {
+        "ko": "호주 제철 요리",
+        "en": "Seasonal Australian",
+        "ja": "オーストラリアの季節料理",
+        "zh-Hans": "澳洲时令菜",
+        "zh-Hant": "澳洲時令菜",
+        "th": "อาหารออสเตรเลียตามฤดูกาล",
+        "vi": "Món Úc theo mùa",
+        "id": "Masakan musiman Australia",
+        "es": "Cocina australiana de temporada",
+        "fr": "Cuisine australienne de saison",
+        "it": "Cucina australiana di stagione",
+        "pt-BR": "Cozinha australiana sazonal",
+        "de": "Saisonale australische Küche",
+        "ru": "Сезонная австралийская кухня",
+        "cs": "Sezónní australská kuchyně",
+        "pl": "Sezonowa kuchnia australijska",
+        "el": "Εποχική αυστραλιανή κουζίνα",
+        "tr": "Mevsimlik Avustralya mutfağı",
+        "nl": "Seizoensgebonden Australische keuken",
+        "da": "Sæsonbetonet australsk køkken",
+        "nb": "Sesongbasert australsk mat",
+        "sv": "Säsongsbetonat australiskt kök",
+        "fi": "Australialainen sesonkiruoka"
+      },
+      "signature": {
+        "ko": "통닭구이",
+        "en": "Roast chicken",
+        "ja": "ローストチキン",
+        "zh-Hans": "烤鸡",
+        "zh-Hant": "烤雞",
+        "th": "ไก่อบ",
+        "vi": "Gà quay",
+        "id": "Ayam panggang",
+        "es": "Pollo asado",
+        "fr": "Poulet rôti",
+        "it": "Pollo arrosto",
+        "pt-BR": "Frango assado",
+        "de": "Brathähnchen",
+        "ru": "Жареная курица",
+        "cs": "Pečené kuře",
+        "pl": "Pieczony kurczak",
+        "el": "Ψητό κοτόπουλο",
+        "tr": "Fırın tavuk",
+        "nl": "Geroosterde kip",
+        "da": "Helstegt kylling",
+        "nb": "Ovnsstekt kylling",
+        "sv": "Ugnsstekt kyckling",
+        "fi": "Paahdettu kana"
+      },
+      "symbol": "fork.knife",
+      "address": "270 Campbell Parade, North Bondi NSW 2026",
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "doneness": 4.5,
+        "fat": 3.0,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표인 방목 닭 구이는 오레가노를 뿌리고 감칠맛 깊은 소스를 곁들이며, 살이 촉촉하다.",
+          "메뉴는 자주 바뀌고, 재료의 많은 부분을 셰프의 블루마운틴 농장에서 가져온다."
+        ],
+        "en": [
+          "The signature free-range roast chicken is speckled with oregano, comes with a luscious, umami-deep jus, and the meat is succulent.",
+          "The menu changes often, and much of it is sourced from the chef's Blue Mountains farm."
+        ],
+        "ja": [
+          "看板の放し飼い鶏のローストはオレガノを散らし、旨みの深いジュを添えて、身はしっとりしている。",
+          "メニューは頻繁に変わり、食材の多くはシェフのブルーマウンテンズの農場から届く。"
+        ],
+        "zh-Hans": [
+          "招牌的散养烤鸡撒着牛至，配上鲜味浓郁的肉汁，鸡肉多汁。",
+          "菜单经常更换，很多食材来自主厨在蓝山的农场。"
+        ],
+        "zh-Hant": [
+          "招牌的放養烤雞撒著奧勒岡，配上鮮味濃郁的肉汁，雞肉多汁。",
+          "菜單經常更換，很多食材來自主廚在藍山的農場。"
+        ],
+        "th": [
+          "ไก่อบเลี้ยงปล่อยซึ่งเป็นจานเด่นโรยออริกาโน เสิร์ฟกับน้ำเกรวี่ที่อูมามิลึก และเนื้อชุ่มฉ่ำ",
+          "เมนูเปลี่ยนบ่อย และวัตถุดิบจำนวนมากมาจากฟาร์มของเชฟในบลูเมาน์เทนส์"
+        ],
+        "vi": [
+          "Món gà thả vườn quay đặc trưng được rắc lá oregano, ăn kèm nước sốt đậm vị umami, thịt mọng nước.",
+          "Thực đơn thay đổi thường xuyên, phần lớn nguyên liệu lấy từ trang trại của đầu bếp ở Blue Mountains."
+        ],
+        "id": [
+          "Ayam kampung panggang andalannya ditaburi oregano, disajikan dengan jus yang kaya umami, dan dagingnya juicy.",
+          "Menunya sering berganti, dan banyak bahannya berasal dari pertanian sang koki di Blue Mountains."
+        ],
+        "es": [
+          "El emblemático pollo de corral asado lleva orégano, se sirve con un jugo de umami profundo y la carne es jugosa.",
+          "La carta cambia a menudo y buena parte procede de la granja del chef en las Montañas Azules."
+        ],
+        "fr": [
+          "Le poulet fermier rôti, plat phare, est parsemé d'origan, servi avec un jus riche en umami, et sa chair est succulente.",
+          "La carte change souvent et une grande partie des produits vient de la ferme du chef dans les Blue Mountains."
+        ],
+        "it": [
+          "Il pollo ruspante arrosto, piatto simbolo, è cosparso di origano, servito con un fondo ricco di umami, e la carne è succosa.",
+          "Il menu cambia spesso e buona parte degli ingredienti arriva dalla fattoria dello chef nelle Blue Mountains."
+        ],
+        "pt-BR": [
+          "O frango caipira assado, carro-chefe da casa, vem salpicado de orégano, com um molho de umami profundo, e a carne é suculenta.",
+          "O cardápio muda com frequência, e boa parte vem da fazenda do chef nas Blue Mountains."
+        ],
+        "de": [
+          "Das charakteristische Freilandhähnchen ist mit Oregano gesprenkelt, kommt mit einer umami-tiefen Jus, und das Fleisch ist saftig.",
+          "Die Karte wechselt oft, und vieles stammt vom Hof des Küchenchefs in den Blue Mountains."
+        ],
+        "ru": [
+          "Фирменная запечённая курица свободного выгула посыпана орегано, подаётся с насыщенным умами соусом, а мясо сочное.",
+          "Меню часто меняется, и многое для него поступает с фермы шефа в Голубых горах."
+        ],
+        "cs": [
+          "Typické pečené kuře z volného chovu je posypané oreganem, podává se s výpekem plným umami a maso je šťavnaté.",
+          "Lístek se často mění a velká část surovin pochází z šéfkuchařovy farmy v Modrých horách."
+        ],
+        "pl": [
+          "Firmowy pieczony kurczak z wolnego wybiegu jest posypany oregano, podany z sosem pełnym umami, a mięso jest soczyste.",
+          "Karta często się zmienia, a wiele produktów pochodzi z farmy szefa kuchni w Górach Błękitnych."
+        ],
+        "el": [
+          "Το χαρακτηριστικό ψητό κοτόπουλο ελευθέρας βοσκής έχει ρίγανη, σερβίρεται με ζωμό γεμάτο ουμάμι και το κρέας είναι ζουμερό.",
+          "Το μενού αλλάζει συχνά και μεγάλο μέρος των υλικών έρχεται από το αγρόκτημα του σεφ στα Μπλου Μάουντενς."
+        ],
+        "tr": [
+          "İmza yemek olan serbest gezen fırın tavuk kekikle serpiştirilir, umami dolu bir sosla gelir ve eti suludur.",
+          "Menü sık değişir ve malzemelerin çoğu şefin Blue Mountains'teki çiftliğinden gelir."
+        ],
+        "nl": [
+          "De kenmerkende geroosterde scharrelkip is bestrooid met oregano, komt met een umami-rijke jus en het vlees is sappig.",
+          "De kaart wisselt vaak en veel komt van de boerderij van de chef in de Blue Mountains."
+        ],
+        "da": [
+          "Den karakteristiske stegte fritgående kylling er drysset med oregano, serveres med en umamidyb sky, og kødet er saftigt.",
+          "Menuen skifter ofte, og meget af råvarerne kommer fra kokkens gård i Blue Mountains."
+        ],
+        "nb": [
+          "Den karakteristiske stekte frittgående kyllingen er drysset med oregano, serveres med en umamidyp kraft, og kjøttet er saftig.",
+          "Menyen skifter ofte, og mye av råvarene kommer fra kokkens gård i Blue Mountains."
+        ],
+        "sv": [
+          "Den typiska ugnsstekta frigående kycklingen är beströdd med oregano, serveras med en umamirik sky och köttet är saftigt.",
+          "Menyn byts ofta och mycket av råvarorna kommer från kockens gård i Blue Mountains."
+        ],
+        "fi": [
+          "Talon tunnusomainen vapaan kanan paisti on ripoteltu oreganolla, sen kanssa tulee umamista syvä kastike, ja liha on mehevää.",
+          "Ruokalista vaihtuu usein, ja suuri osa raaka-aineista tulee keittiömestarin tilalta Blue Mountainsilta."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/sydney/restaurants/seans-panaroma",
+        "https://www.broadsheet.com.au/sydney/bondi/restaurants/seans-pan",
+        "https://www.timeout.com/sydney/restaurants/the-best-restaurants-in-sydney"
+      ],
+      "city": {
+        "ko": "시드니",
+        "en": "Sydney",
+        "ja": "シドニー",
+        "zh-Hans": "悉尼",
+        "zh-Hant": "雪梨",
+        "th": "ซิดนีย์",
+        "vi": "Sydney",
+        "id": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "it": "Sydney",
+        "pt-BR": "Sydney",
+        "de": "Sydney",
+        "ru": "Сидней",
+        "cs": "Sydney",
+        "pl": "Sydney",
+        "el": "Σίδνεϊ",
+        "tr": "Sidney",
+        "nl": "Sydney",
+        "da": "Sydney",
+        "nb": "Sydney",
+        "sv": "Sydney",
+        "fi": "Sydney"
+      }
+    },
+    {
+      "id": "sydney-harrys-cafe-de-wheels",
+      "language": "en",
+      "name": {
+        "en": "Harry's Cafe de Wheels",
+        "ko": "해리스 카페 드 윌스"
+      },
+      "cuisine": {
+        "ko": "미트파이 노점",
+        "en": "Pie cart",
+        "ja": "ミートパイの屋台",
+        "zh-Hans": "肉派餐车",
+        "zh-Hant": "肉派餐車",
+        "th": "รถขายพายเนื้อ",
+        "vi": "Xe bán bánh pie thịt",
+        "id": "Gerobak pai daging",
+        "es": "Carrito de empanadas de carne",
+        "fr": "Roulotte à tourtes",
+        "it": "Chiosco di torte salate",
+        "pt-BR": "Carrinho de tortas de carne",
+        "de": "Pastetenwagen",
+        "ru": "Фургон с мясными пирогами",
+        "cs": "Stánek s masovými koláči",
+        "pl": "Budka z pasztecikami mięsnymi",
+        "el": "Καντίνα με κρεατόπιτες",
+        "tr": "Etli turta arabası",
+        "nl": "Pastei-kraam",
+        "da": "Tærtevogn",
+        "nb": "Paivogn",
+        "sv": "Pajvagn",
+        "fi": "Piirakkakoju"
+      },
+      "signature": {
+        "ko": "타이거 파이",
+        "en": "Tiger pie",
+        "ja": "タイガーパイ",
+        "zh-Hans": "老虎派",
+        "zh-Hant": "老虎派",
+        "th": "ไทเกอร์พาย",
+        "vi": "Bánh pie Tiger",
+        "id": "Pai Tiger",
+        "es": "Tiger pie",
+        "fr": "Tiger pie",
+        "it": "Tiger pie",
+        "pt-BR": "Tiger pie",
+        "de": "Tiger Pie",
+        "ru": "Пирог «Тайгер»",
+        "cs": "Koláč Tiger",
+        "pl": "Placek Tiger",
+        "el": "Πίτα Τάιγκερ",
+        "tr": "Tiger turta",
+        "nl": "Tiger pie",
+        "da": "Tiger pie",
+        "nb": "Tiger pie",
+        "sv": "Tiger pie",
+        "fi": "Tiger-piirakka"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Cowper Wharf Rd, Woolloomooloo NSW 2011",
+      "latitude": -33.8692542,
+      "longitude": 151.2211822,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 5.0,
+        "fat": 3.5,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표 '타이거'는 미트파이 위에 으깬 완두콩 · 크림 같은 매시 · 그레이비를 높이 쌓는다.",
+          "파이 속은 후추 맛 나는 고기가 큼직하게 들었고 그레이비가 흘러내린다."
+        ],
+        "en": [
+          "The signature 'Tiger' is a meat pie piled high with mushy peas, creamy mash and gravy.",
+          "The pies come chunky with peppery meat and dripping with gravy."
+        ],
+        "ja": [
+          "名物の「タイガー」は、ミートパイの上にマッシュピー、クリーミーなマッシュポテト、グレイビーを高く盛る。",
+          "パイには胡椒の効いた肉がごろっと入り、グレイビーがしたたる。"
+        ],
+        "zh-Hans": [
+          "招牌“老虎派”在肉派上高高堆起豌豆泥、绵滑的土豆泥和肉汁。",
+          "派里塞满带胡椒味的大块肉，肉汁直往下滴。"
+        ],
+        "zh-Hant": [
+          "招牌「老虎派」在肉派上高高堆起豌豆泥、綿滑的馬鈴薯泥和肉汁。",
+          "派裡塞滿帶胡椒味的大塊肉，肉汁直往下滴。"
+        ],
+        "th": [
+          "'ไทเกอร์' จานเด่นคือพายเนื้อที่โปะถั่วลันเตาบด มันบดเนื้อครีม และน้ำเกรวี่สูงเป็นกอง",
+          "พายมีเนื้อชิ้นโตรสพริกไทย และน้ำเกรวี่ไหลเยิ้ม"
+        ],
+        "vi": [
+          "Món 'Tiger' đặc trưng là bánh pie thịt phủ cao đậu Hà Lan nghiền, khoai tây nghiền mịn và nước sốt thịt.",
+          "Bánh có nhiều miếng thịt to đậm vị tiêu và nước sốt chảy ròng ròng."
+        ],
+        "id": [
+          "'Tiger' andalannya adalah pai daging yang ditumpuk tinggi dengan kacang polong lumat, kentang tumbuk lembut, dan saus gravy.",
+          "Painya berisi potongan daging besar beraroma lada dan berlumur gravy yang menetes."
+        ],
+        "es": [
+          "El emblemático 'Tiger' es un pastel de carne coronado con puré de guisantes, puré de patata cremoso y salsa de carne.",
+          "Los pasteles vienen con trozos grandes de carne con pimienta y chorreando salsa."
+        ],
+        "fr": [
+          "Le fameux « Tiger » est une tourte à la viande surmontée de purée de petits pois, de purée de pommes de terre crémeuse et de sauce.",
+          "Les tourtes regorgent de morceaux de viande poivrée et dégoulinent de sauce."
+        ],
+        "it": [
+          "Il celebre 'Tiger' è una torta di carne sormontata da purea di piselli, purè cremoso e sugo d'arrosto.",
+          "Le torte sono piene di pezzi di carne pepata e grondano di sugo."
+        ],
+        "pt-BR": [
+          "O famoso 'Tiger' é uma torta de carne coberta com purê de ervilhas, purê de batata cremoso e molho de carne.",
+          "As tortas vêm com pedaços grandes de carne apimentada e escorrendo molho."
+        ],
+        "de": [
+          "Der berühmte „Tiger“ ist eine Fleischpastete, hoch belegt mit Erbsenpüree, cremigem Kartoffelpüree und Bratensauce.",
+          "Die Pasteten sind voller großer, pfeffriger Fleischstücke und triefen vor Sauce."
+        ],
+        "ru": [
+          "Фирменный «Тайгер» — мясной пирог, на который высокой горкой кладут гороховое пюре, нежное картофельное пюре и подливку.",
+          "В пирогах крупные куски мяса с перцем, и с них стекает подливка."
+        ],
+        "cs": [
+          "Typický „Tiger“ je masový koláč s vysokou vrstvou hrachové kaše, krémové bramborové kaše a omáčky.",
+          "Koláče jsou plné velkých kousků opepřeného masa a kape z nich omáčka."
+        ],
+        "pl": [
+          "Firmowy „Tiger” to placek z mięsem, na który piętrzy się purée z groszku, kremowe purée ziemniaczane i sos pieczeniowy.",
+          "Placki są pełne dużych kawałków pieprznego mięsa i ociekają sosem."
+        ],
+        "el": [
+          "Η διάσημη «Τάιγκερ» είναι κρεατόπιτα με ψηλό στρώμα πουρέ αρακά, κρεμώδη πουρέ πατάτας και σάλτσα κρέατος.",
+          "Οι πίτες έχουν μεγάλα κομμάτια πιπεράτου κρέατος και στάζουν σάλτσα."
+        ],
+        "tr": [
+          "İmza 'Tiger', üzerine bezelye ezmesi, kremamsı patates püresi ve et sosu yığılmış bir etli turtadır.",
+          "Turtalar iri biberli et parçalarıyla dolu ve sosla damlıyor."
+        ],
+        "nl": [
+          "De beroemde 'Tiger' is een vleespastei, hoog belegd met erwtenpuree, romige aardappelpuree en jus.",
+          "De pasteien zitten vol grote stukken peperig vlees en druipen van de jus."
+        ],
+        "da": [
+          "Den berømte 'Tiger' er en kødtærte toppet højt med ærtemos, cremet kartoffelmos og sovs.",
+          "Tærterne er fyldt med store stykker peberet kød og drypper af sovs."
+        ],
+        "nb": [
+          "Den berømte 'Tiger' er en kjøttpai toppet høyt med ertestuing, kremet potetmos og saus.",
+          "Paiene er fulle av store biter pepret kjøtt og drypper av saus."
+        ],
+        "sv": [
+          "Den berömda 'Tiger' är en köttpaj högt toppad med ärtmos, krämigt potatismos och sås.",
+          "Pajerna är fulla av stora bitar pepprigt kött och dryper av sås."
+        ],
+        "fi": [
+          "Kuuluisa 'Tiger' on lihapiirakka, jonka päälle kasataan herneenmuhennosta, kermaista perunamuusia ja ruskeaa kastiketta.",
+          "Piirakoissa on isoja pippurisia lihapaloja, ja kastike valuu niistä."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/sydney/restaurants/harrys-cafe-de-wheels",
+        "https://www.broadsheet.com.au/sydney/woolloomooloo/shops/harrys-cafe-de-wheels",
+        "https://cityhub.com.au/harrys-cafe-de-wheels-celebrates-its-90th-birthday-this-month/"
+      ],
+      "city": {
+        "ko": "시드니",
+        "en": "Sydney",
+        "ja": "シドニー",
+        "zh-Hans": "悉尼",
+        "zh-Hant": "雪梨",
+        "th": "ซิดนีย์",
+        "vi": "Sydney",
+        "id": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "it": "Sydney",
+        "pt-BR": "Sydney",
+        "de": "Sydney",
+        "ru": "Сидней",
+        "cs": "Sydney",
+        "pl": "Sydney",
+        "el": "Σίδνεϊ",
+        "tr": "Sidney",
+        "nl": "Sydney",
+        "da": "Sydney",
+        "nb": "Sydney",
+        "sv": "Sydney",
+        "fi": "Sydney"
+      }
+    },
+    {
+      "id": "sydney-marrickville-pork-roll",
+      "language": "en",
+      "name": {
+        "en": "Marrickville Pork Roll",
+        "ko": "매릭빌 포크 롤"
+      },
+      "cuisine": {
+        "ko": "반미",
+        "en": "Banh mi",
+        "ja": "バインミー",
+        "zh-Hans": "越南法棍三明治",
+        "zh-Hant": "越南法國麵包",
+        "th": "บั๋นหมี่",
+        "vi": "Bánh mì",
+        "id": "Banh mi",
+        "es": "Bánh mì",
+        "fr": "Bánh mì",
+        "it": "Bánh mì",
+        "pt-BR": "Bánh mì",
+        "de": "Bánh mì",
+        "ru": "Бань ми",
+        "cs": "Bánh mì",
+        "pl": "Bánh mì",
+        "el": "Μπαν μι",
+        "tr": "Bánh mì",
+        "nl": "Banh mi",
+        "da": "Banh mi",
+        "nb": "Banh mi",
+        "sv": "Banh mi",
+        "fi": "Banh mi"
+      },
+      "signature": {
+        "ko": "돼지고기 반미",
+        "en": "Pork roll",
+        "ja": "ポークのバインミー",
+        "zh-Hans": "猪肉法棍",
+        "zh-Hant": "豬肉法國麵包",
+        "th": "บั๋นหมี่หมู",
+        "vi": "Bánh mì thịt heo",
+        "id": "Banh mi babi",
+        "es": "Bánh mì de cerdo",
+        "fr": "Bánh mì au porc",
+        "it": "Bánh mì al maiale",
+        "pt-BR": "Bánh mì de porco",
+        "de": "Bánh mì mit Schweinefleisch",
+        "ru": "Бань ми со свининой",
+        "cs": "Bánh mì s vepřovým",
+        "pl": "Bánh mì z wieprzowiną",
+        "el": "Μπαν μι με χοιρινό",
+        "tr": "Domuz etli bánh mì",
+        "nl": "Banh mi met varkensvlees",
+        "da": "Banh mi med svinekød",
+        "nb": "Banh mi med svinekjøtt",
+        "sv": "Banh mi med fläsk",
+        "fi": "Porsas-banh mi"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "236A Illawarra Rd, Marrickville NSW 2204",
+      "latitude": -33.9106815,
+      "longitude": 151.1559463,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 3.5,
+      "axes": {
+        "doneness": 4.0,
+        "fat": 3.0,
+        "meatiness": 3.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "바게트는 겉이 바삭하고 속이 폭신하며, 크래클링 · 삼겹살 · 파테를 가득 채운다.",
+          "따뜻한 고기 · 찬 고기 · 파테 · 마요네즈 · 생채소와 절인 채소에 칠리가 넉넉히 들어간다.",
+          "미트볼 롤은 소스가 많아, 빵이 눅눅해지기 전에 바로 먹어야 한다."
+        ],
+        "en": [
+          "The baguette is crisp outside and fluffy inside, loaded with crackling, pork belly and pâté.",
+          "Hot pork, cold pork, pâté, mayonnaise and fresh and pickled vegetables all come with a good kick of chilli.",
+          "The meatball roll is saucier, so it has to be eaten straight away before it turns soggy."
+        ],
+        "ja": [
+          "バゲットは外がパリッと中がふわっとしていて、クラックリング、豚バラ、パテがたっぷり入る。",
+          "温かい豚肉、冷たい豚肉、パテ、マヨネーズ、生野菜と酢漬け野菜に、チリがしっかり効いている。",
+          "ミートボールのロールはソースが多く、パンがふやける前にすぐ食べる必要がある。"
+        ],
+        "zh-Hans": [
+          "法棍外脆内松软，塞满脆猪皮、五花肉和肝酱。",
+          "热猪肉、冷猪肉、肝酱、蛋黄酱、生菜和腌菜，再加上够劲的辣椒。",
+          "肉丸法棍酱汁多，得趁面包变软之前马上吃。"
+        ],
+        "zh-Hant": [
+          "法國麵包外脆內鬆軟，塞滿脆豬皮、五花肉和肝醬。",
+          "熱豬肉、冷豬肉、肝醬、美乃滋、生菜和醃菜，再加上夠勁的辣椒。",
+          "肉丸法國麵包醬汁多，得趁麵包變軟之前馬上吃。"
+        ],
+        "th": [
+          "บาแก็ตกรอบนอกนุ่มใน ใส่หนังหมูกรอบ หมูสามชั้น และปาเต้แน่น",
+          "หมูร้อน หมูเย็น ปาเต้ มายองเนส ผักสดและผักดอง มาพร้อมพริกที่เผ็ดจัดจ้าน",
+          "บั๋นหมี่ลูกชิ้นซอสเยอะ ต้องกินทันทีก่อนขนมปังจะแฉะ"
+        ],
+        "vi": [
+          "Ổ bánh mì giòn ngoài, xốp trong, kẹp đầy da heo giòn, ba chỉ và pa tê.",
+          "Thịt heo nóng, thịt heo nguội, pa tê, sốt mayonnaise cùng rau sống và đồ chua, kèm ớt cay rõ rệt.",
+          "Bánh mì xíu mại nhiều nước sốt nên phải ăn ngay trước khi bánh bị mềm nhũn."
+        ],
+        "id": [
+          "Baguetnya renyah di luar dan empuk di dalam, penuh kulit babi renyah, perut babi, dan pâté.",
+          "Babi hangat, babi dingin, pâté, mayones, serta sayuran segar dan acar, semuanya dengan sengatan cabai yang mantap.",
+          "Roti isi bakso lebih banyak sausnya, jadi harus segera dimakan sebelum rotinya lembek."
+        ],
+        "es": [
+          "La baguette es crujiente por fuera y esponjosa por dentro, cargada de corteza crujiente, panceta y paté.",
+          "Cerdo caliente, cerdo frío, paté, mayonesa y verduras frescas y encurtidas, todo con un buen toque de chile.",
+          "El bocadillo de albóndigas lleva más salsa, así que hay que comerlo enseguida antes de que se empape."
+        ],
+        "fr": [
+          "La baguette est croustillante dehors et moelleuse dedans, garnie de couenne croustillante, de poitrine de porc et de pâté.",
+          "Porc chaud, porc froid, pâté, mayonnaise, légumes frais et marinés, le tout avec une bonne pointe de piment.",
+          "Le sandwich aux boulettes est plus saucé : il faut le manger tout de suite avant qu'il ne ramollisse."
+        ],
+        "it": [
+          "La baguette è croccante fuori e soffice dentro, farcita di cotenna croccante, pancetta di maiale e paté.",
+          "Maiale caldo, maiale freddo, paté, maionese e verdure fresche e sottaceto, il tutto con una bella spinta di peperoncino.",
+          "Il panino con le polpette è più ricco di sugo, quindi va mangiato subito prima che si inzuppi."
+        ],
+        "pt-BR": [
+          "A baguete é crocante por fora e macia por dentro, recheada de torresmo, barriga de porco e patê.",
+          "Porco quente, porco frio, patê, maionese e legumes frescos e em conserva, tudo com um bom toque de pimenta.",
+          "O sanduíche de almôndega tem mais molho, então precisa ser comido na hora antes de amolecer."
+        ],
+        "de": [
+          "Das Baguette ist außen knusprig und innen fluffig, gefüllt mit Krustenschwarte, Schweinebauch und Pastete.",
+          "Warmes Schweinefleisch, kaltes Schweinefleisch, Pastete, Mayonnaise sowie frisches und eingelegtes Gemüse, alles mit ordentlich Chili.",
+          "Das Fleischbällchen-Brötchen ist saftiger und muss sofort gegessen werden, bevor es durchweicht."
+        ],
+        "ru": [
+          "Багет хрустящий снаружи и пышный внутри, щедро начинён хрустящей шкуркой, свиной грудинкой и паштетом.",
+          "Горячая и холодная свинина, паштет, майонез, свежие и маринованные овощи — и всё с хорошей порцией чили.",
+          "В багете с фрикадельками больше соуса, поэтому его нужно съесть сразу, пока он не размок."
+        ],
+        "cs": [
+          "Bageta je zvenku křupavá a uvnitř nadýchaná, plná křupavé kůžičky, vepřového bůčku a paštiky.",
+          "Teplé a studené vepřové, paštika, majonéza a čerstvá i nakládaná zelenina, to vše s pořádnou dávkou chilli.",
+          "Bageta s masovými kuličkami je šťavnatější, takže ji musíte sníst hned, než rozmokne."
+        ],
+        "pl": [
+          "Bagietka jest chrupiąca z zewnątrz i puszysta w środku, wypełniona chrupiącą skórką, boczkiem i pasztetem.",
+          "Ciepła i zimna wieprzowina, pasztet, majonez oraz świeże i marynowane warzywa, a do tego solidna porcja chili.",
+          "Bułka z klopsikami ma więcej sosu, więc trzeba ją zjeść od razu, zanim rozmięknie."
+        ],
+        "el": [
+          "Η μπαγκέτα είναι τραγανή απ' έξω και αφράτη μέσα, γεμάτη τραγανή πέτσα, χοιρινή πανσέτα και πατέ.",
+          "Ζεστό και κρύο χοιρινό, πατέ, μαγιονέζα, φρέσκα και τουρσί λαχανικά, όλα με γερή δόση τσίλι.",
+          "Το σάντουιτς με κεφτεδάκια έχει περισσότερη σάλτσα, οπότε τρώγεται αμέσως πριν μουλιάσει."
+        ],
+        "tr": [
+          "Baget dışı çıtır, içi yumuşak; çıtır domuz derisi, domuz göğsü ve pateyle doludur.",
+          "Sıcak ve soğuk domuz eti, pate, mayonez, taze ve turşu sebzeler; hepsi iyi bir acı biber dokunuşuyla.",
+          "Köfteli sandviç daha soslu; bu yüzden ıslanmadan hemen yenmesi gerekir."
+        ],
+        "nl": [
+          "Het stokbrood is knapperig vanbuiten en luchtig vanbinnen, gevuld met knapperig zwoerd, buikspek en paté.",
+          "Warm en koud varkensvlees, paté, mayonaise en verse en ingelegde groenten, allemaal met een flinke kick chili.",
+          "Het broodje gehaktbal is sausiger en moet je meteen opeten voordat het zompig wordt."
+        ],
+        "da": [
+          "Baguetten er sprød udenpå og luftig indeni, fyldt med flæskesvær, svinebryst og paté.",
+          "Varm og kold svinekød, paté, mayonnaise og friske og syltede grøntsager, alt sammen med et godt spark chili.",
+          "Frikadellebaguetten har mere sauce og skal spises med det samme, før den bliver blød."
+        ],
+        "nb": [
+          "Bagetten er sprø utenpå og luftig inni, fylt med svor, svinebryst og paté.",
+          "Varmt og kaldt svinekjøtt, paté, majones og friske og syltede grønnsaker, alt med et godt spark chili.",
+          "Kjøttbollebagetten har mer saus og må spises med en gang før den blir bløt."
+        ],
+        "sv": [
+          "Baguetten är krispig utanpå och luftig inuti, fylld med knaprig svål, sidfläsk och paté.",
+          "Varmt och kallt fläskkött, paté, majonnäs och färska och inlagda grönsaker, allt med en rejäl kick chili.",
+          "Köttbullsbaguetten är såsigare och måste ätas direkt innan den blir blöt."
+        ],
+        "fi": [
+          "Patonki on ulkoa rapea ja sisältä kuohkea, ja se on täytetty rapealla kamaralla, porsaankyljellä ja patéella.",
+          "Lämmin ja kylmä porsas, patee, majoneesi sekä tuoreet ja marinoidut vihannekset, kaikki reilun chilipotkun kera.",
+          "Lihapullasämpylässä on enemmän kastiketta, joten se pitää syödä heti ennen kuin se vettyy."
+        ]
+      },
+      "sources": [
+        "https://www.timeout.com/sydney/restaurants/marrickville-pork-roll",
+        "https://www.broadsheet.com.au/sydney/shops/marrickville-pork-roll",
+        "https://www.notquitenigella.com/2013/12/01/marrickville-pork-roll/"
+      ],
+      "city": {
+        "ko": "시드니",
+        "en": "Sydney",
+        "ja": "シドニー",
+        "zh-Hans": "悉尼",
+        "zh-Hant": "雪梨",
+        "th": "ซิดนีย์",
+        "vi": "Sydney",
+        "id": "Sydney",
+        "es": "Sídney",
+        "fr": "Sydney",
+        "it": "Sydney",
+        "pt-BR": "Sydney",
+        "de": "Sydney",
+        "ru": "Сидней",
+        "cs": "Sydney",
+        "pl": "Sydney",
+        "el": "Σίδνεϊ",
+        "tr": "Sidney",
+        "nl": "Sydney",
+        "da": "Sydney",
+        "nb": "Sydney",
+        "sv": "Sydney",
+        "fi": "Sydney"
+      }
+    }
+  ]
+}
