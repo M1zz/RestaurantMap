@@ -5,13 +5,13 @@
 
 ## 하루에 하는 일
 
-1. `scripts/famous-places/QUEUE.md` 의 차례에서 **아직 안 한 첫 도시**를 고른다. 이미 한 도시 = main 에 `famous-<슬러그>.json` 이 있거나, 원격에 `famous/<슬러그>` 브랜치가 있는 도시(`git ls-remote --heads origin 'famous/*'`). 체크 표시는 사람이 머지할 때 단다.
+1. main 을 최신으로 받는다. `scripts/famous-places/QUEUE.md` 의 차례에서 맨 위의 `- [ ]` 도시 하나를 고른다(파일이 이미 main 에 있으면 건너뛴다).
 2. 그 도시의 유명 식당 **15~20곳**을 조사해 `RestaurantMap/Resources/FamousPlaces/famous-<도시 슬러그>.json` 을 새로 만든다.
    - 슬러그: 영어 소문자, 낱말 사이는 `-` (예: `hong-kong`, `ho-chi-minh-city`).
    - 파일만 넣으면 앱이 저절로 싣는다(Xcode 프로젝트를 고치지 않는다 — FamousPlaces 폴더는 파일 시스템 동기화 그룹).
-3. `python3 scripts/validate_famous.py` 가 `문제 0개` 로 끝날 때까지 고친다.
-4. QUEUE.md 는 고치지 않는다(매일 PR 끼리 부딪치지 않게).
-5. 브랜치 `famous/<슬러그>` 에 커밋하고 main 으로 PR 을 연다. **머지하지 않는다.**
+3. `python3 scripts/validate_famous.py` 가 `문제 0개` 로 끝날 때까지 고친다. **출처를 2곳 넘게 읽지 못한 집은 빼고**, 15곳이 안 되면 더 조사한다(최소 10곳).
+4. QUEUE.md 의 그 도시를 `- [x] 도시 (슬러그) — 날짜 · N곳` 으로 바꾼다.
+5. JSON 과 QUEUE.md 를 한 커밋으로 **main 에 바로 푸시한다**(PR 없음 — 사람 검토 없이 앱에 실리니 아래 기준을 엄하게 지킨다). 푸시가 밀리면 `git pull --rebase` 뒤 다시.
 
 ## 어떤 집을 고르나
 

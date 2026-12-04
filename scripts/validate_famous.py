@@ -106,7 +106,7 @@ for path in files:
         if not srcs or not all(str(s).startswith(("https://", "http://")) for s in srcs):
             err(where, "sources 가 웹 링크가 아니거나 비었음")
         elif len(srcs) < 2:
-            warnings.append(f"{where}: 출처가 하나뿐")
+            err(where, "출처가 하나뿐 — 2곳 이상 읽은 집만 싣는다")
         lat, lon = p.get("latitude"), p.get("longitude")
         if (lat is None) != (lon is None):
             err(where, "위도 · 경도 중 하나만 있음")
