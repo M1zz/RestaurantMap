@@ -95,7 +95,7 @@
 - [ ] 도쿄 더 (tokyo) — 이미 있는 집 말고 스시 · 라멘 · 양식 · 킷사텐 8~15곳 더
 
 ### 줄 C · 중화권 · 동남아
-- [ ] 마카오 다시 (macau) — `research/vet-macau.json` 에 확인된 상호 · 주소 · 출처가 있다. 맛 설명이 지어낸 것이라 뺀 8곳(Wong Chi Kei · Yee Shun · Chan Seng Kei · Kapok · Litoral · O Castiço · Jade Dragon · The Eight)을 출처에 있는 말만으로 다시 써서 `docs/famous/macau.json` 에 더한다. A Vencedora(2024년 운영자 바뀜) · Espaço Lisboa(근거 없음)는 넣지 않는다
+- [x] 마카오 다시 (macau) — 2026-12-04 · 3곳
 - [ ] 타이베이 (taipei)
 - [ ] 방콕 (bangkok)
 - [ ] 하노이 (hanoi)
