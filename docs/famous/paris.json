@@ -1,6 +1,10 @@
 {
   "city": "paris",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 48.8566,
+    "longitude": 2.3522
+  },
   "places": [
     {
       "id": "paris-bouillon-chartier",
@@ -431,6 +435,854 @@
         "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
         "https://www.the50.com/the-list/septime.html",
         "https://www.timeout.com/paris/en/restaurants/septime"
+      ]
+    },
+    {
+      "id": "paris-brasserie-lipp",
+      "language": "fr",
+      "name": {
+        "fr": "Brasserie Lipp",
+        "en": "Brasserie Lipp",
+        "ko": "브라스리 리프"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Brasserie alsacienne",
+        "en": "Alsatian brasserie",
+        "ko": "알자스식 브라스리",
+        "ja": "アルザス風ブラッスリー",
+        "zh-Hans": "阿尔萨斯风味小酒馆",
+        "zh-Hant": "阿爾薩斯風味小酒館",
+        "th": "บราสเซอรีสไตล์อัลซาส",
+        "vi": "Quán brasserie kiểu Alsace",
+        "id": "Brasserie khas Alsace",
+        "es": "Brasserie alsaciana",
+        "it": "Brasserie alsaziana",
+        "pt-BR": "Brasserie alsaciana",
+        "de": "Elsässische Brasserie",
+        "ru": "Эльзасская брассери",
+        "cs": "Alsaská brasserie",
+        "pl": "Brasserie alzacka",
+        "el": "Αλσατική μπρασερί",
+        "tr": "Alsas usulü brasserie",
+        "nl": "Elzasser brasserie",
+        "da": "Alsacisk brasserie",
+        "nb": "Alsacisk brasserie",
+        "sv": "Alsacisk brasserie",
+        "fi": "Elsassilainen brasserie"
+      },
+      "symbol": "fork.knife",
+      "address": "151 Boulevard Saint-Germain, 75006 Paris",
+      "latitude": 48.8537528,
+      "longitude": 2.3324105,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "둥근 퍼프 페이스트리 안에 송아지 흉선 · 닭고기 · 시금치 · 느타리를 채워 숲 내음이 난다.",
+          "쌀 푸딩은 크림이 가득하고, 밀푀유는 바삭한 결에 럼 · 바닐라 커스터드가 든다."
+        ],
+        "en": [
+          "A round puff pastry is filled with veal sweetbreads, chicken, spinach and oyster mushrooms with a woodland aroma.",
+          "The rice pudding is all cream, and the mille-feuille is all crunch with rum-vanilla pastry cream."
+        ],
+        "fr": [
+          "Une petite bouchée feuilletée est garnie de ris de veau, volaille, épinard et pleurotes au parfum de sous-bois.",
+          "Le riz au lait est tout crème, et le mille-feuille tout croustillant, avec une crème pâtissière rhum-vanille."
+        ],
+        "ja": [
+          "丸いパイ包みに仔牛の胸腺、鶏肉、ほうれん草、ヒラタケが詰まり、森の香りがする。",
+          "ライスプディングはクリーミーそのもの、ミルフィーユはサクサクでラム・バニラのカスタード入り。"
+        ],
+        "zh-Hans": [
+          "圆圆的酥皮里填着小牛胸腺、鸡肉、菠菜和平菇，带着林间的香气。",
+          "米布丁满是奶油，千层酥则酥脆，夹着朗姆酒香草卡仕达酱。"
+        ],
+        "zh-Hant": [
+          "圓圓的酥皮裡填著小牛胸腺、雞肉、菠菜和秀珍菇，帶著林間的香氣。",
+          "米布丁滿是奶油，千層酥則酥脆，夾著蘭姆酒香草卡士達醬。"
+        ],
+        "th": [
+          "พายแป้งพัฟทรงกลมสอดไส้ต่อมไทมัสลูกวัว ไก่ ผักโขม และเห็ดนางรม มีกลิ่นหอมแบบป่า",
+          "ข้าวพุดดิ้งเนียนครีม ส่วนมิลล์เฟยกรอบ สอดคัสตาร์ดรัมวานิลลา"
+        ],
+        "vi": [
+          "Bánh vỏ ngàn lớp tròn nhồi lá lách bê, thịt gà, rau bina và nấm sò, thoang thoảng mùi rừng.",
+          "Pudding gạo đầy kem, còn bánh mille-feuille giòn rụm với kem trứng rượu rum vani."
+        ],
+        "id": [
+          "Pastri puff bundar diisi kelenjar timus anak sapi, ayam, bayam, dan jamur tiram dengan aroma hutan.",
+          "Puding nasinya penuh krim, dan mille-feuille-nya renyah dengan krim pastri rum-vanila."
+        ],
+        "es": [
+          "Un pequeño hojaldre redondo va relleno de mollejas de ternera, ave, espinaca y setas de ostra con aroma a sotobosque.",
+          "El arroz con leche es pura crema y el milhojas, puro crujiente, con crema pastelera de ron y vainilla."
+        ],
+        "it": [
+          "Una piccola sfoglia tonda è farcita di animelle di vitello, pollame, spinaci e pleurotus dal profumo di sottobosco.",
+          "Il riso al latte è tutto crema e il millefoglie tutto croccante, con crema pasticcera al rum e vaniglia."
+        ],
+        "pt-BR": [
+          "Um pequeno folhado redondo é recheado de moleja de vitela, frango, espinafre e cogumelos-ostra com aroma de mata.",
+          "O arroz-doce é pura cremosidade, e o mil-folhas é crocante, com creme de confeiteiro de rum e baunilha."
+        ],
+        "de": [
+          "Ein rundes Blätterteigpastetchen ist mit Kalbsbries, Geflügel, Spinat und Austernpilzen gefüllt und duftet nach Waldboden.",
+          "Der Milchreis ist ganz cremig, das Millefeuille ganz knusprig mit Rum-Vanille-Konditorcreme."
+        ],
+        "ru": [
+          "Круглое слоёное пирожное начинено телячьим зобным мясом, птицей, шпинатом и вёшенками с лесным ароматом.",
+          "Рисовый пудинг очень сливочный, а мильфей хрустящий, с заварным кремом на роме и ванили."
+        ],
+        "cs": [
+          "Kulaté listové těsto je plněné telecím brzlíkem, drůbeží, špenátem a hlívou s vůní lesa.",
+          "Rýžový nákyp je samý krém a mille-feuille samá křupavost s rumovo-vanilkovým krémem."
+        ],
+        "pl": [
+          "Okrągłe ciasto francuskie nadziewane jest grasicą cielęcą, drobiem, szpinakiem i boczniakami o leśnym zapachu.",
+          "Ryż na mleku jest cały kremowy, a mille-feuille cały chrupiący, z kremem rumowo-waniliowym."
+        ],
+        "el": [
+          "Ένα στρογγυλό σφολιατάκι γεμίζεται με θύμο μοσχαριού, πουλερικό, σπανάκι και πλευρώτους με άρωμα δάσους.",
+          "Το ρυζόγαλο είναι όλο κρέμα και το μιλφέιγ όλο τραγανότητα, με κρέμα ζαχαροπλαστικής ρούμι-βανίλια."
+        ],
+        "tr": [
+          "Yuvarlak bir milföy hamuru dana uykuluğu, tavuk, ıspanak ve istiridye mantarıyla doldurulmuş, orman kokulu.",
+          "Sütlaç tamamen kremsi, milföy ise çıtır çıtır ve romlu vanilyalı pastacı kremalı."
+        ],
+        "nl": [
+          "Een rond bladerdeegpasteitje is gevuld met kalfszwezerik, gevogelte, spinazie en oesterzwammen met een geur van bosgrond.",
+          "De rijstpudding is één en al room, de millefeuille één en al knapperigheid met rum-vanillebanketbakkersroom."
+        ],
+        "da": [
+          "En rund butterdejstartelet er fyldt med kalvebrissel, fjerkræ, spinat og østershatte med duft af skovbund.",
+          "Risengrøden er helt cremet, og mille-feuillen helt sprød med rom-vanilje-kagecreme."
+        ],
+        "nb": [
+          "En rund butterdeigspai er fylt med kalvebrissel, fjærkre, spinat og østerssopp med duft av skogbunn.",
+          "Risgrøten er helt kremet, og mille-feuillen helt sprø med rom-vanilje-vaniljekrem."
+        ],
+        "sv": [
+          "En rund smördegspastej är fylld med kalvbräss, fågel, spenat och ostronskivling med doft av skogsmark.",
+          "Risgrynspuddingen är helt krämig och millefeuillen helt krispig med rom- och vaniljkräm."
+        ],
+        "fi": [
+          "Pyöreä lehtitaikinapasteija on täytetty vasikan kateenkorvalla, siipikarjalla, pinaatilla ja osterivinokkailla, ja se tuoksuu metsänpohjalta.",
+          "Riisipuuro on täyttä kermaa, ja millefeuille on rapea, välissä rommi-vaniljakreemiä."
+        ]
+      },
+      "signature": {
+        "fr": "Choucroute garnie",
+        "en": "Choucroute garnie (sauerkraut with meats)",
+        "ko": "슈크루트 가르니 (고기를 곁들인 양배추 절임)",
+        "ja": "シュークルート・ガルニ",
+        "zh-Hans": "阿尔萨斯酸菜配肉肠",
+        "zh-Hant": "阿爾薩斯酸菜配肉腸",
+        "th": "ชูครูต การ์นี (กะหล่ำปลีดองกับเนื้อ)",
+        "vi": "Choucroute garnie (dưa cải muối với thịt)",
+        "id": "Choucroute garnie (asinan kubis dengan daging)",
+        "es": "Choucroute garnie (chucrut con carnes)",
+        "it": "Choucroute garnie (crauti con carni)",
+        "pt-BR": "Choucroute garnie (chucrute com carnes)",
+        "de": "Choucroute garnie (Sauerkraut mit Fleisch)",
+        "ru": "Шукрут гарни (квашеная капуста с мясом)",
+        "cs": "Choucroute garnie (kysané zelí s masem)",
+        "pl": "Choucroute garnie (kapusta kiszona z mięsami)",
+        "el": "Σουκρούτ γκαρνί (ξινολάχανο με κρέατα)",
+        "tr": "Choucroute garnie (etli lahana turşusu)",
+        "nl": "Choucroute garnie (zuurkool met vlees)",
+        "da": "Choucroute garnie (surkål med kød)",
+        "nb": "Choucroute garnie (surkål med kjøtt)",
+        "sv": "Choucroute garnie (surkål med kött)",
+        "fi": "Choucroute garnie (hapankaali lihojen kera)"
+      },
+      "sources": [
+        "https://www.timeout.fr/paris/restaurants/lipp",
+        "https://fr.gaultmillau.com/en/restaurants/brasserie-lipp"
+      ]
+    },
+    {
+      "id": "paris-bistrot-paul-bert",
+      "language": "fr",
+      "name": {
+        "fr": "Le Bistrot Paul Bert",
+        "en": "Le Bistrot Paul Bert",
+        "ko": "르 비스트로 폴 베르"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Bistrot parisien",
+        "en": "Parisian bistro",
+        "ko": "파리 비스트로",
+        "ja": "パリのビストロ",
+        "zh-Hans": "巴黎小酒馆",
+        "zh-Hant": "巴黎小酒館",
+        "th": "บิสโทรปารีส",
+        "vi": "Quán bistro Paris",
+        "id": "Bistro Paris",
+        "es": "Bistró parisino",
+        "it": "Bistrot parigino",
+        "pt-BR": "Bistrô parisiense",
+        "de": "Pariser Bistro",
+        "ru": "Парижское бистро",
+        "cs": "Pařížské bistro",
+        "pl": "Paryskie bistro",
+        "el": "Παριζιάνικο μπιστρό",
+        "tr": "Paris bistrosu",
+        "nl": "Parijse bistro",
+        "da": "Parisisk bistro",
+        "nb": "Parisisk bistro",
+        "sv": "Parisisk bistro",
+        "fi": "Pariisilainen bistro"
+      },
+      "symbol": "flame.fill",
+      "address": "18 Rue Paul Bert, 75011 Paris",
+      "latitude": 48.852223,
+      "longitude": 2.3849242,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "doneness": 3.0,
+        "fat": 3.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "후추 스테이크는 통후추가 듬뿍 든 검은 소스를 덮어 코가 뻥 뚫릴 만큼 얼얼하다.",
+          "안심은 숟가락으로 잘릴 만큼 부드럽다.",
+          "곁들인 감자튀김은 소스에 찍어도 바삭함이 남는다."
+        ],
+        "en": [
+          "The steak au poivre is blanketed in a sauce dense with black peppercorns that clears the sinuses.",
+          "The fillet is tender enough to cut with a spoon.",
+          "The fries stay crisp even after being dragged through the sauce."
+        ],
+        "fr": [
+          "Le steak au poivre est nappé d'une sauce riche en poivre noir qui débouche les sinus.",
+          "Le filet se coupe à la cuillère.",
+          "Les frites restent croustillantes même trempées dans la sauce."
+        ],
+        "ja": [
+          "ペッパーステーキは黒粒こしょうたっぷりのソースに覆われ、鼻に抜けるほど刺激的。",
+          "フィレはスプーンで切れるほど柔らかい。",
+          "付け合わせのフリットはソースにくぐらせてもカリッとしたまま。"
+        ],
+        "zh-Hans": [
+          "胡椒牛排盖满了黑胡椒粒浓重的酱汁，冲得鼻子通透。",
+          "里脊嫩到用勺子就能切开。",
+          "配的薯条蘸了酱汁依然酥脆。"
+        ],
+        "zh-Hant": [
+          "胡椒牛排覆滿黑胡椒粒濃重的醬汁，嗆得鼻子通透。",
+          "菲力嫩到用湯匙就能切開。",
+          "配的薯條沾了醬汁依然酥脆。"
+        ],
+        "th": [
+          "สเต๊กพริกไทยราดซอสที่อัดแน่นด้วยพริกไทยดำ เผ็ดจนโล่งจมูก",
+          "เนื้อสันในนุ่มจนตัดด้วยช้อนได้",
+          "เฟรนช์ฟรายส์ยังกรอบแม้จิ้มซอสแล้ว"
+        ],
+        "vi": [
+          "Bít tết sốt tiêu phủ lớp sốt đậm hạt tiêu đen, cay thông cả mũi.",
+          "Thăn bò mềm đến mức cắt được bằng thìa.",
+          "Khoai tây chiên vẫn giòn dù chấm qua sốt."
+        ],
+        "id": [
+          "Steak au poivre diselimuti saus penuh lada hitam yang melegakan hidung.",
+          "Daging has dalamnya cukup empuk untuk dipotong dengan sendok.",
+          "Kentang gorengnya tetap renyah meski dicelup ke saus."
+        ],
+        "es": [
+          "El steak au poivre va cubierto de una salsa cargada de pimienta negra que despeja la nariz.",
+          "El solomillo se corta con cuchara.",
+          "Las patatas fritas siguen crujientes aunque se mojen en la salsa."
+        ],
+        "it": [
+          "La bistecca al pepe è coperta da una salsa ricca di pepe nero che libera il naso.",
+          "Il filetto si taglia col cucchiaio.",
+          "Le patatine restano croccanti anche intinte nella salsa."
+        ],
+        "pt-BR": [
+          "O steak au poivre vem coberto por um molho carregado de pimenta-do-reino preta que desentope o nariz.",
+          "O filé é macio a ponto de ser cortado com colher.",
+          "As fritas continuam crocantes mesmo passadas no molho."
+        ],
+        "de": [
+          "Das Pfeffersteak ist mit einer Soße voller schwarzer Pfefferkörner bedeckt, die die Nase freimacht.",
+          "Das Filet lässt sich mit dem Löffel schneiden.",
+          "Die Pommes bleiben knusprig, auch wenn man sie durch die Soße zieht."
+        ],
+        "ru": [
+          "Стейк о пуавр покрыт соусом с обилием чёрного перца, от которого прочищается нос.",
+          "Вырезка режется ложкой.",
+          "Картофель фри остаётся хрустящим, даже если обмакнуть его в соус."
+        ],
+        "cs": [
+          "Steak na pepři je pokrytý omáčkou plnou černého pepře, která pročistí nos.",
+          "Svíčková se dá krájet lžící.",
+          "Hranolky zůstanou křupavé, i když je namáčíte v omáčce."
+        ],
+        "pl": [
+          "Stek z pieprzem pokryty jest sosem pełnym czarnego pieprzu, który przetyka nos.",
+          "Polędwicę da się kroić łyżką.",
+          "Frytki pozostają chrupiące nawet po zamoczeniu w sosie."
+        ],
+        "el": [
+          "Η μπριζόλα με πιπέρι σκεπάζεται με σάλτσα γεμάτη μαύρο πιπέρι που ξεβουλώνει τη μύτη.",
+          "Το φιλέτο κόβεται με το κουτάλι.",
+          "Οι πατάτες μένουν τραγανές ακόμα κι όταν βουτηχτούν στη σάλτσα."
+        ],
+        "tr": [
+          "Biberli biftek, burnu açan bol karabiberli bir sosla kaplı.",
+          "Bonfile kaşıkla kesilecek kadar yumuşak.",
+          "Patates kızartması sosa banılsa da çıtırlığını koruyor."
+        ],
+        "nl": [
+          "De steak au poivre ligt onder een saus vol zwarte peperkorrels die je neus openzet.",
+          "De ossenhaas is met een lepel te snijden.",
+          "De frieten blijven knapperig, ook als je ze door de saus haalt."
+        ],
+        "da": [
+          "Pebersteaken er dækket af en sauce fuld af sorte peberkorn, der renser næsen.",
+          "Mørbraden kan skæres med en ske.",
+          "Pommes fritterne forbliver sprøde, selv når de dyppes i saucen."
+        ],
+        "nb": [
+          "Pepperbiffen er dekket av en saus full av sort pepper som renser nesen.",
+          "Filetkjøttet kan skjæres med skje.",
+          "Pommes fritesen holder seg sprø selv når den dyppes i sausen."
+        ],
+        "sv": [
+          "Pepparbiffen täcks av en sås full av svartpeppar som rensar näsan.",
+          "Filén går att skära med sked.",
+          "Pommes fritesen förblir krispig även när den doppas i såsen."
+        ],
+        "fi": [
+          "Pippuripihvi on peitetty mustapippuria täynnä olevalla kastikkeella, joka avaa nenän.",
+          "Fileen voi leikata lusikalla.",
+          "Ranskalaiset pysyvät rapeina, vaikka niitä kastaisi kastikkeeseen."
+        ]
+      },
+      "signature": {
+        "fr": "Filet de bœuf au poivre, frites maison",
+        "en": "Steak au poivre with house fries",
+        "ko": "후추 소스 소고기 안심 스테이크와 감자튀김",
+        "ja": "牛フィレのペッパーステーキとフリット",
+        "zh-Hans": "黑胡椒牛里脊配薯条",
+        "zh-Hant": "黑胡椒牛菲力配薯條",
+        "th": "สเต๊กเนื้อซอสพริกไทยกับเฟรนช์ฟรายส์",
+        "vi": "Bít tết thăn bò sốt tiêu với khoai tây chiên",
+        "id": "Steak au poivre dengan kentang goreng",
+        "es": "Solomillo a la pimienta con patatas fritas",
+        "it": "Filetto al pepe con patatine fritte",
+        "pt-BR": "Filé ao molho de pimenta com fritas",
+        "de": "Pfeffersteak vom Rinderfilet mit Pommes frites",
+        "ru": "Говяжья вырезка с перцем и картофель фри",
+        "cs": "Hovězí svíčková na pepři s hranolky",
+        "pl": "Polędwica wołowa z pieprzem i frytkami",
+        "el": "Φιλέτο μοσχαριού με πιπέρι και πατάτες τηγανητές",
+        "tr": "Biberli dana bonfile ve patates kızartması",
+        "nl": "Ossenhaas met pepersaus en frieten",
+        "da": "Oksemørbrad med pebersauce og pommes frites",
+        "nb": "Oksefilet med pepper og pommes frites",
+        "sv": "Oxfilé med pepparsås och pommes frites",
+        "fi": "Pippuripihvi naudan sisäfileestä ja ranskalaiset"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/paris/reviews/bistrot-paul-bert",
+        "https://www.timeout.fr/paris/restaurants/le-bistrot-paul-bert",
+        "https://fr.gaultmillau.com/en/restaurants/bistrot-paul-bert"
+      ]
+    },
+    {
+      "id": "paris-le-baratin",
+      "language": "fr",
+      "name": {
+        "fr": "Le Baratin",
+        "en": "Le Baratin",
+        "ko": "르 바라탱"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Bistrot de quartier",
+        "en": "Neighbourhood bistro",
+        "ko": "동네 비스트로",
+        "ja": "街角のビストロ",
+        "zh-Hans": "街坊小酒馆",
+        "zh-Hant": "街坊小酒館",
+        "th": "บิสโทรประจำย่าน",
+        "vi": "Quán bistro khu phố",
+        "id": "Bistro lingkungan",
+        "es": "Bistró de barrio",
+        "it": "Bistrot di quartiere",
+        "pt-BR": "Bistrô de bairro",
+        "de": "Nachbarschaftsbistro",
+        "ru": "Районное бистро",
+        "cs": "Sousedské bistro",
+        "pl": "Osiedlowe bistro",
+        "el": "Μπιστρό της γειτονιάς",
+        "tr": "Mahalle bistrosu",
+        "nl": "Buurtbistro",
+        "da": "Kvartersbistro",
+        "nb": "Nabolagsbistro",
+        "sv": "Kvartersbistro",
+        "fi": "Korttelibistro"
+      },
+      "symbol": "fork.knife",
+      "address": "3 Rue Jouye-Rouve, 75020 Paris",
+      "latitude": 48.8730762,
+      "longitude": 2.3828589,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "doneness": 4.0,
+        "fat": 4.0,
+        "meatiness": 3.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "요리는 주로 내장 부위로, 데친 송아지 골에 레몬 버터를 듬뿍 끼얹어 낸다.",
+          "찐 송아지 흉선은 버터로 윤이 나고 아삭한 셀러리악 위에 놓인다.",
+          "음식은 꾸밈없고 마음이 놓이는 맛이다."
+        ],
+        "en": [
+          "The cooking revolves mostly around offal, such as poached calf's brain doused in lemon butter.",
+          "Braised veal sweetbreads shine with butter on a bed of crunchy celeriac.",
+          "The food is disarmingly sincere and comforting."
+        ],
+        "fr": [
+          "La cuisine tourne surtout autour des abats, comme la cervelle de veau pochée arrosée de beurre citronné.",
+          "Le ris de veau braisé brille de beurre sur un lit de céleri-rave croquant.",
+          "La cuisine est d'une sincérité désarmante et réconfortante."
+        ],
+        "ja": [
+          "料理は主に内臓で、ゆでた仔牛の脳みそにレモンバターをたっぷりかける。",
+          "蒸し煮の仔牛胸腺はバターでつやめき、シャキッとしたセロリアックの上にのる。",
+          "飾らず、ほっとする味わい。"
+        ],
+        "zh-Hans": [
+          "菜式以内脏为主，比如浇满柠檬黄油的水煮小牛脑。",
+          "焖小牛胸腺泛着黄油光泽，垫在爽脆的根芹上。",
+          "味道真诚质朴，让人安心。"
+        ],
+        "zh-Hant": [
+          "菜色以內臟為主，像是淋滿檸檬奶油的水煮小牛腦。",
+          "燉小牛胸腺泛著奶油光澤，墊在爽脆的根芹菜上。",
+          "味道真誠樸實，讓人安心。"
+        ],
+        "th": [
+          "อาหารเน้นเครื่องใน เช่น สมองลูกวัวต้มราดเนยมะนาว",
+          "ต่อมไทมัสลูกวัวตุ๋นเงาด้วยเนย วางบนเซเลอรีแอคกรอบ",
+          "รสชาติจริงใจและอบอุ่นใจ"
+        ],
+        "vi": [
+          "Món ăn chủ yếu là nội tạng, như óc bê luộc rưới đẫm bơ chanh.",
+          "Lá lách bê om bóng bơ, đặt trên lớp củ cần tây giòn.",
+          "Đồ ăn chân thành và ấm lòng."
+        ],
+        "id": [
+          "Masakannya kebanyakan jeroan, seperti otak anak sapi rebus yang disiram mentega lemon.",
+          "Kelenjar timus anak sapi yang dibraise berkilau mentega di atas seledri umbi yang renyah.",
+          "Masakannya jujur dan menenangkan."
+        ],
+        "es": [
+          "La cocina gira sobre todo en torno a la casquería, como los sesos de ternera escalfados bañados en mantequilla de limón.",
+          "Las mollejas de ternera brasadas brillan de mantequilla sobre un lecho de apionabo crujiente.",
+          "La comida es de una sinceridad desarmante y reconfortante."
+        ],
+        "it": [
+          "La cucina ruota soprattutto attorno alle frattaglie, come la cervella di vitello in camicia irrorata di burro al limone.",
+          "Le animelle di vitello brasate luccicano di burro su un letto di sedano rapa croccante.",
+          "Il cibo è di una sincerità disarmante e confortante."
+        ],
+        "pt-BR": [
+          "A cozinha gira sobretudo em torno de miúdos, como miolo de vitela pochê regado com manteiga de limão.",
+          "A moleja de vitela braseada brilha de manteiga sobre aipo-rábano crocante.",
+          "A comida é desarmantemente sincera e reconfortante."
+        ],
+        "de": [
+          "Die Küche dreht sich vor allem um Innereien, etwa pochiertes Kalbshirn in reichlich Zitronenbutter.",
+          "Geschmortes Kalbsbries glänzt vor Butter auf knackigem Knollensellerie.",
+          "Das Essen ist entwaffnend ehrlich und tröstlich."
+        ],
+        "ru": [
+          "Кухня в основном строится на субпродуктах — например, отварные телячьи мозги, щедро политые лимонным маслом.",
+          "Тушёное телячье зобное мясо блестит от масла на подушке из хрустящего корневого сельдерея.",
+          "Еда обезоруживающе искренняя и уютная."
+        ],
+        "cs": [
+          "Kuchyně se točí hlavně kolem vnitřností, třeba pošírovaného telecího mozečku politého citronovým máslem.",
+          "Dušený telecí brzlík se leskne máslem na křupavém celeru.",
+          "Jídlo je odzbrojujícně upřímné a hřejivé."
+        ],
+        "pl": [
+          "Kuchnia kręci się głównie wokół podrobów, jak gotowany móżdżek cielęcy polany masłem cytrynowym.",
+          "Duszona grasica cielęca lśni od masła na chrupiącym selerze.",
+          "Jedzenie jest rozbrajająco szczere i krzepiące."
+        ],
+        "el": [
+          "Η κουζίνα στρέφεται κυρίως γύρω από τα εντόσθια, όπως ποσέ μυαλό μοσχαριού περιχυμένο με βούτυρο λεμονιού.",
+          "Ο θύμος μοσχαριού μαγειρεμένος αργά γυαλίζει από βούτυρο πάνω σε τραγανή σελινόριζα.",
+          "Το φαγητό είναι αφοπλιστικά ειλικρινές και παρηγορητικό."
+        ],
+        "tr": [
+          "Mutfak çoğunlukla sakatat üzerine kurulu; örneğin limonlu tereyağına bulanmış haşlanmış dana beyni.",
+          "Buğulanmış dana uykuluğu çıtır kereviz kökünün üstünde tereyağıyla parlıyor.",
+          "Yemekler silahsızlandırıcı derecede samimi ve içe dokunan."
+        ],
+        "nl": [
+          "De keuken draait vooral om orgaanvlees, zoals gepocheerde kalfshersenen overgoten met citroenboter.",
+          "Gestoofde kalfszwezerik glanst van de boter op een bedje knapperige knolselderij.",
+          "Het eten is ontwapenend oprecht en troostend."
+        ],
+        "da": [
+          "Køkkenet drejer sig mest om indmad, som pocheret kalvehjerne overøst med citronsmør.",
+          "Braiseret kalvebrissel skinner af smør på et leje af sprød knoldselleri.",
+          "Maden er afvæbnende oprigtig og trøstende."
+        ],
+        "nb": [
+          "Kjøkkenet dreier seg mest om innmat, som posjert kalvehjerne overøst med sitronsmør.",
+          "Braisert kalvebrissel skinner av smør på en seng av sprø sellerirot.",
+          "Maten er avvæpnende oppriktig og trøstende."
+        ],
+        "sv": [
+          "Köket kretsar mest kring inälvsmat, som pocherad kalvhjärna överöst med citronsmör.",
+          "Bräserad kalvbräss glänser av smör på en bädd av krispig rotselleri.",
+          "Maten är avväpnande uppriktig och tröstande."
+        ],
+        "fi": [
+          "Keittiö pyörii lähinnä sisäelinten ympärillä, kuten haudutetut vasikanaivot sitruunavoissa.",
+          "Haudutettu vasikan kateenkorva kiiltää voista rapean juuriselleripedin päällä.",
+          "Ruoka on aseistariisuvan vilpitöntä ja lohdullista."
+        ]
+      },
+      "signature": {
+        "fr": "Cervelle de veau au beurre citronné",
+        "en": "Calf's brain in lemon butter",
+        "ko": "레몬 버터를 끼얹은 송아지 골",
+        "ja": "仔牛の脳みそ レモンバター",
+        "zh-Hans": "柠檬黄油小牛脑",
+        "zh-Hant": "檸檬奶油小牛腦",
+        "th": "สมองลูกวัวราดเนยมะนาว",
+        "vi": "Óc bê sốt bơ chanh",
+        "id": "Otak anak sapi dengan mentega lemon",
+        "es": "Sesos de ternera con mantequilla de limón",
+        "it": "Cervella di vitello al burro e limone",
+        "pt-BR": "Miolo de vitela na manteiga de limão",
+        "de": "Kalbshirn in Zitronenbutter",
+        "ru": "Телячьи мозги в лимонном масле",
+        "cs": "Telecí mozeček na citronovém másle",
+        "pl": "Móżdżek cielęcy w maśle cytrynowym",
+        "el": "Μυαλό μοσχαριού με βούτυρο λεμονιού",
+        "tr": "Limonlu tereyağında dana beyni",
+        "nl": "Kalfshersenen in citroenboter",
+        "da": "Kalvehjerne i citronsmør",
+        "nb": "Kalvehjerne i sitronsmør",
+        "sv": "Kalvhjärna i citronsmör",
+        "fi": "Vasikanaivot sitruunavoissa"
+      },
+      "sources": [
+        "https://lefooding.com/fr/restaurants/restaurant-le-baratin-paris",
+        "https://www.timeout.com/paris/en/restaurants/le-baratin",
+        "https://www.theinfatuation.com/paris/reviews/le-baratin"
+      ]
+    },
+    {
+      "id": "paris-chez-georges",
+      "language": "fr",
+      "name": {
+        "fr": "Chez Georges",
+        "en": "Chez Georges",
+        "ko": "셰 조르주"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Bistrot parisien",
+        "en": "Parisian bistro",
+        "ko": "파리 비스트로",
+        "ja": "パリのビストロ",
+        "zh-Hans": "巴黎小酒馆",
+        "zh-Hant": "巴黎小酒館",
+        "th": "บิสโทรปารีส",
+        "vi": "Quán bistro Paris",
+        "id": "Bistro Paris",
+        "es": "Bistró parisino",
+        "it": "Bistrot parigino",
+        "pt-BR": "Bistrô parisiense",
+        "de": "Pariser Bistro",
+        "ru": "Парижское бистро",
+        "cs": "Pařížské bistro",
+        "pl": "Paryskie bistro",
+        "el": "Παριζιάνικο μπιστρό",
+        "tr": "Paris bistrosu",
+        "nl": "Parijse bistro",
+        "da": "Parisisk bistro",
+        "nb": "Parisisk bistro",
+        "sv": "Parisisk bistro",
+        "fi": "Pariisilainen bistro"
+      },
+      "symbol": "fork.knife",
+      "address": "1 Rue du Mail, 75002 Paris",
+      "latitude": 48.8663817,
+      "longitude": 2.3413075,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "doneness": 3.0,
+        "fat": 3.5,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표 스테이크 파베 뒤 마이는 작은 덩이를 머스터드 · 코냑 크림에 푹 담가 낸다.",
+          "프리제 샐러드는 두툼한 라르동과 수란을 식초 옷을 입힌 잎 위에 올린다.",
+          "송아지 간은 두툼하게 썰어 가는 감자튀김 한 무더기와 낸다."
+        ],
+        "en": [
+          "The house steak, Pavé du Mail, is a small portion bathed in mustard and cognac cream.",
+          "The frisée salad brings thick lardons and a poached egg on vinegar-slicked leaves.",
+          "A hearty slab of veal liver comes with a mound of shoestring fries."
+        ],
+        "fr": [
+          "Le steak maison, le Pavé du Mail, est une petite pièce baignée de crème à la moutarde et au cognac.",
+          "La salade frisée réunit de gros lardons et un œuf poché sur des feuilles luisantes de vinaigre.",
+          "Une épaisse tranche de foie de veau arrive avec un tas de frites allumettes."
+        ],
+        "ja": [
+          "名物ステーキ「パヴェ・デュ・マイユ」は、小ぶりの肉をマスタードとコニャックのクリームに浸して出す。",
+          "フリゼのサラダは、厚切りのラルドンとポーチドエッグを酢をまとった葉にのせる。",
+          "厚切りの仔牛レバーには細いフリットが山盛りで添えられる。"
+        ],
+        "zh-Hans": [
+          "招牌牛排 Pavé du Mail 是一小块肉，浸在芥末干邑奶油酱里。",
+          "苦苣沙拉配厚切培根丁和水波蛋，叶子拌着醋汁。",
+          "厚厚的小牛肝配一大堆细薯条。"
+        ],
+        "zh-Hant": [
+          "招牌牛排 Pavé du Mail 是一小塊肉，浸在芥末干邑奶油醬裡。",
+          "捲鬚苦苣沙拉配厚切培根丁和水波蛋，葉子拌著醋汁。",
+          "厚厚的小牛肝配一大堆細薯條。"
+        ],
+        "th": [
+          "สเต๊กประจำร้าน ปาเว ดู มาย เป็นชิ้นเล็กแช่ในซอสครีมมัสตาร์ดและคอนญัก",
+          "สลัดฟรีเซใส่เบคอนชิ้นหนาและไข่ลวกบนใบผักที่คลุกน้ำส้มสายชู",
+          "ตับลูกวัวชิ้นหนาเสิร์ฟกับเฟรนช์ฟรายส์เส้นเล็กกองโต"
+        ],
+        "vi": [
+          "Món bít tết của quán, Pavé du Mail, là phần nhỏ ngập trong kem mù tạt và cognac.",
+          "Salad frisée có thịt xông khói cắt dày và trứng chần trên lá rau trộn giấm.",
+          "Lát gan bê dày được dọn kèm một đống khoai tây chiên sợi nhỏ."
+        ],
+        "id": [
+          "Steak andalan, Pavé du Mail, berporsi kecil dan direndam krim mustard dan cognac.",
+          "Salad frisée berisi lardon tebal dan telur rebus tanpa cangkang di atas daun berbalut cuka.",
+          "Irisan tebal hati anak sapi disajikan dengan setumpuk kentang goreng tipis."
+        ],
+        "es": [
+          "El filete de la casa, el Pavé du Mail, es una porción pequeña bañada en crema de mostaza y coñac.",
+          "La ensalada frisée lleva lardones gruesos y un huevo escalfado sobre hojas brillantes de vinagre.",
+          "Una gruesa loncha de hígado de ternera llega con un montón de patatas paja."
+        ],
+        "it": [
+          "La bistecca della casa, il Pavé du Mail, è una piccola porzione immersa in crema di senape e cognac.",
+          "L'insalata riccia porta lardelli spessi e un uovo in camicia su foglie lucide d'aceto.",
+          "Una spessa fetta di fegato di vitello arriva con un mucchio di patatine sottili."
+        ],
+        "pt-BR": [
+          "O bife da casa, o Pavé du Mail, é uma porção pequena banhada em creme de mostarda e conhaque.",
+          "A salada de frisée traz lardons grossos e ovo pochê sobre folhas brilhantes de vinagre.",
+          "Uma fatia grossa de fígado de vitela vem com um monte de batata-palha."
+        ],
+        "de": [
+          "Das Haussteak, Pavé du Mail, ist eine kleine Portion, gebadet in Senf-Cognac-Rahm.",
+          "Der Friséesalat bringt dicke Speckwürfel und ein pochiertes Ei auf essigglänzenden Blättern.",
+          "Eine kräftige Scheibe Kalbsleber kommt mit einem Berg Streichholzpommes."
+        ],
+        "ru": [
+          "Фирменный стейк Паве дю Май — небольшая порция в горчично-коньячном сливочном соусе.",
+          "В салате фризе — толстые ломтики сала и яйцо пашот на листьях, блестящих от уксуса.",
+          "Толстый кусок телячьей печени подают с горкой тонкого картофеля фри."
+        ],
+        "cs": [
+          "Domácí steak Pavé du Mail je malá porce v hořčično-koňakové smetaně.",
+          "Salát frisée nese silné kostky slaniny a ztracené vejce na listech lesklých od octa.",
+          "Silný plátek telecích jater přichází s hromádkou tenkých hranolek."
+        ],
+        "pl": [
+          "Firmowy stek Pavé du Mail to mała porcja skąpana w kremie musztardowo-koniakowym.",
+          "Sałata frisée ma grube kawałki boczku i jajko w koszulce na liściach lśniących od octu.",
+          "Gruby plaster wątróbki cielęcej podaje się z górą cienkich frytek."
+        ],
+        "el": [
+          "Η μπριζόλα του σπιτιού, Pavé du Mail, είναι μικρή μερίδα βουτηγμένη σε κρέμα μουστάρδας και κονιάκ.",
+          "Η σαλάτα φριζέ έχει χοντρά λαρδόνια και αυγό ποσέ πάνω σε φύλλα γυαλιστερά από ξίδι.",
+          "Μια χοντρή φέτα συκώτι μοσχαριού έρχεται με ένα βουνό λεπτές πατάτες."
+        ],
+        "tr": [
+          "Evin bifteği Pavé du Mail, hardal ve konyaklı kremaya bulanmış küçük bir porsiyon.",
+          "Frize salatasında kalın domuz pastırması parçaları ve sirkeli yaprakların üstünde poşe yumurta var.",
+          "Kalın dilim dana ciğeri bir yığın ince patates kızartmasıyla geliyor."
+        ],
+        "nl": [
+          "De huissteak, Pavé du Mail, is een kleine portie badend in mosterd-cognacroom.",
+          "De friséesalade brengt dikke spekreepjes en een gepocheerd ei op glanzende azijnblaadjes.",
+          "Een stevige plak kalfslever komt met een berg dunne frietjes."
+        ],
+        "da": [
+          "Husets bøf, Pavé du Mail, er en lille portion badet i sennep-cognac-fløde.",
+          "Friséesalaten har tykke baconstykker og et pocheret æg på eddikeglinsende blade.",
+          "En tyk skive kalvelever kommer med en bunke tynde pommes frites."
+        ],
+        "nb": [
+          "Husets biff, Pavé du Mail, er en liten porsjon badet i sennep- og konjakkrem.",
+          "Friséesalaten har tykke baconbiter og et posjert egg på eddikglinsende blader.",
+          "En tykk skive kalvelever kommer med en haug tynne pommes frites."
+        ],
+        "sv": [
+          "Husets biff, Pavé du Mail, är en liten portion badad i senaps- och konjaksgrädde.",
+          "Friséesalladen har tjocka fläskbitar och ett pocherat ägg på vinägerglänsande blad.",
+          "En tjock skiva kalvlever kommer med en hög tunna pommes frites."
+        ],
+        "fi": [
+          "Talon pihvi Pavé du Mail on pieni annos sinappi-konjakkikermassa.",
+          "Friseesalaatissa on paksuja pekonipaloja ja uppomuna etikalla kiiltävien lehtien päällä.",
+          "Paksu viipale vasikanmaksaa tulee kasan ohuita ranskalaisia kanssa."
+        ]
+      },
+      "signature": {
+        "fr": "Pavé du Mail",
+        "en": "Pavé du Mail (steak in mustard-cognac cream)",
+        "ko": "파베 뒤 마이 (머스터드 · 코냑 크림 스테이크)",
+        "ja": "パヴェ・デュ・マイユ（マスタードとコニャックのクリームステーキ）",
+        "zh-Hans": "Mail 牛排（芥末干邑奶油酱）",
+        "zh-Hant": "Mail 牛排（芥末干邑奶油醬）",
+        "th": "ปาเว ดู มาย (สเต๊กซอสครีมมัสตาร์ดคอนญัก)",
+        "vi": "Pavé du Mail (bít tết sốt kem mù tạt cognac)",
+        "id": "Pavé du Mail (steak saus krim mustard-cognac)",
+        "es": "Pavé du Mail (filete en crema de mostaza y coñac)",
+        "it": "Pavé du Mail (bistecca in crema di senape e cognac)",
+        "pt-BR": "Pavé du Mail (bife em creme de mostarda e conhaque)",
+        "de": "Pavé du Mail (Steak in Senf-Cognac-Rahm)",
+        "ru": "Паве дю Май (стейк в горчично-коньячном соусе)",
+        "cs": "Pavé du Mail (steak v hořčično-koňakové smetaně)",
+        "pl": "Pavé du Mail (stek w sosie musztardowo-koniakowym)",
+        "el": "Pavé du Mail (μπριζόλα σε κρέμα μουστάρδας-κονιάκ)",
+        "tr": "Pavé du Mail (hardallı konyaklı kremada biftek)",
+        "nl": "Pavé du Mail (steak in mosterd-cognacroom)",
+        "da": "Pavé du Mail (bøf i sennep-cognac-fløde)",
+        "nb": "Pavé du Mail (biff i sennep-konjakkrem)",
+        "sv": "Pavé du Mail (biff i senaps- och konjaksgrädde)",
+        "fi": "Pavé du Mail (pihvi sinappi-konjakkikermassa)"
+      },
+      "sources": [
+        "https://parisbymouth.substack.com/p/chez-georges",
+        "https://theinfatuation.com/paris/reviews/chez-georges",
+        "https://www.timeout.fr/paris/restaurants/chez-georges-1"
       ]
     }
   ]
