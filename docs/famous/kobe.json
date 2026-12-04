@@ -1,0 +1,850 @@
+{
+  "city": "kobe",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 34.6901,
+    "longitude": 135.1955
+  },
+  "places": [
+    {
+      "id": "kobe-roshoki",
+      "language": "ja",
+      "name": {
+        "ja": "老祥記",
+        "en": "Roshoki",
+        "ko": "로쇼키"
+      },
+      "city": {
+        "ko": "고베",
+        "en": "Kobe",
+        "ja": "神戸",
+        "zh-Hans": "神户",
+        "zh-Hant": "神戶",
+        "th": "โกเบ",
+        "vi": "Kobe",
+        "id": "Kobe",
+        "es": "Kobe",
+        "fr": "Kobe",
+        "it": "Kobe",
+        "pt-BR": "Kobe",
+        "de": "Kobe",
+        "ru": "Кобе",
+        "cs": "Kóbe",
+        "pl": "Kobe",
+        "el": "Κόμπε",
+        "tr": "Kobe",
+        "nl": "Kobe",
+        "da": "Kobe",
+        "nb": "Kobe",
+        "sv": "Kobe",
+        "fi": "Kobe"
+      },
+      "cuisine": {
+        "ko": "부타만 (돼지고기 찐빵)",
+        "en": "Butaman (pork buns)",
+        "ja": "豚饅頭",
+        "zh-Hans": "猪肉包（豚饅头）",
+        "zh-Hant": "豬肉包（豚饅頭）",
+        "th": "บุตะมัง (ซาลาเปาหมู)",
+        "vi": "Butaman (bánh bao nhân thịt heo)",
+        "id": "Butaman (bakpao isi babi)",
+        "es": "Butaman (bollos al vapor de cerdo)",
+        "fr": "Butaman (brioches vapeur au porc)",
+        "it": "Butaman (panini al vapore di maiale)",
+        "pt-BR": "Butaman (pãozinho de porco no vapor)",
+        "de": "Butaman (gedämpfte Schweinefleischbrötchen)",
+        "ru": "Бутаман (паровые булочки со свининой)",
+        "cs": "Butaman (vepřové knedlíčky v páře)",
+        "pl": "Butaman (bułeczki na parze z wieprzowiną)",
+        "el": "Μπουταμάν (αχνιστά ψωμάκια με χοιρινό)",
+        "tr": "Butaman (domuz etli buharda çörek)",
+        "nl": "Butaman (gestoomde broodjes met varkensvlees)",
+        "da": "Butaman (dampede svinekødsboller)",
+        "nb": "Butaman (dampede svinekjøttboller)",
+        "sv": "Butaman (ångade fläskbullar)",
+        "fi": "Butaman (höyrytetyt porsaspullat)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "兵庫県神戸市中央区元町通2-1-14",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "중국에서 가져온 누룩으로 발효한 피는 술을 닮은 독특한 향과 쫀득한 식감을 낸다.",
+          "소는 다진 고기에 송송 썬 구조 파와 간장만 넣는다.",
+          "피는 쫀득하고, 소는 육즙이 넉넉해 촉촉하다."
+        ],
+        "en": [
+          "The skin, fermented with koji brought from China, has a distinctive sake-like aroma and a chewy texture.",
+          "The filling is just minced meat with chopped Kujo green onion and soy sauce.",
+          "The skin is chewy and the filling juicy with plenty of meat juices."
+        ],
+        "ja": [
+          "中国由来の麹で発酵させた皮は、酒の香りにも似た独特の風味と、もっちりした食感。",
+          "餡は合挽ミンチに刻んだ九条葱と醤油を加えただけ。",
+          "皮はモチモチ、餡は肉汁がたっぷりでジューシー。"
+        ],
+        "zh-Hans": [
+          "用从中国带来的曲发酵的面皮，带有类似酒香的独特风味和软糯口感。",
+          "馅料只是在肉末里加入切碎的九条葱和酱油。",
+          "面皮软糯，馅料肉汁充足、多汁。"
+        ],
+        "zh-Hant": [
+          "用從中國帶來的麴發酵的麵皮，帶有類似酒香的獨特風味和軟糯口感。",
+          "餡料只是在絞肉裡加入切碎的九條蔥和醬油。",
+          "麵皮軟糯，餡料肉汁充足、多汁。"
+        ],
+        "th": [
+          "แป้งที่หมักด้วยโคจิซึ่งนำมาจากจีนมีกลิ่นคล้ายเหล้าสาเกที่เป็นเอกลักษณ์และเนื้อสัมผัสหนึบนุ่ม",
+          "ไส้มีเพียงเนื้อสับผสมต้นหอมคุโจหั่นและซีอิ๊ว",
+          "แป้งหนึบนุ่ม ไส้ฉ่ำน้ำเนื้อเต็มที่"
+        ],
+        "vi": [
+          "Vỏ bánh lên men bằng men koji mang từ Trung Quốc có hương thơm đặc biệt giống rượu và độ dẻo dai.",
+          "Nhân chỉ gồm thịt xay trộn hành Kujo thái nhỏ và xì dầu.",
+          "Vỏ dẻo, nhân nhiều nước thịt và mọng."
+        ],
+        "id": [
+          "Kulitnya, difermentasi dengan koji yang dibawa dari Tiongkok, beraroma khas mirip sake dan bertekstur kenyal.",
+          "Isinya hanya daging cincang dengan daun bawang Kujo iris dan kecap asin.",
+          "Kulitnya kenyal, isinya juicy penuh kaldu daging."
+        ],
+        "es": [
+          "La masa, fermentada con koji traído de China, tiene un aroma singular parecido al sake y una textura elástica.",
+          "El relleno es solo carne picada con cebolleta Kujo picada y salsa de soja.",
+          "La masa es elástica y el relleno, jugoso y lleno de jugo de carne."
+        ],
+        "fr": [
+          "La pâte, fermentée avec un koji rapporté de Chine, a un arôme singulier proche du saké et une texture moelleuse et élastique.",
+          "La farce se compose seulement de viande hachée, de ciboule de Kujo émincée et de sauce soja.",
+          "La pâte est moelleuse et la farce juteuse, riche en jus de viande."
+        ],
+        "it": [
+          "L'impasto, fermentato con un koji portato dalla Cina, ha un aroma particolare simile al sake e una consistenza gommosa.",
+          "Il ripieno è solo carne macinata con cipollotto Kujo tritato e salsa di soia.",
+          "L'impasto è gommoso e il ripieno succoso, ricco di sugo di carne."
+        ],
+        "pt-BR": [
+          "A massa, fermentada com koji trazido da China, tem um aroma peculiar parecido com saquê e textura macia e elástica.",
+          "O recheio é só carne moída com cebolinha Kujo picada e shoyu.",
+          "A massa é elástica e o recheio suculento, cheio de caldo de carne."
+        ],
+        "de": [
+          "Der Teig wird mit aus China mitgebrachtem Koji fermentiert und hat ein eigenes, sakeähnliches Aroma und eine zähweiche Textur.",
+          "Die Füllung besteht nur aus Hackfleisch mit gehackter Kujo-Frühlingszwiebel und Sojasauce.",
+          "Der Teig ist zäh-weich, die Füllung saftig mit reichlich Fleischsaft."
+        ],
+        "ru": [
+          "Тесто, заквашенное на кодзи, привезённом из Китая, имеет своеобразный аромат, похожий на сакэ, и упругую текстуру.",
+          "Начинка — только фарш с рубленым луком кудзё и соевым соусом.",
+          "Тесто упругое, а начинка сочная, с обильным мясным соком."
+        ],
+        "cs": [
+          "Těsto kvašené kódži přivezeným z Číny má osobitou vůni připomínající saké a pružnou texturu.",
+          "Náplň tvoří jen mleté maso s nasekanou cibulkou kudžó a sójovou omáčkou.",
+          "Těsto je pružné a náplň šťavnatá, plná masové šťávy."
+        ],
+        "pl": [
+          "Ciasto fermentowane na koji przywiezionym z Chin ma swoisty aromat przypominający sake i sprężystą konsystencję.",
+          "Farsz to tylko mielone mięso z posiekaną dymką kujo i sosem sojowym.",
+          "Ciasto jest sprężyste, a farsz soczysty, pełen mięsnego soku."
+        ],
+        "el": [
+          "Η ζύμη, που ζυμώνεται με κότζι φερμένο από την Κίνα, έχει ιδιαίτερο άρωμα σαν σάκε και μαστιχωτή υφή.",
+          "Η γέμιση είναι μόνο κιμάς με ψιλοκομμένο κρεμμυδάκι Κούτζο και σάλτσα σόγιας.",
+          "Η ζύμη είναι μαστιχωτή και η γέμιση ζουμερή, γεμάτη χυμούς κρέατος."
+        ],
+        "tr": [
+          "Çin'den getirilen koji ile mayalanan hamur, sakeyi andıran kendine has bir kokuya ve esnek bir dokuya sahip.",
+          "İç harcı yalnızca kıyma, doğranmış Kujo yeşil soğanı ve soya sosundan oluşur.",
+          "Hamur esnek, iç harcı bol et suyuyla sulu."
+        ],
+        "nl": [
+          "Het deeg, gefermenteerd met uit China meegebrachte koji, heeft een eigen sake-achtig aroma en een taaie, zachte textuur.",
+          "De vulling is alleen gehakt met gesneden Kujo-lente-ui en sojasaus.",
+          "Het deeg is taai-zacht en de vulling sappig met veel vleessap."
+        ],
+        "da": [
+          "Dejen, der hæves med koji bragt fra Kina, har en særlig sakeagtig duft og en sej konsistens.",
+          "Fyldet er kun hakket kød med snittet Kujo-forårsløg og sojasauce.",
+          "Dejen er sej, og fyldet er saftigt med masser af kødsaft."
+        ],
+        "nb": [
+          "Deigen, som heves med koji hentet fra Kina, har en særegen sakeaktig duft og en seig konsistens.",
+          "Fyllet er bare kjøttdeig med finhakket Kujo-vårløk og soyasaus.",
+          "Deigen er seig, og fyllet er saftig med rikelig kjøttsaft."
+        ],
+        "sv": [
+          "Degen, jäst med koji som tagits med från Kina, har en säregen sakeliknande doft och en seg konsistens.",
+          "Fyllningen är bara köttfärs med hackad Kujo-salladslök och soja.",
+          "Degen är seg och fyllningen saftig med mycket köttsaft."
+        ],
+        "fi": [
+          "Kiinasta tuodulla kojilla hapatetussa taikinassa on sakea muistuttava oma tuoksunsa ja sitkeä rakenne.",
+          "Täyte on pelkkää jauhelihaa, silputtua Kujo-kevätsipulia ja soijakastiketta.",
+          "Taikina on sitkeää ja täyte mehukasta, täynnä lihan mehuja."
+        ]
+      },
+      "signature": {
+        "ko": "부타만주 (돼지고기 찐빵)",
+        "en": "Butamanju (pork bun)",
+        "ja": "豚饅頭",
+        "zh-Hans": "猪肉包",
+        "zh-Hant": "豬肉包",
+        "th": "บุตะมันจู (ซาลาเปาหมู)",
+        "vi": "Butamanju (bánh bao thịt heo)",
+        "id": "Butamanju (bakpao babi)",
+        "es": "Butamanju (bollo de cerdo)",
+        "fr": "Butamanju (brioche au porc)",
+        "it": "Butamanju (panino di maiale)",
+        "pt-BR": "Butamanju (pãozinho de porco)",
+        "de": "Butamanju (Schweinefleischbrötchen)",
+        "ru": "Бутаманджу (булочка со свининой)",
+        "cs": "Butamandžú (vepřový knedlíček)",
+        "pl": "Butamanju (bułeczka z wieprzowiną)",
+        "el": "Μπουταμάντζου (ψωμάκι με χοιρινό)",
+        "tr": "Butamanju (domuz etli çörek)",
+        "nl": "Butamanju (broodje met varkensvlees)",
+        "da": "Butamanju (svinekødsbolle)",
+        "nb": "Butamanju (svinekjøttbolle)",
+        "sv": "Butamanju (fläskbulle)",
+        "fi": "Butamanju (porsaspulla)"
+      },
+      "sources": [
+        "https://serai.jp/gourmet/1216390",
+        "https://dime.jp/genre/2173100/"
+      ]
+    },
+    {
+      "id": "kobe-ganso-gyozaen",
+      "language": "ja",
+      "name": {
+        "ja": "元祖ぎょうざ苑",
+        "en": "Ganso Gyoza-en",
+        "ko": "간소 교자엔"
+      },
+      "city": {
+        "ko": "고베",
+        "en": "Kobe",
+        "ja": "神戸",
+        "zh-Hans": "神户",
+        "zh-Hant": "神戶",
+        "th": "โกเบ",
+        "vi": "Kobe",
+        "id": "Kobe",
+        "es": "Kobe",
+        "fr": "Kobe",
+        "it": "Kobe",
+        "pt-BR": "Kobe",
+        "de": "Kobe",
+        "ru": "Кобе",
+        "cs": "Kóbe",
+        "pl": "Kobe",
+        "el": "Κόμπε",
+        "tr": "Kobe",
+        "nl": "Kobe",
+        "da": "Kobe",
+        "nb": "Kobe",
+        "sv": "Kobe",
+        "fi": "Kobe"
+      },
+      "cuisine": {
+        "ko": "교자 (된장 소스 군만두)",
+        "en": "Gyoza with miso dipping sauce",
+        "ja": "餃子（味噌ダレ）",
+        "zh-Hans": "饺子（味噌蘸酱）",
+        "zh-Hant": "餃子（味噌沾醬）",
+        "th": "เกี๊ยวซ่า (จิ้มซอสมิโซะ)",
+        "vi": "Gyoza (há cảo chấm sốt miso)",
+        "id": "Gyoza (dengan saus cocol miso)",
+        "es": "Gyoza con salsa de miso",
+        "fr": "Gyoza à la sauce miso",
+        "it": "Gyoza con salsa di miso",
+        "pt-BR": "Gyoza com molho de missô",
+        "de": "Gyoza mit Miso-Dip",
+        "ru": "Гёдза с соусом мисо",
+        "cs": "Gjóza s miso omáčkou",
+        "pl": "Gyoza z sosem miso",
+        "el": "Γκιόζα με σάλτσα μίσο",
+        "tr": "Miso soslu gyoza",
+        "nl": "Gyoza met misodipsaus",
+        "da": "Gyoza med misodip",
+        "nb": "Gyoza med misodipp",
+        "sv": "Gyoza med misodipp",
+        "fi": "Gyoza misodipillä"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "兵庫県神戸市中央区栄町通2-8-11",
+      "latitude": 34.687875,
+      "longitude": 135.1876576,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "라유 대신 된장 소스를 내어 찍어 먹는다.",
+          "고베규를 주재료가 아니라 촉촉함과 깊은 맛을 내는 조미료로 쓴다.",
+          "한입 물면 촉촉한 육즙과 된장의 깊은 맛이 잘 어우러진다."
+        ],
+        "en": [
+          "Instead of chili oil, the gyoza come with a miso sauce for dipping.",
+          "Kobe beef is used not as the star but as a seasoning, for juiciness and depth.",
+          "At first bite, the juiciness and the rich depth of the miso fit together well."
+        ],
+        "ja": [
+          "ラー油はなく、味噌ダレが出る。",
+          "神戸牛を、ジューシー感とコクを出すための「調味料」として使う。",
+          "口にすると、ジューシーさと味噌のコクがよく合う。"
+        ],
+        "zh-Hans": [
+          "不放辣油，而是配上味噌酱蘸着吃。",
+          "神户牛不是主角，而是作为增添多汁感和醇厚味的\"调味料\"来使用。",
+          "一入口，多汁感与味噌的醇厚十分契合。"
+        ],
+        "zh-Hant": [
+          "不放辣油，而是配上味噌醬沾著吃。",
+          "神戶牛不是主角，而是作為增添多汁感和醇厚味的「調味料」來使用。",
+          "一入口，多汁感與味噌的醇厚十分契合。"
+        ],
+        "th": [
+          "ไม่มีน้ำมันพริก แต่เสิร์ฟซอสมิโซะไว้จิ้ม",
+          "ใช้เนื้อโกเบไม่ใช่เป็นตัวเอก แต่เป็น \"เครื่องปรุง\" เพื่อเพิ่มความฉ่ำและรสกลมกล่อม",
+          "คำแรกจะรู้สึกถึงความฉ่ำที่เข้ากันดีกับรสเข้มของมิโซะ"
+        ],
+        "vi": [
+          "Không có dầu ớt mà dọn kèm sốt miso để chấm.",
+          "Bò Kobe không phải nhân vật chính mà được dùng như \"gia vị\" để tạo độ mọng và vị đậm.",
+          "Cắn vào là thấy độ mọng hòa hợp với vị đậm của miso."
+        ],
+        "id": [
+          "Tidak ada minyak cabai; yang disajikan adalah saus miso untuk cocolan.",
+          "Daging sapi Kobe dipakai bukan sebagai bintang, melainkan sebagai \"bumbu\" untuk rasa juicy dan gurih.",
+          "Begitu digigit, rasa juicy berpadu pas dengan gurihnya miso."
+        ],
+        "es": [
+          "No hay aceite de chile: se sirve salsa de miso para mojar.",
+          "La carne de Kobe no es la protagonista: se usa como \"condimento\" para dar jugosidad y profundidad.",
+          "Al primer bocado, la jugosidad y la profundidad del miso encajan bien."
+        ],
+        "fr": [
+          "Pas d'huile pimentée : on sert une sauce miso pour tremper.",
+          "Le bœuf de Kobe n'est pas la vedette : il sert d'« assaisonnement » pour le jus et la profondeur.",
+          "Dès la première bouchée, le jus et la rondeur du miso s'accordent bien."
+        ],
+        "it": [
+          "Niente olio al peperoncino: si serve una salsa di miso in cui intingere.",
+          "Il manzo di Kobe non è il protagonista ma un \"condimento\" che dà succosità e corpo.",
+          "Al primo morso, la succosità e la rotondità del miso si sposano bene."
+        ],
+        "pt-BR": [
+          "Não há óleo de pimenta; serve-se molho de missô para mergulhar.",
+          "A carne de Kobe não é a estrela: é usada como \"tempero\" para dar suculência e profundidade.",
+          "Na primeira mordida, a suculência e a profundidade do missô combinam bem."
+        ],
+        "de": [
+          "Statt Chiliöl gibt es eine Misosauce zum Dippen.",
+          "Kobe-Rind ist nicht die Hauptsache, sondern dient als „Würze“ für Saftigkeit und Tiefe.",
+          "Beim ersten Bissen passen Saftigkeit und die Tiefe des Miso gut zusammen."
+        ],
+        "ru": [
+          "Вместо острого масла подают соус мисо для обмакивания.",
+          "Говядина Кобе здесь не главная, а служит «приправой» для сочности и глубины вкуса.",
+          "С первого укуса сочность хорошо сочетается с насыщенностью мисо."
+        ],
+        "cs": [
+          "Místo chilli oleje se podává miso omáčka na namáčení.",
+          "Hovězí z Kóbe tu není hlavní hvězdou, ale „kořením“ pro šťavnatost a plnost.",
+          "Hned při prvním soustu se šťavnatost dobře snoubí s plností misa."
+        ],
+        "pl": [
+          "Zamiast oleju chili podaje się sos miso do maczania.",
+          "Wołowina z Kobe nie gra tu głównej roli, lecz służy jako „przyprawa” dla soczystości i głębi.",
+          "Od pierwszego kęsa soczystość dobrze łączy się z głębią miso."
+        ],
+        "el": [
+          "Αντί για καυτερό λάδι σερβίρεται σάλτσα μίσο για βούτηγμα.",
+          "Το βοδινό Κόμπε δεν είναι ο πρωταγωνιστής αλλά «καρύκευμα» για ζουμερότητα και βάθος.",
+          "Με την πρώτη μπουκιά η ζουμερότητα δένει καλά με το βάθος του μίσο."
+        ],
+        "tr": [
+          "Acı biber yağı yerine banmak için miso sosu verilir.",
+          "Kobe eti başrolde değil; sululuk ve derinlik için bir \"baharat\" olarak kullanılır.",
+          "İlk lokmada sululuk ile misonun dolgun tadı iyi uyuşur."
+        ],
+        "nl": [
+          "In plaats van chiliolie krijg je een misosaus om in te dippen.",
+          "Kobe-rund is niet de hoofdrol maar dient als 'smaakmaker' voor sappigheid en diepte.",
+          "Bij de eerste hap passen het sap en de diepte van de miso goed bij elkaar."
+        ],
+        "da": [
+          "I stedet for chiliolie får man en misosauce at dyppe i.",
+          "Kobe-oksekød er ikke hovedrollen, men bruges som \"krydderi\" for saftighed og fylde.",
+          "Ved første bid passer saftigheden og misoens fylde godt sammen."
+        ],
+        "nb": [
+          "I stedet for chiliolje får man en misosaus å dyppe i.",
+          "Kobe-biff er ikke hovedrollen, men brukes som «krydder» for saftighet og fylde.",
+          "Ved første bit passer saftigheten og misoens fylde godt sammen."
+        ],
+        "sv": [
+          "I stället för chiliolja får man en misosås att doppa i.",
+          "Kobekött är inte huvudrollen utan används som \"krydda\" för saftighet och djup.",
+          "Vid första tuggan passar saftigheten och misons fyllighet bra ihop."
+        ],
+        "fi": [
+          "Chiliöljyn sijaan tarjotaan misokastiketta dippaamiseen.",
+          "Kobe-naudanliha ei ole pääosassa vaan toimii \"mausteena\" mehukkuuden ja syvyyden tuojana.",
+          "Ensipuraisulla mehukkuus ja mison täyteläisyys sopivat hyvin yhteen."
+        ]
+      },
+      "signature": {
+        "ko": "된장 소스 교자",
+        "en": "Gyoza with miso sauce",
+        "ja": "味噌ダレ餃子",
+        "zh-Hans": "味噌酱饺子",
+        "zh-Hant": "味噌醬餃子",
+        "th": "เกี๊ยวซ่าซอสมิโซะ",
+        "vi": "Há cảo sốt miso",
+        "id": "Gyoza saus miso",
+        "es": "Gyoza con salsa de miso",
+        "fr": "Gyoza sauce miso",
+        "it": "Gyoza con salsa di miso",
+        "pt-BR": "Gyoza com molho de missô",
+        "de": "Gyoza mit Misosauce",
+        "ru": "Гёдза с соусом мисо",
+        "cs": "Gjóza s miso omáčkou",
+        "pl": "Gyoza z sosem miso",
+        "el": "Γκιόζα με σάλτσα μίσο",
+        "tr": "Miso soslu gyoza",
+        "nl": "Gyoza met misosaus",
+        "da": "Gyoza med misosauce",
+        "nb": "Gyoza med misosaus",
+        "sv": "Gyoza med misosås",
+        "fi": "Gyoza misokastikkeella"
+      },
+      "sources": [
+        "https://news.mynavi.jp/article/20171229-gyoza/",
+        "https://tabelog.com/en/hyogo/A2801/A280102/28000849/dtlrvwlst/"
+      ]
+    },
+    {
+      "id": "kobe-nishimura-coffee-nakayamate",
+      "language": "ja",
+      "name": {
+        "ja": "にしむら珈琲店 中山手本店",
+        "en": "Nishimura Coffee Nakayamate Main Store",
+        "ko": "니시무라 커피 나카야마테 본점"
+      },
+      "city": {
+        "ko": "고베",
+        "en": "Kobe",
+        "ja": "神戸",
+        "zh-Hans": "神户",
+        "zh-Hant": "神戶",
+        "th": "โกเบ",
+        "vi": "Kobe",
+        "id": "Kobe",
+        "es": "Kobe",
+        "fr": "Kobe",
+        "it": "Kobe",
+        "pt-BR": "Kobe",
+        "de": "Kobe",
+        "ru": "Кобе",
+        "cs": "Kóbe",
+        "pl": "Kobe",
+        "el": "Κόμπε",
+        "tr": "Kobe",
+        "nl": "Kobe",
+        "da": "Kobe",
+        "nb": "Kobe",
+        "sv": "Kobe",
+        "fi": "Kobe"
+      },
+      "cuisine": {
+        "ko": "커피 · 킷사텐",
+        "en": "Coffee · kissaten",
+        "ja": "珈琲・喫茶店",
+        "zh-Hans": "咖啡・日式喫茶店",
+        "zh-Hant": "咖啡・日式喫茶店",
+        "th": "กาแฟ · คิสสะเต็น",
+        "vi": "Cà phê · kissaten",
+        "id": "Kopi · kissaten",
+        "es": "Café · kissaten",
+        "fr": "Café · kissaten",
+        "it": "Caffè · kissaten",
+        "pt-BR": "Café · kissaten",
+        "de": "Kaffee · Kissaten",
+        "ru": "Кофе · киссатэн",
+        "cs": "Káva · kissaten",
+        "pl": "Kawa · kissaten",
+        "el": "Καφές · κισσατέν",
+        "tr": "Kahve · kissaten",
+        "nl": "Koffie · kissaten",
+        "da": "Kaffe · kissaten",
+        "nb": "Kaffe · kissaten",
+        "sv": "Kaffe · kissaten",
+        "fi": "Kahvi · kissaten"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "兵庫県神戸市中央区中山手通1丁目26-3",
+      "latitude": null,
+      "longitude": null,
+      "family": "drink",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "body": 3.0
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "직접 볶은 원두를 나다의 이름난 물 '미야미즈'로 내린다.",
+          "적당한 경도의 미야미즈를 써서 맛이 부드러워진다."
+        ],
+        "en": [
+          "House-roasted beans are brewed with Miyamizu, the famed water of the Nada sake district.",
+          "The moderately hard Miyamizu water gives the coffee a mellow taste."
+        ],
+        "ja": [
+          "自家焙煎の豆を、灘の名水「宮水」で淹れる。",
+          "適度な硬度の宮水を使うことで、まろやかな味わいになる。"
+        ],
+        "zh-Hans": [
+          "用自家烘焙的咖啡豆，以滩地区名水\"宫水\"冲煮。",
+          "使用硬度适中的宫水，口感变得圆润。"
+        ],
+        "zh-Hant": [
+          "用自家烘焙的咖啡豆，以灘地區名水「宮水」沖煮。",
+          "使用硬度適中的宮水，口感變得圓潤。"
+        ],
+        "th": [
+          "ใช้เมล็ดคั่วเองชงด้วย \"มิยามิซุ\" น้ำขึ้นชื่อของย่านนาดะ",
+          "น้ำมิยามิซุที่มีความกระด้างพอดีทำให้รสชาติกลมกล่อม"
+        ],
+        "vi": [
+          "Hạt cà phê tự rang được pha bằng Miyamizu, nguồn nước nổi tiếng vùng Nada.",
+          "Nước Miyamizu có độ cứng vừa phải giúp vị cà phê êm dịu."
+        ],
+        "id": [
+          "Biji kopi sangrai sendiri diseduh dengan Miyamizu, air ternama dari daerah Nada.",
+          "Air Miyamizu yang kesadahannya pas membuat rasanya lembut."
+        ],
+        "es": [
+          "Los granos tostados en casa se preparan con Miyamizu, el célebre agua de Nada.",
+          "El agua Miyamizu, de dureza moderada, le da un sabor suave."
+        ],
+        "fr": [
+          "Les grains torréfiés maison sont infusés avec le Miyamizu, l'eau réputée de Nada.",
+          "L'eau Miyamizu, de dureté modérée, donne un goût rond."
+        ],
+        "it": [
+          "I chicchi tostati in casa si preparano con il Miyamizu, la celebre acqua di Nada.",
+          "L'acqua Miyamizu, di durezza moderata, dà un gusto morbido."
+        ],
+        "pt-BR": [
+          "Os grãos torrados na casa são preparados com Miyamizu, a famosa água de Nada.",
+          "A água Miyamizu, de dureza moderada, deixa o sabor suave."
+        ],
+        "de": [
+          "Die selbst gerösteten Bohnen werden mit Miyamizu, dem berühmten Wasser aus Nada, aufgebrüht.",
+          "Das mäßig harte Miyamizu-Wasser macht den Geschmack mild."
+        ],
+        "ru": [
+          "Зёрна собственной обжарки заваривают на знаменитой воде Миямидзу из района Нада.",
+          "Вода Миямидзу умеренной жёсткости делает вкус мягким."
+        ],
+        "cs": [
+          "Vlastnoručně pražená zrna se připravují s Mijamizu, proslulou vodou z oblasti Nada.",
+          "Středně tvrdá voda Mijamizu dává chuti jemnost."
+        ],
+        "pl": [
+          "Ziarna z własnej palarni parzy się na słynnej wodzie Miyamizu z Nady.",
+          "Umiarkowanie twarda woda Miyamizu nadaje łagodny smak."
+        ],
+        "el": [
+          "Οι κόκκοι καβουρδίζονται στο κατάστημα και παρασκευάζονται με το Μιγιαμίζου, το φημισμένο νερό της Νάντα.",
+          "Το μέτρια σκληρό νερό Μιγιαμίζου δίνει απαλή γεύση."
+        ],
+        "tr": [
+          "Kendi kavurdukları çekirdekler, Nada'nın ünlü suyu Miyamizu ile demlenir.",
+          "Orta sertlikteki Miyamizu suyu tadı yumuşatır."
+        ],
+        "nl": [
+          "De zelf gebrande bonen worden gezet met Miyamizu, het beroemde water uit Nada.",
+          "Het matig harde Miyamizu-water maakt de smaak zacht."
+        ],
+        "da": [
+          "De egenristede bønner brygges med Miyamizu, det kendte vand fra Nada.",
+          "Det moderat hårde Miyamizu-vand giver en blød smag."
+        ],
+        "nb": [
+          "De egenbrente bønnene brygges med Miyamizu, det kjente vannet fra Nada.",
+          "Det moderat harde Miyamizu-vannet gir en myk smak."
+        ],
+        "sv": [
+          "De egenrostade bönorna bryggs med Miyamizu, det berömda vattnet från Nada.",
+          "Det måttligt hårda Miyamizu-vattnet ger en mild smak."
+        ],
+        "fi": [
+          "Itse paahdetut pavut haudutetaan Nadan kuululla Miyamizu-vedellä.",
+          "Kohtuullisen kova Miyamizu-vesi tekee mausta pehmeän."
+        ]
+      },
+      "signature": {
+        "ko": "니시무라 블렌드 커피",
+        "en": "Nishimura Blend coffee",
+        "ja": "にしむらブレンド",
+        "zh-Hans": "西村特调咖啡",
+        "zh-Hant": "西村特調咖啡",
+        "th": "กาแฟนิชิมูระเบลนด์",
+        "vi": "Cà phê Nishimura Blend",
+        "id": "Kopi Nishimura Blend",
+        "es": "Café Nishimura Blend",
+        "fr": "Café Nishimura Blend",
+        "it": "Caffè Nishimura Blend",
+        "pt-BR": "Café Nishimura Blend",
+        "de": "Nishimura-Blend-Kaffee",
+        "ru": "Кофе «Нисимура бленд»",
+        "cs": "Káva Nishimura Blend",
+        "pl": "Kawa Nishimura Blend",
+        "el": "Καφές Nishimura Blend",
+        "tr": "Nishimura Blend kahvesi",
+        "nl": "Nishimura Blend-koffie",
+        "da": "Nishimura Blend-kaffe",
+        "nb": "Nishimura Blend-kaffe",
+        "sv": "Nishimura Blend-kaffe",
+        "fi": "Nishimura Blend -kahvi"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/15503",
+        "https://matcha-jp.com/jp/6470"
+      ]
+    },
+    {
+      "id": "kobe-freundlieb",
+      "language": "ja",
+      "name": {
+        "ja": "フロインドリーブ",
+        "en": "Freundlieb",
+        "ko": "프로인틀리프"
+      },
+      "city": {
+        "ko": "고베",
+        "en": "Kobe",
+        "ja": "神戸",
+        "zh-Hans": "神户",
+        "zh-Hant": "神戶",
+        "th": "โกเบ",
+        "vi": "Kobe",
+        "id": "Kobe",
+        "es": "Kobe",
+        "fr": "Kobe",
+        "it": "Kobe",
+        "pt-BR": "Kobe",
+        "de": "Kobe",
+        "ru": "Кобе",
+        "cs": "Kóbe",
+        "pl": "Kobe",
+        "el": "Κόμπε",
+        "tr": "Kobe",
+        "nl": "Kobe",
+        "da": "Kobe",
+        "nb": "Kobe",
+        "sv": "Kobe",
+        "fi": "Kobe"
+      },
+      "cuisine": {
+        "ko": "독일식 빵집 · 카페",
+        "en": "German bakery · café",
+        "ja": "ドイツパン・カフェ",
+        "zh-Hans": "德式面包店・咖啡馆",
+        "zh-Hant": "德式麵包店・咖啡館",
+        "th": "เบเกอรีเยอรมัน · คาเฟ่",
+        "vi": "Tiệm bánh mì Đức · cà phê",
+        "id": "Toko roti Jerman · kafe",
+        "es": "Panadería alemana · café",
+        "fr": "Boulangerie allemande · café",
+        "it": "Panetteria tedesca · caffè",
+        "pt-BR": "Padaria alemã · café",
+        "de": "Deutsche Bäckerei · Café",
+        "ru": "Немецкая пекарня · кафе",
+        "cs": "Německá pekárna · kavárna",
+        "pl": "Niemiecka piekarnia · kawiarnia",
+        "el": "Γερμανικός φούρνος · καφέ",
+        "tr": "Alman fırını · kafe",
+        "nl": "Duitse bakkerij · café",
+        "da": "Tysk bageri · café",
+        "nb": "Tysk bakeri · kafé",
+        "sv": "Tyskt bageri · kafé",
+        "fi": "Saksalainen leipomo · kahvila"
+      },
+      "symbol": "birthday.cake",
+      "address": "兵庫県神戸市中央区生田町4-6-15",
+      "latitude": null,
+      "longitude": null,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 2.0,
+        "heaviness": 3.0,
+        "acidity": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "브라운브레드는 호밀 특유의 신맛이 도는 반죽에 호두와 건포도가 들었다.",
+          "리본 모양 크루아상은 바삭한 식감에 버터의 감칠맛이 은근히 번진다.",
+          "슈톨렌은 날이 갈수록 슈거파우더와 버터가 스며들어, 숙성하면 맛이 깊어진다."
+        ],
+        "en": [
+          "The brown bread has the tang typical of rye, with walnuts and raisins in the dough.",
+          "The ribbon-shaped croissant is crisp, with a slowly spreading buttery savour.",
+          "In the stollen, powdered sugar and butter soak in day by day, and the flavour deepens as it matures."
+        ],
+        "ja": [
+          "黒パンは、ライ麦特有の酸味を感じる生地にクルミとレーズン入り。",
+          "リボン形のクロワッサンは、サクッとした食感とじんわりバターの旨み。",
+          "シュトレンは日がたつごとに粉砂糖やバターが浸透し、熟成すると味に深みが出る。"
+        ],
+        "zh-Hans": [
+          "黑面包的面团带有黑麦特有的酸味，里面加了核桃和葡萄干。",
+          "蝴蝶结形的可颂口感酥脆，黄油的香醇慢慢化开。",
+          "史多伦随着时间推移，糖粉和黄油逐渐渗入，熟成后味道更有深度。"
+        ],
+        "zh-Hant": [
+          "黑麵包的麵團帶有黑麥特有的酸味，裡面加了核桃和葡萄乾。",
+          "蝴蝶結形的可頌口感酥脆，奶油的香醇慢慢化開。",
+          "史多倫隨著時間推移，糖粉和奶油逐漸滲入，熟成後味道更有深度。"
+        ],
+        "th": [
+          "ขนมปังบราวน์มีรสเปรี้ยวแบบไรย์ ในเนื้อแป้งใส่วอลนัตและลูกเกด",
+          "ครัวซองต์ทรงโบว์กรอบ และรสเนยค่อย ๆ แผ่ซ่าน",
+          "ชตอลเลนยิ่งเก็บไว้ น้ำตาลไอซิ่งกับเนยยิ่งซึมเข้า เมื่อบ่มแล้วรสชาติจะลึกขึ้น"
+        ],
+        "vi": [
+          "Bánh mì nâu có vị chua đặc trưng của lúa mạch đen, trong ruột có óc chó và nho khô.",
+          "Bánh sừng bò hình nơ giòn, vị bơ lan tỏa từ từ.",
+          "Bánh stollen để càng lâu đường bột và bơ càng thấm, ủ chín thì vị càng sâu."
+        ],
+        "id": [
+          "Roti cokelatnya terasa asam khas gandum hitam, dengan kenari dan kismis di dalamnya.",
+          "Croissant berbentuk pita ini renyah, dengan gurih mentega yang perlahan terasa.",
+          "Pada stollen, gula halus dan mentega meresap dari hari ke hari, dan rasanya makin dalam saat matang."
+        ],
+        "es": [
+          "El pan moreno tiene la acidez propia del centeno, con nueces y pasas en la miga.",
+          "El cruasán con forma de lazo es crujiente, con un sabor a mantequilla que se extiende poco a poco.",
+          "En el stollen, el azúcar glas y la mantequilla penetran día a día, y el sabor gana profundidad al madurar."
+        ],
+        "fr": [
+          "Le pain bis a l'acidité propre au seigle, avec noix et raisins secs dans la mie.",
+          "Le croissant en forme de ruban est croustillant, avec une saveur de beurre qui se diffuse lentement.",
+          "Dans le stollen, le sucre glace et le beurre pénètrent jour après jour, et le goût s'approfondit en mûrissant."
+        ],
+        "it": [
+          "Il pane nero ha l'acidità tipica della segale, con noci e uvetta nell'impasto.",
+          "Il cornetto a forma di fiocco è croccante, con un sapore di burro che si diffonde piano.",
+          "Nello stollen lo zucchero a velo e il burro penetrano giorno dopo giorno, e il sapore si fa più profondo con la maturazione."
+        ],
+        "pt-BR": [
+          "O pão escuro tem a acidez típica do centeio, com nozes e passas na massa.",
+          "O croissant em forma de laço é crocante, com um sabor de manteiga que se espalha aos poucos.",
+          "No stollen, o açúcar de confeiteiro e a manteiga penetram dia após dia, e o sabor ganha profundidade ao maturar."
+        ],
+        "de": [
+          "Das Braunbrot hat die typische Säure des Roggens, mit Walnüssen und Rosinen im Teig.",
+          "Das schleifenförmige Croissant ist knusprig, der Buttergeschmack entfaltet sich langsam.",
+          "Beim Stollen ziehen Puderzucker und Butter von Tag zu Tag ein, und mit der Reife wird der Geschmack tiefer."
+        ],
+        "ru": [
+          "В тёмном хлебе чувствуется характерная ржаная кислинка, в мякише — грецкие орехи и изюм.",
+          "Круассан в форме бантика хрустящий, а сливочный вкус раскрывается постепенно.",
+          "В штоллен день за днём впитываются сахарная пудра и масло, и по мере созревания вкус становится глубже."
+        ],
+        "cs": [
+          "Tmavý chléb má typickou žitnou kyselost a v těstě vlašské ořechy a rozinky.",
+          "Croissant ve tvaru mašle je křupavý a máslová chuť se pozvolna rozlévá.",
+          "Do štóly se den po dni vsakuje moučkový cukr a máslo a zráním chuť získává hloubku."
+        ],
+        "pl": [
+          "Ciemny chleb ma typową dla żyta kwaskowatość, a w cieście orzechy i rodzynki.",
+          "Rogalik w kształcie kokardy jest chrupki, a maślany smak rozchodzi się powoli.",
+          "W stollen z dnia na dzień wsiąka cukier puder i masło, a z dojrzewaniem smak się pogłębia."
+        ],
+        "el": [
+          "Το μαύρο ψωμί έχει τη χαρακτηριστική οξύτητα της σίκαλης, με καρύδια και σταφίδες στη ζύμη.",
+          "Το κρουασάν σε σχήμα φιόγκου είναι τραγανό, με γεύση βουτύρου που απλώνεται σιγά σιγά.",
+          "Στο στόλεν η άχνη ζάχαρη και το βούτυρο απορροφώνται μέρα με τη μέρα, και η γεύση βαθαίνει καθώς ωριμάζει."
+        ],
+        "tr": [
+          "Esmer ekmekte çavdara özgü ekşilik var; hamurunda ceviz ve kuru üzüm bulunur.",
+          "Fiyonk biçimli kruvasan çıtır; tereyağı lezzeti yavaş yavaş yayılır.",
+          "Stollen'e pudra şekeri ve tereyağı gün geçtikçe işler; olgunlaştıkça tadı derinleşir."
+        ],
+        "nl": [
+          "Het bruinbrood heeft de typische zuurheid van rogge, met walnoten en rozijnen in het deeg.",
+          "De strikvormige croissant is krokant, met een boterige smaak die langzaam opkomt.",
+          "In de stol trekken poedersuiker en boter dag na dag in, en met het rijpen wordt de smaak dieper."
+        ],
+        "da": [
+          "Det brune brød har rugens typiske syrlighed med valnødder og rosiner i dejen.",
+          "Den sløjfeformede croissant er sprød, og smørsmagen breder sig langsomt.",
+          "I stollen trænger flormelis og smør ind dag for dag, og smagen bliver dybere, når den modner."
+        ],
+        "nb": [
+          "Det brune brødet har rugens typiske syrlighet med valnøtter og rosiner i deigen.",
+          "Den sløyfeformede croissanten er sprø, og smørsmaken brer seg langsomt.",
+          "I stollen trekker melis og smør inn dag for dag, og smaken blir dypere når den modnes."
+        ],
+        "sv": [
+          "Det bruna brödet har rågens typiska syrlighet med valnötter och russin i degen.",
+          "Den rosettformade croissanten är krispig, och smörsmaken sprider sig långsamt.",
+          "I stollen tränger florsocker och smör in dag för dag, och smaken blir djupare när den mognar."
+        ],
+        "fi": [
+          "Tummassa leivässä on rukiille tyypillistä hapokkuutta, ja taikinassa saksanpähkinöitä ja rusinoita.",
+          "Rusetin muotoinen voisarvi on rapea, ja voin maku leviää hitaasti.",
+          "Stollenissa tomusokeri ja voi imeytyvät päivä päivältä, ja maku syvenee kypsyessään."
+        ]
+      },
+      "signature": {
+        "ko": "브라운브레드 (호두 · 건포도 호밀빵)",
+        "en": "Brown bread (rye with walnuts and raisins)",
+        "ja": "ブラウンブレッド（クルミ・レーズン入り）",
+        "zh-Hans": "黑面包（核桃葡萄干）",
+        "zh-Hant": "黑麵包（核桃葡萄乾）",
+        "th": "ขนมปังบราวน์ (ไรย์ใส่วอลนัตและลูกเกด)",
+        "vi": "Bánh mì nâu (lúa mạch đen, óc chó, nho khô)",
+        "id": "Roti cokelat (gandum hitam, kenari, kismis)",
+        "es": "Pan moreno (centeno con nueces y pasas)",
+        "fr": "Pain bis (seigle, noix et raisins secs)",
+        "it": "Pane nero (segale con noci e uvetta)",
+        "pt-BR": "Pão escuro (centeio com nozes e passas)",
+        "de": "Braunbrot (Roggen mit Walnüssen und Rosinen)",
+        "ru": "Тёмный хлеб (ржаной с грецкими орехами и изюмом)",
+        "cs": "Tmavý chléb (žitný s vlašskými ořechy a rozinkami)",
+        "pl": "Ciemny chleb (żytni z orzechami i rodzynkami)",
+        "el": "Μαύρο ψωμί (σίκαλη με καρύδια και σταφίδες)",
+        "tr": "Esmer ekmek (cevizli ve kuru üzümlü çavdar)",
+        "nl": "Bruinbrood (rogge met walnoten en rozijnen)",
+        "da": "Brunt brød (rug med valnødder og rosiner)",
+        "nb": "Brunt brød (rug med valnøtter og rosiner)",
+        "sv": "Brunt bröd (råg med valnötter och russin)",
+        "fi": "Tumma leipä (ruista, saksanpähkinää ja rusinoita)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/16065",
+        "https://oggi.jp/194878",
+        "https://tabelog.com/en/hyogo/A2801/A280101/28000366/dtlrvwlst/"
+      ]
+    }
+  ]
+}
