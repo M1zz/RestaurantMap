@@ -218,7 +218,7 @@
 - [x] 프라하 (prague) — 2026-12-04 · 6곳
 - [x] 바르샤바 (warsaw) — 2026-12-04 · 2곳
 - [x] 아테네 (athens) — 2026-12-04 · 6곳
-- [ ] 이스탄불 (istanbul)
+- [x] 이스탄불 (istanbul) — 2026-12-04 · 5곳
 - [ ] 암스테르담 (amsterdam)
 - [ ] 코펜하겐 (copenhagen)
 - [ ] 뮌헨 (munich)
