@@ -142,7 +142,7 @@
 - [x] 런던 (london) — 2026-12-04 · 7곳
 - [x] 로스앤젤레스 (los-angeles) — 2026-12-04 · 7곳
 - [x] 샌프란시스코 (san-francisco) — 2026-12-04 · 7곳
-- [ ] 시카고 (chicago)
+- [x] 시카고 (chicago) — 2026-12-04 · 5곳
 - [ ] 뉴올리언스 (new-orleans)
 - [ ] 시드니 (sydney)
 - [ ] 멜버른 (melbourne)
