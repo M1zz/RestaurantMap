@@ -1,6 +1,10 @@
 {
   "city": "prague",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-04",
+  "center": {
+    "latitude": 50.0875,
+    "longitude": 14.4213
+  },
   "places": [
     {
       "id": "prague-lokal-dlouhaaa",
@@ -430,6 +434,615 @@
         "https://guide.michelin.com/en/prague/prague/restaurant/field",
         "https://www.jidlonacestach.cz/en/field-restaurant-prague-2/",
         "https://www.timeout.com/prague/restaurants/field"
+      ]
+    },
+    {
+      "id": "prague-u-fleku",
+      "language": "cs",
+      "name": {
+        "cs": "Pivovar U Fleků",
+        "en": "U Fleků Brewery",
+        "ko": "우 플레쿠 양조장"
+      },
+      "city": {
+        "en": "Prague",
+        "ko": "프라하",
+        "cs": "Praha",
+        "ru": "Прага",
+        "pl": "Praga",
+        "el": "Πράγα",
+        "tr": "Prag",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "pt-BR": "Praga",
+        "de": "Prag",
+        "nl": "Praag",
+        "da": "Prag",
+        "nb": "Praha",
+        "sv": "Prag",
+        "fi": "Praha",
+        "ja": "プラハ",
+        "zh-Hans": "布拉格",
+        "zh-Hant": "布拉格",
+        "th": "ปราก",
+        "vi": "Praha",
+        "id": "Praha"
+      },
+      "cuisine": {
+        "ko": "양조장 맥줏집",
+        "en": "Brewpub",
+        "ja": "醸造所併設のビアホール",
+        "zh-Hans": "自酿啤酒馆",
+        "zh-Hant": "自釀啤酒館",
+        "th": "โรงเบียร์และผับ",
+        "vi": "Quán bia nhà nấu",
+        "id": "Pub dengan pabrik bir sendiri",
+        "es": "Cervecería con fábrica propia",
+        "fr": "Brasserie artisanale",
+        "it": "Birrificio con birreria",
+        "pt-BR": "Cervejaria com fábrica própria",
+        "de": "Brauereigaststätte",
+        "ru": "Пивоварня-пивная",
+        "cs": "Pivovar a pivnice",
+        "pl": "Browar restauracyjny",
+        "el": "Ζυθοποιείο-μπιραρία",
+        "tr": "Bira fabrikalı birahane",
+        "nl": "Brouwerijcafé",
+        "da": "Bryggeri og ølstue",
+        "nb": "Bryggeri og ølstue",
+        "sv": "Bryggeri och ölstuga",
+        "fi": "Panimoravintola"
+      },
+      "symbol": "mug.fill",
+      "address": "Křemencova 11, 110 00 Praha 1 – Nové Město",
+      "latitude": 50.0788978,
+      "longitude": 14.4169761,
+      "family": "drink",
+      "depth": 4.0,
+      "kick": 1.5,
+      "axes": {
+        "body": 4.0,
+        "dryness": 1.5,
+        "drinkAcidity": 1.0
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "흑맥주는 달큰한 편이고, 몰트에서 다크 초콜릿과 커피 맛이 난다.",
+          "남은 당분 덕에 코코아처럼 진하고 부드러운 입감이다.",
+          "끝맛은 매끄럽고, 묵직하지만 지나치게 달지 않다."
+        ],
+        "en": [
+          "The dark lager is sweetish, with malts that recall dark chocolate and coffee.",
+          "Residual sugar gives it a rich, cocoa-like mouthfeel.",
+          "The finish is smooth, full-bodied without being too sweet."
+        ],
+        "ja": [
+          "黒ビールはやや甘めで、モルトからダークチョコレートとコーヒーの味がする。",
+          "残った糖分のおかげで、ココアのように濃厚でなめらかな口当たり。",
+          "後味はなめらかで、コクがあるのに甘すぎない。"
+        ],
+        "zh-Hans": [
+          "这款黑啤偏甜，麦芽带出黑巧克力和咖啡的味道。",
+          "残留的糖分让它口感浓郁，像可可一样顺滑。",
+          "收尾顺滑，酒体饱满却不过甜。"
+        ],
+        "zh-Hant": [
+          "這款黑啤偏甜，麥芽帶出黑巧克力和咖啡的味道。",
+          "殘留的糖分讓它口感濃郁，像可可一樣滑順。",
+          "收尾滑順，酒體飽滿卻不過甜。"
+        ],
+        "th": [
+          "เบียร์ดำค่อนข้างหวาน มอลต์ให้รสดาร์กช็อกโกแลตและกาแฟ",
+          "น้ำตาลที่เหลืออยู่ทำให้สัมผัสในปากเข้มข้นนุ่มเหมือนโกโก้",
+          "ตอนท้ายนุ่มลื่น มีบอดี้แน่นแต่ไม่หวานเกินไป"
+        ],
+        "vi": [
+          "Bia đen hơi ngọt, mạch nha gợi vị sô-cô-la đen và cà phê.",
+          "Lượng đường còn lại cho cảm giác trong miệng đậm và mượt như ca cao.",
+          "Hậu vị êm, đầy đặn mà không quá ngọt."
+        ],
+        "id": [
+          "Lager hitamnya agak manis, dengan malt yang mengingatkan pada cokelat hitam dan kopi.",
+          "Sisa gula memberi rasa di mulut yang kaya, seperti kakao.",
+          "Akhirnya lembut, penuh tanpa terlalu manis."
+        ],
+        "es": [
+          "La lager oscura es dulzona, con maltas que recuerdan al chocolate negro y al café.",
+          "El azúcar residual le da una textura rica, como de cacao.",
+          "El final es suave, con cuerpo pero sin exceso de dulzor."
+        ],
+        "fr": [
+          "La lager brune est légèrement sucrée, avec des malts qui évoquent le chocolat noir et le café.",
+          "Le sucre résiduel lui donne une texture riche, comme du cacao.",
+          "La finale est souple, ample sans être trop sucrée."
+        ],
+        "it": [
+          "La lager scura è dolciastra, con malti che ricordano cioccolato fondente e caffè.",
+          "Lo zucchero residuo le dà una consistenza ricca, simile al cacao.",
+          "Il finale è morbido, corposo ma non troppo dolce."
+        ],
+        "pt-BR": [
+          "A lager escura é adocicada, com maltes que lembram chocolate amargo e café.",
+          "O açúcar residual dá uma textura rica, como de cacau.",
+          "O final é macio, encorpado sem ser doce demais."
+        ],
+        "de": [
+          "Das dunkle Lager ist leicht süß, das Malz erinnert an Zartbitterschokolade und Kaffee.",
+          "Der Restzucker sorgt für ein volles, kakaoartiges Mundgefühl.",
+          "Der Abgang ist weich, vollmundig, aber nicht zu süß."
+        ],
+        "ru": [
+          "Тёмный лагер сладковатый, солод даёт ноты горького шоколада и кофе.",
+          "Остаточный сахар делает его плотным и бархатистым, как какао.",
+          "Послевкусие мягкое: пиво насыщенное, но не приторное."
+        ],
+        "cs": [
+          "Tmavý ležák je nasládlý a slad připomíná hořkou čokoládu a kávu.",
+          "Zbytkový cukr mu dává plné tělo, jako kakao.",
+          "Dochuť je hladká, plná, a přitom ne příliš sladká."
+        ],
+        "pl": [
+          "Ciemny lager jest słodkawy, a słód przywodzi na myśl gorzką czekoladę i kawę.",
+          "Resztkowy cukier daje mu bogate, kakaowe odczucie w ustach.",
+          "Finisz jest gładki, pełny, ale nie za słodki."
+        ],
+        "el": [
+          "Η σκούρα lager είναι γλυκίζουσα, με βύνες που θυμίζουν μαύρη σοκολάτα και καφέ.",
+          "Η υπολειμματική ζάχαρη της δίνει πλούσια αίσθηση στο στόμα, σαν κακάο.",
+          "Η επίγευση είναι απαλή, γεμάτη χωρίς να είναι πολύ γλυκιά."
+        ],
+        "tr": [
+          "Koyu lager hafif tatlı; maltı bitter çikolata ve kahveyi andırıyor.",
+          "Kalan şeker ona kakao gibi zengin bir ağız dokusu veriyor.",
+          "Bitişi yumuşak; gövdeli ama fazla tatlı değil."
+        ],
+        "nl": [
+          "Het donkere lagerbier is zoetig, met mout die doet denken aan pure chocolade en koffie.",
+          "Restsuiker geeft het een vol, cacao-achtig mondgevoel.",
+          "De afdronk is zacht, vol maar niet te zoet."
+        ],
+        "da": [
+          "Den mørke lager er sødlig, med malt der minder om mørk chokolade og kaffe.",
+          "Restsukkeret giver en fyldig, kakaoagtig mundfølelse.",
+          "Eftersmagen er blød, fyldig uden at være for sød."
+        ],
+        "nb": [
+          "Den mørke lageren er søtlig, med malt som minner om mørk sjokolade og kaffe.",
+          "Restsukkeret gir en fyldig, kakaoaktig munnfølelse.",
+          "Ettersmaken er myk, fyldig uten å være for søt."
+        ],
+        "sv": [
+          "Den mörka lagern är sötaktig, med malt som påminner om mörk choklad och kaffe.",
+          "Restsockret ger en fyllig, kakaoliknande munkänsla.",
+          "Eftersmaken är mjuk, fyllig utan att bli för söt."
+        ],
+        "fi": [
+          "Tumma lager on makeahko, ja maltaissa maistuu tumma suklaa ja kahvi.",
+          "Jäännössokeri antaa runsaan, kaakaomaisen suutuntuman.",
+          "Jälkimaku on pehmeä, täyteläinen mutta ei liian makea."
+        ]
+      },
+      "signature": {
+        "ko": "플레코프스키 13° 흑맥주",
+        "en": "Flekovský 13° dark lager",
+        "ja": "フレコフスキー13°黒ビール",
+        "zh-Hans": "Flekovský 13° 黑啤",
+        "zh-Hant": "Flekovský 13° 黑啤",
+        "th": "เบียร์ดำ Flekovský 13°",
+        "vi": "Bia đen Flekovský 13°",
+        "id": "Lager hitam Flekovský 13°",
+        "es": "Lager oscura Flekovský 13°",
+        "fr": "Lager brune Flekovský 13°",
+        "it": "Lager scura Flekovský 13°",
+        "pt-BR": "Lager escura Flekovský 13°",
+        "de": "Dunkles Flekovský 13°",
+        "ru": "Тёмное Flekovský 13°",
+        "cs": "Flekovský tmavý ležák 13°",
+        "pl": "Ciemny lager Flekovský 13°",
+        "el": "Σκούρα lager Flekovský 13°",
+        "tr": "Flekovský 13° koyu lager",
+        "nl": "Donker Flekovský 13°",
+        "da": "Mørk Flekovský 13°",
+        "nb": "Mørk Flekovský 13°",
+        "sv": "Mörk Flekovský 13°",
+        "fi": "Tumma Flekovský 13°"
+      },
+      "sources": [
+        "https://allaboutbeer.com/article/u-fleku-flekovsky-lezak-13/",
+        "https://www.beervanablog.com/beervana/2023/10/3/the-making-of-a-classic-pragues-u-fleku-dark-lager",
+        "https://expats.cz/czech-news/article/hopping-back-in-time-a-ranking-of-the-best-traditional-czech-pubs-in-prague"
+      ]
+    },
+    {
+      "id": "prague-nase-maso",
+      "language": "cs",
+      "name": {
+        "cs": "Naše maso",
+        "en": "Naše maso",
+        "ko": "나셰 마소"
+      },
+      "city": {
+        "en": "Prague",
+        "ko": "프라하",
+        "cs": "Praha",
+        "ru": "Прага",
+        "pl": "Praga",
+        "el": "Πράγα",
+        "tr": "Prag",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "pt-BR": "Praga",
+        "de": "Prag",
+        "nl": "Praag",
+        "da": "Prag",
+        "nb": "Praha",
+        "sv": "Prag",
+        "fi": "Praha",
+        "ja": "プラハ",
+        "zh-Hans": "布拉格",
+        "zh-Hant": "布拉格",
+        "th": "ปราก",
+        "vi": "Praha",
+        "id": "Praha"
+      },
+      "cuisine": {
+        "ko": "정육점 식당",
+        "en": "Butcher shop & counter",
+        "ja": "精肉店のイートイン",
+        "zh-Hans": "肉铺小食",
+        "zh-Hant": "肉舖小食",
+        "th": "ร้านขายเนื้อพร้อมที่นั่งทาน",
+        "vi": "Tiệm thịt kiêm quầy ăn",
+        "id": "Toko daging dengan kedai makan",
+        "es": "Carnicería con barra",
+        "fr": "Boucherie avec comptoir",
+        "it": "Macelleria con bancone",
+        "pt-BR": "Açougue com balcão",
+        "de": "Metzgerei mit Imbiss",
+        "ru": "Мясная лавка с закусочной",
+        "cs": "Řeznictví s bistrem",
+        "pl": "Sklep mięsny z bistro",
+        "el": "Κρεοπωλείο με πάγκο φαγητού",
+        "tr": "Kasap ve tezgâh",
+        "nl": "Slagerij met toonbank",
+        "da": "Slagter med disk",
+        "nb": "Slakter med disk",
+        "sv": "Slakteri med disk",
+        "fi": "Lihakauppa ja lounastiski"
+      },
+      "symbol": "flame.fill",
+      "address": "Dlouhá 727/39, 110 00 Praha 1 – Staré Město",
+      "latitude": 50.090931,
+      "longitude": 14.4268989,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대표인 미트로프는 육즙이 많고 부드럽고 촉촉하다.",
+          "기름진 돼지고기를 써서 입에서 녹듯이 부드럽다."
+        ],
+        "en": [
+          "The signature meatloaf is juicy, tender and moist.",
+          "Made with fatty pork, it is tender enough to melt in the mouth."
+        ],
+        "ja": [
+          "看板のミートローフは肉汁たっぷりで柔らかく、しっとりしている。",
+          "脂ののった豚肉を使い、口の中でとろけるほど柔らかい。"
+        ],
+        "zh-Hans": [
+          "招牌肉糕多汁、软嫩又湿润。",
+          "用的是肥美的猪肉，软得入口即化。"
+        ],
+        "zh-Hant": [
+          "招牌肉糕多汁、軟嫩又濕潤。",
+          "用的是肥美的豬肉，軟得入口即化。"
+        ],
+        "th": [
+          "มีตโลฟซิกเนเจอร์ฉ่ำ นุ่ม และชุ่มชื้น",
+          "ใช้หมูติดมัน จึงนุ่มจนละลายในปาก"
+        ],
+        "vi": [
+          "Món thịt xay nướng đặc trưng mọng nước, mềm và ẩm.",
+          "Làm từ thịt heo nhiều mỡ, mềm đến mức tan trong miệng."
+        ],
+        "id": [
+          "Meatloaf andalannya juicy, empuk, dan lembap.",
+          "Dibuat dari babi berlemak, empuknya sampai lumer di mulut."
+        ],
+        "es": [
+          "El pastel de carne de la casa es jugoso, tierno y húmedo.",
+          "Hecho con cerdo graso, se deshace en la boca."
+        ],
+        "fr": [
+          "Le pain de viande maison est juteux, tendre et moelleux.",
+          "Préparé avec du porc gras, il fond dans la bouche."
+        ],
+        "it": [
+          "Il polpettone della casa è succoso, tenero e morbido.",
+          "Fatto con maiale grasso, si scioglie in bocca."
+        ],
+        "pt-BR": [
+          "O bolo de carne da casa é suculento, macio e úmido.",
+          "Feito com porco gordo, derrete na boca."
+        ],
+        "de": [
+          "Der Hackbraten des Hauses ist saftig, zart und feucht.",
+          "Mit fettem Schweinefleisch gemacht, zergeht er auf der Zunge."
+        ],
+        "ru": [
+          "Фирменный мясной рулет сочный, нежный и влажный.",
+          "Его делают из жирной свинины, и он тает во рту."
+        ],
+        "cs": [
+          "Zdejší sekaná je šťavnatá, křehká a vláčná.",
+          "Díky tučnému vepřovému se rozplývá na jazyku."
+        ],
+        "pl": [
+          "Firmowa pieczeń rzymska jest soczysta, delikatna i wilgotna.",
+          "Zrobiona z tłustej wieprzowiny, rozpływa się w ustach."
+        ],
+        "el": [
+          "Το ρολό κιμά του μαγαζιού είναι ζουμερό, τρυφερό και υγρό.",
+          "Φτιαγμένο με λιπαρό χοιρινό, λιώνει στο στόμα."
+        ],
+        "tr": [
+          "Dükkânın rulo köftesi sulu, yumuşak ve nemli.",
+          "Yağlı domuz etiyle yapıldığından ağızda eriyor."
+        ],
+        "nl": [
+          "Het huisgehaktbrood is sappig, mals en smeuïg.",
+          "Gemaakt met vet varkensvlees smelt het in de mond."
+        ],
+        "da": [
+          "Husets farsbrød er saftigt, mørt og fugtigt.",
+          "Lavet med fedt svinekød smelter det på tungen."
+        ],
+        "nb": [
+          "Husets kjøttpudding er saftig, mør og fuktig.",
+          "Laget med fett svinekjøtt smelter den på tungen."
+        ],
+        "sv": [
+          "Husets köttfärslimpa är saftig, mör och fuktig.",
+          "Gjord på fett fläskkött smälter den i munnen."
+        ],
+        "fi": [
+          "Talon lihamureke on mehukas, murea ja kostea.",
+          "Rasvaisesta porsaasta tehtynä se sulaa suussa."
+        ]
+      },
+      "signature": {
+        "ko": "미트로프(세카나)",
+        "en": "Meatloaf (sekaná)",
+        "ja": "ミートローフ（セカナー）",
+        "zh-Hans": "捷克肉糕（sekaná）",
+        "zh-Hant": "捷克肉糕（sekaná）",
+        "th": "มีตโลฟ (เซกานา)",
+        "vi": "Thịt xay nướng (sekaná)",
+        "id": "Meatloaf (sekaná)",
+        "es": "Pastel de carne (sekaná)",
+        "fr": "Pain de viande (sekaná)",
+        "it": "Polpettone (sekaná)",
+        "pt-BR": "Bolo de carne (sekaná)",
+        "de": "Hackbraten (sekaná)",
+        "ru": "Мясной рулет (sekaná)",
+        "cs": "Sekaná",
+        "pl": "Pieczeń rzymska (sekaná)",
+        "el": "Ρολό κιμά (sekaná)",
+        "tr": "Rulo köfte (sekaná)",
+        "nl": "Gehaktbrood (sekaná)",
+        "da": "Farsbrød (sekaná)",
+        "nb": "Kjøttpudding (sekaná)",
+        "sv": "Köttfärslimpa (sekaná)",
+        "fi": "Lihamureke (sekaná)"
+      },
+      "sources": [
+        "https://tasteofprague.com/pragueblog/nase-masos-czech-meatloaf-recipe",
+        "https://www.timeout.com/prague/restaurants/nase-maso"
+      ]
+    },
+    {
+      "id": "prague-u-pinkasu",
+      "language": "cs",
+      "name": {
+        "cs": "U Pinkasů",
+        "en": "U Pinkasů",
+        "ko": "우 핑카수"
+      },
+      "city": {
+        "en": "Prague",
+        "ko": "프라하",
+        "cs": "Praha",
+        "ru": "Прага",
+        "pl": "Praga",
+        "el": "Πράγα",
+        "tr": "Prag",
+        "es": "Praga",
+        "fr": "Prague",
+        "it": "Praga",
+        "pt-BR": "Praga",
+        "de": "Prag",
+        "nl": "Praag",
+        "da": "Prag",
+        "nb": "Praha",
+        "sv": "Prag",
+        "fi": "Praha",
+        "ja": "プラハ",
+        "zh-Hans": "布拉格",
+        "zh-Hant": "布拉格",
+        "th": "ปราก",
+        "vi": "Praha",
+        "id": "Praha"
+      },
+      "cuisine": {
+        "ko": "체코 맥줏집",
+        "en": "Czech pub",
+        "ja": "チェコのビアホール",
+        "zh-Hans": "捷克啤酒馆",
+        "zh-Hant": "捷克啤酒館",
+        "th": "ผับเช็ก",
+        "vi": "Quán bia Séc",
+        "id": "Pub Ceko",
+        "es": "Cervecería checa",
+        "fr": "Brasserie tchèque",
+        "it": "Birreria ceca",
+        "pt-BR": "Cervejaria tcheca",
+        "de": "Tschechisches Bierlokal",
+        "ru": "Чешская пивная",
+        "cs": "Pivnice",
+        "pl": "Czeska piwiarnia",
+        "el": "Τσέχικη μπιραρία",
+        "tr": "Çek birahanesi",
+        "nl": "Tsjechisch bierlokaal",
+        "da": "Tjekkisk ølstue",
+        "nb": "Tsjekkisk ølstue",
+        "sv": "Tjeckisk ölstuga",
+        "fi": "Tšekkiläinen olutravintola"
+      },
+      "symbol": "mug.fill",
+      "address": "Jungmannovo náměstí 16, 110 00 Praha 1 – Nové Město",
+      "latitude": 50.0832045,
+      "longitude": 14.4234081,
+      "family": "drink",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "body": 3.0,
+        "dryness": 3.0,
+        "drinkAcidity": 1.5
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "생맥주 필스너가 신선하고 크리미하며 맛이 풍부하다.",
+          "음식은 굴라시 · 스비치코바처럼 든든한 체코 옛 요리다."
+        ],
+        "en": [
+          "The draught Pilsner is fresh, creamy and rich in flavor.",
+          "The food is hearty traditional Czech fare such as goulash and svíčková."
+        ],
+        "ja": [
+          "生のピルスナーは新鮮でクリーミー、味わいが豊か。",
+          "料理はグラーシュやスヴィチュコヴァーなど、ボリュームのある伝統的なチェコ料理。"
+        ],
+        "zh-Hans": [
+          "生啤比尔森新鲜、绵密，味道浓郁。",
+          "菜是古拉什、奶油酱牛肉这类扎实的传统捷克菜。"
+        ],
+        "zh-Hant": [
+          "生啤皮爾森新鮮、綿密，味道濃郁。",
+          "菜是古拉什、奶油醬牛肉這類紮實的傳統捷克菜。"
+        ],
+        "th": [
+          "เบียร์พิลส์เนอร์สดจากก๊อกสดใหม่ ครีมมี่ และรสเข้ม",
+          "อาหารเป็นอาหารเช็กดั้งเดิมแบบอิ่มท้อง เช่น กูลาชและสวิชโควา"
+        ],
+        "vi": [
+          "Bia Pilsner tươi rót vòi tươi mát, béo mịn và đậm vị.",
+          "Món ăn là món Séc truyền thống chắc bụng như goulash và svíčková."
+        ],
+        "id": [
+          "Pilsner dari keran terasa segar, creamy, dan kaya rasa.",
+          "Makanannya masakan Ceko tradisional yang mengenyangkan seperti goulash dan svíčková."
+        ],
+        "es": [
+          "La Pilsner de barril es fresca, cremosa y de sabor intenso.",
+          "La comida es cocina checa tradicional y contundente, como gulash y svíčková."
+        ],
+        "fr": [
+          "La Pilsner pression est fraîche, crémeuse et riche en goût.",
+          "La cuisine est tchèque, traditionnelle et copieuse, comme le goulash et la svíčková."
+        ],
+        "it": [
+          "La Pilsner alla spina è fresca, cremosa e ricca di sapore.",
+          "Il cibo è cucina ceca tradizionale e sostanziosa, come gulasch e svíčková."
+        ],
+        "pt-BR": [
+          "A Pilsner de pressão é fresca, cremosa e de sabor intenso.",
+          "A comida é tcheca, tradicional e farta, como goulash e svíčková."
+        ],
+        "de": [
+          "Das Pilsner vom Fass ist frisch, cremig und vollmundig.",
+          "Das Essen ist deftige traditionelle böhmische Küche wie Gulasch und Svíčková."
+        ],
+        "ru": [
+          "Разливной пильзнер свежий, сливочный и насыщенный.",
+          "Еда — сытная традиционная чешская кухня: гуляш, свичкова."
+        ],
+        "cs": [
+          "Točená plzeň je čerstvá, krémová a plné chuti.",
+          "Jídlo je poctivá tradiční česká kuchyně jako guláš a svíčková."
+        ],
+        "pl": [
+          "Pilzner z beczki jest świeży, kremowy i pełen smaku.",
+          "Jedzenie to sycąca tradycyjna kuchnia czeska, jak gulasz i svíčková."
+        ],
+        "el": [
+          "Η βαρελίσια Pilsner είναι φρέσκια, κρεμώδης και πλούσια σε γεύση.",
+          "Το φαγητό είναι χορταστική παραδοσιακή τσέχικη κουζίνα, όπως γκούλας και svíčková."
+        ],
+        "tr": [
+          "Fıçı Pilsner taze, kremamsı ve zengin aromalı.",
+          "Yemekler gulaş ve svíčková gibi doyurucu geleneksel Çek mutfağı."
+        ],
+        "nl": [
+          "De getapte pils is fris, romig en vol van smaak.",
+          "Het eten is stevige traditionele Tsjechische kost zoals goulash en svíčková."
+        ],
+        "da": [
+          "Fadpilsneren er frisk, cremet og fyldig i smagen.",
+          "Maden er solid traditionel tjekkisk mad som gullasch og svíčková."
+        ],
+        "nb": [
+          "Fatpilsen er frisk, kremet og smaksrik.",
+          "Maten er solid tradisjonell tsjekkisk mat som gulasj og svíčková."
+        ],
+        "sv": [
+          "Fatpilsnern är frisk, krämig och smakrik.",
+          "Maten är mustig traditionell tjeckisk mat som gulasch och svíčková."
+        ],
+        "fi": [
+          "Hanapils on raikas, kermainen ja maultaan täyteläinen.",
+          "Ruoka on tuhtia perinteistä tšekkiläistä, kuten gulassia ja svíčkovaa."
+        ]
+      },
+      "signature": {
+        "ko": "생맥주 필스너 우르켈",
+        "en": "Pilsner Urquell on draught",
+        "ja": "ピルスナー・ウルケルの生",
+        "zh-Hans": "比尔森之源生啤",
+        "zh-Hant": "皮爾森之源生啤",
+        "th": "พิลส์เนอร์ อูร์เควลสดจากก๊อก",
+        "vi": "Pilsner Urquell rót vòi",
+        "id": "Pilsner Urquell dari keran",
+        "es": "Pilsner Urquell de barril",
+        "fr": "Pilsner Urquell à la pression",
+        "it": "Pilsner Urquell alla spina",
+        "pt-BR": "Pilsner Urquell de pressão",
+        "de": "Pilsner Urquell vom Fass",
+        "ru": "Разливной Pilsner Urquell",
+        "cs": "Točený Pilsner Urquell",
+        "pl": "Pilsner Urquell z beczki",
+        "el": "Βαρελίσια Pilsner Urquell",
+        "tr": "Fıçı Pilsner Urquell",
+        "nl": "Pilsner Urquell van de tap",
+        "da": "Pilsner Urquell fra fad",
+        "nb": "Pilsner Urquell fra fat",
+        "sv": "Pilsner Urquell på fat",
+        "fi": "Pilsner Urquell hanasta"
+      },
+      "sources": [
+        "https://praguebeergarden.com/pubs/post/u-pinkasu",
+        "https://prague.eu/en/objevujte/u-pinkasu-restaurant/",
+        "https://expats.cz/czech-news/article/hopping-back-in-time-a-ranking-of-the-best-traditional-czech-pubs-in-prague"
       ]
     }
   ]
