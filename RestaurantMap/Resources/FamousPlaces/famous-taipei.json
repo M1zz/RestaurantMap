@@ -1,0 +1,2882 @@
+{
+  "city": "taipei",
+  "researchedAt": "2026-12-04",
+  "places": [
+    {
+      "id": "taipei-lao-shan-dong",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Lao Shan Dong Homemade Noodles",
+        "zh-Hant": "老山東牛肉家常麵店",
+        "ko": "라오산둥 소고기 국수"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 소고기 국수",
+        "en": "Taiwanese beef noodle soup",
+        "ja": "台湾牛肉麺",
+        "zh-Hans": "台湾牛肉面",
+        "zh-Hant": "台灣牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อไต้หวัน",
+        "vi": "Mì bò Đài Loan",
+        "id": "Mi sapi Taiwan",
+        "es": "Sopa de fideos con ternera taiwanesa",
+        "fr": "Soupe de nouilles au bœuf taïwanaise",
+        "it": "Zuppa di noodles al manzo taiwanese",
+        "pt-BR": "Sopa de macarrão com carne taiwanesa",
+        "de": "Taiwanesische Rindfleisch-Nudelsuppe",
+        "ru": "Тайваньская лапша с говядиной",
+        "cs": "Tchajwanská hovězí nudlová polévka",
+        "pl": "Tajwańska zupa makaronowa z wołowiną",
+        "el": "Ταϊβανέζικη σούπα με νουντλς και βοδινό",
+        "tr": "Tayvan usulü sığır etli erişte çorbası",
+        "nl": "Taiwanese rundernoedelsoep",
+        "da": "Taiwansk oksenudlesuppe",
+        "nb": "Taiwansk biffnudelsuppe",
+        "sv": "Taiwanesisk nötnudelsoppa",
+        "fi": "Taiwanilainen häränlihanuudelikeitto"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "台北市萬華區西寧路70號B1",
+      "family": "noodle",
+      "depth": 4,
+      "kick": 3,
+      "axes": {
+        "noodleBite": 4,
+        "broth": 4
+      },
+      "confidence": "high",
+      "signature": {
+        "ko": "손으로 빚은 넓적한 면 소고기 국수",
+        "en": "Beef noodle soup with handmade flat noodles",
+        "ja": "手打ちの平打ち麺の牛肉麺",
+        "zh-Hans": "手工宽面牛肉面",
+        "zh-Hant": "手工寬麵牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อเส้นแบนทำมือ",
+        "vi": "Mì bò với sợi mì bản dẹt làm thủ công",
+        "id": "Mi sapi dengan mi pipih buatan tangan",
+        "es": "Sopa de ternera con fideos planos hechos a mano",
+        "fr": "Soupe de bœuf aux nouilles plates faites main",
+        "it": "Zuppa di manzo con noodles piatti fatti a mano",
+        "pt-BR": "Sopa de carne com macarrão chato feito à mão",
+        "de": "Rindfleischsuppe mit handgemachten breiten Nudeln",
+        "ru": "Суп с говядиной и широкой лапшой ручной работы",
+        "cs": "Hovězí polévka s ručně dělanými plochými nudlemi",
+        "pl": "Zupa wołowa z ręcznie robionym płaskim makaronem",
+        "el": "Βοδινή σούπα με χειροποίητα πλατιά νουντλς",
+        "tr": "El yapımı yassı erişteli sığır çorbası",
+        "nl": "Rundersoep met handgemaakte platte noedels",
+        "da": "Oksesuppe med håndlavede brede nudler",
+        "nb": "Oksesuppe med håndlagde brede nudler",
+        "sv": "Nötsoppa med handgjorda breda nudlar",
+        "fi": "Häränlihakeitto käsintehdyillä leveillä nuudeleilla"
+      },
+      "notes": {
+        "ko": [
+          "진한 소고기 육수는 구수하고 짭짤하며, 큼직한 소고기 덩어리가 부드럽게 무르익어 있다.",
+          "손으로 만든 넓적한 면은 쫄깃해서 국물을 잘 머금는다."
+        ],
+        "en": [
+          "The beef broth is deep and savory, with large chunks of beef cooked until tender.",
+          "The wide handmade noodles are chewy and carry the broth well."
+        ],
+        "ja": [
+          "牛肉の出汁は深くて塩気があり、大きめの牛肉がやわらかく煮込まれている。",
+          "手打ちの幅広麺はもちもちで、スープをよく絡める。"
+        ],
+        "zh-Hans": [
+          "牛肉汤底浓郁咸香，大块牛肉炖得软烂。",
+          "手工宽面筋道，很能裹住汤汁。"
+        ],
+        "zh-Hant": [
+          "牛肉湯底濃郁鹹香，大塊牛肉燉得軟爛。",
+          "手工寬麵筋道，很能裹住湯汁。"
+        ],
+        "th": [
+          "น้ำซุปเนื้อเข้มข้นกลมกล่อมและเค็มหอม เนื้อชิ้นใหญ่เคี่ยวจนนุ่ม",
+          "เส้นแบนทำมือเหนียวนุ่ม อุ้มน้ำซุปได้ดี"
+        ],
+        "vi": [
+          "Nước dùng bò đậm đà, mặn thơm, những miếng bò lớn được hầm mềm.",
+          "Sợi mì bản rộng làm thủ công dai và ngấm nước dùng tốt."
+        ],
+        "id": [
+          "Kuah sapinya pekat dan gurih, dengan potongan daging sapi besar yang empuk.",
+          "Mi pipih buatan tangannya kenyal dan menyerap kuah dengan baik."
+        ],
+        "es": [
+          "El caldo de ternera es profundo y sabroso, con trozos grandes de carne muy tiernos.",
+          "Los fideos anchos hechos a mano son elásticos y retienen bien el caldo."
+        ],
+        "fr": [
+          "Le bouillon de bœuf est profond et savoureux, avec de gros morceaux de viande bien tendres.",
+          "Les larges nouilles faites main sont élastiques et s'imprègnent bien du bouillon."
+        ],
+        "it": [
+          "Il brodo di manzo è profondo e saporito, con grossi pezzi di carne cotti fino a diventare teneri.",
+          "I noodles larghi fatti a mano sono elastici e trattengono bene il brodo."
+        ],
+        "pt-BR": [
+          "O caldo de carne é profundo e saboroso, com pedaços grandes de carne bem macios.",
+          "O macarrão largo feito à mão é elástico e absorve bem o caldo."
+        ],
+        "de": [
+          "Die Rinderbrühe ist kräftig und herzhaft, mit großen, zart gegarten Fleischstücken.",
+          "Die breiten handgemachten Nudeln sind bissfest und nehmen die Brühe gut auf."
+        ],
+        "ru": [
+          "Говяжий бульон насыщенный и солоноватый, с крупными кусками мяса, томлёного до мягкости.",
+          "Широкая лапша ручной работы упругая и хорошо впитывает бульон."
+        ],
+        "cs": [
+          "Hovězí vývar je hluboký a slaný, s velkými kusy masa uvařenými do měkka.",
+          "Široké ručně dělané nudle jsou pružné a dobře nasají vývar."
+        ],
+        "pl": [
+          "Wołowy bulion jest głęboki i słony, z dużymi kawałkami mięsa gotowanymi do miękkości.",
+          "Szerokie ręcznie robione kluski są sprężyste i dobrze chłoną bulion."
+        ],
+        "el": [
+          "Ο ζωμός βοδινού είναι βαθύς και αλμυρός, με μεγάλα κομμάτια κρέατος βρασμένα μέχρι να μαλακώσουν.",
+          "Τα πλατιά χειροποίητα νουντλς είναι ελαστικά και απορροφούν καλά τον ζωμό."
+        ],
+        "tr": [
+          "Sığır eti suyu derin ve tuzlu, iri et parçaları yumuşayana dek pişirilmiş.",
+          "El yapımı geniş erişteler çiğneneceği kıvamda ve suyu iyi emiyor."
+        ],
+        "nl": [
+          "De runderbouillon is diep en hartig, met grote stukken vlees die mals gestoofd zijn.",
+          "De brede handgemaakte noedels zijn veerkrachtig en nemen de bouillon goed op."
+        ],
+        "da": [
+          "Oksebouillonen er dyb og salt, med store stykker kød, der er kogt møre.",
+          "De brede håndlavede nudler er sejtrækkende og suger bouillonen godt til sig."
+        ],
+        "nb": [
+          "Oksebuljongen er dyp og salt, med store biter kjøtt som er kokt møre.",
+          "De brede håndlagde nudlene er seige og tar godt opp buljongen."
+        ],
+        "sv": [
+          "Nötbuljongen är djup och salt, med stora bitar kött som kokats mört.",
+          "De breda handgjorda nudlarna är sega och drar åt sig buljongen väl."
+        ],
+        "fi": [
+          "Naudanlihalientä on syvä ja suolainen, ja isot lihapalat on kypsennetty murearaksi.",
+          "Leveät käsintehdyt nuudelit ovat sitkeitä ja imevät liemen hyvin."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://www.willflyforfood.net/taipei-restaurants/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html"
+      ]
+    },
+    {
+      "id": "taipei-wangs-broth",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Wang's Broth",
+        "zh-Hant": "小王清湯瓜仔肉",
+        "ko": "왕스 브로스"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 루러우판(간장 졸임 돼지고기 덮밥)",
+        "en": "Taiwanese braised pork rice",
+        "ja": "台湾の魯肉飯(豚肉の煮込みご飯)",
+        "zh-Hans": "台湾卤肉饭",
+        "zh-Hant": "台灣滷肉飯",
+        "th": "ข้าวหมูตุ๋นซีอิ๊วแบบไต้หวัน",
+        "vi": "Cơm thịt heo kho kiểu Đài Loan",
+        "id": "Nasi daging babi rebus ala Taiwan",
+        "es": "Arroz con cerdo estofado taiwanés",
+        "fr": "Riz au porc braisé taïwanais",
+        "it": "Riso con maiale brasato taiwanese",
+        "pt-BR": "Arroz com porco braseado taiwanês",
+        "de": "Taiwanesischer Reis mit geschmortem Schweinefleisch",
+        "ru": "Тайваньский рис с тушёной свининой",
+        "cs": "Tchajwanská rýže s dušeným vepřovým",
+        "pl": "Tajwański ryż z duszoną wieprzowiną",
+        "el": "Ταϊβανέζικο ρύζι με μαγειρεμένο χοιρινό",
+        "tr": "Tayvan usulü terbiyeli domuz etli pilav",
+        "nl": "Taiwanese rijst met gestoofd varkensvlees",
+        "da": "Taiwansk ris med braiseret svinekød",
+        "nb": "Taiwansk ris med braisert svinekjøtt",
+        "sv": "Taiwanesiskt ris med bräserad fläskkött",
+        "fi": "Taiwanilainen riisi haudutetulla possulla"
+      },
+      "symbol": "fork.knife",
+      "address": "台北市萬華區華西街17之4號",
+      "family": "basic",
+      "depth": 4,
+      "kick": 2,
+      "axes": {},
+      "confidence": "high",
+      "signature": {
+        "ko": "루러우판과 오이 절임 돼지고기 맑은 국",
+        "en": "Braised pork rice with pickled-cucumber pork soup",
+        "ja": "魯肉飯と漬けキュウリ入り豚肉のスープ",
+        "zh-Hans": "卤肉饭配瓜仔肉清汤",
+        "zh-Hant": "滷肉飯配瓜仔肉清湯",
+        "th": "ข้าวหมูตุ๋นซีอิ๊วกับซุปหมูสับแตงกวาดอง",
+        "vi": "Cơm thịt heo kho kèm canh thịt heo dưa chuột muối",
+        "id": "Nasi babi rebus dengan sup daging babi dan acar timun",
+        "es": "Arroz de cerdo estofado con sopa de cerdo y pepino encurtido",
+        "fr": "Riz au porc braisé et soupe de porc aux cornichons",
+        "it": "Riso di maiale brasato con zuppa di maiale e cetrioli sottaceto",
+        "pt-BR": "Arroz de porco braseado com sopa de porco e pepino em conserva",
+        "de": "Geschmorter Schweinefleischreis mit klarer Suppe mit eingelegter Gurke",
+        "ru": "Рис с тушёной свининой и прозрачный суп со свининой и маринованным огурцом",
+        "cs": "Rýže s dušeným vepřovým a čirá polévka s nakládanou okurkou",
+        "pl": "Ryż z duszoną wieprzowiną i klarowna zupa z marynowanym ogórkiem",
+        "el": "Ρύζι με μαγειρεμένο χοιρινό και ζωμό με τουρσί αγγούρι",
+        "tr": "Terbiyeli domuz etli pilav ve turşu salatalıklı domuz çorbası",
+        "nl": "Rijst met gestoofd varkensvlees en heldere soep met ingelegde komkommer",
+        "da": "Ris med braiseret svinekød og klar suppe med syltet agurk",
+        "nb": "Ris med braisert svinekjøtt og klar suppe med syltet agurk",
+        "sv": "Ris med bräserat fläskkött och klar soppa med inlagd gurka",
+        "fi": "Haudutettua possuriisiä ja kirkas keitto suolakurkulla"
+      },
+      "notes": {
+        "ko": [
+          "돼지고기를 간장 양념에 오래 졸여 짭짤하고 달큼하며, 쫀득한 질감이 밥 위에 윤기 있게 얹힌다.",
+          "오이 절임을 넣은 맑은 돼지고기 국이 곁들여져 기름진 맛을 개운하게 씻어 준다."
+        ],
+        "en": [
+          "Pork is simmered for hours in soy sauce until it turns sweet-savory and sticky, then spooned glossy over the rice.",
+          "A clear pork soup with pickled cucumber comes alongside and cuts through the richness."
+        ],
+        "ja": [
+          "豚肉を醤油で長時間煮込み、甘じょっぱくとろりとしたタレがご飯の上でつやよく絡む。",
+          "きゅうりの漬物入りの澄んだ豚肉スープが添えられ、脂っこさをさっぱりさせる。"
+        ],
+        "zh-Hans": [
+          "猪肉用酱油长时间卤制，咸甜黏润，油亮地淋在米饭上。",
+          "配上加了腌黄瓜的清澈肉汤，能解去油腻。"
+        ],
+        "zh-Hant": [
+          "豬肉用醬油長時間滷製，鹹甜黏潤，油亮地淋在白飯上。",
+          "搭配加了醃黃瓜的清澈肉湯，能解去油膩。"
+        ],
+        "th": [
+          "เนื้อหมูเคี่ยวในซีอิ๊วนานจนหวานเค็มและเหนียวหนึบ ราดบนข้าวเป็นมันวาว",
+          "มาพร้อมซุปหมูใสใส่แตงกวาดอง ช่วยตัดความเลี่ยน"
+        ],
+        "vi": [
+          "Thịt heo được kho lâu với xì dầu đến khi ngọt mặn và sánh dẻo, rưới bóng loáng lên cơm.",
+          "Kèm canh thịt heo trong có dưa chuột muối giúp làm dịu vị béo."
+        ],
+        "id": [
+          "Daging babi direbus lama dalam kecap asin hingga manis-gurih dan lengket, lalu disendokkan mengilap di atas nasi.",
+          "Sup babi bening dengan acar timun menyertainya dan menyegarkan rasa berminyak."
+        ],
+        "es": [
+          "El cerdo se cuece durante horas en salsa de soja hasta quedar dulce, salado y pegajoso, y se sirve brillante sobre el arroz.",
+          "Lo acompaña una sopa clara de cerdo con pepino encurtido que alivia la untuosidad."
+        ],
+        "fr": [
+          "Le porc mijote des heures dans la sauce soja jusqu'à devenir sucré-salé et collant, puis nappe le riz d'un voile brillant.",
+          "Une soupe claire de porc aux cornichons l'accompagne et coupe le gras."
+        ],
+        "it": [
+          "Il maiale cuoce per ore nella salsa di soia fino a diventare dolce-salato e colloso, e viene versato lucido sul riso.",
+          "Lo accompagna una zuppa chiara di maiale con cetriolo sottaceto che stempera la untuosità."
+        ],
+        "pt-BR": [
+          "O porco cozinha por horas no molho de soja até ficar agridoce e pegajoso, e é servido brilhante sobre o arroz.",
+          "Acompanha uma sopa clara de porco com pepino em conserva que alivia a gordura."
+        ],
+        "de": [
+          "Das Schweinefleisch schmort stundenlang in Sojasauce, bis es süß-salzig und klebrig ist, und liegt glänzend auf dem Reis.",
+          "Dazu gibt es eine klare Schweinesuppe mit eingelegter Gurke, die die Fülle auflockert."
+        ],
+        "ru": [
+          "Свинину долго томят в соевом соусе, пока она не станет сладко-солёной и липкой, и подают блестящей поверх риса.",
+          "К ней дают прозрачный суп со свининой и маринованным огурцом, который смягчает жирность."
+        ],
+        "cs": [
+          "Vepřové se hodiny dusí v sójové omáčce, až je sladko-slané a lepkavé, a lesklé se podává na rýži.",
+          "K tomu čirá vepřová polévka s nakládanou okurkou, která zmírní mastnotu."
+        ],
+        "pl": [
+          "Wieprzowina dusi się godzinami w sosie sojowym, aż stanie się słodko-słona i lepka, po czym błyszcząca ląduje na ryżu.",
+          "Obok podaje się klarowną zupę wieprzową z ogórkiem kiszonym, która łagodzi tłustość."
+        ],
+        "el": [
+          "Το χοιρινό σιγοβράζει ώρες σε σάλτσα σόγιας μέχρι να γίνει γλυκαλμυρό και κολλώδες και σερβίρεται γυαλιστερό πάνω στο ρύζι.",
+          "Συνοδεύεται από διαυγή σούπα χοιρινού με τουρσί αγγούρι που σπάει τη λιπαρότητα."
+        ],
+        "tr": [
+          "Domuz eti saatlerce soya sosunda pişer, tatlı-tuzlu ve yapışkan hâle gelir, pilavın üstüne parlak biçimde konur.",
+          "Yanında turşu salatalıklı berrak bir domuz çorbası gelir ve yağlılığı dengeler."
+        ],
+        "nl": [
+          "Het varkensvlees sudderde uren in sojasaus tot het zoet-hartig en kleverig is en glanzend over de rijst wordt geschept.",
+          "Er hoort een heldere varkenssoep met ingelegde komkommer bij die de zwaarte doorbreekt."
+        ],
+        "da": [
+          "Svinekødet simrer i timevis i sojasovs, til det er sødt-salt og klistret, og lægges blankt oven på risene.",
+          "Til hører en klar svinesuppe med syltet agurk, der tager det fede af."
+        ],
+        "nb": [
+          "Svinekjøttet småkoker i timevis i soyasaus til det er søtt-salt og klissete, og legges blankt over risen.",
+          "Til følger en klar svinesuppe med syltet agurk som tar bort fettheten."
+        ],
+        "sv": [
+          "Fläskköttet puttrar i timmar i sojasås tills det blir sött-salt och kladdigt och läggs blankt över riset.",
+          "Därtill serveras en klar fläsksoppa med inlagd gurka som tar bort fetman."
+        ],
+        "fi": [
+          "Possua haudutetaan tuntikausia soijakastikkeessa, kunnes se on makeansuolaista ja tahmeaa, ja se kauhotaan kiiltävänä riisin päälle.",
+          "Mukana tulee kirkas possukeitto suolakurkulla, joka keventää rasvaisuutta."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://www.willflyforfood.net/taipei-restaurants/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html",
+        "https://en.wikipedia.org/wiki/Wang%27s_Broth"
+      ]
+    },
+    {
+      "id": "taipei-fuhong-beef-noodles",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Fuhong Beef Noodles",
+        "zh-Hant": "富宏牛肉麵",
+        "ko": "푸홍 소고기 국수"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 소고기 국수",
+        "en": "Taiwanese beef noodle soup",
+        "ja": "台湾牛肉麺",
+        "zh-Hans": "台湾牛肉面",
+        "zh-Hant": "台灣牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อไต้หวัน",
+        "vi": "Mì bò Đài Loan",
+        "id": "Mi sapi Taiwan",
+        "es": "Sopa de fideos con ternera taiwanesa",
+        "fr": "Soupe de nouilles au bœuf taïwanaise",
+        "it": "Zuppa di noodles al manzo taiwanese",
+        "pt-BR": "Sopa de macarrão com carne taiwanesa",
+        "de": "Taiwanesische Rindfleisch-Nudelsuppe",
+        "ru": "Тайваньская лапша с говядиной",
+        "cs": "Tchajwanská hovězí nudlová polévka",
+        "pl": "Tajwańska zupa makaronowa z wołowiną",
+        "el": "Ταϊβανέζικη σούπα με νουντλς και βοδινό",
+        "tr": "Tayvan usulü sığır etli erişte çorbası",
+        "nl": "Taiwanese rundernoedelsoep",
+        "da": "Taiwansk oksenudlesuppe",
+        "nb": "Taiwansk biffnudelsuppe",
+        "sv": "Taiwanesisk nötnudelsoppa",
+        "fi": "Taiwanilainen häränlihanuudelikeitto"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "台北市萬華區洛陽街67號",
+      "family": "noodle",
+      "depth": 3,
+      "kick": 2,
+      "axes": {
+        "noodleBite": 3,
+        "broth": 3
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "소기름을 더한 홍샤오 소고기 국수",
+        "en": "Soy-braised beef noodle soup enriched with beef tallow",
+        "ja": "牛脂をきかせた醤油煮込みの牛肉麺",
+        "zh-Hans": "加了牛油的红烧牛肉面",
+        "zh-Hant": "加了牛油的紅燒牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อตุ๋นซีอิ๊วเพิ่มความมันด้วยไขมันเนื้อ",
+        "vi": "Mì bò hầm xì dầu thêm mỡ bò",
+        "id": "Mi sapi rebus kecap dengan lemak sapi",
+        "es": "Sopa de fideos con ternera estofada en soja y sebo de vaca",
+        "fr": "Soupe de nouilles au bœuf braisé à la sauce soja, relevée de suif",
+        "it": "Zuppa di noodles al manzo brasato in soia con sego bovino",
+        "pt-BR": "Sopa de macarrão com carne braseada em shoyu e sebo bovino",
+        "de": "Nudelsuppe mit sojageschmortem Rindfleisch und Rindertalg",
+        "ru": "Лапша с говядиной, тушёной в соевом соусе, с говяжьим жиром",
+        "cs": "Nudlová polévka s hovězím dušeným v sóji a hovězím lojem",
+        "pl": "Zupa makaronowa z wołowiną duszoną w sosie sojowym i łojem wołowym",
+        "el": "Σούπα με νουντλς και βοδινό μαγειρεμένο σε σόγια με βοδινό λίπος",
+        "tr": "Soya soslu yahnide pişmiş sığır etli, sığır donyağıyla zenginleştirilmiş erişte çorbası",
+        "nl": "Noedelsoep met in soja gestoofd rundvlees en rundervet",
+        "da": "Nudelsuppe med sojabraiseret oksekød og oksetalg",
+        "nb": "Nudelsuppe med soyabraisert oksekjøtt og oksetalg",
+        "sv": "Nudelsoppa med sojabräserat nötkött och nötfett",
+        "fi": "Nuudelikeitto soijassa haudutetulla naudanlihalla ja häränrasvalla"
+      },
+      "notes": {
+        "ko": [
+          "간장으로 졸인 국물은 순하고 맵지 않으며, 소기름이 더해져 고소하고 묵직하다.",
+          "굵은 면과 부드럽게 삶은 소고기가 어우러지고, 식탁의 양념으로 맛을 더해 먹는다."
+        ],
+        "en": [
+          "The soy-braised broth is mild and not spicy, with beef tallow adding a rounder, richer body.",
+          "Thick noodles and soft braised beef make up the bowl, and condiments on the table let you adjust it."
+        ],
+        "ja": [
+          "醤油で煮込んだスープはまろやかで辛くなく、牛脂がコクを足している。",
+          "太めの麺とやわらかい煮込み牛肉の組み合わせで、卓上の調味料で味を加減できる。"
+        ],
+        "zh-Hans": [
+          "酱油卤制的汤头温和不辣，加入牛油后更显醇厚。",
+          "粗面配上软烂的卤牛肉，桌上的调味料可自行调整口味。"
+        ],
+        "zh-Hant": [
+          "醬油滷製的湯頭溫和不辣，加入牛油後更顯醇厚。",
+          "粗麵配上軟爛的滷牛肉，桌上的調味料可自行調整口味。"
+        ],
+        "th": [
+          "น้ำซุปตุ๋นซีอิ๊วรสนุ่มไม่เผ็ด ไขมันเนื้อช่วยเพิ่มความมันกลมกล่อม",
+          "เส้นหนากับเนื้อตุ๋นนุ่ม และมีเครื่องปรุงบนโต๊ะให้ปรับรสได้เอง"
+        ],
+        "vi": [
+          "Nước dùng hầm xì dầu dịu, không cay, mỡ bò làm vị béo ngậy tròn đầy hơn.",
+          "Sợi mì dày cùng thịt bò hầm mềm, có gia vị trên bàn để tự chỉnh vị."
+        ],
+        "id": [
+          "Kuah rebus kecapnya lembut dan tidak pedas, dengan lemak sapi yang menambah kekayaan rasa.",
+          "Mi tebal dan daging sapi rebus yang empuk, dengan bumbu di meja untuk menyesuaikan rasa."
+        ],
+        "es": [
+          "El caldo estofado en soja es suave y nada picante, y el sebo de vaca le da más cuerpo.",
+          "Fideos gruesos y ternera tierna, con condimentos en la mesa para ajustar el sabor."
+        ],
+        "fr": [
+          "Le bouillon braisé à la sauce soja est doux, non pimenté, et le suif lui donne plus de rondeur.",
+          "Nouilles épaisses et bœuf fondant, avec des condiments sur la table pour ajuster."
+        ],
+        "it": [
+          "Il brodo brasato in soia è dolce e per niente piccante, con il sego che gli dà più corpo.",
+          "Noodles spessi e manzo tenero, con condimenti sul tavolo per regolare il gusto."
+        ],
+        "pt-BR": [
+          "O caldo braseado em shoyu é suave, sem pimenta, e o sebo dá mais corpo.",
+          "Macarrão grosso e carne macia, com temperos na mesa para ajustar o sabor."
+        ],
+        "de": [
+          "Die sojageschmorte Brühe ist mild und nicht scharf, der Rindertalg gibt ihr mehr Fülle.",
+          "Dicke Nudeln und zartes Rindfleisch, am Tisch stehen Gewürze zum Nachwürzen bereit."
+        ],
+        "ru": [
+          "Бульон, тушёный в соевом соусе, мягкий и не острый, а говяжий жир добавляет ему насыщенности.",
+          "Толстая лапша и мягкая говядина, а приправы на столе позволяют настроить вкус."
+        ],
+        "cs": [
+          "Vývar dušený v sóji je jemný a nepálivý, hovězí lůj mu dodává plnost.",
+          "Tlusté nudle a měkké hovězí, na stole jsou koření k dochucení."
+        ],
+        "pl": [
+          "Bulion duszony w sosie sojowym jest łagodny, niepikantny, a łój wołowy dodaje mu pełni.",
+          "Grube kluski i miękka wołowina, a przyprawy na stole pozwalają dopasować smak."
+        ],
+        "el": [
+          "Ο ζωμός που σιγοβράζει σε σόγια είναι ήπιος και καθόλου καυτερός, και το βοδινό λίπος του δίνει πληρότητα.",
+          "Χοντρά νουντλς και τρυφερό βοδινό, με καρυκεύματα στο τραπέζι για προσαρμογή της γεύσης."
+        ],
+        "tr": [
+          "Soya sosunda pişen et suyu yumuşak ve acısızdır, sığır donyağı ona daha dolgun bir gövde verir.",
+          "Kalın erişteler ve yumuşak et, masadaki baharatlarla tat ayarlanır."
+        ],
+        "nl": [
+          "De in soja gestoofde bouillon is mild en niet pittig, het rundervet geeft hem extra body.",
+          "Dikke noedels en mals rundvlees, met kruiden op tafel om de smaak bij te stellen."
+        ],
+        "da": [
+          "Den sojabraiserede bouillon er mild og ikke stærk, og oksetalgen giver den fylde.",
+          "Tykke nudler og mørt oksekød, og krydderier på bordet til at justere smagen."
+        ],
+        "nb": [
+          "Den soyabraiserte buljongen er mild og ikke sterk, og oksetalgen gir den fylde.",
+          "Tykke nudler og mørt oksekjøtt, og krydder på bordet til å justere smaken."
+        ],
+        "sv": [
+          "Den sojabräserade buljongen är len och inte stark, och nötfettet ger den fyllighet.",
+          "Tjocka nudlar och mört nötkött, med kryddor på bordet för att justera smaken."
+        ],
+        "fi": [
+          "Soijassa haudutettu liemi on miedon, ei tulinen, ja häränrasva antaa sille täyteläisyyttä.",
+          "Paksut nuudelit ja murea naudanliha, ja pöydän mausteilla voi säätää makua."
+        ]
+      },
+      "sources": [
+        "https://www.willflyforfood.net/taipei-restaurants/",
+        "https://girlonazebra.com/what-to-eat-in-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-yong-kang-beef-noodles",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Yong Kang Beef Noodles",
+        "zh-Hant": "永康牛肉麵",
+        "ko": "융캉 소고기 국수"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 소고기 국수",
+        "en": "Taiwanese beef noodle soup",
+        "ja": "台湾牛肉麺",
+        "zh-Hans": "台湾牛肉面",
+        "zh-Hant": "台灣牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อไต้หวัน",
+        "vi": "Mì bò Đài Loan",
+        "id": "Mi sapi Taiwan",
+        "es": "Sopa de fideos con ternera taiwanesa",
+        "fr": "Soupe de nouilles au bœuf taïwanaise",
+        "it": "Zuppa di noodles al manzo taiwanese",
+        "pt-BR": "Sopa de macarrão com carne taiwanesa",
+        "de": "Taiwanesische Rindfleisch-Nudelsuppe",
+        "ru": "Тайваньская лапша с говядиной",
+        "cs": "Tchajwanská hovězí nudlová polévka",
+        "pl": "Tajwańska zupa makaronowa z wołowiną",
+        "el": "Ταϊβανέζικη σούπα με νουντλς και βοδινό",
+        "tr": "Tayvan usulü sığır etli erişte çorbası",
+        "nl": "Taiwanese rundernoedelsoep",
+        "da": "Taiwansk oksenudlesuppe",
+        "nb": "Taiwansk biffnudelsuppe",
+        "sv": "Taiwanesisk nötnudelsoppa",
+        "fi": "Taiwanilainen häränlihanuudelikeitto"
+      },
+      "symbol": "flame.fill",
+      "address": "台北市大安區金山南路二段31巷17號",
+      "family": "noodle",
+      "depth": 5,
+      "kick": 4,
+      "axes": {
+        "noodleBite": 4,
+        "broth": 5
+      },
+      "confidence": "high",
+      "signature": {
+        "ko": "매콤한 홍샤오 소고기 국수",
+        "en": "Spicy red-braised beef noodle soup",
+        "ja": "辛い紅焼牛肉麺",
+        "zh-Hans": "麻辣红烧牛肉面",
+        "zh-Hant": "麻辣紅燒牛肉麵",
+        "th": "ก๋วยเตี๋ยวเนื้อตุ๋นซอสแดงรสเผ็ด",
+        "vi": "Mì bò hầm đỏ cay",
+        "id": "Mi sapi rebus merah pedas",
+        "es": "Sopa de fideos con ternera estofada roja y picante",
+        "fr": "Soupe de nouilles au bœuf braisé rouge épicé",
+        "it": "Zuppa di noodles al manzo brasato rosso piccante",
+        "pt-BR": "Sopa de macarrão com carne braseada vermelha picante",
+        "de": "Scharfe rotgeschmorte Rindfleisch-Nudelsuppe",
+        "ru": "Острая лапша с говядиной, тушёной в красном соусе",
+        "cs": "Pálivá nudlová polévka s červeně dušeným hovězím",
+        "pl": "Ostra zupa makaronowa z wołowiną duszoną na czerwono",
+        "el": "Πικάντικη σούπα με νουντλς και κόκκινο βραστό βοδινό",
+        "tr": "Acılı kırmızı yahnili sığır etli erişte çorbası",
+        "nl": "Pittige rood gestoofde rundernoedelsoep",
+        "da": "Skarp rødbraiseret oksenudlesuppe",
+        "nb": "Sterk rødbraisert oksenudelsuppe",
+        "sv": "Stark rödbräserad nötnudelsoppa",
+        "fi": "Tulinen punahaudutettu häränlihanuudelikeitto"
+      },
+      "notes": {
+        "ko": [
+          "고추 두반장 풍미가 강한 붉은 국물은 향신료 향이 짙고 진하며 매콤하다.",
+          "푹 익힌 소고기가 부드럽고, 쫄깃한 밀면과 힘줄이 함께 어우러진다."
+        ],
+        "en": [
+          "The red broth is dense and spiced, with a strong chili bean paste flavor and a steady heat.",
+          "The beef is braised until very tender and sits over chewy wheat noodles, often with tendon."
+        ],
+        "ja": [
+          "唐辛子豆板醤の風味が強い赤いスープは、香辛料の香りが濃く、じんわり辛い。",
+          "とろとろに煮えた牛肉がもちもちの小麦麺にのり、腱も一緒に入ることが多い。"
+        ],
+        "zh-Hans": [
+          "红色汤底浓郁，豆瓣酱味突出，香料气足，带着持续的辣。",
+          "牛肉炖得软烂，配上有嚼劲的小麦面条，常常还有牛筋。"
+        ],
+        "zh-Hant": [
+          "紅色湯底濃郁，豆瓣醬味突出，香料氣足，帶著持續的辣。",
+          "牛肉燉得軟爛，配上有嚼勁的小麥麵條，常常還有牛筋。"
+        ],
+        "th": [
+          "น้ำซุปสีแดงเข้มข้น รสพริกถั่วเหลืองหมักโดดเด่น กลิ่นเครื่องเทศหอม เผ็ดอยู่ในลำคอ",
+          "เนื้อเคี่ยวนุ่มมาก วางบนเส้นข้าวสาลีเหนียวนุ่ม มักมีเอ็นด้วย"
+        ],
+        "vi": [
+          "Nước dùng đỏ đậm đà, vị tương ớt đậu nổi bật, thơm gia vị và cay âm ỉ.",
+          "Thịt bò hầm rất mềm, đặt trên sợi mì lúa mì dai, thường có cả gân."
+        ],
+        "id": [
+          "Kuah merahnya pekat dan berempah, dengan rasa pasta kacang cabai yang kuat dan pedas yang stabil.",
+          "Daging sapi direbus sangat empuk di atas mi gandum kenyal, sering dengan urat."
+        ],
+        "es": [
+          "El caldo rojo es denso y especiado, con un fuerte sabor a pasta de alubias picante y un picor constante.",
+          "La ternera está muy tierna sobre fideos de trigo elásticos, a menudo con tendón."
+        ],
+        "fr": [
+          "Le bouillon rouge est dense et épicé, avec un fort goût de pâte de haricots pimentée et une chaleur constante.",
+          "Le bœuf est braisé jusqu'à être très tendre, posé sur des nouilles de blé élastiques, souvent avec du tendon."
+        ],
+        "it": [
+          "Il brodo rosso è denso e speziato, con un forte sapore di pasta di fagioli piccante e un calore costante.",
+          "Il manzo è brasato fino a diventare tenerissimo e poggia su noodles di grano elastici, spesso con tendine."
+        ],
+        "pt-BR": [
+          "O caldo vermelho é denso e condimentado, com forte sabor de pasta de feijão picante e ardência constante.",
+          "A carne é braseada até ficar bem macia, sobre macarrão de trigo elástico, muitas vezes com tendão."
+        ],
+        "de": [
+          "Die rote Brühe ist dicht und würzig, mit starkem Geschmack nach scharfer Bohnenpaste und gleichmäßiger Schärfe.",
+          "Das Rindfleisch ist butterweich geschmort und liegt auf bissfesten Weizennudeln, oft mit Sehnen."
+        ],
+        "ru": [
+          "Красный бульон густой и пряный, с ярким вкусом острой бобовой пасты и ровной остротой.",
+          "Говядина тушена до мягкости и лежит на упругой пшеничной лапше, часто вместе с сухожилиями."
+        ],
+        "cs": [
+          "Červený vývar je hustý a kořeněný, s výraznou chutí pálivé fazolové pasty a stálou pálivostí.",
+          "Hovězí je dušené do měkka a leží na pružných pšeničných nudlích, často s šlachou."
+        ],
+        "pl": [
+          "Czerwony bulion jest gęsty i przyprawiony, z wyraźnym smakiem ostrej pasty fasolowej i stałą ostrością.",
+          "Wołowina jest duszona do miękkości i leży na sprężystym makaronie pszennym, często ze ścięgnami."
+        ],
+        "el": [
+          "Ο κόκκινος ζωμός είναι πυκνός και αρωματισμένος, με έντονη γεύση καυτερής πάστας φασολιών και σταθερή καυτερότητα.",
+          "Το βοδινό είναι βρασμένο μέχρι να λιώσει πάνω σε ελαστικά σιτένια νουντλς, συχνά με τένοντα."
+        ],
+        "tr": [
+          "Kırmızı et suyu yoğun ve baharatlıdır; acı fasulye ezmesinin tadı belirgindir ve acılığı sürekli hissedilir.",
+          "Et çok yumuşak pişirilmiştir, çiğneneceği kıvamdaki buğday eriştelerinin üstünde, çoğunlukla tendonla birlikte gelir."
+        ],
+        "nl": [
+          "De rode bouillon is dik en gekruid, met een sterke smaak van pittige bonenpasta en een gestage hitte.",
+          "Het rundvlees is superzacht gestoofd op veerkrachtige tarwenoedels, vaak met pees."
+        ],
+        "da": [
+          "Den røde bouillon er tyk og krydret med en kraftig smag af skarp bønnepasta og en jævn varme.",
+          "Oksekødet er braiseret mørt over sejtrækkende hvedenudler, ofte med sene."
+        ],
+        "nb": [
+          "Den røde buljongen er tykk og krydret, med sterk smak av sterk bønnepasta og jevn varme.",
+          "Oksekjøttet er braisert mørt over seige hvetenudler, ofte med sene."
+        ],
+        "sv": [
+          "Den röda buljongen är tjock och kryddig med stark smak av het bönpasta och jämn hetta.",
+          "Nötköttet är bräserat mört över sega vetenudlar, ofta med sena."
+        ],
+        "fi": [
+          "Punainen liemi on sakea ja mausteinen, siinä on vahva tulisen papurahkan maku ja tasainen tulisuus.",
+          "Naudanliha on haudutettu murearaksi sitkeiden vehnänuudelien päälle, usein jänteen kera."
+        ]
+      },
+      "sources": [
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://www.taipei-escape.com/guides/best-street-food-taipei/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html",
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-fuzhou-shizu-pepper-bun",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Fuzhou Shizu Pepper Bun",
+        "zh-Hant": "福州世祖胡椒餅",
+        "ko": "푸저우 스주 후추 빵"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 길거리 간식",
+        "en": "Taiwanese street snack",
+        "ja": "台湾の屋台グルメ",
+        "zh-Hans": "台湾街头小吃",
+        "zh-Hant": "台灣街頭小吃",
+        "th": "อาหารว่างริมทางไต้หวัน",
+        "vi": "Món ăn vặt đường phố Đài Loan",
+        "id": "Jajanan kaki lima Taiwan",
+        "es": "Aperitivo callejero taiwanés",
+        "fr": "Snack de rue taïwanais",
+        "it": "Spuntino di strada taiwanese",
+        "pt-BR": "Lanche de rua taiwanês",
+        "de": "Taiwanesischer Straßensnack",
+        "ru": "Тайваньская уличная закуска",
+        "cs": "Tchajwanský pouliční snack",
+        "pl": "Tajwańska uliczna przekąska",
+        "el": "Ταϊβανέζικο street food σνακ",
+        "tr": "Tayvan sokak atıştırmalığı",
+        "nl": "Taiwanese straatsnack",
+        "da": "Taiwansk gadesnack",
+        "nb": "Taiwansk gatemat-snacks",
+        "sv": "Taiwanesisk gatumat",
+        "fi": "Taiwanilainen katuherkku"
+      },
+      "symbol": "flame.fill",
+      "address": "台北市松山區饒河街249號",
+      "family": "basic",
+      "depth": 4,
+      "kick": 3,
+      "axes": {},
+      "confidence": "high",
+      "signature": {
+        "ko": "화덕에 구운 후추 돼지고기 빵(후자오빙)",
+        "en": "Oven-baked black pepper pork bun (hujiaobing)",
+        "ja": "窯焼きの黒胡椒豚肉まん(胡椒餅)",
+        "zh-Hans": "炉烤黑胡椒猪肉饼(胡椒饼)",
+        "zh-Hant": "爐烤黑胡椒豬肉餅(胡椒餅)",
+        "th": "ซาลาเปาไส้หมูพริกไทยดำอบเตา (หูเจียวปิ่ง)",
+        "vi": "Bánh nướng nhân thịt heo tiêu đen (hồ tiêu bính)",
+        "id": "Roti panggang isi daging babi lada hitam (hujiaobing)",
+        "es": "Bollo horneado de cerdo y pimienta negra (hujiaobing)",
+        "fr": "Petit pain au porc et poivre noir cuit au four (hujiaobing)",
+        "it": "Panino al forno con maiale e pepe nero (hujiaobing)",
+        "pt-BR": "Pãozinho assado de porco com pimenta-preta (hujiaobing)",
+        "de": "Im Ofen gebackenes Brötchen mit Schweinefleisch und schwarzem Pfeffer (Hujiaobing)",
+        "ru": "Запечённая в печи булочка со свининой и чёрным перцем (хуцзяобин)",
+        "cs": "Pečená bulka s vepřovým a černým pepřem (hujiaobing)",
+        "pl": "Pieczona bułka z wieprzowiną i czarnym pieprzem (hujiaobing)",
+        "el": "Ψημένο ψωμάκι με χοιρινό και μαύρο πιπέρι (χουτζιαομπίνγκ)",
+        "tr": "Fırında pişmiş domuz etli kara biberli çörek (hujiaobing)",
+        "nl": "In de oven gebakken broodje met varkensvlees en zwarte peper (hujiaobing)",
+        "da": "Ovnbagt rundstykke med svinekød og sort peber (hujiaobing)",
+        "nb": "Ovnsbakt rundstykke med svinekjøtt og svart pepper (hujiaobing)",
+        "sv": "Ugnsbakad bulle med fläskkött och svartpeppar (hujiaobing)",
+        "fi": "Uunissa paistettu possu-mustapippurisämpylä (hujiaobing)"
+      },
+      "notes": {
+        "ko": [
+          "통 모양 화덕 벽에 붙여 구워 겉이 바삭하고 결이 살아 있으며, 속은 뜨겁고 육즙이 가득하다.",
+          "다진 돼지고기에 대파와 후추를 듬뿍 넣어 짭짤하고 매콤하게 알싸하다."
+        ],
+        "en": [
+          "Baked against the wall of a barrel oven, the shell is crisp and flaky, and the inside is scalding and juicy.",
+          "Minced pork is packed with spring onion and black pepper, giving a savory, peppery bite."
+        ],
+        "ja": [
+          "筒型の窯の壁に貼りつけて焼くので、皮は香ばしくサクサクと層が立ち、中は熱々で肉汁たっぷり。",
+          "豚のひき肉にネギと黒胡椒がたっぷり入り、塩気と胡椒のピリッとした刺激がある。"
+        ],
+        "zh-Hans": [
+          "贴在桶炉内壁烤制，外皮酥脆起层，内里滚烫多汁。",
+          "猪肉末里加了大量葱花和黑胡椒，咸香中带着胡椒的辛辣。"
+        ],
+        "zh-Hant": [
+          "貼在桶爐內壁烤製，外皮酥脆起層，內裡滾燙多汁。",
+          "豬肉末裡加了大量蔥花和黑胡椒，鹹香中帶著胡椒的辛辣。"
+        ],
+        "th": [
+          "ติดกับผนังเตาทรงถังอบจนเปลือกกรอบเป็นชั้น ข้างในร้อนจัดและฉ่ำน้ำ",
+          "หมูสับใส่ต้นหอมและพริกไทยดำมาก ได้รสเค็มหอมและเผ็ดซ่าจากพริกไทย"
+        ],
+        "vi": [
+          "Bánh dán vào thành lò hình thùng nên vỏ giòn, có lớp, bên trong nóng hổi và mọng nước.",
+          "Thịt heo băm trộn nhiều hành lá và tiêu đen, mặn thơm và cay nồng vị tiêu."
+        ],
+        "id": [
+          "Dipanggang menempel di dinding oven tong, kulitnya renyah berlapis, bagian dalamnya panas dan berair.",
+          "Daging babi cincang diisi banyak daun bawang dan lada hitam, gurih dengan sengatan lada."
+        ],
+        "es": [
+          "Se hornea pegado a la pared de un horno de barril: la corteza queda crujiente y hojaldrada, y el interior muy caliente y jugoso.",
+          "La carne picada de cerdo lleva mucha cebolleta y pimienta negra, con un bocado salado y picante."
+        ],
+        "fr": [
+          "Cuit contre la paroi d'un four cylindrique, il a une croûte croustillante et feuilletée, et l'intérieur brûlant et juteux.",
+          "La viande de porc hachée est riche en oignon vert et poivre noir, pour une bouchée salée et poivrée."
+        ],
+        "it": [
+          "Cotto attaccato alla parete di un forno a botte, ha una crosta croccante e sfogliata e un interno bollente e succoso.",
+          "La carne di maiale macinata è ricca di cipollotto e pepe nero, con un morso sapido e piccante."
+        ],
+        "pt-BR": [
+          "Assado grudado na parede de um forno em forma de barril, tem casca crocante e folhada e recheio bem quente e suculento.",
+          "A carne de porco moída leva muita cebolinha e pimenta-preta, com mordida salgada e picante."
+        ],
+        "de": [
+          "An der Wand eines Fassofens gebacken, ist die Kruste knusprig und blättrig, innen heiß und saftig.",
+          "Das Schweinehack ist mit viel Frühlingszwiebel und schwarzem Pfeffer gefüllt – herzhaft und pfeffrig-scharf."
+        ],
+        "ru": [
+          "Булочку приклеивают к стенке бочкообразной печи, корочка получается хрустящей и слоистой, а внутри горячо и сочно.",
+          "Свиной фарш насыщен зелёным луком и чёрным перцем: вкус солёный, с перечной остротой."
+        ],
+        "cs": [
+          "Peče se přilepená na stěně sudové pece, kůrka je křupavá a vrstevnatá, uvnitř horká a šťavnatá.",
+          "Mleté vepřové je plné jarní cibulky a černého pepře, chuť je slaná a pepřově pikantní."
+        ],
+        "pl": [
+          "Piecze się ją przyklejoną do ściany beczkowatego pieca, skórka jest chrupiąca i warstwowa, a w środku gorąco i soczyście.",
+          "Mielona wieprzowina jest pełna dymki i czarnego pieprzu, smak jest słony i pieprznie ostry."
+        ],
+        "el": [
+          "Ψήνεται κολλημένο στο τοίχωμα ενός βαρελοειδούς φούρνου, η κρούστα είναι τραγανή και φυλλώδης, το εσωτερικό καυτό και ζουμερό.",
+          "Ο κιμάς χοιρινού έχει πολύ φρέσκο κρεμμυδάκι και μαύρο πιπέρι, με αλμυρή και πιπεράτη ένταση."
+        ],
+        "tr": [
+          "Fıçı biçimli fırının duvarına yapıştırılarak pişer; kabuğu çıtır ve katmanlı, içi kızgın ve sulu olur.",
+          "Kıyma domuz etine bol taze soğan ve kara biber katılır; tuzlu ve biberli keskin bir lezzeti vardır."
+        ],
+        "nl": [
+          "Het wordt tegen de wand van een tonvormige oven gebakken: de korst is knapperig en gelaagd, de vulling gloeiend heet en sappig.",
+          "Het varkensgehakt zit vol lente-ui en zwarte peper, hartig met een peperige scherpte."
+        ],
+        "da": [
+          "Det bages op ad væggen i en tøndeformet ovn, så skorpen er sprød og lagdelt, og indeni er det brandvarmt og saftigt.",
+          "Hakket svinekød er fyldt med forårsløg og sort peber og smager salt og peberskarpt."
+        ],
+        "nb": [
+          "Det bakes mot veggen i en tønneformet ovn, så skorpen blir sprø og lagdelt, og innsiden er brennhet og saftig.",
+          "Svinekjøttdeigen er full av vårløk og sort pepper og smaker salt og pepperskarpt."
+        ],
+        "sv": [
+          "Den bakas mot väggen i en tunnformad ugn, så skorpan blir knaprig och lagrad och insidan het och saftig.",
+          "Fläskfärsen är full av salladslök och svartpeppar och smakar salt och pepprigt."
+        ],
+        "fi": [
+          "Se paistetaan tynnyrimäisen uunin seinää vasten, joten kuori on rapea ja kerroksellinen ja sisus polttavan kuuma ja mehukas.",
+          "Possun jauheliha on täynnä kevätsipulia ja mustapippuria, ja maku on suolainen ja pippurisen pistävä."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://girlonazebra.com/what-to-eat-in-taipei/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html",
+        "https://www.taipei-escape.com/guides/best-street-food-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-crispy-milk-donuts",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Crispy Milk Donuts",
+        "zh-Hant": "脆皮鮮奶甜甜圈",
+        "ko": "크리스피 밀크 도넛"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 간식 도넛",
+        "en": "Taiwanese fried donuts",
+        "ja": "台湾のミルクドーナツ",
+        "zh-Hans": "台湾牛奶甜甜圈",
+        "zh-Hant": "台灣鮮奶甜甜圈",
+        "th": "โดนัทนมแบบไต้หวัน",
+        "vi": "Bánh donut sữa kiểu Đài Loan",
+        "id": "Donat susu ala Taiwan",
+        "es": "Donuts de leche taiwaneses",
+        "fr": "Beignets au lait taïwanais",
+        "it": "Ciambelle al latte taiwanesi",
+        "pt-BR": "Donuts de leite taiwaneses",
+        "de": "Taiwanesische Milch-Donuts",
+        "ru": "Тайваньские молочные пончики",
+        "cs": "Tchajwanské mléčné donuty",
+        "pl": "Tajwańskie mleczne pączki",
+        "el": "Ταϊβανέζικα ντόνατς με γάλα",
+        "tr": "Tayvan usulü sütlü donut",
+        "nl": "Taiwanese melkdonuts",
+        "da": "Taiwansk mælkedonut",
+        "nb": "Taiwansk melkedonut",
+        "sv": "Taiwanesisk mjölkdonut",
+        "fi": "Taiwanilaiset maitodonitsit"
+      },
+      "symbol": "birthday.cake",
+      "address": "台北市萬華區成都路61號",
+      "family": "sweet",
+      "depth": 2,
+      "kick": 1,
+      "axes": {
+        "sweetness": 3,
+        "heaviness": 2,
+        "acidity": 1
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "주문 즉시 튀겨 우유 가루를 입힌 도넛",
+        "en": "Made-to-order donut dusted with milk powder",
+        "ja": "注文後に揚げて粉乳をまぶしたドーナツ",
+        "zh-Hans": "现炸后裹上奶粉的甜甜圈",
+        "zh-Hant": "現炸後裹上奶粉的甜甜圈",
+        "th": "โดนัททอดสดคลุกผงนม",
+        "vi": "Bánh donut chiên khi gọi, phủ bột sữa",
+        "id": "Donat goreng saat dipesan, ditaburi bubuk susu",
+        "es": "Donut hecho al momento y espolvoreado con leche en polvo",
+        "fr": "Beignet frit à la commande et saupoudré de lait en poudre",
+        "it": "Ciambella fritta al momento e spolverata di latte in polvere",
+        "pt-BR": "Donut feito na hora e polvilhado com leite em pó",
+        "de": "Frisch frittierter Donut mit Milchpulver",
+        "ru": "Пончик, обжаренный по заказу, с молочной пудрой",
+        "cs": "Donut smažený na objednávku s mléčným práškem",
+        "pl": "Pączek smażony na zamówienie, oprószony mlekiem w proszku",
+        "el": "Ντόνατ φρεσκοτηγανισμένο, πασπαλισμένο με γάλα σε σκόνη",
+        "tr": "Siparişe göre kızartılan, süt tozu serpilmiş donut",
+        "nl": "Donut vers gebakken en bestrooid met melkpoeder",
+        "da": "Friskstegt donut drysset med mælkepulver",
+        "nb": "Ferskstekt donut dryssa med melkepulver",
+        "sv": "Nystekt donut beströdd med mjölkpulver",
+        "fi": "Tilauksesta paistettu donitsi maitojauheella"
+      },
+      "notes": {
+        "ko": [
+          "갓 튀겨 겉은 바삭하고 속은 부드럽고 폭신하다.",
+          "겉에 입힌 우유 가루가 은은하게 달콤하고 고소해, 무겁지 않게 먹는다."
+        ],
+        "en": [
+          "Freshly fried, it is crisp outside and soft and airy inside.",
+          "The milk powder coating tastes lightly sweet and milky, so the donut feels far from heavy."
+        ],
+        "ja": [
+          "揚げたてで、外はカリッと中はふんわり柔らかい。",
+          "まぶした粉乳がほんのり甘くミルキーで、重さを感じさせない。"
+        ],
+        "zh-Hans": [
+          "刚炸好的外层酥脆，里面松软蓬松。",
+          "外面裹的奶粉微甜带奶香，吃起来不腻。"
+        ],
+        "zh-Hant": [
+          "剛炸好的外層酥脆，裡面鬆軟蓬鬆。",
+          "外面裹的奶粉微甜帶奶香，吃起來不膩。"
+        ],
+        "th": [
+          "ทอดใหม่ๆ ผิวนอกกรอบ ข้างในนุ่มฟู",
+          "ผงนมที่คลุกด้านนอกหวานน้อยๆ หอมนม กินแล้วไม่เลี่ยน"
+        ],
+        "vi": [
+          "Mới chiên xong, bên ngoài giòn, bên trong mềm xốp.",
+          "Lớp bột sữa phủ ngoài ngọt nhẹ, béo vị sữa nên ăn không ngấy."
+        ],
+        "id": [
+          "Baru digoreng, bagian luarnya renyah dan dalamnya lembut serta berongga.",
+          "Taburan bubuk susu terasa manis tipis dan beraroma susu, jadi tidak terasa berat."
+        ],
+        "es": [
+          "Recién frito, es crujiente por fuera y suave y esponjoso por dentro.",
+          "La leche en polvo que lo cubre es ligeramente dulce y lechosa, y no resulta pesado."
+        ],
+        "fr": [
+          "Fraîchement frit, il est croustillant dehors, moelleux et aérien dedans.",
+          "Le lait en poudre qui l'enrobe est légèrement sucré et lacté, sans lourdeur."
+        ],
+        "it": [
+          "Appena fritta, è croccante fuori e morbida e soffice dentro.",
+          "Il latte in polvere che la ricopre è leggermente dolce e lattiginoso, per niente pesante."
+        ],
+        "pt-BR": [
+          "Recém-frito, é crocante por fora e macio e fofinho por dentro.",
+          "O leite em pó por cima é levemente doce e lácteo, sem pesar."
+        ],
+        "de": [
+          "Frisch frittiert ist er außen knusprig, innen weich und luftig.",
+          "Das Milchpulver darauf schmeckt leicht süß und milchig und macht ihn nicht schwer."
+        ],
+        "ru": [
+          "Только что обжаренный, он хрустит снаружи и мягкий, воздушный внутри.",
+          "Молочная пудра сверху слегка сладкая и молочная, поэтому пончик не кажется тяжёлым."
+        ],
+        "cs": [
+          "Čerstvě usmažený je zvenku křupavý a uvnitř měkký a nadýchaný.",
+          "Mléčný prášek navrchu je lehce sladký a mléčný, takže donut není těžký."
+        ],
+        "pl": [
+          "Świeżo usmażony jest chrupiący na zewnątrz, w środku miękki i puszysty.",
+          "Mleko w proszku na wierzchu jest lekko słodkie i mleczne, więc pączek nie jest ciężki."
+        ],
+        "el": [
+          "Φρεσκοτηγανισμένο, είναι τραγανό απ' έξω και μαλακό και αφράτο μέσα.",
+          "Το γάλα σε σκόνη από πάνω είναι ελαφρά γλυκό και γαλακτερό, και το ντόνατ δεν βαραίνει."
+        ],
+        "tr": [
+          "Taze kızarmış hâliyle dışı çıtır, içi yumuşak ve kabarıktır.",
+          "Üstündeki süt tozu hafif tatlı ve sütlü olduğundan ağır gelmez."
+        ],
+        "nl": [
+          "Vers gebakken is hij buiten knapperig en binnen zacht en luchtig.",
+          "Het melkpoeder erop is licht zoet en melkachtig, waardoor hij niet zwaar voelt."
+        ],
+        "da": [
+          "Nystegt er den sprød udenpå og blød og luftig indeni.",
+          "Mælkepulveret på toppen smager let sødt og mælkeagtigt, så den ikke føles tung."
+        ],
+        "nb": [
+          "Nystekt er den sprø utenpå og myk og luftig inni.",
+          "Melkepulveret på toppen smaker lett søtt og melkeaktig, så den ikke føles tung."
+        ],
+        "sv": [
+          "Nystekt är den knaprig utanpå och mjuk och luftig inuti.",
+          "Mjölkpulvret på toppen smakar lätt sött och mjölkigt, så den känns inte tung."
+        ],
+        "fi": [
+          "Tuoreena paistettuna se on ulkoa rapea ja sisältä pehmeä ja ilmava.",
+          "Päällä oleva maitojauhe on kevyen makea ja maitoinen, joten donitsi ei tunnu raskaalta."
+        ]
+      },
+      "sources": [
+        "https://www.willflyforfood.net/taipei-restaurants/",
+        "https://girlonazebra.com/what-to-eat-in-taipei/",
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/"
+      ]
+    },
+    {
+      "id": "taipei-lan-jia-gua-bao",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Lan Jia Gua Bao",
+        "zh-Hant": "藍家割包",
+        "ko": "란자 궈바오"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 궈바오(찐빵 샌드위치)",
+        "en": "Taiwanese gua bao (steamed bun sandwich)",
+        "ja": "台湾の割包(蒸しパンサンド)",
+        "zh-Hans": "台湾割包(蒸包夹肉)",
+        "zh-Hant": "台灣割包(蒸包夾肉)",
+        "th": "กั๋วเปา (ซาลาเปาสอดไส้) แบบไต้หวัน",
+        "vi": "Bánh bao kẹp thịt kiểu Đài Loan (gua bao)",
+        "id": "Gua bao Taiwan (roti kukus isi daging)",
+        "es": "Gua bao taiwanés (bao relleno al vapor)",
+        "fr": "Gua bao taïwanais (pain vapeur garni)",
+        "it": "Gua bao taiwanese (panino al vapore)",
+        "pt-BR": "Gua bao taiwanês (pão no vapor recheado)",
+        "de": "Taiwanesisches Gua Bao (gefülltes Dampfbrötchen)",
+        "ru": "Тайваньский гуа бао (паровая булочка с начинкой)",
+        "cs": "Tchajwanský gua bao (plněná dušená buchta)",
+        "pl": "Tajwański gua bao (parowa bułka z nadzieniem)",
+        "el": "Ταϊβανέζικο γκούα μπάο (γεμιστό ψωμάκι ατμού)",
+        "tr": "Tayvan usulü gua bao (buğulama dolgulu ekmek)",
+        "nl": "Taiwanese gua bao (gevuld gestoomd broodje)",
+        "da": "Taiwansk gua bao (fyldt dampet bolle)",
+        "nb": "Taiwansk gua bao (fylt dampet bolle)",
+        "sv": "Taiwanesisk gua bao (fylld ångad bulle)",
+        "fi": "Taiwanilainen gua bao (täytetty höyrytetty sämpylä)"
+      },
+      "symbol": "fork.knife",
+      "address": "台北市中正區羅斯福路三段316巷8弄3號",
+      "family": "basic",
+      "depth": 4,
+      "kick": 2,
+      "axes": {},
+      "confidence": "high",
+      "signature": {
+        "ko": "간장 졸임 삼겹살 궈바오(땅콩가루 · 고수 · 갓절임)",
+        "en": "Braised pork belly gua bao with peanut powder, cilantro and pickled mustard greens",
+        "ja": "豚バラ煮込みの割包(ピーナッツ粉・パクチー・高菜漬け)",
+        "zh-Hans": "卤五花肉割包(花生粉、香菜、酸菜)",
+        "zh-Hant": "滷五花肉割包(花生粉、香菜、酸菜)",
+        "th": "กั๋วเปาหมูสามชั้นตุ๋น (ผงถั่วลิสง ผักชี ผักกาดดอง)",
+        "vi": "Gua bao thịt ba chỉ kho (bột đậu phộng, ngò, dưa cải chua)",
+        "id": "Gua bao perut babi rebus (bubuk kacang, ketumbar, sawi asin)",
+        "es": "Gua bao de panceta estofada con cacahuete molido, cilantro y mostaza encurtida",
+        "fr": "Gua bao au porc braisé avec cacahuètes en poudre, coriandre et moutarde marinée",
+        "it": "Gua bao con pancetta brasata, arachidi in polvere, coriandolo e senape sottaceto",
+        "pt-BR": "Gua bao de barriga de porco braseada com amendoim em pó, coentro e mostarda em conserva",
+        "de": "Gua Bao mit geschmortem Schweinebauch, Erdnusspulver, Koriander und eingelegtem Senfkohl",
+        "ru": "Гуа бао с тушёной свиной грудинкой, арахисовой крошкой, кинзой и маринованной горчицей",
+        "cs": "Gua bao s dušenou vepřovou pancetou, mletými arašídy, koriandrem a nakládanou hořčicí",
+        "pl": "Gua bao z duszonym boczkiem, mielonymi orzeszkami, kolendrą i kiszoną gorczycą",
+        "el": "Γκούα μπάο με μαγειρεμένο χοιρινό πανσέτα, σκόνη φιστικιού, κόλιανδρο και τουρσί μουστάρδας",
+        "tr": "Soya soslu domuz göbeği, yer fıstığı tozu, kişniş ve turşu hardallı gua bao",
+        "nl": "Gua bao met gestoofde buikspek, pindapoeder, koriander en ingelegde mosterdkool",
+        "da": "Gua bao med braiseret svinebryst, jordnøddepulver, koriander og syltet sennepskål",
+        "nb": "Gua bao med braisert svinebryst, peanøttpulver, koriander og syltet sennepskål",
+        "sv": "Gua bao med bräserad fläskfilé, jordnötspulver, koriander och inlagd senapskål",
+        "fi": "Gua bao haudutetulla porsaanrintalihalla, maapähkinäjauheella, korianterilla ja hapatetulla sinapinkaalilla"
+      },
+      "notes": {
+        "ko": [
+          "부드럽게 익힌 간장 졸임 삼겹살이 폭신한 찐빵 속에서 달짝지근하고 짭짤하다.",
+          "땅콩가루의 고소함, 고수의 향, 갓절임의 새콤함이 기름진 맛을 가볍게 잡아 준다."
+        ],
+        "en": [
+          "Soy-braised pork belly cooked until yielding sits in a soft steamed bun, sweet and salty.",
+          "Peanut powder, cilantro and sour pickled greens keep the richness from getting heavy."
+        ],
+        "ja": [
+          "やわらかく煮た豚バラの醤油煮が、ふかふかの蒸しパンの中で甘じょっぱい。",
+          "ピーナッツ粉の香ばしさ、パクチーの香り、高菜漬けの酸味が脂の重さを抑える。"
+        ],
+        "zh-Hans": [
+          "酱油卤得软嫩的五花肉夹在松软的蒸包里，咸甜适口。",
+          "花生粉的香、香菜的清香和酸菜的酸味，把油腻感压了下去。"
+        ],
+        "zh-Hant": [
+          "醬油滷得軟嫩的五花肉夾在鬆軟的蒸包裡，鹹甜適口。",
+          "花生粉的香、香菜的清香和酸菜的酸味，把油膩感壓了下去。"
+        ],
+        "th": [
+          "หมูสามชั้นตุ๋นซีอิ๊วจนนุ่มอยู่ในแป้งนึ่งนุ่มฟู หวานเค็มกลมกล่อม",
+          "ผงถั่วลิสงหอมมัน ผักชีหอม และผักกาดดองเปรี้ยว ช่วยตัดความเลี่ยน"
+        ],
+        "vi": [
+          "Thịt ba chỉ kho xì dầu mềm nằm trong chiếc bánh bao xốp, ngọt mặn hài hòa.",
+          "Bột đậu phộng bùi, ngò thơm và dưa cải chua giúp giảm vị béo."
+        ],
+        "id": [
+          "Perut babi rebus kecap yang empuk berada dalam roti kukus lembut, manis dan gurih.",
+          "Bubuk kacang, ketumbar, dan sawi asin yang asam meringankan rasa berminyaknya."
+        ],
+        "es": [
+          "La panceta estofada en soja, muy tierna, va en un pan al vapor esponjoso, dulce y salada.",
+          "El cacahuete molido, el cilantro y la mostaza encurtida aligeran la untuosidad."
+        ],
+        "fr": [
+          "Le porc braisé à la sauce soja, fondant, repose dans un pain vapeur moelleux, sucré-salé.",
+          "Les cacahuètes, la coriandre et la moutarde marinée allègent le côté gras."
+        ],
+        "it": [
+          "La pancetta brasata in soia, tenerissima, sta in un pane al vapore soffice, dolce e salata.",
+          "Arachidi, coriandolo e senape sottaceto alleggeriscono la untuosità."
+        ],
+        "pt-BR": [
+          "A barriga braseada em shoyu, bem macia, fica num pão no vapor fofo, doce e salgada.",
+          "O amendoim moído, o coentro e a mostarda em conserva aliviam a gordura."
+        ],
+        "de": [
+          "Der sojageschmorte, zarte Schweinebauch liegt in einem weichen Dampfbrötchen, süß und salzig.",
+          "Erdnusspulver, Koriander und saurer eingelegter Senfkohl nehmen der Fülle die Schwere."
+        ],
+        "ru": [
+          "Мягкая свиная грудинка, тушёная в соевом соусе, лежит в пышной паровой булочке: сладкая и солёная.",
+          "Арахисовая крошка, кинза и кислая маринованная горчица облегчают жирность."
+        ],
+        "cs": [
+          "Měkká vepřová pancetta dušená v sóji leží v nadýchané dušené buchtě, sladká a slaná.",
+          "Mleté arašídy, koriandr a kyselá nakládaná hořčice odlehčují mastnotu."
+        ],
+        "pl": [
+          "Miękki boczek duszony w sosie sojowym leży w puszystej parowej bułce, słodko-słony.",
+          "Mielone orzeszki, kolendra i kwaśna kiszona gorczyca łagodzą tłustość."
+        ],
+        "el": [
+          "Η τρυφερή πανσέτα που έχει μαγειρευτεί σε σόγια ξαπλώνει σε αφράτο ψωμάκι ατμού, γλυκαλμυρή.",
+          "Το φιστίκι σε σκόνη, ο κόλιανδρος και το ξινό τουρσί μουστάρδας ελαφρύνουν τη λιπαρότητα."
+        ],
+        "tr": [
+          "Soya sosunda yumuşacık pişmiş domuz göbeği, kabarık buğulama ekmeğin içinde tatlı ve tuzludur.",
+          "Yer fıstığı tozu, kişniş ve ekşi turşu hardal yağlılığı hafifletir."
+        ],
+        "nl": [
+          "De zachtgestoofde buikspek in sojasaus ligt in een zacht gestoomd broodje, zoet en hartig.",
+          "Pindapoeder, koriander en zure ingelegde mosterdkool maken het minder zwaar."
+        ],
+        "da": [
+          "Det møre svinebryst braiseret i soja ligger i en blød dampet bolle, sødt og salt.",
+          "Jordnøddepulver, koriander og sur syltet sennepskål letter det fede."
+        ],
+        "nb": [
+          "Det møre svinebrystet braisert i soya ligger i en myk dampet bolle, søtt og salt.",
+          "Peanøttpulver, koriander og sur syltet sennepskål letter fettheten."
+        ],
+        "sv": [
+          "Det möra fläskbrösten bräserat i soja ligger i en len ångad bulle, sött och salt.",
+          "Jordnötspulver, koriander och sur inlagd senapskål lättar upp fetman."
+        ],
+        "fi": [
+          "Murea soijassa haudutettu porsaanrinta on pehmeässä höyrytetyssä sämpylässä, makeaa ja suolaista.",
+          "Maapähkinäjauhe, korianteri ja hapan sinapinkaali keventävät rasvaisuutta."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html"
+      ]
+    },
+    {
+      "id": "taipei-yuan-huan-pien-oyster-omelet",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Yuan Huan Pien Oyster Omelet",
+        "zh-Hant": "圓環邊蚵仔煎",
+        "ko": "위안환볜 굴 부침"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 길거리 간식",
+        "en": "Taiwanese street snack",
+        "ja": "台湾の屋台グルメ",
+        "zh-Hans": "台湾街头小吃",
+        "zh-Hant": "台灣街頭小吃",
+        "th": "อาหารว่างริมทางไต้หวัน",
+        "vi": "Món ăn vặt đường phố Đài Loan",
+        "id": "Jajanan kaki lima Taiwan",
+        "es": "Aperitivo callejero taiwanés",
+        "fr": "Snack de rue taïwanais",
+        "it": "Spuntino di strada taiwanese",
+        "pt-BR": "Lanche de rua taiwanês",
+        "de": "Taiwanesischer Straßensnack",
+        "ru": "Тайваньская уличная закуска",
+        "cs": "Tchajwanský pouliční snack",
+        "pl": "Tajwańska uliczna przekąska",
+        "el": "Ταϊβανέζικο street food σνακ",
+        "tr": "Tayvan sokak atıştırmalığı",
+        "nl": "Taiwanese straatsnack",
+        "da": "Taiwansk gadesnack",
+        "nb": "Taiwansk gatemat-snacks",
+        "sv": "Taiwanesisk gatumat",
+        "fi": "Taiwanilainen katuherkku"
+      },
+      "symbol": "fish.fill",
+      "address": "台北市大同區寧夏路46號",
+      "family": "basic",
+      "depth": 3,
+      "kick": 2,
+      "axes": {},
+      "confidence": "high",
+      "signature": {
+        "ko": "굴 달걀 전(오아젠)",
+        "en": "Oyster omelet (oa-tsian)",
+        "ja": "牡蠣入りオムレツ(蚵仔煎)",
+        "zh-Hans": "蚵仔煎",
+        "zh-Hant": "蚵仔煎",
+        "th": "ออส่วน ไข่เจียวหอยนางรมแบบไต้หวัน",
+        "vi": "Trứng chiên hàu kiểu Đài Loan (ô á chiên)",
+        "id": "Telur dadar tiram ala Taiwan (oa-tsian)",
+        "es": "Tortilla de ostras taiwanesa (oa-tsian)",
+        "fr": "Omelette aux huîtres taïwanaise (oa-tsian)",
+        "it": "Frittata di ostriche taiwanese (oa-tsian)",
+        "pt-BR": "Omelete de ostras taiwanesa (oa-tsian)",
+        "de": "Taiwanesisches Austernomelett (Oa-Tsian)",
+        "ru": "Омлет с устрицами по-тайваньски (оа-цзянь)",
+        "cs": "Tchajwanská omeleta s ústřicemi (oa-tsian)",
+        "pl": "Tajwański omlet z ostrygami (oa-tsian)",
+        "el": "Ταϊβανέζικη ομελέτα με στρείδια (οα-τσιάν)",
+        "tr": "Tayvan usulü istiridyeli omlet (oa-tsian)",
+        "nl": "Taiwanese oesteromelet (oa-tsian)",
+        "da": "Taiwansk østersomelet (oa-tsian)",
+        "nb": "Taiwansk østersomelett (oa-tsian)",
+        "sv": "Taiwanesisk ostronomelett (oa-tsian)",
+        "fi": "Taiwanilainen osterikananmunakas (oa-tsian)"
+      },
+      "notes": {
+        "ko": [
+          "전분이 들어가 말랑하고 살짝 끈적한 달걀전에 굴이 통통하게 박혀 있다.",
+          "새콤달콤한 소스가 얹혀 감칠맛이 나고, 바다 향이 은은히 남는다."
+        ],
+        "en": [
+          "The egg is set soft and slightly sticky from starch, studded with plump oysters.",
+          "A sweet-savory sauce on top adds depth and leaves a faint taste of the sea."
+        ],
+        "ja": [
+          "でんぷんでやわらかくもっちりと固めた卵に、ぷりっとした牡蠣が入っている。",
+          "上にかける甘じょっぱいソースが旨みを足し、ほのかな海の香りが残る。"
+        ],
+        "zh-Hans": [
+          "加了淀粉的蛋液煎得软糯微黏，里面嵌着饱满的牡蛎。",
+          "淋上酸甜咸香的酱汁，鲜味更足，余下淡淡的海味。"
+        ],
+        "zh-Hant": [
+          "加了澱粉的蛋液煎得軟糯微黏，裡面嵌著飽滿的牡蠣。",
+          "淋上酸甜鹹香的醬汁，鮮味更足，餘下淡淡的海味。"
+        ],
+        "th": [
+          "ไข่ผสมแป้งสุกจนนุ่มเหนียวนิดๆ มีหอยนางรมตัวอวบแทรกอยู่",
+          "ราดซอสหวานเค็มด้านบน เพิ่มรสอูมามิและเหลือกลิ่นทะเลอ่อนๆ"
+        ],
+        "vi": [
+          "Trứng trộn bột được chiên mềm, hơi dẻo sánh, điểm những con hàu căng mọng.",
+          "Nước sốt ngọt mặn rưới lên làm đậm vị, để lại hương biển nhè nhẹ."
+        ],
+        "id": [
+          "Telur yang dicampur tepung dimasak lembut dan sedikit lengket, dengan tiram yang montok di dalamnya.",
+          "Saus manis-gurih di atasnya menambah rasa dan menyisakan aroma laut tipis."
+        ],
+        "es": [
+          "El huevo con almidón queda blando y algo pegajoso, con ostras carnosas dentro.",
+          "Una salsa dulce y salada por encima aporta profundidad y deja un ligero sabor a mar."
+        ],
+        "fr": [
+          "L'œuf, lié à l'amidon, est mou et légèrement collant, parsemé d'huîtres charnues.",
+          "Une sauce sucrée-salée le nappe, lui donnant de la profondeur et un léger goût marin."
+        ],
+        "it": [
+          "L'uovo con amido è morbido e leggermente colloso, con ostriche polpose all'interno.",
+          "Una salsa dolce-salata sopra aggiunge profondità e lascia un leggero gusto di mare."
+        ],
+        "pt-BR": [
+          "O ovo com amido fica macio e levemente pegajoso, com ostras carnudas dentro.",
+          "Um molho agridoce por cima dá profundidade e deixa um leve sabor de mar."
+        ],
+        "de": [
+          "Das mit Stärke gebundene Ei ist weich und leicht klebrig, durchsetzt mit prallen Austern.",
+          "Eine süß-herzhafte Sauce obenauf gibt Tiefe und hinterlässt einen leichten Meeresgeschmack."
+        ],
+        "ru": [
+          "Яйцо с крахмалом получается мягким и слегка липким, с пухлыми устрицами внутри.",
+          "Сладко-солёный соус сверху добавляет глубины и оставляет лёгкий морской привкус."
+        ],
+        "cs": [
+          "Vejce se škrobem je měkké a lehce lepkavé, plné šťavnatých ústřic.",
+          "Sladkoslaná omáčka navrchu dodává hloubku a zanechává lehkou chuť moře."
+        ],
+        "pl": [
+          "Jajko ze skrobią jest miękkie i lekko kleiste, z mięsistymi ostrygami w środku.",
+          "Słodko-słony sos na wierzchu dodaje głębi i zostawia lekki smak morza."
+        ],
+        "el": [
+          "Το αυγό με άμυλο είναι μαλακό και ελαφρά κολλώδες, με σαρκώδη στρείδια μέσα.",
+          "Μια γλυκαλμυρή σάλτσα από πάνω δίνει βάθος και αφήνει ελαφριά γεύση θάλασσας."
+        ],
+        "tr": [
+          "Nişasta katılmış yumurta yumuşak ve hafif yapışkandır, içinde etli istiridyeler vardır.",
+          "Üstündeki tatlı-tuzlu sos derinlik katar ve hafif bir deniz tadı bırakır."
+        ],
+        "nl": [
+          "Het ei met zetmeel is zacht en licht kleverig, met vlezige oesters erin.",
+          "Een zoetzoute saus erover geeft diepte en laat een vleugje zee achter."
+        ],
+        "da": [
+          "Ægget med stivelse er blødt og let klistret, med fyldige østers i.",
+          "En sød-salt sauce ovenpå giver dybde og efterlader en svag smag af hav."
+        ],
+        "nb": [
+          "Egget med stivelse er mykt og litt klissete, med fyldige østers i.",
+          "En søt-salt saus på toppen gir dybde og etterlater en svak smak av hav."
+        ],
+        "sv": [
+          "Ägget med stärkelse är mjukt och lite klibbigt, med frodiga ostron i.",
+          "En söt-salt sås ovanpå ger djup och lämnar en svag smak av hav."
+        ],
+        "fi": [
+          "Tärkkelyksellä sidottu muna on pehmeää ja hieman tahmeaa, ja sen sisällä on pulleita osterit.",
+          "Päällä oleva makeansuolainen kastike antaa syvyyttä ja jättää heikon meren maun."
+        ]
+      },
+      "sources": [
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://hivelife.com/taipeis-must-try-local-bites/",
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-liu-yu-zi",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Liu Yu Zi",
+        "zh-Hant": "劉芋仔",
+        "ko": "류위쯔"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 길거리 간식",
+        "en": "Taiwanese street snack",
+        "ja": "台湾の屋台グルメ",
+        "zh-Hans": "台湾街头小吃",
+        "zh-Hant": "台灣街頭小吃",
+        "th": "อาหารว่างริมทางไต้หวัน",
+        "vi": "Món ăn vặt đường phố Đài Loan",
+        "id": "Jajanan kaki lima Taiwan",
+        "es": "Aperitivo callejero taiwanés",
+        "fr": "Snack de rue taïwanais",
+        "it": "Spuntino di strada taiwanese",
+        "pt-BR": "Lanche de rua taiwanês",
+        "de": "Taiwanesischer Straßensnack",
+        "ru": "Тайваньская уличная закуска",
+        "cs": "Tchajwanský pouliční snack",
+        "pl": "Tajwańska uliczna przekąska",
+        "el": "Ταϊβανέζικο street food σνακ",
+        "tr": "Tayvan sokak atıştırmalığı",
+        "nl": "Taiwanese straatsnack",
+        "da": "Taiwansk gadesnack",
+        "nb": "Taiwansk gatemat-snacks",
+        "sv": "Taiwanesisk gatumat",
+        "fi": "Taiwanilainen katuherkku"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "台北市大同區寧夏夜市",
+      "family": "basic",
+      "depth": 3,
+      "kick": 2,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "돼지고기 가루와 짠 달걀노른자를 넣은 튀김 타로볼",
+        "en": "Fried taro ball with pork floss and salted egg yolk",
+        "ja": "肉でんぶと塩卵黄入りの揚げ芋団子",
+        "zh-Hans": "肉松咸蛋黄炸芋丸",
+        "zh-Hant": "肉鬆鹹蛋黃炸芋丸",
+        "th": "ลูกเผือกทอดไส้หมูหยองและไข่แดงเค็ม",
+        "vi": "Khoai môn chiên nhân ruốc thịt và lòng đỏ trứng muối",
+        "id": "Bola talas goreng isi abon babi dan kuning telur asin",
+        "es": "Bola de taro frita con hebras de cerdo y yema de huevo salada",
+        "fr": "Boule de taro frite au porc effiloché et jaune d'œuf salé",
+        "it": "Palla di taro fritta con fiocchi di maiale e tuorlo salato",
+        "pt-BR": "Bolinho de inhame frito com fios de porco e gema salgada",
+        "de": "Frittierter Taro-Ball mit Schweinefleischfloss und gesalzenem Eigelb",
+        "ru": "Жареный шарик из таро со свиной «пухом» и солёным желтком",
+        "cs": "Smažená taro kulička s vepřovou vlákninou a solenými žloutky",
+        "pl": "Smażona kulka z taro z włóknami wieprzowymi i solonym żółtkiem",
+        "el": "Τηγανητή μπαλίτσα ταρό με χοιρινό ίνες και αλατισμένο κρόκο",
+        "tr": "Domuz ipliği ve tuzlu yumurta sarısı dolgulu kızarmış taro topu",
+        "nl": "Gefrituurde taroballetje met varkensvlees-floss en gezouten eigeel",
+        "da": "Friteret tarokugle med svinekødsfloss og saltet æggeblomme",
+        "nb": "Frityrstekt tarokule med svinekjøttfloss og saltet eggeplomme",
+        "sv": "Friterad tarokula med fläskkötts-floss och saltad äggula",
+        "fi": "Friteerattu taropallo possusuikaleilla ja suolatulla keltuaisella"
+      },
+      "notes": {
+        "ko": [
+          "튀겨낸 겉은 바삭하고, 속은 타로가 촘촘하고 포슬포슬하다.",
+          "돼지고기 가루와 짠 달걀노른자가 짭짤하고 고소한 맛을 더한다."
+        ],
+        "en": [
+          "The fried shell is crisp, and the taro inside is dense and starchy.",
+          "Pork floss and salted egg yolk add a savory, rich saltiness."
+        ],
+        "ja": [
+          "揚げた衣はカリッとして、中のタロイモは目が詰まってほくほくしている。",
+          "肉でんぶと塩卵黄が塩気とコクを足す。"
+        ],
+        "zh-Hans": [
+          "炸得酥脆的外壳里，是紧实粉糯的芋泥。",
+          "肉松和咸蛋黄带来咸香浓郁的味道。"
+        ],
+        "zh-Hant": [
+          "炸得酥脆的外殼裡，是緊實粉糯的芋泥。",
+          "肉鬆和鹹蛋黃帶來鹹香濃郁的味道。"
+        ],
+        "th": [
+          "เปลือกทอดกรอบ ข้างในเป็นเผือกเนื้อแน่นร่วนละเอียด",
+          "หมูหยองและไข่แดงเค็มเพิ่มรสเค็มหอมมัน"
+        ],
+        "vi": [
+          "Lớp vỏ chiên giòn, bên trong là khoai môn đặc, bở và bùi.",
+          "Ruốc thịt và lòng đỏ trứng muối thêm vị mặn béo."
+        ],
+        "id": [
+          "Kulit gorengnya renyah, sementara taro di dalamnya padat dan bertepung.",
+          "Abon babi dan kuning telur asin menambah rasa gurih yang kaya."
+        ],
+        "es": [
+          "La cubierta frita es crujiente y el taro del interior, denso y harinoso.",
+          "Las hebras de cerdo y la yema salada aportan un salado rico y sabroso."
+        ],
+        "fr": [
+          "La coque frite est croustillante, et le taro à l'intérieur est dense et farineux.",
+          "Le porc effiloché et le jaune salé ajoutent un goût salé et riche."
+        ],
+        "it": [
+          "Il guscio fritto è croccante e il taro all'interno è denso e farinoso.",
+          "I fiocchi di maiale e il tuorlo salato aggiungono una sapidità ricca."
+        ],
+        "pt-BR": [
+          "A casca frita é crocante e o inhame por dentro é denso e farinhento.",
+          "Os fios de porco e a gema salgada trazem um sabor salgado e rico."
+        ],
+        "de": [
+          "Die frittierte Hülle ist knusprig, der Taro im Inneren dicht und mehlig.",
+          "Schweinefleischfloss und gesalzenes Eigelb geben eine herzhafte, satte Salzigkeit."
+        ],
+        "ru": [
+          "Жареная корочка хрустит, а таро внутри плотное и рассыпчатое.",
+          "Свиной «пух» и солёный желток добавляют насыщенную солёность."
+        ],
+        "cs": [
+          "Smažená krusta je křupavá a taro uvnitř husté a moučnaté.",
+          "Vepřová vláknina a solený žloutek dodávají bohatou slanost."
+        ],
+        "pl": [
+          "Smażona skorupka jest chrupiąca, a taro w środku gęste i mączyste.",
+          "Włókna wieprzowe i solone żółtko dodają bogatej słoności."
+        ],
+        "el": [
+          "Το τηγανητό κέλυφος είναι τραγανό και το ταρό μέσα πυκνό και αμυλώδες.",
+          "Οι ίνες χοιρινού και ο αλατισμένος κρόκος προσθέτουν πλούσια αλμύρα."
+        ],
+        "tr": [
+          "Kızarmış kabuğu çıtır, içindeki taro yoğun ve unsudur.",
+          "Domuz ipliği ve tuzlu yumurta sarısı zengin bir tuzluluk katar."
+        ],
+        "nl": [
+          "De gefrituurde korst is knapperig, de taro binnenin dicht en melig.",
+          "Varkensvlees-floss en gezouten eigeel geven een rijke, hartige zoutheid."
+        ],
+        "da": [
+          "Den friterede skal er sprød, og tarooen indeni er tæt og meldyn.",
+          "Svinekødsfloss og saltet æggeblomme giver en rig, salt smag."
+        ],
+        "nb": [
+          "Det frityrstekte skallet er sprøtt, og taroen inni er tett og melen.",
+          "Svinekjøttfloss og saltet eggeplomme gir en rik, salt smak."
+        ],
+        "sv": [
+          "Det friterade skalet är knaprigt, och taron inuti är tät och mjölig.",
+          "Fläskkötts-floss och saltad äggula ger en rik, salt smak."
+        ],
+        "fi": [
+          "Friteerattu kuori on rapea, ja sisällä oleva taro on tiivistä ja jauhoista.",
+          "Possusuikaleet ja suolattu keltuainen tuovat täyteläisen suolaisuuden."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html"
+      ]
+    },
+    {
+      "id": "taipei-tian-jin-onion-pancake",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Tian Jin Onion Pancake",
+        "zh-Hant": "天津蔥抓餅",
+        "ko": "톈진 파 전병"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 길거리 간식",
+        "en": "Taiwanese street snack",
+        "ja": "台湾の屋台グルメ",
+        "zh-Hans": "台湾街头小吃",
+        "zh-Hant": "台灣街頭小吃",
+        "th": "อาหารว่างริมทางไต้หวัน",
+        "vi": "Món ăn vặt đường phố Đài Loan",
+        "id": "Jajanan kaki lima Taiwan",
+        "es": "Aperitivo callejero taiwanés",
+        "fr": "Snack de rue taïwanais",
+        "it": "Spuntino di strada taiwanese",
+        "pt-BR": "Lanche de rua taiwanês",
+        "de": "Taiwanesischer Straßensnack",
+        "ru": "Тайваньская уличная закуска",
+        "cs": "Tchajwanský pouliční snack",
+        "pl": "Tajwańska uliczna przekąska",
+        "el": "Ταϊβανέζικο street food σνακ",
+        "tr": "Tayvan sokak atıştırmalığı",
+        "nl": "Taiwanese straatsnack",
+        "da": "Taiwansk gadesnack",
+        "nb": "Taiwansk gatemat-snacks",
+        "sv": "Taiwanesisk gatumat",
+        "fi": "Taiwanilainen katuherkku"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "台北市大安區永康街6巷1號",
+      "family": "basic",
+      "depth": 3,
+      "kick": 1,
+      "axes": {},
+      "confidence": "high",
+      "signature": {
+        "ko": "달걀과 바질을 넣은 파 전병(총좌빙)",
+        "en": "Scallion pancake with egg and basil",
+        "ja": "卵とバジルをのせたネギ入りパンケーキ(蔥抓餅)",
+        "zh-Hans": "加蛋和罗勒的葱抓饼",
+        "zh-Hant": "加蛋和羅勒的蔥抓餅",
+        "th": "แพนเค้กต้นหอมใส่ไข่และโหระพา",
+        "vi": "Bánh hành lá kẹp trứng và húng quế",
+        "id": "Pancake daun bawang dengan telur dan kemangi",
+        "es": "Tortita de cebolleta con huevo y albahaca",
+        "fr": "Crêpe à l'oignon vert avec œuf et basilic",
+        "it": "Frittella di cipollotto con uovo e basilico",
+        "pt-BR": "Panqueca de cebolinha com ovo e manjericão",
+        "de": "Frühlingszwiebel-Pfannkuchen mit Ei und Basilikum",
+        "ru": "Блин с зелёным луком, яйцом и базиликом",
+        "cs": "Jarní cibulkový plátek s vejcem a bazalkou",
+        "pl": "Placek z dymką z jajkiem i bazylią",
+        "el": "Τηγανίτα με φρέσκο κρεμμυδάκι, αυγό και βασιλικό",
+        "tr": "Yumurta ve fesleğenli taze soğanlı gözleme",
+        "nl": "Lenteui-pannenkoek met ei en basilicum",
+        "da": "Forårsløgspandekage med æg og basilikum",
+        "nb": "Vårløkpannekake med egg og basilikum",
+        "sv": "Salladslökspannkaka med ägg och basilika",
+        "fi": "Kevätsipulilettu kananmunalla ja basilikalla"
+      },
+      "notes": {
+        "ko": [
+          "반죽을 여러 겹으로 접어 구워 바삭하고, 안쪽은 쫄깃하며 결이 살아 있다.",
+          "파 향이 고소하게 퍼지고, 달걀과 바질을 더하면 더 향긋하고 든든하다."
+        ],
+        "en": [
+          "The dough is folded in layers and pan-fried, so it is crisp outside and chewy within, with visible flakes.",
+          "Scallion gives a savory aroma, and egg and basil make it more fragrant and filling."
+        ],
+        "ja": [
+          "生地を何層にも折って焼くので、外はサクッと、中はもちもちで層がはっきりしている。",
+          "ネギの香ばしさが広がり、卵とバジルを足すとより香り高く食べごたえが出る。"
+        ],
+        "zh-Hans": [
+          "面团折叠成多层煎制，外酥内韧，层次分明。",
+          "葱香浓郁，加蛋和罗勒后更香更有饱足感。"
+        ],
+        "zh-Hant": [
+          "麵團摺疊成多層煎製，外酥內韌，層次分明。",
+          "蔥香濃郁，加蛋和羅勒後更香更有飽足感。"
+        ],
+        "th": [
+          "นวดแป้งพับเป็นชั้นแล้วทอดบนกระทะ ผิวกรอบ ข้างในเหนียวนุ่มเห็นชั้นชัดเจน",
+          "กลิ่นต้นหอมหอมมัน เติมไข่กับโหระพาแล้วยิ่งหอมและอิ่มท้อง"
+        ],
+        "vi": [
+          "Bột được gấp nhiều lớp rồi áp chảo, vỏ giòn, bên trong dai và có lớp rõ rệt.",
+          "Hương hành lá thơm bùi, thêm trứng và húng quế thì thơm hơn và no hơn."
+        ],
+        "id": [
+          "Adonan dilipat berlapis lalu digoreng di wajan, renyah di luar dan kenyal di dalam dengan lapisan terlihat.",
+          "Daun bawang memberi aroma gurih, telur dan kemangi membuatnya lebih harum dan mengenyangkan."
+        ],
+        "es": [
+          "La masa se pliega en capas y se fríe en sartén: crujiente por fuera, elástica por dentro y con capas visibles.",
+          "La cebolleta aporta aroma sabroso, y el huevo y la albahaca lo vuelven más fragante y contundente."
+        ],
+        "fr": [
+          "La pâte pliée en couches est cuite à la poêle : croustillante dehors, élastique dedans, feuilletée.",
+          "L'oignon vert apporte un arôme savoureux, et l'œuf et le basilic le rendent plus parfumé et plus copieux."
+        ],
+        "it": [
+          "L'impasto è piegato a strati e cotto in padella: croccante fuori, elastico dentro e sfogliato.",
+          "Il cipollotto dà un aroma saporito, e uovo e basilico lo rendono più fragrante e sostanzioso."
+        ],
+        "pt-BR": [
+          "A massa é dobrada em camadas e frita na frigideira: crocante por fora, elástica por dentro e com camadas visíveis.",
+          "A cebolinha dá aroma saboroso, e o ovo e o manjericão o deixam mais perfumado e substancioso."
+        ],
+        "de": [
+          "Der Teig wird in Schichten gefaltet und in der Pfanne gebraten: außen knusprig, innen zäh, deutlich geschichtet.",
+          "Frühlingszwiebel gibt herzhaftes Aroma, Ei und Basilikum machen ihn duftiger und sättigender."
+        ],
+        "ru": [
+          "Тесто складывают слоями и жарят на сковороде: снаружи хрустит, внутри тягучее, слои хорошо видны.",
+          "Зелёный лук даёт ароматный вкус, а яйцо и базилик делают блюдо ароматнее и сытнее."
+        ],
+        "cs": [
+          "Těsto se skládá do vrstev a smaží na pánvi: venku křupe, uvnitř je tažné a vrstvené.",
+          "Jarní cibulka dodává chutnou vůni, vejce a bazalka ho dělají voňavějším a sytějším."
+        ],
+        "pl": [
+          "Ciasto składa się w warstwy i smaży na patelni: z wierzchu chrupie, w środku jest ciągnące, z wyraźnymi warstwami.",
+          "Dymka daje aromat, a jajko i bazylia czynią placek pachnącym i sycącym."
+        ],
+        "el": [
+          "Η ζύμη διπλώνεται σε στρώσεις και τηγανίζεται: τραγανή απ' έξω, ελαστική μέσα, με ορατά φύλλα.",
+          "Το κρεμμυδάκι δίνει γευστικό άρωμα, και το αυγό με τον βασιλικό το κάνουν πιο αρωματικό και χορταστικό."
+        ],
+        "tr": [
+          "Hamur katmanlar hâlinde katlanıp tavada pişer: dışı çıtır, içi lastiksi ve katmanlıdır.",
+          "Taze soğan lezzetli bir koku verir; yumurta ve fesleğen onu daha kokulu ve doyurucu yapar."
+        ],
+        "nl": [
+          "Het deeg wordt gelaagd gevouwen en gebakken: buiten knapperig, binnen taai, met zichtbare lagen.",
+          "Lente-ui geeft een hartige geur, en ei en basilicum maken het geuriger en vullender."
+        ],
+        "da": [
+          "Dejen foldes i lag og paneres på panden: sprød udenpå, sejtrækkende indeni og tydeligt lagdelt.",
+          "Forårsløg giver en lækker duft, og æg og basilikum gør den mere aromatisk og mættende."
+        ],
+        "nb": [
+          "Deigen foldes i lag og stekes på pannen: sprø utenpå, seig inni og tydelig lagdelt.",
+          "Vårløk gir en deilig duft, og egg og basilikum gjør den mer aromatisk og mettende."
+        ],
+        "sv": [
+          "Degen viks i lager och steks i panna: knaprig utanpå, seg inuti och tydligt lagrad.",
+          "Salladslök ger en god doft, och ägg och basilika gör den mer aromatisk och mättande."
+        ],
+        "fi": [
+          "Taikina taitellaan kerroksiksi ja paistetaan pannulla: ulkoa rapea, sisältä sitkeä ja kerroksellinen.",
+          "Kevätsipuli antaa maukkaan tuoksun, ja kananmuna ja basilika tekevät siitä tuoksuvamman ja täyttävämmän."
+        ]
+      },
+      "sources": [
+        "https://www.willflyforfood.net/taipei-restaurants/",
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-weekend-chicken-club",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Weekend Chicken Club & Bar",
+        "zh-Hant": "週末炸雞俱樂部",
+        "ko": "위크엔드 치킨 클럽"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 튀김 닭 · 바",
+        "en": "Taiwanese fried chicken and bar",
+        "ja": "台湾風フライドチキンとバー",
+        "zh-Hans": "台式炸鸡酒吧",
+        "zh-Hant": "台式炸雞酒吧",
+        "th": "ไก่ทอดสไตล์ไต้หวันและบาร์",
+        "vi": "Gà rán kiểu Đài Loan và quán bar",
+        "id": "Ayam goreng ala Taiwan dan bar",
+        "es": "Pollo frito taiwanés y bar",
+        "fr": "Poulet frit taïwanais et bar",
+        "it": "Pollo fritto taiwanese e bar",
+        "pt-BR": "Frango frito taiwanês e bar",
+        "de": "Taiwanesisches Brathähnchen und Bar",
+        "ru": "Тайваньская жареная курица и бар",
+        "cs": "Tchajwanské smažené kuře a bar",
+        "pl": "Tajwańskie smażone kurczaki i bar",
+        "el": "Ταϊβανέζικο τηγανητό κοτόπουλο και μπαρ",
+        "tr": "Tayvan usulü kızarmış tavuk ve bar",
+        "nl": "Taiwanese gefrituurde kip en bar",
+        "da": "Taiwansk friturestegt kylling og bar",
+        "nb": "Taiwansk frityrstekt kylling og bar",
+        "sv": "Taiwanesisk friterad kyckling och bar",
+        "fi": "Taiwanilainen paistettu kana ja baari"
+      },
+      "symbol": "wineglass.fill",
+      "address": "台北市信義區基隆路二段74號",
+      "family": "meat",
+      "depth": 3,
+      "kick": 2,
+      "axes": {
+        "doneness": 5,
+        "fat": 3,
+        "meatiness": 3
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "고구마 전분 튀김옷 닭(마늘 풍미)",
+        "en": "Sweet-potato-starch fried chicken with garlic",
+        "ja": "さつまいもでんぷん衣のフライドチキン(ガーリック風味)",
+        "zh-Hans": "地瓜粉炸鸡(蒜香)",
+        "zh-Hant": "地瓜粉炸雞(蒜香)",
+        "th": "ไก่ทอดแป้งมันเทศ กลิ่นกระเทียม",
+        "vi": "Gà chiên bột khoai lang vị tỏi",
+        "id": "Ayam goreng tepung ubi jalar rasa bawang putih",
+        "es": "Pollo frito con almidón de boniato y ajo",
+        "fr": "Poulet frit à la fécule de patate douce et à l'ail",
+        "it": "Pollo fritto con amido di patata dolce e aglio",
+        "pt-BR": "Frango frito com fécula de batata-doce e alho",
+        "de": "Brathähnchen mit Süßkartoffelstärke und Knoblauch",
+        "ru": "Курица во фритюре в крахмале из батата с чесноком",
+        "cs": "Smažené kuře ve škrobu ze sladkých brambor s česnekem",
+        "pl": "Smażony kurczak w skrobi ze słodkich ziemniaków z czosnkiem",
+        "el": "Τηγανητό κοτόπουλο με άμυλο γλυκοπατάτας και σκόρδο",
+        "tr": "Tatlı patates nişastalı sarımsaklı kızarmış tavuk",
+        "nl": "Gefrituurde kip met zoete-aardappelzetmeel en knoflook",
+        "da": "Friturestegt kylling med sød kartoffelstivelse og hvidløg",
+        "nb": "Frityrstekt kylling med søtpotetstivelse og hvitløk",
+        "sv": "Friterad kyckling med sötpotatisstärkelse och vitlök",
+        "fi": "Bataattitärkkelyksellä paistettu kana ja valkosipuli"
+      },
+      "notes": {
+        "ko": [
+          "고구마 전분을 입힌 튀김옷이 아주 바삭하고, 속살은 촉촉하게 육즙이 남아 있다.",
+          "마늘 향이 고소하게 올라와 맥주나 술과 함께 먹기 좋은 짭짤한 맛이다."
+        ],
+        "en": [
+          "The sweet potato starch coating is very crisp, while the meat inside stays moist and juicy.",
+          "Garlic gives a savory aroma and a salty edge that suits beer or cocktails."
+        ],
+        "ja": [
+          "さつまいもでんぷんの衣はとてもカリッとして、中の肉はしっとり肉汁が残る。",
+          "ガーリックの香ばしさと塩気があり、ビールやカクテルに合う。"
+        ],
+        "zh-Hans": [
+          "地瓜粉裹的外皮非常酥脆，里面的鸡肉依然湿润多汁。",
+          "蒜香浓郁，咸香带劲，适合配啤酒或鸡尾酒。"
+        ],
+        "zh-Hant": [
+          "地瓜粉裹的外皮非常酥脆，裡面的雞肉依然濕潤多汁。",
+          "蒜香濃郁，鹹香帶勁，適合配啤酒或雞尾酒。"
+        ],
+        "th": [
+          "แป้งมันเทศที่เคลือบกรอบมาก เนื้อไก่ข้างในยังชุ่มฉ่ำ",
+          "กลิ่นกระเทียมหอมมัน รสเค็มกลมกล่อมเหมาะกินกับเบียร์หรือค็อกเทล"
+        ],
+        "vi": [
+          "Lớp bột khoai lang bên ngoài rất giòn, thịt gà bên trong vẫn ẩm và mọng nước.",
+          "Hương tỏi thơm bùi, vị mặn đậm hợp để nhắm với bia hoặc cocktail."
+        ],
+        "id": [
+          "Lapisan tepung ubi jalarnya sangat renyah, sementara daging di dalamnya tetap lembap dan juicy.",
+          "Bawang putih memberi aroma gurih dan rasa asin yang cocok dengan bir atau koktail."
+        ],
+        "es": [
+          "El rebozado de almidón de boniato es muy crujiente y la carne por dentro sigue jugosa.",
+          "El ajo aporta aroma sabroso y un toque salado que va bien con cerveza o cócteles."
+        ],
+        "fr": [
+          "L'enrobage à la fécule de patate douce est très croustillant, tandis que la chair reste moelleuse et juteuse.",
+          "L'ail apporte un parfum savoureux et un côté salé qui s'accorde avec la bière ou les cocktails."
+        ],
+        "it": [
+          "La panatura di amido di patata dolce è molto croccante, mentre la carne dentro resta umida e succosa.",
+          "L'aglio dà un aroma saporito e una sapidità che si abbina a birra o cocktail."
+        ],
+        "pt-BR": [
+          "A cobertura de fécula de batata-doce é muito crocante e a carne por dentro continua úmida e suculenta.",
+          "O alho dá aroma saboroso e um toque salgado que combina com cerveja ou coquetéis."
+        ],
+        "de": [
+          "Die Hülle aus Süßkartoffelstärke ist sehr knusprig, das Fleisch darunter bleibt saftig.",
+          "Knoblauch gibt ein herzhaftes Aroma und eine salzige Note, die zu Bier oder Cocktails passt."
+        ],
+        "ru": [
+          "Панировка из крахмала батата очень хрустящая, а мясо внутри остаётся сочным.",
+          "Чеснок даёт насыщенный аромат и солоноватый акцент, который хорошо идёт к пиву или коктейлям."
+        ],
+        "cs": [
+          "Obal ze škrobu ze sladkých brambor je velmi křupavý, maso uvnitř zůstává šťavnaté.",
+          "Česnek dodává chutnou vůni a slanou notu, která se hodí k pivu nebo koktejlům."
+        ],
+        "pl": [
+          "Panierka ze skrobi ze słodkich ziemniaków jest bardzo chrupiąca, a mięso w środku pozostaje soczyste.",
+          "Czosnek daje wytrawny aromat i słony akcent, pasujący do piwa lub koktajli."
+        ],
+        "el": [
+          "Η επικάλυψη από άμυλο γλυκοπατάτας είναι πολύ τραγανή και το κρέας μέσα μένει ζουμερό.",
+          "Το σκόρδο δίνει γευστικό άρωμα και αλμυρή νότα που ταιριάζει με μπίρα ή κοκτέιλ."
+        ],
+        "tr": [
+          "Tatlı patates nişastalı kaplama çok çıtırdır, içindeki et nemli ve sulu kalır.",
+          "Sarımsak lezzetli bir koku ve tuzlu bir dokunuş verir; bira ya da kokteylle iyi gider."
+        ],
+        "nl": [
+          "De zoete-aardappelzetmeel-laag is erg knapperig, terwijl het vlees binnenin sappig blijft.",
+          "Knoflook geeft een hartig aroma en een zoute rand die goed bij bier of cocktails past."
+        ],
+        "da": [
+          "Panéringen af sød kartoffelstivelse er meget sprød, mens kødet indeni forbliver saftigt.",
+          "Hvidløg giver en lækker duft og en salt kant, der passer til øl eller cocktails."
+        ],
+        "nb": [
+          "Panéringen av søtpotetstivelse er veldig sprø, mens kjøttet inni forblir saftig.",
+          "Hvitløk gir en deilig duft og en salt kant som passer til øl eller cocktailer."
+        ],
+        "sv": [
+          "Panen av sötpotatisstärkelse är mycket knaprig, medan köttet inuti förblir saftigt.",
+          "Vitlök ger en god doft och en salt kant som passar till öl eller cocktails."
+        ],
+        "fi": [
+          "Bataattitärkkelyspinnoite on hyvin rapea, ja liha sen sisällä pysyy mehukkaana.",
+          "Valkosipuli antaa maukkaan tuoksun ja suolaisen särmän, joka sopii oluen tai cocktailien kanssa."
+        ]
+      },
+      "sources": [
+        "https://www.willflyforfood.net/taipei-restaurants/",
+        "https://girlonazebra.com/what-to-eat-in-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-yu-pin-yuan",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Yu Pin Yuan Fire & Ice Tangyuan",
+        "zh-Hant": "御品元冰火湯圓",
+        "ko": "위핀위안 빙훠 탕위안"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 디저트 탕위안(찹쌀 경단)",
+        "en": "Taiwanese tangyuan dessert (glutinous rice balls)",
+        "ja": "台湾の湯圓(白玉団子)デザート",
+        "zh-Hans": "台湾汤圆甜品",
+        "zh-Hant": "台灣湯圓甜品",
+        "th": "ของหวานทังหยวน (บัวลอยไต้หวัน)",
+        "vi": "Chè trôi nước kiểu Đài Loan (tangyuan)",
+        "id": "Hidangan penutup tangyuan Taiwan (bola nasi ketan)",
+        "es": "Postre taiwanés tangyuan (bolas de arroz glutinoso)",
+        "fr": "Dessert taïwanais tangyuan (boules de riz gluant)",
+        "it": "Dolce taiwanese tangyuan (palline di riso glutinoso)",
+        "pt-BR": "Sobremesa taiwanesa tangyuan (bolinhas de arroz glutinoso)",
+        "de": "Taiwanesisches Tangyuan-Dessert (Klebreisklößchen)",
+        "ru": "Тайваньский десерт танъюань (клейкие рисовые шарики)",
+        "cs": "Tchajwanský dezert tangyuan (kuličky z lepivé rýže)",
+        "pl": "Tajwański deser tangyuan (kulki z kleistego ryżu)",
+        "el": "Ταϊβανέζικο γλυκό ταγκγιουάν (μπαλίτσες κολλώδους ρυζιού)",
+        "tr": "Tayvan tatlısı tangyuan (yapışkan pirinç topları)",
+        "nl": "Taiwanees dessert tangyuan (kleefrijstballetjes)",
+        "da": "Taiwansk tangyuan-dessert (klæbrige risboller)",
+        "nb": "Taiwansk tangyuan-dessert (klissete riskuler)",
+        "sv": "Taiwanesisk tangyuan-dessert (klibbiga risbollar)",
+        "fi": "Taiwanilainen tangyuan-jälkiruoka (tahmeat riisipallot)"
+      },
+      "symbol": "snowflake",
+      "address": "台北市大安區通化街39巷50弄31號",
+      "family": "sweet",
+      "depth": 2,
+      "kick": 1,
+      "axes": {
+        "sweetness": 4,
+        "heaviness": 3,
+        "acidity": 1
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "뜨거운 참깨 탕위안을 빙수 위에 올린 빙훠 탕위안",
+        "en": "Hot sesame tangyuan over shaved ice with osmanthus syrup",
+        "ja": "熱々の胡麻餡の湯圓をかき氷にのせ、キンモクセイのシロップで",
+        "zh-Hans": "热芝麻汤圆配刨冰和桂花糖浆",
+        "zh-Hant": "熱芝麻湯圓配刨冰和桂花糖漿",
+        "th": "ทังหยวนไส้งาร้อนบนน้ำแข็งไส ราดน้ำเชื่อมดอกหอมหมื่นลี้",
+        "vi": "Chè trôi nước nhân mè nóng trên đá bào, rưới siro hoa quế",
+        "id": "Tangyuan isi wijen panas di atas es serut dengan sirup osmanthus",
+        "es": "Tangyuan caliente de sésamo sobre hielo raspado con almíbar de osmanto",
+        "fr": "Tangyuan chaud au sésame sur glace pilée avec sirop d'osmanthus",
+        "it": "Tangyuan caldo al sesamo su ghiaccio tritato con sciroppo di osmanto",
+        "pt-BR": "Tangyuan quente de gergelim sobre gelo raspado com calda de osmanto",
+        "de": "Heiße Sesam-Tangyuan auf Eisspänen mit Osmanthus-Sirup",
+        "ru": "Горячие танъюани с кунжутом на колотом льду с сиропом османтуса",
+        "cs": "Horké sezamové tangyuan na tříšti ledu se sirupem osmantu",
+        "pl": "Gorące tangyuan z sezamem na kruszonym lodzie z syropem osmantusa",
+        "el": "Ζεστά ταγκγιουάν με σουσάμι πάνω σε τριμμένο πάγο με σιρόπι οσμάνθου",
+        "tr": "Ezilmiş buz üzerinde sıcak susamlı tangyuan, osmanthus şurubuyla",
+        "nl": "Hete sesam-tangyuan op geschaafd ijs met osmanthussiroop",
+        "da": "Varm sesam-tangyuan på barberet is med osmanthussirup",
+        "nb": "Varm sesam-tangyuan på barbert is med osmanthussirup",
+        "sv": "Varm sesam-tangyuan på krossad is med osmanthussirap",
+        "fi": "Kuumia seesamitangyuaneja murskatun jään päällä osmanthussiirapin kera"
+      },
+      "notes": {
+        "ko": [
+          "뜨겁게 데운 쫀득한 경단 속에 진한 참깨 소가 가득 들어 있다.",
+          "차가운 빙수와 은은한 계화꽃 시럽이 더해져 뜨겁고 찬 맛의 대비가 선명하다."
+        ],
+        "en": [
+          "Chewy hot rice balls hold a dense, rich sesame filling.",
+          "Cold shaved ice and a faint osmanthus syrup add a clear hot-and-cold contrast."
+        ],
+        "ja": [
+          "熱々のもちもち団子の中に、濃厚な胡麻餡がたっぷり入っている。",
+          "冷たいかき氷とほのかなキンモクセイのシロップで、熱さと冷たさの対比がはっきりする。"
+        ],
+        "zh-Hans": [
+          "软糯滚烫的汤圆里包着浓郁的芝麻馅。",
+          "搭配冰凉的刨冰和淡淡的桂花糖浆，冷热对比分明。"
+        ],
+        "zh-Hant": [
+          "軟糯滾燙的湯圓裡包著濃郁的芝麻餡。",
+          "搭配冰涼的刨冰和淡淡的桂花糖漿，冷熱對比分明。"
+        ],
+        "th": [
+          "ทังหยวนร้อนเหนียวนุ่ม ข้างในไส้งาเข้มข้น",
+          "น้ำแข็งไสเย็นเจี๊ยบกับน้ำเชื่อมดอกหอมหมื่นลี้จางๆ ทำให้รสร้อนเย็นตัดกันชัด"
+        ],
+        "vi": [
+          "Viên chè dẻo nóng hổi chứa nhân mè đậm đà.",
+          "Đá bào lạnh và siro hoa quế thoang thoảng làm nổi bật sự tương phản nóng lạnh."
+        ],
+        "id": [
+          "Bola-bola kenyal yang panas berisi isian wijen yang pekat dan kaya.",
+          "Es serut dingin dan sirup osmanthus yang tipis menciptakan kontras panas-dingin yang jelas."
+        ],
+        "es": [
+          "Las bolitas calientes y elásticas guardan un relleno de sésamo denso y rico.",
+          "El hielo frío y un leve almíbar de osmanto crean un contraste claro entre caliente y frío."
+        ],
+        "fr": [
+          "Les boules chaudes et élastiques renferment une garniture de sésame dense et riche.",
+          "La glace pilée froide et un léger sirop d'osmanthus créent un net contraste chaud-froid."
+        ],
+        "it": [
+          "Le palline calde ed elastiche racchiudono un ripieno di sesamo denso e ricco.",
+          "Il ghiaccio freddo e un leggero sciroppo di osmanto creano un netto contrasto caldo-freddo."
+        ],
+        "pt-BR": [
+          "As bolinhas quentes e elásticas guardam um recheio denso e rico de gergelim.",
+          "O gelo frio e uma leve calda de osmanto criam um contraste nítido entre quente e frio."
+        ],
+        "de": [
+          "Die heißen, zähen Klößchen enthalten eine dichte, reiche Sesamfüllung.",
+          "Kaltes Eis und ein zarter Osmanthus-Sirup sorgen für einen klaren Kontrast von heiß und kalt."
+        ],
+        "ru": [
+          "Горячие тянущиеся шарики скрывают густую насыщенную кунжутную начинку.",
+          "Холодный колотый лёд и лёгкий сироп османтуса создают чёткий контраст горячего и холодного."
+        ],
+        "cs": [
+          "Horké, tažné kuličky skrývají hustou, bohatou sezamovou náplň.",
+          "Studená tříšť ledu a lehký sirup z osmantu vytvářejí výrazný kontrast horkého a studeného."
+        ],
+        "pl": [
+          "Gorące, ciągnące się kulki kryją gęste, bogate nadzienie sezamowe.",
+          "Zimny kruszony lód i lekki syrop z osmantusa dają wyraźny kontrast gorąca i chłodu."
+        ],
+        "el": [
+          "Οι ζεστές ελαστικές μπαλίτσες κρύβουν πυκνή, πλούσια γέμιση σουσαμιού.",
+          "Ο κρύος πάγος και ένα ελαφρύ σιρόπι οσμάνθου δημιουργούν σαφή αντίθεση ζεστού και κρύου."
+        ],
+        "tr": [
+          "Sıcak ve elastik toplar yoğun, zengin bir susam iç barındırır.",
+          "Soğuk buz ve hafif osmanthus şurubu, sıcak ile soğuk arasında net bir tezat yaratır."
+        ],
+        "nl": [
+          "De hete, taaie balletjes bevatten een dichte, rijke sesamvulling.",
+          "Koud ijs en een lichte osmanthussiroop zorgen voor een duidelijk contrast tussen warm en koud."
+        ],
+        "da": [
+          "De varme, sejtrækkende kugler gemmer på en tæt, rig sesamfyld.",
+          "Koldt is og en let osmanthussirup giver en tydelig kontrast mellem varmt og koldt."
+        ],
+        "nb": [
+          "De varme, seige kulene skjuler en tett, rik sesamfyll.",
+          "Kald is og en lett osmanthussirup gir en tydelig kontrast mellom varmt og kaldt."
+        ],
+        "sv": [
+          "De varma, sega bollarna döljer en tät, rik sesamfyllning.",
+          "Kall is och en lätt osmanthussirap ger en tydlig kontrast mellan varmt och kallt."
+        ],
+        "fi": [
+          "Kuumat, sitkeät pallot kätkevät tiiviin, täyteläisen seesamitäytteen.",
+          "Kylmä jää ja kevyt osmanthussiirappi luovat selvän kuuma-kylmä-kontrastin."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://johorkaki.blogspot.com/2020/05/complete-taipei-michelin-bib-gourmand.html"
+      ]
+    },
+    {
+      "id": "taipei-ay-chung-flour-rice-noodle",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Ay-Chung Flour-Rice Noodle",
+        "zh-Hant": "阿宗麵線",
+        "ko": "아종 미엔셴"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 곱창 · 굴 국수(미엔셴)",
+        "en": "Taiwanese mee sua (thin noodle) stew",
+        "ja": "台湾の麺線(細麺のとろみスープ)",
+        "zh-Hans": "台湾面线",
+        "zh-Hant": "台灣麵線",
+        "th": "หมี่ซั่วข้นแบบไต้หวัน",
+        "vi": "Mì sợi hầm sệt kiểu Đài Loan (mì tuyến)",
+        "id": "Mi sua (mi tipis) kental ala Taiwan",
+        "es": "Estofado taiwanés de fideos finos (mee sua)",
+        "fr": "Ragoût taïwanais de vermicelles fins (mee sua)",
+        "it": "Stufato taiwanese di noodles sottili (mee sua)",
+        "pt-BR": "Ensopado taiwanês de macarrão fino (mee sua)",
+        "de": "Taiwanesischer Eintopf mit dünnen Nudeln (Mee Sua)",
+        "ru": "Тайваньская густая похлёбка с тонкой лапшой (ми суа)",
+        "cs": "Tchajwanský hustý pokrm z tenkých nudlí (mee sua)",
+        "pl": "Tajwański gęsty gulasz z cienkiego makaronu (mee sua)",
+        "el": "Ταϊβανέζικο πηχτό φαγητό με λεπτά νουντλς (μι σούα)",
+        "tr": "Tayvan usulü kıvamlı ince erişte yahnisi (mee sua)",
+        "nl": "Taiwanese stoof van dunne noedels (mee sua)",
+        "da": "Taiwansk tyk gryde med tynde nudler (mee sua)",
+        "nb": "Taiwansk tykk gryte med tynne nudler (mee sua)",
+        "sv": "Taiwanesisk tjock gryta med tunna nudlar (mee sua)",
+        "fi": "Taiwanilainen sakea ohutnuudeliruoka (mee sua)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "台北市萬華區西門町",
+      "family": "noodle",
+      "depth": 4,
+      "kick": 2,
+      "axes": {
+        "noodleBite": 2,
+        "broth": 4
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "굴과 곱창을 넣은 미엔셴",
+        "en": "Mee sua with oysters and pork intestine",
+        "ja": "牡蠣と豚の腸入りの麺線",
+        "zh-Hans": "蚵仔大肠面线",
+        "zh-Hant": "蚵仔大腸麵線",
+        "th": "หมี่ซั่วใส่หอยนางรมและไส้หมู",
+        "vi": "Mì tuyến hàu và lòng heo",
+        "id": "Mee sua dengan tiram dan usus babi",
+        "es": "Mee sua con ostras e intestino de cerdo",
+        "fr": "Mee sua aux huîtres et à l'intestin de porc",
+        "it": "Mee sua con ostriche e intestino di maiale",
+        "pt-BR": "Mee sua com ostras e intestino de porco",
+        "de": "Mee Sua mit Austern und Schweinedarm",
+        "ru": "Ми суа с устрицами и свиными кишками",
+        "cs": "Mee sua s ústřicemi a vepřovými střevy",
+        "pl": "Mee sua z ostrygami i jelitami wieprzowymi",
+        "el": "Μι σούα με στρείδια και έντερο χοιρινού",
+        "tr": "İstiridye ve domuz bağırsağıyla mee sua",
+        "nl": "Mee sua met oesters en varkensdarm",
+        "da": "Mee sua med østers og svinetarm",
+        "nb": "Mee sua med østers og svinetarm",
+        "sv": "Mee sua med ostron och grisarm",
+        "fi": "Mee sua osterien ja possun suolen kera"
+      },
+      "notes": {
+        "ko": [
+          "국물이 걸쭉하고 약간 끈적하며, 감칠맛이 진하다.",
+          "가는 면이 풀어지듯 부드럽고, 굴과 곱창의 향이 어우러져 식초를 더하면 맛이 선명해진다."
+        ],
+        "en": [
+          "The broth is thick and slightly gelatinous, with deep savory flavor.",
+          "The fine noodles are soft and loose, and the oyster and intestine notes sharpen with a splash of vinegar."
+        ],
+        "ja": [
+          "スープはとろりとして少しねっとり、旨みが深い。",
+          "細い麺はほどけるようにやわらかく、牡蠣と腸の風味が合わさり、酢を足すと味が引き締まる。"
+        ],
+        "zh-Hans": [
+          "汤头浓稠带一点黏糊感，鲜味很重。",
+          "细面软得入口即散，蚵仔和大肠的味道交织，加点醋后味道更鲜明。"
+        ],
+        "zh-Hant": [
+          "湯頭濃稠帶一點黏糊感，鮮味很重。",
+          "細麵軟得入口即散，蚵仔和大腸的味道交織，加點醋後味道更鮮明。"
+        ],
+        "th": [
+          "น้ำซุปข้นและหนืดเล็กน้อย รสอูมามิเข้มข้น",
+          "เส้นเล็กนุ่มจนแทบละลาย กลิ่นหอยนางรมกับไส้หมูผสานกัน ใส่น้ำส้มสายชูแล้วรสชัดขึ้น"
+        ],
+        "vi": [
+          "Nước dùng sánh đặc, hơi nhớt, vị umami đậm.",
+          "Sợi mì nhỏ mềm gần như tan, hương hàu và lòng hòa quyện, thêm chút giấm thì vị rõ hơn."
+        ],
+        "id": [
+          "Kuahnya kental dan sedikit lengket dengan rasa gurih yang dalam.",
+          "Mi halusnya lembut hingga hampir lumer, aroma tiram dan usus menyatu, dan semakin tegas dengan sedikit cuka."
+        ],
+        "es": [
+          "El caldo es espeso y algo gelatinoso, con un sabor sabroso y profundo.",
+          "Los fideos finos son tan blandos que casi se deshacen, y el sabor de ostra e intestino se afina con un chorrito de vinagre."
+        ],
+        "fr": [
+          "Le bouillon est épais et légèrement gélatineux, au goût savoureux et profond.",
+          "Les vermicelles fins sont si tendres qu'ils se défont presque, et les saveurs d'huître et d'intestin se précisent avec un filet de vinaigre."
+        ],
+        "it": [
+          "Il brodo è denso e leggermente gelatinoso, dal sapore saporito e profondo.",
+          "I noodles sottili sono così morbidi da sfaldarsi, e i sapori di ostrica e intestino si definiscono con un goccio di aceto."
+        ],
+        "pt-BR": [
+          "O caldo é espesso e um pouco gelatinoso, com sabor saboroso e profundo.",
+          "O macarrão fino é tão macio que quase se desfaz, e o sabor de ostra e intestino fica mais definido com um pouco de vinagre."
+        ],
+        "de": [
+          "Die Brühe ist dick und leicht gelatinös, mit tiefem, herzhaftem Geschmack.",
+          "Die feinen Nudeln sind so weich, dass sie fast zerfallen, und Auster und Darm schmecken mit einem Schuss Essig klarer."
+        ],
+        "ru": [
+          "Бульон густой и слегка желеобразный, с глубоким насыщенным вкусом.",
+          "Тонкая лапша мягкая и почти распадается, а вкус устриц и кишок становится чётче с каплей уксуса."
+        ],
+        "cs": [
+          "Vývar je hustý a lehce želatinový, s hlubokou slanou chutí.",
+          "Tenké nudle jsou tak měkké, že se skoro rozpadají, a chuť ústřic a střev vynikne s kapkou octa."
+        ],
+        "pl": [
+          "Bulion jest gęsty i lekko galaretowaty, o głębokim wytrawnym smaku.",
+          "Cienki makaron jest tak miękki, że prawie się rozpada, a smak ostryg i jelit wyostrza odrobina octu."
+        ],
+        "el": [
+          "Ο ζωμός είναι πηχτός και ελαφρά ζελατινώδης, με βαθιά γευστική γεύση.",
+          "Τα λεπτά νουντλς είναι τόσο μαλακά που σχεδόν διαλύονται, και η γεύση στρειδιού και εντέρου ξεκαθαρίζει με λίγο ξίδι."
+        ],
+        "tr": [
+          "Et suyu yoğun ve hafif jelatinsidir, derin ve lezzetlidir.",
+          "İnce erişteler neredeyse dağılacak kadar yumuşaktır; istiridye ve bağırsak tadı bir miktar sirkeyle belirginleşir."
+        ],
+        "nl": [
+          "De bouillon is dik en licht gelatineus, met een diepe hartige smaak.",
+          "De dunne noedels zijn zo zacht dat ze bijna uiteenvallen, en oester en darm komen met een scheutje azijn beter uit."
+        ],
+        "da": [
+          "Bouillonen er tyk og let gelatinøs med dyb, salt smag.",
+          "De tynde nudler er så bløde, at de næsten falder fra hinanden, og smagen af østers og tarm skærpes med en skvæt eddike."
+        ],
+        "nb": [
+          "Buljongen er tykk og litt gelatinaktig, med dyp, salt smak.",
+          "De tynne nudlene er så myke at de nesten går i oppløsning, og smaken av østers og tarm skjerpes med en skvett eddik."
+        ],
+        "sv": [
+          "Buljongen är tjock och lätt gelatinös, med djup, salt smak.",
+          "De tunna nudlarna är så mjuka att de nästan faller isär, och smaken av ostron och tarm skärps med en skvätt vinäger."
+        ],
+        "fi": [
+          "Liemi on sakea ja hieman hyytelömäinen, syvän maukas.",
+          "Ohuet nuudelit ovat niin pehmeitä, että ne melkein hajoavat, ja osterin ja suolen maku terävöityy etikkaroiskeella."
+        ]
+      },
+      "sources": [
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://www.taipei-escape.com/guides/best-street-food-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-xing-fu-tang",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Xing Fu Tang",
+        "zh-Hant": "幸福堂",
+        "ko": "싱푸탕"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만 흑설탕 버블티",
+        "en": "Taiwanese brown sugar bubble tea",
+        "ja": "台湾の黒糖タピオカミルクティー",
+        "zh-Hans": "台湾黑糖珍珠奶茶",
+        "zh-Hant": "台灣黑糖珍珠奶茶",
+        "th": "ชานมไข่มุกน้ำตาลทรายแดงแบบไต้หวัน",
+        "vi": "Trà sữa trân châu đường đen Đài Loan",
+        "id": "Teh susu boba gula merah Taiwan",
+        "es": "Té con leche y perlas de azúcar moreno taiwanés",
+        "fr": "Thé au lait taïwanais aux perles et au sucre brun",
+        "it": "Tè al latte taiwanese con perle e zucchero di canna",
+        "pt-BR": "Chá com leite taiwanês com pérolas e açúcar mascavo",
+        "de": "Taiwanesischer Bubble Tea mit braunem Zucker",
+        "ru": "Тайваньский молочный чай с тапиокой и коричневым сахаром",
+        "cs": "Tchajwanský bubble tea s hnědým cukrem",
+        "pl": "Tajwańska herbata bubble tea z brązowym cukrem",
+        "el": "Ταϊβανέζικο bubble tea με καστανή ζάχαρη",
+        "tr": "Tayvan usulü esmer şekerli bubble tea",
+        "nl": "Taiwanese bubble tea met bruine suiker",
+        "da": "Taiwansk bubble tea med brun farin",
+        "nb": "Taiwansk bubble tea med brun farin",
+        "sv": "Taiwanesiskt bubble tea med farinsocker",
+        "fi": "Taiwanilainen bubble tea ruskealla sokerilla"
+      },
+      "symbol": "mug.fill",
+      "address": "台北市萬華區西門町",
+      "family": "drink",
+      "depth": 2,
+      "kick": 1,
+      "axes": {
+        "body": 4,
+        "dryness": 1,
+        "drinkAcidity": 1
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "흑설탕 캐러멜 밀크티와 타피오카 펄",
+        "en": "Brown sugar caramel milk tea with tapioca pearls",
+        "ja": "黒糖キャラメルのミルクティーとタピオカ",
+        "zh-Hans": "黑糖焦糖奶茶配珍珠",
+        "zh-Hant": "黑糖焦糖奶茶配珍珠",
+        "th": "ชานมคาราเมลน้ำตาลทรายแดงพร้อมไข่มุก",
+        "vi": "Trà sữa caramel đường đen kèm trân châu",
+        "id": "Teh susu karamel gula merah dengan mutiara tapioka",
+        "es": "Té con leche de caramelo de azúcar moreno con perlas de tapioca",
+        "fr": "Thé au lait au caramel de sucre brun avec perles de tapioca",
+        "it": "Tè al latte al caramello di zucchero di canna con perle di tapioca",
+        "pt-BR": "Chá com leite de caramelo de açúcar mascavo com pérolas de tapioca",
+        "de": "Milchtee mit braunem Zuckerkaramell und Tapiokaperlen",
+        "ru": "Молочный чай с карамелью из коричневого сахара и жемчужинами тапиоки",
+        "cs": "Mléčný čaj s karamelem z hnědého cukru a tapiokovými perlami",
+        "pl": "Herbata z mlekiem i karmelem z brązowego cukru z perłami tapioki",
+        "el": "Τσάι με γάλα και καραμέλα από καστανή ζάχαρη με πέρλες ταπιόκας",
+        "tr": "Esmer şeker karamelli sütlü çay ve tapyoka incileri",
+        "nl": "Melkthee met bruinesuikerkaramel en tapiocaparels",
+        "da": "Mælkete med brun farin-karamel og tapiokaperler",
+        "nb": "Melkete med brun farin-karamell og tapiokaperler",
+        "sv": "Mjölkte med farinsockerkola och tapiokapärlor",
+        "fi": "Maitotee ruskean sokerin karamellilla ja tapiokahelmillä"
+      },
+      "notes": {
+        "ko": [
+          "흑설탕을 졸인 캐러멜의 진한 단맛에 우유의 부드러움이 더해져 달콤하고 묵직하다.",
+          "쫀득한 타피오카 펄이 씹는 재미를 주는, 대표적인 디저트형 음료다."
+        ],
+        "en": [
+          "Caramelized brown sugar gives deep sweetness, softened by milk into a sweet, full-bodied drink.",
+          "Chewy tapioca pearls add texture, making it a classic dessert-style drink."
+        ],
+        "ja": [
+          "煮詰めた黒糖キャラメルの深い甘みを牛乳がまろやかにし、甘くコクのある飲み物になる。",
+          "もちもちのタピオカが食感を添える、デザート感覚の定番ドリンク。"
+        ],
+        "zh-Hans": [
+          "熬煮焦糖的黑糖带来深沉的甜味，加入牛奶后顺滑醇厚。",
+          "软糯的珍珠增添嚼劲，是典型的甜点型饮品。"
+        ],
+        "zh-Hant": [
+          "熬煮焦糖的黑糖帶來深沉的甜味，加入牛奶後順滑醇厚。",
+          "軟糯的珍珠增添嚼勁，是典型的甜點型飲品。"
+        ],
+        "th": [
+          "น้ำตาลทรายแดงเคี่ยวเป็นคาราเมลให้ความหวานลึก นมช่วยให้นุ่มและเข้มข้น",
+          "ไข่มุกเหนียวนุ่มเพิ่มความสนุกในการเคี้ยว เป็นเครื่องดื่มสไตล์ของหวานแบบฉบับ"
+        ],
+        "vi": [
+          "Đường đen nấu caramel cho vị ngọt sâu, sữa làm dịu lại thành thức uống ngọt và đậm.",
+          "Trân châu dai tạo độ nhai, đây là thức uống kiểu tráng miệng điển hình."
+        ],
+        "id": [
+          "Gula merah yang dikaramelkan memberi rasa manis yang dalam, dilembutkan susu menjadi minuman manis dan pekat.",
+          "Mutiara tapioka yang kenyal menambah tekstur, menjadikannya minuman bergaya makanan penutup yang klasik."
+        ],
+        "es": [
+          "El azúcar moreno caramelizado da un dulzor profundo, suavizado por la leche en una bebida dulce y con cuerpo.",
+          "Las perlas de tapioca elásticas añaden textura, en una bebida clásica tipo postre."
+        ],
+        "fr": [
+          "Le sucre brun caramélisé apporte une douceur profonde, adoucie par le lait en une boisson sucrée et ample.",
+          "Les perles de tapioca élastiques ajoutent de la texture, pour une boisson de type dessert."
+        ],
+        "it": [
+          "Lo zucchero di canna caramellato dà una dolcezza profonda, ammorbidita dal latte in una bevanda dolce e corposa.",
+          "Le perle di tapioca elastiche aggiungono consistenza, in una classica bevanda da dessert."
+        ],
+        "pt-BR": [
+          "O açúcar mascavo caramelizado dá doçura profunda, suavizada pelo leite numa bebida doce e encorpada.",
+          "As pérolas de tapioca elásticas dão textura, numa clássica bebida de sobremesa."
+        ],
+        "de": [
+          "Karamellisierter brauner Zucker gibt tiefe Süße, durch Milch sanft zu einem süßen, vollmundigen Getränk gemildert.",
+          "Zähe Tapiokaperlen bringen Biss und machen es zu einem klassischen Dessert-Getränk."
+        ],
+        "ru": [
+          "Карамелизованный коричневый сахар даёт глубокую сладость, смягчённую молоком, — напиток получается сладким и насыщенным.",
+          "Упругие жемчужины тапиоки добавляют текстуры, это классический десертный напиток."
+        ],
+        "cs": [
+          "Karamelizovaný hnědý cukr dává hlubokou sladkost, jemně zmírněnou mlékem v sladký a plný nápoj.",
+          "Pružné tapiokové perly dodávají texturu, je to klasický dezertní nápoj."
+        ],
+        "pl": [
+          "Skarmelizowany brązowy cukier daje głęboką słodycz, złagodzoną mlekiem w słodki, pełny napój.",
+          "Sprężyste perły tapioki dodają tekstury, to klasyczny napój deserowy."
+        ],
+        "el": [
+          "Η καραμελωμένη καστανή ζάχαρη δίνει βαθιά γλυκύτητα, μαλακωμένη από το γάλα σε ένα γλυκό, γεμάτο ρόφημα.",
+          "Οι ελαστικές πέρλες ταπιόκας προσθέτουν υφή, σε ένα κλασικό ρόφημα τύπου επιδορπίου."
+        ],
+        "tr": [
+          "Karamelize esmer şeker derin bir tatlılık verir; süt bunu yumuşatarak tatlı ve dolgun bir içeceğe dönüştürür.",
+          "Esnek tapyoka incileri doku katar; klasik bir tatlı tarzı içecektir."
+        ],
+        "nl": [
+          "Gekarameliseerde bruine suiker geeft diepe zoetheid, door melk verzacht tot een zoete, volle drank.",
+          "Taaie tapiocaparels geven structuur, een klassieke dessertdrank."
+        ],
+        "da": [
+          "Karamelliseret brun farin giver dyb sødme, blødgjort af mælk til en sød, fyldig drik.",
+          "Sejtrækkende tapiokaperler giver tekstur i en klassisk dessertdrik."
+        ],
+        "nb": [
+          "Karamellisert brun farin gir dyp sødme, myknet av melk til en søt, fyldig drikk.",
+          "Seige tapiokaperler gir tekstur i en klassisk dessertdrikk."
+        ],
+        "sv": [
+          "Karamelliserat farinsocker ger djup sötma, mjukad av mjölk till en söt, fyllig dryck.",
+          "Sega tapiokapärlor ger textur i en klassisk dessertdryck."
+        ],
+        "fi": [
+          "Karamellisoitu ruskea sokeri antaa syvän makeuden, jota maito pehmentää makeaksi ja täyteläiseksi juomaksi.",
+          "Sitkeät tapiokahelmet antavat purtavaa, ja juoma on klassinen jälkiruokatyyppinen juoma."
+        ]
+      },
+      "sources": [
+        "https://www.taiwanobsessed.com/where-to-eat-taipei/",
+        "https://girlonazebra.com/what-to-eat-in-taipei/"
+      ]
+    },
+    {
+      "id": "taipei-jin-feng-lu-rou-fan",
+      "language": "zh-Hant",
+      "name": {
+        "en": "Jin Feng Lu Rou Fan",
+        "zh-Hant": "金峰魯肉飯",
+        "ko": "진펑 루러우판"
+      },
+      "city": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "ja": "台北",
+        "zh-Hans": "台北",
+        "zh-Hant": "台北",
+        "th": "ไทเป",
+        "vi": "Đài Bắc",
+        "id": "Taipei",
+        "es": "Taipéi",
+        "fr": "Taipei",
+        "it": "Taipei",
+        "pt-BR": "Taipé",
+        "de": "Taipeh",
+        "ru": "Тайбэй",
+        "cs": "Tchaj-pej",
+        "pl": "Tajpej",
+        "el": "Ταϊπέι",
+        "tr": "Taipei",
+        "nl": "Taipei",
+        "da": "Taipei",
+        "nb": "Taipei",
+        "sv": "Taipei",
+        "fi": "Taipei"
+      },
+      "cuisine": {
+        "ko": "대만식 루러우판(간장 졸임 돼지고기 덮밥)",
+        "en": "Taiwanese braised pork rice",
+        "ja": "台湾の魯肉飯(豚肉の煮込みご飯)",
+        "zh-Hans": "台湾卤肉饭",
+        "zh-Hant": "台灣滷肉飯",
+        "th": "ข้าวหมูตุ๋นซีอิ๊วแบบไต้หวัน",
+        "vi": "Cơm thịt heo kho kiểu Đài Loan",
+        "id": "Nasi daging babi rebus ala Taiwan",
+        "es": "Arroz con cerdo estofado taiwanés",
+        "fr": "Riz au porc braisé taïwanais",
+        "it": "Riso con maiale brasato taiwanese",
+        "pt-BR": "Arroz com porco braseado taiwanês",
+        "de": "Taiwanesischer Reis mit geschmortem Schweinefleisch",
+        "ru": "Тайваньский рис с тушёной свининой",
+        "cs": "Tchajwanská rýže s dušeným vepřovým",
+        "pl": "Tajwański ryż z duszoną wieprzowiną",
+        "el": "Ταϊβανέζικο ρύζι με μαγειρεμένο χοιρινό",
+        "tr": "Tayvan usulü terbiyeli domuz etli pilav",
+        "nl": "Taiwanese rijst met gestoofd varkensvlees",
+        "da": "Taiwansk ris med braiseret svinekød",
+        "nb": "Taiwansk ris med braisert svinekjøtt",
+        "sv": "Taiwanesiskt ris med bräserad fläskkött",
+        "fi": "Taiwanilainen riisi haudutetulla possulla"
+      },
+      "symbol": "fork.knife",
+      "address": "台北市中正區羅斯福路一段10號",
+      "family": "basic",
+      "depth": 4,
+      "kick": 2,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "잘게 썬 삼겹살 간장 졸임 덮밥",
+        "en": "Rice with finely cut, soy-braised pork belly",
+        "ja": "細かく刻んだ豚バラ醤油煮込みご飯",
+        "zh-Hans": "细切酱油卤五花肉饭",
+        "zh-Hant": "細切醬油滷五花肉飯",
+        "th": "ข้าวหน้าหมูสามชั้นสับตุ๋นซีอิ๊ว",
+        "vi": "Cơm thịt ba chỉ băm nhỏ kho xì dầu",
+        "id": "Nasi dengan perut babi cincang halus rebus kecap",
+        "es": "Arroz con panceta picada fina estofada en soja",
+        "fr": "Riz au poitrine de porc finement hachée braisée à la sauce soja",
+        "it": "Riso con pancetta tritata finemente brasata in soia",
+        "pt-BR": "Arroz com barriga de porco picada fina braseada em shoyu",
+        "de": "Reis mit fein gehacktem, sojageschmortem Schweinebauch",
+        "ru": "Рис с мелко нарезанной свиной грудинкой, тушёной в соевом соусе",
+        "cs": "Rýže s jemně nasekanou vepřovou pancetou dušenou v sóji",
+        "pl": "Ryż z drobno posiekanym boczkiem duszonym w sosie sojowym",
+        "el": "Ρύζι με ψιλοκομμένη πανσέτα μαγειρεμένη σε σόγια",
+        "tr": "Soya sosunda pişirilmiş ince kıyılmış domuz göbekli pilav",
+        "nl": "Rijst met fijngesneden buikspek gestoofd in soja",
+        "da": "Ris med fint hakket svinebryst braiseret i soja",
+        "nb": "Ris med finhakket svinebryst braisert i soya",
+        "sv": "Ris med finhackad fläskfilé bräserad i soja",
+        "fi": "Riisi hienoksi pilkotulla soijassa haudutetulla porsaanrinnalla"
+      },
+      "notes": {
+        "ko": [
+          "잘게 썬 기름진 삼겹살과 껍질을 간장과 오향으로 오래 졸여 부드럽고 윤기가 흐른다.",
+          "걸쭉한 졸임 국물이 밥에 배어 짭짤하고 달큼한 맛이 이어진다."
+        ],
+        "en": [
+          "Finely cut fatty pork belly and skin are braised long in soy sauce and five-spice until soft and glossy.",
+          "The thick braising liquid soaks into the rice, giving a steady salty-sweet taste."
+        ],
+        "ja": [
+          "細かく刻んだ脂ののった豚バラと皮を、醤油と五香粉で長く煮込み、やわらかくつややかに仕上げる。",
+          "とろみのある煮汁がご飯にしみ、甘じょっぱい味が続く。"
+        ],
+        "zh-Hans": [
+          "切细的肥美五花肉和猪皮用酱油和五香长时间卤制，软嫩油亮。",
+          "浓稠的卤汁渗进米饭，咸甜的味道一路延续。"
+        ],
+        "zh-Hant": [
+          "切細的肥美五花肉和豬皮用醬油和五香長時間滷製，軟嫩油亮。",
+          "濃稠的滷汁滲進白飯，鹹甜的味道一路延續。"
+        ],
+        "th": [
+          "หมูสามชั้นมันๆ และหนังสับละเอียดเคี่ยวนานในซีอิ๊วและผงพะโล้จนนุ่มเป็นมันเงา",
+          "น้ำตุ๋นข้นซึมเข้าข้าว ให้รสเค็มหวานต่อเนื่อง"
+        ],
+        "vi": [
+          "Thịt ba chỉ béo và da được thái nhỏ, kho lâu với xì dầu và ngũ vị hương đến khi mềm và bóng.",
+          "Nước kho sánh thấm vào cơm, giữ vị mặn ngọt xuyên suốt."
+        ],
+        "id": [
+          "Perut babi berlemak dan kulit yang dicincang halus direbus lama dengan kecap asin dan bumbu lima rempah hingga empuk dan mengilap.",
+          "Kuah rebusan kental meresap ke nasi, memberi rasa asin-manis yang berkelanjutan."
+        ],
+        "es": [
+          "La panceta grasa y la piel, picadas finas, se cuecen mucho tiempo en soja y cinco especias hasta quedar blandas y brillantes.",
+          "El jugo espeso del estofado empapa el arroz y deja un sabor salado y dulce constante."
+        ],
+        "fr": [
+          "La poitrine grasse et la peau, finement coupées, sont braisées longuement à la sauce soja et aux cinq-épices jusqu'à devenir tendres et brillantes.",
+          "Le jus épais du braisage imprègne le riz et prolonge un goût salé-sucré."
+        ],
+        "it": [
+          "La pancetta grassa e la cotenna, tritate finemente, si brasano a lungo in soia e cinque spezie fino a diventare morbide e lucide.",
+          "Il fondo denso di cottura impregna il riso e prolunga un gusto salato-dolce."
+        ],
+        "pt-BR": [
+          "A barriga gordurosa e a pele, picadas finas, são braseadas por muito tempo em shoyu e cinco especiarias até ficarem macias e brilhantes.",
+          "O caldo grosso do braseado encharca o arroz e mantém um sabor salgado-doce constante."
+        ],
+        "de": [
+          "Fein gehackter fetter Schweinebauch samt Schwarte wird lange in Sojasauce und Fünf-Gewürze-Pulver geschmort, bis er weich und glänzend ist.",
+          "Der dicke Schmorsud zieht in den Reis und hält den süß-salzigen Geschmack durch."
+        ],
+        "ru": [
+          "Мелко нарезанную жирную грудинку с шкурой долго томят в соевом соусе и смеси пяти специй до мягкости и блеска.",
+          "Густой соус пропитывает рис, и сладко-солёный вкус держится до конца."
+        ],
+        "cs": [
+          "Jemně nasekaná tučná pancetta s kůží se dlouho dusí v sójové omáčce a pěti kořeních, až je měkká a lesklá.",
+          "Hustý výpek vsákne do rýže a udrží sladko-slanou chuť."
+        ],
+        "pl": [
+          "Drobno posiekany tłusty boczek ze skórą dusi się długo w sosie sojowym i mieszance pięciu przypraw, aż będzie miękki i lśniący.",
+          "Gęsty wywar wsiąka w ryż i utrzymuje słodko-słony smak."
+        ],
+        "el": [
+          "Η ψιλοκομμένη λιπαρή πανσέτα με το δέρμα σιγοβράζει πολύ σε σόγια και πέντε μπαχαρικά μέχρι να μαλακώσει και να γυαλίσει.",
+          "Ο πηχτός ζωμός μαγειρέματος εμποτίζει το ρύζι και κρατά μια σταθερή γλυκαλμυρή γεύση."
+        ],
+        "tr": [
+          "İnce kıyılmış yağlı domuz göbeği ve derisi, soya sosu ve beş baharatla uzun süre pişirilir; yumuşar ve parlar.",
+          "Koyu pişirme suyu pilava siner ve tatlı-tuzlu tat sürer."
+        ],
+        "nl": [
+          "Fijngesneden vette buikspek met zwoerd wordt lang gestoofd in soja en vijfkruidenpoeder tot het zacht en glanzend is.",
+          "Het dikke braadvocht trekt in de rijst en houdt de zoet-hartige smaak vast."
+        ],
+        "da": [
+          "Fint hakket fedt svinebryst med svær braiseres længe i soja og femkrydderi, til det er blødt og blankt.",
+          "Den tykke braiseringssauce trækker ind i risene og holder en sød-salt smag."
+        ],
+        "nb": [
+          "Finhakket fett svinebryst med svor braiseres lenge i soya og femkrydder til det er mykt og blankt.",
+          "Den tykke braiseringssausen trekker inn i risen og holder en søt-salt smak."
+        ],
+        "sv": [
+          "Finhackad fet fläskfilé med svål bräseras länge i soja och femkryddspulver tills den är mjuk och blank.",
+          "Den tjocka bräsyren dras in i riset och håller en söt-salt smak."
+        ],
+        "fi": [
+          "Hienoksi pilkottu rasvainen porsaanrinta nahkoineen haudutetaan pitkään soijassa ja viiden mausteen seoksessa pehmeäksi ja kiiltäväksi.",
+          "Paksu hauduteliemi imeytyy riisiin ja pitää makeansuolaisen maun yllä."
+        ]
+      },
+      "sources": [
+        "https://sunsetweekly.com/top-15-taipei-street-foods-local-spots-2026-guide/",
+        "https://hivelife.com/taipeis-must-try-local-bites/"
+      ]
+    }
+  ]
+}
