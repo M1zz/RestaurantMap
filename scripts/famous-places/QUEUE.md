@@ -146,7 +146,7 @@
 - [x] 뉴올리언스 (new-orleans) — 2026-12-04 · 8곳
 - [x] 시드니 (sydney) — 2026-12-04 · 6곳
 - [x] 멜버른 (melbourne) — 2026-12-04 · 7곳
-- [ ] 토론토 (toronto)
+- [x] 토론토 (toronto) — 2026-12-04 · 8곳
 - [ ] 에든버러 (edinburgh)
 - [ ] 더블린 (dublin)
 - [ ] 보스턴 (boston)
