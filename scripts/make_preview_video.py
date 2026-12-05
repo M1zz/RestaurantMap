@@ -5,6 +5,7 @@
 사용법: python3 scripts/make_preview_video.py <언어> [--out 결과.mp4]
   원본  docs/screenshots/raw/video/<언어>.mov · <언어>.t0   (scripts/take_demo_video.sh 가 녹화한다, VIDEO_DIR 로 바꿀 수 있다)
   결과  docs/screenshots/preview/<스토어 로케일>/app-preview.mp4   (DeployBar 가 여기서 읽어 올린다)
+        en 은 폴더 없이 docs/screenshots/preview/app-preview.mp4 — 제 영상이 없는 모든 언어가 이것을 쓴다
 
 앱은 `-screenshotScene demo` 로 켜지면 정해 둔 시각에 스스로 움직인다(ScreenshotSeed.swift 의 ScreenshotDemo).
 첫 화면이 뜬 순간을 앱이 적어 두고(<언어>.t0), 자막은 그 순간부터 **장면이 바뀌는 시각**에 놓는다.
@@ -29,8 +30,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 STORE = {"en": "en-US", "es": "es-ES", "de": "de-DE", "fr": "fr-FR", "nl": "nl-NL"}.get(LANG, LANG)
 RAW = pathlib.Path(os.environ.get("VIDEO_DIR", ROOT / "docs" / "screenshots" / "raw" / "video"))
 SRC, T0 = RAW / f"{LANG}.mov", RAW / f"{LANG}.t0"
+PREVIEW = ROOT / "docs" / "screenshots" / "preview"
 OUT = (pathlib.Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv
-       else ROOT / "docs" / "screenshots" / "preview" / STORE / "app-preview.mp4")
+       else PREVIEW / "app-preview.mp4" if LANG == "en"   # 영어는 모든 언어의 공용 영상
+       else PREVIEW / STORE / "app-preview.mp4")
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 W, H = 886, 1920
 
@@ -55,6 +58,24 @@ COPY = {
            "A taste log that grows each visit",
            "Rate more, and your palate shows",
            ("Insaeng Matjip", "Rate, rank and map your meals")],
+    "zh-Hans": ["探店收藏的美食，都在地图上",
+                "每道菜，按它自己的标准打分",
+                "私藏前六名，单独收好",
+                "每次打卡，美食记录越积越多",
+                "评得越多，越懂自己的口味",
+                ("人生美食", "用星级与排名记录你的美食")],
+    "ja": ["見つけた名店を、地図にまとめて",
+           "料理ごとの基準で、味を記録",
+           "ベスト6は、特別リストに",
+           "通うたびに増える、グルメ記録",
+           "食べ歩くほど、自分の好みが見える",
+           ("人生グルメ", "星とランキングで残すグルメ地図")],
+    "es": ["Tus restaurantes favoritos, en un mapa",
+           "Puntúa cada plato con su propio criterio",
+           "Tus seis favoritos, siempre a mano",
+           "Tu diario gastronómico, visita a visita",
+           "Puntúa más y descubre tu paladar",
+           ("Insaeng", "Puntúa y ordena tus comidas")],
 }
 
 # 자막 띠: 상태 막대 아래, 큰 제목 · 시트 머리 자리를 덮는다(화면 가운데는 지도 · 목록이 차지한다)
@@ -124,6 +145,12 @@ html, body {{ margin:0; width:{W}px; height:{H}px; background:transparent; overf
   font-family:-apple-system, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Thonburi", sans-serif; }}
 :lang(ko) .line {{ word-break:keep-all; }}
 """
+# ⚠️ 헤드리스 Chrome 은 -apple-system 을 못 찾아 다음 글꼴(Apple SD Gothic Neo)로 그린다. 거기엔 á · ñ 같은 악센트 글자가
+#    없어 그 글자만 다른 글꼴로 튀고, 한자 · 가나도 한국어 모양으로 섞인다. 언어마다 그 언어 글꼴을 앞에 둔다(영어 · 한국어는 그대로).
+LEAD_FONT = {"ja": "Hiragino Sans", "zh-Hans": "PingFang SC", "zh-Hant": "PingFang TC", "th": "Thonburi"}.get(
+    LANG, None if LANG in ("en", "ko") else "Helvetica Neue")
+if LEAD_FONT:
+    BASE_CSS += f'html, body {{ font-family:"{LEAD_FONT}", sans-serif; }}\n'
 
 
 def caption_html(line: str) -> str:
