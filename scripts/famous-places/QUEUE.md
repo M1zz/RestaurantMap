@@ -148,7 +148,7 @@
 - [x] 멜버른 (melbourne) — 2026-12-04 · 7곳
 - [x] 토론토 (toronto) — 2026-12-04 · 8곳
 - [x] 에든버러 (edinburgh) — 2026-12-04 · 5곳
-- [ ] 더블린 (dublin)
+- [x] 더블린 (dublin) — 2026-12-05 · 7곳
 - [ ] 보스턴 (boston)
 - [ ] 시애틀 (seattle)
 - [ ] 워싱턴 (washington-dc)
