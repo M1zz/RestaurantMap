@@ -183,7 +183,7 @@
 - [x] 리스본 (lisbon) — 2026-12-04 · 5곳
 - [x] 산세바스티안 (san-sebastian) — 2026-12-04 · 5곳
 - [x] 마르세유 (marseille) — 2026-12-04 · 4곳
-- [ ] 나폴리 (naples)
+- [x] 나폴리 (naples) — 2026-12-05 · 4곳
 - [ ] 리우데자네이루 (rio-de-janeiro)
 - [ ] 세비야 (seville)
 - [ ] 보르도 (bordeaux)

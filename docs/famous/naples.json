@@ -1,0 +1,867 @@
+{
+  "city": "naples",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 40.8399,
+    "longitude": 14.2522
+  },
+  "places": [
+    {
+      "id": "naples-da-michele",
+      "language": "it",
+      "name": {
+        "it": "L'Antica Pizzeria da Michele",
+        "en": "L'Antica Pizzeria da Michele",
+        "ko": "란티카 피체리아 다 미켈레"
+      },
+      "city": {
+        "ko": "나폴리",
+        "en": "Naples",
+        "ja": "ナポリ",
+        "zh-Hans": "那不勒斯",
+        "zh-Hant": "拿坡里",
+        "th": "เนเปิลส์",
+        "vi": "Napoli",
+        "id": "Napoli",
+        "es": "Nápoles",
+        "fr": "Naples",
+        "it": "Napoli",
+        "pt-BR": "Nápoles",
+        "de": "Neapel",
+        "ru": "Неаполь",
+        "cs": "Neapol",
+        "pl": "Neapol",
+        "el": "Νάπολη",
+        "tr": "Napoli",
+        "nl": "Napels",
+        "da": "Napoli",
+        "nb": "Napoli",
+        "sv": "Neapel",
+        "fi": "Napoli"
+      },
+      "cuisine": {
+        "ko": "나폴리 피자",
+        "en": "Neapolitan pizza",
+        "ja": "ナポリピッツァ",
+        "zh-Hans": "那不勒斯披萨",
+        "zh-Hant": "拿坡里披薩",
+        "th": "พิซซ่าเนเปิลส์",
+        "vi": "Pizza Napoli",
+        "id": "Piza Napoli",
+        "es": "Pizza napolitana",
+        "fr": "Pizza napolitaine",
+        "it": "Pizza napoletana",
+        "pt-BR": "Pizza napolitana",
+        "de": "Neapolitanische Pizza",
+        "ru": "Неаполитанская пицца",
+        "cs": "Neapolská pizza",
+        "pl": "Pizza neapolitańska",
+        "el": "Ναπολιτάνικη πίτσα",
+        "tr": "Napoli pizzası",
+        "nl": "Napolitaanse pizza",
+        "da": "Napolitansk pizza",
+        "nb": "Napolitansk pizza",
+        "sv": "Napolitansk pizza",
+        "fi": "Napolilainen pizza"
+      },
+      "symbol": "flame.fill",
+      "address": "Via Cesare Sersale, 1, 80139 Napoli NA",
+      "latitude": 40.8497493,
+      "longitude": 14.263352,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "도우는 구름처럼 폭신하면서도 씹는 맛이 알맞다.",
+          "소스는 살짝 새콤하고 신선한 토마토 맛이 난다.",
+          "피자는 마르게리타와 마리나라 두 가지뿐이고 크기를 세 가지로 고른다."
+        ],
+        "en": [
+          "The crust is pillowy like a cloud, with just the right bite.",
+          "The sauce is slightly acidic and tastes of fresh tomatoes.",
+          "There are only two pizzas, margherita and marinara, each in three sizes."
+        ],
+        "ja": [
+          "生地は雲のようにふんわりしていて、ほどよい歯ごたえがある。",
+          "ソースはほんのり酸味があり、フレッシュなトマトの味がする。",
+          "ピッツァはマルゲリータとマリナーラの2種類だけで、サイズを3つから選ぶ。"
+        ],
+        "zh-Hans": [
+          "饼皮像云朵一样蓬松，又有恰到好处的嚼劲。",
+          "酱汁微酸，带着新鲜番茄的味道。",
+          "披萨只有玛格丽特和水手披萨两种，各有三种尺寸。"
+        ],
+        "zh-Hant": [
+          "餅皮像雲朵一樣蓬鬆，又有恰到好處的嚼勁。",
+          "醬汁微酸，帶著新鮮番茄的味道。",
+          "披薩只有瑪格麗特和水手披薩兩種，各有三種尺寸。"
+        ],
+        "th": [
+          "แป้งนุ่มฟูเหมือนก้อนเมฆ แต่ยังมีความหนึบกำลังดี",
+          "ซอสเปรี้ยวนิด ๆ มีรสมะเขือเทศสด",
+          "มีพิซซ่าแค่สองแบบ คือมาร์เกริตาและมารินารา เลือกได้สามขนาด"
+        ],
+        "vi": [
+          "Đế bánh xốp mềm như mây mà vẫn có độ dai vừa phải.",
+          "Sốt hơi chua, mang vị cà chua tươi.",
+          "Chỉ có hai loại pizza là margherita và marinara, mỗi loại ba cỡ."
+        ],
+        "id": [
+          "Pinggirannya empuk seperti awan, dengan kekenyalan yang pas.",
+          "Sausnya sedikit asam dan terasa seperti tomat segar.",
+          "Hanya ada dua pizza, margherita dan marinara, masing-masing dalam tiga ukuran."
+        ],
+        "es": [
+          "La masa es esponjosa como una nube, con el mordisco justo.",
+          "La salsa es ligeramente ácida y sabe a tomate fresco.",
+          "Solo hay dos pizzas, margarita y marinara, en tres tamaños."
+        ],
+        "fr": [
+          "La pâte est moelleuse comme un nuage, avec juste ce qu'il faut de mâche.",
+          "La sauce est légèrement acidulée et a le goût de la tomate fraîche.",
+          "Il n'y a que deux pizzas, margherita et marinara, en trois tailles."
+        ],
+        "it": [
+          "L'impasto è soffice come una nuvola, con la giusta masticabilità.",
+          "La salsa è leggermente acidula e sa di pomodoro fresco.",
+          "Le pizze sono solo due, margherita e marinara, in tre formati."
+        ],
+        "pt-BR": [
+          "A massa é fofa como uma nuvem, com a mordida na medida certa.",
+          "O molho é levemente ácido e tem gosto de tomate fresco.",
+          "Há só duas pizzas, margherita e marinara, em três tamanhos."
+        ],
+        "de": [
+          "Der Teig ist wolkig-weich und hat genau den richtigen Biss.",
+          "Die Sauce ist leicht säuerlich und schmeckt nach frischen Tomaten.",
+          "Es gibt nur zwei Pizzen, Margherita und Marinara, jeweils in drei Größen."
+        ],
+        "ru": [
+          "Тесто пышное, как облако, но в меру упругое.",
+          "Соус слегка кисловатый, со вкусом свежих томатов.",
+          "Пицц всего две — маргарита и маринара, каждая в трёх размерах."
+        ],
+        "cs": [
+          "Těsto je nadýchané jako obláček a má tak akorát skus.",
+          "Omáčka je lehce kyselá a chutná po čerstvých rajčatech.",
+          "Jsou jen dvě pizzy, margherita a marinara, ve třech velikostech."
+        ],
+        "pl": [
+          "Ciasto jest puszyste jak chmurka, a przy tym w sam raz sprężyste.",
+          "Sos jest lekko kwaskowy i smakuje świeżymi pomidorami.",
+          "Są tylko dwie pizze, margherita i marinara, w trzech rozmiarach."
+        ],
+        "el": [
+          "Η ζύμη είναι αφράτη σαν σύννεφο, με τη σωστή μάσηση.",
+          "Η σάλτσα είναι ελαφρώς όξινη και έχει γεύση φρέσκιας ντομάτας.",
+          "Υπάρχουν μόνο δύο πίτσες, μαργαρίτα και μαρινάρα, σε τρία μεγέθη."
+        ],
+        "tr": [
+          "Hamur bulut gibi yumuşacık, ama tam kararında bir dişe gelme hissi var.",
+          "Sos hafif ekşimsi ve taze domates tadında.",
+          "Yalnızca iki pizza var, margherita ve marinara; üç boyda."
+        ],
+        "nl": [
+          "De bodem is luchtig als een wolk, met precies genoeg beet.",
+          "De saus is licht zurig en smaakt naar verse tomaten.",
+          "Er zijn maar twee pizza's, margherita en marinara, in drie formaten."
+        ],
+        "da": [
+          "Bunden er luftig som en sky, med lige tilpas bid.",
+          "Saucen er let syrlig og smager af friske tomater.",
+          "Der er kun to pizzaer, margherita og marinara, i tre størrelser."
+        ],
+        "nb": [
+          "Bunnen er luftig som en sky, med akkurat passe tygg.",
+          "Sausen er lett syrlig og smaker av friske tomater.",
+          "Det finnes bare to pizzaer, margherita og marinara, i tre størrelser."
+        ],
+        "sv": [
+          "Botten är fluffig som ett moln, med lagom tuggmotstånd.",
+          "Såsen är lätt syrlig och smakar färska tomater.",
+          "Det finns bara två pizzor, margherita och marinara, i tre storlekar."
+        ],
+        "fi": [
+          "Pohja on pilvenpehmeä, mutta siinä on juuri sopivasti purutuntumaa.",
+          "Kastike on hieman hapokas ja maistuu tuoreelta tomaatilta.",
+          "Pizzoja on vain kaksi, margherita ja marinara, kolmessa koossa."
+        ]
+      },
+      "signature": {
+        "ko": "마르게리타 · 마리나라",
+        "en": "Margherita and marinara",
+        "ja": "マルゲリータ・マリナーラ",
+        "zh-Hans": "玛格丽特披萨 · 水手披萨",
+        "zh-Hant": "瑪格麗特披薩 · 水手披薩",
+        "th": "มาร์เกริตาและมารินารา",
+        "vi": "Margherita và marinara",
+        "id": "Margherita dan marinara",
+        "es": "Margarita y marinara",
+        "fr": "Margherita et marinara",
+        "it": "Margherita e marinara",
+        "pt-BR": "Margherita e marinara",
+        "de": "Margherita und Marinara",
+        "ru": "Маргарита и маринара",
+        "cs": "Margherita a marinara",
+        "pl": "Margherita i marinara",
+        "el": "Μαργαρίτα και μαρινάρα",
+        "tr": "Margherita ve marinara",
+        "nl": "Margherita en marinara",
+        "da": "Margherita og marinara",
+        "nb": "Margherita og marinara",
+        "sv": "Margherita och marinara",
+        "fi": "Margherita ja marinara"
+      },
+      "sources": [
+        "https://www.tastingtable.com/2237185/best-pizza-naples-italy/",
+        "http://www.50toppizza.it/it/pizzeria/2018/lantica-pizzeria-da-michele/"
+      ]
+    },
+    {
+      "id": "naples-gino-sorbillo",
+      "language": "it",
+      "name": {
+        "it": "Gino Sorbillo",
+        "en": "Gino Sorbillo",
+        "ko": "지노 소르빌로"
+      },
+      "city": {
+        "ko": "나폴리",
+        "en": "Naples",
+        "ja": "ナポリ",
+        "zh-Hans": "那不勒斯",
+        "zh-Hant": "拿坡里",
+        "th": "เนเปิลส์",
+        "vi": "Napoli",
+        "id": "Napoli",
+        "es": "Nápoles",
+        "fr": "Naples",
+        "it": "Napoli",
+        "pt-BR": "Nápoles",
+        "de": "Neapel",
+        "ru": "Неаполь",
+        "cs": "Neapol",
+        "pl": "Neapol",
+        "el": "Νάπολη",
+        "tr": "Napoli",
+        "nl": "Napels",
+        "da": "Napoli",
+        "nb": "Napoli",
+        "sv": "Neapel",
+        "fi": "Napoli"
+      },
+      "cuisine": {
+        "ko": "나폴리 피자",
+        "en": "Neapolitan pizza",
+        "ja": "ナポリピッツァ",
+        "zh-Hans": "那不勒斯披萨",
+        "zh-Hant": "拿坡里披薩",
+        "th": "พิซซ่าเนเปิลส์",
+        "vi": "Pizza Napoli",
+        "id": "Piza Napoli",
+        "es": "Pizza napolitana",
+        "fr": "Pizza napolitaine",
+        "it": "Pizza napoletana",
+        "pt-BR": "Pizza napolitana",
+        "de": "Neapolitanische Pizza",
+        "ru": "Неаполитанская пицца",
+        "cs": "Neapolská pizza",
+        "pl": "Pizza neapolitańska",
+        "el": "Ναπολιτάνικη πίτσα",
+        "tr": "Napoli pizzası",
+        "nl": "Napolitaanse pizza",
+        "da": "Napolitansk pizza",
+        "nb": "Napolitansk pizza",
+        "sv": "Napolitansk pizza",
+        "fi": "Napolilainen pizza"
+      },
+      "symbol": "flame.fill",
+      "address": "Via dei Tribunali, 32, 80138 Napoli NA",
+      "latitude": 40.8503878,
+      "longitude": 14.2553401,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "도우는 아주 얇고 가볍지만 쫄깃하고 탄력이 있다.",
+          "무척 늘어지는 피자라 조각 끝을 접어 먹거나 나이프와 포크로 먹는다.",
+          "마르게리타는 도우가 알맞게 풀어지면서 전통 피자의 성격을 지킨다."
+        ],
+        "en": [
+          "The crust is ultra thin and light, yet has a nice chew and elasticity.",
+          "It is very floppy, so you fold the tip of each slice or eat it with a knife and fork.",
+          "In the margherita the dough gives way just enough while keeping the character of a traditional pizza."
+        ],
+        "ja": [
+          "生地はとても薄くて軽いが、もちっとした弾力がある。",
+          "かなりしなやかなので、一切れの先を折りたたむか、ナイフとフォークで食べる。",
+          "マルゲリータは生地がほどよくほどけ、伝統的なピッツァの持ち味を保っている。"
+        ],
+        "zh-Hans": [
+          "饼皮极薄极轻，却有嚼劲和弹性。",
+          "披萨很软塌，要把每块的尖端折起来吃，或用刀叉吃。",
+          "玛格丽特的饼皮入口恰到好处地化开，保留传统披萨的特点。"
+        ],
+        "zh-Hant": [
+          "餅皮極薄極輕，卻有嚼勁和彈性。",
+          "披薩很軟塌，要把每塊的尖端折起來吃，或用刀叉吃。",
+          "瑪格麗特的餅皮入口恰到好處地化開，保留傳統披薩的特點。"
+        ],
+        "th": [
+          "แป้งบางและเบามาก แต่หนึบและยืดหยุ่น",
+          "พิซซ่าอ่อนตัวมาก ต้องพับปลายชิ้นเข้ามาหรือใช้มีดกับส้อม",
+          "มาร์เกริตามีแป้งที่ยอมนุ่มลงพอดี ๆ และยังคงลักษณะพิซซ่าแบบดั้งเดิม"
+        ],
+        "vi": [
+          "Đế bánh rất mỏng và nhẹ nhưng dai và đàn hồi.",
+          "Bánh rất mềm rũ, nên gập đầu miếng lại hoặc ăn bằng dao nĩa.",
+          "Ở chiếc margherita, đế bánh mềm ra vừa phải mà vẫn giữ nét pizza truyền thống."
+        ],
+        "id": [
+          "Adonannya sangat tipis dan ringan, tetapi kenyal dan elastis.",
+          "Pizzanya sangat lemas, jadi ujung potongannya dilipat atau dimakan dengan pisau dan garpu.",
+          "Pada margherita, adonannya melunak secukupnya sambil tetap mempertahankan ciri pizza tradisional."
+        ],
+        "es": [
+          "La masa es finísima y ligera, pero tiene buena elasticidad al morder.",
+          "Es muy blanda, así que se dobla la punta de cada porción o se come con cuchillo y tenedor.",
+          "En la margarita la masa cede con mesura y conserva el carácter de una pizza tradicional."
+        ],
+        "fr": [
+          "La pâte est très fine et légère, mais garde de la mâche et de l'élasticité.",
+          "Elle est très souple : on replie la pointe de chaque part ou on la mange au couteau et à la fourchette.",
+          "Dans la margherita, la pâte cède avec mesure tout en gardant le caractère d'une pizza traditionnelle."
+        ],
+        "it": [
+          "L'impasto è sottilissimo e leggero, ma ha una bella masticabilità ed elasticità.",
+          "È molto morbida: si piega la punta di ogni spicchio o si mangia con coltello e forchetta.",
+          "Nella margherita l'impasto cede con misura conservando il carattere di una pizza tradizionale."
+        ],
+        "pt-BR": [
+          "A massa é finíssima e leve, mas tem boa mastigação e elasticidade.",
+          "É bem molenga, então se dobra a ponta de cada fatia ou se come com garfo e faca.",
+          "Na margherita a massa cede na medida, mantendo o caráter de uma pizza tradicional."
+        ],
+        "de": [
+          "Der Teig ist hauchdünn und leicht, hat aber angenehmen Biss und Elastizität.",
+          "Sie ist sehr weich, daher klappt man die Spitze jedes Stücks ein oder isst mit Messer und Gabel.",
+          "Bei der Margherita gibt der Teig maßvoll nach und bewahrt den Charakter einer traditionellen Pizza."
+        ],
+        "ru": [
+          "Тесто очень тонкое и лёгкое, но упругое и тянется.",
+          "Пицца очень мягкая, поэтому кончик куска подгибают или едят ножом и вилкой.",
+          "В маргарите тесто в меру поддаётся и сохраняет характер традиционной пиццы."
+        ],
+        "cs": [
+          "Těsto je velmi tenké a lehké, ale pěkně pružné a žvýkatelné.",
+          "Je hodně poddajná, takže se špička dílku přeloží nebo se jí příborem.",
+          "U margherity těsto přiměřeně povolí a zachová ráz tradiční pizzy."
+        ],
+        "pl": [
+          "Ciasto jest bardzo cienkie i lekkie, a mimo to sprężyste i ciągnące.",
+          "Jest bardzo wiotka, więc zagina się czubek kawałka albo je nożem i widelcem.",
+          "W margheritcie ciasto ustępuje z umiarem, zachowując charakter tradycyjnej pizzy."
+        ],
+        "el": [
+          "Η ζύμη είναι πολύ λεπτή και ελαφριά, αλλά έχει ωραία μάσηση και ελαστικότητα.",
+          "Είναι πολύ μαλακή, οπότε διπλώνεις την άκρη κάθε κομματιού ή την τρως με μαχαίρι και πιρούνι.",
+          "Στη μαργαρίτα η ζύμη υποχωρεί με μέτρο, κρατώντας τον χαρακτήρα μιας παραδοσιακής πίτσας."
+        ],
+        "tr": [
+          "Hamur çok ince ve hafif, ama güzel bir çiğnenme ve esneklik var.",
+          "Oldukça yumuşak, bu yüzden dilimin ucu katlanır ya da çatal bıçakla yenir.",
+          "Margheritada hamur kararınca yumuşar ve geleneksel pizzanın karakterini korur."
+        ],
+        "nl": [
+          "De bodem is flinterdun en licht, maar heeft goede beet en veerkracht.",
+          "Ze is erg slap, dus je vouwt de punt van elk stuk om of eet met mes en vork.",
+          "Bij de margherita geeft het deeg met mate mee en behoudt het het karakter van een traditionele pizza."
+        ],
+        "da": [
+          "Bunden er meget tynd og let, men har god tygning og elasticitet.",
+          "Den er meget slap, så man folder spidsen af hvert stykke eller spiser med kniv og gaffel.",
+          "I margheritaen giver dejen passende efter og bevarer en traditionel pizzas karakter."
+        ],
+        "nb": [
+          "Bunnen er svært tynn og lett, men har god tygg og elastisitet.",
+          "Den er svært myk, så man bretter spissen av hvert stykke eller spiser med kniv og gaffel.",
+          "I margheritaen gir deigen passe etter og beholder preget av en tradisjonell pizza."
+        ],
+        "sv": [
+          "Botten är mycket tunn och lätt men har bra tugg och elasticitet.",
+          "Den är mycket mjuk, så man viker in spetsen på varje bit eller äter med kniv och gaffel.",
+          "I margheritan ger degen lagom efter och behåller den traditionella pizzans karaktär."
+        ],
+        "fi": [
+          "Pohja on hyvin ohut ja kevyt, mutta sitkeä ja joustava.",
+          "Se on hyvin veltto, joten palan kärki taitetaan tai syödään veitsellä ja haarukalla.",
+          "Margheritassa taikina antaa sopivasti periksi ja säilyttää perinteisen pizzan luonteen."
+        ]
+      },
+      "signature": {
+        "ko": "마르게리타",
+        "en": "Margherita",
+        "ja": "マルゲリータ",
+        "zh-Hans": "玛格丽特披萨",
+        "zh-Hant": "瑪格麗特披薩",
+        "th": "มาร์เกริตา",
+        "vi": "Margherita",
+        "id": "Margherita",
+        "es": "Margarita",
+        "fr": "Margherita",
+        "it": "Margherita",
+        "pt-BR": "Margherita",
+        "de": "Margherita",
+        "ru": "Маргарита",
+        "cs": "Margherita",
+        "pl": "Margherita",
+        "el": "Μαργαρίτα",
+        "tr": "Margherita",
+        "nl": "Margherita",
+        "da": "Margherita",
+        "nb": "Margherita",
+        "sv": "Margherita",
+        "fi": "Margherita"
+      },
+      "sources": [
+        "https://www.tastingtable.com/2237185/best-pizza-naples-italy/",
+        "https://www.scattidigusto.it/campionato-della-pizza-2026-gino-sorbillo-ai-tribunali-a-napoli"
+      ]
+    },
+    {
+      "id": "naples-concettina-ai-tre-santi",
+      "language": "it",
+      "name": {
+        "it": "Concettina ai Tre Santi",
+        "en": "Concettina ai Tre Santi",
+        "ko": "콘체티나 아이 트레 산티"
+      },
+      "city": {
+        "ko": "나폴리",
+        "en": "Naples",
+        "ja": "ナポリ",
+        "zh-Hans": "那不勒斯",
+        "zh-Hant": "拿坡里",
+        "th": "เนเปิลส์",
+        "vi": "Napoli",
+        "id": "Napoli",
+        "es": "Nápoles",
+        "fr": "Naples",
+        "it": "Napoli",
+        "pt-BR": "Nápoles",
+        "de": "Neapel",
+        "ru": "Неаполь",
+        "cs": "Neapol",
+        "pl": "Neapol",
+        "el": "Νάπολη",
+        "tr": "Napoli",
+        "nl": "Napels",
+        "da": "Napoli",
+        "nb": "Napoli",
+        "sv": "Neapel",
+        "fi": "Napoli"
+      },
+      "cuisine": {
+        "ko": "나폴리 피자",
+        "en": "Neapolitan pizza",
+        "ja": "ナポリピッツァ",
+        "zh-Hans": "那不勒斯披萨",
+        "zh-Hant": "拿坡里披薩",
+        "th": "พิซซ่าเนเปิลส์",
+        "vi": "Pizza Napoli",
+        "id": "Piza Napoli",
+        "es": "Pizza napolitana",
+        "fr": "Pizza napolitaine",
+        "it": "Pizza napoletana",
+        "pt-BR": "Pizza napolitana",
+        "de": "Neapolitanische Pizza",
+        "ru": "Неаполитанская пицца",
+        "cs": "Neapolská pizza",
+        "pl": "Pizza neapolitańska",
+        "el": "Ναπολιτάνικη πίτσα",
+        "tr": "Napoli pizzası",
+        "nl": "Napolitaanse pizza",
+        "da": "Napolitansk pizza",
+        "nb": "Napolitansk pizza",
+        "sv": "Napolitansk pizza",
+        "fi": "Napolilainen pizza"
+      },
+      "symbol": "flame.fill",
+      "address": "Via Arena della Sanità, 7 Bis, 80137 Napoli NA",
+      "latitude": 40.8574315,
+      "longitude": 14.2523228,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "부드러운 도우의 부풀어 그을린 가장자리가 피자 전체에 은은한 훈연 향을 준다.",
+          "반죽은 부드럽고, 가장자리가 도드라지되 지나치지 않다.",
+          "피자 프리타는 겉이 바삭하고 보송하며 전혀 기름지지 않다."
+        ],
+        "en": [
+          "The soft crust's blistered edges give the whole pie a slightly smoky taste.",
+          "The dough is soft, with a pronounced but not exaggerated rim.",
+          "The pizza fritta is crisp and dry on the outside, not greasy at all."
+        ],
+        "ja": [
+          "柔らかい生地の焦げてふくらんだ縁が、ピッツァ全体にほのかなスモーキーさを与える。",
+          "生地は柔らかく、縁はしっかりしているが大げさではない。",
+          "ピッツァ・フリッタは外がカリッと乾いていて、まったく油っぽくない。"
+        ],
+        "zh-Hans": [
+          "柔软饼皮上起泡焦黑的边缘，让整张披萨带上淡淡烟熏味。",
+          "面团柔软，饼边明显却不夸张。",
+          "炸披萨外皮酥脆干爽，一点也不油腻。"
+        ],
+        "zh-Hant": [
+          "柔軟餅皮上起泡焦黑的邊緣，讓整張披薩帶上淡淡煙燻味。",
+          "麵團柔軟，餅邊明顯卻不誇張。",
+          "炸披薩外皮酥脆乾爽，一點也不油膩。"
+        ],
+        "th": [
+          "ขอบแป้งนุ่มที่พองและไหม้เกรียมทำให้ทั้งถาดมีกลิ่นรมควันอ่อน ๆ",
+          "แป้งนุ่ม ขอบเด่นชัดแต่ไม่มากเกินไป",
+          "พิซซ่าทอดด้านนอกกรอบแห้ง ไม่อมน้ำมันเลย"
+        ],
+        "vi": [
+          "Viền bánh mềm phồng cháy xém mang lại cho cả chiếc pizza chút vị khói.",
+          "Bột mềm, viền bánh nổi rõ mà không quá đà.",
+          "Pizza chiên giòn khô bên ngoài, không hề ngấy dầu."
+        ],
+        "id": [
+          "Pinggiran adonan lembut yang menggelembung gosong memberi seluruh pizza sedikit rasa asap.",
+          "Adonannya lembut, dengan pinggiran yang menonjol tapi tidak berlebihan.",
+          "Pizza goreng-nya renyah dan kering di luar, sama sekali tidak berminyak."
+        ],
+        "es": [
+          "Los bordes ampollados de la masa tierna dan a toda la pizza un ligero sabor ahumado.",
+          "La masa es tierna, con un borde marcado pero no exagerado.",
+          "La pizza frita está crujiente y seca por fuera, nada grasienta."
+        ],
+        "fr": [
+          "Les bords cloqués de la pâte moelleuse donnent à toute la pizza un léger goût fumé.",
+          "La pâte est moelleuse, avec un cornicione marqué mais pas exagéré.",
+          "La pizza frite est croustillante et sèche à l'extérieur, pas grasse du tout."
+        ],
+        "it": [
+          "I bordi bruciacchiati e gonfi dell'impasto morbido danno a tutta la pizza un leggero sapore affumicato.",
+          "L'impasto è morbido, con cornicione pronunciato e non esasperato.",
+          "La pizza fritta è croccante all'esterno e ben asciutta, per nulla unta."
+        ],
+        "pt-BR": [
+          "As bordas empoladas da massa macia dão à pizza inteira um leve sabor defumado.",
+          "A massa é macia, com borda marcada mas não exagerada.",
+          "A pizza frita é crocante e sequinha por fora, nada gordurosa."
+        ],
+        "de": [
+          "Die blasigen Ränder des weichen Teigs geben der ganzen Pizza einen leicht rauchigen Geschmack.",
+          "Der Teig ist weich, mit ausgeprägtem, aber nicht übertriebenem Rand.",
+          "Die frittierte Pizza ist außen knusprig und trocken, überhaupt nicht fettig."
+        ],
+        "ru": [
+          "Вздутые подгоревшие края мягкого теста придают всей пицце лёгкий дымный вкус.",
+          "Тесто мягкое, бортик заметный, но не чрезмерный.",
+          "Жареная пицца хрустящая и сухая снаружи, совсем не жирная."
+        ],
+        "cs": [
+          "Opálené bublinky na okrajích měkkého těsta dávají celé pizze lehce kouřovou chuť.",
+          "Těsto je měkké, s výrazným, ale ne přehnaným okrajem.",
+          "Smažená pizza je zvenku křupavá a suchá, vůbec ne mastná."
+        ],
+        "pl": [
+          "Przypieczone, pęcherzykowate brzegi miękkiego ciasta nadają całej pizzy lekko dymny smak.",
+          "Ciasto jest miękkie, z wyraźnym, ale nieprzesadzonym rantem.",
+          "Smażona pizza jest z zewnątrz chrupiąca i sucha, wcale nie tłusta."
+        ],
+        "el": [
+          "Οι φουσκωμένες καψαλισμένες άκρες της μαλακής ζύμης δίνουν σε όλη την πίτσα ελαφριά καπνιστή γεύση.",
+          "Η ζύμη είναι μαλακή, με έντονη αλλά όχι υπερβολική κόρα.",
+          "Η τηγανητή πίτσα είναι τραγανή και στεγνή απ' έξω, καθόλου λαδερή."
+        ],
+        "tr": [
+          "Yumuşak hamurun kabarıp kararmış kenarları tüm pizzaya hafif isli bir tat verir.",
+          "Hamur yumuşak; kenarı belirgin ama abartılı değil.",
+          "Kızarmış pizza dışı çıtır ve kuru, hiç yağlı değil."
+        ],
+        "nl": [
+          "De geblakerde randen van de zachte bodem geven de hele pizza een licht rokerige smaak.",
+          "Het deeg is zacht, met een duidelijke maar niet overdreven rand.",
+          "De gefrituurde pizza is knapperig en droog aan de buitenkant, helemaal niet vettig."
+        ],
+        "da": [
+          "Den bløde bunds blærede kanter giver hele pizzaen en let røget smag.",
+          "Dejen er blød, med en markant, men ikke overdreven kant.",
+          "Den friturestegte pizza er sprød og tør udenpå, slet ikke fedtet."
+        ],
+        "nb": [
+          "De boblete kantene på den myke bunnen gir hele pizzaen en lett røkt smak.",
+          "Deigen er myk, med en tydelig, men ikke overdreven kant.",
+          "Den frityrstekte pizzaen er sprø og tørr utenpå, ikke fet i det hele tatt."
+        ],
+        "sv": [
+          "De blåsiga kanterna på den mjuka botten ger hela pizzan en lätt rökig smak.",
+          "Degen är mjuk, med en tydlig men inte överdriven kant.",
+          "Den friterade pizzan är krispig och torr på utsidan, inte alls flottig."
+        ],
+        "fi": [
+          "Pehmeän pohjan rakkulaiset reunat antavat koko pizzalle kevyen savuisen maun.",
+          "Taikina on pehmeä, ja reuna on selvä muttei liioiteltu.",
+          "Friteerattu pizza on ulkoa rapea ja kuiva, ei lainkaan rasvainen."
+        ]
+      },
+      "signature": {
+        "ko": "피자 프리타(튀긴 피자)",
+        "en": "Pizza fritta (fried pizza)",
+        "ja": "ピッツァ・フリッタ(揚げピッツァ)",
+        "zh-Hans": "炸披萨（Pizza fritta）",
+        "zh-Hant": "炸披薩（Pizza fritta）",
+        "th": "พิซซ่าฟริตตา (พิซซ่าทอด)",
+        "vi": "Pizza fritta (pizza chiên)",
+        "id": "Pizza fritta (pizza goreng)",
+        "es": "Pizza fritta (pizza frita)",
+        "fr": "Pizza fritta (pizza frite)",
+        "it": "Pizza fritta",
+        "pt-BR": "Pizza fritta (pizza frita)",
+        "de": "Pizza fritta (frittierte Pizza)",
+        "ru": "Пицца фритта (жареная пицца)",
+        "cs": "Pizza fritta (smažená pizza)",
+        "pl": "Pizza fritta (smażona pizza)",
+        "el": "Pizza fritta (τηγανητή πίτσα)",
+        "tr": "Pizza fritta (kızarmış pizza)",
+        "nl": "Pizza fritta (gefrituurde pizza)",
+        "da": "Pizza fritta (friturestegt pizza)",
+        "nb": "Pizza fritta (frityrstekt pizza)",
+        "sv": "Pizza fritta (friterad pizza)",
+        "fi": "Pizza fritta (friteerattu pizza)"
+      },
+      "sources": [
+        "https://www.tastingtable.com/2237185/best-pizza-naples-italy/",
+        "https://www.dissapore.com/pizzerie/pizzeria-da-concettina-ai-tre-santi-a-napoli-recensione-il-trendy-di-sostanza-che-fa-ancora-scuola/",
+        "https://www.scattidigusto.it/campionato-della-pizza-2026-concettina-ai-tre-santi-a-napoli"
+      ]
+    },
+    {
+      "id": "naples-antica-pizzeria-port-alba",
+      "language": "it",
+      "name": {
+        "it": "Antica Pizzeria Port'Alba",
+        "en": "Antica Pizzeria Port'Alba",
+        "ko": "안티카 피체리아 포르탈바"
+      },
+      "city": {
+        "ko": "나폴리",
+        "en": "Naples",
+        "ja": "ナポリ",
+        "zh-Hans": "那不勒斯",
+        "zh-Hant": "拿坡里",
+        "th": "เนเปิลส์",
+        "vi": "Napoli",
+        "id": "Napoli",
+        "es": "Nápoles",
+        "fr": "Naples",
+        "it": "Napoli",
+        "pt-BR": "Nápoles",
+        "de": "Neapel",
+        "ru": "Неаполь",
+        "cs": "Neapol",
+        "pl": "Neapol",
+        "el": "Νάπολη",
+        "tr": "Napoli",
+        "nl": "Napels",
+        "da": "Napoli",
+        "nb": "Napoli",
+        "sv": "Neapel",
+        "fi": "Napoli"
+      },
+      "cuisine": {
+        "ko": "나폴리 피자",
+        "en": "Neapolitan pizza",
+        "ja": "ナポリピッツァ",
+        "zh-Hans": "那不勒斯披萨",
+        "zh-Hant": "拿坡里披薩",
+        "th": "พิซซ่าเนเปิลส์",
+        "vi": "Pizza Napoli",
+        "id": "Piza Napoli",
+        "es": "Pizza napolitana",
+        "fr": "Pizza napolitaine",
+        "it": "Pizza napoletana",
+        "pt-BR": "Pizza napolitana",
+        "de": "Neapolitanische Pizza",
+        "ru": "Неаполитанская пицца",
+        "cs": "Neapolská pizza",
+        "pl": "Pizza neapolitańska",
+        "el": "Ναπολιτάνικη πίτσα",
+        "tr": "Napoli pizzası",
+        "nl": "Napolitaanse pizza",
+        "da": "Napolitansk pizza",
+        "nb": "Napolitansk pizza",
+        "sv": "Napolitansk pizza",
+        "fi": "Napolilainen pizza"
+      },
+      "symbol": "flame.fill",
+      "address": "Via Port'Alba, 18, 80134 Napoli NA",
+      "latitude": 40.8493691,
+      "longitude": 14.2517098,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "도우가 단단한 편이라 나폴리 피자 특유의 늘어짐이 덜하다.",
+          "쫄깃하고 가벼우며 그을음은 적다.",
+          "가운데는 보통 얇은 피자보다 더 쫄깃하다."
+        ],
+        "en": [
+          "The crust is on the sturdier side, with less of the floppiness Neapolitan pizza is known for.",
+          "It is chewy and light, with little char.",
+          "It is chewier in the middle than a typical thin pizza."
+        ],
+        "ja": [
+          "生地はしっかりめで、ナポリピッツァ特有のしなやかさは控えめだ。",
+          "もちっとして軽く、焦げ目は少ない。",
+          "中央は一般的な薄いピッツァよりもちもちしている。"
+        ],
+        "zh-Hans": [
+          "饼皮偏扎实，那不勒斯披萨常见的软塌感较少。",
+          "有嚼劲又轻盈，焦痕很少。",
+          "中间比一般薄饼披萨更有嚼劲。"
+        ],
+        "zh-Hant": [
+          "餅皮偏紮實，拿坡里披薩常見的軟塌感較少。",
+          "有嚼勁又輕盈，焦痕很少。",
+          "中間比一般薄餅披薩更有嚼勁。"
+        ],
+        "th": [
+          "แป้งค่อนข้างอยู่ตัว อ่อนตัวน้อยกว่าพิซซ่าเนเปิลส์ทั่วไป",
+          "หนึบและเบา มีรอยไหม้น้อย",
+          "ตรงกลางหนึบกว่าพิซซ่าแป้งบางทั่วไป"
+        ],
+        "vi": [
+          "Đế bánh khá chắc, ít mềm rũ hơn kiểu pizza Napoli thường thấy.",
+          "Đế dai và nhẹ, ít cháy xém.",
+          "Phần giữa dai hơn pizza đế mỏng thông thường."
+        ],
+        "id": [
+          "Adonannya cenderung kokoh, tidak selemas pizza Napoli pada umumnya.",
+          "Kenyal dan ringan, dengan sedikit bagian gosong.",
+          "Bagian tengahnya lebih kenyal daripada pizza tipis biasa."
+        ],
+        "es": [
+          "La masa es más firme, con menos de la blandura típica de la pizza napolitana.",
+          "Es elástica y ligera, con poco tostado.",
+          "En el centro es más elástica que una pizza fina corriente."
+        ],
+        "fr": [
+          "La pâte est plutôt ferme, moins souple que la pizza napolitaine habituelle.",
+          "Elle est élastique et légère, peu carbonisée.",
+          "Au centre, elle est plus élastique qu'une pizza fine ordinaire."
+        ],
+        "it": [
+          "L'impasto è più consistente, meno cedevole della tipica pizza napoletana.",
+          "È masticabile e leggera, con poche bruciature.",
+          "Al centro è più gommosa di una normale pizza sottile."
+        ],
+        "pt-BR": [
+          "A massa é mais firme, menos molenga que a típica pizza napolitana.",
+          "É elástica e leve, com pouco tostado.",
+          "No meio é mais elástica do que uma pizza fina comum."
+        ],
+        "de": [
+          "Der Teig ist eher fest und weniger weich als bei typischer neapolitanischer Pizza.",
+          "Er ist zäh-elastisch und leicht, mit wenig Röstspuren.",
+          "In der Mitte ist sie zäher als eine übliche dünne Pizza."
+        ],
+        "ru": [
+          "Тесто плотнее, оно меньше провисает, чем у типичной неаполитанской пиццы.",
+          "Оно упругое и лёгкое, почти без подпалин.",
+          "В середине оно упруже, чем у обычной тонкой пиццы."
+        ],
+        "cs": [
+          "Těsto je pevnější a méně poddajné než u typické neapolské pizzy.",
+          "Je žvýkatelné a lehké, málo opálené.",
+          "Uprostřed je žvýkavější než běžná tenká pizza."
+        ],
+        "pl": [
+          "Ciasto jest raczej zwarte, mniej wiotkie niż w typowej pizzy neapolitańskiej.",
+          "Jest sprężyste i lekkie, z niewielkim przypaleniem.",
+          "Na środku jest bardziej ciągnąca niż zwykła cienka pizza."
+        ],
+        "el": [
+          "Η ζύμη είναι πιο σφιχτή, λιγότερο μαλακή από την τυπική ναπολιτάνικη πίτσα.",
+          "Είναι μαστιχωτή και ελαφριά, με λίγο κάψιμο.",
+          "Στη μέση είναι πιο μαστιχωτή από μια συνηθισμένη λεπτή πίτσα."
+        ],
+        "tr": [
+          "Hamur daha sağlam; tipik Napoli pizzasındaki yumuşaklık daha az.",
+          "Çiğnemesi hoş ve hafif, az kararmış.",
+          "Ortası sıradan ince pizzadan daha çiğnemelik."
+        ],
+        "nl": [
+          "De bodem is steviger, minder slap dan de typische Napolitaanse pizza.",
+          "Ze is taai en licht, met weinig verbrande plekjes.",
+          "In het midden is ze taaier dan een gewone dunne pizza."
+        ],
+        "da": [
+          "Bunden er fastere og mindre slap end typisk napolitansk pizza.",
+          "Den er sej og let, med lidt forkulning.",
+          "I midten er den mere sej end en almindelig tynd pizza."
+        ],
+        "nb": [
+          "Bunnen er fastere og mindre myk enn typisk napolitansk pizza.",
+          "Den er seig og lett, med lite svidd.",
+          "I midten er den seigere enn en vanlig tynn pizza."
+        ],
+        "sv": [
+          "Botten är fastare och mindre slapp än typisk napolitansk pizza.",
+          "Den är seg och lätt, med lite bränt.",
+          "I mitten är den segare än en vanlig tunn pizza."
+        ],
+        "fi": [
+          "Pohja on tukevampi ja vähemmän veltto kuin tyypillisessä napolilaisessa pizzassa.",
+          "Se on sitkeä ja kevyt, ja siinä on vähän palaneita kohtia.",
+          "Keskeltä se on sitkeämpi kuin tavallinen ohut pizza."
+        ]
+      },
+      "signature": {
+        "ko": "리피에노 알라 포르탈바(속을 채운 피자)",
+        "en": "Ripieno alla Port'Alba (filled pizza)",
+        "ja": "リピエーノ・アッラ・ポルタルバ(具を詰めたピッツァ)",
+        "zh-Hans": "波尔塔尔巴馅饼披萨（Ripieno alla Port'Alba）",
+        "zh-Hant": "波爾塔爾巴餡餅披薩（Ripieno alla Port'Alba）",
+        "th": "ริเปียโน อัลลา ปอร์ตัลบา (พิซซ่าสอดไส้)",
+        "vi": "Ripieno alla Port'Alba (pizza nhân)",
+        "id": "Ripieno alla Port'Alba (pizza isi)",
+        "es": "Ripieno alla Port'Alba (pizza rellena)",
+        "fr": "Ripieno alla Port'Alba (pizza fourrée)",
+        "it": "Ripieno alla Port'Alba",
+        "pt-BR": "Ripieno alla Port'Alba (pizza recheada)",
+        "de": "Ripieno alla Port'Alba (gefüllte Pizza)",
+        "ru": "Рипьено алла Порт'Альба (пицца с начинкой)",
+        "cs": "Ripieno alla Port'Alba (plněná pizza)",
+        "pl": "Ripieno alla Port'Alba (pizza z nadzieniem)",
+        "el": "Ripieno alla Port'Alba (γεμιστή πίτσα)",
+        "tr": "Ripieno alla Port'Alba (iç dolgulu pizza)",
+        "nl": "Ripieno alla Port'Alba (gevulde pizza)",
+        "da": "Ripieno alla Port'Alba (fyldt pizza)",
+        "nb": "Ripieno alla Port'Alba (fylt pizza)",
+        "sv": "Ripieno alla Port'Alba (fylld pizza)",
+        "fi": "Ripieno alla Port'Alba (täytetty pizza)"
+      },
+      "sources": [
+        "https://www.tastingtable.com/2237185/best-pizza-naples-italy/",
+        "https://www.foodrepublic.com/1863751/worlds-oldest-pizzeria-italy/"
+      ]
+    }
+  ]
+}
