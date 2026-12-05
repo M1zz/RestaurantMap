@@ -130,6 +130,8 @@ struct MapView: View {
     @FocusState private var searchFocused: Bool
     @State private var searchResults: [MKMapItem] = []
     @State private var isSearchingManual = false
+    /// 지금 검색 결과에 Foursquare 에서 온 것이 섞여 있다 — 출처를 밝혀야 한다.
+    @State private var resultsIncludeFoursquare = false
     @State private var selectedMapItem: MKMapItem?
     @State private var selectedPOI: MKMapItem?
     @State private var showingPOIDetail = false
@@ -369,6 +371,13 @@ struct MapView: View {
             .safeAreaInset(edge: .top) {
                 if showSearch { searchField }
             }
+            // 여정 화면의 '기록하기' — 검색 칸을 열어 다녀온 곳부터 찾게 한다
+            .onChange(of: RestaurantRouter.shared.wantsSearch, initial: true) { _, wants in
+                guard wants else { return }
+                RestaurantRouter.shared.wantsSearch = false
+                withAnimation(reduceMotion ? nil : .snappy) { showSearch = true }
+                searchFocused = true
+            }
             .sheet(isPresented: $showingAddSheet) {
                 if let kakaoPlace = kakaoPlaceForAdd {
                     // 카카오 장소 정보로 미리 채워진 상태로 식당 추가
@@ -394,6 +403,7 @@ struct MapView: View {
             .sheet(isPresented: $isSearchingManual) {
                 SearchResultsView(
                     searchResults: searchResults,
+                    showsFoursquareCredit: resultsIncludeFoursquare,
                     onSelect: { mapItem in
                         selectSearchResult(mapItem)
                     },
@@ -699,6 +709,7 @@ struct MapView: View {
                 .filter { $0.placemark.coordinate.isMappable }
                 .sorted { ($0.placemark.location?.distance(from: here) ?? .infinity) < ($1.placemark.location?.distance(from: here) ?? .infinity) }
             searchResults = Array(items.prefix(40))
+            resultsIncludeFoursquare = false
             logger.info("주변 식당(Apple): \(searchResults.count)개")
             if searchResults.isEmpty {
                 errorMessage = String(localized: "주변에서 식당을 찾지 못했어요.\n\n지도를 옮기거나 이름으로 검색해 보세요.", comment: "Nearby restaurants: nothing found outside Korea")
@@ -770,6 +781,7 @@ struct MapView: View {
     }
 
     /// Apple 지도 검색. `anywhere` 면 지금 보는 곳에 매이지 않고 온 세계에서 찾는다.
+    /// Apple 이 못 찾거나 결과가 적으면 Foursquare 로 채운다(키가 있는 빌드 · 한국 밖).
     private func searchApple(anywhere: Bool) {
         let searchText = searchText
         guard !searchText.isEmpty else { return }
@@ -777,47 +789,51 @@ struct MapView: View {
         request.naturalLanguageQuery = searchText
         // 지금 보는 지도 근처부터 찾는다
         if !anywhere, let mapRegion { request.region = mapRegion }
+        let near = mapRegion?.center ?? locationDelegate.userLocation
 
-        let search = MKLocalSearch(request: request)
-        search.start { [self] response, error in
-            // Apple 지도는 못 찾은 것도 오류로 돌려준다 — 그건 '결과 없음'으로 알린다
-            if let error = error as? MKError, error.code == .placemarkNotFound {
-                searchResults = []
+        Task { @MainActor in
+            var items: [MKMapItem] = []
+            var failure: Error?
+            do {
+                items = try await MKLocalSearch(request: request).start().mapItems
+            } catch let error as MKError where error.code == .placemarkNotFound {
+                // Apple 지도는 못 찾은 것도 오류로 돌려준다 — '결과 없음'이다
+            } catch {
+                failure = error
+                logger.error("검색 실패: \(error.localizedDescription)")
+            }
+
+            var fromFoursquare = false
+            let outsideKorea = near.map { !KakaoLocalSearchService.covers($0) } ?? true
+            if items.count < 3, FoursquareSearchService.isAvailable, anywhere || outsideKorea {
+                let known = Set(items.compactMap { $0.name?.lowercased() })
+                let more = await FoursquareSearchService.search(searchText, near: near)
+                    .filter { !known.contains(($0.name ?? "").lowercased()) }
+                fromFoursquare = !more.isEmpty
+                items += more
+            }
+
+            if items.isEmpty, let failure {
+                errorMessage = String(localized: "검색 실패\n\n\(failure.localizedDescription)\n\n인터넷 연결을 확인하거나\n다른 키워드로 시도해주세요.")
+                showingError = true
+                return
+            }
+            searchResults = items
+            resultsIncludeFoursquare = fromFoursquare
+            logger.info("검색 결과: \(items.count)개")
+            guard !items.isEmpty else {
                 errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
                 showingError = true
                 return
             }
-            if let error = error {
-                logger.error("검색 실패: \(error.localizedDescription)")
-
-                // 사용자에게 에러 알림
-                errorMessage = String(localized: "검색 실패\n\n\(error.localizedDescription)\n\n인터넷 연결을 확인하거나\n다른 키워드로 시도해주세요.")
-                showingError = true
-                return
-            }
-
-            if let response = response {
-                searchResults = response.mapItems
-                logger.info("검색 결과: \(response.mapItems.count)개")
-                if searchResults.isEmpty {
-                    // 결과가 없으면 아무 일도 없던 것처럼 보였다 — 카카오 검색과 같은 말로 알린다
-                    errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
-                    showingError = true
-                } else {
-                    isSearchingManual = true
-
-                    // 첫 번째 결과로 지도 이동
-                    if let firstResult = response.mapItems.first(where: \.placemark.coordinate.isMappable) {
-                        // 애니메이션과 함께 이동 (줌인된 상태 유지)
-                        withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) {
-                            position = .region(MKCoordinateRegion(
-                                center: firstResult.placemark.coordinate,
-                                span: MKCoordinateSpan(latitudeDelta: 0.005, longitudeDelta: 0.005)
-                            ))
-                        }
-
-                        logger.info("📍 지도를 '\(firstResult.name ?? "검색 결과")'로 이동")
-                    }
+            isSearchingManual = true
+            // 첫 번째 결과로 지도 이동
+            if let first = items.first(where: \.placemark.coordinate.isMappable) {
+                withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) {
+                    position = .region(MKCoordinateRegion(
+                        center: first.placemark.coordinate,
+                        span: MKCoordinateSpan(latitudeDelta: 0.005, longitudeDelta: 0.005)
+                    ))
                 }
             }
         }
@@ -1116,6 +1132,8 @@ extension Restaurant {
 // MARK: - SearchResultsView
 struct SearchResultsView: View {
     let searchResults: [MKMapItem]
+    /// Foursquare 에서 온 결과가 섞였으면 출처를 밝힌다 (Foursquare 이용 조건).
+    var showsFoursquareCredit = false
     let onSelect: (MKMapItem) -> Void
     let onViewOnMap: () -> Void
     let onDismiss: () -> Void
@@ -1185,6 +1203,16 @@ struct SearchResultsView: View {
                         }
                         .padding(.vertical, 4)
                     }
+                }
+            }
+            .safeAreaInset(edge: .bottom) {
+                if showsFoursquareCredit {
+                    Text(verbatim: "Powered by Foursquare")
+                        .font(.body)
+                        .foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 8)
+                        .background(.bar)
                 }
             }
             .navigationTitle("검색 결과 \(searchResults.count)개")

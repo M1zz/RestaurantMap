@@ -28,6 +28,8 @@ final class RestaurantRouter {
     var pendingName: String?
     /// 세끼가 넘긴 끼니. ContentView 가 그날 날짜를 채운 입력 화면을 열고 비운다.
     var visitDraft: VisitDraft?
+    /// 여정 화면에서 '기록하기'를 눌렀다. 지도가 검색 칸을 열고 끈다.
+    var wantsSearch = false
 }
 
 /// 세끼에서 밖에서 먹은 끼니를 넘겨받는다: `com.ysoup.restaurantmap://handoff/visit?date=2026-11-30&lat=37.5&lon=127.0`.

@@ -42,6 +42,7 @@
 		1AF0C1A0B2C3D4E5F6A7B8C9 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 1AF0C1A1B2C3D4E5F6A7B8C9 /* InfoPlist.xcstrings */; };
 		1B7E3A90C4D2F00100000001 /* IPadMapSplit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B7E3A90C4D2F00100000002 /* IPadMapSplit.swift */; };
 		1BCA51DB66F00069E9A82020 /* FamousPlacesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0B27B7B3AB86F83860604D /* FamousPlacesViews.swift */; };
+		1BCA51DB66F00069E9A80002 /* JourneyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0B27B7B3AB86F838600002 /* JourneyView.swift */; };
 		41384CCCA61A204486C1128F /* PhotoPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697357049ED220481E397856 /* PhotoPickerView.swift */; };
 		5E000B9D5DE2612D8295E49E /* PhotoStorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E8C84619F1DE96AB117EB1 /* PhotoStorageManager.swift */; };
 		60D48A4C54ED925C4780FF67 /* CustomCategorySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AD27675423ADDCC051FA3D1 /* CustomCategorySettingsView.swift */; };
@@ -71,6 +72,7 @@
 		ABB5D54F90702FA363000E89 /* VisitStamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAB5D54F90702FA363000E89 /* VisitStamp.swift */; };
 		ABCEAE8A2084D47ED45E0A3D /* RegularReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = AACEAE8A2084D47ED45E0A3D /* RegularReview.swift */; };
 		ABD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift */; };
+		ABF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift */; };
 		ABE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift */; };
 		ABFDA4457021684BED378416 /* RegularCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFDA4457021684BED378416 /* RegularCardView.swift */; };
 		AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC01CA8B07C7FC0BBDD5907F /* ScoreViews.swift */; };
@@ -190,6 +192,7 @@
 		AAB5D54F90702FA363000E89 /* VisitStamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitStamp.swift; sourceTree = "<group>"; };
 		AACEAE8A2084D47ED45E0A3D /* RegularReview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularReview.swift; sourceTree = "<group>"; };
 		AAD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KakaoLocalSearchService.swift; sourceTree = "<group>"; };
+		AAF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoursquareSearchService.swift; sourceTree = "<group>"; };
 		AAE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularReviews.swift; sourceTree = "<group>"; };
 		AAFDA4457021684BED378416 /* RegularCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularCardView.swift; sourceTree = "<group>"; };
 		AC01CA8B07C7FC0BBDD5907F /* ScoreViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreViews.swift; sourceTree = "<group>"; };
@@ -209,6 +212,7 @@
 		F7A40CB361376D1A3B48AD2E /* PhotoDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMap/Views/Components/PhotoDetailView.swift; sourceTree = "<group>"; };
 		FE5D58AA1008E7DFAC23E8AB /* RestaurantMapRoadmap.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RestaurantMapRoadmap.swift; sourceTree = "<group>"; };
 		FF0B27B7B3AB86F83860604D /* FamousPlacesViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FamousPlacesViews.swift; sourceTree = "<group>"; };
+		FF0B27B7B3AB86F838600002 /* JourneyView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JourneyView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -265,6 +269,7 @@
 				7A1C0DE0ACDD4F2D /* PhotoMigration.swift */,
 				AAE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift */,
 				AAD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift */,
+				AAF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift */,
 				7A1C0DE2AB000001 /* CloudKitSchemaWarmup.swift */,
 				7A1C0DE4AB000001 /* ScreenshotSeed.swift */,
 				1A000026 /* VisitReminderManager.swift */,
@@ -359,6 +364,7 @@
 				5636A571159DAB42440B2B7F /* FoldPanes.swift */,
 				1B7E3A90C4D2F00100000002 /* IPadMapSplit.swift */,
 				FF0B27B7B3AB86F83860604D /* FamousPlacesViews.swift */,
+				FF0B27B7B3AB86F838600002 /* JourneyView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -648,6 +654,7 @@
 				7A1C0DE12A7ACEE6 /* PhotoMigration.swift in Sources */,
 				ABE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift in Sources */,
 				ABD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift in Sources */,
+				ABF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift in Sources */,
 				7A1C0DE3AB000001 /* CloudKitSchemaWarmup.swift in Sources */,
 				7A1C0DE5AB000001 /* ScreenshotSeed.swift in Sources */,
 				16F26C12F5687998036CE66B /* HeroImageView.swift in Sources */,
@@ -669,6 +676,7 @@
 				0916B500268F36ACEA7BC504 /* PlatformModifiers.swift in Sources */,
 				082A38609CE4C40C73FE564D /* FamousPlace.swift in Sources */,
 				1BCA51DB66F00069E9A82020 /* FamousPlacesViews.swift in Sources */,
+				1BCA51DB66F00069E9A80002 /* JourneyView.swift in Sources */,
 				9279D5F34378EBD5393A2591 /* RestaurantEvents.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -74,11 +74,13 @@ enum FoldTabs {
     static func items(newDesign: Bool, isPrivate: Bool) -> [FoldTabBar<Int>.Item] {
         if newDesign {
             return [
-                .init(value: 0, title: String(localized: "지도"), symbol: "map"),
+                .init(value: 4, title: String(localized: "여정"), symbol: "book.pages"),
+            .init(value: 0, title: String(localized: "지도"), symbol: "map"),
                 .init(value: 1, title: String(localized: "도장첩"), symbol: "seal"),
             ]
         }
         return [
+            .init(value: 4, title: String(localized: "여정"), symbol: "book.pages"),
             .init(value: 0, title: String(localized: "지도"), symbol: "map"),
             .init(value: 1, title: String(localized: "목록"), symbol: "list.bullet"),
         ] + (isPrivate ? [] : [.init(value: 2, title: String(localized: "단골 후기"), symbol: "heart.text.square")])

@@ -5,7 +5,8 @@ import LeeoKit
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var restaurants: [Restaurant]
-    @State private var selectedTab = 0
+    /// 처음 서는 탭은 여정(4)이다 — 지도와 검색은 기록하거나 찾아볼 때 간다.
+    @State private var selectedTab = 4
     @Bindable private var router = RestaurantRouter.shared
     /// 아이폰 듀오를 폈을 때 결과 쪽에 띄울 식당 (→ Views/FoldPanes.swift).
     @State private var foldPick = FoldRestaurantPick()
@@ -29,6 +30,17 @@ struct ContentView: View {
         TabView(selection: $selectedTab) {
             // 아이폰 듀오를 펴면 왼쪽(세로면 아래)에 이 탭, 오른쪽(위)에 고른 식당 또는 취향이 선다.
             // 접혀 있거나 보통 아이폰이면 `FoldTab` 은 이 탭만 그린다. 지금 화면 그대로.
+            FoldTab {
+                JourneyView(restaurants: restaurants) {
+                    RestaurantRouter.shared.wantsSearch = true
+                    selectedTab = 0
+                }
+            }
+            .tabItem {
+                Label("여정", systemImage: "book.pages")
+            }
+            .tag(4)
+
             FoldTab { mapTab(restaurants) }
                 .tabItem {
                     Label("지도", systemImage: "map")
