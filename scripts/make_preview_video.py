@@ -49,6 +49,12 @@ COPY = {
            "갈 때마다 쌓이는 맛 기록",
            "평가가 쌓이면 내 입맛이 보여요",
            ("인생 맛집", "별점과 순위로 남기는 미식 지도")],
+    "en": ["Pin every great spot you find",
+           "Rate each dish by its own criteria",
+           "Your top six, kept together",
+           "A taste log that grows each visit",
+           "Rate more, and your palate shows",
+           ("Insaeng Matjip", "Rate, rank and map your meals")],
 }
 
 # 자막 띠: 상태 막대 아래, 큰 제목 · 시트 머리 자리를 덮는다(화면 가운데는 지도 · 목록이 차지한다)
@@ -118,11 +124,13 @@ html, body {{ margin:0; width:{W}px; height:{H}px; background:transparent; overf
 
 
 def caption_html(line: str) -> str:
-    size = 54 if len(line) <= 18 else 48 if len(line) <= 26 else 42
+    # 한 줄에 들어가게 글자 크기를 고른다(라틴 문자는 한 글자가 한글의 절반 남짓). 넘치면 두 줄로 고르게 나눈다
+    wide = LANG in ("ko", "ja", "zh-Hans", "zh-Hant")
+    size = int(max(42, min(54, 780 / (len(line) * (0.98 if wide else 0.54)))))
     return f"""<html lang="{LANG}"><head><meta charset="utf-8"><style>{BASE_CSS}
 .band {{ position:absolute; left:0; right:0; top:{BAND_TOP}px; height:{BAND_HEIGHT}px; background:{BAND_BG};
   display:flex; align-items:center; justify-content:center; padding:0 48px; box-shadow:0 8px 24px rgba(0,0,0,0.08); }}
-.line {{ color:{BAND_FG}; font-size:{size}px; font-weight:800; letter-spacing:-0.5px; text-align:center; line-height:1.2; }}
+.line {{ color:{BAND_FG}; font-size:{size}px; font-weight:800; letter-spacing:-0.5px; text-align:center; line-height:1.2; text-wrap:balance; }}
 </style></head><body><div class="band"><div class="line">{line}</div></div></body></html>"""
 
 
@@ -172,11 +180,13 @@ def main():
         for n, (png, a, b) in enumerate(overlays, start=1):
             inputs += ["-loop", "1", "-t", f"{total:.3f}", "-i", str(png)]
             # 자막 띠는 갈아 끼우기만 한다(띠가 흐려졌다 나타나면 그 틈에 제목 줄이 깜빡인다). 끝 화면만 천천히 덮는다
+            # 구간은 [a, b) 로 이어 붙인다. trim 으로 자르면 경계에서 한 프레임씩 띠가 빠져 깜빡인다
             if b is not None:
-                fc.append(f"[{n}:v]format=rgba,trim=start={a:.3f}:end={b:.3f}[o{n}]")
+                fc.append(f"[{n}:v]format=rgba[o{n}]")
+                fc.append(f"[{last}][o{n}]overlay=0:0:shortest=0:enable='gte(t,{a:.3f})*lt(t,{b:.3f})'[v{n}]")
             else:
                 fc.append(f"[{n}:v]format=rgba,fade=t=in:st={a:.3f}:d=0.35:alpha=1[o{n}]")
-            fc.append(f"[{last}][o{n}]overlay=0:0:shortest=0:eof_action=pass[v{n}]")
+                fc.append(f"[{last}][o{n}]overlay=0:0:shortest=0[v{n}]")
             last = f"v{n}"
         # ⚠️ App Store Connect 는 색 공간 태그가 sRGB 면 "손상된 파일" 로 돌려보낸다. 소리 트랙이 없어도 그렇다
         fc.append(f"[{last}]format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709[out]")
