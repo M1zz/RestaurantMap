@@ -184,7 +184,7 @@
 - [x] 산세바스티안 (san-sebastian) — 2026-12-04 · 5곳
 - [x] 마르세유 (marseille) — 2026-12-04 · 4곳
 - [x] 나폴리 (naples) — 2026-12-05 · 4곳
-- [ ] 리우데자네이루 (rio-de-janeiro)
+- [x] 리우데자네이루 (rio-de-janeiro) — 2026-12-05 · 7곳
 - [ ] 세비야 (seville) — 진행 중 2026-12-05 · 4곳
 - [ ] 보르도 (bordeaux)
 - [ ] 피렌체 (florence)
