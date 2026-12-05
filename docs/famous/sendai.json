@@ -1,0 +1,663 @@
+{
+  "city": "sendai",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 38.2682,
+    "longitude": 140.8694
+  },
+  "places": [
+    {
+      "id": "sendai-umami-tasuke",
+      "language": "ja",
+      "name": {
+        "ja": "旨味太助",
+        "en": "Umami Tasuke",
+        "ko": "우마미 타스케"
+      },
+      "city": {
+        "ko": "센다이",
+        "en": "Sendai",
+        "ja": "仙台",
+        "zh-Hans": "仙台",
+        "zh-Hant": "仙台",
+        "th": "เซ็นได",
+        "vi": "Sendai",
+        "id": "Sendai",
+        "es": "Sendai",
+        "fr": "Sendai",
+        "it": "Sendai",
+        "pt-BR": "Sendai",
+        "de": "Sendai",
+        "ru": "Сендай",
+        "cs": "Sendai",
+        "pl": "Sendai",
+        "el": "Σεντάι",
+        "tr": "Sendai",
+        "nl": "Sendai",
+        "da": "Sendai",
+        "nb": "Sendai",
+        "sv": "Sendai",
+        "fi": "Sendai"
+      },
+      "cuisine": {
+        "ko": "규탄(소 혀 구이)",
+        "en": "Grilled beef tongue (gyutan)",
+        "ja": "牛たん焼き",
+        "zh-Hans": "烤牛舌",
+        "zh-Hant": "烤牛舌",
+        "th": "ลิ้นวัวย่าง (กิวตัน)",
+        "vi": "Lưỡi bò nướng (gyutan)",
+        "id": "Lidah sapi panggang (gyutan)",
+        "es": "Lengua de res a la parrilla (gyutan)",
+        "fr": "Langue de bœuf grillée (gyutan)",
+        "it": "Lingua di manzo alla griglia (gyutan)",
+        "pt-BR": "Língua bovina grelhada (gyutan)",
+        "de": "Gegrillte Rinderzunge (Gyutan)",
+        "ru": "Жареный говяжий язык (гютан)",
+        "cs": "Grilovaný hovězí jazyk (gjútan)",
+        "pl": "Grillowany ozór wołowy (gyutan)",
+        "el": "Ψητή μοσχαρίσια γλώσσα (γκιουτάν)",
+        "tr": "Izgara dana dili (gyutan)",
+        "nl": "Gegrilde rundertong (gyutan)",
+        "da": "Grillet oksetunge (gyutan)",
+        "nb": "Grillet oksetunge (gyutan)",
+        "sv": "Grillad oxtunga (gyutan)",
+        "fi": "Grillattu naudankieli (gyutan)"
+      },
+      "symbol": "flame.fill",
+      "address": "宮城県仙台市青葉区国分町2-11-11 千松島ビル1F",
+      "latitude": 38.2648865,
+      "longitude": 140.8697928,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {
+        "doneness": 4.5,
+        "fat": 2.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "소금과 후추로만 간해 숯불에서 단숨에 굽는다.",
+          "알맞게 그을린 고소한 향이 난다.",
+          "탄력이 있으면서도 사각하고 깔끔하게 끊어진다."
+        ],
+        "en": [
+          "It is seasoned only with salt and pepper and grilled quickly over charcoal.",
+          "It has the toasty aroma of a light char.",
+          "It is springy yet bites off cleanly."
+        ],
+        "ja": [
+          "塩とコショウだけで味をつけ、炭火で一気に焼き上げる。",
+          "ほどよい焦げ目の香ばしさがある。",
+          "弾力がありながら、サクッとかみ切れる。"
+        ],
+        "zh-Hans": [
+          "只用盐和胡椒调味，用炭火一口气烤好。",
+          "带着恰到好处的焦香。",
+          "有弹性，却能干脆地咬断。"
+        ],
+        "zh-Hant": [
+          "只用鹽和胡椒調味，以炭火一口氣烤好。",
+          "帶著恰到好處的焦香。",
+          "有彈性，卻能乾脆地咬斷。"
+        ],
+        "th": [
+          "ปรุงรสด้วยเกลือและพริกไทยเท่านั้น แล้วย่างบนถ่านอย่างรวดเร็ว",
+          "มีกลิ่นหอมจากรอยไหม้กำลังดี",
+          "เนื้อเด้งแต่กัดขาดได้ง่าย"
+        ],
+        "vi": [
+          "Chỉ nêm muối và tiêu rồi nướng nhanh trên than hồng.",
+          "Có mùi thơm của lớp cháy xém vừa phải.",
+          "Thịt dai đàn hồi nhưng cắn đứt gọn."
+        ],
+        "id": [
+          "Hanya dibumbui garam dan merica, lalu dipanggang cepat di atas arang.",
+          "Ada aroma gurih dari gosong yang pas.",
+          "Teksturnya kenyal namun mudah digigit putus."
+        ],
+        "es": [
+          "Se sazona solo con sal y pimienta y se asa rápido sobre carbón.",
+          "Tiene el aroma tostado de un ligero dorado.",
+          "Es elástica, pero se corta limpiamente al morder."
+        ],
+        "fr": [
+          "Elle est assaisonnée uniquement de sel et de poivre, puis grillée vivement au charbon.",
+          "Elle a l'arôme grillé d'une légère coloration.",
+          "Elle est élastique mais se coupe net sous la dent."
+        ],
+        "it": [
+          "È condita solo con sale e pepe e cotta velocemente sulla brace.",
+          "Ha il profumo tostato di una leggera bruciatura.",
+          "È elastica ma si stacca netta al morso."
+        ],
+        "pt-BR": [
+          "É temperada só com sal e pimenta e grelhada rapidamente no carvão.",
+          "Tem o aroma tostado de um leve chamuscado.",
+          "É elástica, mas se parte limpo na mordida."
+        ],
+        "de": [
+          "Sie wird nur mit Salz und Pfeffer gewürzt und rasch über Holzkohle gegrillt.",
+          "Sie duftet röstig nach leichter Bräunung.",
+          "Sie ist elastisch, lässt sich aber sauber abbeißen."
+        ],
+        "ru": [
+          "Её приправляют только солью и перцем и быстро жарят на углях.",
+          "У неё жареный аромат лёгкой корочки.",
+          "Она упругая, но легко откусывается."
+        ],
+        "cs": [
+          "Je ochucený jen solí a pepřem a rychle grilovaný na dřevěném uhlí.",
+          "Voní opečeně po lehkém připálení.",
+          "Je pružný, a přesto se čistě ukousne."
+        ],
+        "pl": [
+          "Jest doprawiony tylko solą i pieprzem i szybko grillowany na węglu drzewnym.",
+          "Ma przypieczony aromat lekkiej przypalonej skórki.",
+          "Jest sprężysty, a jednak łatwo go odgryźć."
+        ],
+        "el": [
+          "Καρυκεύεται μόνο με αλάτι και πιπέρι και ψήνεται γρήγορα στα κάρβουνα.",
+          "Έχει το καβουρδισμένο άρωμα ενός ελαφριού ψησίματος.",
+          "Είναι ελαστική αλλά κόβεται καθαρά στο δάγκωμα."
+        ],
+        "tr": [
+          "Yalnızca tuz ve karabiberle tatlandırılıp kömür ateşinde hızla pişirilir.",
+          "Hafif kızarmışlığın kavrulmuş kokusu vardır.",
+          "Esnektir ama ısırınca temiz kopar."
+        ],
+        "nl": [
+          "Hij wordt alleen met zout en peper gekruid en snel boven houtskool gegrild.",
+          "Hij heeft het geroosterde aroma van een licht schroeiplekje.",
+          "Hij is veerkrachtig maar laat zich netjes afbijten."
+        ],
+        "da": [
+          "Den krydres kun med salt og peber og grilles hurtigt over trækul.",
+          "Den har den ristede duft af let svidning.",
+          "Den er elastisk, men bides let over."
+        ],
+        "nb": [
+          "Den krydres bare med salt og pepper og grilles raskt over trekull.",
+          "Den har den ristede duften av lett svidd overflate.",
+          "Den er spenstig, men lar seg bite rent over."
+        ],
+        "sv": [
+          "Den kryddas bara med salt och peppar och grillas snabbt över träkol.",
+          "Den har den rostade doften av lätt brynt yta.",
+          "Den är spänstig men går rent av i tuggan."
+        ],
+        "fi": [
+          "Se maustetaan vain suolalla ja pippurilla ja grillataan nopeasti hiilloksella.",
+          "Siinä on kevyen kärventymisen paahteinen tuoksu.",
+          "Se on joustava mutta katkeaa siististi purressa."
+        ]
+      },
+      "signature": {
+        "ko": "규탄 정식",
+        "en": "Gyutan set meal",
+        "ja": "牛たん定食",
+        "zh-Hans": "牛舌套餐",
+        "zh-Hant": "牛舌定食",
+        "th": "เซ็ตกิวตัน",
+        "vi": "Suất cơm gyutan",
+        "id": "Set makan gyutan",
+        "es": "Menú de gyutan",
+        "fr": "Menu gyutan",
+        "it": "Menu di gyutan",
+        "pt-BR": "Prato feito de gyutan",
+        "de": "Gyutan-Set",
+        "ru": "Комплексный обед с гютаном",
+        "cs": "Menu s gjútanem",
+        "pl": "Zestaw gyutan",
+        "el": "Μενού γκιουτάν",
+        "tr": "Gyutan set menüsü",
+        "nl": "Gyutan-menu",
+        "da": "Gyutan-menu",
+        "nb": "Gyutan-meny",
+        "sv": "Gyutan-meny",
+        "fi": "Gyutan-ateria"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80003270",
+        "https://www.nippon.com/ja/articles/print/7522"
+      ]
+    },
+    {
+      "id": "sendai-ryutei",
+      "language": "ja",
+      "name": {
+        "ja": "中国料理 龍亭",
+        "en": "Ryutei",
+        "ko": "류테이"
+      },
+      "city": {
+        "ko": "센다이",
+        "en": "Sendai",
+        "ja": "仙台",
+        "zh-Hans": "仙台",
+        "zh-Hant": "仙台",
+        "th": "เซ็นได",
+        "vi": "Sendai",
+        "id": "Sendai",
+        "es": "Sendai",
+        "fr": "Sendai",
+        "it": "Sendai",
+        "pt-BR": "Sendai",
+        "de": "Sendai",
+        "ru": "Сендай",
+        "cs": "Sendai",
+        "pl": "Sendai",
+        "el": "Σεντάι",
+        "tr": "Sendai",
+        "nl": "Sendai",
+        "da": "Sendai",
+        "nb": "Sendai",
+        "sv": "Sendai",
+        "fi": "Sendai"
+      },
+      "cuisine": {
+        "ko": "중국 요리 · 히야시추카",
+        "en": "Chinese · chilled ramen (hiyashi chuka)",
+        "ja": "中国料理・冷やし中華",
+        "zh-Hans": "中国菜·中华凉面",
+        "zh-Hant": "中國菜·中華涼麵",
+        "th": "อาหารจีน · ราเม็งเย็น",
+        "vi": "Món Hoa · mì lạnh hiyashi chuka",
+        "id": "Masakan Tionghoa · mi dingin",
+        "es": "Comida china · fideos fríos (hiyashi chuka)",
+        "fr": "Cuisine chinoise · nouilles froides (hiyashi chuka)",
+        "it": "Cucina cinese · noodle freddi (hiyashi chuka)",
+        "pt-BR": "Comida chinesa · lámen frio (hiyashi chuka)",
+        "de": "Chinesisch · kalte Nudeln (Hiyashi Chuka)",
+        "ru": "Китайская кухня · холодная лапша (хияси тюка)",
+        "cs": "Čínská kuchyně · studené nudle (hijaši čúka)",
+        "pl": "Kuchnia chińska · zimny makaron (hiyashi chuka)",
+        "el": "Κινέζικη κουζίνα · κρύα νουντλς (χιγιάσι τσούκα)",
+        "tr": "Çin mutfağı · soğuk erişte (hiyashi chuka)",
+        "nl": "Chinees · koude noedels (hiyashi chuka)",
+        "da": "Kinesisk · kolde nudler (hiyashi chuka)",
+        "nb": "Kinesisk · kalde nudler (hiyashi chuka)",
+        "sv": "Kinesiskt · kalla nudlar (hiyashi chuka)",
+        "fi": "Kiinalainen · kylmät nuudelit (hiyashi chuka)"
+      },
+      "symbol": "snowflake",
+      "address": "宮城県仙台市青葉区錦町1-2-10 キクタビル",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 2.5,
+      "kick": 2.5,
+      "axes": {
+        "noodleBite": 3.5,
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "간장 소스는 신맛 · 단맛 · 짠맛 어느 것도 튀지 않고 어우러진다.",
+          "참깨 소스는 즈마장에 라유를 조금 섞었다.",
+          "쫀득한 중간 굵기 면과 버무리면 식감 차이가 또렷해진다."
+        ],
+        "en": [
+          "The soy sauce dressing balances sour, sweet and salty, with none standing out.",
+          "The sesame dressing blends sesame paste with a little chili oil.",
+          "Tossed with the chewy medium-thin noodles, the contrast in textures stands out."
+        ],
+        "ja": [
+          "醤油ダレは酸味・甘み・塩分のどれも突出せず、調和がとれている。",
+          "ゴマダレは芝麻醤に少量のラー油を合わせている。",
+          "モチッとした中細麺と絡めると、食感の違いが際立つ。"
+        ],
+        "zh-Hans": [
+          "酱油酱汁酸、甜、咸都不突出，十分协调。",
+          "芝麻酱汁是在芝麻酱里调入少许辣油。",
+          "与有嚼劲的中细面拌在一起，口感的对比格外分明。"
+        ],
+        "zh-Hant": [
+          "醬油醬汁酸、甜、鹹都不突出，十分協調。",
+          "芝麻醬汁是在芝麻醬裡調入少許辣油。",
+          "與有嚼勁的中細麵拌在一起，口感的對比格外分明。"
+        ],
+        "th": [
+          "ซอสโชยุกลมกล่อม ไม่มีรสเปรี้ยว หวาน หรือเค็มที่โดดออกมา",
+          "ซอสงาผสมงาบดกับน้ำมันพริกเล็กน้อย",
+          "เมื่อคลุกกับเส้นขนาดกลางค่อนเล็กที่หนึบ ความต่างของเนื้อสัมผัสจะชัดขึ้น"
+        ],
+        "vi": [
+          "Nước sốt xì dầu hài hòa, không vị chua, ngọt hay mặn nào nổi trội.",
+          "Nước sốt mè pha sốt mè với chút dầu ớt.",
+          "Trộn với sợi mì vừa nhỏ dai dai, sự khác biệt kết cấu càng rõ."
+        ],
+        "id": [
+          "Saus kecapnya seimbang; asam, manis, dan asin tak ada yang menonjol.",
+          "Saus wijennya memadukan pasta wijen dengan sedikit minyak cabai.",
+          "Saat diaduk dengan mi sedang-tipis yang kenyal, beda teksturnya terasa jelas."
+        ],
+        "es": [
+          "El aliño de soja equilibra lo ácido, lo dulce y lo salado sin que nada destaque.",
+          "El aliño de sésamo mezcla pasta de sésamo con un poco de aceite de chile.",
+          "Al mezclarse con los fideos medianos y elásticos, el contraste de texturas resalta."
+        ],
+        "fr": [
+          "La sauce soja équilibre acidité, douceur et sel, sans que rien ne domine.",
+          "La sauce sésame mêle pâte de sésame et un peu d'huile pimentée.",
+          "Mêlée aux nouilles mi-fines et élastiques, le contraste des textures ressort."
+        ],
+        "it": [
+          "La salsa di soia bilancia acido, dolce e salato senza che nulla prevalga.",
+          "La salsa al sesamo unisce pasta di sesamo e un po' di olio al peperoncino.",
+          "Mescolata ai noodle medio-sottili e gommosi, il contrasto di consistenze risalta."
+        ],
+        "pt-BR": [
+          "O molho de shoyu equilibra ácido, doce e salgado, sem que nada se destaque.",
+          "O molho de gergelim mistura pasta de gergelim com um pouco de óleo de pimenta.",
+          "Misturado ao macarrão médio-fino e elástico, o contraste de texturas se destaca."
+        ],
+        "de": [
+          "Die Sojasoße ist ausgewogen; weder Säure, Süße noch Salz sticht hervor.",
+          "Die Sesamsoße verbindet Sesampaste mit etwas Chiliöl.",
+          "Mit den bissfesten, mittelfeinen Nudeln vermengt, tritt der Texturkontrast hervor."
+        ],
+        "ru": [
+          "Соевый соус сбалансирован: ни кислое, ни сладкое, ни солёное не выделяется.",
+          "Кунжутный соус смешивает кунжутную пасту с каплей острого масла.",
+          "С упругой лапшой средней толщины контраст текстур становится заметным."
+        ],
+        "cs": [
+          "Sójová zálivka vyvažuje kyselost, sladkost i slanost, nic nevyčnívá.",
+          "Sezamová zálivka spojuje sezamovou pastu s trochou chilli oleje.",
+          "Promíchaná s pružnými středně tenkými nudlemi vynikne rozdíl textur."
+        ],
+        "pl": [
+          "Sos sojowy równoważy kwaśność, słodycz i słoność, nic się nie wybija.",
+          "Sos sezamowy łączy pastę sezamową z odrobiną oleju chili.",
+          "Wymieszany z ciągnącym się, średnio cienkim makaronem wyraźnie kontrastuje teksturą."
+        ],
+        "el": [
+          "Η σάλτσα σόγιας ισορροπεί ξινό, γλυκό και αλμυρό χωρίς να ξεχωρίζει τίποτα.",
+          "Η σάλτσα σουσαμιού ανακατεύει πάστα σουσαμιού με λίγο καυτερό λάδι.",
+          "Ανακατεμένη με τα ελαστικά μεσαία-λεπτά νουντλς, η αντίθεση υφών ξεχωρίζει."
+        ],
+        "tr": [
+          "Soya sosu ekşi, tatlı ve tuzluyu dengeler; hiçbiri öne çıkmaz.",
+          "Susam sosu susam ezmesini biraz acı yağla harmanlar.",
+          "Çiğnemelik orta incelikteki erişteyle karışınca doku farkı belirginleşir."
+        ],
+        "nl": [
+          "De sojadressing balanceert zuur, zoet en zout zonder dat iets overheerst.",
+          "De sesamdressing mengt sesampasta met een beetje chili-olie.",
+          "Gemengd met de veerkrachtige, middeldunne noedels komt het textuurcontrast naar voren."
+        ],
+        "da": [
+          "Sojadressingen balancerer surt, sødt og salt, uden at noget stikker ud.",
+          "Sesamdressingen blander sesampasta med lidt chiliolie.",
+          "Vendt med de seje, mellemtynde nudler træder kontrasten i tekstur frem."
+        ],
+        "nb": [
+          "Soyadressingen balanserer surt, søtt og salt uten at noe stikker seg ut.",
+          "Sesamdressingen blander sesampasta med litt chiliolje.",
+          "Vendt med de seige, middels tynne nudlene kommer teksturkontrasten tydelig fram."
+        ],
+        "sv": [
+          "Sojadressingen balanserar surt, sött och salt utan att något sticker ut.",
+          "Sesamdressingen blandar sesampasta med lite chiliolja.",
+          "Vänd med de sega, medeltunna nudlarna framträder kontrasten i textur."
+        ],
+        "fi": [
+          "Soijakastike tasapainottaa happaman, makean ja suolaisen niin, ettei mikään korostu.",
+          "Seesamikastikkeessa on seesamitahnaa ja hieman chiliöljyä.",
+          "Sitkeiden, keskiohuiden nuudelien kanssa sekoitettuna rakenne-ero korostuu."
+        ]
+      },
+      "signature": {
+        "ko": "량반멘(원조 히야시추카)",
+        "en": "Ryanbanmen (original hiyashi chuka)",
+        "ja": "涼拌麺（元祖冷し中華）",
+        "zh-Hans": "凉拌面（元祖中华凉面）",
+        "zh-Hant": "涼拌麵（元祖中華涼麵）",
+        "th": "เรียนบันเมน (ราเม็งเย็นต้นตำรับ)",
+        "vi": "Ryanbanmen (hiyashi chuka nguyên bản)",
+        "id": "Ryanbanmen (hiyashi chuka asli)",
+        "es": "Ryanbanmen (hiyashi chuka original)",
+        "fr": "Ryanbanmen (hiyashi chuka d'origine)",
+        "it": "Ryanbanmen (hiyashi chuka originale)",
+        "pt-BR": "Ryanbanmen (hiyashi chuka original)",
+        "de": "Ryanbanmen (originale Hiyashi Chuka)",
+        "ru": "Рянбанмэн (первая хияси тюка)",
+        "cs": "Rjanbanmen (původní hijaši čúka)",
+        "pl": "Ryanbanmen (oryginalne hiyashi chuka)",
+        "el": "Ριανμπανμέν (η αρχική χιγιάσι τσούκα)",
+        "tr": "Ryanbanmen (orijinal hiyashi chuka)",
+        "nl": "Ryanbanmen (de originele hiyashi chuka)",
+        "da": "Ryanbanmen (den oprindelige hiyashi chuka)",
+        "nb": "Ryanbanmen (den opprinnelige hiyashi chuka)",
+        "sv": "Ryanbanmen (den ursprungliga hiyashi chuka)",
+        "fi": "Ryanbanmen (alkuperäinen hiyashi chuka)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/14420",
+        "https://rurubu.jp/andmore/spot/80003203"
+      ]
+    },
+    {
+      "id": "sendai-murakamiya-mochiten",
+      "language": "ja",
+      "name": {
+        "ja": "村上屋餅店",
+        "en": "Murakamiya Mochiten",
+        "ko": "무라카미야 모치텐"
+      },
+      "city": {
+        "ko": "센다이",
+        "en": "Sendai",
+        "ja": "仙台",
+        "zh-Hans": "仙台",
+        "zh-Hant": "仙台",
+        "th": "เซ็นได",
+        "vi": "Sendai",
+        "id": "Sendai",
+        "es": "Sendai",
+        "fr": "Sendai",
+        "it": "Sendai",
+        "pt-BR": "Sendai",
+        "de": "Sendai",
+        "ru": "Сендай",
+        "cs": "Sendai",
+        "pl": "Sendai",
+        "el": "Σεντάι",
+        "tr": "Sendai",
+        "nl": "Sendai",
+        "da": "Sendai",
+        "nb": "Sendai",
+        "sv": "Sendai",
+        "fi": "Sendai"
+      },
+      "cuisine": {
+        "ko": "화과자 · 떡",
+        "en": "Wagashi · mochi",
+        "ja": "和菓子・餅",
+        "zh-Hans": "日式和果子·麻糬",
+        "zh-Hant": "日式和菓子·麻糬",
+        "th": "ขนมญี่ปุ่น · โมจิ",
+        "vi": "Bánh Nhật · mochi",
+        "id": "Kue Jepang · mochi",
+        "es": "Dulces japoneses · mochi",
+        "fr": "Pâtisserie japonaise · mochi",
+        "it": "Dolci giapponesi · mochi",
+        "pt-BR": "Doces japoneses · mochi",
+        "de": "Japanische Süßwaren · Mochi",
+        "ru": "Японские сладости · моти",
+        "cs": "Japonské sladkosti · moči",
+        "pl": "Japońskie słodycze · mochi",
+        "el": "Ιαπωνικά γλυκά · μότσι",
+        "tr": "Japon tatlıları · mochi",
+        "nl": "Japanse zoetigheden · mochi",
+        "da": "Japanske søde sager · mochi",
+        "nb": "Japanske søtsaker · mochi",
+        "sv": "Japanskt godis · mochi",
+        "fi": "Japanilaiset makeiset · mochi"
+      },
+      "symbol": "birthday.cake",
+      "address": "宮城県仙台市青葉区北目町2-38",
+      "latitude": 38.254902,
+      "longitude": 140.8763924,
+      "family": "sweet",
+      "depth": 2.0,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 2.5,
+        "heaviness": 2.0,
+        "acidity": 1.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "설탕과 소금만으로 간해 풋콩 본래의 맛이 살아난다.",
+          "즌다 소는 크림처럼 부드럽다.",
+          "떡은 말랑하면서도 탄탄하게 쫄깃하다."
+        ],
+        "en": [
+          "Seasoned only with sugar and salt, it lets the edamame's own flavour come through.",
+          "The zunda paste is creamy.",
+          "The mochi is soft yet firmly chewy."
+        ],
+        "ja": [
+          "砂糖と塩だけの味付けで、枝豆本来の風味が引き立つ。",
+          "づんだ餡はクリーミーだ。",
+          "餅はやわらかいながらも、しっかりとしたコシがある。"
+        ],
+        "zh-Hans": [
+          "只用糖和盐调味，衬出毛豆本身的风味。",
+          "毛豆馅口感绵滑如奶油。",
+          "年糕软糯，却有十足嚼劲。"
+        ],
+        "zh-Hant": [
+          "只用糖和鹽調味，襯出毛豆本身的風味。",
+          "毛豆餡口感綿滑如奶油。",
+          "麻糬軟糯，卻有十足嚼勁。"
+        ],
+        "th": [
+          "ปรุงด้วยน้ำตาลและเกลือเท่านั้น จึงได้รสชาติแท้ของถั่วแระ",
+          "ไส้ซุนดะเนียนนุ่มเหมือนครีม",
+          "โมจินุ่มแต่เหนียวหนึบแน่น"
+        ],
+        "vi": [
+          "Chỉ nêm đường và muối, giữ trọn hương vị đậu nành non.",
+          "Nhân zunda mịn như kem.",
+          "Bánh mochi mềm mà vẫn dai chắc."
+        ],
+        "id": [
+          "Hanya dibumbui gula dan garam, rasa asli edamame jadi menonjol.",
+          "Pasta zunda-nya lembut seperti krim.",
+          "Mochinya lembut namun kenyal padat."
+        ],
+        "es": [
+          "Sazonada solo con azúcar y sal, deja ver el sabor propio del edamame.",
+          "La pasta zunda es cremosa.",
+          "El mochi es blando pero con una elasticidad firme."
+        ],
+        "fr": [
+          "Assaisonnée seulement de sucre et de sel, elle laisse ressortir le goût de l'edamame.",
+          "La pâte zunda est crémeuse.",
+          "Le mochi est tendre mais bien ferme sous la dent."
+        ],
+        "it": [
+          "Condita solo con zucchero e sale, lascia emergere il sapore dell'edamame.",
+          "La crema zunda è cremosa.",
+          "Il mochi è morbido ma con una consistenza ben elastica."
+        ],
+        "pt-BR": [
+          "Temperada só com açúcar e sal, realça o sabor próprio do edamame.",
+          "A pasta zunda é cremosa.",
+          "O mochi é macio, mas com uma elasticidade firme."
+        ],
+        "de": [
+          "Nur mit Zucker und Salz gewürzt, kommt der Eigengeschmack der Edamame zur Geltung.",
+          "Die Zunda-Paste ist cremig.",
+          "Das Mochi ist weich und doch fest im Biss."
+        ],
+        "ru": [
+          "Приправленная только сахаром и солью, паста раскрывает вкус самих бобов эдамамэ.",
+          "Паста дзунда кремовая.",
+          "Моти мягкие, но упругие."
+        ],
+        "cs": [
+          "Ochucená jen cukrem a solí nechává vyniknout vlastní chuť edamame.",
+          "Pasta zunda je krémová.",
+          "Moči je měkké, a přesto pevně pružné."
+        ],
+        "pl": [
+          "Doprawiona tylko cukrem i solą, podkreśla własny smak edamame.",
+          "Pasta zunda jest kremowa.",
+          "Mochi jest miękkie, a zarazem sprężyste."
+        ],
+        "el": [
+          "Καρυκευμένη μόνο με ζάχαρη και αλάτι, αναδεικνύει τη γεύση του εντάμαμε.",
+          "Η πάστα ζούντα είναι κρεμώδης.",
+          "Το μότσι είναι μαλακό αλλά σφιχτό στη μάσηση."
+        ],
+        "tr": [
+          "Yalnızca şeker ve tuzla tatlandırılır, edamamenin kendi tadı öne çıkar.",
+          "Zunda ezmesi kremsidir.",
+          "Mochi yumuşak ama sıkı bir çiğnemeliktedir."
+        ],
+        "nl": [
+          "Alleen op smaak gebracht met suiker en zout, zodat de eigen smaak van edamame doorkomt.",
+          "De zunda-pasta is romig.",
+          "De mochi is zacht maar stevig taai."
+        ],
+        "da": [
+          "Smagt kun til med sukker og salt, så edamamebønnernes egen smag træder frem.",
+          "Zunda-massen er cremet.",
+          "Mochien er blød, men fast og sej."
+        ],
+        "nb": [
+          "Smakt til bare med sukker og salt, slik at edamamebønnenes egen smak kommer fram.",
+          "Zunda-massen er kremet.",
+          "Mochien er myk, men fast og seig."
+        ],
+        "sv": [
+          "Smaksatt bara med socker och salt, så att edamamebönornas egen smak framträder.",
+          "Zunda-pastan är krämig.",
+          "Mochin är mjuk men fast och seg."
+        ],
+        "fi": [
+          "Vain sokerilla ja suolalla maustettuna edamamen oma maku pääsee esiin.",
+          "Zunda-tahna on kermainen.",
+          "Mochi on pehmeää mutta napakan sitkeää."
+        ]
+      },
+      "signature": {
+        "ko": "즌다 떡",
+        "en": "Zunda mochi",
+        "ja": "づんだ餅",
+        "zh-Hans": "毛豆麻糬",
+        "zh-Hant": "毛豆麻糬",
+        "th": "ซุนดะโมจิ",
+        "vi": "Mochi zunda",
+        "id": "Mochi zunda",
+        "es": "Mochi de zunda",
+        "fr": "Mochi à la zunda",
+        "it": "Mochi alla zunda",
+        "pt-BR": "Mochi de zunda",
+        "de": "Zunda-Mochi",
+        "ru": "Моти дзунда",
+        "cs": "Zunda moči",
+        "pl": "Mochi zunda",
+        "el": "Μότσι ζούντα",
+        "tr": "Zunda mochi",
+        "nl": "Zunda-mochi",
+        "da": "Zunda-mochi",
+        "nb": "Zunda-mochi",
+        "sv": "Zunda-mochi",
+        "fi": "Zunda-mochi"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/3040",
+        "https://hoshinoresorts.com/jp/guide/area/hokkaidotohoku/miyagi/sendai/akiu_zunda/"
+      ]
+    }
+  ]
+}
