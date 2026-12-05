@@ -1,0 +1,872 @@
+{
+  "city": "seville",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 37.3891,
+    "longitude": -5.9945
+  },
+  "places": [
+    {
+      "id": "seville-el-rinconcillo",
+      "language": "es",
+      "name": {
+        "es": "El Rinconcillo",
+        "en": "El Rinconcillo",
+        "ko": "엘 링콘시요"
+      },
+      "city": {
+        "ko": "세비야",
+        "en": "Seville",
+        "ja": "セビリア",
+        "zh-Hans": "塞维利亚",
+        "zh-Hant": "塞維亞",
+        "th": "เซบิยา",
+        "vi": "Sevilla",
+        "id": "Sevilla",
+        "es": "Sevilla",
+        "fr": "Séville",
+        "it": "Siviglia",
+        "pt-BR": "Sevilha",
+        "de": "Sevilla",
+        "ru": "Севилья",
+        "cs": "Sevilla",
+        "pl": "Sewilla",
+        "el": "Σεβίλλη",
+        "tr": "Sevilla",
+        "nl": "Sevilla",
+        "da": "Sevilla",
+        "nb": "Sevilla",
+        "sv": "Sevilla",
+        "fi": "Sevilla"
+      },
+      "cuisine": {
+        "ko": "안달루시아 타파스 바",
+        "en": "Andalusian tapas bar",
+        "ja": "アンダルシアのタパス・バル",
+        "zh-Hans": "安达卢西亚小吃酒馆",
+        "zh-Hant": "安達魯西亞小吃酒館",
+        "th": "บาร์ทาปาสอันดาลูเซีย",
+        "vi": "Quán tapas Andalusia",
+        "id": "Bar tapas Andalusia",
+        "es": "Bar de tapas andaluz",
+        "fr": "Bar à tapas andalou",
+        "it": "Bar di tapas andaluso",
+        "pt-BR": "Bar de tapas andaluz",
+        "de": "Andalusische Tapas-Bar",
+        "ru": "Андалузский тапас-бар",
+        "cs": "Andaluský tapas bar",
+        "pl": "Andaluzyjski bar z tapas",
+        "el": "Ανδαλουσιανό μπαρ με τάπας",
+        "tr": "Endülüs tapas barı",
+        "nl": "Andalusische tapasbar",
+        "da": "Andalusisk tapasbar",
+        "nb": "Andalusisk tapasbar",
+        "sv": "Andalusisk tapasbar",
+        "fi": "Andalusialainen tapasbaari"
+      },
+      "symbol": "leaf.fill",
+      "address": "Calle Gerona, 40, 41003 Sevilla",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "시금치를 잘게 썰어 삶은 뒤 아주 약한 불에서 네 시간 동안 익힌다.",
+          "커민 · 고수 씨 · 정향 · 흑후추 · 단 파프리카로 향을 낸다.",
+          "포크로 먹지만 거의 크림처럼 부드럽고 매끄러운 질감이다."
+        ],
+        "en": [
+          "The spinach is finely chopped, boiled, then cooked for four hours over very low heat.",
+          "It is spiced with cumin, coriander seed, clove, black pepper and sweet paprika.",
+          "Though eaten with a fork, it ends up almost like a cream, smooth and silky."
+        ],
+        "ja": [
+          "ほうれん草を細かく刻んでゆで、ごく弱火で4時間煮込む。",
+          "クミン、コリアンダーシード、クローブ、黒こしょう、甘いパプリカで香りをつける。",
+          "フォークで食べるが、ほとんどクリームのようになめらかでとろりとしている。"
+        ],
+        "zh-Hans": [
+          "菠菜切得很细，先焯水，再用极小的火煮四个小时。",
+          "用孜然、芫荽籽、丁香、黑胡椒和甜红椒粉调香。",
+          "虽然用叉子吃，口感却几乎像奶油一样顺滑绵软。"
+        ],
+        "zh-Hant": [
+          "菠菜切得很細，先汆燙，再用極小的火煮四個小時。",
+          "以孜然、芫荽籽、丁香、黑胡椒和甜紅椒粉調香。",
+          "雖然用叉子吃，口感卻幾乎像奶油一樣滑順綿軟。"
+        ],
+        "th": [
+          "หั่นผักโขมละเอียด ต้มก่อน แล้วเคี่ยวบนไฟอ่อนมากนานสี่ชั่วโมง",
+          "ปรุงกลิ่นด้วยยี่หร่า เมล็ดผักชี กานพลู พริกไทยดำ และปาปริกาหวาน",
+          "แม้จะกินด้วยส้อม แต่เนื้อสัมผัสแทบจะเป็นครีม เนียนนุ่ม"
+        ],
+        "vi": [
+          "Rau bina được thái nhỏ, luộc rồi hầm bốn tiếng trên lửa rất nhỏ.",
+          "Món được tạo hương bằng thì là Ai Cập, hạt ngò, đinh hương, tiêu đen và ớt bột ngọt.",
+          "Dù ăn bằng nĩa, món gần như sánh mịn như kem."
+        ],
+        "id": [
+          "Bayam dicincang halus, direbus, lalu dimasak empat jam dengan api sangat kecil.",
+          "Bumbunya jintan, biji ketumbar, cengkih, lada hitam, dan paprika manis.",
+          "Meski dimakan dengan garpu, teksturnya nyaris seperti krim, halus dan lembut."
+        ],
+        "es": [
+          "Las espinacas se pican muy finas, se hierven y luego se cocinan cuatro horas a fuego muy bajo.",
+          "Se perfuman con comino, cilantro en grano, clavo, pimienta negra y pimentón dulce.",
+          "Aunque se come con tenedor, queda casi como una crema, suave y melosa."
+        ],
+        "fr": [
+          "Les épinards sont hachés finement, blanchis puis mijotés quatre heures à feu très doux.",
+          "Ils sont parfumés au cumin, à la coriandre en graines, au clou de girofle, au poivre noir et au paprika doux.",
+          "Bien qu'on le mange à la fourchette, le plat devient presque une crème, lisse et onctueuse."
+        ],
+        "it": [
+          "Gli spinaci vengono tritati finemente, lessati e poi cotti per quattro ore a fuoco bassissimo.",
+          "Sono profumati con cumino, semi di coriandolo, chiodi di garofano, pepe nero e paprica dolce.",
+          "Pur mangiandosi con la forchetta, diventano quasi una crema, morbida e vellutata."
+        ],
+        "pt-BR": [
+          "O espinafre é picado bem fino, fervido e depois cozido por quatro horas em fogo bem baixo.",
+          "É temperado com cominho, semente de coentro, cravo, pimenta-do-reino e páprica doce.",
+          "Mesmo comido com garfo, fica quase como um creme, macio e aveludado."
+        ],
+        "de": [
+          "Der Spinat wird fein gehackt, gekocht und dann vier Stunden auf sehr kleiner Flamme gegart.",
+          "Gewürzt wird mit Kreuzkümmel, Koriandersamen, Nelken, schwarzem Pfeffer und süßem Paprika.",
+          "Obwohl man ihn mit der Gabel isst, wird er fast cremig, weich und samtig."
+        ],
+        "ru": [
+          "Шпинат мелко рубят, отваривают, а затем четыре часа томят на очень слабом огне.",
+          "Его приправляют кумином, семенами кориандра, гвоздикой, чёрным перцем и сладкой паприкой.",
+          "Хотя его едят вилкой, он получается почти как крем — мягкий и бархатистый."
+        ],
+        "cs": [
+          "Špenát se nadrobno nakrájí, povaří a pak se čtyři hodiny dusí na velmi mírném ohni.",
+          "Koření se kmínem římským, semínky koriandru, hřebíčkem, černým pepřem a sladkou paprikou.",
+          "Přestože se jí vidličkou, je téměř jako krém, hladký a jemný."
+        ],
+        "pl": [
+          "Szpinak drobno się sieka, obgotowuje, a potem dusi przez cztery godziny na bardzo małym ogniu.",
+          "Przyprawia się go kminem rzymskim, nasionami kolendry, goździkami, czarnym pieprzem i słodką papryką.",
+          "Choć je się go widelcem, wychodzi niemal jak krem, gładki i aksamitny."
+        ],
+        "el": [
+          "Το σπανάκι ψιλοκόβεται, βράζεται και μετά σιγοψήνεται τέσσερις ώρες σε πολύ χαμηλή φωτιά.",
+          "Αρωματίζεται με κύμινο, σπόρους κόλιανδρου, γαρίφαλο, μαύρο πιπέρι και γλυκιά πάπρικα.",
+          "Αν και τρώγεται με πιρούνι, γίνεται σχεδόν σαν κρέμα, απαλό και βελούδινο."
+        ],
+        "tr": [
+          "Ispanak ince doğranıp haşlanır, ardından çok kısık ateşte dört saat pişirilir.",
+          "Kimyon, kişniş tohumu, karanfil, karabiber ve tatlı kırmızı biberle tatlandırılır.",
+          "Çatalla yense de neredeyse krema gibi, pürüzsüz ve yumuşak olur."
+        ],
+        "nl": [
+          "De spinazie wordt fijngehakt, gekookt en dan vier uur op heel laag vuur gegaard.",
+          "Hij wordt gekruid met komijn, korianderzaad, kruidnagel, zwarte peper en zoete paprika.",
+          "Al eet je het met een vork, het wordt bijna een crème, zacht en zijdezacht."
+        ],
+        "da": [
+          "Spinaten hakkes fint, koges og simrer derefter fire timer ved meget svag varme.",
+          "Den krydres med spidskommen, korianderfrø, nellike, sort peber og sød paprika.",
+          "Selv om den spises med gaffel, bliver den næsten som en creme, blød og fløjlsagtig."
+        ],
+        "nb": [
+          "Spinaten hakkes fint, kokes og putrer deretter i fire timer på svært lav varme.",
+          "Den krydres med spisskummen, korianderfrø, nellik, sort pepper og søt paprika.",
+          "Selv om den spises med gaffel, blir den nesten som en krem, myk og fløyelsaktig."
+        ],
+        "sv": [
+          "Spenaten hackas fint, kokas och puttrar sedan i fyra timmar på mycket låg värme.",
+          "Den kryddas med spiskummin, korianderfrön, nejlika, svartpeppar och söt paprika.",
+          "Fast den äts med gaffel blir den nästan som en kräm, mjuk och sammetslen."
+        ],
+        "fi": [
+          "Pinaatti hienonnetaan, keitetään ja haudutetaan sitten neljä tuntia hyvin miedolla lämmöllä.",
+          "Se maustetaan juustokuminalla, korianterinsiemenillä, neilikalla, mustapippurilla ja makealla paprikalla.",
+          "Vaikka sitä syödään haarukalla, siitä tulee lähes kuin kermaa, pehmeää ja samettista."
+        ]
+      },
+      "signature": {
+        "ko": "에스피나카스 콘 가르반소스(시금치 병아리콩 스튜)",
+        "en": "Espinacas con garbanzos (spinach and chickpea stew)",
+        "ja": "エスピナカス・コン・ガルバンソス（ほうれん草とひよこ豆の煮込み）",
+        "zh-Hans": "菠菜鹰嘴豆炖菜",
+        "zh-Hant": "菠菜鷹嘴豆燉菜",
+        "th": "เอสปินากัส คอน การ์บันโซส (สตูผักโขมกับถั่วลูกไก่)",
+        "vi": "Espinacas con garbanzos (rau bina hầm đậu gà)",
+        "id": "Espinacas con garbanzos (rebusan bayam dan buncis)",
+        "es": "Espinacas con garbanzos",
+        "fr": "Espinacas con garbanzos (ragoût d'épinards aux pois chiches)",
+        "it": "Espinacas con garbanzos (spinaci e ceci in umido)",
+        "pt-BR": "Espinacas con garbanzos (ensopado de espinafre com grão-de-bico)",
+        "de": "Espinacas con garbanzos (Spinat-Kichererbsen-Eintopf)",
+        "ru": "Эспинакас кон гарбансос (рагу из шпината с нутом)",
+        "cs": "Espinacas con garbanzos (dušený špenát s cizrnou)",
+        "pl": "Espinacas con garbanzos (gulasz ze szpinaku i ciecierzycy)",
+        "el": "Espinacas con garbanzos (σπανάκι με ρεβίθια)",
+        "tr": "Espinacas con garbanzos (nohutlu ıspanak yahnisi)",
+        "nl": "Espinacas con garbanzos (stoofpot van spinazie en kikkererwten)",
+        "da": "Espinacas con garbanzos (gryde med spinat og kikærter)",
+        "nb": "Espinacas con garbanzos (gryte med spinat og kikerter)",
+        "sv": "Espinacas con garbanzos (gryta med spenat och kikärtor)",
+        "fi": "Espinacas con garbanzos (pinaatti-kikhernepata)"
+      },
+      "sources": [
+        "https://elespanol.com/sevilla/20240215/mejores-espinacas-garbanzos-sevilla-bar-anos-historia-encanto-indiana-jones/832667066_0.html",
+        "https://www.directoalpaladar.com/viajes/secretos-para-hacer-mejores-espinacas-garbanzos-bar-antiguo-sevilla-tapas-que-nos-piden/amp",
+        "https://www.elrinconcillo.es/?p=1642"
+      ]
+    },
+    {
+      "id": "seville-confiteria-la-campana",
+      "language": "es",
+      "name": {
+        "es": "Confitería La Campana",
+        "en": "Confitería La Campana",
+        "ko": "콘피테리아 라 캄파나"
+      },
+      "city": {
+        "ko": "세비야",
+        "en": "Seville",
+        "ja": "セビリア",
+        "zh-Hans": "塞维利亚",
+        "zh-Hant": "塞維亞",
+        "th": "เซบิยา",
+        "vi": "Sevilla",
+        "id": "Sevilla",
+        "es": "Sevilla",
+        "fr": "Séville",
+        "it": "Siviglia",
+        "pt-BR": "Sevilha",
+        "de": "Sevilla",
+        "ru": "Севилья",
+        "cs": "Sevilla",
+        "pl": "Sewilla",
+        "el": "Σεβίλλη",
+        "tr": "Sevilla",
+        "nl": "Sevilla",
+        "da": "Sevilla",
+        "nb": "Sevilla",
+        "sv": "Sevilla",
+        "fi": "Sevilla"
+      },
+      "cuisine": {
+        "ko": "제과점 · 전통 과자",
+        "en": "Pastry shop",
+        "ja": "菓子店（コンフィテリア）",
+        "zh-Hans": "甜品糕点店",
+        "zh-Hant": "甜品糕點店",
+        "th": "ร้านขนมหวาน",
+        "vi": "Tiệm bánh ngọt",
+        "id": "Toko kue",
+        "es": "Confitería",
+        "fr": "Pâtisserie",
+        "it": "Pasticceria",
+        "pt-BR": "Confeitaria",
+        "de": "Konditorei",
+        "ru": "Кондитерская",
+        "cs": "Cukrárna",
+        "pl": "Cukiernia",
+        "el": "Ζαχαροπλαστείο",
+        "tr": "Pastane",
+        "nl": "Banketbakkerij",
+        "da": "Konditori",
+        "nb": "Konditori",
+        "sv": "Konditori",
+        "fi": "Konditoria"
+      },
+      "symbol": "birthday.cake",
+      "address": "Calle Sierpes, 1-3, 41004 Sevilla",
+      "latitude": null,
+      "longitude": null,
+      "family": "sweet",
+      "depth": 3.5,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 4.5,
+        "heaviness": 3.5,
+        "acidity": 1.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "튀기기 전에 빵을 단 포도주와 물 조금에 흠뻑 적신다.",
+          "튀긴 뒤에는 꿀과 설탕으로 만든 시럽에 담근다.",
+          "가게에서 직접 굽는 빵이라 시럽을 다 머금어도 부서지지 않는다."
+        ],
+        "en": [
+          "Before frying, the bread is soaked through with sweet wine and a little water.",
+          "After frying, it is dipped in a syrup of honey and sugar.",
+          "The bread is baked in-house and holds all that syrup without falling apart."
+        ],
+        "ja": [
+          "揚げる前に、パンを甘いワインと少しの水にたっぷり浸す。",
+          "揚げたあと、はちみつと砂糖のシロップに沈める。",
+          "パンは店で焼いたもので、シロップをすべて吸っても崩れない。"
+        ],
+        "zh-Hans": [
+          "油炸前先把面包浸透甜葡萄酒和少许水。",
+          "炸好后再浸入蜂蜜和糖熬成的糖浆。",
+          "面包是店里自己烤的，吸饱糖浆也不会散开。"
+        ],
+        "zh-Hant": [
+          "油炸前先把麵包浸透甜葡萄酒和少許水。",
+          "炸好後再浸入蜂蜜和糖熬成的糖漿。",
+          "麵包是店裡自己烤的，吸飽糖漿也不會散開。"
+        ],
+        "th": [
+          "ก่อนทอด ขนมปังจะถูกแช่ไวน์หวานกับน้ำเล็กน้อยจนชุ่ม",
+          "หลังทอดแล้วจุ่มลงในน้ำเชื่อมที่ทำจากน้ำผึ้งและน้ำตาล",
+          "ขนมปังอบเองในร้าน จึงอุ้มน้ำเชื่อมได้หมดโดยไม่เละ"
+        ],
+        "vi": [
+          "Trước khi chiên, bánh mì được ngâm đẫm rượu vang ngọt pha chút nước.",
+          "Sau khi chiên, bánh được nhúng vào siro mật ong và đường.",
+          "Bánh mì do tiệm tự nướng nên thấm hết siro mà không bị rã."
+        ],
+        "id": [
+          "Sebelum digoreng, roti direndam hingga basah dalam anggur manis dan sedikit air.",
+          "Setelah digoreng, roti dicelupkan ke sirup madu dan gula.",
+          "Rotinya dipanggang sendiri, jadi menyerap semua sirup tanpa hancur."
+        ],
+        "es": [
+          "Antes de freírse, el pan se empapa en vino dulce con un poco de agua.",
+          "Tras la fritura, se sumerge en un almíbar de miel y azúcar.",
+          "El pan lo hace la propia casa y aguanta todo el almíbar sin deshacerse."
+        ],
+        "fr": [
+          "Avant la friture, le pain est bien imbibé de vin doux et d'un peu d'eau.",
+          "Après la friture, il est plongé dans un sirop de miel et de sucre.",
+          "Le pain, fait maison, absorbe tout le sirop sans se défaire."
+        ],
+        "it": [
+          "Prima di friggerlo, il pane viene inzuppato di vino dolce e un po' d'acqua.",
+          "Dopo la frittura viene immerso in uno sciroppo di miele e zucchero.",
+          "Il pane è fatto in casa e regge tutto lo sciroppo senza sfaldarsi."
+        ],
+        "pt-BR": [
+          "Antes de fritar, o pão é bem embebido em vinho doce com um pouco de água.",
+          "Depois de frito, é mergulhado numa calda de mel e açúcar.",
+          "O pão é feito na casa e aguenta toda a calda sem desmanchar."
+        ],
+        "de": [
+          "Vor dem Frittieren wird das Brot mit süßem Wein und etwas Wasser durchtränkt.",
+          "Nach dem Frittieren wird es in einen Sirup aus Honig und Zucker getaucht.",
+          "Das Brot backt das Haus selbst, es nimmt den ganzen Sirup auf, ohne zu zerfallen."
+        ],
+        "ru": [
+          "Перед жаркой хлеб пропитывают сладким вином с небольшим количеством воды.",
+          "После жарки его погружают в сироп из мёда и сахара.",
+          "Хлеб пекут здесь же, и он впитывает весь сироп, не разваливаясь."
+        ],
+        "cs": [
+          "Před smažením se chléb důkladně namočí do sladkého vína s trochou vody.",
+          "Po usmažení se ponoří do sirupu z medu a cukru.",
+          "Chléb si podnik peče sám a nasaje všechen sirup, aniž by se rozpadl."
+        ],
+        "pl": [
+          "Przed smażeniem chleb nasącza się słodkim winem z odrobiną wody.",
+          "Po usmażeniu zanurza się go w syropie z miodu i cukru.",
+          "Chleb wypieka sam lokal i wchłania cały syrop, nie rozpadając się."
+        ],
+        "el": [
+          "Πριν το τηγάνισμα, το ψωμί μουσκεύεται καλά σε γλυκό κρασί με λίγο νερό.",
+          "Μετά το τηγάνισμα βυθίζεται σε σιρόπι από μέλι και ζάχαρη.",
+          "Το ψωμί το φτιάχνει το ίδιο το μαγαζί και κρατά όλο το σιρόπι χωρίς να διαλύεται."
+        ],
+        "tr": [
+          "Kızartmadan önce ekmek tatlı şarap ve biraz suyla iyice ıslatılır.",
+          "Kızartıldıktan sonra bal ve şekerle yapılan şuruba batırılır.",
+          "Ekmeği dükkân kendisi yapar; tüm şurubu çekse de dağılmaz."
+        ],
+        "nl": [
+          "Voor het frituren wordt het brood doordrenkt met zoete wijn en wat water.",
+          "Na het frituren wordt het in een siroop van honing en suiker gedompeld.",
+          "Het brood bakt de zaak zelf en het neemt alle siroop op zonder uit elkaar te vallen."
+        ],
+        "da": [
+          "Før friturestegningen gennemblødes brødet i sød vin og lidt vand.",
+          "Efter stegningen dyppes det i en sirup af honning og sukker.",
+          "Brødet bages i huset og kan suge al siruppen uden at falde fra hinanden."
+        ],
+        "nb": [
+          "Før frityrstekingen trekkes brødet godt med søtvin og litt vann.",
+          "Etter stekingen dyppes det i en sirup av honning og sukker.",
+          "Brødet bakes i huset og tåler all sirupen uten å gå i oppløsning."
+        ],
+        "sv": [
+          "Före friteringen dränks brödet i söt vin och lite vatten.",
+          "Efter friteringen doppas det i en sirap av honung och socker.",
+          "Brödet bakas i huset och suger upp all sirap utan att falla isär."
+        ],
+        "fi": [
+          "Ennen paistamista leipä kastellaan kunnolla makealla viinillä ja tilkalla vettä.",
+          "Paistamisen jälkeen se upotetaan hunajasta ja sokerista tehtyyn siirappiin.",
+          "Leipä leivotaan itse, ja se imee kaiken siirapin hajoamatta."
+        ]
+      },
+      "signature": {
+        "ko": "토리하스(시럽 적신 튀긴 빵, 성주간)",
+        "en": "Torrijas (syrup-soaked fried bread, Holy Week)",
+        "ja": "トリハス（シロップに浸した揚げパン、聖週間）",
+        "zh-Hans": "托里哈斯（浸糖浆的炸面包，圣周）",
+        "zh-Hant": "托里哈斯（浸糖漿的炸麵包，聖週）",
+        "th": "ตอร์ริฆัส (ขนมปังทอดชุบน้ำเชื่อม ช่วงสัปดาห์ศักดิ์สิทธิ์)",
+        "vi": "Torrijas (bánh mì chiên ngâm siro, Tuần Thánh)",
+        "id": "Torrijas (roti goreng bersirup, Pekan Suci)",
+        "es": "Torrijas (Semana Santa)",
+        "fr": "Torrijas (pain frit au sirop, Semaine sainte)",
+        "it": "Torrijas (pane fritto allo sciroppo, Settimana Santa)",
+        "pt-BR": "Torrijas (rabanadas, Semana Santa)",
+        "de": "Torrijas (in Sirup getränktes Brot, Karwoche)",
+        "ru": "Торрихас (жареный хлеб в сиропе, Страстная неделя)",
+        "cs": "Torrijas (smažený chléb v sirupu, Svatý týden)",
+        "pl": "Torrijas (smażony chleb w syropie, Wielki Tydzień)",
+        "el": "Τορίχας (τηγανητό ψωμί με σιρόπι, Μεγάλη Εβδομάδα)",
+        "tr": "Torrijas (şuruplu kızarmış ekmek, Kutsal Hafta)",
+        "nl": "Torrijas (gefrituurd brood in siroop, Goede Week)",
+        "da": "Torrijas (stegt brød i sirup, påskeugen)",
+        "nb": "Torrijas (stekt brød i sirup, påskeuken)",
+        "sv": "Torrijas (friterat bröd i sirap, påskveckan)",
+        "fi": "Torrijas (siirappiin kastettu paistettu leipä, pääsiäisviikko)"
+      },
+      "sources": [
+        "https://www.directoalpaladar.com/viajes/donde-encontrar-mejores-torrijas-sevilla-durante-semana-santa-siete-pastelerias-para-no-perderse",
+        "https://elespanol.com/sevilla/20240216/mejores-torrijas-sevilla-pasteleria-puso-acuerdo-rocio-jurado-abuela-rey/832667106_0.html",
+        "https://www.directoalpaladar.com/viajes/gastroguia-sevilla-que-comer-capital-andalucia-que-restaurantes-no-debes-perderte"
+      ]
+    },
+    {
+      "id": "seville-casa-ricardo",
+      "language": "es",
+      "name": {
+        "es": "Casa Ricardo",
+        "en": "Casa Ricardo",
+        "ko": "카사 리카르도"
+      },
+      "city": {
+        "ko": "세비야",
+        "en": "Seville",
+        "ja": "セビリア",
+        "zh-Hans": "塞维利亚",
+        "zh-Hant": "塞維亞",
+        "th": "เซบิยา",
+        "vi": "Sevilla",
+        "id": "Sevilla",
+        "es": "Sevilla",
+        "fr": "Séville",
+        "it": "Siviglia",
+        "pt-BR": "Sevilha",
+        "de": "Sevilla",
+        "ru": "Севилья",
+        "cs": "Sevilla",
+        "pl": "Sewilla",
+        "el": "Σεβίλλη",
+        "tr": "Sevilla",
+        "nl": "Sevilla",
+        "da": "Sevilla",
+        "nb": "Sevilla",
+        "sv": "Sevilla",
+        "fi": "Sevilla"
+      },
+      "cuisine": {
+        "ko": "타파스 바 · 크로케타",
+        "en": "Tapas bar (croquetas)",
+        "ja": "タパス・バル（コロッケ）",
+        "zh-Hans": "小吃酒馆（炸丸子）",
+        "zh-Hant": "小吃酒館（炸丸子）",
+        "th": "บาร์ทาปาส (โครเกตา)",
+        "vi": "Quán tapas (croqueta)",
+        "id": "Bar tapas (kroket)",
+        "es": "Bar de tapas (croquetas)",
+        "fr": "Bar à tapas (croquetas)",
+        "it": "Bar di tapas (crocchette)",
+        "pt-BR": "Bar de tapas (croquetes)",
+        "de": "Tapas-Bar (Kroketten)",
+        "ru": "Тапас-бар (крокеты)",
+        "cs": "Tapas bar (krokety)",
+        "pl": "Bar z tapas (krokiety)",
+        "el": "Μπαρ με τάπας (κροκέτες)",
+        "tr": "Tapas barı (kroket)",
+        "nl": "Tapasbar (kroketten)",
+        "da": "Tapasbar (kroketter)",
+        "nb": "Tapasbar (kroketter)",
+        "sv": "Tapasbar (kroketter)",
+        "fi": "Tapasbaari (kroketit)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Calle Hernán Cortés, 2, 41002 Sevilla",
+      "latitude": null,
+      "longitude": null,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "하몽 크로케타는 빵가루 옷을 입히고, 속 베샤멜은 크림처럼 부드러우면서도 모양을 지킨다.",
+          "한 개를 두 입에 나눠 먹을 크기다.",
+          "겉은 고르게 잘 튀겨져 있다."
+        ],
+        "en": [
+          "The ham croquette has a breadcrumb coating and a béchamel that is creamy yet holds its shape.",
+          "Each one is sized for two bites.",
+          "It is fried well all over."
+        ],
+        "ja": [
+          "ハムのコロッケはパン粉の衣で、中のベシャメルはクリーミーでいて形を保つ。",
+          "ひとつを二口で食べる大きさだ。",
+          "全体がしっかりと揚がっている。"
+        ],
+        "zh-Hans": [
+          "火腿炸丸子裹面包屑，内里的白酱绵滑却能保持形状。",
+          "一个大约两口吃完。",
+          "整颗炸得均匀到位。"
+        ],
+        "zh-Hant": [
+          "火腿炸丸子裹麵包粉，內裡的白醬綿滑卻能保持形狀。",
+          "一顆大約兩口吃完。",
+          "整顆炸得均勻到位。"
+        ],
+        "th": [
+          "โครเกตาแฮมชุบเกล็ดขนมปัง ข้างในเป็นเบชาเมลที่เนียนแต่ยังคงรูป",
+          "ขนาดหนึ่งชิ้นกินได้สองคำ",
+          "ทอดได้ทั่วทั้งชิ้นอย่างดี"
+        ],
+        "vi": [
+          "Croqueta giăm bông phủ vụn bánh mì, nhân sốt béchamel mịn như kem mà vẫn giữ được dáng.",
+          "Mỗi viên vừa hai miếng cắn.",
+          "Viên bánh được chiên kỹ đều khắp."
+        ],
+        "id": [
+          "Kroket ham berbalut remah roti, dengan béchamel yang lembut seperti krim tetapi tetap berbentuk.",
+          "Satu kroket pas untuk dua gigitan.",
+          "Seluruhnya digoreng dengan baik."
+        ],
+        "es": [
+          "La croqueta de jamón lleva pan rallado y una bechamel cremosa pero consistente.",
+          "Cada una pide dos mordiscos.",
+          "Está muy bien frita por todas partes."
+        ],
+        "fr": [
+          "La croquette au jambon est panée à la chapelure, avec une béchamel crémeuse mais qui se tient.",
+          "Chacune se mange en deux bouchées.",
+          "Elle est bien frite sur toutes ses faces."
+        ],
+        "it": [
+          "La crocchetta al prosciutto ha una panatura di pangrattato e una besciamella cremosa ma compatta.",
+          "Ognuna si mangia in due morsi.",
+          "È fritta bene su tutti i lati."
+        ],
+        "pt-BR": [
+          "A croquete de presunto leva farinha de rosca e um bechamel cremoso, mas firme.",
+          "Cada uma pede duas mordidas.",
+          "Vem bem frita por inteiro."
+        ],
+        "de": [
+          "Die Schinkenkrokette hat eine Semmelbröselhülle und eine cremige, aber formstabile Béchamel.",
+          "Jede ist für zwei Bissen bemessen.",
+          "Sie ist rundum gut frittiert."
+        ],
+        "ru": [
+          "Крокета с хамоном обвалена в панировочных сухарях, бешамель внутри кремовый, но держит форму.",
+          "Каждую съедают в два укуса.",
+          "Она хорошо прожарена со всех сторон."
+        ],
+        "cs": [
+          "Šunková kroketa má obal ze strouhanky a krémový, ale pevný bešamel.",
+          "Každá je tak na dvě sousta.",
+          "Je dobře osmažená ze všech stran."
+        ],
+        "pl": [
+          "Krokiet z szynką ma panierkę z bułki tartej i kremowy, a zarazem zwarty beszamel.",
+          "Każdy jest na dwa kęsy.",
+          "Jest dobrze usmażony ze wszystkich stron."
+        ],
+        "el": [
+          "Η κροκέτα με ζαμπόν έχει πανάρισμα από τριμμένη φρυγανιά και μπεσαμέλ κρεμώδη αλλά σφιχτή.",
+          "Η καθεμία τρώγεται σε δύο μπουκιές.",
+          "Είναι καλά τηγανισμένη από όλες τις πλευρές."
+        ],
+        "tr": [
+          "Jambonlu kroket galeta unuyla kaplanır; içindeki beşamel kremamsıdır ama şeklini korur.",
+          "Her biri iki ısırıklıktır.",
+          "Her yanı iyice kızartılmıştır."
+        ],
+        "nl": [
+          "De hamkroket heeft een korstje van paneermeel en een romige maar stevige bechamel.",
+          "Elk is goed voor twee happen.",
+          "Hij is rondom goed gefrituurd."
+        ],
+        "da": [
+          "Skinkekroketten har rasp udenpå og en cremet, men fast béchamel.",
+          "Hver er til to bid.",
+          "Den er godt friteret hele vejen rundt."
+        ],
+        "nb": [
+          "Skinkekroketten har griljermel utenpå og en kremet, men fast béchamel.",
+          "Hver er til to bitt.",
+          "Den er godt fritert hele veien rundt."
+        ],
+        "sv": [
+          "Skinkkroketten har ströbröd utanpå och en krämig men fast béchamel.",
+          "Varje räcker till två tuggor.",
+          "Den är väl friterad runt om."
+        ],
+        "fi": [
+          "Kinkkukroketissa on korppujauhokuori ja kermainen mutta muotonsa pitävä bechamel.",
+          "Kukin on kahden haukkauksen kokoinen.",
+          "Se on paistettu hyvin joka puolelta."
+        ]
+      },
+      "signature": {
+        "ko": "하몽 크로케타",
+        "en": "Ham croquetas",
+        "ja": "ハムのコロッケ（クロケタ）",
+        "zh-Hans": "火腿炸丸子",
+        "zh-Hant": "火腿炸丸子",
+        "th": "โครเกตาแฮม",
+        "vi": "Croqueta giăm bông",
+        "id": "Kroket ham",
+        "es": "Croquetas de jamón",
+        "fr": "Croquetas au jambon",
+        "it": "Crocchette di prosciutto",
+        "pt-BR": "Croquetes de presunto",
+        "de": "Schinkenkroketten",
+        "ru": "Крокеты с хамоном",
+        "cs": "Šunkové krokety",
+        "pl": "Krokiety z szynką",
+        "el": "Κροκέτες με ζαμπόν",
+        "tr": "Jambonlu kroket",
+        "nl": "Hamkroketten",
+        "da": "Skinkekroketter",
+        "nb": "Skinkekroketter",
+        "sv": "Skinkkroketter",
+        "fi": "Kinkkukroketit"
+      },
+      "sources": [
+        "https://www.directoalpaladar.com/viajes/gastroguia-sevilla-que-comer-capital-andalucia-que-restaurantes-no-debes-perderte",
+        "https://www.willflyforfood.net/seville-restaurants"
+      ]
+    },
+    {
+      "id": "seville-casa-morales",
+      "language": "es",
+      "name": {
+        "es": "Casa Morales",
+        "en": "Casa Morales",
+        "ko": "카사 모랄레스"
+      },
+      "city": {
+        "ko": "세비야",
+        "en": "Seville",
+        "ja": "セビリア",
+        "zh-Hans": "塞维利亚",
+        "zh-Hant": "塞維亞",
+        "th": "เซบิยา",
+        "vi": "Sevilla",
+        "id": "Sevilla",
+        "es": "Sevilla",
+        "fr": "Séville",
+        "it": "Siviglia",
+        "pt-BR": "Sevilha",
+        "de": "Sevilla",
+        "ru": "Севилья",
+        "cs": "Sevilla",
+        "pl": "Sewilla",
+        "el": "Σεβίλλη",
+        "tr": "Sevilla",
+        "nl": "Sevilla",
+        "da": "Sevilla",
+        "nb": "Sevilla",
+        "sv": "Sevilla",
+        "fi": "Sevilla"
+      },
+      "cuisine": {
+        "ko": "오래된 선술집 · 타파스",
+        "en": "Old tavern and tapas",
+        "ja": "老舗の居酒屋（タパス）",
+        "zh-Hans": "老字号酒馆小吃",
+        "zh-Hant": "老字號酒館小吃",
+        "th": "ร้านเหล้าเก่าแก่และทาปาส",
+        "vi": "Quán rượu lâu đời và tapas",
+        "id": "Kedai minum tua dan tapas",
+        "es": "Bodega de tapas",
+        "fr": "Vieille taverne à tapas",
+        "it": "Antica taverna di tapas",
+        "pt-BR": "Taberna antiga de tapas",
+        "de": "Alte Taverne mit Tapas",
+        "ru": "Старинная таверна с тапас",
+        "cs": "Stará taverna s tapas",
+        "pl": "Stara tawerna z tapas",
+        "el": "Παλιά ταβέρνα με τάπας",
+        "tr": "Eski meyhane ve tapas",
+        "nl": "Oude taverne met tapas",
+        "da": "Gammel taverna med tapas",
+        "nb": "Gammel taverna med tapas",
+        "sv": "Gammal krog med tapas",
+        "fi": "Vanha taverna ja tapakset"
+      },
+      "symbol": "fish.fill",
+      "address": "Calle García de Vinuesa, 11, 41001 Sevilla",
+      "latitude": 37.3865275,
+      "longitude": -5.9946141,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "대구 파비아는 반죽 옷을 입혀 묵직하게 튀긴 것이다.",
+          "겉옷은 바삭하다.",
+          "속의 대구는 맛이 진하고 알맞게 촉촉하다."
+        ],
+        "en": [
+          "The cod pavía is a hearty fry in a batter coating.",
+          "The coating is crunchy.",
+          "The cod inside is very tasty and just juicy enough."
+        ],
+        "ja": [
+          "タラのパビアは衣をつけた食べごたえのある揚げ物だ。",
+          "衣はカリッとしている。",
+          "中のタラは味が濃く、ほどよくジューシーだ。"
+        ],
+        "zh-Hans": [
+          "鳕鱼帕维亚是裹面糊炸的、分量十足的炸物。",
+          "外层酥脆。",
+          "里面的鳕鱼很有味道，汁水恰到好处。"
+        ],
+        "zh-Hant": [
+          "鱈魚帕維亞是裹麵糊炸的、份量十足的炸物。",
+          "外層酥脆。",
+          "裡面的鱈魚很有味道，汁水恰到好處。"
+        ],
+        "th": [
+          "ปาเบียปลาค็อดคือปลาชุบแป้งทอดที่หนักแน่น",
+          "แป้งด้านนอกกรอบ",
+          "เนื้อปลาค็อดข้างในรสเข้มและชุ่มฉ่ำกำลังดี"
+        ],
+        "vi": [
+          "Pavía cá tuyết là món cá tẩm bột chiên đầy đặn.",
+          "Lớp vỏ giòn rụm.",
+          "Cá tuyết bên trong đậm vị và mọng nước vừa phải."
+        ],
+        "id": [
+          "Pavía ikan kod adalah gorengan bertepung yang mantap.",
+          "Lapisan luarnya renyah.",
+          "Ikan kod di dalamnya gurih dan juicy secukupnya."
+        ],
+        "es": [
+          "La pavía de bacalao es una fritura potente con rebozado.",
+          "La cobertura es crujiente.",
+          "El bacalao es muy sabroso y de jugosidad justa."
+        ],
+        "fr": [
+          "La pavía de morue est une friture généreuse enrobée de pâte.",
+          "L'enrobage est croustillant.",
+          "La morue à l'intérieur est très savoureuse et juste assez juteuse."
+        ],
+        "it": [
+          "La pavía di baccalà è una frittura robusta in pastella.",
+          "La copertura è croccante.",
+          "Il baccalà dentro è molto saporito e succoso al punto giusto."
+        ],
+        "pt-BR": [
+          "A pavía de bacalhau é uma fritura robusta empanada na massa.",
+          "A cobertura é crocante.",
+          "O bacalhau por dentro é muito saboroso e na suculência certa."
+        ],
+        "de": [
+          "Die Kabeljau-Pavía ist kräftig Frittiertes im Teigmantel.",
+          "Die Hülle ist knusprig.",
+          "Der Kabeljau darin ist sehr aromatisch und genau richtig saftig."
+        ],
+        "ru": [
+          "Павия из трески — сытная жарка в кляре.",
+          "Корочка хрустящая.",
+          "Треска внутри очень вкусная и в меру сочная."
+        ],
+        "cs": [
+          "Pavía z tresky je vydatná smažená ryba v těstíčku.",
+          "Obal je křupavý.",
+          "Treska uvnitř je velmi chutná a tak akorát šťavnatá."
+        ],
+        "pl": [
+          "Pavía z dorsza to solidna smażona ryba w cieście.",
+          "Panierka jest chrupiąca.",
+          "Dorsz w środku jest bardzo smaczny i w sam raz soczysty."
+        ],
+        "el": [
+          "Η παβία μπακαλιάρου είναι χορταστικό τηγανητό με κουρκούτι.",
+          "Η επικάλυψη είναι τραγανή.",
+          "Ο μπακαλιάρος μέσα είναι πολύ γευστικός και όσο πρέπει ζουμερός."
+        ],
+        "tr": [
+          "Morina pavíası hamura bulanmış doyurucu bir kızartmadır.",
+          "Dış kaplaması çıtır çıtırdır.",
+          "İçindeki morina çok lezzetli ve tam kıvamında suludur."
+        ],
+        "nl": [
+          "De kabeljauw-pavía is stevig gefrituurd in beslag.",
+          "Het korstje is krokant.",
+          "De kabeljauw erin is erg smaakvol en precies sappig genoeg."
+        ],
+        "da": [
+          "Torske-pavían er en kraftig friture i dej.",
+          "Overtrækket er sprødt.",
+          "Torsken indeni er meget velsmagende og tilpas saftig."
+        ],
+        "nb": [
+          "Torske-pavían er en kraftig frityr i røre.",
+          "Overtrekket er sprøtt.",
+          "Torsken inni er svært smakfull og passe saftig."
+        ],
+        "sv": [
+          "Torsk-pavían är en mustig friterad bit i smet.",
+          "Höljet är krispigt.",
+          "Torsken inuti är mycket smakrik och lagom saftig."
+        ],
+        "fi": [
+          "Turska-pavía on tuhti taikinassa friteerattu pala.",
+          "Kuori on rapea.",
+          "Sisällä oleva turska on hyvin maukas ja sopivan mehukas."
+        ]
+      },
+      "signature": {
+        "ko": "대구 파비아(대구 튀김)",
+        "en": "Pavía de bacalao (battered fried cod)",
+        "ja": "タラのパビア（タラのフリット）",
+        "zh-Hans": "炸鳕鱼（帕维亚）",
+        "zh-Hant": "炸鱈魚（帕維亞）",
+        "th": "ปาเบียปลาค็อด (ปลาค็อดชุบแป้งทอด)",
+        "vi": "Pavía cá tuyết (cá tuyết tẩm bột chiên)",
+        "id": "Pavía ikan kod (ikan kod goreng tepung)",
+        "es": "Pavía de bacalao",
+        "fr": "Pavía de morue (morue frite en beignet)",
+        "it": "Pavía di baccalà (baccalà fritto in pastella)",
+        "pt-BR": "Pavía de bacalhau (bacalhau frito empanado)",
+        "de": "Pavía de bacalao (frittierter Kabeljau im Teig)",
+        "ru": "Павия из трески (треска в кляре)",
+        "cs": "Pavía z tresky (treska smažená v těstíčku)",
+        "pl": "Pavía z dorsza (dorsz smażony w cieście)",
+        "el": "Παβία μπακαλιάρου (μπακαλιάρος τηγανητός με κουρκούτι)",
+        "tr": "Morina pavíası (hamurlu kızarmış morina)",
+        "nl": "Pavía van kabeljauw (gefrituurde kabeljauw in beslag)",
+        "da": "Pavía af torsk (friteret torsk i dej)",
+        "nb": "Pavía av torsk (frityrstekt torsk i røre)",
+        "sv": "Pavía av torsk (friterad torsk i smet)",
+        "fi": "Turska-pavía (taikinassa friteerattu turska)"
+      },
+      "sources": [
+        "https://www.directoalpaladar.com/viajes/gastroguia-sevilla-que-comer-capital-andalucia-que-restaurantes-no-debes-perderte",
+        "https://www.willflyforfood.net/seville-restaurants"
+      ]
+    }
+  ]
+}
