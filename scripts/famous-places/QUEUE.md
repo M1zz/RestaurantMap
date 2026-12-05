@@ -27,7 +27,7 @@
 - [x] 속초 (sokcho) — 2026-12-04 · 3곳
 - [x] 통영 (tongyeong) — 2026-12-04 · 3곳
 - [x] 여수 (yeosu) — 2026-12-05 · 4곳
-- [ ] 춘천 (chuncheon)
+- [x] 춘천 (chuncheon) — 2026-12-05 · 5곳
 - [ ] 수원 (suwon)
 - [ ] 안동 (andong)
 - [ ] 목포 (mokpo)
