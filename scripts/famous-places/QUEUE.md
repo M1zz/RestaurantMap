@@ -150,7 +150,7 @@
 - [x] 에든버러 (edinburgh) — 2026-12-04 · 5곳
 - [x] 더블린 (dublin) — 2026-12-05 · 7곳
 - [ ] 보스턴 (boston)
-- [ ] 시애틀 (seattle)
+- [x] 시애틀 (seattle) — 2026-12-05 · 9곳
 - [ ] 워싱턴 (washington-dc)
 - [ ] 마이애미 (miami)
 - [ ] 오스틴 (austin)

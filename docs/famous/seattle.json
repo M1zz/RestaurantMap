@@ -1,0 +1,1933 @@
+{
+  "city": "seattle",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 47.6036,
+    "longitude": -122.3294
+  },
+  "places": [
+    {
+      "id": "seattle-maneki",
+      "language": "en",
+      "name": {
+        "en": "Maneki",
+        "ko": "마네키"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "일식",
+        "en": "Japanese",
+        "ja": "日本料理",
+        "zh-Hans": "日本料理",
+        "zh-Hant": "日本料理",
+        "th": "อาหารญี่ปุ่น",
+        "vi": "Món Nhật",
+        "id": "Masakan Jepang",
+        "es": "Cocina japonesa",
+        "fr": "Cuisine japonaise",
+        "it": "Cucina giapponese",
+        "pt-BR": "Culinária japonesa",
+        "de": "Japanische Küche",
+        "ru": "Японская кухня",
+        "cs": "Japonská kuchyně",
+        "pl": "Kuchnia japońska",
+        "el": "Ιαπωνική κουζίνα",
+        "tr": "Japon mutfağı",
+        "nl": "Japanse keuken",
+        "da": "Japansk køkken",
+        "nb": "Japansk mat",
+        "sv": "Japanskt kök",
+        "fi": "Japanilainen keittiö"
+      },
+      "signature": {
+        "ko": "니기리 스시",
+        "en": "Nigiri sushi",
+        "ja": "握り寿司",
+        "zh-Hans": "握寿司",
+        "zh-Hant": "握壽司",
+        "th": "นิกิริซูชิ",
+        "vi": "Sushi nigiri",
+        "id": "Sushi nigiri",
+        "es": "Sushi nigiri",
+        "fr": "Sushi nigiri",
+        "it": "Sushi nigiri",
+        "pt-BR": "Sushi nigiri",
+        "de": "Nigiri-Sushi",
+        "ru": "Суши нигири",
+        "cs": "Nigiri sushi",
+        "pl": "Sushi nigiri",
+        "el": "Σούσι νιγκίρι",
+        "tr": "Nigiri suşi",
+        "nl": "Nigiri sushi",
+        "da": "Nigiri-sushi",
+        "nb": "Nigiri-sushi",
+        "sv": "Nigirisushi",
+        "fi": "Nigiri-sushi"
+      },
+      "symbol": "fish.fill",
+      "address": "304 6th Ave S, Seattle, WA 98104",
+      "latitude": 47.5997484,
+      "longitude": -122.3261385,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "니기리는 단단한 생선은 알맞게 쫄깃하고, 킹연어 · 주토로처럼 부드러운 것은 입에서 풀어지듯 녹는다.",
+          "주토로는 간장에 찍지 않아도 될 만큼 부드럽고 맛이 진하다.",
+          "고등어를 껍질째 소금을 문질러 구운 요리도 낸다."
+        ],
+        "en": [
+          "In the nigiri, the firmer cuts are pleasantly chewy, while softer ones like king salmon and chu-toro all but dissolve in the mouth.",
+          "The medium fatty tuna is tender and flavorful enough to eat without soy sauce.",
+          "There is also mackerel, cooked skin-on and rubbed with salt."
+        ],
+        "ja": [
+          "握りは、身の締まったネタはほどよく歯ごたえがあり、キングサーモンや中トロのようなやわらかいネタは口の中でほどけるように溶ける。",
+          "中トロは醤油をつけなくてもいいほどやわらかく、味が濃い。",
+          "皮付きのサバに塩をすり込んで焼いた一品もある。"
+        ],
+        "zh-Hans": [
+          "握寿司里，紧实的鱼肉恰到好处地有嚼劲，帝王鲑、中腹金枪鱼这类柔软的则几乎在口中化开。",
+          "中腹金枪鱼柔嫩味浓，不蘸酱油也够味。",
+          "也有带皮抹盐烤制的鲭鱼。"
+        ],
+        "zh-Hant": [
+          "握壽司裡，緊實的魚肉恰到好處地有嚼勁，帝王鮭、中腹鮪魚這類柔軟的則幾乎在口中化開。",
+          "中腹鮪魚柔嫩味濃，不沾醬油也夠味。",
+          "也有帶皮抹鹽烤製的鯖魚。"
+        ],
+        "th": [
+          "นิกิริชิ้นที่เนื้อแน่นจะหนึบกำลังดี ส่วนชิ้นนุ่มอย่างแซลมอนคิงและชูโทโระแทบจะละลายในปาก",
+          "ชูโทโระนุ่มและรสเข้มจนไม่ต้องจิ้มโชยุก็ได้",
+          "มีปลาซาบะทั้งหนังที่ทาเกลือแล้วนำไปปรุงด้วย"
+        ],
+        "vi": [
+          "Ở nigiri, các lát cá chắc thịt dai vừa phải, còn những lát mềm như cá hồi vua và chu-toro gần như tan trong miệng.",
+          "Cá ngừ chu-toro mềm và đậm vị đến mức không cần chấm xì dầu.",
+          "Quán cũng có cá thu để nguyên da, xát muối rồi nướng."
+        ],
+        "id": [
+          "Pada nigiri, potongan yang lebih padat terasa kenyal pas, sedangkan yang lembut seperti salmon raja dan chu-toro nyaris lumer di mulut.",
+          "Tuna chu-toro-nya empuk dan gurih sampai tak perlu dicocol kecap asin.",
+          "Ada juga ikan kembung berkulit yang digosok garam lalu dimasak."
+        ],
+        "es": [
+          "En el nigiri, los cortes más firmes son agradablemente masticables, y los más suaves, como el salmón real y el chu-toro, casi se deshacen en la boca.",
+          "El atún semigraso es tan tierno y sabroso que no necesita salsa de soja.",
+          "También hay caballa cocinada con piel y frotada con sal."
+        ],
+        "fr": [
+          "Dans les nigiri, les morceaux fermes sont agréablement mâchus, tandis que les plus tendres, comme le saumon royal et le chu-toro, fondent presque en bouche.",
+          "Le thon mi-gras est assez tendre et savoureux pour se passer de sauce soja.",
+          "On y trouve aussi du maquereau cuit avec la peau et frotté de sel."
+        ],
+        "it": [
+          "Nei nigiri i tagli più sodi sono piacevolmente masticabili, mentre quelli morbidi come il salmone reale e il chu-toro quasi si sciolgono in bocca.",
+          "Il tonno semigrasso è così tenero e saporito da non aver bisogno di salsa di soia.",
+          "C'è anche lo sgombro, cotto con la pelle e strofinato di sale."
+        ],
+        "pt-BR": [
+          "No nigiri, os cortes mais firmes são agradavelmente mastigáveis, e os mais macios, como o salmão-rei e o chu-toro, quase se desfazem na boca.",
+          "O atum semigordo é tão macio e saboroso que dispensa o shoyu.",
+          "Há também cavalinha preparada com pele e esfregada com sal."
+        ],
+        "de": [
+          "Beim Nigiri sind die festeren Stücke angenehm bissfest, weichere wie Königslachs und Chu-Toro zergehen fast im Mund.",
+          "Der mittelfette Thunfisch ist so zart und aromatisch, dass er keine Sojasoße braucht.",
+          "Es gibt auch Makrele, mit Haut gegart und mit Salz eingerieben."
+        ],
+        "ru": [
+          "В нигири плотная рыба приятно упругая, а нежная — королевский лосось и тю-торо — почти тает во рту.",
+          "Тунец средней жирности такой нежный и насыщенный, что соевый соус не нужен.",
+          "Есть и скумбрия, приготовленная с кожей и натёртая солью."
+        ],
+        "cs": [
+          "U nigiri jsou pevnější kousky příjemně žvýkavé, zatímco měkčí, jako losos královský a chu-toro, se v ústech skoro rozplývají.",
+          "Středně tučný tuňák je tak jemný a chutný, že nepotřebuje sójovou omáčku.",
+          "Je tu i makrela připravená i s kůží a potřená solí."
+        ],
+        "pl": [
+          "W nigiri twardsze kawałki są przyjemnie sprężyste, a miękkie, jak łosoś królewski i chu-toro, niemal rozpływają się w ustach.",
+          "Średnio tłusty tuńczyk jest tak delikatny i aromatyczny, że nie potrzebuje sosu sojowego.",
+          "Jest też makrela pieczona ze skórą i natarta solą."
+        ],
+        "el": [
+          "Στα νιγκίρι τα πιο σφιχτά κομμάτια είναι ευχάριστα μαστιχωτά, ενώ τα μαλακά, όπως ο βασιλικός σολομός και το τσου-τόρο, σχεδόν λιώνουν στο στόμα.",
+          "Ο μέτρια λιπαρός τόνος είναι τόσο τρυφερός και γευστικός που δεν χρειάζεται σάλτσα σόγιας.",
+          "Υπάρχει και σκουμπρί, μαγειρεμένο με την πέτσα και τριμμένο με αλάτι."
+        ],
+        "tr": [
+          "Nigiride sıkı etli parçalar hoş bir çiğnemlik taşır; kral somon ve chu-toro gibi yumuşak olanlar ise ağızda neredeyse dağılır.",
+          "Orta yağlı ton balığı soya sosuna gerek kalmayacak kadar yumuşak ve lezzetli.",
+          "Derisiyle pişirilip tuzla ovulmuş uskumru da var."
+        ],
+        "nl": [
+          "Bij de nigiri zijn de stevigere stukken aangenaam taai, terwijl zachtere zoals koningszalm en chu-toro bijna smelten in de mond.",
+          "De halfvette tonijn is zo mals en smaakvol dat sojasaus overbodig is.",
+          "Er is ook makreel, met vel bereid en ingewreven met zout."
+        ],
+        "da": [
+          "I nigirien er de faste stykker behageligt seje, mens bløde som kongelaks og chu-toro næsten smelter i munden.",
+          "Den halvfede tun er så mør og smagfuld, at den ikke behøver sojasauce.",
+          "Der er også makrel, tilberedt med skind og gnedet med salt."
+        ],
+        "nb": [
+          "I nigirien er de faste bitene behagelig seige, mens myke som kongelaks og chu-toro nesten smelter i munnen.",
+          "Den halvfete tunfisken er så mør og smakfull at den ikke trenger soyasaus.",
+          "Det finnes også makrell, tilberedt med skinn og gnidd inn med salt."
+        ],
+        "sv": [
+          "I nigirin är de fastare bitarna behagligt sega, medan mjuka som kungslax och chu-toro nästan smälter i munnen.",
+          "Den halvfeta tonfisken är så mör och smakrik att den klarar sig utan soja.",
+          "Det finns också makrill, tillagad med skinnet på och ingniden med salt."
+        ],
+        "fi": [
+          "Nigireissä kiinteämmät palat ovat mukavan sitkeitä, ja pehmeät, kuten kuningaslohi ja chu-toro, lähes sulavat suussa.",
+          "Puolirasvainen tonnikala on niin mureaa ja maukasta, ettei soijakastiketta tarvita.",
+          "Tarjolla on myös nahallisena kypsennettyä, suolalla hierottua makrillia."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/maneki",
+        "https://www.seattlemet.com/eat-and-drink/best-seattle-restaurants",
+        "https://www.theinfatuation.com/seattle/guides/classic-restaurants-seattle"
+      ]
+    },
+    {
+      "id": "seattle-cascina-spinasse",
+      "language": "en",
+      "name": {
+        "en": "Cascina Spinasse",
+        "ko": "카시나 스피나세"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "이탈리아 피에몬테 요리",
+        "en": "Piedmontese Italian",
+        "ja": "イタリア・ピエモンテ料理",
+        "zh-Hans": "意大利皮埃蒙特菜",
+        "zh-Hant": "義大利皮埃蒙特菜",
+        "th": "อาหารอิตาเลียนแบบพีดมอนต์",
+        "vi": "Món Ý vùng Piemonte",
+        "id": "Masakan Italia Piedmont",
+        "es": "Cocina piamontesa",
+        "fr": "Cuisine piémontaise",
+        "it": "Cucina piemontese",
+        "pt-BR": "Culinária piemontesa",
+        "de": "Piemontesische Küche",
+        "ru": "Пьемонтская кухня",
+        "cs": "Piemontská kuchyně",
+        "pl": "Kuchnia piemoncka",
+        "el": "Πιεμοντέζικη κουζίνα",
+        "tr": "Piyemonte mutfağı",
+        "nl": "Piëmontese keuken",
+        "da": "Piemontesisk køkken",
+        "nb": "Piemontesisk mat",
+        "sv": "Piemontesiskt kök",
+        "fi": "Piemontelainen keittiö"
+      },
+      "signature": {
+        "ko": "버터 세이지 타야린",
+        "en": "Tajarin with butter and sage",
+        "ja": "タヤリン バターとセージ",
+        "zh-Hans": "黄油鼠尾草细面（tajarin）",
+        "zh-Hant": "奶油鼠尾草細麵（tajarin）",
+        "th": "ทาจาริน เนยกับเสจ",
+        "vi": "Mì tajarin bơ và xô thơm",
+        "id": "Tajarin mentega dan sage",
+        "es": "Tajarin con mantequilla y salvia",
+        "fr": "Tajarin au beurre et à la sauge",
+        "it": "Tajarin burro e salvia",
+        "pt-BR": "Tajarin na manteiga e sálvia",
+        "de": "Tajarin mit Butter und Salbei",
+        "ru": "Таярин со сливочным маслом и шалфеем",
+        "cs": "Tajarin s máslem a šalvějí",
+        "pl": "Tajarin z masłem i szałwią",
+        "el": "Ταγιαρίν με βούτυρο και φασκόμηλο",
+        "tr": "Tereyağı ve adaçaylı tajarin",
+        "nl": "Tajarin met boter en salie",
+        "da": "Tajarin med smør og salvie",
+        "nb": "Tajarin med smør og salvie",
+        "sv": "Tajarin med smör och salvia",
+        "fi": "Tajarin voin ja salvian kera"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "1531 14th Ave, Seattle, WA 98122",
+      "latitude": 47.6150591,
+      "longitude": -122.3143994,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 1.5,
+      "axes": {
+        "noodleBite": 4.0
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "타야린은 쫄깃하고, 치즈 맛이 도는 매끄러운 세이지 버터가 면을 감싼다.",
+          "라구 타야린은 아주 가는 달걀면에 토마토는 적고 맛이 진한 볼로네제를 얹는다.",
+          "우유에 졸인 돼지 어깨살은 허브 향 크림 소스 속에서 거의 녹아내린다."
+        ],
+        "en": [
+          "The tajarin is chewy, coated in a silky, cheesy sage butter.",
+          "The ragù version tops very thin egg noodles with a bolognese that is light on tomato but rich.",
+          "The milk-braised pork shoulder all but melts into its creamy, herby sauce."
+        ],
+        "ja": [
+          "タヤリンはもちもちとして、チーズの風味がするなめらかなセージバターが麺を包む。",
+          "ラグーのタヤリンは、ごく細い卵麺に、トマトは控えめで濃厚なボロネーゼをのせる。",
+          "牛乳で煮込んだ豚肩肉は、ハーブの香るクリーミーなソースの中でほとんどとろけている。"
+        ],
+        "zh-Hans": [
+          "tajarin 细面有嚼劲，裹着带奶酪味、顺滑的鼠尾草黄油。",
+          "肉酱版是在极细的鸡蛋面上浇番茄不多却浓郁的博洛尼亚肉酱。",
+          "牛奶炖猪肩肉几乎融进带香草味的奶油酱汁里。"
+        ],
+        "zh-Hant": [
+          "tajarin 細麵有嚼勁，裹著帶起司味、滑順的鼠尾草奶油。",
+          "肉醬版是在極細的雞蛋麵上淋番茄不多卻濃郁的波隆那肉醬。",
+          "牛奶燉豬肩肉幾乎融進帶香草味的奶油醬汁裡。"
+        ],
+        "th": [
+          "ทาจารินเหนียวนุ่ม เคลือบด้วยเนยเสจเนียนลื่นที่มีรสชีส",
+          "แบบราคูราดโบโลเนสที่มะเขือเทศน้อยแต่เข้มข้นลงบนเส้นไข่เส้นเล็กมาก",
+          "สันคอหมูตุ๋นนมแทบละลายเข้าไปในซอสครีมกลิ่นสมุนไพร"
+        ],
+        "vi": [
+          "Mì tajarin dai, phủ lớp bơ xô thơm mượt có vị phô mai.",
+          "Bản ragù rưới sốt bolognese ít cà chua nhưng đậm đà lên sợi mì trứng rất mảnh.",
+          "Thịt vai heo om sữa gần như tan vào nước sốt kem thơm thảo mộc."
+        ],
+        "id": [
+          "Tajarin-nya kenyal, dilapisi mentega sage yang lembut dan berasa keju.",
+          "Versi ragù-nya menyiram mi telur yang sangat tipis dengan bolognese yang sedikit tomat namun kaya rasa.",
+          "Bahu babi yang direbus dengan susu nyaris meleleh ke dalam saus krim beraroma herba."
+        ],
+        "es": [
+          "El tajarin es elástico y va cubierto de una mantequilla de salvia sedosa y con queso.",
+          "La versión con ragù cubre fideos de huevo muy finos con una boloñesa con poco tomate pero intensa.",
+          "La paleta de cerdo braseada en leche casi se funde en su salsa cremosa de hierbas."
+        ],
+        "fr": [
+          "Les tajarin sont fermes sous la dent, nappés d'un beurre à la sauge soyeux et fromagé.",
+          "La version au ragù nappe de très fines nouilles aux œufs d'une bolognaise peu tomatée mais riche.",
+          "L'épaule de porc braisée au lait fond presque dans sa sauce crémeuse aux herbes."
+        ],
+        "it": [
+          "I tajarin sono elastici, avvolti da un burro alla salvia setoso e formaggioso.",
+          "La versione al ragù condisce sottilissimi tagliolini all'uovo con una bolognese poco pomodorosa ma ricca.",
+          "La spalla di maiale al latte quasi si scioglie nella sua salsa cremosa alle erbe."
+        ],
+        "pt-BR": [
+          "O tajarin é elástico, envolto numa manteiga de sálvia sedosa e com queijo.",
+          "A versão com ragù cobre fios finíssimos de massa de ovo com uma bolonhesa de pouco tomate, mas encorpada.",
+          "A paleta de porco braseada no leite quase se desmancha no molho cremoso de ervas."
+        ],
+        "de": [
+          "Die Tajarin sind bissfest und von seidiger, käsiger Salbeibutter überzogen.",
+          "Die Ragù-Variante krönt sehr dünne Eiernudeln mit einer Bolognese, die wenig Tomate hat, aber reichhaltig ist.",
+          "Die in Milch geschmorte Schweineschulter zerfällt beinahe in ihrer cremigen Kräutersoße."
+        ],
+        "ru": [
+          "Таярин упругий, покрыт шелковистым сырным маслом с шалфеем.",
+          "Вариант с рагу — очень тонкая яичная лапша под болоньезе, где мало томата, но много насыщенности.",
+          "Свиная лопатка, тушённая в молоке, почти растворяется в сливочном соусе с травами."
+        ],
+        "cs": [
+          "Tajarin je žvýkavý a obalený hedvábným sýrovým máslem se šalvějí.",
+          "Verze s ragú pokrývá velmi tenké vaječné nudle boloňskou omáčkou s málem rajčat, ale sytou.",
+          "Vepřová plec dušená v mléce se skoro rozpouští v krémové bylinkové omáčce."
+        ],
+        "pl": [
+          "Tajarin jest sprężysty, pokryty jedwabistym, serowym masłem szałwiowym.",
+          "Wersja z ragù to bardzo cienki makaron jajeczny z bolońskim sosem, w którym mało pomidora, a dużo treści.",
+          "Łopatka wieprzowa duszona w mleku niemal rozpływa się w kremowym ziołowym sosie."
+        ],
+        "el": [
+          "Τα ταγιαρίν είναι μαστιχωτά, περιχυμένα με μεταξένιο, τυρένιο βούτυρο φασκόμηλου.",
+          "Η εκδοχή με ραγού σκεπάζει πολύ λεπτά αυγοχυλοπιτάκια με μπολονέζ με λίγη ντομάτα αλλά πλούσια γεύση.",
+          "Η χοιρινή σπάλα μαγειρεμένη σε γάλα σχεδόν λιώνει μέσα στην κρεμώδη σάλτσα με μυρωδικά."
+        ],
+        "tr": [
+          "Tajarin dişe gelir; ipeksi, peynirli adaçaylı tereyağıyla kaplanır.",
+          "Ragù'lu versiyon çok ince yumurtalı erişteyi az domatesli ama zengin bir bolonez sosla kaplar.",
+          "Sütte pişirilmiş domuz kürek eti kremalı, otlu sosunun içinde neredeyse erir."
+        ],
+        "nl": [
+          "De tajarin is stevig en bedekt met zijdezachte, kazige salieboter.",
+          "De ragùversie bedekt flinterdunne eiernoedels met een bolognese met weinig tomaat maar veel diepte.",
+          "De in melk gestoofde varkensschouder smelt bijna weg in de romige kruidensaus."
+        ],
+        "da": [
+          "Tajarin er sej og overtrukket med silkeblødt, ostet salviesmør.",
+          "Ragù-udgaven dækker meget tynde ægnudler med en bolognese, der er let på tomat men fyldig.",
+          "Den mælkebraiserede svineskulder smelter nærmest ind i den cremede urtesauce."
+        ],
+        "nb": [
+          "Tajarin er seig og dekket av silkemykt, ostete salviesmør.",
+          "Ragù-varianten dekker svært tynne eggnudler med en bolognese som er lett på tomat, men fyldig.",
+          "Den melkebrasert svineskulderen smelter nærmest inn i den kremete urtesausen."
+        ],
+        "sv": [
+          "Tajarin är seg och täckt av silkeslent, ostigt salviasmör.",
+          "Ragùvarianten täcker mycket tunna äggnudlar med en bolognese som är snål på tomat men fyllig.",
+          "Den mjölkbräserade fläskbogen smälter nästan in i den krämiga örtsåsen."
+        ],
+        "fi": [
+          "Tajarin on sitkeää ja kuorrutettu silkkisellä, juustoisella salviavoilla.",
+          "Ragù-versiossa hyvin ohuiden kananmunanuudelien päällä on bolognese, jossa on vähän tomaattia mutta paljon täyteläisyyttä.",
+          "Maidossa haudutettu porsaanlapa melkein sulaa kermaiseen yrttikastikkeeseensa."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/spinasse",
+        "https://seattle.eater.com/maps/best-seattle-restaurants-38"
+      ]
+    },
+    {
+      "id": "seattle-joule",
+      "language": "en",
+      "name": {
+        "en": "Joule",
+        "ko": "줄"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "한식 스테이크하우스",
+        "en": "Korean steakhouse",
+        "ja": "韓国風ステーキハウス",
+        "zh-Hans": "韩式牛排馆",
+        "zh-Hant": "韓式牛排館",
+        "th": "สเต๊กเฮาส์สไตล์เกาหลี",
+        "vi": "Nhà hàng bít tết kiểu Hàn",
+        "id": "Steakhouse ala Korea",
+        "es": "Asador de estilo coreano",
+        "fr": "Steakhouse coréen",
+        "it": "Steakhouse coreana",
+        "pt-BR": "Churrascaria coreana",
+        "de": "Koreanisches Steakhaus",
+        "ru": "Корейский стейк-хаус",
+        "cs": "Korejský steakhouse",
+        "pl": "Koreański steakhouse",
+        "el": "Κορεάτικο στεκχάουζ",
+        "tr": "Kore usulü steakhouse",
+        "nl": "Koreaans steakhouse",
+        "da": "Koreansk steakhouse",
+        "nb": "Koreansk steakhouse",
+        "sv": "Koreanskt steakhouse",
+        "fi": "Korealainen pihviravintola"
+      },
+      "signature": {
+        "ko": "갈비 스테이크",
+        "en": "Kalbi short rib steak",
+        "ja": "カルビ・ショートリブステーキ",
+        "zh-Hans": "韩式腌牛小排",
+        "zh-Hant": "韓式醃牛小排",
+        "th": "สเต๊กซี่โครงสั้นคาลบี",
+        "vi": "Bít tết sườn bò kalbi",
+        "id": "Steik iga sapi kalbi",
+        "es": "Filete de costilla kalbi",
+        "fr": "Steak de côte courte kalbi",
+        "it": "Bistecca di costata kalbi",
+        "pt-BR": "Bife de costela kalbi",
+        "de": "Kalbi-Short-Rib-Steak",
+        "ru": "Стейк из рёбер кальби",
+        "cs": "Steak z hovězích žeber kalbi",
+        "pl": "Stek z żeberek kalbi",
+        "el": "Μπριζόλα από κοντά παϊδάκια καλμπί",
+        "tr": "Kalbi kaburga biftek",
+        "nl": "Kalbi-shortribsteak",
+        "da": "Kalbi short rib-steak",
+        "nb": "Kalbi short rib-biff",
+        "sv": "Kalbi short rib-biff",
+        "fi": "Kalbi-lyhytkylkipihvi"
+      },
+      "symbol": "flame.fill",
+      "address": "3506 Stone Way N, Seattle, WA 98103",
+      "latitude": 47.6497249,
+      "longitude": -122.3424,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "doneness": 2.5
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "갈비 스테이크는 부드럽고, 살짝 단 양념을 입혀 구운 김치 위에 낸다.",
+          "미디엄 레어로 굽고, 겉에 그릴 자국과 그을음이 뚜렷하다.",
+          "곁들이는 떡은 쫄깃하고, 매콤한 간장 소스에 초리소 · 갓 절임 · 파를 버무린다."
+        ],
+        "en": [
+          "The kalbi short rib steak is tender, dressed in a slightly sweet marinade and served on grilled kimchi.",
+          "It comes medium rare, with pronounced grill marks and char.",
+          "The side of rice cakes is chewy, tossed in a spicy soy sauce with chorizo, pickled mustard greens and scallion."
+        ],
+        "ja": [
+          "カルビステーキはやわらかく、ほんのり甘いタレをまとって焼きキムチの上に盛られる。",
+          "焼き加減はミディアムレアで、表面には網目の焼き跡と焦げがくっきりつく。",
+          "付け合わせの餅はもちもちで、ピリ辛の醤油ソースにチョリソー・高菜漬け・ねぎを和えてある。"
+        ],
+        "zh-Hans": [
+          "腌牛小排鲜嫩，带着微甜的腌料，铺在烤泡菜上端上桌。",
+          "烤到三分熟，表面烤痕与焦香明显。",
+          "配菜年糕很有嚼劲，用辣酱油拌上西班牙辣肠、腌芥菜和葱。"
+        ],
+        "zh-Hant": [
+          "醃牛小排鮮嫩，帶著微甜的醃料，鋪在烤泡菜上端上桌。",
+          "烤到三分熟，表面烤痕與焦香明顯。",
+          "配菜年糕很有嚼勁，用辣醬油拌上西班牙辣腸、醃芥菜和蔥。"
+        ],
+        "th": [
+          "สเต๊กคาลบีนุ่ม เคลือบซอสหมักหวานอ่อน ๆ เสิร์ฟบนกิมจิย่าง",
+          "ย่างระดับมีเดียมแรร์ มีรอยตะแกรงและรอยไหม้ชัดเจน",
+          "ต็อกเครื่องเคียงเหนียวนุ่ม คลุกซอสถั่วเหลืองรสเผ็ดกับโชริโซ ผักกาดดอง และต้นหอม"
+        ],
+        "vi": [
+          "Bít tết sườn kalbi mềm, ướp sốt hơi ngọt và đặt trên lớp kim chi nướng.",
+          "Thịt nướng tái vừa, vân nướng và mép cháy rõ rệt.",
+          "Món bánh gạo kèm dai, trộn sốt xì dầu cay với xúc xích chorizo, cải muối và hành lá."
+        ],
+        "id": [
+          "Steik kalbi-nya empuk, berbumbu marinade yang sedikit manis, disajikan di atas kimchi panggang.",
+          "Dimasak medium rare, dengan bekas panggangan dan gosong yang jelas.",
+          "Kue beras pendampingnya kenyal, diaduk dengan kecap pedas, chorizo, sawi asin, dan daun bawang."
+        ],
+        "es": [
+          "El filete kalbi es tierno, con un adobo ligeramente dulce, y se sirve sobre kimchi a la parrilla.",
+          "Llega al punto, con marcadas huellas de parrilla y tostado.",
+          "Los pasteles de arroz de acompañamiento son elásticos y van salteados en salsa de soja picante con chorizo, mostaza encurtida y cebolleta."
+        ],
+        "fr": [
+          "Le steak kalbi est tendre, enrobé d'une marinade légèrement sucrée et servi sur du kimchi grillé.",
+          "Il arrive saignant à point, avec de nettes marques de grill et du grillé.",
+          "Les gâteaux de riz en accompagnement sont élastiques, sautés dans une sauce soja pimentée avec chorizo, moutarde brune marinée et cébette."
+        ],
+        "it": [
+          "La bistecca kalbi è tenera, con una marinata leggermente dolce, servita su kimchi grigliato.",
+          "Arriva al sangue-media cottura, con segni di griglia e bruciature ben marcati.",
+          "I tortini di riso di contorno sono gommosi, saltati in salsa di soia piccante con chorizo, senape in salamoia e cipollotto."
+        ],
+        "pt-BR": [
+          "O bife kalbi é macio, com marinada levemente doce, servido sobre kimchi grelhado.",
+          "Vem ao ponto para malpassado, com marcas de grelha e tostado bem visíveis.",
+          "Os bolinhos de arroz do acompanhamento são elásticos, envolvidos em shoyu picante com chouriço, folhas de mostarda em conserva e cebolinha."
+        ],
+        "de": [
+          "Das Kalbi-Steak ist zart, leicht süß mariniert und liegt auf gegrilltem Kimchi.",
+          "Es kommt medium rare, mit deutlichen Grillstreifen und Röstspuren.",
+          "Die Reiskuchen als Beilage sind zäh-elastisch, in scharfer Sojasoße mit Chorizo, eingelegtem Senfkohl und Frühlingszwiebeln geschwenkt."
+        ],
+        "ru": [
+          "Стейк кальби нежный, в слегка сладком маринаде, подаётся на жареном кимчи.",
+          "Подаётся средней прожарки с кровью, с чёткими следами решётки и подпалинами.",
+          "Рисовые клёцки на гарнир упругие, перемешаны в остром соевом соусе с чоризо, маринованной горчицей и зелёным луком."
+        ],
+        "cs": [
+          "Steak kalbi je měkký, v lehce sladké marinádě a podává se na grilovaném kimči.",
+          "Je propečený na medium rare, s výraznými stopami grilu a opálením.",
+          "Rýžové koláčky jako příloha jsou žvýkavé, promíchané v pikantní sójové omáčce s chorizem, nakládanou hořčicí a jarní cibulkou."
+        ],
+        "pl": [
+          "Stek kalbi jest kruchy, w lekko słodkiej marynacie, podany na grillowanym kimchi.",
+          "Podawany jest medium rare, z wyraźnymi śladami rusztu i przypieczeniem.",
+          "Kluski ryżowe na boku są sprężyste, wymieszane w pikantnym sosie sojowym z chorizo, marynowaną gorczycą i dymką."
+        ],
+        "el": [
+          "Η μπριζόλα καλμπί είναι τρυφερή, με ελαφρώς γλυκιά μαρινάδα, και σερβίρεται πάνω σε ψητό κίμτσι.",
+          "Έρχεται μέτρια προς λίγο ψημένη, με έντονα σημάδια σχάρας και καψάλισμα.",
+          "Τα ρυζοκέικ της γαρνιτούρας είναι μαστιχωτά, ανακατεμένα σε πικάντικη σάλτσα σόγιας με τσορίθο, τουρσί μουσταρδόφυλλα και φρέσκο κρεμμύδι."
+        ],
+        "tr": [
+          "Kalbi biftek yumuşaktır, hafif tatlı bir marinatla kaplanır ve ızgara kimçi üzerinde gelir.",
+          "Az-orta pişmiş gelir; ızgara izleri ve kızarması belirgindir.",
+          "Yanında gelen pirinç keki dişe gelir; acılı soya sosunda chorizo, hardal yaprağı turşusu ve yeşil soğanla karıştırılır."
+        ],
+        "nl": [
+          "De kalbisteak is mals, licht zoet gemarineerd en ligt op gegrilde kimchi.",
+          "Hij komt medium rare, met duidelijke grillstrepen en aangebrande randjes.",
+          "De rijstcakejes als bijgerecht zijn taai, omgeschept in pittige sojasaus met chorizo, ingelegde mosterdbladeren en lente-ui."
+        ],
+        "da": [
+          "Kalbi-steaken er mør, let sødt marineret og serveres på grillet kimchi.",
+          "Den kommer medium rare med tydelige grillstriber og ristning.",
+          "Riskagerne ved siden af er seje, vendt i stærk sojasauce med chorizo, syltede sennepsblade og forårsløg."
+        ],
+        "nb": [
+          "Kalbi-biffen er mør, lett søtt marinert og serveres på grillet kimchi.",
+          "Den kommer medium rare med tydelige grillstriper og svidd overflate.",
+          "Riskakene ved siden av er seige, vendt i sterk soyasaus med chorizo, syltede sennepsblader og vårløk."
+        ],
+        "sv": [
+          "Kalbibiffen är mör, lätt sött marinerad och serveras på grillad kimchi.",
+          "Den kommer medium rare med tydliga grillränder och stekyta.",
+          "Riskakorna vid sidan av är sega, vända i het sojasås med chorizo, inlagda senapsblad och salladslök."
+        ],
+        "fi": [
+          "Kalbi-pihvi on mureaa, makeahkoon marinadiin kääritty ja tarjoillaan grillatun kimchin päällä.",
+          "Se tulee medium rarena, ja grilliraidat ja paahtuneet kohdat erottuvat selvästi.",
+          "Lisukkeena tulevat riisikakut ovat sitkeitä, ja ne on sekoitettu tuliseen soijakastikkeeseen chorizon, säilöttyjen sinapinlehtien ja kevätsipulin kanssa."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/joule",
+        "https://seattle.eater.com/maps/best-seattle-restaurants-38"
+      ]
+    },
+    {
+      "id": "seattle-oriental-mart",
+      "language": "en",
+      "name": {
+        "en": "Oriental Mart",
+        "ko": "오리엔탈 마트"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "필리핀 요리",
+        "en": "Filipino",
+        "ja": "フィリピン料理",
+        "zh-Hans": "菲律宾菜",
+        "zh-Hant": "菲律賓菜",
+        "th": "อาหารฟิลิปปินส์",
+        "vi": "Món Philippines",
+        "id": "Masakan Filipina",
+        "es": "Cocina filipina",
+        "fr": "Cuisine philippine",
+        "it": "Cucina filippina",
+        "pt-BR": "Culinária filipina",
+        "de": "Philippinische Küche",
+        "ru": "Филиппинская кухня",
+        "cs": "Filipínská kuchyně",
+        "pl": "Kuchnia filipińska",
+        "el": "Φιλιππινέζικη κουζίνα",
+        "tr": "Filipin mutfağı",
+        "nl": "Filipijnse keuken",
+        "da": "Filippinsk køkken",
+        "nb": "Filippinsk mat",
+        "sv": "Filippinskt kök",
+        "fi": "Filippiiniläinen keittiö"
+      },
+      "signature": {
+        "ko": "롱가니사",
+        "en": "Longanisa",
+        "ja": "ロンガニーサ",
+        "zh-Hans": "菲式甜香肠（longanisa）",
+        "zh-Hant": "菲式甜香腸（longanisa）",
+        "th": "ลองกานิซา",
+        "vi": "Xúc xích longanisa",
+        "id": "Longganisa",
+        "es": "Longaniza filipina",
+        "fr": "Longanisa",
+        "it": "Longanisa",
+        "pt-BR": "Longanisa",
+        "de": "Longanisa",
+        "ru": "Лонганиса",
+        "cs": "Longanisa",
+        "pl": "Longanisa",
+        "el": "Λονγκανίσα",
+        "tr": "Longanisa",
+        "nl": "Longanisa",
+        "da": "Longanisa",
+        "nb": "Longanisa",
+        "sv": "Longanisa",
+        "fi": "Longanisa"
+      },
+      "symbol": "fork.knife",
+      "address": "1506 Pike Pl #509, Seattle, WA 98101",
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "돼지고기 아도보는 천천히 익힌 고기가 새콤하고, 밥이 조림 국물에 젖어 나온다.",
+          "롱가니사는 속이 진하고 부슬부슬한 염장 고기다.",
+          "룸피아는 가늘고 바삭하며 아주 뜨겁게 나오고, 달콤한 칠리소스에 찍어 먹는다."
+        ],
+        "en": [
+          "The pork adobo is tangy, slow-cooked meat, and the rice comes soaked in the braising liquid.",
+          "The longanisa gives way to rich, crumbly cured meat.",
+          "The lumpia are skinny, crunchy and piping hot, dipped in sweet chili sauce."
+        ],
+        "ja": [
+          "ポークアドボはじっくり煮た肉に酸味があり、ご飯は煮汁を吸った状態で出てくる。",
+          "ロンガニーサは、中身が濃厚でほろほろとした塩漬け肉だ。",
+          "ルンピアは細くてカリッとしており、熱々で出され、スイートチリソースにつけて食べる。"
+        ],
+        "zh-Hans": [
+          "猪肉阿斗波是慢炖的肉，带着酸香，米饭浸着炖汁端上来。",
+          "longanisa 香肠内里是浓郁、松散的腌肉。",
+          "春卷（lumpia）细长酥脆、热气腾腾，蘸甜辣酱吃。"
+        ],
+        "zh-Hant": [
+          "豬肉阿斗波是慢燉的肉，帶著酸香，米飯浸著燉汁端上來。",
+          "longanisa 香腸內裡是濃郁、鬆散的醃肉。",
+          "春捲（lumpia）細長酥脆、熱騰騰，沾甜辣醬吃。"
+        ],
+        "th": [
+          "อะโดโบหมูเป็นเนื้อตุ๋นช้า ๆ รสเปรี้ยว ข้าวที่มาด้วยชุ่มน้ำตุ๋น",
+          "ลองกานิซาข้างในเป็นเนื้อหมักเกลือที่เข้มข้นและร่วนซุย",
+          "ลุมเปียเส้นเล็ก กรอบ ร้อนจัด จิ้มซอสพริกหวาน"
+        ],
+        "vi": [
+          "Adobo heo là thịt hầm chậm có vị chua, cơm thấm nước hầm.",
+          "Bên trong longanisa là thịt ướp muối đậm đà, tơi bở.",
+          "Chả giò lumpia mảnh, giòn và nóng hổi, chấm tương ớt ngọt."
+        ],
+        "id": [
+          "Adobo babinya berupa daging yang dimasak perlahan dengan rasa asam, nasinya meresap kuah rebusan.",
+          "Longganisa-nya berisi daging awetan yang gurih dan remah.",
+          "Lumpia-nya ramping, renyah, dan panas mengepul, dicocol saus sambal manis."
+        ],
+        "es": [
+          "El adobo de cerdo es carne cocinada a fuego lento y ácida, y el arroz llega empapado en el jugo del guiso.",
+          "La longaniza se abre en una carne curada intensa y desmenuzable.",
+          "Los lumpia son finos, crujientes y llegan ardiendo, para mojar en salsa de chile dulce."
+        ],
+        "fr": [
+          "L'adobo de porc est une viande mijotée, acidulée, et le riz arrive imbibé du jus de braisage.",
+          "La longanisa révèle une viande salaisonnée riche et friable.",
+          "Les lumpia sont fins, croustillants et brûlants, à tremper dans une sauce chili douce."
+        ],
+        "it": [
+          "L'adobo di maiale è carne cotta lentamente e acidula, e il riso arriva imbevuto del sugo di brasatura.",
+          "La longanisa si apre in una carne stagionata ricca e friabile.",
+          "I lumpia sono sottili, croccanti e bollenti, da intingere nella salsa chili dolce."
+        ],
+        "pt-BR": [
+          "O adobo de porco é carne cozida lentamente, azedinha, e o arroz vem encharcado no caldo do cozido.",
+          "A longanisa revela uma carne curada intensa e esfarelada.",
+          "Os lumpia são finos, crocantes e pelando, para mergulhar no molho de pimenta doce."
+        ],
+        "de": [
+          "Das Schweine-Adobo ist langsam geschmortes, säuerliches Fleisch, der Reis kommt mit Schmorfond getränkt.",
+          "Die Longanisa gibt ein reichhaltiges, krümeliges Pökelfleisch frei.",
+          "Die Lumpia sind dünn, knusprig und kochend heiß und werden in süße Chilisoße getunkt."
+        ],
+        "ru": [
+          "Свиное адобо — медленно тушёное мясо с кислинкой, а рис подаётся пропитанным соусом от тушения.",
+          "Внутри лонганисы — насыщенное рассыпчатое вяленое мясо.",
+          "Лумпия тонкие, хрустящие и обжигающе горячие, их макают в сладкий соус чили."
+        ],
+        "cs": [
+          "Vepřové adobo je pomalu dušené maso s kyselostí a rýže přichází nasáklá výpekem.",
+          "Longanisa skrývá syté, drobivé uzené maso.",
+          "Lumpia jsou tenké, křupavé a horké, namáčejí se do sladké chilli omáčky."
+        ],
+        "pl": [
+          "Wieprzowe adobo to wolno duszone, kwaskowe mięso, a ryż przychodzi nasączony sosem z duszenia.",
+          "Longanisa kryje treściwe, kruche peklowane mięso.",
+          "Lumpia są cienkie, chrupiące i gorące, macza się je w słodkim sosie chili."
+        ],
+        "el": [
+          "Το χοιρινό αντόμπο είναι κρέας σιγομαγειρεμένο με ξινή νότα, και το ρύζι έρχεται ποτισμένο με το ζουμί του.",
+          "Η λονγκανίσα κρύβει πλούσιο, θρυμματιστό αλίπαστο κρέας.",
+          "Τα λούμπια είναι λεπτά, τραγανά και καυτά, και βουτιούνται σε γλυκιά σάλτσα τσίλι."
+        ],
+        "tr": [
+          "Domuz adobo yavaş pişmiş, ekşimsi bir ettir; pilav da pişirme suyunu çekmiş gelir.",
+          "Longanisanın içi zengin, ufalanan kür edilmiş ettir.",
+          "Lumpialar ince, çıtır ve buram buram sıcaktır; tatlı biber sosuna batırılır."
+        ],
+        "nl": [
+          "De varkensadobo is langzaam gegaard, friszuur vlees en de rijst komt doordrenkt met het stoofvocht.",
+          "De longanisa onthult rijk, kruimelig gepekeld vlees.",
+          "De lumpia zijn dun, knapperig en gloeiend heet, om in zoete chilisaus te dopen."
+        ],
+        "da": [
+          "Svine-adoboen er langtidskogt, syrligt kød, og risen kommer gennemvædet af braiseringssky.",
+          "Longanisaen gemmer på fyldigt, smuldrende saltet kød.",
+          "Lumpiaerne er tynde, sprøde og rygende varme og dyppes i sød chilisauce."
+        ],
+        "nb": [
+          "Svine-adoboen er langtidskokt, syrlig kjøtt, og risen kommer gjennomtrukket av kraften.",
+          "Longanisaen skjuler fyldig, smuldrende saltet kjøtt.",
+          "Lumpiaene er tynne, sprø og rykende varme og dyppes i søt chilisaus."
+        ],
+        "sv": [
+          "Fläskadobon är långkokt, syrligt kött, och riset kommer genomdränkt av skyn.",
+          "Longanisan döljer fylligt, smuligt saltat kött.",
+          "Lumpian är tunna, krispiga och rykande heta och doppas i söt chilisås."
+        ],
+        "fi": [
+          "Porsasadobo on hitaasti haudutettua, kirpeää lihaa, ja riisi tulee haudutusliemen kyllästämänä.",
+          "Longanisan sisältä paljastuu täyteläistä, murenevaa suolattua lihaa.",
+          "Lumpiat ovat ohuita, rapeita ja tulikuumia, ja ne dipataan makeaan chilikastikkeeseen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/oriental-mart",
+        "https://seattle.eater.com/maps/best-seattle-restaurants-38",
+        "https://www.theinfatuation.com/seattle/guides/first-timers-best-restaurants-bars-in-seattle"
+      ]
+    },
+    {
+      "id": "seattle-billiard-hoang",
+      "language": "en",
+      "name": {
+        "en": "Billiard Hoang",
+        "ko": "빌리어드 호앙"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "베트남 요리",
+        "en": "Vietnamese",
+        "ja": "ベトナム料理",
+        "zh-Hans": "越南菜",
+        "zh-Hant": "越南菜",
+        "th": "อาหารเวียดนาม",
+        "vi": "Món Việt",
+        "id": "Masakan Vietnam",
+        "es": "Cocina vietnamita",
+        "fr": "Cuisine vietnamienne",
+        "it": "Cucina vietnamita",
+        "pt-BR": "Culinária vietnamita",
+        "de": "Vietnamesische Küche",
+        "ru": "Вьетнамская кухня",
+        "cs": "Vietnamská kuchyně",
+        "pl": "Kuchnia wietnamska",
+        "el": "Βιετναμέζικη κουζίνα",
+        "tr": "Vietnam mutfağı",
+        "nl": "Vietnamese keuken",
+        "da": "Vietnamesisk køkken",
+        "nb": "Vietnamesisk mat",
+        "sv": "Vietnamesiskt kök",
+        "fi": "Vietnamilainen keittiö"
+      },
+      "signature": {
+        "ko": "피시소스 닭날개",
+        "en": "Fish sauce wings",
+        "ja": "ヌクマム手羽",
+        "zh-Hans": "鱼露鸡翅",
+        "zh-Hant": "魚露雞翅",
+        "th": "ปีกไก่น้ำปลา",
+        "vi": "Cánh gà chiên nước mắm",
+        "id": "Sayap ayam saus ikan",
+        "es": "Alitas con salsa de pescado",
+        "fr": "Ailes de poulet au nuoc-mâm",
+        "it": "Alette alla salsa di pesce",
+        "pt-BR": "Asinhas com molho de peixe",
+        "de": "Chickenwings mit Fischsoße",
+        "ru": "Крылышки с рыбным соусом",
+        "cs": "Křidélka s rybí omáčkou",
+        "pl": "Skrzydełka w sosie rybnym",
+        "el": "Φτερούγες με σάλτσα ψαριού",
+        "tr": "Balık soslu kanat",
+        "nl": "Kippenvleugels met vissaus",
+        "da": "Kyllingevinger med fiskesauce",
+        "nb": "Kyllingvinger med fiskesaus",
+        "sv": "Kycklingvingar med fisksås",
+        "fi": "Kalakastikesiivet"
+      },
+      "symbol": "fork.knife",
+      "address": "3220 S Hudson St, Seattle, WA 98118",
+      "latitude": 47.5573095,
+      "longitude": -122.290149,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "피시소스 닭날개는 윤기가 흐르고 달면서 짭짤하다.",
+          "튀김옷 없이 옥수수 전분만 살짝 뿌려도 바삭함이 강하다.",
+          "레몬그라스 닭고기 쌀국수 비빔은 탱탱한 면에 촉촉한 닭고기, 허브 · 땅콩 · 새콤한 무를 올린다."
+        ],
+        "en": [
+          "The fish sauce wings are glossy, sweet and salty.",
+          "There is no batter, yet a shake of cornstarch gives them a strong crunch.",
+          "The lemongrass chicken vermicelli bowl has bouncy rice noodles, juicy chicken, fresh herbs, peanuts and tangy daikon."
+        ],
+        "ja": [
+          "ヌクマム手羽はつややかで、甘じょっぱい。",
+          "衣はなく、コーンスターチをまぶすだけでもしっかりカリッとしている。",
+          "レモングラスチキンのブンは、弾力のある米麺にジューシーな鶏肉、ハーブ、ピーナッツ、酸味のある大根がのる。"
+        ],
+        "zh-Hans": [
+          "鱼露鸡翅油亮，咸中带甜。",
+          "没有挂糊，只撒一点玉米淀粉，却非常酥脆。",
+          "香茅鸡米线碗里有弹牙的米粉、多汁的鸡肉、新鲜香草、花生和酸萝卜。"
+        ],
+        "zh-Hant": [
+          "魚露雞翅油亮，鹹中帶甜。",
+          "沒有裹粉漿，只撒一點玉米澱粉，卻非常酥脆。",
+          "香茅雞米線碗裡有彈牙的米粉、多汁的雞肉、新鮮香草、花生和酸蘿蔔。"
+        ],
+        "th": [
+          "ปีกไก่น้ำปลาเงาวาว รสหวานเค็ม",
+          "ไม่มีแป้งชุบ แค่โรยแป้งข้าวโพดเล็กน้อยก็กรอบมาก",
+          "บุ๋นไก่ตะไคร้มีเส้นหมี่เด้ง ไก่ฉ่ำ สมุนไพรสด ถั่วลิสง และหัวไชเท้าเปรี้ยว"
+        ],
+        "vi": [
+          "Cánh gà nước mắm bóng lẩy, vừa ngọt vừa mặn.",
+          "Không có lớp bột chiên, chỉ rắc chút bột bắp mà vẫn giòn rụm.",
+          "Bún gà sả có sợi bún dai, thịt gà mọng nước, rau thơm, đậu phộng và củ cải chua."
+        ],
+        "id": [
+          "Sayap ayam saus ikannya mengilap, manis sekaligus asin.",
+          "Tanpa tepung balutan, hanya taburan maizena, tetapi tetap sangat renyah.",
+          "Mangkuk bihun ayam serai berisi bihun kenyal, ayam juicy, herba segar, kacang, dan lobak asam."
+        ],
+        "es": [
+          "Las alitas con salsa de pescado son brillantes, dulces y saladas.",
+          "No llevan rebozado, pero un toque de maicena las deja muy crujientes.",
+          "El bol de fideos de arroz con pollo a la hierba limón lleva fideos elásticos, pollo jugoso, hierbas frescas, cacahuetes y rábano encurtido ácido."
+        ],
+        "fr": [
+          "Les ailes au nuoc-mâm sont laquées, sucrées et salées.",
+          "Pas de panure, mais une pincée de fécule de maïs les rend très croustillantes.",
+          "Le bol de vermicelles au poulet citronnelle réunit des nouilles de riz élastiques, du poulet juteux, des herbes fraîches, des cacahuètes et du daikon acidulé."
+        ],
+        "it": [
+          "Le alette alla salsa di pesce sono lucide, dolci e salate.",
+          "Niente pastella, ma una spolverata di amido di mais le rende molto croccanti.",
+          "La ciotola di vermicelli con pollo alla citronella ha spaghetti di riso elastici, pollo succoso, erbe fresche, arachidi e daikon acidulo."
+        ],
+        "pt-BR": [
+          "As asinhas com molho de peixe são brilhantes, doces e salgadas.",
+          "Não há empanado, mas um pouco de amido de milho as deixa bem crocantes.",
+          "A tigela de aletria de arroz com frango ao capim-limão traz macarrão elástico, frango suculento, ervas frescas, amendoim e nabo azedinho."
+        ],
+        "de": [
+          "Die Fischsoßen-Wings glänzen und schmecken süß-salzig.",
+          "Es gibt keine Panade, doch etwas Maisstärke macht sie sehr knusprig.",
+          "Die Zitronengras-Hähnchen-Bowl hat federnde Reisnudeln, saftiges Hähnchen, frische Kräuter, Erdnüsse und säuerlichen Daikon."
+        ],
+        "ru": [
+          "Крылышки с рыбным соусом глянцевые, сладко-солёные.",
+          "Кляра нет, но щепотка кукурузного крахмала делает их очень хрустящими.",
+          "В миске с рисовой вермишелью и курицей с лемонграссом — упругая лапша, сочная курица, свежая зелень, арахис и кисловатый дайкон."
+        ],
+        "cs": [
+          "Křidélka s rybí omáčkou jsou lesklá, sladká i slaná.",
+          "Nemají těstíčko, ale trocha kukuřičného škrobu jim dodá výraznou křupavost.",
+          "Miska s rýžovými nudlemi a kuřetem s citronovou trávou má pružné nudle, šťavnaté kuře, čerstvé bylinky, arašídy a nakyslé daikon."
+        ],
+        "pl": [
+          "Skrzydełka w sosie rybnym są lśniące, słodko-słone.",
+          "Nie ma panierki, ale odrobina skrobi kukurydzianej daje mocną chrupkość.",
+          "Miska z makaronem ryżowym i kurczakiem z trawą cytrynową ma sprężysty makaron, soczystego kurczaka, świeże zioła, orzeszki i kwaskową rzodkiew."
+        ],
+        "el": [
+          "Οι φτερούγες με σάλτσα ψαριού γυαλίζουν και είναι γλυκές και αλμυρές.",
+          "Δεν έχουν κουρκούτι, αλλά λίγο κορν φλάουρ τις κάνει πολύ τραγανές.",
+          "Το μπολ με ρυζοφίδες και κοτόπουλο λεμονόχορτου έχει ελαστικά νουντλς, ζουμερό κοτόπουλο, φρέσκα μυρωδικά, φιστίκια και ξινό ντάικον."
+        ],
+        "tr": [
+          "Balık soslu kanatlar parlak, tatlı ve tuzludur.",
+          "Kaplama hamuru yoktur ama biraz mısır nişastası onları epey çıtır yapar.",
+          "Limon otlu tavuklu pirinç eriştesi kâsesinde esnek erişte, sulu tavuk, taze otlar, yer fıstığı ve ekşimsi daikon vardır."
+        ],
+        "nl": [
+          "De vissausvleugels glanzen en zijn zoet en zout.",
+          "Er zit geen beslag omheen, maar een beetje maïszetmeel maakt ze flink knapperig.",
+          "De citroengras-kip-vermicellibowl heeft verende rijstnoedels, sappige kip, verse kruiden, pinda's en friszure daikon."
+        ],
+        "da": [
+          "Fiskesaucevingerne er blanke, søde og salte.",
+          "Der er ingen dej, men lidt majsstivelse giver dem et kraftigt knas.",
+          "Skålen med risnudler og citrongræskylling har spændstige nudler, saftig kylling, friske urter, peanuts og syrlig daikon."
+        ],
+        "nb": [
+          "Fiskesausvingene er blanke, søte og salte.",
+          "Det er ingen røre, men litt maisstivelse gir dem kraftig knas.",
+          "Bollen med risnudler og sitrongresskylling har spenstige nudler, saftig kylling, friske urter, peanøtter og syrlig daikon."
+        ],
+        "sv": [
+          "Fisksåsvingarna är blanka, söta och salta.",
+          "Det finns ingen smet, men lite majsstärkelse ger dem ordentligt knaster.",
+          "Skålen med risnudlar och citrongräskyckling har spänstiga nudlar, saftig kyckling, färska örter, jordnötter och syrlig daikon."
+        ],
+        "fi": [
+          "Kalakastikesiivet ovat kiiltäviä, makeita ja suolaisia.",
+          "Taikinakuorta ei ole, mutta ripaus maissitärkkelystä tekee niistä hyvin rapeita.",
+          "Sitruunaruoho-kana-riisinuudelikulhossa on joustavia nuudeleita, mehevää kanaa, tuoreita yrttejä, maapähkinöitä ja kirpeää daikonia."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/billiard-hoang",
+        "https://seattle.eater.com/maps/best-seattle-restaurants-38",
+        "https://www.theinfatuation.com/seattle/guides/best-restaurants-seattle"
+      ]
+    },
+    {
+      "id": "seattle-un-bien",
+      "language": "en",
+      "name": {
+        "en": "Un Bien",
+        "ko": "운 비엔"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "카리브식 샌드위치",
+        "en": "Caribbean sandwiches",
+        "ja": "カリブ風サンドイッチ",
+        "zh-Hans": "加勒比风味三明治",
+        "zh-Hant": "加勒比風味三明治",
+        "th": "แซนด์วิชสไตล์แคริบเบียน",
+        "vi": "Bánh mì kẹp kiểu Caribe",
+        "id": "Sandwich ala Karibia",
+        "es": "Sándwiches caribeños",
+        "fr": "Sandwichs caribéens",
+        "it": "Panini caraibici",
+        "pt-BR": "Sanduíches caribenhos",
+        "de": "Karibische Sandwiches",
+        "ru": "Карибские сэндвичи",
+        "cs": "Karibské sendviče",
+        "pl": "Karaibskie kanapki",
+        "el": "Σάντουιτς της Καραϊβικής",
+        "tr": "Karayip usulü sandviç",
+        "nl": "Caribische sandwiches",
+        "da": "Caribiske sandwiches",
+        "nb": "Karibiske smørbrød",
+        "sv": "Karibiska smörgåsar",
+        "fi": "Karibialaiset voileivät"
+      },
+      "signature": {
+        "ko": "카리브식 로스트 포크 샌드위치",
+        "en": "Caribbean roast pork sandwich",
+        "ja": "カリビアン・ローストポークサンド",
+        "zh-Hans": "加勒比烤猪肉三明治",
+        "zh-Hant": "加勒比烤豬肉三明治",
+        "th": "แซนด์วิชหมูอบแคริบเบียน",
+        "vi": "Bánh mì kẹp heo quay Caribe",
+        "id": "Sandwich babi panggang Karibia",
+        "es": "Sándwich de cerdo asado caribeño",
+        "fr": "Sandwich au porc rôti caribéen",
+        "it": "Panino al maiale arrosto caraibico",
+        "pt-BR": "Sanduíche de porco assado caribenho",
+        "de": "Karibisches Schweinebraten-Sandwich",
+        "ru": "Сэндвич с карибской запечённой свининой",
+        "cs": "Sendvič s karibskou pečenou vepřovou",
+        "pl": "Kanapka z karaibską pieczoną wieprzowiną",
+        "el": "Σάντουιτς με χοιρινό ψητό της Καραϊβικής",
+        "tr": "Karayip usulü fırın domuz sandviç",
+        "nl": "Caribisch broodje geroosterd varkensvlees",
+        "da": "Caribisk sandwich med flæskesteg",
+        "nb": "Karibisk smørbrød med svinestek",
+        "sv": "Karibisk smörgås med fläskstek",
+        "fi": "Karibialainen porsaanpaistivoileipä"
+      },
+      "symbol": "fork.knife",
+      "address": "7302 1/2 15th Ave NW, Seattle, WA 98117",
+      "latitude": 47.6816817,
+      "longitude": -122.3765239,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "천천히 익힌 돼지고기에 달고 새콤한 양념이 흥건히 배어 있다.",
+          "구운 바게트에 달큰하게 구운 양파, 향신료 아이올리, 아삭한 로메인, 고수, 할라페뇨 절임을 얹는다.",
+          "곁들이는 검은콩은 월계수 향이 나고 살짝 달다."
+        ],
+        "en": [
+          "The slow-cooked pork drips with a sweet, tangy marinade.",
+          "It sits on a toasted baguette with sweet grilled onions, spiced aioli, crunchy romaine, cilantro and pickled jalapeño.",
+          "The black beans on the side smell of bay leaf and are just a little sweet."
+        ],
+        "ja": [
+          "じっくり火を入れた豚肉に、甘酸っぱいマリネ液がたっぷりしみている。",
+          "トーストしたバゲットに、甘く焼いた玉ねぎ、スパイスの効いたアイオリ、シャキッとしたロメイン、パクチー、ハラペーニョの酢漬けを重ねる。",
+          "付け合わせの黒豆はローリエの香りがし、ほんの少し甘い。"
+        ],
+        "zh-Hans": [
+          "慢烤猪肉浸满酸甜的腌汁，汁水淋漓。",
+          "烤过的法棍里夹着甜香的烤洋葱、香料蒜泥蛋黄酱、爽脆的罗马生菜、香菜和腌墨西哥辣椒。",
+          "配菜黑豆带月桂叶香气，略带甜味。"
+        ],
+        "zh-Hant": [
+          "慢烤豬肉浸滿酸甜的醃汁，汁水淋漓。",
+          "烤過的法棍裡夾著甜香的烤洋蔥、香料蒜味蛋黃醬、爽脆的蘿蔓生菜、香菜和醃墨西哥辣椒。",
+          "配菜黑豆帶月桂葉香氣，略帶甜味。"
+        ],
+        "th": [
+          "หมูที่ปรุงช้า ๆ ชุ่มด้วยซอสหมักรสหวานอมเปรี้ยว",
+          "วางบนบาแก็ตปิ้ง พร้อมหอมใหญ่ย่างหวาน ไอโอลีใส่เครื่องเทศ ผักโรเมนกรอบ ผักชี และพริกฮาลาปิโนดอง",
+          "ถั่วดำเครื่องเคียงมีกลิ่นใบกระวานและหวานนิด ๆ"
+        ],
+        "vi": [
+          "Thịt heo nấu chậm đẫm nước ướp ngọt và chua.",
+          "Kẹp trong bánh mì baguette nướng với hành tây nướng ngọt, sốt aioli gia vị, xà lách romaine giòn, ngò và ớt jalapeño ngâm.",
+          "Đậu đen ăn kèm thơm mùi lá nguyệt quế và hơi ngọt."
+        ],
+        "id": [
+          "Daging babi yang dimasak perlahan basah oleh marinade manis dan asam.",
+          "Disajikan di baguette panggang dengan bawang bombai bakar yang manis, aioli berempah, selada romaine renyah, ketumbar, dan jalapeño acar.",
+          "Kacang hitam pendampingnya harum daun salam Eropa dan sedikit manis."
+        ],
+        "es": [
+          "El cerdo cocinado a fuego lento rezuma un adobo dulce y ácido.",
+          "Va en una baguette tostada con cebolla asada dulce, alioli especiado, lechuga romana crujiente, cilantro y jalapeño encurtido.",
+          "Los frijoles negros de acompañamiento huelen a laurel y son apenas dulces."
+        ],
+        "fr": [
+          "Le porc cuit lentement ruisselle d'une marinade sucrée et acidulée.",
+          "Il est servi dans une baguette grillée avec des oignons grillés sucrés, un aïoli épicé, de la romaine croquante, de la coriandre et du jalapeño mariné.",
+          "Les haricots noirs en accompagnement sentent le laurier et sont à peine sucrés."
+        ],
+        "it": [
+          "Il maiale cotto lentamente gronda di una marinata dolce e acidula.",
+          "Sta in una baguette tostata con cipolle grigliate dolci, aioli speziata, lattuga romana croccante, coriandolo e jalapeño sottaceto.",
+          "I fagioli neri di contorno profumano di alloro e sono appena dolci."
+        ],
+        "pt-BR": [
+          "O porco cozido lentamente pinga uma marinada doce e azedinha.",
+          "Vem numa baguete tostada com cebola grelhada adocicada, aioli temperado, alface-romana crocante, coentro e jalapeño em conserva.",
+          "O feijão-preto do acompanhamento tem aroma de louro e é levemente doce."
+        ],
+        "de": [
+          "Das langsam gegarte Schweinefleisch trieft vor süß-säuerlicher Marinade.",
+          "Es liegt auf einem gerösteten Baguette mit süßen gegrillten Zwiebeln, gewürzter Aioli, knackigem Romanasalat, Koriander und eingelegten Jalapeños.",
+          "Die schwarzen Bohnen als Beilage duften nach Lorbeer und sind leicht süß."
+        ],
+        "ru": [
+          "Медленно приготовленная свинина истекает сладко-кислым маринадом.",
+          "Всё это — в поджаренном багете со сладким жареным луком, пряным айоли, хрустящим ромэном, кинзой и маринованным халапеньо.",
+          "Чёрная фасоль на гарнир пахнет лавровым листом и чуть сладкая."
+        ],
+        "cs": [
+          "Pomalu pečená vepřová je prosáklá sladkou, nakyslou marinádou.",
+          "Je v opečené bagetě se sladkou grilovanou cibulí, kořeněným aioli, křupavým římským salátem, koriandrem a nakládaným jalapeñem.",
+          "Černé fazole jako příloha voní bobkovým listem a jsou jen lehce sladké."
+        ],
+        "pl": [
+          "Wolno pieczona wieprzowina ocieka słodko-kwaśną marynatą.",
+          "Trafia do opiekanej bagietki ze słodką grillowaną cebulą, korzennym aioli, chrupiącą sałatą rzymską, kolendrą i marynowanym jalapeño.",
+          "Czarna fasola na boku pachnie liściem laurowym i jest lekko słodka."
+        ],
+        "el": [
+          "Το σιγομαγειρεμένο χοιρινό στάζει γλυκόξινη μαρινάδα.",
+          "Μπαίνει σε φρυγανισμένη μπαγκέτα με γλυκά ψητά κρεμμύδια, πικάντικη αϊολί, τραγανό μαρούλι ρομάνα, κόλιανδρο και τουρσί χαλαπένιο.",
+          "Τα μαύρα φασόλια της γαρνιτούρας μυρίζουν δάφνη και είναι ελαφρώς γλυκά."
+        ],
+        "tr": [
+          "Yavaş pişmiş domuz eti tatlı ve ekşimsi marinatla sırılsıklamdır.",
+          "Kızarmış bagetin içinde tatlı ızgara soğan, baharatlı aioli, çıtır marul, kişniş ve jalapeño turşusuyla gelir.",
+          "Yanındaki siyah fasulye defne kokar ve hafifçe tatlıdır."
+        ],
+        "nl": [
+          "Het langzaam gegaarde varkensvlees druipt van een zoete, friszure marinade.",
+          "Het zit op een geroosterd stokbrood met zoete gegrilde uien, gekruide aioli, knapperige romaine, koriander en ingelegde jalapeño.",
+          "De zwarte bonen als bijgerecht ruiken naar laurier en zijn net iets zoet."
+        ],
+        "da": [
+          "Det langtidstilberedte svinekød drypper af en sød, syrlig marinade.",
+          "Den ligger i en ristet baguette med søde grillede løg, krydret aioli, sprød romaine, koriander og syltet jalapeño.",
+          "De sorte bønner ved siden af dufter af laurbær og er en anelse søde."
+        ],
+        "nb": [
+          "Det langtidstilberedte svinekjøttet drypper av en søt, syrlig marinade.",
+          "Det ligger i en ristet baguette med søte grillede løk, krydret aioli, sprø romanosalat, koriander og syltet jalapeño.",
+          "De svarte bønnene ved siden av dufter av laurbær og er en anelse søte."
+        ],
+        "sv": [
+          "Det långkokta fläsket dryper av en söt, syrlig marinad.",
+          "Det ligger i en rostad baguette med söt grillad lök, kryddig aioli, krispig romansallad, koriander och inlagd jalapeño.",
+          "De svarta bönorna vid sidan av doftar lagerblad och är en aning söta."
+        ],
+        "fi": [
+          "Hitaasti kypsennetystä porsaasta valuu makeaa ja kirpeää marinadia.",
+          "Se on paahdetussa patongissa makeiden grillattujen sipulien, maustetun aiolin, rapean roomansalaatin, korianterin ja säilötyn jalapeñon kanssa.",
+          "Lisukkeena tarjottavat mustat pavut tuoksuvat laakerilta ja ovat aavistuksen makeita."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/un-bien",
+        "https://seattle.eater.com/maps/best-seattle-restaurants-38"
+      ]
+    },
+    {
+      "id": "seattle-the-walrus-and-the-carpenter",
+      "language": "en",
+      "name": {
+        "en": "The Walrus and the Carpenter",
+        "ko": "더 월러스 앤드 더 카펜터"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "굴 바",
+        "en": "Oyster bar",
+        "ja": "オイスターバー",
+        "zh-Hans": "生蚝吧",
+        "zh-Hant": "生蠔吧",
+        "th": "ออยสเตอร์บาร์",
+        "vi": "Quán hàu",
+        "id": "Bar tiram",
+        "es": "Ostrería",
+        "fr": "Bar à huîtres",
+        "it": "Ostricheria",
+        "pt-BR": "Bar de ostras",
+        "de": "Austernbar",
+        "ru": "Устричный бар",
+        "cs": "Ústřicový bar",
+        "pl": "Bar ostrygowy",
+        "el": "Μπαρ στρειδιών",
+        "tr": "İstiridye barı",
+        "nl": "Oesterbar",
+        "da": "Østersbar",
+        "nb": "Østersbar",
+        "sv": "Ostronbar",
+        "fi": "Osteribaari"
+      },
+      "signature": {
+        "ko": "생굴",
+        "en": "Oysters on the half shell",
+        "ja": "生牡蠣",
+        "zh-Hans": "生蚝",
+        "zh-Hant": "生蠔",
+        "th": "หอยนางรมสด",
+        "vi": "Hàu sống",
+        "id": "Tiram mentah",
+        "es": "Ostras al natural",
+        "fr": "Huîtres crues",
+        "it": "Ostriche crude",
+        "pt-BR": "Ostras frescas",
+        "de": "Rohe Austern",
+        "ru": "Сырые устрицы",
+        "cs": "Syrové ústřice",
+        "pl": "Surowe ostrygi",
+        "el": "Ωμά στρείδια",
+        "tr": "Çiğ istiridye",
+        "nl": "Rauwe oesters",
+        "da": "Rå østers",
+        "nb": "Rå østers",
+        "sv": "Råa ostron",
+        "fi": "Raa'at osterit"
+      },
+      "symbol": "fish.fill",
+      "address": "4743 Ballard Ave NW, Seattle, WA 98107",
+      "latitude": 47.6636067,
+      "longitude": -122.3801366,
+      "family": "seafood",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "생굴에는 샬롯 미뇨네트를 껍데기 안에 부어 먹는다.",
+          "튀긴 굴은 옥수수가루 옷이 바삭하고, 허브 향 고수 아이올리에 찍어 먹는다.",
+          "호밀빵에는 마시멜로 크림처럼 부드럽게 휘핑한 버터를 곁들인다."
+        ],
+        "en": [
+          "Raw oysters are eaten with shallot mignonette poured into the shell.",
+          "The fried oysters have a crisp cornmeal crust and come with herby cilantro aioli for dipping.",
+          "Fresh rye comes with butter whipped to the softness of marshmallow fluff."
+        ],
+        "ja": [
+          "生牡蠣には、エシャロットのミニョネットを殻の中に注いで食べる。",
+          "フライドオイスターはコーンミールの衣がカリッとしており、ハーブ香るパクチーのアイオリにつけて食べる。",
+          "ライ麦パンには、マシュマロクリームのようにふわふわに泡立てたバターが添えられる。"
+        ],
+        "zh-Hans": [
+          "生蚝要把红葱醋汁倒进壳里再吃。",
+          "炸生蚝裹着酥脆的玉米粉外壳，配带香草味的香菜蒜泥蛋黄酱蘸食。",
+          "黑麦面包配上打发得像棉花糖酱一样蓬松的黄油。"
+        ],
+        "zh-Hant": [
+          "生蠔要把紅蔥醋汁倒進殼裡再吃。",
+          "炸生蠔裹著酥脆的玉米粉外殼，配帶香草味的香菜蒜味蛋黃醬沾食。",
+          "黑麥麵包配上打發得像棉花糖醬一樣蓬鬆的奶油。"
+        ],
+        "th": [
+          "หอยนางรมสดกินโดยราดน้ำมิญอเนตหอมแดงลงในเปลือก",
+          "หอยนางรมทอดชุบแป้งข้าวโพดกรอบ จิ้มไอโอลีผักชีกลิ่นสมุนไพร",
+          "ขนมปังไรย์เสิร์ฟคู่เนยตีจนฟูนุ่มเหมือนครีมมาร์ชเมลโลว์"
+        ],
+        "vi": [
+          "Hàu sống được ăn với sốt mignonette hẹ tây rưới vào vỏ.",
+          "Hàu chiên có lớp áo bột ngô giòn, chấm sốt aioli ngò thơm thảo mộc.",
+          "Bánh mì lúa mạch đen ăn kèm bơ đánh bông mềm như kem marshmallow."
+        ],
+        "id": [
+          "Tiram mentah dimakan dengan mignonette bawang merah yang dituang ke cangkangnya.",
+          "Tiram gorengnya berbalut tepung jagung yang renyah, dicocol aioli ketumbar beraroma herba.",
+          "Roti gandum hitamnya disajikan dengan mentega kocok selembut krim marshmallow."
+        ],
+        "es": [
+          "Las ostras crudas se toman con mignonette de chalota vertida en la concha.",
+          "Las ostras fritas tienen un rebozado crujiente de harina de maíz y se mojan en alioli de cilantro con hierbas.",
+          "El pan de centeno llega con mantequilla batida tan suave como crema de malvavisco."
+        ],
+        "fr": [
+          "Les huîtres crues se mangent avec une mignonnette à l'échalote versée dans la coquille.",
+          "Les huîtres frites ont une croûte croustillante de semoule de maïs et se trempent dans un aïoli herbacé à la coriandre.",
+          "Le pain de seigle s'accompagne d'un beurre fouetté aussi léger qu'une crème de guimauve."
+        ],
+        "it": [
+          "Le ostriche crude si mangiano con una mignonette allo scalogno versata nel guscio.",
+          "Le ostriche fritte hanno una crosta croccante di farina di mais e si intingono in un'aioli al coriandolo alle erbe.",
+          "Il pane di segale arriva con burro montato soffice come crema di marshmallow."
+        ],
+        "pt-BR": [
+          "As ostras cruas são comidas com mignonette de chalota despejada na concha.",
+          "As ostras fritas têm crosta crocante de fubá e vêm com aioli de coentro e ervas para mergulhar.",
+          "O pão de centeio vem com manteiga batida macia como creme de marshmallow."
+        ],
+        "de": [
+          "Rohe Austern isst man mit Schalotten-Mignonette, die in die Schale gegossen wird.",
+          "Die frittierten Austern haben eine knusprige Maismehlkruste und werden in kräuterige Koriander-Aioli getunkt.",
+          "Zum Roggenbrot gibt es Butter, aufgeschlagen so luftig wie Marshmallowcreme."
+        ],
+        "ru": [
+          "Сырые устрицы едят, налив в раковину соус миньонет с шалотом.",
+          "Жареные устрицы в хрустящей кукурузной панировке подают с травяным айоли с кинзой.",
+          "К ржаному хлебу подают масло, взбитое до мягкости зефирного крема."
+        ],
+        "cs": [
+          "Syrové ústřice se jedí s šalotkovou mignonette nalitou do skořápky.",
+          "Smažené ústřice mají křupavou krustu z kukuřičné mouky a namáčejí se do bylinkového koriandrového aioli.",
+          "K žitnému chlebu se podává máslo našlehané do měkkosti marshmallowového krému."
+        ],
+        "pl": [
+          "Surowe ostrygi je się z mignonette z szalotki wlaną do muszli.",
+          "Smażone ostrygi mają chrupiącą panierkę z mąki kukurydzianej i macza się je w ziołowym aioli z kolendrą.",
+          "Do chleba żytniego podaje się masło ubite na puszysto jak krem piankowy."
+        ],
+        "el": [
+          "Τα ωμά στρείδια τρώγονται με μινιονέτ από εσαλότ που ρίχνεται μέσα στο όστρακο.",
+          "Τα τηγανητά στρείδια έχουν τραγανή κρούστα από καλαμποκάλευρο και βουτιούνται σε αϊολί κόλιανδρου με μυρωδικά.",
+          "Το ψωμί σίκαλης συνοδεύεται από βούτυρο χτυπημένο αφράτο σαν κρέμα marshmallow."
+        ],
+        "tr": [
+          "Çiğ istiridyeler kabuğa dökülen arpacık soğanlı mignonette ile yenir.",
+          "Kızarmış istiridyeler çıtır mısır unu kaplamalıdır ve otlu kişniş aiolisine batırılır.",
+          "Çavdar ekmeğinin yanında marshmallow kreması kıvamında çırpılmış tereyağı gelir."
+        ],
+        "nl": [
+          "Rauwe oesters eet je met sjalotten-mignonette die in de schelp wordt gegoten.",
+          "De gefrituurde oesters hebben een knapperig maïsmeelkorstje en gaan in kruidige koriander-aioli.",
+          "Bij het roggebrood hoort boter, luchtig opgeklopt als marshmallowcrème."
+        ],
+        "da": [
+          "Rå østers spises med skalotte-mignonette hældt i skallen.",
+          "De friterede østers har en sprød majsmelsskorpe og dyppes i urteagtig korianderaioli.",
+          "Rugbrødet serveres med smør pisket luftigt som skumfidus-creme."
+        ],
+        "nb": [
+          "Rå østers spises med sjalottløk-mignonette helt i skallet.",
+          "De friterte østersene har sprø maismelskorpe og dyppes i urtete korianderaioli.",
+          "Rugbrødet serveres med smør pisket luftig som marshmallowkrem."
+        ],
+        "sv": [
+          "Råa ostron äts med schalottenlöksmignonette hälld i skalet.",
+          "De friterade ostronen har en krispig majsmjölskorpa och doppas i örtig korianderaioli.",
+          "Rågbrödet serveras med smör vispat luftigt som marshmallowkräm."
+        ],
+        "fi": [
+          "Raa'at osterit syödään kuoreen kaadetun salottisipulimignonetten kanssa.",
+          "Friteeratuissa ostereissa on rapea maissijauhokuori, ja ne dipataan yrttiseen korianteriaioliin.",
+          "Ruisleivän kanssa tulee vaahtokarkkitahnan pehmeäksi vatkattua voita."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/the-walrus-and-the-carpenter",
+        "https://www.seattlemet.com/eat-and-drink/best-seattle-restaurants",
+        "https://www.theinfatuation.com/seattle/guides/first-timers-best-restaurants-bars-in-seattle"
+      ]
+    },
+    {
+      "id": "seattle-the-pink-door",
+      "language": "en",
+      "name": {
+        "en": "The Pink Door",
+        "ko": "더 핑크 도어"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "이탈리아 요리",
+        "en": "Italian",
+        "ja": "イタリア料理",
+        "zh-Hans": "意大利菜",
+        "zh-Hant": "義大利菜",
+        "th": "อาหารอิตาเลียน",
+        "vi": "Món Ý",
+        "id": "Masakan Italia",
+        "es": "Cocina italiana",
+        "fr": "Cuisine italienne",
+        "it": "Cucina italiana",
+        "pt-BR": "Culinária italiana",
+        "de": "Italienische Küche",
+        "ru": "Итальянская кухня",
+        "cs": "Italská kuchyně",
+        "pl": "Kuchnia włoska",
+        "el": "Ιταλική κουζίνα",
+        "tr": "İtalyan mutfağı",
+        "nl": "Italiaanse keuken",
+        "da": "Italiensk køkken",
+        "nb": "Italiensk mat",
+        "sv": "Italienskt kök",
+        "fi": "Italialainen keittiö"
+      },
+      "signature": {
+        "ko": "라자냐",
+        "en": "Lasagna",
+        "ja": "ラザニア",
+        "zh-Hans": "千层面",
+        "zh-Hant": "千層麵",
+        "th": "ลาซานญ่า",
+        "vi": "Lasagna",
+        "id": "Lasagna",
+        "es": "Lasaña",
+        "fr": "Lasagnes",
+        "it": "Lasagne",
+        "pt-BR": "Lasanha",
+        "de": "Lasagne",
+        "ru": "Лазанья",
+        "cs": "Lasagne",
+        "pl": "Lasagne",
+        "el": "Λαζάνια",
+        "tr": "Lazanya",
+        "nl": "Lasagne",
+        "da": "Lasagne",
+        "nb": "Lasagne",
+        "sv": "Lasagne",
+        "fi": "Lasagne"
+      },
+      "symbol": "fork.knife",
+      "address": "1919 Post Alley, Seattle, WA 98101",
+      "latitude": 47.6103875,
+      "longitude": -122.3425312,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "라자냐는 시금치 파스타를 겹겹이 쌓아 보글보글 끓는 채로 나온다.",
+          "베샤멜이 스민 마리나라 소스가 고이고, 그릇 가장자리에 치즈와 면이 노릇하게 눌어붙는다.",
+          "페툰타는 마늘을 문지르고 올리브유를 두른 구운 빵으로, 기름지고 그을린 짠맛이 난다."
+        ],
+        "en": [
+          "The lasagna is layered spinach pasta, brought out bubbling.",
+          "Marinara laced with béchamel pools in the dish, and cheese and pasta caramelize where they cling to the crock.",
+          "The fettunta is grilled bread rubbed with garlic and drizzled with olive oil, oily, charred and salty."
+        ],
+        "ja": [
+          "ラザニアはほうれん草のパスタを何層にも重ね、ぐつぐつと煮え立ったまま出てくる。",
+          "ベシャメルの混じったマリナーラソースがたまり、器の縁にはチーズと麺がこんがりと焦げつく。",
+          "フェットゥンタはニンニクをこすりつけてオリーブオイルをかけた焼いたパンで、油っぽく、焦げた塩気がある。"
+        ],
+        "zh-Hans": [
+          "千层面用菠菜面皮层层叠起，端上来时还在咕嘟冒泡。",
+          "渗着白酱的番茄酱汁积在盘底，奶酪和面皮在烤盅边缘烤得焦香。",
+          "蒜香烤面包（fettunta）抹蒜、淋橄榄油，油润、带焦香和咸味。"
+        ],
+        "zh-Hant": [
+          "千層麵用菠菜麵皮層層疊起，端上來時還在咕嘟冒泡。",
+          "滲著白醬的番茄醬汁積在盤底，起司和麵皮在烤盅邊緣烤得焦香。",
+          "蒜香烤麵包（fettunta）抹蒜、淋橄欖油，油潤、帶焦香和鹹味。"
+        ],
+        "th": [
+          "ลาซานญ่าซ้อนแผ่นพาสต้าผักโขมหลายชั้น เสิร์ฟมาขณะยังเดือดปุด ๆ",
+          "ซอสมารินาราที่ผสมเบชาเมลขังอยู่ในถ้วย และชีสกับแผ่นพาสต้าเกรียมติดขอบถ้วย",
+          "เฟตตุนตาคือขนมปังย่างถูกระเทียมแล้วราดน้ำมันมะกอก มันเยิ้ม ไหม้เกรียม และเค็ม"
+        ],
+        "vi": [
+          "Lasagna xếp nhiều lớp mì rau chân vịt, mang ra khi còn sôi lục bục.",
+          "Sốt marinara quyện béchamel đọng lại trong đĩa, phô mai và mì cháy cạnh bám quanh thành nồi.",
+          "Fettunta là bánh mì nướng chà tỏi, rưới dầu ô liu, béo dầu, cháy cạnh và mặn."
+        ],
+        "id": [
+          "Lasagna-nya berlapis pasta bayam, disajikan masih bergolak.",
+          "Saus marinara bercampur béchamel menggenang, dan keju serta pasta menjadi karamel di tepi wadah.",
+          "Fettunta adalah roti panggang yang digosok bawang putih dan disiram minyak zaitun; berminyak, gosong, dan asin."
+        ],
+        "es": [
+          "La lasaña es de capas de pasta de espinaca y llega burbujeando.",
+          "La marinara con bechamel se encharca en la fuente, y el queso y la pasta se gratinan pegados a la cazuela.",
+          "La fettunta es pan a la parrilla frotado con ajo y regado con aceite de oliva: aceitosa, tostada y salada."
+        ],
+        "fr": [
+          "Les lasagnes superposent des feuilles de pâte aux épinards et arrivent bouillonnantes.",
+          "La marinara mêlée de béchamel forme des flaques, et le fromage et la pâte caramélisent contre les bords du plat.",
+          "La fettunta est du pain grillé frotté d'ail et arrosé d'huile d'olive : grasse, grillée et salée."
+        ],
+        "it": [
+          "La lasagna è a strati di pasta agli spinaci e arriva sobbollente.",
+          "La marinara intrisa di besciamella forma pozze, e formaggio e pasta si caramellano attaccati al tegame.",
+          "La fettunta è pane grigliato strofinato d'aglio e irrorato d'olio d'oliva: unta, bruciacchiata e sapida."
+        ],
+        "pt-BR": [
+          "A lasanha é feita de camadas de massa de espinafre e chega borbulhando.",
+          "O molho marinara com bechamel se acumula no prato, e o queijo e a massa tostam grudados na travessa.",
+          "A fettunta é pão grelhado esfregado com alho e regado com azeite: oleosa, tostada e salgada."
+        ],
+        "de": [
+          "Die Lasagne besteht aus Schichten von Spinatnudelplatten und kommt brodelnd an den Tisch.",
+          "Mit Béchamel durchzogene Marinara sammelt sich in der Form, und Käse und Nudeln karamellisieren am Rand.",
+          "Die Fettunta ist gegrilltes, mit Knoblauch eingeriebenes und mit Olivenöl beträufeltes Brot – ölig, angeröstet und salzig."
+        ],
+        "ru": [
+          "Лазанья из слоёв шпинатной пасты приходит ещё булькающей.",
+          "Маринара с бешамелем собирается лужицами, а сыр и паста запекаются до корочки у стенок формы.",
+          "Феттунта — жареный хлеб, натёртый чесноком и политый оливковым маслом: маслянистый, с подпалинами и солёный."
+        ],
+        "cs": [
+          "Lasagne je ze špenátových plátů těstovin a přijde ještě bublající.",
+          "Marinara prosycená bešamelem se drží v misce a sýr s těstovinami se karamelizují u okraje.",
+          "Fettunta je grilovaný chléb potřený česnekem a pokapaný olivovým olejem – mastný, opálený a slaný."
+        ],
+        "pl": [
+          "Lasagne z warstw szpinakowego makaronu trafia na stół jeszcze bulgocząca.",
+          "Marinara przesiąknięta beszamelem zbiera się w naczyniu, a ser i makaron przypiekają się przy brzegach.",
+          "Fettunta to grillowany chleb natarty czosnkiem i skropiony oliwą – tłusty, przypieczony i słony."
+        ],
+        "el": [
+          "Τα λαζάνια έχουν στρώσεις ζυμαρικού με σπανάκι και έρχονται να κοχλάζουν.",
+          "Η μαρινάρα ανακατεμένη με μπεσαμέλ μαζεύεται στο σκεύος, και τυρί και ζυμαρικό καραμελώνουν κολλημένα στα τοιχώματα.",
+          "Η φετούντα είναι ψημένο ψωμί τριμμένο με σκόρδο και περιχυμένο με ελαιόλαδο: λαδερή, καψαλισμένη και αλμυρή."
+        ],
+        "tr": [
+          "Lazanya ıspanaklı makarna katmanlarından oluşur ve fokurdayarak gelir.",
+          "Beşamel karışmış marinara sos kapta göllenir; peynir ve makarna kabın kenarına yapışarak kızarır.",
+          "Fettunta, sarımsak sürülüp zeytinyağı gezdirilmiş ızgara ekmektir; yağlı, közlenmiş ve tuzludur."
+        ],
+        "nl": [
+          "De lasagne bestaat uit lagen spinaziepasta en komt borrelend op tafel.",
+          "Marinara doortrokken met bechamel vormt plasjes, en kaas en pasta karamelliseren aan de rand van de schaal.",
+          "De fettunta is gegrild brood ingewreven met knoflook en besprenkeld met olijfolie: vettig, geblakerd en zout."
+        ],
+        "da": [
+          "Lasagnen er lag på lag af spinatpasta og kommer boblende på bordet.",
+          "Marinara blandet med béchamel samler sig i fadet, og ost og pasta karamelliseres langs kanten.",
+          "Fettuntaen er grillet brød gnedet med hvidløg og dryppet med olivenolie – fedtet, ristet og salt."
+        ],
+        "nb": [
+          "Lasagnen er lag på lag med spinatpasta og kommer boblende på bordet.",
+          "Marinara blandet med béchamel samler seg i formen, og ost og pasta karamelliseres langs kanten.",
+          "Fettuntaen er grillet brød gnidd med hvitløk og dryppet med olivenolje – fet, svidd og salt."
+        ],
+        "sv": [
+          "Lasagnen är lager på lager av spenatpasta och kommer bubblande till bordet.",
+          "Marinara blandad med béchamel samlas i formen, och ost och pasta karamelliseras mot kanten.",
+          "Fettuntan är grillat bröd gnuggat med vitlök och ringlat med olivolja – flottig, sotig och salt."
+        ],
+        "fi": [
+          "Lasagne on kerroksittain pinaattipastaa ja tulee pöytään kuplivana.",
+          "Béchamelilla sekoitettu marinara lammikoituu vuokaan, ja juusto ja pasta karamellisoituvat vuoan reunoille.",
+          "Fettunta on valkosipulilla hierottua, oliiviöljyllä valeltua grillileipää: öljyistä, paahteista ja suolaista."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/the-pink-door",
+        "https://www.theinfatuation.com/seattle/guides/classic-restaurants-seattle"
+      ]
+    },
+    {
+      "id": "seattle-dicks-drive-in",
+      "language": "en",
+      "name": {
+        "en": "Dick's Drive-In",
+        "ko": "딕스 드라이브인"
+      },
+      "city": {
+        "ko": "시애틀",
+        "en": "Seattle",
+        "ja": "シアトル",
+        "zh-Hans": "西雅图",
+        "zh-Hant": "西雅圖",
+        "th": "ซีแอตเทิล",
+        "vi": "Seattle",
+        "id": "Seattle",
+        "es": "Seattle",
+        "fr": "Seattle",
+        "it": "Seattle",
+        "pt-BR": "Seattle",
+        "de": "Seattle",
+        "ru": "Сиэтл",
+        "cs": "Seattle",
+        "pl": "Seattle",
+        "el": "Σιάτλ",
+        "tr": "Seattle",
+        "nl": "Seattle",
+        "da": "Seattle",
+        "nb": "Seattle",
+        "sv": "Seattle",
+        "fi": "Seattle"
+      },
+      "cuisine": {
+        "ko": "햄버거",
+        "en": "Burgers",
+        "ja": "ハンバーガー",
+        "zh-Hans": "汉堡",
+        "zh-Hant": "漢堡",
+        "th": "เบอร์เกอร์",
+        "vi": "Bánh hamburger",
+        "id": "Burger",
+        "es": "Hamburguesas",
+        "fr": "Burgers",
+        "it": "Hamburger",
+        "pt-BR": "Hambúrgueres",
+        "de": "Burger",
+        "ru": "Бургеры",
+        "cs": "Burgery",
+        "pl": "Burgery",
+        "el": "Μπέργκερ",
+        "tr": "Hamburger",
+        "nl": "Burgers",
+        "da": "Burgere",
+        "nb": "Burgere",
+        "sv": "Hamburgare",
+        "fi": "Hampurilaiset"
+      },
+      "signature": {
+        "ko": "딕스 딜럭스",
+        "en": "Dick's Deluxe",
+        "ja": "ディックス・デラックス",
+        "zh-Hans": "Dick's 豪华汉堡",
+        "zh-Hant": "Dick's 豪華漢堡",
+        "th": "ดิกส์ดีลักซ์",
+        "vi": "Burger Dick's Deluxe",
+        "id": "Dick's Deluxe",
+        "es": "Dick's Deluxe",
+        "fr": "Dick's Deluxe",
+        "it": "Dick's Deluxe",
+        "pt-BR": "Dick's Deluxe",
+        "de": "Dick's Deluxe",
+        "ru": "Дикс Делюкс",
+        "cs": "Dick's Deluxe",
+        "pl": "Dick's Deluxe",
+        "el": "Dick's Deluxe",
+        "tr": "Dick's Deluxe",
+        "nl": "Dick's Deluxe",
+        "da": "Dick's Deluxe",
+        "nb": "Dick's Deluxe",
+        "sv": "Dick's Deluxe",
+        "fi": "Dick's Deluxe"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "111 NE 45th St, Seattle, WA 98105",
+      "latitude": 47.6610617,
+      "longitude": -122.3278129,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "딜럭스는 패티 두 장 사이에 노란 아메리칸 치즈를 끼우고, 달콤한 타르타르소스가 양상추 사이로 스며든다.",
+          "고기 패티는 간이 거의 없고 퍽퍽하며 질긴 때가 많다.",
+          "감자튀김은 흐물흐물하고 소금 간이 들쭉날쭉하며 기름에 젖어 나오는 일이 많다."
+        ],
+        "en": [
+          "The Deluxe has yellow American cheese between its two patties, with sweet tartar sauce seeping through the iceberg lettuce.",
+          "The beef itself is often unseasoned, dry and tough.",
+          "The fries usually come out limp, unevenly salted and soaked in oil."
+        ],
+        "ja": [
+          "デラックスは2枚のパティの間に黄色いアメリカンチーズを挟み、甘いタルタルソースがレタスにしみ込む。",
+          "肉のパティはほとんど味つけがなく、パサついて硬いことが多い。",
+          "フライドポテトはへなっとして塩加減にむらがあり、油を吸った状態で出てくることが多い。"
+        ],
+        "zh-Hans": [
+          "豪华汉堡两片肉饼之间夹着黄色美式奶酪，甜塔塔酱渗进卷心生菜丝里。",
+          "牛肉饼本身常常几乎没调味，又干又韧。",
+          "薯条常常软塌、咸淡不均，浸满了油。"
+        ],
+        "zh-Hant": [
+          "豪華漢堡兩片肉餅之間夾著黃色美式起司，甜塔塔醬滲進美生菜絲裡。",
+          "牛肉餅本身常常幾乎沒調味，又乾又韌。",
+          "薯條常常軟塌、鹹淡不均，浸滿了油。"
+        ],
+        "th": [
+          "ดีลักซ์มีชีสอเมริกันสีเหลืองคั่นระหว่างเนื้อสองชิ้น และซอสทาร์ทาร์รสหวานซึมเข้าไปในผักกาดแก้ว",
+          "เนื้อเบอร์เกอร์มักแทบไม่ปรุงรส แห้งและเหนียว",
+          "เฟรนช์ฟรายส์มักนิ่มปวกเปียก เค็มไม่สม่ำเสมอ และชุ่มน้ำมัน"
+        ],
+        "vi": [
+          "Burger Deluxe kẹp phô mai Mỹ vàng giữa hai miếng thịt, sốt tartar ngọt thấm vào xà lách.",
+          "Bản thân miếng thịt bò thường gần như không nêm, khô và dai.",
+          "Khoai tây chiên thường mềm oặt, nêm muối không đều và ngấm dầu."
+        ],
+        "id": [
+          "Deluxe-nya berisi keju Amerika kuning di antara dua patty, dengan saus tartar manis yang meresap ke selada.",
+          "Daging sapinya sering nyaris tanpa bumbu, kering, dan alot.",
+          "Kentang gorengnya biasanya lembek, asinnya tidak rata, dan basah minyak."
+        ],
+        "es": [
+          "La Deluxe lleva queso americano amarillo entre sus dos carnes, y una salsa tártara dulce empapa la lechuga iceberg.",
+          "La carne en sí suele estar sin sazonar, seca y dura.",
+          "Las patatas fritas suelen salir blandas, saladas de forma irregular y empapadas en aceite."
+        ],
+        "fr": [
+          "Le Deluxe glisse du cheddar américain jaune entre ses deux steaks, et une sauce tartare sucrée imbibe la laitue iceberg.",
+          "Le bœuf lui-même est souvent peu assaisonné, sec et dur.",
+          "Les frites arrivent souvent molles, inégalement salées et imbibées d'huile."
+        ],
+        "it": [
+          "Il Deluxe ha formaggio americano giallo tra i due hamburger e una salsa tartara dolce che impregna la lattuga iceberg.",
+          "La carne in sé è spesso poco condita, secca e dura.",
+          "Le patatine arrivano spesso molli, salate in modo irregolare e intrise d'olio."
+        ],
+        "pt-BR": [
+          "O Deluxe tem queijo americano amarelo entre os dois hambúrgueres, e um molho tártaro doce que escorre pela alface-americana.",
+          "A carne em si costuma vir sem tempero, seca e dura.",
+          "As batatas fritas costumam vir moles, com sal irregular e encharcadas de óleo."
+        ],
+        "de": [
+          "Der Deluxe hat gelben American Cheese zwischen den zwei Patties, süße Remoulade sickert durch den Eisbergsalat.",
+          "Das Rindfleisch selbst ist oft ungewürzt, trocken und zäh.",
+          "Die Pommes kommen meist schlapp, ungleichmäßig gesalzen und ölgetränkt."
+        ],
+        "ru": [
+          "В «Делюксе» между двумя котлетами — жёлтый американский сыр, а сладкий тартар пропитывает салат айсберг.",
+          "Сама говядина часто почти не приправлена, сухая и жёсткая.",
+          "Картошка фри обычно вялая, неравномерно посолена и пропитана маслом."
+        ],
+        "cs": [
+          "Deluxe má mezi dvěma plátky masa žlutý americký sýr a sladká tatarka prosakuje ledovým salátem.",
+          "Samotné hovězí bývá nekořeněné, suché a tuhé.",
+          "Hranolky bývají zplihlé, nerovnoměrně osolené a nasáklé olejem."
+        ],
+        "pl": [
+          "Deluxe ma żółty ser amerykański między dwoma kotletami, a słodki sos tatarski wsiąka w sałatę lodową.",
+          "Sama wołowina bywa nieprzyprawiona, sucha i twarda.",
+          "Frytki zwykle są wiotkie, nierówno posolone i nasiąknięte olejem."
+        ],
+        "el": [
+          "Το Deluxe έχει κίτρινο αμερικάνικο τυρί ανάμεσα στα δύο μπιφτέκια και γλυκιά σάλτσα ταρτάρ που ποτίζει το μαρούλι iceberg.",
+          "Το ίδιο το μοσχάρι είναι συχνά ανάλατο, στεγνό και σκληρό.",
+          "Οι πατάτες τηγανητές έρχονται συνήθως πλαδαρές, άνισα αλατισμένες και ποτισμένες στο λάδι."
+        ],
+        "tr": [
+          "Deluxe'de iki köftenin arasında sarı Amerikan peyniri vardır, tatlı tartar sos da aysberg marula siner.",
+          "Etin kendisi çoğu zaman baharatsız, kuru ve serttir.",
+          "Patates kızartması genellikle pörsük, düzensiz tuzlu ve yağa bulanmış gelir."
+        ],
+        "nl": [
+          "De Deluxe heeft gele Amerikaanse kaas tussen de twee burgers, en zoete tartaarsaus trekt in de ijsbergsla.",
+          "Het rundvlees zelf is vaak ongekruid, droog en taai.",
+          "De friet komt meestal slap, ongelijk gezouten en doordrenkt met olie."
+        ],
+        "da": [
+          "Deluxe har gul amerikansk ost mellem de to bøffer, og sød remoulade siver ned i icebergsalaten.",
+          "Selve oksekødet er ofte ukrydret, tørt og sejt.",
+          "Pommes fritterne kommer som regel slappe, ujævnt saltede og gennemvædede af olie."
+        ],
+        "nb": [
+          "Deluxe har gul amerikansk ost mellom de to burgerne, og søt remulade siver ned i isbergsalaten.",
+          "Selve storfekjøttet er ofte ukrydret, tørt og seigt.",
+          "Pommes fritesen kommer som regel slappe, ujevnt saltet og gjennomtrukket av olje."
+        ],
+        "sv": [
+          "Deluxe har gul amerikansk ost mellan de två burgarna, och söt remouladsås sipprar ner i isbergssalladen.",
+          "Själva nötköttet är ofta okryddat, torrt och segt.",
+          "Pommes fritesen kommer oftast slappa, ojämnt saltade och genomdränkta av olja."
+        ],
+        "fi": [
+          "Deluxessa on keltaista amerikkalaista juustoa kahden pihvin välissä, ja makea tartarkastike imeytyy jäävuorisalaattiin.",
+          "Itse naudanliha on usein maustamatonta, kuivaa ja sitkeää.",
+          "Ranskalaiset tulevat yleensä veltoiksi, epätasaisesti suolattuina ja öljyn kyllästäminä."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/seattle/reviews/dicks-drive-in",
+        "https://www.theinfatuation.com/seattle/guides/classic-restaurants-seattle"
+      ]
+    }
+  ]
+}
