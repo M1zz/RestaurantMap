@@ -637,6 +637,464 @@
         "https://rurubu.jp/andmore/article/24984",
         "https://toyokeizai.net/articles/-/256322"
       ]
+    },
+    {
+      "id": "kamakura-nakamuraan",
+      "language": "ja",
+      "name": {
+        "ja": "なかむら庵",
+        "en": "Nakamuraan",
+        "ko": "나카무라안"
+      },
+      "city": {
+        "ko": "가마쿠라",
+        "en": "Kamakura",
+        "ja": "鎌倉",
+        "zh-Hans": "镰仓",
+        "zh-Hant": "鎌倉",
+        "th": "คามากุระ",
+        "vi": "Kamakura",
+        "id": "Kamakura",
+        "es": "Kamakura",
+        "fr": "Kamakura",
+        "it": "Kamakura",
+        "pt-BR": "Kamakura",
+        "de": "Kamakura",
+        "ru": "Камакура",
+        "cs": "Kamakura",
+        "pl": "Kamakura",
+        "el": "Καμακούρα",
+        "tr": "Kamakura",
+        "nl": "Kamakura",
+        "da": "Kamakura",
+        "nb": "Kamakura",
+        "sv": "Kamakura",
+        "fi": "Kamakura"
+      },
+      "cuisine": {
+        "ko": "손으로 친 소바",
+        "en": "Handmade soba",
+        "ja": "手打ちそば",
+        "zh-Hans": "手打荞麦面",
+        "zh-Hant": "手打蕎麥麵",
+        "th": "โซบะทำมือ",
+        "vi": "Mì soba làm tay",
+        "id": "Soba buatan tangan",
+        "es": "Soba artesanal",
+        "fr": "Soba faits main",
+        "it": "Soba fatti a mano",
+        "pt-BR": "Soba artesanal",
+        "de": "Handgemachte Soba",
+        "ru": "Соба ручной работы",
+        "cs": "Ručně dělané soba",
+        "pl": "Ręcznie robione soba",
+        "el": "Χειροποίητα σόμπα",
+        "tr": "El yapımı soba",
+        "nl": "Handgemaakte soba",
+        "da": "Håndlavede soba",
+        "nb": "Håndlagde soba",
+        "sv": "Handgjorda soba",
+        "fi": "Käsintehdyt soba-nuudelit"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "神奈川県鎌倉市小町1-7-6",
+      "latitude": null,
+      "longitude": null,
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "noodleBite": 4.5,
+        "broth": 3.0
+      },
+      "confidence": "high",
+      "notes": {
+        "ko": [
+          "신슈 · 홋카이도 메밀가루 8에 연결재 2로 친 시골 소바다.",
+          "면은 탄력이 강하고 풍미가 있다.",
+          "막 쳐서 막 삶아 메밀 향이 살아난다.",
+          "소바유는 걸쭉하고 진하다."
+        ],
+        "en": [
+          "It is country-style soba made from 80% Shinshu and Hokkaido buckwheat flour and 20% binder.",
+          "The noodles are strongly springy and full of flavor.",
+          "Made and boiled to order, they bring out the buckwheat aroma.",
+          "The soba cooking water served afterwards is thick and rich."
+        ],
+        "ja": [
+          "信州と北海道のそば粉8割、つなぎ2割で打つ田舎そば。",
+          "麺はコシが強く、風味がある。",
+          "打ちたて茹でたてで、そばの香りが引き立つ。",
+          "そば湯はトロリと濃厚。"
+        ],
+        "zh-Hans": [
+          "用信州和北海道的荞麦粉八成、黏合粉两成做成的乡村荞麦面。",
+          "面条筋道十足，风味浓。",
+          "现擀现煮，荞麦香气突出。",
+          "荞麦面汤浓稠醇厚。"
+        ],
+        "zh-Hant": [
+          "用信州和北海道的蕎麥粉八成、黏合粉兩成做成的鄉村蕎麥麵。",
+          "麵條彈性十足，風味濃。",
+          "現擀現煮，蕎麥香氣突出。",
+          "蕎麥麵湯濃稠醇厚。"
+        ],
+        "th": [
+          "เป็นโซบะแบบชนบทที่ใช้แป้งบักวีตจากชินชูและฮอกไกโด 80% กับแป้งยึดเกาะ 20%",
+          "เส้นเหนียวนุ่มเด้งมากและมีรสชาติ",
+          "นวดและต้มสดใหม่ จึงหอมกลิ่นบักวีตเด่นชัด",
+          "น้ำต้มโซบะข้นและเข้มข้น"
+        ],
+        "vi": [
+          "Đây là soba kiểu quê làm từ 80% bột kiều mạch Shinshu và Hokkaido, 20% bột kết dính.",
+          "Sợi mì rất dai và đậm hương vị.",
+          "Cán và luộc ngay nên hương kiều mạch nổi bật.",
+          "Nước luộc soba sánh và đậm."
+        ],
+        "id": [
+          "Ini soba gaya pedesaan dari 80% tepung soba Shinshu dan Hokkaido serta 20% bahan pengikat.",
+          "Mienya sangat kenyal dan kaya rasa.",
+          "Dibuat dan direbus segar sehingga aroma sobanya menonjol.",
+          "Air rebusan soba yang disajikan kental dan pekat."
+        ],
+        "es": [
+          "Es soba de estilo rústico hecho con un 80 % de harina de alforfón de Shinshu y Hokkaido y un 20 % de ligante.",
+          "Los fideos son muy firmes y sabrosos.",
+          "Recién hechos y recién cocidos, realzan el aroma del alforfón.",
+          "El agua de cocción del soba es espesa y concentrada."
+        ],
+        "fr": [
+          "Ce sont des soba rustiques faits de 80 % de farine de sarrasin de Shinshu et d'Hokkaido et de 20 % de liant.",
+          "Les nouilles sont très fermes et savoureuses.",
+          "Faites et cuites à la minute, elles font ressortir l'arôme du sarrasin.",
+          "L'eau de cuisson des soba est épaisse et riche."
+        ],
+        "it": [
+          "Sono soba rustici fatti con l'80% di farina di grano saraceno di Shinshu e Hokkaido e il 20% di legante.",
+          "I noodle sono molto tenaci e saporiti.",
+          "Appena tirati e appena bolliti, esaltano il profumo del grano saraceno.",
+          "L'acqua di cottura dei soba è densa e corposa."
+        ],
+        "pt-BR": [
+          "É soba rústico feito com 80% de farinha de trigo-sarraceno de Shinshu e Hokkaido e 20% de liga.",
+          "O macarrão é bem firme e saboroso.",
+          "Feito e cozido na hora, realça o aroma do trigo-sarraceno.",
+          "A água do cozimento do soba é espessa e encorpada."
+        ],
+        "de": [
+          "Es sind ländliche Soba aus 80 % Buchweizenmehl aus Shinshu und Hokkaido und 20 % Bindemittel.",
+          "Die Nudeln sind sehr bissfest und würzig.",
+          "Frisch gemacht und frisch gekocht, kommt das Buchweizenaroma zur Geltung.",
+          "Das Soba-Kochwasser ist dickflüssig und gehaltvoll."
+        ],
+        "ru": [
+          "Это деревенская соба из 80 % гречневой муки из Синсю и Хоккайдо и 20 % связующей муки.",
+          "Лапша очень упругая и ароматная.",
+          "Её готовят и варят сразу, поэтому аромат гречихи выражен.",
+          "Отвар собы густой и насыщенный."
+        ],
+        "cs": [
+          "Jsou to venkovské soba z 80 % pohankové mouky ze Šinšú a Hokkaida a 20 % pojiva.",
+          "Nudle jsou velmi pevné a chuťově výrazné.",
+          "Čerstvě vyrobené a uvařené vynikají vůní pohanky.",
+          "Voda z vaření soba je hustá a sytá."
+        ],
+        "pl": [
+          "To wiejskie soba z 80% mąki gryczanej z Shinshu i Hokkaido oraz 20% spoiwa.",
+          "Makaron jest bardzo sprężysty i aromatyczny.",
+          "Robiony i gotowany na bieżąco, wydobywa zapach gryki.",
+          "Woda z gotowania soba jest gęsta i treściwa."
+        ],
+        "el": [
+          "Είναι αγροτικά σόμπα με 80% αλεύρι φαγόπυρου από Σινσού και Χοκάιντο και 20% συνδετικό.",
+          "Τα νουντλς είναι πολύ σφιχτά και γευστικά.",
+          "Φτιάχνονται και βράζουν επί τόπου, αναδεικνύοντας το άρωμα του φαγόπυρου.",
+          "Το νερό βρασμού των σόμπα είναι πηχτό και πλούσιο."
+        ],
+        "tr": [
+          "Shinshu ve Hokkaido karabuğday ununun %80'i, bağlayıcının %20'si ile yapılan köy usulü sobadır.",
+          "Erişte çok diri ve lezzetlidir.",
+          "Taze yapılıp taze haşlandığı için karabuğday kokusu öne çıkar.",
+          "Soba haşlama suyu koyu ve yoğundur."
+        ],
+        "nl": [
+          "Het is rustieke soba van 80% boekweitmeel uit Shinshu en Hokkaido en 20% bindmiddel.",
+          "De noedels zijn stevig veerkrachtig en smaakvol.",
+          "Vers gemaakt en vers gekookt komt het boekweitaroma goed uit.",
+          "Het kookwater van de soba is dik en vol."
+        ],
+        "da": [
+          "Det er landlige soba af 80 % boghvedemel fra Shinshu og Hokkaido og 20 % bindemiddel.",
+          "Nudlerne er meget faste og smagfulde.",
+          "Lavet og kogt på stedet fremhæver de boghvedens duft.",
+          "Soba-kogevandet er tykt og fyldigt."
+        ],
+        "nb": [
+          "Det er landlige soba av 80 % bokhvetemel fra Shinshu og Hokkaido og 20 % bindemiddel.",
+          "Nudlene er svært faste og smaksrike.",
+          "Laget og kokt på stedet får de frem duften av bokhvete.",
+          "Soba-kokevannet er tykt og fyldig."
+        ],
+        "sv": [
+          "Det är lantliga soba av 80 % bovetemjöl från Shinshu och Hokkaido och 20 % bindemedel.",
+          "Nudlarna är mycket spänstiga och smakrika.",
+          "Nygjorda och nykokta lyfter de fram bovetets doft.",
+          "Soba-kokvattnet är tjockt och fylligt."
+        ],
+        "fi": [
+          "Ne ovat maalaistyylisiä soboja, joissa on 80 % Shinshun ja Hokkaidon tattarijauhoa ja 20 % sidosainetta.",
+          "Nuudelit ovat hyvin napakoita ja maukkaita.",
+          "Vastatehtyinä ja -keitettyinä tattarin tuoksu korostuu.",
+          "Soban keitinvesi on paksua ja täyteläistä."
+        ]
+      },
+      "signature": {
+        "ko": "시골 소바",
+        "en": "Country-style soba (inaka soba)",
+        "ja": "田舎そば",
+        "zh-Hans": "乡村荞麦面",
+        "zh-Hant": "鄉村蕎麥麵",
+        "th": "โซบะแบบชนบท (อินากะโซบะ)",
+        "vi": "Soba kiểu quê (inaka soba)",
+        "id": "Soba gaya pedesaan (inaka soba)",
+        "es": "Soba rústico (inaka soba)",
+        "fr": "Soba rustiques (inaka soba)",
+        "it": "Soba rustici (inaka soba)",
+        "pt-BR": "Soba rústico (inaka soba)",
+        "de": "Ländliche Soba (Inaka-Soba)",
+        "ru": "Деревенская соба (инака-соба)",
+        "cs": "Venkovské soba (inaka soba)",
+        "pl": "Wiejskie soba (inaka soba)",
+        "el": "Αγροτικά σόμπα (ινάκα σόμπα)",
+        "tr": "Köy usulü soba (inaka soba)",
+        "nl": "Rustieke soba (inaka-soba)",
+        "da": "Landlige soba (inaka-soba)",
+        "nb": "Landlige soba (inaka-soba)",
+        "sv": "Lantliga soba (inaka-soba)",
+        "fi": "Maalaissoba (inaka soba)"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/spot/80013926",
+        "https://www.walkerplus.com/article/106303/"
+      ]
+    },
+    {
+      "id": "kamakura-milk-hall",
+      "language": "ja",
+      "name": {
+        "ja": "ミルクホール",
+        "en": "Milk Hall",
+        "ko": "밀크 홀"
+      },
+      "city": {
+        "ko": "가마쿠라",
+        "en": "Kamakura",
+        "ja": "鎌倉",
+        "zh-Hans": "镰仓",
+        "zh-Hant": "鎌倉",
+        "th": "คามากุระ",
+        "vi": "Kamakura",
+        "id": "Kamakura",
+        "es": "Kamakura",
+        "fr": "Kamakura",
+        "it": "Kamakura",
+        "pt-BR": "Kamakura",
+        "de": "Kamakura",
+        "ru": "Камакура",
+        "cs": "Kamakura",
+        "pl": "Kamakura",
+        "el": "Καμακούρα",
+        "tr": "Kamakura",
+        "nl": "Kamakura",
+        "da": "Kamakura",
+        "nb": "Kamakura",
+        "sv": "Kamakura",
+        "fi": "Kamakura"
+      },
+      "cuisine": {
+        "ko": "옛 찻집(깃사텐) · 푸딩",
+        "en": "Traditional coffee house (kissaten) · pudding",
+        "ja": "喫茶店・プリン",
+        "zh-Hans": "日式老派咖啡馆·布丁",
+        "zh-Hant": "日式老派喫茶店·布丁",
+        "th": "ร้านกาแฟแบบดั้งเดิม (คิสซะเต็น) · พุดดิ้ง",
+        "vi": "Quán cà phê kiểu cũ (kissaten) · pudding",
+        "id": "Kedai kopi klasik (kissaten) · puding",
+        "es": "Cafetería tradicional (kissaten) · flan",
+        "fr": "Café à l'ancienne (kissaten) · crème caramel",
+        "it": "Caffè tradizionale (kissaten) · crème caramel",
+        "pt-BR": "Cafeteria tradicional (kissaten) · pudim",
+        "de": "Traditionelles Café (Kissaten) · Pudding",
+        "ru": "Старинная кофейня (киссатэн) · пудинг",
+        "cs": "Tradiční kavárna (kissaten) · karamelový pudink",
+        "pl": "Tradycyjna kawiarnia (kissaten) · budyń karmelowy",
+        "el": "Παραδοσιακό καφέ (κισατέν) · πουτίγκα",
+        "tr": "Geleneksel kahvehane (kissaten) · puding",
+        "nl": "Traditioneel koffiehuis (kissaten) · pudding",
+        "da": "Traditionel kaffebar (kissaten) · budding",
+        "nb": "Tradisjonell kafé (kissaten) · karamellpudding",
+        "sv": "Traditionellt kafé (kissaten) · pudding",
+        "fi": "Perinteinen kahvila (kissaten) · vanukas"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "神奈川県鎌倉市小町2-3-8",
+      "latitude": null,
+      "longitude": null,
+      "family": "sweet",
+      "depth": 3.5,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 2.5,
+        "heaviness": 3.5,
+        "acidity": 1.0
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "가게에서 만든 푸딩은 진하고 옛날 맛이 난다.",
+          "단단하고 탄력이 있으며, 입에 넣으면 부서지면서 달걀 맛이 은은하게 퍼진다.",
+          "쌉쌀한 캐러멜 소스가 맛을 잡아 준다."
+        ],
+        "en": [
+          "The house-made pudding is rich with a nostalgic flavor.",
+          "It is firm and elastic, then breaks apart in the mouth as the egg flavor gently spreads.",
+          "A bitter caramel sauce tightens the overall taste."
+        ],
+        "ja": [
+          "自家製プリンは濃厚で懐かしい味わい。",
+          "固めで弾力があり、口に入れるとほどけて卵の味がやさしく広がる。",
+          "ほろ苦いカラメルソースが味を引き締める。"
+        ],
+        "zh-Hans": [
+          "自制布丁浓郁，带着怀旧的味道。",
+          "质地紧实有弹性，入口后散开，蛋香温和地扩散。",
+          "微苦的焦糖酱让整体味道更紧凑。"
+        ],
+        "zh-Hant": [
+          "自製布丁濃郁，帶著懷舊的味道。",
+          "質地紮實有彈性，入口後散開，蛋香溫和地擴散。",
+          "微苦的焦糖醬讓整體味道更緊緻。"
+        ],
+        "th": [
+          "พุดดิ้งทำเองเข้มข้นและมีรสชาติแบบดั้งเดิมชวนคิดถึง",
+          "เนื้อแน่นและยืดหยุ่น พอเข้าปากก็แตกตัว รสไข่ค่อยๆ แผ่ออกอย่างนุ่มนวล",
+          "ซอสคาราเมลขมๆ ช่วยให้รสชาติโดยรวมกลมกล่อมขึ้น"
+        ],
+        "vi": [
+          "Pudding nhà làm đậm đà, mang vị hoài cổ.",
+          "Bánh chắc và đàn hồi, vào miệng thì tan ra, vị trứng lan tỏa nhẹ nhàng.",
+          "Sốt caramel đắng nhẹ làm vị tổng thể thêm gọn gàng."
+        ],
+        "id": [
+          "Puding buatan sendiri ini pekat dengan rasa nostalgia.",
+          "Teksturnya padat dan kenyal, lalu buyar di mulut sementara rasa telur menyebar lembut.",
+          "Saus karamel yang pahit mempertegas rasa keseluruhan."
+        ],
+        "es": [
+          "El flan casero es intenso y de sabor nostálgico.",
+          "Es firme y elástico, y en la boca se deshace mientras el sabor a huevo se extiende suavemente.",
+          "Una salsa de caramelo amarga equilibra el conjunto."
+        ],
+        "fr": [
+          "La crème caramel maison est riche et a un goût d'autrefois.",
+          "Ferme et élastique, elle se défait en bouche en libérant doucement le goût de l'œuf.",
+          "Une sauce caramel amère resserre l'ensemble."
+        ],
+        "it": [
+          "Il budino della casa è ricco e dal sapore nostalgico.",
+          "È sodo ed elastico, poi in bocca si scioglie e il gusto d'uovo si diffonde delicato.",
+          "Una salsa al caramello amarognola dà carattere all'insieme."
+        ],
+        "pt-BR": [
+          "O pudim caseiro é encorpado, com sabor nostálgico.",
+          "É firme e elástico e, na boca, se desfaz enquanto o sabor de ovo se espalha suavemente.",
+          "Uma calda de caramelo amarga dá firmeza ao sabor."
+        ],
+        "de": [
+          "Der hausgemachte Pudding ist gehaltvoll und schmeckt nostalgisch.",
+          "Er ist fest und elastisch, zerfällt im Mund und der Eigeschmack breitet sich sanft aus.",
+          "Eine bittere Karamellsauce strafft den Gesamtgeschmack."
+        ],
+        "ru": [
+          "Домашний пудинг насыщенный, со вкусом из прошлого.",
+          "Он плотный и упругий, а во рту распадается, мягко раскрывая вкус яйца.",
+          "Горьковатый карамельный соус делает вкус собраннее."
+        ],
+        "cs": [
+          "Domácí pudink je sytý a chutná nostalgicky.",
+          "Je pevný a pružný, v ústech se rozpadne a chuť vajec se jemně rozlije.",
+          "Hořká karamelová omáčka chuť zpevní."
+        ],
+        "pl": [
+          "Domowy budyń jest treściwy i ma nostalgiczny smak.",
+          "Jest zwarty i sprężysty, a w ustach rozpada się, łagodnie uwalniając smak jajek.",
+          "Gorzki sos karmelowy spina całość."
+        ],
+        "el": [
+          "Η σπιτική πουτίγκα είναι πλούσια με νοσταλγική γεύση.",
+          "Είναι σφιχτή και ελαστική, και στο στόμα διαλύεται αφήνοντας απαλά τη γεύση του αυγού.",
+          "Μια πικρή σάλτσα καραμέλας σφίγγει τη συνολική γεύση."
+        ],
+        "tr": [
+          "Ev yapımı puding yoğun ve nostaljik bir tada sahiptir.",
+          "Sıkı ve esnektir; ağızda dağılırken yumurta tadı yumuşakça yayılır.",
+          "Acımsı karamel sos genel tadı toparlar."
+        ],
+        "nl": [
+          "De huisgemaakte pudding is vol en smaakt nostalgisch.",
+          "Hij is stevig en elastisch, valt in de mond uiteen en de eismaak verspreidt zich zacht.",
+          "Een bittere karamelsaus geeft de smaak strakheid."
+        ],
+        "da": [
+          "Den hjemmelavede budding er fyldig og smager nostalgisk.",
+          "Den er fast og elastisk, falder fra hinanden i munden, og æggesmagen breder sig blidt.",
+          "En bitter karamelsauce strammer smagen op."
+        ],
+        "nb": [
+          "Den hjemmelagde puddingen er fyldig og smaker nostalgisk.",
+          "Den er fast og elastisk, faller fra hverandre i munnen, og eggsmaken sprer seg mykt.",
+          "En bitter karamellsaus strammer opp smaken."
+        ],
+        "sv": [
+          "Den hemgjorda puddingen är fyllig och smakar nostalgiskt.",
+          "Den är fast och elastisk, faller isär i munnen och äggsmaken sprider sig mjukt.",
+          "En bitter kolasås stramar upp smaken."
+        ],
+        "fi": [
+          "Talon vanukas on täyteläinen ja maistuu nostalgiselta.",
+          "Se on kiinteä ja joustava, hajoaa suussa ja munan maku leviää pehmeästi.",
+          "Kitkerä kinuskikastike kiristää kokonaismakua."
+        ]
+      },
+      "signature": {
+        "ko": "가게에서 만든 푸딩",
+        "en": "House-made pudding",
+        "ja": "自家製プリン",
+        "zh-Hans": "自制布丁",
+        "zh-Hant": "自製布丁",
+        "th": "พุดดิ้งทำเอง",
+        "vi": "Pudding nhà làm",
+        "id": "Puding buatan sendiri",
+        "es": "Flan casero",
+        "fr": "Crème caramel maison",
+        "it": "Budino della casa",
+        "pt-BR": "Pudim caseiro",
+        "de": "Hausgemachter Pudding",
+        "ru": "Домашний пудинг",
+        "cs": "Domácí karamelový pudink",
+        "pl": "Domowy budyń karmelowy",
+        "el": "Σπιτική πουτίγκα",
+        "tr": "Ev yapımı puding",
+        "nl": "Huisgemaakte pudding",
+        "da": "Hjemmelavet budding",
+        "nb": "Hjemmelaget karamellpudding",
+        "sv": "Hemgjord pudding",
+        "fi": "Talon vanukas"
+      },
+      "sources": [
+        "https://rurubu.jp/andmore/article/12496",
+        "https://entabe.com/amp/28168/kamakura-milk-hall"
+      ]
     }
   ]
 }
