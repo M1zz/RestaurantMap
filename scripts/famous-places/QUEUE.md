@@ -223,7 +223,7 @@
 - [x] 코펜하겐 (copenhagen) — 2026-12-04 · 6곳
 - [x] 뮌헨 (munich) — 2026-12-04 · 3곳
 - [x] 상트페테르부르크 (saint-petersburg) — 2026-12-05 · 3곳
-- [ ] 브르노 (brno)
+- [x] 브르노 (brno) — 2026-12-05 · 3곳
 - [ ] 크라쿠프 (krakow)
 - [ ] 테살로니키 (thessaloniki)
 - [ ] 가지안테프 (gaziantep)

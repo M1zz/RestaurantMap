@@ -1,0 +1,664 @@
+{
+  "city": "brno",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 49.1937844,
+    "longitude": 16.6061558
+  },
+  "places": [
+    {
+      "id": "brno-pegas",
+      "language": "cs",
+      "name": {
+        "cs": "Pivnice Pegas",
+        "en": "Pivnice Pegas",
+        "ko": "피브니체 페가스"
+      },
+      "city": {
+        "ko": "브르노",
+        "en": "Brno",
+        "ja": "ブルノ",
+        "zh-Hans": "布尔诺",
+        "zh-Hant": "布爾諾",
+        "th": "บรโน",
+        "vi": "Brno",
+        "id": "Brno",
+        "es": "Brno",
+        "fr": "Brno",
+        "it": "Brno",
+        "pt-BR": "Brno",
+        "de": "Brünn",
+        "ru": "Брно",
+        "cs": "Brno",
+        "pl": "Brno",
+        "el": "Μπρνο",
+        "tr": "Brno",
+        "nl": "Brno",
+        "da": "Brno",
+        "nb": "Brno",
+        "sv": "Brno",
+        "fi": "Brno"
+      },
+      "cuisine": {
+        "ko": "하우스 맥주 양조 선술집",
+        "en": "Brewpub",
+        "ja": "自家醸造ビアパブ",
+        "zh-Hans": "自酿啤酒餐馆",
+        "zh-Hant": "自釀啤酒餐館",
+        "th": "โรงเบียร์และร้านอาหาร",
+        "vi": "Quán bia tự nấu",
+        "id": "Brewpub",
+        "es": "Cervecería artesanal con restaurante",
+        "fr": "Brasserie artisanale",
+        "it": "Birrificio con cucina",
+        "pt-BR": "Cervejaria com restaurante",
+        "de": "Brauhaus",
+        "ru": "Пивоварня-ресторан",
+        "cs": "Pivovarská pivnice",
+        "pl": "Browar restauracyjny",
+        "el": "Ζυθοποιείο-εστιατόριο",
+        "tr": "Bira imalathanesi ve restoran",
+        "nl": "Brouwerijcafé",
+        "da": "Bryghus",
+        "nb": "Bryggeripub",
+        "sv": "Bryggeripub",
+        "fi": "Panimoravintola"
+      },
+      "signature": {
+        "ko": "밀맥주",
+        "en": "Wheat beer",
+        "ja": "小麦ビール",
+        "zh-Hans": "小麦啤酒",
+        "zh-Hant": "小麥啤酒",
+        "th": "เบียร์ข้าวสาลี",
+        "vi": "Bia lúa mì",
+        "id": "Bir gandum",
+        "es": "Cerveza de trigo",
+        "fr": "Bière de blé",
+        "it": "Birra di frumento",
+        "pt-BR": "Cerveja de trigo",
+        "de": "Weizenbier",
+        "ru": "Пшеничное пиво",
+        "cs": "Pšeničné pivo",
+        "pl": "Piwo pszeniczne",
+        "el": "Μπίρα σίτου",
+        "tr": "Buğday birası",
+        "nl": "Witbier (tarwebier)",
+        "da": "Hvedeøl",
+        "nb": "Hveteøl",
+        "sv": "Veteöl",
+        "fi": "Vehnäolut"
+      },
+      "symbol": "mug.fill",
+      "address": "Jakubská 120/4, 602 00 Brno",
+      "latitude": 49.1961947,
+      "longitude": 16.6071115,
+      "family": "drink",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "body": 3,
+        "dryness": 2,
+        "drinkAcidity": 2
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "가게에서 빚은 라거 · 스타우트 · 16도 반흑맥주 · 상면발효 밀맥주를 낸다.",
+          "밀맥주는 전통대로 레몬 한 조각을 곁들여 낸다.",
+          "많은 맥주와 함께 옛날식 요리를 두루 내는 브르노의 전통 선술집이다."
+        ],
+        "en": [
+          "It pours its own lager, stout, a 16° semi-dark special and a top-fermented wheat beer.",
+          "The wheat beer is served the traditional way, with a slice of lemon.",
+          "It is a traditional Brno tavern with plenty of old-fashioned dishes alongside lots of beer."
+        ],
+        "ja": [
+          "自家醸造のラガー、スタウト、16度のセミダーク、上面発酵の小麦ビールを出す。",
+          "小麦ビールは伝統どおりレモンを一切れ添えて出される。",
+          "たっぷりのビールと昔ながらの料理を出すブルノの伝統的な酒場だ。"
+        ],
+        "zh-Hans": [
+          "供应自酿的拉格、世涛、16度半黑特酿和上面发酵小麦啤酒。",
+          "小麦啤酒按传统配一片柠檬上桌。",
+          "这是一家传统的布尔诺酒馆，供应大量啤酒和许多老式菜肴。"
+        ],
+        "zh-Hant": [
+          "供應自釀的拉格、司陶特、16度半黑特釀和上層發酵小麥啤酒。",
+          "小麥啤酒依傳統配一片檸檬上桌。",
+          "這是一家傳統的布爾諾酒館，供應大量啤酒和許多老式菜餚。"
+        ],
+        "th": [
+          "มีเบียร์ที่ต้มเองทั้งลาเกอร์ สเตาต์ เบียร์กึ่งดำ 16 องศา และเบียร์ข้าวสาลีหมักบน",
+          "เบียร์ข้าวสาลีเสิร์ฟแบบดั้งเดิมพร้อมมะนาวหนึ่งชิ้น",
+          "เป็นโรงเตี๊ยมดั้งเดิมของบรโนที่มีอาหารแบบเก่ามากมายคู่กับเบียร์อีกเพียบ"
+        ],
+        "vi": [
+          "Quán rót bia tự nấu: lager, stout, bia nửa đen 16° và bia lúa mì lên men nổi.",
+          "Bia lúa mì được dọn theo kiểu truyền thống, kèm một lát chanh.",
+          "Đây là quán rượu truyền thống của Brno với nhiều món kiểu xưa đi cùng thật nhiều bia."
+        ],
+        "id": [
+          "Menyajikan lager, stout, bir semi-gelap 16° dan bir gandum fermentasi atas buatan sendiri.",
+          "Bir gandumnya disajikan secara tradisional dengan seiris lemon.",
+          "Ini kedai tradisional Brno dengan banyak hidangan kuno dan bir berlimpah."
+        ],
+        "es": [
+          "Sirve su propia lager, stout, una especial semioscura de 16° y una cerveza de trigo de alta fermentación.",
+          "La cerveza de trigo se sirve a la manera tradicional, con una rodaja de limón.",
+          "Es una taberna tradicional de Brno con muchos platos de antes y abundante cerveza."
+        ],
+        "fr": [
+          "On y tire sa propre lager, une stout, une spéciale semi-brune à 16° et une bière de blé de fermentation haute.",
+          "La bière de blé est servie à l'ancienne, avec une tranche de citron.",
+          "C'est une taverne traditionnelle de Brno, avec beaucoup de plats d'autrefois et de la bière à profusion."
+        ],
+        "it": [
+          "Spilla la propria lager, una stout, una speciale semiscura da 16° e una birra di frumento ad alta fermentazione.",
+          "La birra di frumento si serve alla maniera tradizionale, con una fetta di limone.",
+          "È una taverna tradizionale di Brno con molti piatti di una volta e tanta birra."
+        ],
+        "pt-BR": [
+          "Serve sua própria lager, stout, uma especial semiescura de 16° e uma cerveja de trigo de alta fermentação.",
+          "A cerveja de trigo vem do jeito tradicional, com uma fatia de limão.",
+          "É uma taverna tradicional de Brno, com muitos pratos à moda antiga e muita cerveja."
+        ],
+        "de": [
+          "Ausgeschenkt werden eigenes Lager, Stout, ein 16-grädiges halbdunkles Spezialbier und obergäriges Weizenbier.",
+          "Das Weizenbier kommt traditionell mit einer Zitronenscheibe.",
+          "Es ist eine traditionelle Brünner Gaststube mit vielen altmodischen Gerichten und reichlich Bier."
+        ],
+        "ru": [
+          "Здесь наливают своё светлое, стаут, 16-градусное полутёмное специальное и пшеничное пиво верхового брожения.",
+          "Пшеничное пиво по традиции подают с долькой лимона.",
+          "Это традиционный брненский трактир с множеством старомодных блюд и обилием пива."
+        ],
+        "cs": [
+          "Čepuje vlastní ležák, stout, 16° polotmavý speciál a svrchně kvašené pšeničné pivo.",
+          "Pšeničné pivo se tradičně podává s plátkem citronu.",
+          "Je to tradiční brněnská pivnice s množstvím staročeských jídel a spoustou piva."
+        ],
+        "pl": [
+          "Leje własny lager, stout, półciemne piwo specjalne 16° i pszeniczne piwo górnej fermentacji.",
+          "Piwo pszeniczne podaje się tradycyjnie z plasterkiem cytryny.",
+          "To tradycyjna brneńska gospoda z wieloma staroświeckimi daniami i mnóstwem piwa."
+        ],
+        "el": [
+          "Σερβίρει δική του lager, stout, ημίμαυρη σπέσιαλ 16° και μπίρα σίτου ανώτερης ζύμωσης.",
+          "Η μπίρα σίτου σερβίρεται παραδοσιακά με μια φέτα λεμόνι.",
+          "Είναι παραδοσιακή ταβέρνα του Μπρνο με πολλά παλιομοδίτικα πιάτα και άφθονη μπίρα."
+        ],
+        "tr": [
+          "Kendi lager, stout, 16° yarı koyu özel bira ve üst mayalı buğday birasını sunar.",
+          "Buğday birası geleneksel olarak bir dilim limonla gelir.",
+          "Bol biranın yanında pek çok eski usul yemek sunan geleneksel bir Brno meyhanesidir."
+        ],
+        "nl": [
+          "Er worden eigen lager, stout, een halfdonker speciaalbier van 16° en een bovengistend tarwebier getapt.",
+          "Het tarwebier wordt traditioneel met een schijfje citroen geserveerd.",
+          "Het is een traditionele Brnose herberg met veel ouderwetse gerechten en volop bier."
+        ],
+        "da": [
+          "Der skænkes egen lager, stout, en halvmørk 16° specialøl og overgæret hvedeøl.",
+          "Hvedeøllen serveres traditionelt med en citronskive.",
+          "Det er en traditionel Brno-kro med mange gammeldags retter og masser af øl."
+        ],
+        "nb": [
+          "Her tappes egen lager, stout, et halvmørkt 16° spesialøl og overgjæret hveteøl.",
+          "Hveteølet serveres tradisjonelt med en sitronskive.",
+          "Det er et tradisjonelt vertshus i Brno med mange gammeldagse retter og mye øl."
+        ],
+        "sv": [
+          "Här tappas egen lager, stout, en halvmörk 16° specialöl och överjäst veteöl.",
+          "Veteölet serveras traditionellt med en citronskiva.",
+          "Det är en traditionell krog i Brno med många gammaldags rätter och massor av öl."
+        ],
+        "fi": [
+          "Tarjolla on oma lager, stout, 16° puolitumma erikoisolut ja pintahiivavehnäolut.",
+          "Vehnäolut tarjoillaan perinteiseen tapaan sitruunaviipaleen kanssa.",
+          "Se on perinteinen brnolainen oluttupa, jossa on runsaasti vanhanaikaisia ruokia ja paljon olutta."
+        ]
+      },
+      "sources": [
+        "https://gotobrno.cz/wp-content/uploads/2024/06/TIC-BRNO-PIVO-2023-EN-06-WEB.pdf",
+        "https://www.inyourpocket.com/Brno/pivnice-pegas_159219v",
+        "https://brnorestauracepivnice.hotelpegas.com/en/"
+      ]
+    },
+    {
+      "id": "brno-stopkova-plzenska-pivnice",
+      "language": "cs",
+      "name": {
+        "cs": "Stopkova plzeňská pivnice",
+        "en": "Stopkova Plzenska Pivnice",
+        "ko": "스톱코바 플젠스카 피브니체"
+      },
+      "city": {
+        "ko": "브르노",
+        "en": "Brno",
+        "ja": "ブルノ",
+        "zh-Hans": "布尔诺",
+        "zh-Hant": "布爾諾",
+        "th": "บรโน",
+        "vi": "Brno",
+        "id": "Brno",
+        "es": "Brno",
+        "fr": "Brno",
+        "it": "Brno",
+        "pt-BR": "Brno",
+        "de": "Brünn",
+        "ru": "Брно",
+        "cs": "Brno",
+        "pl": "Brno",
+        "el": "Μπρνο",
+        "tr": "Brno",
+        "nl": "Brno",
+        "da": "Brno",
+        "nb": "Brno",
+        "sv": "Brno",
+        "fi": "Brno"
+      },
+      "cuisine": {
+        "ko": "체코 맥주홀",
+        "en": "Czech beer hall",
+        "ja": "チェコのビアホール",
+        "zh-Hans": "捷克啤酒馆",
+        "zh-Hant": "捷克啤酒館",
+        "th": "โรงเบียร์แบบเช็ก",
+        "vi": "Quán bia Séc",
+        "id": "Balai bir Ceko",
+        "es": "Cervecería checa",
+        "fr": "Brasserie tchèque",
+        "it": "Birreria ceca",
+        "pt-BR": "Cervejaria tcheca",
+        "de": "Tschechische Bierstube",
+        "ru": "Чешская пивная",
+        "cs": "Česká pivnice",
+        "pl": "Czeska piwiarnia",
+        "el": "Τσεχική μπιραρία",
+        "tr": "Çek birahanesi",
+        "nl": "Tsjechisch bierlokaal",
+        "da": "Tjekkisk ølstue",
+        "nb": "Tsjekkisk ølstue",
+        "sv": "Tjeckisk ölhall",
+        "fi": "Tšekkiläinen oluttupa"
+      },
+      "signature": {
+        "ko": "탱크 필스너 우르켈",
+        "en": "Tank Pilsner Urquell",
+        "ja": "タンク直送のピルスナー・ウルケル",
+        "zh-Hans": "罐装鲜酿皮尔森欧克",
+        "zh-Hant": "罐裝鮮釀皮爾森歐克",
+        "th": "พิลส์เนอร์ อูร์เควลจากแทงก์",
+        "vi": "Pilsner Urquell rót từ bồn",
+        "id": "Pilsner Urquell dari tangki",
+        "es": "Pilsner Urquell de tanque",
+        "fr": "Pilsner Urquell au tank",
+        "it": "Pilsner Urquell da tank",
+        "pt-BR": "Pilsner Urquell de tanque",
+        "de": "Tank-Pilsner Urquell",
+        "ru": "Pilsner Urquell из танка",
+        "cs": "Tankový Pilsner Urquell",
+        "pl": "Pilsner Urquell z tanku",
+        "el": "Pilsner Urquell από δεξαμενή",
+        "tr": "Tanktan Pilsner Urquell",
+        "nl": "Tank-Pilsner Urquell",
+        "da": "Tank-Pilsner Urquell",
+        "nb": "Tank-Pilsner Urquell",
+        "sv": "Tank-Pilsner Urquell",
+        "fi": "Säiliö-Pilsner Urquell"
+      },
+      "symbol": "mug.fill",
+      "address": "Česká 163/5, 602 00 Brno",
+      "latitude": 49.1955678,
+      "longitude": 16.6065147,
+      "family": "drink",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {
+        "body": 3,
+        "dryness": 3,
+        "drinkAcidity": 1.5
+      },
+      "confidence": "low",
+      "notes": {
+        "ko": [
+          "탱크에서 따르는 필스너 우르켈은 예부터 널리 이름났고 지금도 품질이 높다.",
+          "차림표는 체코 전통 요리로 채우고 색다른 메뉴를 몇 가지 더했다.",
+          "양고기 소시지에 칠리 콩을 곁들이거나 양배추 절임을 곁들인 모라비아 요리를 먹을 수 있다."
+        ],
+        "en": [
+          "Its tank-served Pilsner Urquell was famous far and wide, and the quality has stayed very high.",
+          "The menu is filled with Czech classics, plus a few unusual additions.",
+          "You can eat lamb sausages with chilli beans or a Moravian dish with sauerkraut."
+        ],
+        "ja": [
+          "タンクから注ぐピルスナー・ウルケルは昔から名高く、今も品質が高い。",
+          "メニューはチェコの定番料理が中心で、少し変わった品もいくつかある。",
+          "チリビーンズ添えのラムソーセージや、ザワークラウトを添えたモラヴィア料理が食べられる。"
+        ],
+        "zh-Hans": [
+          "从酒罐直接打出的皮尔森欧克一向远近闻名，品质至今很高。",
+          "菜单以捷克经典菜为主，另有几道不寻常的菜。",
+          "可以吃到配辣豆的羊肉香肠，或配酸菜的摩拉维亚菜。"
+        ],
+        "zh-Hant": [
+          "從酒罐直接打出的皮爾森歐克一向遠近馳名，品質至今很高。",
+          "菜單以捷克經典菜為主，另有幾道不尋常的菜。",
+          "可以吃到配辣豆的羊肉香腸，或配酸菜的摩拉維亞菜。"
+        ],
+        "th": [
+          "พิลส์เนอร์ อูร์เควลที่รินจากแทงก์มีชื่อเสียงมาแต่ก่อน และคุณภาพยังสูงจนทุกวันนี้",
+          "เมนูเต็มไปด้วยอาหารเช็กคลาสสิก และมีของแปลกใหม่อีกไม่กี่อย่าง",
+          "มีไส้กรอกเนื้อแกะกับถั่วพริก หรืออาหารโมราเวียกับกะหล่ำปลีดอง"
+        ],
+        "vi": [
+          "Pilsner Urquell rót từ bồn ở đây xưa nay nổi tiếng khắp nơi và chất lượng vẫn rất cao.",
+          "Thực đơn toàn món Séc kinh điển, thêm vài món lạ.",
+          "Có xúc xích cừu với đậu ớt hoặc món Moravia ăn kèm dưa cải muối."
+        ],
+        "id": [
+          "Pilsner Urquell dari tangkinya sudah lama terkenal, dan mutunya tetap sangat tinggi.",
+          "Menunya diisi hidangan klasik Ceko, ditambah beberapa yang tak biasa.",
+          "Ada sosis domba dengan kacang cabai atau hidangan Moravia dengan asinan kubis."
+        ],
+        "es": [
+          "Su Pilsner Urquell de tanque tuvo fama en todas partes y la calidad sigue siendo muy alta.",
+          "La carta se llena de clásicos checos, con algunas incorporaciones poco habituales.",
+          "Se puede comer salchicha de cordero con alubias al chile o un plato moravo con chucrut."
+        ],
+        "fr": [
+          "Sa Pilsner Urquell servie au tank était réputée partout, et la qualité est restée très élevée.",
+          "La carte aligne les classiques tchèques, avec quelques ajouts inattendus.",
+          "On peut y manger des saucisses d'agneau aux haricots pimentés ou un plat morave à la choucroute."
+        ],
+        "it": [
+          "La sua Pilsner Urquell da tank era famosa ovunque e la qualità è rimasta molto alta.",
+          "Il menu è pieno di classici cechi, con qualche aggiunta insolita.",
+          "Si possono mangiare salsicce d'agnello con fagioli al peperoncino o un piatto moravo con crauti."
+        ],
+        "pt-BR": [
+          "A Pilsner Urquell servida do tanque era famosa em toda parte, e a qualidade segue muito alta.",
+          "O cardápio é de clássicos tchecos, com alguns acréscimos incomuns.",
+          "Dá para comer linguiça de cordeiro com feijão apimentado ou um prato morávio com chucrute."
+        ],
+        "de": [
+          "Das Pilsner Urquell aus dem Tank war weithin bekannt, und die Qualität ist bis heute sehr hoch.",
+          "Auf der Karte stehen tschechische Klassiker und ein paar ungewöhnliche Ergänzungen.",
+          "Es gibt Lammwürste mit Chilibohnen oder ein mährisches Gericht mit Sauerkraut."
+        ],
+        "ru": [
+          "Здешний Pilsner Urquell из танка славился повсюду, и качество остаётся очень высоким.",
+          "Меню заполнено чешской классикой и несколькими необычными блюдами.",
+          "Можно заказать бараньи колбаски с фасолью чили или моравское блюдо с квашеной капустой."
+        ],
+        "cs": [
+          "Zdejší tankový Pilsner Urquell býval široko daleko známý a kvalita zůstává velmi vysoká.",
+          "Jídelní lístek plní česká klasika a pár neobvyklých položek.",
+          "Dají se tu jíst jehněčí klobásky s chilli fazolemi nebo moravské jídlo se zelím."
+        ],
+        "pl": [
+          "Tutejszy Pilsner Urquell z tanku słynął szeroko, a jakość wciąż jest bardzo wysoka.",
+          "Menu wypełniają czeskie klasyki i kilka nietypowych dodatków.",
+          "Można zjeść jagnięce kiełbaski z fasolą chili albo morawskie danie z kiszoną kapustą."
+        ],
+        "el": [
+          "Η Pilsner Urquell από δεξαμενή ήταν παντού γνωστή και η ποιότητα μένει πολύ υψηλή.",
+          "Ο κατάλογος έχει τσεχικά κλασικά πιάτα και μερικές ασυνήθιστες προσθήκες.",
+          "Μπορείς να φας λουκάνικα αρνιού με φασόλια τσίλι ή μοραβικό πιάτο με ξινολάχανο."
+        ],
+        "tr": [
+          "Tanktan servis edilen Pilsner Urquell'i eskiden beri ünlüydü ve kalitesi hâlâ çok yüksek.",
+          "Menü Çek klasikleriyle dolu, birkaç alışılmadık ekleme de var.",
+          "Acılı fasulyeli kuzu sosis ya da lahana turşulu bir Moravya yemeği yiyebilirsiniz."
+        ],
+        "nl": [
+          "De Pilsner Urquell uit de tank was wijd en zijd bekend en de kwaliteit is nog altijd heel hoog.",
+          "De kaart staat vol Tsjechische klassiekers, met een paar ongewone toevoegingen.",
+          "Je kunt er lamsworstjes met chilibonen eten of een Moravisch gerecht met zuurkool."
+        ],
+        "da": [
+          "Tank-Pilsner Urquell'en var kendt vidt og bredt, og kvaliteten er stadig meget høj.",
+          "Menuen er fyldt med tjekkiske klassikere og et par usædvanlige tilføjelser.",
+          "Man kan få lammepølser med chilibønner eller en mährisk ret med surkål."
+        ],
+        "nb": [
+          "Tank-Pilsner Urquell-en var kjent vidt og bredt, og kvaliteten er fortsatt svært høy.",
+          "Menyen er full av tsjekkiske klassikere, pluss noen uvanlige tillegg.",
+          "Man kan spise lammepølser med chilibønner eller en mährisk rett med surkål."
+        ],
+        "sv": [
+          "Tank-Pilsner Urquell var vida känd, och kvaliteten är fortfarande mycket hög.",
+          "Menyn består av tjeckiska klassiker och några ovanliga tillskott.",
+          "Man kan äta lammkorv med chilibönor eller en mährisk rätt med surkål."
+        ],
+        "fi": [
+          "Säiliöstä laskettu Pilsner Urquell oli laajalti tunnettu, ja laatu on yhä erittäin korkea.",
+          "Ruokalista on täynnä tšekkiläisiä klassikoita ja muutamia epätavallisia lisäyksiä.",
+          "Tarjolla on lammasmakkaroita chilipapujen kera tai määriläinen ruoka hapankaalin kanssa."
+        ]
+      },
+      "sources": [
+        "https://gotobrno.cz/wp-content/uploads/2024/06/TIC-BRNO-PIVO-2023-EN-06-WEB.pdf",
+        "https://www.inyourpocket.com/Brno/stopkova-pivnice_158983v",
+        "https://stopkova.kolkovna.cz/"
+      ]
+    },
+    {
+      "id": "brno-u-blahovky",
+      "language": "cs",
+      "name": {
+        "cs": "Hostinec U Bláhovky",
+        "en": "Hostinec U Blahovky",
+        "ko": "호스티네츠 우 블라호브키"
+      },
+      "city": {
+        "ko": "브르노",
+        "en": "Brno",
+        "ja": "ブルノ",
+        "zh-Hans": "布尔诺",
+        "zh-Hant": "布爾諾",
+        "th": "บรโน",
+        "vi": "Brno",
+        "id": "Brno",
+        "es": "Brno",
+        "fr": "Brno",
+        "it": "Brno",
+        "pt-BR": "Brno",
+        "de": "Brünn",
+        "ru": "Брно",
+        "cs": "Brno",
+        "pl": "Brno",
+        "el": "Μπρνο",
+        "tr": "Brno",
+        "nl": "Brno",
+        "da": "Brno",
+        "nb": "Brno",
+        "sv": "Brno",
+        "fi": "Brno"
+      },
+      "cuisine": {
+        "ko": "체코 선술집",
+        "en": "Czech pub",
+        "ja": "チェコの居酒屋",
+        "zh-Hans": "捷克小酒馆",
+        "zh-Hant": "捷克小酒館",
+        "th": "ผับแบบเช็ก",
+        "vi": "Quán rượu Séc",
+        "id": "Kedai Ceko",
+        "es": "Taberna checa",
+        "fr": "Bistrot tchèque",
+        "it": "Osteria ceca",
+        "pt-BR": "Bar tcheco",
+        "de": "Tschechisches Wirtshaus",
+        "ru": "Чешский трактир",
+        "cs": "Česká hospoda",
+        "pl": "Czeska gospoda",
+        "el": "Τσεχική ταβέρνα",
+        "tr": "Çek meyhanesi",
+        "nl": "Tsjechisch café",
+        "da": "Tjekkisk værtshus",
+        "nb": "Tsjekkisk vertshus",
+        "sv": "Tjeckisk krog",
+        "fi": "Tšekkiläinen kapakka"
+      },
+      "signature": {
+        "ko": "돼지 무릎 구이",
+        "en": "Roast pork knuckle",
+        "ja": "豚すね肉のロースト",
+        "zh-Hans": "烤猪肘",
+        "zh-Hant": "烤豬肘",
+        "th": "ขาหมูอบ",
+        "vi": "Giò heo nướng",
+        "id": "Lutut babi panggang",
+        "es": "Codillo de cerdo asado",
+        "fr": "Jarret de porc rôti",
+        "it": "Stinco di maiale arrosto",
+        "pt-BR": "Joelho de porco assado",
+        "de": "Gebratene Schweinshaxe",
+        "ru": "Запечённая свиная рулька",
+        "cs": "Pečené vepřové koleno",
+        "pl": "Pieczona golonka",
+        "el": "Ψητό χοιρινό κότσι",
+        "tr": "Fırında domuz incik",
+        "nl": "Geroosterde varkensschenkel",
+        "da": "Ovnstegt svineskank",
+        "nb": "Ovnsstekt svineknoke",
+        "sv": "Ugnsstekt fläsklägg",
+        "fi": "Paahdettu porsaanpotka"
+      },
+      "symbol": "fork.knife",
+      "address": "Gorkého 54, 602 00 Brno",
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 4,
+        "meatiness": 4
+      },
+      "confidence": "medium",
+      "notes": {
+        "ko": [
+          "브르노에서 필스너 우르켈이 가장 좋은 집으로 많이 꼽힌다.",
+          "돼지 무릎 구이는 살이 부드럽고 껍질이 바삭하다.",
+          "올로모우츠 치즈(트바루슈키)를 올린 빵이나 얇게 썬 미트로프(세카나)도 낸다."
+        ],
+        "en": [
+          "Many consider its Pilsner Urquell the best in Brno.",
+          "The pork knuckle has tender meat and crispy skin.",
+          "It also serves bread with Olomouc tvarůžky cheese or slices of sekaná meatloaf."
+        ],
+        "ja": [
+          "ブルノで一番のピルスナー・ウルケルを出す店だと考える人が多い。",
+          "豚すね肉は身が柔らかく、皮がパリッとしている。",
+          "オロモウツ・チーズ(トヴァルーシュキ)のパンや、薄切りのミートローフ(セカナー)もある。"
+        ],
+        "zh-Hans": [
+          "许多人认为这里的皮尔森欧克是布尔诺最好的。",
+          "猪肘肉质软嫩，外皮酥脆。",
+          "也供应奥洛穆茨奶酪(tvarůžky)面包或切片肉糕(sekaná)。"
+        ],
+        "zh-Hant": [
+          "許多人認為這裡的皮爾森歐克是布爾諾最好的。",
+          "豬肘肉質軟嫩，外皮酥脆。",
+          "也供應奧洛穆茨乳酪(tvarůžky)麵包或切片肉糕(sekaná)。"
+        ],
+        "th": [
+          "หลายคนยกให้พิลส์เนอร์ อูร์เควลของที่นี่ดีที่สุดในบรโน",
+          "ขาหมูเนื้อนุ่มและหนังกรอบ",
+          "มีขนมปังกับชีสโอโลมุตส์ (ทวารูชกี) หรือมีตโลฟหั่นแผ่น (เซกานา) ด้วย"
+        ],
+        "vi": [
+          "Nhiều người cho rằng Pilsner Urquell ở đây ngon nhất Brno.",
+          "Giò heo thịt mềm, da giòn.",
+          "Quán cũng có bánh mì với phô mai Olomouc (tvarůžky) hoặc thịt xay nướng thái lát (sekaná)."
+        ],
+        "id": [
+          "Banyak orang menilai Pilsner Urquell di sini yang terbaik di Brno.",
+          "Lutut babinya berdaging empuk dan berkulit renyah.",
+          "Ada juga roti dengan keju Olomouc (tvarůžky) atau irisan meatloaf (sekaná)."
+        ],
+        "es": [
+          "Muchos creen que aquí está la mejor Pilsner Urquell de Brno.",
+          "El codillo tiene la carne tierna y la piel crujiente.",
+          "También hay pan con queso de Olomouc (tvarůžky) o lonchas de pastel de carne (sekaná)."
+        ],
+        "fr": [
+          "Beaucoup estiment qu'on y sert la meilleure Pilsner Urquell de Brno.",
+          "Le jarret a une chair tendre et une peau croustillante.",
+          "On y sert aussi du pain au fromage d'Olomouc (tvarůžky) ou des tranches de pain de viande (sekaná)."
+        ],
+        "it": [
+          "Molti pensano che qui ci sia la migliore Pilsner Urquell di Brno.",
+          "Lo stinco ha carne tenera e cotenna croccante.",
+          "Ci sono anche pane con formaggio di Olomouc (tvarůžky) o fette di polpettone (sekaná)."
+        ],
+        "pt-BR": [
+          "Muitos acham que aqui está a melhor Pilsner Urquell de Brno.",
+          "O joelho de porco tem carne macia e pele crocante.",
+          "Também há pão com queijo de Olomouc (tvarůžky) ou fatias de bolo de carne (sekaná)."
+        ],
+        "de": [
+          "Viele halten das Pilsner Urquell hier für das beste in Brünn.",
+          "Die Haxe hat zartes Fleisch und knusprige Haut.",
+          "Es gibt auch Brot mit Olmützer Quargeln (tvarůžky) oder Scheiben Hackbraten (sekaná)."
+        ],
+        "ru": [
+          "Многие считают здешний Pilsner Urquell лучшим в Брно.",
+          "У рульки нежное мясо и хрустящая шкурка.",
+          "Есть и хлеб с оломоуцким сыром (тваружки) или ломтики мясного рулета (секана)."
+        ],
+        "cs": [
+          "Mnozí tu mají za nejlepší Pilsner Urquell v Brně.",
+          "Koleno má měkké maso a křupavou kůrčičku.",
+          "Dát si tu můžete i tvarůžkový chleba nebo plátky sekané."
+        ],
+        "pl": [
+          "Wielu uważa tutejszy Pilsner Urquell za najlepszy w Brnie.",
+          "Golonka ma kruche mięso i chrupiącą skórkę.",
+          "Jest też chleb z serem ołomunieckim (tvarůžky) albo plastry klopsa (sekaná)."
+        ],
+        "el": [
+          "Πολλοί θεωρούν την Pilsner Urquell του την καλύτερη στο Μπρνο.",
+          "Το κότσι έχει τρυφερό κρέας και τραγανή πέτσα.",
+          "Υπάρχει και ψωμί με τυρί Όλομουτς (tvarůžky) ή φέτες ρολό κιμά (sekaná)."
+        ],
+        "tr": [
+          "Pek çok kişi buradaki Pilsner Urquell'i Brno'nun en iyisi sayar.",
+          "İnciğin eti yumuşak, derisi çıtırdır.",
+          "Olomouc peynirli (tvarůžky) ekmek ya da dilim köfte ekmeği (sekaná) da var."
+        ],
+        "nl": [
+          "Velen vinden de Pilsner Urquell hier de beste van Brno.",
+          "De schenkel heeft mals vlees en een knapperig vel.",
+          "Er is ook brood met Olomoucer kaas (tvarůžky) of plakjes gehaktbrood (sekaná)."
+        ],
+        "da": [
+          "Mange mener, at stedets Pilsner Urquell er den bedste i Brno.",
+          "Skanken har mørt kød og sprød svær.",
+          "Der er også brød med Olomouc-ost (tvarůžky) eller skiver af forloren hare (sekaná)."
+        ],
+        "nb": [
+          "Mange mener at Pilsner Urquell her er den beste i Brno.",
+          "Knoken har mørt kjøtt og sprø svor.",
+          "Det finnes også brød med Olomouc-ost (tvarůžky) eller skiver av kjøttpudding (sekaná)."
+        ],
+        "sv": [
+          "Många anser att Pilsner Urquell här är den bästa i Brno.",
+          "Fläsklägget har mört kött och krispigt skinn.",
+          "Här finns också bröd med Olomouc-ost (tvarůžky) eller skivor av köttfärslimpa (sekaná)."
+        ],
+        "fi": [
+          "Monen mielestä täällä on Brnon paras Pilsner Urquell.",
+          "Potkassa on mureaa lihaa ja rapea kamara.",
+          "Tarjolla on myös leipää Olomoucin juuston (tvarůžky) kera tai lihamureketta (sekaná) viipaleina."
+        ]
+      },
+      "sources": [
+        "https://gotobrno.cz/wp-content/uploads/2024/06/TIC-BRNO-PIVO-2023-EN-06-WEB.pdf",
+        "https://forbes.cz/kam-na-zahradku-dejte-si-betelne-skopek-u-blahovky/",
+        "https://theeuropeanbarguide.com/hostinec-u-blahovky-brno/"
+      ]
+    }
+  ]
+}
