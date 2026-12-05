@@ -1,0 +1,1089 @@
+{
+  "city": "chengdu",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 30.6574,
+    "longitude": 104.0659
+  },
+  "places": [
+    {
+      "id": "chengdu-chen-mapo-tofu-qinghua-road",
+      "name": {
+        "en": "Chen Mapo Tofu (Qinghua Road)",
+        "zh-Hans": "陈麻婆豆腐 (青华路)",
+        "ko": "진마파두부 (칭화루점)"
+      },
+      "cuisine": {
+        "ko": "쓰촨 요리",
+        "en": "Sichuan",
+        "ja": "四川料理",
+        "zh-Hans": "川菜",
+        "zh-Hant": "川菜",
+        "th": "อาหารเสฉวน",
+        "vi": "Món Tứ Xuyên",
+        "id": "Masakan Sichuan",
+        "es": "Cocina de Sichuan",
+        "fr": "Cuisine du Sichuan",
+        "it": "Cucina del Sichuan",
+        "pt-BR": "Culinária de Sichuan",
+        "de": "Sichuan-Küche",
+        "ru": "Сычуаньская кухня",
+        "cs": "Sečuánská kuchyně",
+        "pl": "Kuchnia syczuańska",
+        "el": "Κουζίνα Σετσουάν",
+        "tr": "Sichuan mutfağı",
+        "nl": "Sichuanese keuken",
+        "da": "Sichuansk køkken",
+        "nb": "Sichuansk kjøkken",
+        "sv": "Sichuanesiskt kök",
+        "fi": "Sichuanilainen keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "青羊区青华路10号附10-12号",
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 4.5,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "마파두부",
+        "en": "Mapo tofu",
+        "ja": "麻婆豆腐",
+        "zh-Hans": "麻婆豆腐",
+        "zh-Hant": "麻婆豆腐",
+        "th": "เต้าหู้หมาโพ",
+        "vi": "Đậu phụ Ma Bà",
+        "id": "Tahu mapo",
+        "es": "Tofu mapo",
+        "fr": "Tofu mapo",
+        "it": "Tofu mapo",
+        "pt-BR": "Tofu mapo",
+        "de": "Mapo-Tofu",
+        "ru": "Тофу мапо",
+        "cs": "Tofu mapo",
+        "pl": "Tofu mapo",
+        "el": "Τόφου μάπο",
+        "tr": "Mapo tofu",
+        "nl": "Mapo tofu",
+        "da": "Mapo tofu",
+        "nb": "Mapo tofu",
+        "sv": "Mapo tofu",
+        "fi": "Mapo-tofu"
+      },
+      "notes": {
+        "ko": [
+          "부드러운 두부와 다진 소고기, 향신료를 열이 오래 남는 돌솥에 끓여 낸다.",
+          "얼얼하고 매우며 향이 좋고, 두부는 보드랍고 모양이 흐트러지지 않는다.",
+          "메기를 넣은 마파두부는 생선에 맵고 얼얼한 열기가 밴다."
+        ],
+        "en": [
+          "Silky tofu, minced beef and spices are cooked in a stone pot that holds its heat.",
+          "It is numbing, spicy and fragrant, with tender tofu that keeps its shape.",
+          "The version with catfish carries the spicy, numbing heat into the fish."
+        ],
+        "ja": [
+          "なめらかな豆腐と牛ひき肉、香辛料を、熱が長く残る石鍋で煮込む。",
+          "しびれと辛さ、香りがあり、豆腐はやわらかく形が崩れない。",
+          "ナマズ入りの麻婆豆腐は、魚に辛くしびれる熱がしみる。"
+        ],
+        "zh-Hans": [
+          "嫩滑豆腐、牛肉末和香料在保温的石锅中烧制。",
+          "麻辣鲜香，豆腐细嫩，形整不烂。",
+          "鲶鱼麻婆豆腐让鱼肉也吸满麻辣。"
+        ],
+        "zh-Hant": [
+          "嫩滑豆腐、牛肉末和香料在保溫的石鍋中燒製。",
+          "麻辣鮮香，豆腐細嫩，形整不爛。",
+          "鯰魚麻婆豆腐讓魚肉也吸滿麻辣。"
+        ],
+        "th": [
+          "เต้าหู้เนียนนุ่ม เนื้อวัวสับ และเครื่องเทศ ปรุงในหม้อหินที่เก็บความร้อนได้นาน",
+          "รสชาเผ็ดหอม เต้าหู้นุ่มและคงรูป",
+          "แบบใส่ปลาดุกจะมีความเผ็ดชาซึมเข้าเนื้อปลา"
+        ],
+        "vi": [
+          "Đậu phụ mềm mịn, thịt bò băm và gia vị được nấu trong nồi đá giữ nhiệt lâu.",
+          "Vị tê cay, thơm, đậu phụ mềm mà không nát.",
+          "Phiên bản có cá da trơn cho vị cay tê thấm vào thịt cá."
+        ],
+        "id": [
+          "Tahu lembut, daging sapi cincang, dan rempah dimasak dalam pot batu yang menahan panas.",
+          "Rasanya kebas, pedas, dan harum, dengan tahu lembut yang tetap utuh.",
+          "Versi dengan ikan lele membawa panas pedas dan kebas ke daging ikannya."
+        ],
+        "es": [
+          "Tofu sedoso, ternera picada y especias se cocinan en una olla de piedra que conserva el calor.",
+          "Es picante, adormecedor y aromático, con un tofu tierno que no se deshace.",
+          "La versión con siluro lleva ese picor adormecedor al pescado."
+        ],
+        "fr": [
+          "Tofu soyeux, bœuf haché et épices cuisent dans une marmite en pierre qui garde la chaleur.",
+          "C'est piquant, engourdissant et parfumé, avec un tofu tendre qui garde sa forme.",
+          "La version au silure transmet au poisson ce piquant engourdissant."
+        ],
+        "it": [
+          "Tofu setoso, manzo macinato e spezie cuociono in una pentola di pietra che trattiene il calore.",
+          "È piccante, intorpidente e profumato, con tofu tenero che resta intero.",
+          "La versione con pesce gatto porta nel pesce il calore piccante e intorpidente."
+        ],
+        "pt-BR": [
+          "Tofu sedoso, carne bovina moída e especiarias cozinham em panela de pedra que segura o calor.",
+          "É picante, dormente e perfumado, com tofu macio que não desmancha.",
+          "A versão com bagre leva ao peixe o calor picante e dormente."
+        ],
+        "de": [
+          "Seidiger Tofu, Rinderhack und Gewürze garen in einem Steintopf, der die Hitze hält.",
+          "Er ist prickelnd scharf und duftend, der Tofu zart und formstabil.",
+          "Die Version mit Wels trägt die prickelnde Schärfe in den Fisch."
+        ],
+        "ru": [
+          "Нежный тофу, рубленая говядина и специи готовятся в каменном горшке, долго держащем жар.",
+          "Вкус острый, онемевающий и ароматный, тофу нежный и не разваливается.",
+          "Вариант с сомом переносит острый онемевающий жар в рыбу."
+        ],
+        "cs": [
+          "Hedvábné tofu, mleté hovězí a koření se vaří v kamenném hrnci, který drží teplo.",
+          "Je pálivé, brnivé a voňavé, tofu jemné a drží tvar.",
+          "Verze se sumcem přenáší pálivé brnění do ryby."
+        ],
+        "pl": [
+          "Jedwabiste tofu, mielona wołowina i przyprawy gotują się w kamiennym garnku, który trzyma ciepło.",
+          "Jest ostre, cierpnące i aromatyczne, a tofu delikatne i nie rozpada się.",
+          "Wersja z sumem przenosi ostre cierpnięcie na rybę."
+        ],
+        "el": [
+          "Μεταξένιο τόφου, κιμάς μοσχαρίσιος και μπαχαρικά μαγειρεύονται σε πέτρινο σκεύος που κρατά τη ζέστη.",
+          "Είναι καυτερό, μουδιαστικό και αρωματικό, με τρυφερό τόφου που κρατά το σχήμα του.",
+          "Η εκδοχή με γατόψαρο περνά την καυτερή, μουδιαστική ένταση στο ψάρι."
+        ],
+        "tr": [
+          "İpeksi tofu, kıyma ve baharatlar ısıyı tutan taş bir kapta pişirilir.",
+          "Uyuşturan, acı ve kokulu; tofu yumuşak ve dağılmıyor.",
+          "Yayın balıklı versiyonda acı ve uyuşturan sıcaklık balığa geçiyor."
+        ],
+        "nl": [
+          "Zijdezachte tofu, rundergehakt en specerijen garen in een stenen pot die de warmte vasthoudt.",
+          "Het is tintelend pittig en geurig, met zachte tofu die heel blijft.",
+          "De versie met meerval brengt de tintelende hitte in de vis."
+        ],
+        "da": [
+          "Silkeblød tofu, hakket oksekød og krydderier koges i en stengryde, der holder på varmen.",
+          "Den er prikkende stærk og duftende, med mør tofu, der holder formen.",
+          "Udgaven med malle bærer den prikkende varme ind i fisken."
+        ],
+        "nb": [
+          "Silkemyk tofu, kjøttdeig av storfe og krydder kokes i en steingryte som holder på varmen.",
+          "Den er prikkende sterk og duftende, med mør tofu som holder formen.",
+          "Varianten med malle bærer den prikkende varmen inn i fisken."
+        ],
+        "sv": [
+          "Silkeslen tofu, köttfärs och kryddor tillagas i en stengryta som håller värmen.",
+          "Den är stickande het och doftande, med mjuk tofu som behåller formen.",
+          "Varianten med mal för in den stickande hettan i fisken."
+        ],
+        "fi": [
+          "Silkkinen tofu, naudan jauheliha ja mausteet kypsyvät lämmön pitävässä kiviruukussa.",
+          "Maku on puuduttavan tulinen ja tuoksuva, tofu pehmeää ja muotonsa pitävää.",
+          "Monniversiossa tulinen, puuduttava kuumuus siirtyy kalaan."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/chen-mapo-tofu-qinghua-road",
+        "https://cbgc.scol.com.cn/news/3074882",
+        "https://cbgc.scol.com.cn/news/3794450"
+      ],
+      "city": {
+        "ko": "청두",
+        "en": "Chengdu",
+        "ja": "成都",
+        "zh-Hans": "成都",
+        "zh-Hant": "成都",
+        "th": "เฉิงตู",
+        "vi": "Thành Đô",
+        "id": "Chengdu",
+        "es": "Chengdu",
+        "fr": "Chengdu",
+        "it": "Chengdu",
+        "pt-BR": "Chengdu",
+        "de": "Chengdu",
+        "ru": "Чэнду",
+        "cs": "Čcheng-tu",
+        "pl": "Chengdu",
+        "el": "Τσενγκτού",
+        "tr": "Chengdu",
+        "nl": "Chengdu",
+        "da": "Chengdu",
+        "nb": "Chengdu",
+        "sv": "Chengdu",
+        "fi": "Chengdu"
+      },
+      "latitude": null,
+      "longitude": null,
+      "language": "zh-Hans"
+    },
+    {
+      "id": "chengdu-rongrong-beida-pugaimian",
+      "name": {
+        "en": "Rongrong Beida Pugaimian",
+        "zh-Hans": "蓉荣北大铺盖面",
+        "ko": "룽룽 베이다 푸가이몐"
+      },
+      "cuisine": {
+        "ko": "면",
+        "en": "Noodles",
+        "ja": "麺料理",
+        "zh-Hans": "面食",
+        "zh-Hant": "麵食",
+        "th": "ก๋วยเตี๋ยว",
+        "vi": "Mì",
+        "id": "Mi",
+        "es": "Fideos",
+        "fr": "Nouilles",
+        "it": "Noodles",
+        "pt-BR": "Macarrão oriental",
+        "de": "Nudeln",
+        "ru": "Лапша",
+        "cs": "Nudle",
+        "pl": "Makaron",
+        "el": "Νουντλς",
+        "tr": "Erişte",
+        "nl": "Noedels",
+        "da": "Nudler",
+        "nb": "Nudler",
+        "sv": "Nudlar",
+        "fi": "Nuudelit"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "金牛区解放路二段2-4号",
+      "family": "noodle",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {
+        "noodleBite": 4.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "푸가이몐(넓적한 탕면)",
+        "en": "Pugaimian (flat noodle soup)",
+        "ja": "鋪蓋麺（平たい汁麺）",
+        "zh-Hans": "铺盖面",
+        "zh-Hant": "鋪蓋麵",
+        "th": "บะหมี่แผ่นแบนในน้ำซุป (ผูไก้เมี่ยน)",
+        "vi": "Mì phô cái (mì sợi dẹt nước)",
+        "id": "Pugaimian (mi pipih berkuah)",
+        "es": "Pugaimian (sopa de fideos planos)",
+        "fr": "Pugaimian (soupe de nouilles plates)",
+        "it": "Pugaimian (zuppa di noodles piatti)",
+        "pt-BR": "Pugaimian (sopa de macarrão achatado)",
+        "de": "Pugaimian (Suppe mit flachen Nudeln)",
+        "ru": "Пугаймянь (суп с плоской лапшой)",
+        "cs": "Pugaimian (polévka s plochými nudlemi)",
+        "pl": "Pugaimian (zupa z płaskim makaronem)",
+        "el": "Πουγκάιμιαν (σούπα με πλατιά νουντλς)",
+        "tr": "Pugaimian (yassı erişte çorbası)",
+        "nl": "Pugaimian (soep met platte noedels)",
+        "da": "Pugaimian (suppe med flade nudler)",
+        "nb": "Pugaimian (suppe med flate nudler)",
+        "sv": "Pugaimian (soppa med platta nudlar)",
+        "fi": "Pugaimian (litteä nuudelikeitto)"
+      },
+      "notes": {
+        "ko": [
+          "반죽을 당겨 만드는 넓적한 면은 얇고 부드러우면서도 씹는 맛이 좋다.",
+          "매운 소고기 고명은 살짝 단맛이 돈다.",
+          "순한 토종닭 조림 고명은 표고버섯 향이 가득하다."
+        ],
+        "en": [
+          "The hand-pulled flat noodles are thin and soft, with a pleasant chew.",
+          "The spicy beef topping has a hint of sweetness.",
+          "The milder stewed free-range chicken topping is full of shiitake aroma."
+        ],
+        "ja": [
+          "生地を引き伸ばして作る平たい麺は薄くやわらかく、心地よいコシがある。",
+          "辛い牛肉の具にはほのかな甘みがある。",
+          "辛くない地鶏の煮込みの具は、椎茸の香りがたっぷり。"
+        ],
+        "zh-Hans": [
+          "手拉的宽面薄而软，又有嚼劲。",
+          "麻辣牛肉臊子略带回甜。",
+          "不辣的炖土鸡臊子满是香菇香。"
+        ],
+        "zh-Hant": [
+          "手拉的寬麵薄而軟，又有嚼勁。",
+          "麻辣牛肉臊子略帶回甜。",
+          "不辣的燉土雞臊子滿是香菇香。"
+        ],
+        "th": [
+          "เส้นแบนที่ดึงด้วยมือบางนุ่ม และมีความหนึบกำลังดี",
+          "หน้าเนื้อวัวเผ็ดมีรสหวานเล็กน้อย",
+          "หน้าไก่บ้านตุ๋นแบบไม่เผ็ดหอมกลิ่นเห็ดหอม"
+        ],
+        "vi": [
+          "Sợi mì dẹt kéo tay mỏng, mềm mà vẫn dai.",
+          "Phần thịt bò cay có chút ngọt hậu.",
+          "Phần gà ta hầm không cay đậm mùi nấm hương."
+        ],
+        "id": [
+          "Mi pipih tarik tangan tipis dan lembut, tetapi tetap kenyal.",
+          "Topping daging sapi pedasnya sedikit manis.",
+          "Topping ayam kampung rebus yang tidak pedas harum jamur shiitake."
+        ],
+        "es": [
+          "Los fideos planos estirados a mano son finos y suaves, con un mordisco agradable.",
+          "La ternera picante tiene un toque dulce.",
+          "El pollo de corral guisado, más suave, está lleno de aroma a shiitake."
+        ],
+        "fr": [
+          "Les nouilles plates étirées à la main sont fines et tendres, avec une agréable mâche.",
+          "Le bœuf épicé a une pointe de douceur.",
+          "Le poulet fermier mijoté, plus doux, embaume le shiitaké."
+        ],
+        "it": [
+          "I noodles piatti tirati a mano sono sottili e morbidi, con una bella masticabilità.",
+          "Il manzo piccante ha una punta di dolcezza.",
+          "Il pollo ruspante stufato, più delicato, è ricco di profumo di shiitake."
+        ],
+        "pt-BR": [
+          "O macarrão achatado puxado à mão é fino e macio, com boa mastigação.",
+          "A carne picante tem um toque adocicado.",
+          "O frango caipira ensopado, mais suave, é cheio de aroma de shiitake."
+        ],
+        "de": [
+          "Die handgezogenen flachen Nudeln sind dünn und weich, mit angenehmem Biss.",
+          "Das scharfe Rindfleisch hat einen Hauch Süße.",
+          "Das mildere geschmorte Freilandhuhn duftet intensiv nach Shiitake."
+        ],
+        "ru": [
+          "Тянутая вручную плоская лапша тонкая и мягкая, но приятно упругая.",
+          "Острая говядина с лёгкой сладостью.",
+          "Более мягкая тушёная домашняя курица полна аромата шиитаке."
+        ],
+        "cs": [
+          "Ručně tažené ploché nudle jsou tenké a měkké, s příjemným skusem.",
+          "Pálivé hovězí má nádech sladkosti.",
+          "Jemnější dušené kuře z volného chovu voní houbami šiitake."
+        ],
+        "pl": [
+          "Ręcznie ciągnięty płaski makaron jest cienki i miękki, ale przyjemnie sprężysty.",
+          "Ostra wołowina ma nutę słodyczy.",
+          "Łagodniejszy duszony kurczak z wolnego wybiegu pachnie grzybami shiitake."
+        ],
+        "el": [
+          "Τα πλατιά νουντλς τραβηγμένα στο χέρι είναι λεπτά και μαλακά, με ευχάριστη μάσηση.",
+          "Το καυτερό μοσχάρι έχει μια νότα γλύκας.",
+          "Το πιο ήπιο μαγειρευτό κοτόπουλο ελευθέρας βοσκής γεμίζει άρωμα σιιτάκε."
+        ],
+        "tr": [
+          "Elde çekilen yassı erişte ince ve yumuşak, hoş bir çiğnemesi var.",
+          "Acılı dana etinde hafif bir tatlılık var.",
+          "Acısız haşlanmış köy tavuğu shiitake kokusuyla dolu."
+        ],
+        "nl": [
+          "De met de hand getrokken platte noedels zijn dun en zacht, met een fijne beet.",
+          "Het pittige rundvlees heeft een vleugje zoet.",
+          "De mildere gestoofde scharrelkip zit vol shiitakegeur."
+        ],
+        "da": [
+          "De håndtrukne flade nudler er tynde og bløde med en behagelig bid.",
+          "Det stærke oksekød har et strejf af sødme.",
+          "Den mildere stuvede fritgående kylling er fuld af shiitakeduft."
+        ],
+        "nb": [
+          "De håndtrukne flate nudlene er tynne og myke, med god tyggemotstand.",
+          "Det sterke storfekjøttet har et snev av sødme.",
+          "Den mildere stuede frittgående kyllingen er full av shiitakeduft."
+        ],
+        "sv": [
+          "De handdragna platta nudlarna är tunna och mjuka, med skönt tuggmotstånd.",
+          "Det starka nötköttet har en antydan av sötma.",
+          "Den mildare stuvade frigående kycklingen doftar av shiitake."
+        ],
+        "fi": [
+          "Käsin vedetyt litteät nuudelit ovat ohuita ja pehmeitä, mutta mukavan purutuntuisia.",
+          "Tulisessa naudanlihassa on häivähdys makeutta.",
+          "Miedompi haudutettu vapaan kanan liha tuoksuu shiitakelta."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/rongrong-beida-pugaimian",
+        "https://cbgc.scol.com.cn/news/3794450",
+        "https://foodle.pro/restaurants/michelin-star-restaurants/bib-gourmand/c-china/chengdu/year-2025"
+      ],
+      "city": {
+        "ko": "청두",
+        "en": "Chengdu",
+        "ja": "成都",
+        "zh-Hans": "成都",
+        "zh-Hant": "成都",
+        "th": "เฉิงตู",
+        "vi": "Thành Đô",
+        "id": "Chengdu",
+        "es": "Chengdu",
+        "fr": "Chengdu",
+        "it": "Chengdu",
+        "pt-BR": "Chengdu",
+        "de": "Chengdu",
+        "ru": "Чэнду",
+        "cs": "Čcheng-tu",
+        "pl": "Chengdu",
+        "el": "Τσενγκτού",
+        "tr": "Chengdu",
+        "nl": "Chengdu",
+        "da": "Chengdu",
+        "nb": "Chengdu",
+        "sv": "Chengdu",
+        "fi": "Chengdu"
+      },
+      "latitude": null,
+      "longitude": null,
+      "language": "zh-Hans"
+    },
+    {
+      "id": "chengdu-yangboying-za-jiang-mian",
+      "name": {
+        "en": "Yangboying Chuan Tong Za Jiang Mian",
+        "zh-Hans": "杨伯英传统杂酱面",
+        "ko": "양보잉 전통 자장몐"
+      },
+      "cuisine": {
+        "ko": "면",
+        "en": "Noodles",
+        "ja": "麺料理",
+        "zh-Hans": "面食",
+        "zh-Hant": "麵食",
+        "th": "ก๋วยเตี๋ยว",
+        "vi": "Mì",
+        "id": "Mi",
+        "es": "Fideos",
+        "fr": "Nouilles",
+        "it": "Noodles",
+        "pt-BR": "Macarrão oriental",
+        "de": "Nudeln",
+        "ru": "Лапша",
+        "cs": "Nudle",
+        "pl": "Makaron",
+        "el": "Νουντλς",
+        "tr": "Erişte",
+        "nl": "Noedels",
+        "da": "Nudler",
+        "nb": "Nudler",
+        "sv": "Nudlar",
+        "fi": "Nuudelit"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "青羊区铜丝街19号附13号",
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "자장몐(다진 돼지고기 양념 비빔면)",
+        "en": "Za jiang mian (noodles with minced pork sauce)",
+        "ja": "炸醤麺（豚ひき肉みそ和え麺）",
+        "zh-Hans": "杂酱面",
+        "zh-Hant": "雜醬麵",
+        "th": "บะหมี่คลุกซอสหมูสับ (จ๋าเจี้ยงเมี่ยน)",
+        "vi": "Mì tạp tương (mì trộn sốt thịt heo băm)",
+        "id": "Za jiang mian (mi saus daging babi cincang)",
+        "es": "Za jiang mian (fideos con salsa de cerdo picado)",
+        "fr": "Za jiang mian (nouilles à la sauce de porc haché)",
+        "it": "Za jiang mian (noodles al sugo di maiale tritato)",
+        "pt-BR": "Za jiang mian (macarrão com molho de porco moído)",
+        "de": "Za jiang mian (Nudeln mit Schweinehacksauce)",
+        "ru": "Цзацзянмянь (лапша с соусом из свиного фарша)",
+        "cs": "Za jiang mian (nudle s omáčkou z mletého vepřového)",
+        "pl": "Za jiang mian (makaron z sosem z mielonej wieprzowiny)",
+        "el": "Τζατζιάνγκ μιαν (νουντλς με σάλτσα χοιρινού κιμά)",
+        "tr": "Za jiang mian (domuz kıymalı soslu erişte)",
+        "nl": "Za jiang mian (noedels met gehakt-varkenssaus)",
+        "da": "Za jiang mian (nudler med hakket svinekødssauce)",
+        "nb": "Za jiang mian (nudler med saus av svinekjøttdeig)",
+        "sv": "Za jiang mian (nudlar med fläskfärssås)",
+        "fi": "Za jiang mian (nuudelit sianjauhelihakastikkeella)"
+      },
+      "notes": {
+        "ko": [
+          "다진 돼지고기 양념에 깨장, 고추기름, 화자오를 더한 비빔면은 향이 진하다.",
+          "면과 고명을 전통 방식으로 만들며, 고명마다 맛이 확연히 다르다.",
+          "매운 것이 부담스러우면 해물 국물 물만두가 있다."
+        ],
+        "en": [
+          "Noodles dressed in minced pork sauce with sesame paste, chilli oil and Sichuan pepper give off a heady aroma.",
+          "Noodles and toppings are made the traditional way, each topping tasting distinctly different.",
+          "For less heat, there are dumplings in seafood soup."
+        ],
+        "ja": [
+          "豚ひき肉のたれに芝麻醤、ラー油、花椒を合わせた和え麺は、香りが濃い。",
+          "麺と具は昔ながらの方法で作り、具ごとに味がはっきり違う。",
+          "辛さが苦手なら、海鮮スープの水餃子がある。"
+        ],
+        "zh-Hans": [
+          "猪肉末杂酱配芝麻酱、红油和花椒拌面，香气浓郁。",
+          "面和臊子都用传统做法，各种臊子味道差别明显。",
+          "怕辣可以点海鲜汤水饺。"
+        ],
+        "zh-Hant": [
+          "豬肉末雜醬配芝麻醬、紅油和花椒拌麵，香氣濃郁。",
+          "麵和臊子都用傳統做法，各種臊子味道差別明顯。",
+          "怕辣可以點海鮮湯水餃。"
+        ],
+        "th": [
+          "บะหมี่คลุกซอสหมูสับกับงาบด น้ำมันพริก และพริกเสฉวน มีกลิ่นหอมเข้มข้น",
+          "เส้นและเครื่องโรยทำแบบดั้งเดิม แต่ละแบบรสชาติต่างกันชัดเจน",
+          "ถ้าไม่อยากเผ็ดมีเกี๊ยวน้ำซุปทะเล"
+        ],
+        "vi": [
+          "Mì trộn sốt thịt heo băm với sốt mè, dầu ớt và hoa tiêu Tứ Xuyên thơm nồng.",
+          "Mì và các loại nhân phủ làm theo cách truyền thống, mỗi loại một vị rõ rệt.",
+          "Ai ngại cay có sủi cảo nước dùng hải sản."
+        ],
+        "id": [
+          "Mi dengan saus babi cincang, pasta wijen, minyak cabai, dan lada Sichuan beraroma kuat.",
+          "Mi dan toppingnya dibuat secara tradisional, rasa tiap topping jelas berbeda.",
+          "Bagi yang tak tahan pedas, ada pangsit kuah seafood."
+        ],
+        "es": [
+          "Los fideos con salsa de cerdo picado, pasta de sésamo, aceite de chile y pimienta de Sichuan desprenden un aroma intenso.",
+          "Fideos y acompañamientos se hacen a la manera tradicional, cada uno con un sabor bien distinto.",
+          "Para menos picante, hay empanadillas en sopa de marisco."
+        ],
+        "fr": [
+          "Les nouilles à la sauce de porc haché, pâte de sésame, huile pimentée et poivre du Sichuan dégagent un parfum entêtant.",
+          "Nouilles et garnitures sont faites à l'ancienne, chaque garniture au goût bien distinct.",
+          "Pour moins de piquant, il y a des raviolis en soupe de fruits de mer."
+        ],
+        "it": [
+          "I noodles con sugo di maiale tritato, pasta di sesamo, olio al peperoncino e pepe di Sichuan sprigionano un profumo intenso.",
+          "Noodles e condimenti sono fatti in modo tradizionale, ognuno dal gusto ben diverso.",
+          "Per meno piccante ci sono ravioli in zuppa di mare."
+        ],
+        "pt-BR": [
+          "O macarrão com molho de porco moído, pasta de gergelim, óleo de pimenta e pimenta de Sichuan tem aroma intenso.",
+          "Macarrão e coberturas são feitos do jeito tradicional, cada cobertura com sabor bem distinto.",
+          "Para menos picância, há bolinhos em sopa de frutos do mar."
+        ],
+        "de": [
+          "Nudeln mit Schweinehacksauce, Sesampaste, Chiliöl und Sichuanpfeffer verströmen einen betörenden Duft.",
+          "Nudeln und Beläge entstehen auf traditionelle Weise, jeder Belag schmeckt deutlich anders.",
+          "Wer es milder mag, nimmt Teigtaschen in Meeresfrüchtesuppe."
+        ],
+        "ru": [
+          "Лапша с соусом из свиного фарша, кунжутной пастой, острым маслом и сычуаньским перцем пахнет густо и пьяняще.",
+          "Лапшу и добавки готовят по-традиционному, у каждой добавки свой отчётливый вкус.",
+          "Для тех, кто не любит острое, есть пельмени в бульоне с морепродуктами."
+        ],
+        "cs": [
+          "Nudle s omáčkou z mletého vepřového, sezamovou pastou, chilli olejem a sečuánským pepřem silně voní.",
+          "Nudle i přílohy se dělají tradičně a každá chutná výrazně jinak.",
+          "Kdo nechce pálivé, má knedlíčky v polévce z mořských plodů."
+        ],
+        "pl": [
+          "Makaron z sosem z mielonej wieprzowiny, pastą sezamową, olejem chili i pieprzem syczuańskim intensywnie pachnie.",
+          "Makaron i dodatki robi się tradycyjnie, każdy dodatek smakuje wyraźnie inaczej.",
+          "Dla unikających ostrego są pierożki w zupie z owoców morza."
+        ],
+        "el": [
+          "Τα νουντλς με σάλτσα χοιρινού κιμά, πάστα σουσαμιού, λάδι τσίλι και πιπέρι Σετσουάν αναδίδουν μεθυστικό άρωμα.",
+          "Νουντλς και συνοδευτικά φτιάχνονται παραδοσιακά, το καθένα με σαφώς διαφορετική γεύση.",
+          "Για λιγότερη καυτερή γεύση υπάρχουν ντάμπλινγκ σε σούπα θαλασσινών."
+        ],
+        "tr": [
+          "Domuz kıyması sosu, susam ezmesi, acı yağ ve Sichuan biberiyle karıştırılan erişte yoğun kokuyor.",
+          "Erişte ve üstlükler geleneksel yolla yapılıyor, her birinin tadı belirgin biçimde farklı.",
+          "Acı istemeyenler için deniz ürünlü çorbada mantı var."
+        ],
+        "nl": [
+          "Noedels met gehakt-varkenssaus, sesampasta, chili-olie en Sichuanpeper geven een bedwelmende geur.",
+          "Noedels en toppings worden op traditionele wijze gemaakt, elke topping smaakt duidelijk anders.",
+          "Wie minder pit wil, neemt dumplings in zeevruchtensoep."
+        ],
+        "da": [
+          "Nudler med sauce af hakket svinekød, sesampasta, chiliolie og Sichuanpeber dufter berusende.",
+          "Nudler og toppings laves traditionelt, og hver topping smager tydeligt forskelligt.",
+          "Til dem, der vil have mindre styrke, er der dumplings i skaldyrssuppe."
+        ],
+        "nb": [
+          "Nudler med saus av svinekjøttdeig, sesampasta, chiliolje og sichuanpepper dufter berusende.",
+          "Nudler og toppinger lages på tradisjonelt vis, og hver topping smaker tydelig ulikt.",
+          "For mindre styrke finnes dumplings i sjømatsuppe."
+        ],
+        "sv": [
+          "Nudlar med fläskfärssås, sesampasta, chiliolja och sichuanpeppar sprider en berusande doft.",
+          "Nudlar och toppingar görs traditionellt, och varje topping smakar tydligt olika.",
+          "För mindre hetta finns dumplings i skaldjurssoppa."
+        ],
+        "fi": [
+          "Sianjauhelihakastikkeella, seesamitahnalla, chiliöljyllä ja sichuaninpippurilla maustetut nuudelit tuoksuvat huumaavasti.",
+          "Nuudelit ja lisukkeet tehdään perinteisesti, ja jokainen lisuke maistuu selvästi erilaiselta.",
+          "Miedompaa haluaville on nyyttejä äyriäisliemessä."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/yangboying-za-jiang-mian",
+        "https://cbgc.scol.com.cn/news/3794450",
+        "https://foodle.pro/restaurants/michelin-star-restaurants/bib-gourmand/c-china/chengdu/year-2025"
+      ],
+      "city": {
+        "ko": "청두",
+        "en": "Chengdu",
+        "ja": "成都",
+        "zh-Hans": "成都",
+        "zh-Hant": "成都",
+        "th": "เฉิงตู",
+        "vi": "Thành Đô",
+        "id": "Chengdu",
+        "es": "Chengdu",
+        "fr": "Chengdu",
+        "it": "Chengdu",
+        "pt-BR": "Chengdu",
+        "de": "Chengdu",
+        "ru": "Чэнду",
+        "cs": "Čcheng-tu",
+        "pl": "Chengdu",
+        "el": "Τσενγκτού",
+        "tr": "Chengdu",
+        "nl": "Chengdu",
+        "da": "Chengdu",
+        "nb": "Chengdu",
+        "sv": "Chengdu",
+        "fi": "Chengdu"
+      },
+      "latitude": null,
+      "longitude": null,
+      "language": "zh-Hans"
+    },
+    {
+      "id": "chengdu-ting-yuan-399",
+      "name": {
+        "en": "Ting Yuan 399 (Jinjiang)",
+        "zh-Hans": "庭院399 (锦江)",
+        "ko": "팅위안 399 (진장)"
+      },
+      "cuisine": {
+        "ko": "쓰촨 요리",
+        "en": "Sichuan",
+        "ja": "四川料理",
+        "zh-Hans": "川菜",
+        "zh-Hant": "川菜",
+        "th": "อาหารเสฉวน",
+        "vi": "Món Tứ Xuyên",
+        "id": "Masakan Sichuan",
+        "es": "Cocina de Sichuan",
+        "fr": "Cuisine du Sichuan",
+        "it": "Cucina del Sichuan",
+        "pt-BR": "Culinária de Sichuan",
+        "de": "Sichuan-Küche",
+        "ru": "Сычуаньская кухня",
+        "cs": "Sečuánská kuchyně",
+        "pl": "Kuchnia syczuańska",
+        "el": "Κουζίνα Σετσουάν",
+        "tr": "Sichuan mutfağı",
+        "nl": "Sichuanese keuken",
+        "da": "Sichuansk køkken",
+        "nb": "Sichuansk kjøkken",
+        "sv": "Sichuanesiskt kök",
+        "fi": "Sichuanilainen keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "锦江区静居寺399号",
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 4.0,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "향신료 국물에 데친 드렁허리",
+        "en": "Swamp eel poached in spiced broth",
+        "ja": "香辛料スープで煮たタウナギ",
+        "zh-Hans": "香料汤汁烫黄鳝",
+        "zh-Hant": "香料湯汁燙黃鱔",
+        "th": "ปลาไหลนาลวกในน้ำซุปเครื่องเทศ",
+        "vi": "Lươn chần nước dùng gia vị",
+        "id": "Belut rebus kuah rempah",
+        "es": "Anguila de pantano escalfada en caldo especiado",
+        "fr": "Anguille des marais pochée au bouillon épicé",
+        "it": "Anguilla di palude in brodo speziato",
+        "pt-BR": "Enguia-de-pântano escaldada em caldo temperado",
+        "de": "In Gewürzbrühe pochierter Kiemenschlitzaal",
+        "ru": "Угорь, сваренный в пряном бульоне",
+        "cs": "Úhoř pošírovaný v kořeněném vývaru",
+        "pl": "Węgorz bagienny gotowany w przyprawionym bulionie",
+        "el": "Χέλι βάλτου ποσέ σε μπαχαρένιο ζωμό",
+        "tr": "Baharatlı et suyunda haşlanmış bataklık yılanbalığı",
+        "nl": "Moerasaal gepocheerd in kruidige bouillon",
+        "da": "Sumpål pocheret i krydret bouillon",
+        "nb": "Sumpål posjert i krydret buljong",
+        "sv": "Sumpål pocherad i kryddig buljong",
+        "fi": "Mausteliemessä haudutettu suoankerias"
+      },
+      "notes": {
+        "ko": [
+          "통통한 민물 드렁허리를 향신료 국물에 데친 뒤 상에서 뜨거운 기름을 끼얹는다.",
+          "살은 부드럽고 촉촉하면서도 바삭하게 씹히는 맛이 있다.",
+          "새눈고추와 절인 고추로 볶은 돼지 간·콩팥도 많이 찾는다."
+        ],
+        "en": [
+          "Plump freshwater swamp eels are poached in spiced broth, then doused with sizzling oil at the table.",
+          "The flesh is tender and juicy, yet has a crisp chew.",
+          "Pork liver and kidney stir-fried with bird's eye and pickled chillies is another favourite."
+        ],
+        "ja": [
+          "肉厚の淡水タウナギを香辛料のスープで煮て、卓上で熱した油をかける。",
+          "身はやわらかくジューシーで、それでいてカリッとした歯ごたえがある。",
+          "キダチトウガラシと漬けた唐辛子で炒めた豚レバーとマメも人気。"
+        ],
+        "zh-Hans": [
+          "肥美的河鲜黄鳝在香料汤汁中烫熟，上桌时淋上滚油。",
+          "鳝肉嫩而多汁，又有脆劲。",
+          "小米辣和泡椒炒的猪肝腰花也很受欢迎。"
+        ],
+        "zh-Hant": [
+          "肥美的河鮮黃鱔在香料湯汁中燙熟，上桌時淋上滾油。",
+          "鱔肉嫩而多汁，又有脆勁。",
+          "小米辣和泡椒炒的豬肝腰花也很受歡迎。"
+        ],
+        "th": [
+          "ปลาไหลนาตัวอวบลวกในน้ำซุปเครื่องเทศ แล้วราดน้ำมันร้อนที่โต๊ะ",
+          "เนื้อนุ่มฉ่ำแต่ยังกรุบเวลาเคี้ยว",
+          "ตับและไตหมูผัดพริกขี้หนูกับพริกดองก็เป็นเมนูยอดนิยม"
+        ],
+        "vi": [
+          "Lươn nước ngọt béo được chần trong nước dùng gia vị rồi rưới dầu nóng ngay tại bàn.",
+          "Thịt lươn mềm, mọng nước mà vẫn giòn khi nhai.",
+          "Gan và cật heo xào ớt hiểm, ớt ngâm cũng được ưa chuộng."
+        ],
+        "id": [
+          "Belut air tawar yang gemuk direbus dalam kuah rempah, lalu disiram minyak panas di meja.",
+          "Dagingnya lembut dan juicy, tetapi tetap renyah saat dikunyah.",
+          "Hati dan ginjal babi tumis cabai rawit dan cabai acar juga favorit."
+        ],
+        "es": [
+          "Anguilas de pantano carnosas se escalfan en caldo especiado y se riegan con aceite humeante en la mesa.",
+          "La carne es tierna y jugosa, pero con un mordisco crujiente.",
+          "El hígado y riñón de cerdo salteados con guindilla y chile encurtido son otro favorito."
+        ],
+        "fr": [
+          "De charnues anguilles des marais sont pochées dans un bouillon épicé, puis arrosées d'huile grésillante à table.",
+          "La chair est tendre et juteuse, avec une mâche croquante.",
+          "Le foie et les rognons de porc sautés au piment oiseau et au piment mariné sont un autre classique."
+        ],
+        "it": [
+          "Anguille di palude carnose vengono sbollentate in brodo speziato e irrorate d'olio bollente al tavolo.",
+          "La carne è tenera e succosa, ma con una masticabilità croccante.",
+          "Fegato e rognone di maiale saltati con peperoncino e peperoncino sottaceto sono un altro preferito."
+        ],
+        "pt-BR": [
+          "Enguias-de-pântano carnudas são escaldadas em caldo temperado e regadas com óleo fervente à mesa.",
+          "A carne é macia e suculenta, mas com mordida crocante.",
+          "Fígado e rim de porco salteados com pimenta-olho-de-pássaro e pimenta em conserva são outro favorito."
+        ],
+        "de": [
+          "Fleischige Süßwasseraale werden in Gewürzbrühe pochiert und am Tisch mit zischendem Öl übergossen.",
+          "Das Fleisch ist zart und saftig, hat aber knackigen Biss.",
+          "Schweineleber und -niere, mit Vogelaugenchili und eingelegtem Chili gebraten, sind ein weiterer Favorit."
+        ],
+        "ru": [
+          "Мясистых пресноводных угрей варят в пряном бульоне и поливают раскалённым маслом прямо за столом.",
+          "Мясо нежное и сочное, но хрустит на зубах.",
+          "Свиная печень и почки, жаренные с перцем чили и маринованным перцем, — ещё одно любимое блюдо."
+        ],
+        "cs": [
+          "Masití sladkovodní úhoři se pošírují v kořeněném vývaru a u stolu se přelijí rozpáleným olejem.",
+          "Maso je jemné a šťavnaté, a přitom křupavě skousnutelné.",
+          "Oblíbená jsou i vepřová játra a ledvinky orestované s chilli a nakládanými paprikami."
+        ],
+        "pl": [
+          "Mięsiste słodkowodne węgorze gotuje się w przyprawionym bulionie i polewa przy stole gorącym olejem.",
+          "Mięso jest delikatne i soczyste, a przy tym chrupiące.",
+          "Wątróbka i nerki wieprzowe smażone z chili i marynowaną papryką to kolejny ulubiony wybór."
+        ],
+        "el": [
+          "Παχιά χέλια γλυκού νερού βράζουν σε μπαχαρένιο ζωμό και περιχύνονται στο τραπέζι με καυτό λάδι.",
+          "Η σάρκα είναι τρυφερή και ζουμερή, αλλά με τραγανή μάσηση.",
+          "Το συκώτι και τα νεφρά χοιρινού σοταρισμένα με τσίλι και τουρσί πιπεριές είναι άλλο ένα αγαπημένο."
+        ],
+        "tr": [
+          "Dolgun tatlı su yılanbalıkları baharatlı suda haşlanıp masada kızgın yağ dökülerek sunuluyor.",
+          "Eti yumuşak ve sulu, ama çıtır bir çiğnemesi var.",
+          "Kuş gözü biberi ve turşu biberle sotelenen domuz ciğeri ve böbreği de çok seviliyor."
+        ],
+        "nl": [
+          "Vlezige zoetwateralen worden gepocheerd in kruidige bouillon en aan tafel overgoten met sissende olie.",
+          "Het vlees is mals en sappig, maar heeft een krokante beet.",
+          "Varkenslever en -nier gewokt met vogelpeper en ingelegde peper zijn een andere favoriet."
+        ],
+        "da": [
+          "Kødfulde ferskvandsål pocheres i krydret bouillon og overhældes med sydende olie ved bordet.",
+          "Kødet er mørt og saftigt, men har sprød bid.",
+          "Svinelever og -nyre stegt med chili og syltet chili er en anden favorit."
+        ],
+        "nb": [
+          "Kjøttfulle ferskvannsål posjeres i krydret buljong og overøses med sydende olje ved bordet.",
+          "Kjøttet er mørt og saftig, men har sprø tyggemotstand.",
+          "Svinelever og -nyre stekt med chili og syltet chili er en annen favoritt."
+        ],
+        "sv": [
+          "Köttiga sötvattensålar pocheras i kryddig buljong och överhälls med fräsande olja vid bordet.",
+          "Köttet är mört och saftigt men har krispigt tuggmotstånd.",
+          "Fläsklever och -njure wokade med chili och inlagd chili är en annan favorit."
+        ],
+        "fi": [
+          "Lihaisat makean veden ankeriaat haudutetaan mausteliemessä ja valellaan pöydässä kuumalla öljyllä.",
+          "Liha on mureaa ja mehevää, mutta silti rapsakan purutuntuista.",
+          "Chilin ja säilötyn chilin kanssa paistettu porsaan maksa ja munuainen on toinen suosikki."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/ting-yuan-399",
+        "https://cbgc.scol.com.cn/news/3794450",
+        "https://foodle.pro/restaurants/michelin-star-restaurants/bib-gourmand/c-china/chengdu/year-2025"
+      ],
+      "city": {
+        "ko": "청두",
+        "en": "Chengdu",
+        "ja": "成都",
+        "zh-Hans": "成都",
+        "zh-Hant": "成都",
+        "th": "เฉิงตู",
+        "vi": "Thành Đô",
+        "id": "Chengdu",
+        "es": "Chengdu",
+        "fr": "Chengdu",
+        "it": "Chengdu",
+        "pt-BR": "Chengdu",
+        "de": "Chengdu",
+        "ru": "Чэнду",
+        "cs": "Čcheng-tu",
+        "pl": "Chengdu",
+        "el": "Τσενγκτού",
+        "tr": "Chengdu",
+        "nl": "Chengdu",
+        "da": "Chengdu",
+        "nb": "Chengdu",
+        "sv": "Chengdu",
+        "fi": "Chengdu"
+      },
+      "latitude": null,
+      "longitude": null,
+      "language": "zh-Hans"
+    },
+    {
+      "id": "chengdu-zhuan-zhuan-hui",
+      "name": {
+        "en": "Zhuan Zhuan Hui (Jinjiang)",
+        "zh-Hans": "转转会 (锦江)",
+        "ko": "좐좐후이 (진장)"
+      },
+      "cuisine": {
+        "ko": "쓰촨 요리",
+        "en": "Sichuan",
+        "ja": "四川料理",
+        "zh-Hans": "川菜",
+        "zh-Hant": "川菜",
+        "th": "อาหารเสฉวน",
+        "vi": "Món Tứ Xuyên",
+        "id": "Masakan Sichuan",
+        "es": "Cocina de Sichuan",
+        "fr": "Cuisine du Sichuan",
+        "it": "Cucina del Sichuan",
+        "pt-BR": "Culinária de Sichuan",
+        "de": "Sichuan-Küche",
+        "ru": "Сычуаньская кухня",
+        "cs": "Sečuánská kuchyně",
+        "pl": "Kuchnia syczuańska",
+        "el": "Κουζίνα Σετσουάν",
+        "tr": "Sichuan mutfağı",
+        "nl": "Sichuanese keuken",
+        "da": "Sichuansk køkken",
+        "nb": "Sichuansk kjøkken",
+        "sv": "Sichuanesiskt kök",
+        "fi": "Sichuanilainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "锦江区莲花南路27号",
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "signature": {
+        "ko": "양념 간장에 졸인 돼지 곱창 볶음",
+        "en": "Braised fatty pork intestine",
+        "ja": "豚の大腸の醤油煮炒め",
+        "zh-Hans": "卤肥肠",
+        "zh-Hant": "滷肥腸",
+        "th": "ไส้หมูตุ๋นซีอิ๊วผัด",
+        "vi": "Lòng heo kho xào",
+        "id": "Usus babi bumbu kecap tumis",
+        "es": "Intestino de cerdo guisado",
+        "fr": "Gros intestin de porc braisé",
+        "it": "Intestino di maiale brasato",
+        "pt-BR": "Tripa de porco braseada",
+        "de": "Geschmorter Schweinedarm",
+        "ru": "Тушёные свиные кишки",
+        "cs": "Dušená vepřová střívka",
+        "pl": "Duszone jelito wieprzowe",
+        "el": "Μαγειρευτό χοιρινό έντερο",
+        "tr": "Kızartılmış domuz bağırsağı",
+        "nl": "Gestoofde varkensdarm",
+        "da": "Braiseret svinetarm",
+        "nb": "Braisert svinetarm",
+        "sv": "Bräserad fläsktarm",
+        "fi": "Haudutettu porsaan suoli"
+      },
+      "notes": {
+        "ko": [
+          "눈물 나게 매운 맛 대신 누구나 먹기 좋은 순한 매운맛이다.",
+          "러산 지방 음식인 두부푸딩과 양념한 돼지 곱창이 가장 많이 나간다.",
+          "곱창은 향신료 간장에 오래 졸인 뒤 마늘, 줄기상추와 볶는다."
+        ],
+        "en": [
+          "Instead of an eye-watering kick, the heat is mild and broadly approachable.",
+          "Leshan specialities such as tofu pudding and marinated fatty pork intestine are the best sellers.",
+          "The intestine is slow-cooked in spiced soy, then sautéed with garlic and celtuce."
+        ],
+        "ja": [
+          "涙が出るような辛さではなく、誰にでも食べやすい穏やかな辛さ。",
+          "楽山名物の豆腐花と、味付けした豚の大腸がいちばん人気。",
+          "大腸は香辛料入りの醤油でじっくり煮てから、ニンニクと茎レタスで炒める。"
+        ],
+        "zh-Hans": [
+          "辣味不冲，温和适口。",
+          "乐山风味的豆腐脑和卤肥肠最受欢迎。",
+          "肥肠先用香料酱油慢卤，再与蒜和莴笋同炒。"
+        ],
+        "zh-Hant": [
+          "辣味不衝，溫和適口。",
+          "樂山風味的豆腐腦和滷肥腸最受歡迎。",
+          "肥腸先用香料醬油慢滷，再與蒜和萵筍同炒。"
+        ],
+        "th": [
+          "ไม่ได้เผ็ดจนน้ำตาไหล แต่เผ็ดอ่อน ๆ ที่กินง่าย",
+          "เต้าฮวยและไส้หมูหมักแบบเล่อซานขายดีที่สุด",
+          "ไส้หมูตุ๋นซีอิ๊วเครื่องเทศนาน ๆ แล้วผัดกับกระเทียมและก้านผักกาด"
+        ],
+        "vi": [
+          "Không cay xé lưỡi mà cay nhẹ, dễ ăn với nhiều người.",
+          "Đặc sản Lạc Sơn như tào phớ và lòng heo ướp bán chạy nhất.",
+          "Lòng heo được kho lâu với xì dầu gia vị rồi xào với tỏi và thân rau diếp."
+        ],
+        "id": [
+          "Bukan pedas yang membuat berair mata, melainkan pedas ringan yang mudah diterima.",
+          "Kembang tahu dan usus babi berbumbu khas Leshan paling laris.",
+          "Usus dimasak lama dalam kecap berempah, lalu ditumis dengan bawang putih dan batang selada."
+        ],
+        "es": [
+          "En lugar de un picor que hace llorar, el picante es suave y apto para todos.",
+          "Las especialidades de Leshan, como el pudin de tofu y el intestino de cerdo marinado, son lo más pedido.",
+          "El intestino se cuece despacio en soja especiada y luego se saltea con ajo y lechuga espárrago."
+        ],
+        "fr": [
+          "Pas de piquant à faire pleurer : la chaleur est douce et accessible.",
+          "Les spécialités de Leshan, comme le flan de tofu et l'intestin de porc mariné, sont les plus demandées.",
+          "L'intestin mijote dans une sauce soja épicée, puis est sauté avec ail et laitue asperge."
+        ],
+        "it": [
+          "Niente piccante da lacrime: il calore è delicato e adatto a tutti.",
+          "Le specialità di Leshan, come il budino di tofu e l'intestino di maiale marinato, sono le più richieste.",
+          "L'intestino cuoce lentamente in salsa di soia speziata, poi viene saltato con aglio e lattuga asparago."
+        ],
+        "pt-BR": [
+          "Em vez de uma ardência de lacrimejar, o picante é suave e agrada a muitos.",
+          "Especialidades de Leshan, como pudim de tofu e tripa de porco marinada, são as mais pedidas.",
+          "A tripa cozinha lentamente em shoyu temperado e depois é salteada com alho e alface-aspargo."
+        ],
+        "de": [
+          "Statt tränentreibender Schärfe gibt es eine milde, zugängliche Hitze.",
+          "Spezialitäten aus Leshan wie Tofupudding und marinierter Schweinedarm sind die Renner.",
+          "Der Darm wird langsam in würziger Sojasauce gegart und dann mit Knoblauch und Spargelsalat gebraten."
+        ],
+        "ru": [
+          "Острота не до слёз, а мягкая и понятная многим.",
+          "Лучше всего берут блюда из Лэшаня — тофу-пудинг и маринованные свиные кишки.",
+          "Кишки долго томят в пряном соевом соусе, затем обжаривают с чесноком и спаржевым салатом."
+        ],
+        "cs": [
+          "Místo pálivosti k slzám je tu mírný oheň, který sedne většině.",
+          "Nejlépe se prodávají speciality z Le-šanu jako tofu pudink a marinovaná vepřová střívka.",
+          "Střívka se pomalu vaří v kořeněné sójové omáčce a pak se orestují s česnekem a chřestovým salátem."
+        ],
+        "pl": [
+          "Zamiast ostrości do łez — łagodne pieczenie, które odpowiada wielu.",
+          "Najlepiej sprzedają się specjały z Leshanu, jak pudding z tofu i marynowane jelito wieprzowe.",
+          "Jelito długo dusi się w przyprawionym sosie sojowym, a potem smaży z czosnkiem i sałatą łodygową."
+        ],
+        "el": [
+          "Αντί για καυτερό που δακρύζει, η ένταση είναι ήπια και προσιτή σε όλους.",
+          "Οι σπεσιαλιτέ του Λεσάν, όπως η πουτίγκα τόφου και το μαριναρισμένο χοιρινό έντερο, πουλάνε περισσότερο.",
+          "Το έντερο σιγομαγειρεύεται σε μπαχαρένια σόγια και μετά σοτάρεται με σκόρδο και μαρούλι-σπαράγγι."
+        ],
+        "tr": [
+          "Göz yaşartan bir acı yerine herkese hitap eden hafif bir acılık var.",
+          "Tofu pudingi ve marine domuz bağırsağı gibi Leshan lezzetleri en çok satanlar.",
+          "Bağırsak baharatlı soya sosunda uzun süre pişirilip sarımsak ve kuşkonmaz marulla soteleniyor."
+        ],
+        "nl": [
+          "Geen tranentrekkende pit, maar milde hitte die velen aanspreekt.",
+          "Specialiteiten uit Leshan, zoals tofupudding en gemarineerde varkensdarm, verkopen het best.",
+          "De darm gaart langzaam in gekruide sojasaus en wordt dan gewokt met knoflook en stengelsla."
+        ],
+        "da": [
+          "I stedet for tårefremkaldende styrke er varmen mild og bredt tilgængelig.",
+          "Specialiteter fra Leshan som tofubudding og marineret svinetarm sælger bedst.",
+          "Tarmen simrer langsomt i krydret soja og steges derefter med hvidløg og stængelsalat."
+        ],
+        "nb": [
+          "I stedet for tåredrivende styrke er varmen mild og passer de fleste.",
+          "Spesialiteter fra Leshan som tofupudding og marinert svinetarm selger best.",
+          "Tarmen småkokes i krydret soya og stekes så med hvitløk og stilksalat."
+        ],
+        "sv": [
+          "I stället för tårframkallande hetta är styrkan mild och lättillgänglig.",
+          "Specialiteter från Leshan som tofupudding och marinerad fläsktarm säljer bäst.",
+          "Tarmen långkokas i kryddig soja och fräses sedan med vitlök och stjälksallat."
+        ],
+        "fi": [
+          "Kyynelehtivän tulisuuden sijaan lämpö on mieto ja helposti lähestyttävä.",
+          "Leshanin erikoisuudet, kuten tofuvanukas ja marinoitu porsaan suoli, myyvät parhaiten.",
+          "Suolta haudutetaan hitaasti mausteisessa soijassa ja paistetaan sitten valkosipulin ja varsisalaatin kanssa."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/en/chengdu-municipality/chengdu/restaurant/zhuan-zhuan-hui-lianhua-south-road",
+        "https://cbgc.scol.com.cn/news/3794450",
+        "https://foodle.pro/restaurants/michelin-star-restaurants/bib-gourmand/c-china/chengdu/year-2025"
+      ],
+      "city": {
+        "ko": "청두",
+        "en": "Chengdu",
+        "ja": "成都",
+        "zh-Hans": "成都",
+        "zh-Hant": "成都",
+        "th": "เฉิงตู",
+        "vi": "Thành Đô",
+        "id": "Chengdu",
+        "es": "Chengdu",
+        "fr": "Chengdu",
+        "it": "Chengdu",
+        "pt-BR": "Chengdu",
+        "de": "Chengdu",
+        "ru": "Чэнду",
+        "cs": "Čcheng-tu",
+        "pl": "Chengdu",
+        "el": "Τσενγκτού",
+        "tr": "Chengdu",
+        "nl": "Chengdu",
+        "da": "Chengdu",
+        "nb": "Chengdu",
+        "sv": "Chengdu",
+        "fi": "Chengdu"
+      },
+      "latitude": null,
+      "longitude": null,
+      "language": "zh-Hans"
+    }
+  ]
+}

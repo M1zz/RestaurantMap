@@ -105,7 +105,7 @@
 - [x] 호찌민 (ho-chi-minh-city) — 2026-12-04 · 4곳
 - [x] 광저우 (guangzhou) — 2026-12-04 · 0곳 (근거 부족)
 - [x] 치앙마이 (chiang-mai) — 2026-12-04 · 5곳
-- [ ] 청두 (chengdu)
+- [x] 청두 (chengdu) — 2026-12-05 · 5곳
 - [ ] 발리 (bali)
 - [ ] 타이난 (tainan)
 - [ ] 다낭 (da-nang)
