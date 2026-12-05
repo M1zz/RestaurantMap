@@ -11,7 +11,7 @@
 - [x] Foursquare: 약관상 종량제 계정은 장소 ID 말고는 저장(캐시)할 수 없고 서버 캐시도 안 된다 → iCloud 공유 캐시는 안 함. 사용자 결정: 검색에만 쓴다
 - [x] Foursquare 검색 보강(`FoursquareSearchService`): Apple 결과가 3개 미만일 때만 · 한국 밖에서만 묻고, 결과는 저장하지 않는다. 결과 목록에 'Powered by Foursquare'
 - [x] 새 '여정' 탭을 맨 앞에(`JourneyView`): 숫자 셋 · 기록하기(지도 검색을 연다) · 최근 발자취 · 단골이 되어 가는 집 · 가볼 곳
-- [ ] 여정 화면을 화면으로 확인 못 함(시뮬레이터가 다른 세션으로 밀림) — 기기에서 확인
+- [x] 여정 화면(빈 상태)을 시뮬레이터에서 확인. 기록이 있는 상태 · 돋보기 검색은 기기에서 확인할 것
 - [ ] Foursquare 로 찾은 집을 저장하면 이름 · 주소가 기록에 남는다 — 약관(캐시 금지)에 걸리는지 확인. 걸리면 저장 때 Apple 지도 정보로 바꿔 넣기
 - [ ] 개인정보 처리방침: 검색어와 지도 위치가 Foursquare 로 간다는 것 추가 (GitHub Pages 수신과 함께)
 - [ ] 출시 빌드(Xcode Cloud 등)에 FOURSQUARE_SERVICE_KEY 넣기 — 지금은 이 Mac 의 Secrets.xcconfig 에만 있다

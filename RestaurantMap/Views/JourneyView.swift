@@ -48,6 +48,7 @@ struct JourneyView: View {
                     Button(action: record) {
                         Label("다녀온 곳 기록하기", systemImage: "square.and.pencil")
                             .font(.headline)
+                            .foregroundStyle(.white)
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 6)
                     }
