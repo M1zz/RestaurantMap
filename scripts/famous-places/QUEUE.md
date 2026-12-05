@@ -26,7 +26,7 @@
 - [x] 경주 (gyeongju) — 2026-12-04 · 3곳
 - [x] 속초 (sokcho) — 2026-12-04 · 3곳
 - [x] 통영 (tongyeong) — 2026-12-04 · 3곳
-- [ ] 여수 (yeosu)
+- [x] 여수 (yeosu) — 2026-12-05 · 4곳
 - [ ] 춘천 (chuncheon)
 - [ ] 수원 (suwon)
 - [ ] 안동 (andong)
