@@ -125,6 +125,9 @@ struct MapView: View {
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     @State private var temporaryPin: CLLocationCoordinate2D?
     @State private var searchText = ""
+    /// 검색은 기록하거나 찾아볼 때만 꺼낸다 — 처음 보이는 것은 나의 지도다.
+    @State private var showSearch = false
+    @FocusState private var searchFocused: Bool
     @State private var searchResults: [MKMapItem] = []
     @State private var isSearchingManual = false
     @State private var selectedMapItem: MKMapItem?
@@ -252,6 +255,37 @@ struct MapView: View {
         }
     }
 
+    /// 돋보기를 눌렀을 때만 내려오는 검색 칸.
+    private var searchField: some View {
+        HStack(spacing: 8) {
+            Image(systemName: "magnifyingglass").foregroundStyle(.secondary).accessibilityHidden(true)
+            TextField("식당이나 장소 검색", text: $searchText)
+                .focused($searchFocused)
+                .submitLabel(.search)
+                .autocorrectionDisabled()
+                .onSubmit {
+                    performSearch()
+                    searchFocused = false
+                }
+            Button {
+                searchText = ""
+                searchFocused = false
+                withAnimation(reduceMotion ? nil : .snappy) { showSearch = false }
+            } label: {
+                Image(systemName: "xmark.circle.fill").foregroundStyle(.secondary)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(Text("닫기"))
+        }
+        .font(.body)
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+        .background(.regularMaterial, in: Capsule())
+        .padding(.horizontal, 12)
+        .padding(.bottom, 6)
+        .transition(.move(edge: .top).combined(with: .opacity))
+    }
+
     var body: some View {
         NavigationStack {
             ZStack(alignment: newDesign ? .bottom : .bottomTrailing) {
@@ -271,9 +305,22 @@ struct MapView: View {
                     .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
             }
+            // 지도 화면에는 큰 제목을 두지 않는다 — 지도가 더 넓게 보인다. 제목은 손쉬운 사용 · 뒤로 가기용으로만 남긴다.
             .navigationTitle("식당 지도")
-            .largeNavigationTitle()
+            #if os(iOS)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar(removing: .title)
+            #endif
             .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Button {
+                        withAnimation(reduceMotion ? nil : .snappy) { showSearch.toggle() }
+                        searchFocused = showSearch
+                    } label: {
+                        Image(systemName: "magnifyingglass")
+                    }
+                    .accessibilityLabel(Text("식당이나 장소 검색"))
+                }
                 ToolbarItem(placement: .primaryAction) {
                     Menu {
                         // 주변 식당 보기 — 떠 있던 단추를 이 메뉴로 모았다
@@ -319,9 +366,8 @@ struct MapView: View {
                     .accessibilityLabel(Text("더 보기"))
                 }
             }
-            .searchable(text: $searchText, prompt: "식당이나 장소 검색")
-            .onSubmit(of: .search) {
-                performSearch()
+            .safeAreaInset(edge: .top) {
+                if showSearch { searchField }
             }
             .sheet(isPresented: $showingAddSheet) {
                 if let kakaoPlace = kakaoPlaceForAdd {
@@ -621,20 +667,42 @@ struct MapView: View {
     private func loadNearbyPlaces() {
         logger.info("🗺️ 주변 식당 보기 버튼 탭됨")
 
-        // 현재 위치를 중심으로 검색 영역 생성
-        let center = locationDelegate.userLocation ?? CLLocationCoordinate2D(latitude: 37.5665, longitude: 126.9780)
+        // 내 위치, 모르면 지금 보는 지도 한가운데. 둘 다 없을 때만 서울.
+        let center = locationDelegate.userLocation ?? mapRegion?.center
+            ?? CLLocationCoordinate2D(latitude: 37.5665, longitude: 126.9780)
         let span = MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
         let region = MKCoordinateRegion(center: center, span: span)
 
         // 저장된 식당만 보기 모드를 끄고, 주변 POI 표시
         showSavedOnly = false
 
-        // 한국이면 카카오로 찾아 핀을 세운다. 밖에서는 지도가 그리는 식당 · 카페 표시가 곧 주변 장소다 — 그리로 옮긴다.
+        // 한국이면 카카오로, 밖에서는 Apple 지도의 식당 · 카페 · 빵집 · 술집을 찾아 핀을 세운다.
         if KakaoLocalSearchService.covers(center) {
             searchKakaoPlaces(in: region)
         } else {
             withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) {
                 position = .region(region)
+            }
+            searchAppleNearby(center: center)
+        }
+    }
+
+    /// 한국 밖의 주변 식당 — Apple 지도에서 둘레 1km 의 먹고 마시는 곳.
+    private func searchAppleNearby(center: CLLocationCoordinate2D) {
+        guard center.isMappable else { return }
+        let request = MKLocalPointsOfInterestRequest(center: center, radius: 1000)
+        request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.restaurant, .cafe, .bakery, .brewery, .winery, .foodMarket])
+        MKLocalSearch(request: request).start { [self] response, error in
+            if let error { logger.error("주변 식당(Apple) 실패: \(error.localizedDescription)") }
+            let here = CLLocation(latitude: center.latitude, longitude: center.longitude)
+            let items = (response?.mapItems ?? [])
+                .filter { $0.placemark.coordinate.isMappable }
+                .sorted { ($0.placemark.location?.distance(from: here) ?? .infinity) < ($1.placemark.location?.distance(from: here) ?? .infinity) }
+            searchResults = Array(items.prefix(40))
+            logger.info("주변 식당(Apple): \(searchResults.count)개")
+            if searchResults.isEmpty {
+                errorMessage = String(localized: "주변에서 식당을 찾지 못했어요.\n\n지도를 옮기거나 이름으로 검색해 보세요.", comment: "Nearby restaurants: nothing found outside Korea")
+                showingError = true
             }
         }
     }
@@ -669,11 +737,9 @@ struct MapView: View {
                         kakaoSearchResults = result.documents
                         logger.info("✅ 카카오 키워드 검색 완료: \(result.documents.count)개 (파란색으로 표시)")
 
-                        // 검색 결과가 없을 때 사용자에게 안내
+                        // 카카오에 없으면 Apple 지도로 한 번 더 — 한국을 보고 있어도 해외 식당 이름을 찾을 수 있게
                         if result.documents.isEmpty {
-                            errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
-                            showingError = true
-                            searchText = ""
+                            searchApple(anywhere: true)
                             return
                         }
 
@@ -694,68 +760,63 @@ struct MapView: View {
                         }
                     }
                 } catch {
-                    logger.error("❌ 카카오 검색 실패: \(error.localizedDescription)")
-
-                    await MainActor.run {
-                        // 사용자에게 친절한 에러 메시지 표시
-                        if let kakaoError = error as? KakaoSearchError {
-                            switch kakaoError {
-                            case .noAPIKey:
-                                errorMessage = String(localized: "카카오 API 키가 설정되지 않았습니다.\n\nInfo.plist에 KAKAO_REST_API_KEY를 추가해주세요.")
-                            case .httpError(401):
-                                errorMessage = String(localized: "카카오 API 인증 실패 (401)\n\nAPI 키가 올바른지 확인해주세요.\n카카오 개발자 콘솔에서 REST API 키를 확인하세요.")
-                            case .httpError(let code):
-                                errorMessage = String(localized: "카카오 API 오류 (HTTP \(code))\n\n잠시 후 다시 시도해주세요.")
-                            default:
-                                errorMessage = String(localized: "검색 중 오류가 발생했습니다.\n\n\(error.localizedDescription)")
-                            }
-                        } else {
-                            errorMessage = String(localized: "검색 중 오류가 발생했습니다.\n\n인터넷 연결을 확인해주세요.")
-                        }
-                        showingError = true
-                    }
+                    logger.error("❌ 카카오 검색 실패: \(error.localizedDescription) — Apple 지도로 찾는다")
+                    await MainActor.run { searchApple(anywhere: false) }
                 }
             }
         } else {
-            // Apple Maps 검색
-            let request = MKLocalSearch.Request()
-            request.naturalLanguageQuery = searchText
-            // 지금 보는 지도 근처부터 찾는다
-            if let mapRegion { request.region = mapRegion }
+            searchApple(anywhere: false)
+        }
+    }
 
-            let search = MKLocalSearch(request: request)
-            search.start { [self] response, error in
-                if let error = error {
-                    logger.error("검색 실패: \(error.localizedDescription)")
+    /// Apple 지도 검색. `anywhere` 면 지금 보는 곳에 매이지 않고 온 세계에서 찾는다.
+    private func searchApple(anywhere: Bool) {
+        let searchText = searchText
+        guard !searchText.isEmpty else { return }
+        let request = MKLocalSearch.Request()
+        request.naturalLanguageQuery = searchText
+        // 지금 보는 지도 근처부터 찾는다
+        if !anywhere, let mapRegion { request.region = mapRegion }
 
-                    // 사용자에게 에러 알림
-                    errorMessage = String(localized: "검색 실패\n\n\(error.localizedDescription)\n\n인터넷 연결을 확인하거나\n다른 키워드로 시도해주세요.")
+        let search = MKLocalSearch(request: request)
+        search.start { [self] response, error in
+            // Apple 지도는 못 찾은 것도 오류로 돌려준다 — 그건 '결과 없음'으로 알린다
+            if let error = error as? MKError, error.code == .placemarkNotFound {
+                searchResults = []
+                errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
+                showingError = true
+                return
+            }
+            if let error = error {
+                logger.error("검색 실패: \(error.localizedDescription)")
+
+                // 사용자에게 에러 알림
+                errorMessage = String(localized: "검색 실패\n\n\(error.localizedDescription)\n\n인터넷 연결을 확인하거나\n다른 키워드로 시도해주세요.")
+                showingError = true
+                return
+            }
+
+            if let response = response {
+                searchResults = response.mapItems
+                logger.info("검색 결과: \(response.mapItems.count)개")
+                if searchResults.isEmpty {
+                    // 결과가 없으면 아무 일도 없던 것처럼 보였다 — 카카오 검색과 같은 말로 알린다
+                    errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
                     showingError = true
-                    return
-                }
+                } else {
+                    isSearchingManual = true
 
-                if let response = response {
-                    searchResults = response.mapItems
-                    logger.info("검색 결과: \(response.mapItems.count)개")
-                    if searchResults.isEmpty {
-                        // 결과가 없으면 아무 일도 없던 것처럼 보였다 — 카카오 검색과 같은 말로 알린다
-                        errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
-                        showingError = true
-                    } else {
-                        isSearchingManual = true
-
-                        // 첫 번째 결과로 지도 이동
-                        if let firstResult = response.mapItems.first(where: \.placemark.coordinate.isMappable) {
-                            // 애니메이션과 함께 이동 (줌인된 상태 유지)
-                            withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) {
-                                position = .region(MKCoordinateRegion(
-                                    center: firstResult.placemark.coordinate,
-                                    span: MKCoordinateSpan(latitudeDelta: 0.005, longitudeDelta: 0.005)
-                                ))
-                            }
-
-                            logger.info("📍 지도를 '\(firstResult.name ?? "검색 결과")'로 이동")
+                    // 첫 번째 결과로 지도 이동
+                    if let firstResult = response.mapItems.first(where: \.placemark.coordinate.isMappable) {
+                        // 애니메이션과 함께 이동 (줌인된 상태 유지)
+                        withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) {
+                            position = .region(MKCoordinateRegion(
+                                center: firstResult.placemark.coordinate,
+                                span: MKCoordinateSpan(latitudeDelta: 0.005, longitudeDelta: 0.005)
+                            ))
                         }
+
+                        logger.info("📍 지도를 '\(firstResult.name ?? "검색 결과")'로 이동")
                     }
                 }
             }
