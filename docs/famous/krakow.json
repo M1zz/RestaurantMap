@@ -1,0 +1,653 @@
+{
+ "city": "krakow",
+ "researchedAt": "2026-12-05",
+ "center": {
+  "latitude": 50.0617,
+  "longitude": 19.9373
+ },
+ "places": [
+  {
+   "id": "krakow-u-stasi",
+   "language": "pl",
+   "name": {
+    "pl": "Jadłodajnia u Stasi",
+    "en": "Jadłodajnia u Stasi",
+    "ko": "야드워다이니아 우 스타시"
+   },
+   "city": {
+    "ko": "크라쿠프",
+    "en": "Kraków",
+    "ja": "クラクフ",
+    "zh-Hans": "克拉科夫",
+    "zh-Hant": "克拉科夫",
+    "th": "คราคูฟ",
+    "vi": "Kraków",
+    "id": "Krakow",
+    "es": "Cracovia",
+    "fr": "Cracovie",
+    "it": "Cracovia",
+    "pt-BR": "Cracóvia",
+    "de": "Krakau",
+    "ru": "Краков",
+    "cs": "Krakov",
+    "pl": "Kraków",
+    "el": "Κρακοβία",
+    "tr": "Krakov",
+    "nl": "Krakau",
+    "da": "Kraków",
+    "nb": "Kraków",
+    "sv": "Kraków",
+    "fi": "Krakova"
+   },
+   "cuisine": {
+    "ko": "폴란드 가정식 식당",
+    "en": "Polish home-style canteen",
+    "ja": "ポーランドの家庭料理食堂",
+    "zh-Hans": "波兰家常菜食堂",
+    "zh-Hant": "波蘭家常菜食堂",
+    "th": "ร้านอาหารโฮมเมดโปแลนด์",
+    "vi": "Quán cơm gia đình Ba Lan",
+    "id": "Kedai masakan rumahan Polandia",
+    "es": "Comedor de cocina casera polaca",
+    "fr": "Cantine de cuisine familiale polonaise",
+    "it": "Trattoria di cucina casalinga polacca",
+    "pt-BR": "Restaurante de comida caseira polonesa",
+    "de": "Polnische Hausmannskost-Gaststätte",
+    "ru": "Польская столовая домашней кухни",
+    "cs": "Polská jídelna s domácí kuchyní",
+    "pl": "Jadłodajnia, kuchnia domowa",
+    "el": "Πολωνικό μαγειρείο σπιτικής κουζίνας",
+    "tr": "Polonya ev yemekleri lokantası",
+    "nl": "Poolse eethuis met huiselijke kost",
+    "da": "Polsk spisested med hjemmelavet mad",
+    "nb": "Polsk spisested med hjemmelaget mat",
+    "sv": "Polsk lunchmatsal med husmanskost",
+    "fi": "Puolalainen kotiruokaruokala"
+   },
+   "symbol": "fork.knife",
+   "address": "ul. Mikołajska 12, 31-027 Kraków",
+   "family": "basic",
+   "depth": 3,
+   "kick": 2,
+   "axes": {},
+   "confidence": "medium",
+   "signature": {
+    "ko": "피에로기(폴란드 만두)",
+    "en": "Pierogi",
+    "ja": "ピエロギ(ポーランド餃子)",
+    "zh-Hans": "波兰饺子(pierogi)",
+    "zh-Hant": "波蘭餃子(pierogi)",
+    "th": "เปียโรกี (เกี๊ยวโปแลนด์)",
+    "vi": "Pierogi (bánh bao Ba Lan)",
+    "id": "Pierogi (pangsit Polandia)",
+    "es": "Pierogi",
+    "fr": "Pierogi",
+    "it": "Pierogi",
+    "pt-BR": "Pierogi",
+    "de": "Piroggen (Pierogi)",
+    "ru": "Вареники (пироги)",
+    "cs": "Pirohy (pierogi)",
+    "pl": "Pierogi",
+    "el": "Πιερόγκι",
+    "tr": "Pierogi (Polonya mantısı)",
+    "nl": "Pierogi",
+    "da": "Pierogi",
+    "nb": "Pierogi",
+    "sv": "Pierogi",
+    "fi": "Pierogit"
+   },
+   "notes": {
+    "ko": [
+     "수십 년 동안 맛이 달라지지 않았다는 집밥 같은 점심을 낸다.",
+     "대표는 피에로기로, 감자·치즈 소, 고기, 치즈, 블루베리 등 속이 철마다 바뀐다.",
+     "단골들은 집에서 시간이 없어 못 해 먹는 엄마 손맛 같다고 말한다."
+    ],
+    "en": [
+     "It serves home-style lunches whose taste is said to have stayed the same for decades.",
+     "Pierogi are the hallmark, with fillings such as potato-and-cheese, meat, cheese and blueberry changing with the seasons.",
+     "Regulars say it tastes like mum's cooking, the kind nobody has time to make at home."
+    ],
+    "ja": [
+     "何十年も味が変わらないと言われる家庭的な昼ごはんを出す。",
+     "看板はピエロギで、じゃがいもとチーズ、肉、チーズ、ブルーベリーなどの具が季節ごとに変わる。",
+     "常連は、家では手間がかかって作れない母の味のようだと言う。"
+    ],
+    "zh-Hans": [
+     "供应据说几十年来味道未变的家常午餐。",
+     "招牌是波兰饺子,土豆奶酪、肉、奶酪、蓝莓等馅料随季节更换。",
+     "常客说这里的味道像妈妈做的饭,是在家没时间做的那种。"
+    ],
+    "zh-Hant": [
+     "供應據說幾十年來味道未變的家常午餐。",
+     "招牌是波蘭餃子,馬鈴薯起司、肉、起司、藍莓等餡料隨季節更換。",
+     "常客說這裡的味道像媽媽做的飯,是在家沒時間做的那種。"
+    ],
+    "th": [
+     "เสิร์ฟอาหารกลางวันแบบบ้าน ๆ ที่ว่ากันว่ารสชาติไม่เปลี่ยนมาหลายสิบปี",
+     "ของขึ้นชื่อคือเปียโรกี ไส้มันฝรั่งชีส เนื้อ ชีส และบลูเบอร์รี่ เปลี่ยนไปตามฤดูกาล",
+     "ขาประจำบอกว่ารสชาติเหมือนฝีมือแม่ แบบที่ที่บ้านไม่มีเวลาทำ"
+    ],
+    "vi": [
+     "Quán phục vụ bữa trưa kiểu nhà làm, vị được cho là không đổi suốt hàng chục năm.",
+     "Món đặc trưng là pierogi, nhân khoai tây phô mai, thịt, phô mai, việt quất thay đổi theo mùa.",
+     "Khách quen nói món ăn có vị như mẹ nấu, loại mà ở nhà chẳng ai có thời gian làm."
+    ],
+    "id": [
+     "Menyajikan makan siang ala rumahan yang rasanya disebut tak berubah selama puluhan tahun.",
+     "Andalannya pierogi, dengan isian kentang-keju, daging, keju, dan bluberi yang berganti sesuai musim.",
+     "Pelanggan tetap bilang rasanya seperti masakan ibu, yang jarang sempat dibuat di rumah."
+    ],
+    "es": [
+     "Sirve almuerzos caseros cuyo sabor, dicen, no ha cambiado en décadas.",
+     "Los pierogi son su seña de identidad, con rellenos de patata y queso, carne, queso o arándanos que cambian según la temporada.",
+     "Los habituales dicen que sabe a comida de madre, de la que no da tiempo a hacer en casa."
+    ],
+    "fr": [
+     "On y sert des déjeuners familiaux dont le goût, dit-on, n'a pas changé depuis des décennies.",
+     "Les pierogi sont sa marque de fabrique, farcis pomme de terre-fromage, viande, fromage ou myrtilles selon la saison.",
+     "Les habitués disent que cela a le goût de la cuisine de maman, celle qu'on n'a pas le temps de faire chez soi."
+    ],
+    "it": [
+     "Serve pranzi casalinghi il cui sapore, si dice, non è cambiato da decenni.",
+     "I pierogi sono il suo segno distintivo, con ripieni di patate e formaggio, carne, formaggio o mirtilli che cambiano con le stagioni.",
+     "I clienti abituali dicono che sa di cucina della mamma, quella che a casa non si ha il tempo di fare."
+    ],
+    "pt-BR": [
+     "Serve almoços caseiros cujo sabor, dizem, não muda há décadas.",
+     "Os pierogi são a marca da casa, com recheios de batata e queijo, carne, queijo ou mirtilo que mudam conforme a estação.",
+     "Os frequentadores dizem que tem gosto de comida de mãe, daquela que não dá tempo de fazer em casa."
+    ],
+    "de": [
+     "Es gibt hausgemachte Mittagessen, deren Geschmack sich seit Jahrzehnten nicht verändert haben soll.",
+     "Markenzeichen sind die Pierogi, deren Füllungen wie Kartoffel-Quark, Fleisch, Quark oder Blaubeeren mit der Saison wechseln.",
+     "Stammgäste sagen, es schmeckt wie bei Mama – so, wie man es zu Hause kaum noch kocht."
+    ],
+    "ru": [
+     "Здесь подают домашние обеды, вкус которых, говорят, не меняется десятилетиями.",
+     "Визитная карточка — вареники-пироги с начинками из картофеля с творогом, мяса, творога или черники, меняющимися по сезону.",
+     "Завсегдатаи говорят, что это вкус маминой еды, на которую дома обычно нет времени."
+    ],
+    "cs": [
+     "Podává domácí obědy, jejichž chuť se prý desítky let nemění.",
+     "Poznávacím znamením jsou pirohy s náplněmi jako brambory s tvarohem, maso, tvaroh či borůvky, které se mění podle sezony.",
+     "Štamgasti říkají, že to chutná jako od maminky, jak se doma kvůli času většinou nevaří."
+    ],
+    "pl": [
+     "Serwuje domowe obiady, których smak podobno od dziesięcioleci się nie zmienia.",
+     "Znakiem rozpoznawczym są pierogi – ruskie, z mięsem, z serem, z borówkami – zmieniane sezonowo.",
+     "Stali bywalcy mówią, że smakuje jak u mamy, jak to, czego w domu nie ma czasu ugotować."
+    ],
+    "el": [
+     "Σερβίρει σπιτικά μεσημεριανά που η γεύση τους, λένε, δεν έχει αλλάξει εδώ και δεκαετίες.",
+     "Χαρακτηριστικά του είναι τα πιερόγκι, με γέμιση πατάτα-τυρί, κρέας, τυρί ή μύρτιλα που αλλάζει ανάλογα με την εποχή.",
+     "Οι θαμώνες λένε ότι θυμίζει μαγειρική της μαμάς, από αυτή που δεν προλαβαίνεις να φτιάξεις στο σπίτι."
+    ],
+    "tr": [
+     "Onlarca yıldır tadının değişmediği söylenen ev usulü öğle yemekleri sunuyor.",
+     "Simgesi pierogi; patates-peynirli, etli, peynirli ya da yaban mersinli iç harçlar mevsime göre değişiyor.",
+     "Müdavimler, evde vakit bulunup yapılamayan anne yemeği gibi olduğunu söylüyor."
+    ],
+    "nl": [
+     "Er worden huiselijke lunches geserveerd waarvan de smaak al decennia hetzelfde zou zijn.",
+     "Het visitekaartje zijn pierogi, met vullingen als aardappel-kaas, vlees, kwark of bosbes die per seizoen wisselen.",
+     "Vaste gasten zeggen dat het smaakt als moeders kookkunst, waar je thuis zelden tijd voor hebt."
+    ],
+    "da": [
+     "Her serveres hjemmelavede frokostretter, hvis smag siges ikke at have ændret sig i årtier.",
+     "Kendetegnet er pierogi med fyld som kartoffel-ost, kød, ost eller blåbær, der skifter med årstiden.",
+     "Stamgæsterne siger, at det smager som mors mad, den slags man sjældent har tid til at lave derhjemme."
+    ],
+    "nb": [
+     "Her serveres hjemmelaget lunsj med en smak som sies å ikke ha endret seg på flere tiår.",
+     "Kjennetegnet er pierogi med fyll som potet og ost, kjøtt, ost eller blåbær som skifter med årstiden.",
+     "Stamgjestene sier det smaker som mors mat, den man sjelden har tid til å lage hjemme."
+    ],
+    "sv": [
+     "Här serveras husmanslunch vars smak sägs ha varit densamma i decennier.",
+     "Kännetecknet är pierogi med fyllningar som potatis och ost, kött, kvarg eller blåbär som växlar efter säsong.",
+     "Stamgästerna säger att det smakar som mammas mat, sådan man sällan hinner laga hemma."
+    ],
+    "fi": [
+     "Tarjolla on kotiruokalounaita, joiden maun sanotaan pysyneen samana vuosikymmeniä.",
+     "Tunnusmerkki ovat pierogit, joiden täytteet kuten peruna-juusto, liha, rahka tai mustikka vaihtuvat vuodenajan mukaan.",
+     "Kanta-asiakkaiden mukaan maku on kuin äidin ruoassa, jota kotona harvoin ehtii tehdä."
+    ]
+   },
+   "sources": [
+    "https://www.se.pl/krakow/od-98-lat-karmia-mieszkancow-krakowa-na-otwarcie-kultowego-lokalu-czekaja-pod-brama-aa-KwMt-tTAr-9G9R.html",
+    "https://www.rmf24.pl/news-krakow,nId,286538",
+    "https://karnet.krakowculture.pl/en/artykul/1841/beyond-the-michelin-guide-writes-wojciech-nowicki"
+   ]
+  },
+  {
+   "id": "krakow-kielbaski-z-niebieskiej-nyski",
+   "language": "pl",
+   "name": {
+    "pl": "Kiełbaski z Niebieskiej Nyski",
+    "en": "Kiełbaski z Niebieskiej Nyski (Blue Van Sausages)",
+    "ko": "키에우바스키 즈 니에비에스키에이 니스키"
+   },
+   "city": {
+    "ko": "크라쿠프",
+    "en": "Kraków",
+    "ja": "クラクフ",
+    "zh-Hans": "克拉科夫",
+    "zh-Hant": "克拉科夫",
+    "th": "คราคูฟ",
+    "vi": "Kraków",
+    "id": "Krakow",
+    "es": "Cracovia",
+    "fr": "Cracovie",
+    "it": "Cracovia",
+    "pt-BR": "Cracóvia",
+    "de": "Krakau",
+    "ru": "Краков",
+    "cs": "Krakov",
+    "pl": "Kraków",
+    "el": "Κρακοβία",
+    "tr": "Krakov",
+    "nl": "Krakau",
+    "da": "Kraków",
+    "nb": "Kraków",
+    "sv": "Kraków",
+    "fi": "Krakova"
+   },
+   "cuisine": {
+    "ko": "길거리 구운 소시지",
+    "en": "Street-side grilled sausage",
+    "ja": "屋台の焼きソーセージ",
+    "zh-Hans": "街头烤香肠",
+    "zh-Hant": "街頭烤香腸",
+    "th": "ไส้กรอกย่างริมทาง",
+    "vi": "Xúc xích nướng vỉa hè",
+    "id": "Sosis bakar kaki lima",
+    "es": "Salchichas asadas callejeras",
+    "fr": "Saucisses grillées de rue",
+    "it": "Salsicce alla griglia da strada",
+    "pt-BR": "Linguiça grelhada de rua",
+    "de": "Grillwurst von der Straße",
+    "ru": "Уличные жареные колбаски",
+    "cs": "Pouliční grilované klobásy",
+    "pl": "Kiełbasa z grilla, street food",
+    "el": "Ψητά λουκάνικα του δρόμου",
+    "tr": "Sokakta ızgara sosis",
+    "nl": "Gegrilde worst van de straat",
+    "da": "Grillpølser fra gaden",
+    "nb": "Grillpølser fra gata",
+    "sv": "Grillad korv från gatan",
+    "fi": "Katugrillimakkara"
+   },
+   "symbol": "flame.fill",
+   "address": "ul. Grzegórzecka 3 (Plac Targowy), Kraków",
+   "family": "meat",
+   "depth": 3.5,
+   "kick": 3,
+   "axes": {
+    "doneness": 4,
+    "fat": 3.5,
+    "meatiness": 3
+   },
+   "confidence": "low",
+   "signature": {
+    "ko": "불에 구운 키에우바사(폴란드 소시지)",
+    "en": "Kiełbasa grilled over fire",
+    "ja": "直火焼きのキェウバサ(ポーランドソーセージ)",
+    "zh-Hans": "明火烤波兰香肠",
+    "zh-Hant": "明火烤波蘭香腸",
+    "th": "ไส้กรอกเกียวบาซาย่างไฟ",
+    "vi": "Xúc xích kiełbasa nướng lửa",
+    "id": "Kiełbasa bakar di atas api",
+    "es": "Kiełbasa asada al fuego",
+    "fr": "Kiełbasa grillée au feu de bois",
+    "it": "Kiełbasa cotta sul fuoco",
+    "pt-BR": "Kiełbasa assada no fogo",
+    "de": "Kiełbasa vom offenen Feuer",
+    "ru": "Колбаса, жаренная на огне",
+    "cs": "Klobása (kiełbasa) pečená nad ohněm",
+    "pl": "Kiełbasa z ognia",
+    "el": "Κιελμπάσα ψημένη στη φωτιά",
+    "tr": "Ateşte kızarmış kiełbasa",
+    "nl": "Kiełbasa gegrild boven vuur",
+    "da": "Kiełbasa grillet over ild",
+    "nb": "Kiełbasa grillet over åpen ild",
+    "sv": "Kiełbasa grillad över eld",
+    "fi": "Tulella paistettu kiełbasa-makkara"
+   },
+   "notes": {
+    "ko": [
+     "키에우바사를 장작 화덕 위에서 굽는다.",
+     "처음부터 빵을 곁들여 먹고 차를 마시는 차림이었다.",
+     "고급 소시지는 아니지만 마트의 싸구려 소시지와도 거리가 멀다는 평이다."
+    ],
+    "en": [
+     "The kiełbasa is grilled over a wood-fired stove.",
+     "From the start it has been eaten with a bread roll and washed down with tea.",
+     "It is not premium sausage, reviewers say, but far from cheap supermarket stuff either."
+    ],
+    "ja": [
+     "キェウバサを薪のかまどで焼く。",
+     "最初からパンを添えて食べ、お茶を飲むスタイルだった。",
+     "高級ソーセージではないが、スーパーの安物とも違うという評だ。"
+    ],
+    "zh-Hans": [
+     "香肠放在柴火炉上烤。",
+     "从一开始就是配面包吃、配茶喝。",
+     "评论说这不是高级香肠,但也绝非超市便宜货。"
+    ],
+    "zh-Hant": [
+     "香腸放在柴火爐上烤。",
+     "從一開始就是配麵包吃、配茶喝。",
+     "評論說這不是高級香腸,但也絕非超市便宜貨。"
+    ],
+    "th": [
+     "ไส้กรอกเกียวบาซาย่างบนเตาฟืน",
+     "ตั้งแต่แรกก็กินคู่กับขนมปังและดื่มชา",
+     "ผู้วิจารณ์บอกว่าไม่ใช่ไส้กรอกพรีเมียม แต่ก็ไม่ใช่ของถูกจากซูเปอร์มาร์เก็ต"
+    ],
+    "vi": [
+     "Xúc xích kiełbasa được nướng trên bếp củi.",
+     "Ngay từ đầu, người ta ăn kèm bánh mì và uống trà.",
+     "Theo người viết, đây không phải xúc xích cao cấp nhưng cũng chẳng phải hàng rẻ tiền siêu thị."
+    ],
+    "id": [
+     "Kiełbasa dipanggang di atas tungku kayu bakar.",
+     "Sejak awal disantap dengan roti dan diminum bersama teh.",
+     "Menurut ulasan, ini bukan sosis premium, tetapi juga jauh dari sosis murahan supermarket."
+    ],
+    "es": [
+     "La kiełbasa se asa sobre una estufa de leña.",
+     "Desde el principio se come con un panecillo y se acompaña con té.",
+     "No es una salchicha de categoría, dicen las reseñas, pero tampoco la barata del supermercado."
+    ],
+    "fr": [
+     "La kiełbasa est grillée sur un poêle à bois.",
+     "Depuis le début, on la mange avec un petit pain et on l'accompagne de thé.",
+     "Ce n'est pas une saucisse haut de gamme, selon les critiques, mais pas non plus celle bon marché du supermarché."
+    ],
+    "it": [
+     "La kiełbasa viene grigliata su una stufa a legna.",
+     "Fin dall'inizio si mangia con un panino e si accompagna con il tè.",
+     "Non è una salsiccia di pregio, dicono le recensioni, ma nemmeno quella economica del supermercato."
+    ],
+    "pt-BR": [
+     "A kiełbasa é assada sobre um fogão a lenha.",
+     "Desde o começo é comida com pãozinho e acompanhada de chá.",
+     "Não é linguiça premium, dizem as resenhas, mas também não é a barata de supermercado."
+    ],
+    "de": [
+     "Die Kiełbasa wird über einem Holzofen gegrillt.",
+     "Von Anfang an isst man sie mit einem Brötchen und trinkt Tee dazu.",
+     "Keine Premium-Wurst, heißt es, aber auch keine billige Supermarktware."
+    ],
+    "ru": [
+     "Колбасу жарят на дровяной печке.",
+     "С самого начала её едят с булкой и запивают чаем.",
+     "Это не премиальная колбаса, пишут обозреватели, но и не дешёвка из супермаркета."
+    ],
+    "cs": [
+     "Klobása se griluje nad kamny na dřevo.",
+     "Od začátku se jí s rohlíkem a zapíjí čajem.",
+     "Podle recenzí to není prémiová klobása, ale ani levná ze supermarketu."
+    ],
+    "pl": [
+     "Kiełbasę piecze się nad piecem opalanym drewnem.",
+     "Od początku zagryza się ją bułką i popija herbatą.",
+     "To nie jest kiełbasa premium, ale też nie tania kiełbasa z marketu."
+    ],
+    "el": [
+     "Η κιελμπάσα ψήνεται πάνω σε ξυλόσομπα.",
+     "Από την αρχή τρώγεται με ψωμάκι και συνοδεύεται από τσάι.",
+     "Δεν είναι λουκάνικο premium, λένε οι κριτικές, αλλά ούτε φτηνό του σούπερ μάρκετ."
+    ],
+    "tr": [
+     "Kiełbasa odun ateşli bir sobanın üzerinde ızgara yapılıyor.",
+     "En başından beri ekmekle yenip çayla içiliyor.",
+     "Yorumlara göre premium bir sosis değil ama marketin ucuz sosisinden de uzak."
+    ],
+    "nl": [
+     "De kiełbasa wordt gegrild boven een houtkachel.",
+     "Vanaf het begin eet je hem met een broodje en drink je er thee bij.",
+     "Geen premium worst, zeggen recensenten, maar ook geen goedkope supermarktworst."
+    ],
+    "da": [
+     "Kiełbasaen grilles over en brændeovn.",
+     "Fra starten er den blevet spist med et rundstykke og skyllet ned med te.",
+     "Det er ikke en premiumpølse, skriver anmelderne, men heller ikke billig supermarkedsvare."
+    ],
+    "nb": [
+     "Kiełbasaen grilles over en vedovn.",
+     "Fra starten har den blitt spist med et rundstykke og skylt ned med te.",
+     "Det er ikke premiumpølse, skriver anmelderne, men heller ikke billig butikkvare."
+    ],
+    "sv": [
+     "Kiełbasan grillas över en vedeldad spis.",
+     "Från början har den ätits med ett bröd och sköljts ned med te.",
+     "Det är ingen premiumkorv, skriver recensenterna, men inte heller billig snabbköpskorv."
+    ],
+    "fi": [
+     "Kiełbasa paistetaan puulämmitteisen kamiinan päällä.",
+     "Alusta asti sitä on syöty sämpylän kanssa ja juotu teetä kyytipojaksi.",
+     "Arvioiden mukaan se ei ole premium-makkaraa, mutta ei myöskään halpaa kauppamakkaraa."
+    ]
+   },
+   "sources": [
+    "https://www.inyourpocket.com/krakow/kielbaski-z-niebieskiej-nyski_89858v",
+    "https://autoblog.spidersweb.pl/niebieska-nysa-krakow"
+   ]
+  },
+  {
+   "id": "krakow-bottiglieria-1881",
+   "language": "pl",
+   "name": {
+    "pl": "Bottiglieria 1881",
+    "en": "Bottiglieria 1881",
+    "ko": "보틸리에리아 1881"
+   },
+   "city": {
+    "ko": "크라쿠프",
+    "en": "Kraków",
+    "ja": "クラクフ",
+    "zh-Hans": "克拉科夫",
+    "zh-Hant": "克拉科夫",
+    "th": "คราคูฟ",
+    "vi": "Kraków",
+    "id": "Krakow",
+    "es": "Cracovia",
+    "fr": "Cracovie",
+    "it": "Cracovia",
+    "pt-BR": "Cracóvia",
+    "de": "Krakau",
+    "ru": "Краков",
+    "cs": "Krakov",
+    "pl": "Kraków",
+    "el": "Κρακοβία",
+    "tr": "Krakov",
+    "nl": "Krakau",
+    "da": "Kraków",
+    "nb": "Kraków",
+    "sv": "Kraków",
+    "fi": "Krakova"
+   },
+   "cuisine": {
+    "ko": "현대 폴란드 요리 · 파인다이닝",
+    "en": "Modern Polish fine dining",
+    "ja": "モダン・ポーランド料理のファインダイニング",
+    "zh-Hans": "现代波兰高级料理",
+    "zh-Hant": "現代波蘭高級料理",
+    "th": "อาหารโปแลนด์สมัยใหม่แบบไฟน์ไดนิ่ง",
+    "vi": "Ẩm thực Ba Lan hiện đại cao cấp",
+    "id": "Fine dining Polandia modern",
+    "es": "Alta cocina polaca moderna",
+    "fr": "Gastronomie polonaise moderne",
+    "it": "Alta cucina polacca moderna",
+    "pt-BR": "Alta gastronomia polonesa moderna",
+    "de": "Moderne polnische Spitzenküche",
+    "ru": "Современная польская высокая кухня",
+    "cs": "Moderní polská fine dining kuchyně",
+    "pl": "Nowoczesna kuchnia polska, fine dining",
+    "el": "Μοντέρνα πολωνική υψηλή γαστρονομία",
+    "tr": "Modern Polonya mutfağı, fine dining",
+    "nl": "Moderne Poolse fine dining",
+    "da": "Moderne polsk gourmetkøkken",
+    "nb": "Moderne polsk gourmetmat",
+    "sv": "Modern polsk finkrog",
+    "fi": "Moderni puolalainen fine dining"
+   },
+   "symbol": "wineglass.fill",
+   "address": "ul. Bocheńska 5, 31-061 Kraków",
+   "latitude": 50.0486716,
+   "longitude": 19.9462338,
+   "family": "basic",
+   "depth": 3.5,
+   "kick": 2,
+   "axes": {},
+   "confidence": "low",
+   "signature": {
+    "ko": "코스 요리(‘풀 익스피리언스’)",
+    "en": "Tasting menu (“full experience”)",
+    "ja": "コース料理(「フルエクスペリエンス」)",
+    "zh-Hans": "品鉴套餐(“完整体验”)",
+    "zh-Hant": "品鑑套餐(「完整體驗」)",
+    "th": "เมนูชิมแบบคอร์ส (“ฟูลเอกซ์พีเรียนซ์”)",
+    "vi": "Thực đơn nếm thử (“trải nghiệm trọn vẹn”)",
+    "id": "Menu degustasi (“pengalaman penuh”)",
+    "es": "Menú degustación («experiencia completa»)",
+    "fr": "Menu dégustation (« expérience complète »)",
+    "it": "Menù degustazione («esperienza completa»)",
+    "pt-BR": "Menu degustação (“experiência completa”)",
+    "de": "Degustationsmenü („volles Erlebnis“)",
+    "ru": "Дегустационное меню («полный опыт»)",
+    "cs": "Degustační menu („plný zážitek“)",
+    "pl": "Menu degustacyjne („Pełne doświadczenie”)",
+    "el": "Μενού γευσιγνωσίας («πλήρης εμπειρία»)",
+    "tr": "Tadım menüsü (“tam deneyim”)",
+    "nl": "Proeverijmenu (‘volledige ervaring’)",
+    "da": "Smagningsmenu (“fuld oplevelse”)",
+    "nb": "Smaksmeny («full opplevelse»)",
+    "sv": "Avsmakningsmeny (”full upplevelse”)",
+    "fi": "Maistelumenu (”täysi elämys”)"
+   },
+   "notes": {
+    "ko": [
+     "무엇보다 재료를 맞붙이는 방식이 놀랍다는 평이다.",
+     "밀·스펠트 사워도우 빵은 평자가 먹어 본 것 가운데 손꼽힌다고 했다.",
+     "레어로 구운 노루 등심에 갈색 버터로 만든 진하고 고기 맛 도는, 향이 아주 강한 소스를 끼얹는다."
+    ],
+    "en": [
+     "What stands out most, the reviewer says, is how the ingredients are combined.",
+     "The wheat-and-spelt sourdough bread was called one of the best the reviewer had eaten.",
+     "Saddle of roe deer cooked rare is dressed with a thick, meaty, intensely aromatic brown-butter sauce."
+    ],
+    "ja": [
+     "何より食材の組み合わせ方に驚かされるという評だ。",
+     "小麦とスペルト小麦のサワードウパンは、評者が食べた中でも指折りだという。",
+     "レアに焼いたノロジカの背肉に、焦がしバターをベースにした濃厚で肉の旨みのある、香り高いソースをかける。"
+    ],
+    "zh-Hans": [
+     "评论者说最令人惊讶的是食材的搭配方式。",
+     "小麦与斯佩尔特小麦的酸面包被称为评论者吃过最好的之一。",
+     "三分熟的狍子里脊淋上以焦化黄油为底、浓稠带肉香且香气浓郁的酱汁。"
+    ],
+    "zh-Hant": [
+     "評論者說最令人驚訝的是食材的搭配方式。",
+     "小麥與斯佩爾特小麥的酸種麵包被稱為評論者吃過最好的之一。",
+     "三分熟的狍子里脊淋上以焦化奶油為底、濃稠帶肉香且香氣濃郁的醬汁。"
+    ],
+    "th": [
+     "ผู้วิจารณ์บอกว่าที่โดดเด่นที่สุดคือการจับคู่วัตถุดิบ",
+     "ขนมปังซาวร์โดว์ข้าวสาลีกับสเปลต์ถูกยกให้เป็นหนึ่งในที่ดีที่สุดที่เคยกิน",
+     "สันเนื้อกวางโรแบบมีเดียมแรร์ราดซอสเนยเคี่ยวสีน้ำตาลที่ข้น มีรสเนื้อ และหอมมาก"
+    ],
+    "vi": [
+     "Theo người viết, điều nổi bật nhất là cách kết hợp nguyên liệu.",
+     "Bánh mì sourdough lúa mì và spelt được gọi là một trong những loại ngon nhất người viết từng ăn.",
+     "Thăn hoẵng nướng tái được rưới sốt bơ nâu đặc, đậm vị thịt và rất thơm."
+    ],
+    "id": [
+     "Menurut pengulas, yang paling menonjol adalah cara memadukan bahan-bahannya.",
+     "Roti sourdough gandum dan spelt disebut salah satu yang terbaik yang pernah ia makan.",
+     "Punggung rusa roe yang dimasak rare disiram saus mentega cokelat yang kental, gurih daging, dan sangat harum."
+    ],
+    "es": [
+     "Lo que más destaca, según el crítico, es la forma de combinar los ingredientes.",
+     "El pan de masa madre de trigo y espelta fue calificado como uno de los mejores que había probado.",
+     "El lomo de corzo, poco hecho, se napa con una salsa de mantequilla tostada espesa, cárnica y muy aromática."
+    ],
+    "fr": [
+     "Ce qui frappe le plus, selon le critique, c'est l'association des ingrédients.",
+     "Le pain au levain blé-épeautre a été qualifié de l'un des meilleurs qu'il ait mangés.",
+     "La selle de chevreuil, cuite saignante, est nappée d'une sauce au beurre noisette épaisse, carnée et très aromatique."
+    ],
+    "it": [
+     "Ciò che colpisce di più, secondo il recensore, è l'abbinamento degli ingredienti.",
+     "Il pane a lievito madre di grano e farro è stato definito uno dei migliori mai mangiati.",
+     "La sella di capriolo, cotta al sangue, è nappata con una salsa al burro nocciola densa, carnosa e molto aromatica."
+    ],
+    "pt-BR": [
+     "O que mais chama atenção, segundo o crítico, é a combinação dos ingredientes.",
+     "O pão de fermentação natural de trigo e espelta foi chamado de um dos melhores que ele já comeu.",
+     "O lombo de corço, malpassado, leva um molho de manteiga dourada espesso, com sabor de carne e muito aromático."
+    ],
+    "de": [
+     "Am meisten überrascht laut Kritiker die Kombination der Zutaten.",
+     "Das Sauerteigbrot aus Weizen und Dinkel nannte er eines der besten, die er je gegessen hat.",
+     "Der rosa gebratene Rehrücken kommt mit einer dicken, fleischigen, sehr aromatischen Sauce auf Basis von brauner Butter."
+    ],
+    "ru": [
+     "Больше всего, по словам критика, удивляет сочетание продуктов.",
+     "Пшенично-полбяной хлеб на закваске он назвал одним из лучших, что ему доводилось есть.",
+     "Спинку косули с кровью поливают густым, мясным, очень ароматным соусом на основе жжёного масла."
+    ],
+    "cs": [
+     "Nejvíc podle recenzenta překvapí kombinace surovin.",
+     "Kváskový chléb z pšenice a špaldy označil za jeden z nejlepších, jaké jedl.",
+     "Srnčí hřbet propečený do růžova se přelévá hustou, masitou a velmi aromatickou omáčkou z hnědého másla."
+    ],
+    "pl": [
+     "Najbardziej zaskakuje, według recenzenta, połączenie składników.",
+     "Pszenno-orkiszowy chleb na zakwasie nazwał jednym z lepszych, jakie kiedykolwiek jadł.",
+     "Comber z sarny w stopniu rare podlewa się gęstym, mięsnym, niezwykle aromatycznym sosem na bazie palonego masła."
+    ],
+    "el": [
+     "Αυτό που ξεχωρίζει περισσότερο, κατά τον κριτικό, είναι ο συνδυασμός των υλικών.",
+     "Το προζυμένιο ψωμί από σιτάρι και ζέα χαρακτηρίστηκε από τα καλύτερα που έχει φάει.",
+     "Η ράχη ζαρκαδιού, ψημένη ροζέ, περιχύνεται με πηχτή, κρεατένια, πολύ αρωματική σάλτσα από καψαλισμένο βούτυρο."
+    ],
+    "tr": [
+     "Eleştirmene göre en çok şaşırtan, malzemelerin bir araya getiriliş biçimi.",
+     "Buğday ve kızılcık buğdayından ekşi mayalı ekmek, yediği en iyilerden biri olarak anıldı.",
+     "Az pişmiş karaca sırtı, kahverengi tereyağı bazlı, koyu, et lezzetli ve çok aromatik bir sosla sunuluyor."
+    ],
+    "nl": [
+     "Wat volgens de recensent het meest opvalt, is hoe de ingrediënten gecombineerd worden.",
+     "Het zuurdesembrood van tarwe en spelt noemde hij een van de beste die hij ooit at.",
+     "De rosé gebakken reerug krijgt een dikke, vlezige, zeer aromatische saus op basis van bruine boter."
+    ],
+    "da": [
+     "Det mest overraskende er ifølge anmelderen måden råvarerne kombineres på.",
+     "Surdejsbrødet af hvede og spelt blev kaldt et af de bedste, han havde spist.",
+     "Rådyrryg stegt rosa overhældes med en tyk, kødfuld og meget aromatisk sauce af brunet smør."
+    ],
+    "nb": [
+     "Det som overrasker mest, ifølge anmelderen, er hvordan råvarene kombineres.",
+     "Surdeigsbrødet av hvete og spelt ble kalt et av de beste han hadde spist.",
+     "Rådyrrygg stekt rosa får en tykk, kjøttfull og svært aromatisk saus av brunet smør."
+    ],
+    "sv": [
+     "Det som överraskar mest, enligt recensenten, är hur råvarorna kombineras.",
+     "Surdegsbrödet av vete och dinkel kallades ett av de bästa han ätit.",
+     "Rådjurssadel stekt rosa serveras med en tjock, köttig och mycket aromatisk sås på brynt smör."
+    ],
+    "fi": [
+     "Arvioijan mukaan eniten yllättää raaka-aineiden yhdistely.",
+     "Vehnä-speltti-juurileipää hän kutsui yhdeksi parhaista koskaan syömistään.",
+     "Raakana paistettu metsäkauriin selkä saa päälleen paksun, lihaisan ja hyvin aromaattisen ruskistetun voin kastikkeen."
+    ]
+   },
+   "sources": [
+    "https://www.national-geographic.pl/traveler/smaki-swiata/odwiedzilem-jedyna-i-pierwsza-w-polsce-restauracje-z-dwiema-gwiazdkami-michelin-co-mnie-spotkalo-w-bottiglierii-1881-w-krakowie-230716015609/",
+    "https://krakow.pl/krakow_open_city/news/322875,245,komunikat,krakow%E2%80%99s_culinary_gems_recognised_by_the_michelin_guide.html"
+   ]
+  }
+ ]
+}

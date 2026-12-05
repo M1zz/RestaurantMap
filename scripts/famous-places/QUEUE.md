@@ -224,7 +224,7 @@
 - [x] 뮌헨 (munich) — 2026-12-04 · 3곳
 - [x] 상트페테르부르크 (saint-petersburg) — 2026-12-05 · 3곳
 - [x] 브르노 (brno) — 2026-12-05 · 3곳
-- [ ] 크라쿠프 (krakow)
+- [x] 크라쿠프 (krakow) — 2026-12-05 · 3곳
 - [x] 테살로니키 (thessaloniki) — 2026-12-05 · 4곳
 - [ ] 가지안테프 (gaziantep)
 - [ ] 로테르담 (rotterdam)
