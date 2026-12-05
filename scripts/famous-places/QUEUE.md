@@ -225,7 +225,7 @@
 - [x] 상트페테르부르크 (saint-petersburg) — 2026-12-05 · 3곳
 - [x] 브르노 (brno) — 2026-12-05 · 3곳
 - [ ] 크라쿠프 (krakow)
-- [ ] 테살로니키 (thessaloniki)
+- [x] 테살로니키 (thessaloniki) — 2026-12-05 · 4곳
 - [ ] 가지안테프 (gaziantep)
 - [ ] 로테르담 (rotterdam)
 - [ ] 스톡홀름 (stockholm)
