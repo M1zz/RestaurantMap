@@ -1,0 +1,873 @@
+{
+  "city": "suwon",
+  "researchedAt": "2026-12-05",
+  "center": {
+    "latitude": 37.2636,
+    "longitude": 127.0286
+  },
+  "places": [
+    {
+      "id": "suwon-bonsuwon-galbi",
+      "language": "ko",
+      "name": {
+        "en": "Bonsuwon Galbi",
+        "ko": "본수원갈비"
+      },
+      "city": {
+        "ko": "수원",
+        "en": "Suwon",
+        "ja": "水原",
+        "zh-Hans": "水原",
+        "zh-Hant": "水原",
+        "th": "ซูวอน",
+        "vi": "Suwon",
+        "id": "Suwon",
+        "es": "Suwon",
+        "fr": "Suwon",
+        "it": "Suwon",
+        "pt-BR": "Suwon",
+        "de": "Suwon",
+        "ru": "Сувон",
+        "cs": "Suwon",
+        "pl": "Suwon",
+        "el": "Σουγουόν",
+        "tr": "Suwon",
+        "nl": "Suwon",
+        "da": "Suwon",
+        "nb": "Suwon",
+        "sv": "Suwon",
+        "fi": "Suwon"
+      },
+      "cuisine": {
+        "ko": "수원 왕갈비 · 소갈비구이",
+        "en": "Suwon jumbo beef short ribs (galbi)",
+        "ja": "水原カルビ・牛カルビ焼き",
+        "zh-Hans": "水原大排骨·烤牛排骨",
+        "zh-Hant": "水原大排骨·烤牛排骨",
+        "th": "ซี่โครงวัวย่างซูวอน (คัลบี)",
+        "vi": "Sườn bò nướng Suwon (galbi)",
+        "id": "Iga sapi panggang khas Suwon (galbi)",
+        "es": "Costillas de ternera a la parrilla de Suwon (galbi)",
+        "fr": "Côtes de bœuf grillées de Suwon (galbi)",
+        "it": "Costine di manzo alla griglia di Suwon (galbi)",
+        "pt-BR": "Costela bovina grelhada de Suwon (galbi)",
+        "de": "Gegrillte Rinderrippen nach Suwon-Art (Galbi)",
+        "ru": "Говяжьи рёбрышки на гриле по-сувонски (кальби)",
+        "cs": "Grilovaná hovězí žebra po suwonsku (kalbi)",
+        "pl": "Grillowane żeberka wołowe po suwońsku (galbi)",
+        "el": "Ψητά μοσχαρίσια παϊδάκια Σουγουόν (κάλμπι)",
+        "tr": "Suwon usulü ızgara dana kaburga (galbi)",
+        "nl": "Gegrilde runderribben uit Suwon (galbi)",
+        "da": "Grillede oksekamme fra Suwon (galbi)",
+        "nb": "Grillede okseribbe fra Suwon (galbi)",
+        "sv": "Grillade nötrevben från Suwon (galbi)",
+        "fi": "Suwonilaiset grillatut naudan kylkiluut (galbi)"
+      },
+      "symbol": "flame.fill",
+      "address": "경기도 수원시 팔달구 중부대로223번길 41 (우만동)",
+      "latitude": 37.2780234,
+      "longitude": 127.0406386,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 4.0
+      },
+      "confidence": "high",
+      "signature": {
+        "ko": "왕갈비",
+        "en": "Wanggalbi (jumbo grilled beef ribs)",
+        "ja": "ワンカルビ（特大牛カルビ焼き）",
+        "zh-Hans": "王排骨（大块烤牛排骨）",
+        "zh-Hant": "王排骨（大塊烤牛排骨）",
+        "th": "วังคัลบี (ซี่โครงวัวย่างชิ้นใหญ่)",
+        "vi": "Wanggalbi (sườn bò nướng cỡ lớn)",
+        "id": "Wanggalbi (iga sapi panggang ukuran besar)",
+        "es": "Wanggalbi (costillas grandes de ternera a la parrilla)",
+        "fr": "Wanggalbi (grandes côtes de bœuf grillées)",
+        "it": "Wanggalbi (grandi costine di manzo alla griglia)",
+        "pt-BR": "Wanggalbi (costelas bovinas grandes grelhadas)",
+        "de": "Wanggalbi (große gegrillte Rinderrippen)",
+        "ru": "Ванкальби (крупные говяжьи рёбра на гриле)",
+        "cs": "Wanggalbi (velká grilovaná hovězí žebra)",
+        "pl": "Wanggalbi (duże grillowane żeberka wołowe)",
+        "el": "Γουάνγκαλμπι (μεγάλα ψητά μοσχαρίσια παϊδάκια)",
+        "tr": "Wanggalbi (iri ızgara dana kaburga)",
+        "nl": "Wanggalbi (grote gegrilde runderribben)",
+        "da": "Wanggalbi (store grillede oksekamme)",
+        "nb": "Wanggalbi (store grillede okseribbe)",
+        "sv": "Wanggalbi (stora grillade nötrevben)",
+        "fi": "Wanggalbi (isot grillatut naudan kylkiluut)"
+      },
+      "notes": {
+        "ko": [
+          "양념갈비는 간장 대신 소금으로 버무려 담백한 맛을 낸다.",
+          "구운 갈비는 육즙이 많고 잡내 없이 부드럽다.",
+          "달큰한 양념갈비에는 마늘 향이 돈다."
+        ],
+        "en": [
+          "The marinated ribs are seasoned with salt instead of soy sauce, giving a clean, mild flavour.",
+          "The grilled ribs are juicy and tender, with no gamey smell.",
+          "The sweetish marinated ribs carry a note of garlic."
+        ],
+        "ja": [
+          "味付けカルビは醤油ではなく塩で和え、あっさりした味に仕上げる。",
+          "焼いたカルビは肉汁が多く、臭みがなく柔らかい。",
+          "甘めの味付けカルビにはニンニクの香りが漂う。"
+        ],
+        "zh-Hans": [
+          "调味排骨不用酱油而用盐来拌，味道清淡。",
+          "烤好的排骨肉汁多，没有腥膻味，口感软嫩。",
+          "偏甜的调味排骨带着蒜香。"
+        ],
+        "zh-Hant": [
+          "調味排骨不用醬油而用鹽來拌，味道清淡。",
+          "烤好的排骨肉汁多，沒有腥羶味，口感軟嫩。",
+          "偏甜的調味排骨帶著蒜香。"
+        ],
+        "th": [
+          "คัลบีหมักปรุงด้วยเกลือแทนซีอิ๊ว รสจึงเบาและสะอาด",
+          "ซี่โครงย่างฉ่ำน้ำ นุ่ม และไม่มีกลิ่นสาบ",
+          "คัลบีหมักรสหวานเล็กน้อยมีกลิ่นกระเทียม"
+        ],
+        "vi": [
+          "Sườn ướp được trộn bằng muối thay cho xì dầu nên vị thanh nhẹ.",
+          "Sườn nướng mọng nước, mềm và không có mùi hôi.",
+          "Sườn ướp hơi ngọt thoảng mùi tỏi."
+        ],
+        "id": [
+          "Iga berbumbu diolah dengan garam, bukan kecap asin, sehingga rasanya ringan.",
+          "Iga panggangnya juicy, empuk, dan tanpa bau amis.",
+          "Iga berbumbu yang agak manis beraroma bawang putih."
+        ],
+        "es": [
+          "Las costillas marinadas se aliñan con sal en lugar de salsa de soja, con un sabor limpio y suave.",
+          "Las costillas a la parrilla son jugosas y tiernas, sin olor fuerte.",
+          "Las costillas marinadas, algo dulces, tienen un toque de ajo."
+        ],
+        "fr": [
+          "Les côtes marinées sont assaisonnées au sel plutôt qu’à la sauce soja, pour un goût net et léger.",
+          "Les côtes grillées sont juteuses et tendres, sans odeur forte.",
+          "Les côtes marinées, légèrement sucrées, ont une note d’ail."
+        ],
+        "it": [
+          "Le costine marinate sono condite con sale invece che con salsa di soia, per un sapore pulito e delicato.",
+          "Le costine grigliate sono succose e tenere, senza odori forti.",
+          "Le costine marinate, un po’ dolci, hanno una nota d’aglio."
+        ],
+        "pt-BR": [
+          "As costelas marinadas são temperadas com sal em vez de shoyu, com sabor limpo e suave.",
+          "As costelas grelhadas são suculentas e macias, sem cheiro forte.",
+          "As costelas marinadas, levemente doces, têm um toque de alho."
+        ],
+        "de": [
+          "Die marinierten Rippen werden statt mit Sojasauce mit Salz gewürzt und schmecken klar und mild.",
+          "Die gegrillten Rippen sind saftig und zart, ohne strengen Geruch.",
+          "Die leicht süßen marinierten Rippen tragen eine Knoblauchnote."
+        ],
+        "ru": [
+          "Маринованные рёбра заправляют солью вместо соевого соуса, вкус получается чистым и мягким.",
+          "Рёбра с гриля сочные и нежные, без постороннего запаха.",
+          "В сладковатых маринованных рёбрах чувствуется чеснок."
+        ],
+        "cs": [
+          "Marinovaná žebra se ochucují solí místo sójové omáčky, chuť je čistá a jemná.",
+          "Grilovaná žebra jsou šťavnatá a měkká, bez pachuti.",
+          "Nasládlá marinovaná žebra mají tón česneku."
+        ],
+        "pl": [
+          "Marynowane żeberka doprawia się solą zamiast sosu sojowego, przez co smak jest czysty i łagodny.",
+          "Grillowane żeberka są soczyste i miękkie, bez nieprzyjemnego zapachu.",
+          "Słodkawe marynowane żeberka mają nutę czosnku."
+        ],
+        "el": [
+          "Τα μαριναρισμένα παϊδάκια αρτύζονται με αλάτι αντί για σάλτσα σόγιας, με καθαρή, ήπια γεύση.",
+          "Τα ψητά παϊδάκια είναι ζουμερά και τρυφερά, χωρίς βαριά μυρωδιά.",
+          "Τα ελαφρώς γλυκά μαριναρισμένα παϊδάκια έχουν νότα σκόρδου."
+        ],
+        "tr": [
+          "Marine kaburga soya sosu yerine tuzla harmanlanır, tadı sade ve yumuşaktır.",
+          "Izgara kaburga sulu ve yumuşaktır, ağır koku yoktur.",
+          "Hafif tatlı marine kaburgada sarımsak kokusu vardır."
+        ],
+        "nl": [
+          "De gemarineerde ribben worden met zout in plaats van sojasaus gekruid en smaken zuiver en mild.",
+          "De gegrilde ribben zijn sappig en mals, zonder sterke geur.",
+          "De zoetige gemarineerde ribben hebben een vleugje knoflook."
+        ],
+        "da": [
+          "De marinerede ribben smages til med salt i stedet for sojasauce og får en ren, mild smag.",
+          "De grillede ribben er saftige og møre uden stærk lugt.",
+          "De sødlige marinerede ribben har en tone af hvidløg."
+        ],
+        "nb": [
+          "De marinerte ribbene smakes til med salt i stedet for soyasaus og får en ren, mild smak.",
+          "De grillede ribbene er saftige og møre uten sterk lukt.",
+          "De søtlige marinerte ribbene har et snev av hvitløk."
+        ],
+        "sv": [
+          "De marinerade revbenen smaksätts med salt i stället för soja och får en ren, mild smak.",
+          "De grillade revbenen är saftiga och möra utan stark lukt.",
+          "De sötaktiga marinerade revbenen har en ton av vitlök."
+        ],
+        "fi": [
+          "Marinoidut kylkiluut maustetaan soijakastikkeen sijaan suolalla, joten maku on puhdas ja mieto.",
+          "Grillatut kylkiluut ovat mehukkaita ja mureita ilman voimakasta hajua.",
+          "Makeahkoissa marinoiduissa kylkiluissa on valkosipulin vivahde."
+        ]
+      },
+      "sources": [
+        "https://www.khan.co.kr/article/200009220002261",
+        "https://www.esquirekorea.co.kr/article/77380",
+        "https://www.ktriptips.com/eng/food/1327063"
+      ]
+    },
+    {
+      "id": "suwon-gabojeong",
+      "language": "ko",
+      "name": {
+        "en": "Gabojeong",
+        "ko": "가보정"
+      },
+      "city": {
+        "ko": "수원",
+        "en": "Suwon",
+        "ja": "水原",
+        "zh-Hans": "水原",
+        "zh-Hant": "水原",
+        "th": "ซูวอน",
+        "vi": "Suwon",
+        "id": "Suwon",
+        "es": "Suwon",
+        "fr": "Suwon",
+        "it": "Suwon",
+        "pt-BR": "Suwon",
+        "de": "Suwon",
+        "ru": "Сувон",
+        "cs": "Suwon",
+        "pl": "Suwon",
+        "el": "Σουγουόν",
+        "tr": "Suwon",
+        "nl": "Suwon",
+        "da": "Suwon",
+        "nb": "Suwon",
+        "sv": "Suwon",
+        "fi": "Suwon"
+      },
+      "cuisine": {
+        "ko": "수원 왕갈비 · 소갈비구이",
+        "en": "Suwon jumbo beef short ribs (galbi)",
+        "ja": "水原カルビ・牛カルビ焼き",
+        "zh-Hans": "水原大排骨·烤牛排骨",
+        "zh-Hant": "水原大排骨·烤牛排骨",
+        "th": "ซี่โครงวัวย่างซูวอน (คัลบี)",
+        "vi": "Sườn bò nướng Suwon (galbi)",
+        "id": "Iga sapi panggang khas Suwon (galbi)",
+        "es": "Costillas de ternera a la parrilla de Suwon (galbi)",
+        "fr": "Côtes de bœuf grillées de Suwon (galbi)",
+        "it": "Costine di manzo alla griglia di Suwon (galbi)",
+        "pt-BR": "Costela bovina grelhada de Suwon (galbi)",
+        "de": "Gegrillte Rinderrippen nach Suwon-Art (Galbi)",
+        "ru": "Говяжьи рёбрышки на гриле по-сувонски (кальби)",
+        "cs": "Grilovaná hovězí žebra po suwonsku (kalbi)",
+        "pl": "Grillowane żeberka wołowe po suwońsku (galbi)",
+        "el": "Ψητά μοσχαρίσια παϊδάκια Σουγουόν (κάλμπι)",
+        "tr": "Suwon usulü ızgara dana kaburga (galbi)",
+        "nl": "Gegrilde runderribben uit Suwon (galbi)",
+        "da": "Grillede oksekamme fra Suwon (galbi)",
+        "nb": "Grillede okseribbe fra Suwon (galbi)",
+        "sv": "Grillade nötrevben från Suwon (galbi)",
+        "fi": "Suwonilaiset grillatut naudan kylkiluut (galbi)"
+      },
+      "symbol": "flame.fill",
+      "address": "경기도 수원시 팔달구 장다리로 282 (인계동)",
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "한우 양념갈비",
+        "en": "Marinated Hanwoo beef ribs",
+        "ja": "韓牛味付けカルビ",
+        "zh-Hans": "韩牛调味排骨",
+        "zh-Hant": "韓牛調味排骨",
+        "th": "คัลบีหมักเนื้อฮันอู",
+        "vi": "Sườn bò Hanwoo tẩm ướp",
+        "id": "Iga sapi Hanwoo berbumbu",
+        "es": "Costillas de ternera hanwoo marinadas",
+        "fr": "Côtes de bœuf hanwoo marinées",
+        "it": "Costine di manzo hanwoo marinate",
+        "pt-BR": "Costela de boi hanwoo marinada",
+        "de": "Marinierte Hanwoo-Rinderrippen",
+        "ru": "Маринованные рёбра из говядины ханву",
+        "cs": "Marinovaná žebra z hovězího hanwoo",
+        "pl": "Marynowane żeberka z wołowiny hanwoo",
+        "el": "Μαριναρισμένα παϊδάκια μοσχαριού χάνγου",
+        "tr": "Marine edilmiş Hanwoo dana kaburga",
+        "nl": "Gemarineerde ribben van hanwoo-rund",
+        "da": "Marinerede ribben af hanwoo-okse",
+        "nb": "Marinerte ribbe av hanwoo-storfe",
+        "sv": "Marinerade revben av hanwoo-nöt",
+        "fi": "Marinoidut hanwoo-naudan kylkiluut"
+      },
+      "notes": {
+        "ko": [
+          "한우를 소금 · 배 · 마늘을 섞은 양념에 재어 숯불에 굽는다.",
+          "맛은 담백하고 쫄깃하다.",
+          "생갈비와 양념갈비 모두 부드럽다는 평이다."
+        ],
+        "en": [
+          "Hanwoo beef is marinated in a mix of salt, pear and garlic, then grilled over charcoal.",
+          "The taste is clean and the meat pleasantly chewy.",
+          "Both the plain and the marinated ribs are described as tender."
+        ],
+        "ja": [
+          "韓牛を塩・梨・ニンニクを合わせたタレに漬け、炭火で焼く。",
+          "味はあっさりしていて、歯ごたえがある。",
+          "生カルビも味付けカルビも柔らかいと評される。"
+        ],
+        "zh-Hans": [
+          "韩牛用盐、梨和大蒜调成的腌料腌过，再用炭火烤。",
+          "味道清爽，口感有嚼劲。",
+          "原味排骨和调味排骨都被评价为软嫩。"
+        ],
+        "zh-Hant": [
+          "韓牛用鹽、梨和大蒜調成的醃料醃過，再用炭火烤。",
+          "味道清爽，口感有嚼勁。",
+          "原味排骨和調味排骨都被評為軟嫩。"
+        ],
+        "th": [
+          "เนื้อฮันอูหมักในซอสที่ผสมเกลือ สาลี่ และกระเทียม แล้วย่างบนถ่าน",
+          "รสชาติเบาสะอาดและเนื้อหนึบ",
+          "ทั้งคัลบีสดและคัลบีหมักได้รับคำชมว่านุ่ม"
+        ],
+        "vi": [
+          "Bò Hanwoo được ướp với hỗn hợp muối, lê và tỏi rồi nướng trên than hoa.",
+          "Vị thanh và thịt dai vừa phải.",
+          "Cả sườn tươi lẫn sườn ướp đều được nhận xét là mềm."
+        ],
+        "id": [
+          "Daging Hanwoo direndam bumbu campuran garam, pir, dan bawang putih, lalu dipanggang di atas arang.",
+          "Rasanya ringan dan dagingnya kenyal.",
+          "Iga segar maupun iga berbumbu sama-sama disebut empuk."
+        ],
+        "es": [
+          "La ternera hanwoo se marina en una mezcla de sal, pera y ajo y se asa sobre carbón.",
+          "El sabor es limpio y la carne, agradablemente firme al morder.",
+          "Tanto las costillas al natural como las marinadas se describen como tiernas."
+        ],
+        "fr": [
+          "Le bœuf hanwoo est mariné dans un mélange de sel, de poire et d’ail, puis grillé au charbon de bois.",
+          "Le goût est net et la viande agréablement ferme sous la dent.",
+          "Les côtes nature comme les côtes marinées sont décrites comme tendres."
+        ],
+        "it": [
+          "Il manzo hanwoo viene marinato in un misto di sale, pera e aglio e poi grigliato sulla brace.",
+          "Il sapore è pulito e la carne piacevolmente consistente.",
+          "Sia le costine al naturale sia quelle marinate sono descritte come tenere."
+        ],
+        "pt-BR": [
+          "A carne hanwoo é marinada numa mistura de sal, pera e alho e assada no carvão.",
+          "O sabor é limpo e a carne, agradavelmente firme.",
+          "Tanto as costelas ao natural quanto as marinadas são descritas como macias."
+        ],
+        "de": [
+          "Hanwoo-Rind wird in einer Mischung aus Salz, Birne und Knoblauch mariniert und über Holzkohle gegrillt.",
+          "Der Geschmack ist klar, das Fleisch angenehm bissfest.",
+          "Sowohl die naturbelassenen als auch die marinierten Rippen gelten als zart."
+        ],
+        "ru": [
+          "Говядину ханву маринуют в смеси соли, груши и чеснока и жарят на углях.",
+          "Вкус чистый, мясо приятно упругое.",
+          "И натуральные, и маринованные рёбра хвалят за нежность."
+        ],
+        "cs": [
+          "Hovězí hanwoo se marinuje ve směsi soli, hrušky a česneku a griluje na dřevěném uhlí.",
+          "Chuť je čistá a maso příjemně pevné na skus.",
+          "Přírodní i marinovaná žebra jsou popisována jako měkká."
+        ],
+        "pl": [
+          "Wołowinę hanwoo marynuje się w mieszance soli, gruszki i czosnku, a potem piecze na węglu drzewnym.",
+          "Smak jest czysty, a mięso przyjemnie sprężyste.",
+          "Zarówno naturalne, jak i marynowane żeberka opisuje się jako miękkie."
+        ],
+        "el": [
+          "Το μοσχάρι χάνγου μαρινάρεται σε μείγμα αλατιού, αχλαδιού και σκόρδου και ψήνεται στα κάρβουνα.",
+          "Η γεύση είναι καθαρή και το κρέας ευχάριστα σφιχτό στη μάσηση.",
+          "Και τα σκέτα και τα μαριναρισμένα παϊδάκια περιγράφονται ως τρυφερά."
+        ],
+        "tr": [
+          "Hanwoo dana eti tuz, armut ve sarımsak karışımında marine edilip mangal kömüründe pişirilir.",
+          "Tadı sadedir, eti hoş bir şekilde diri.",
+          "Hem sade hem marine kaburganın yumuşak olduğu söylenir."
+        ],
+        "nl": [
+          "Hanwoo-rund wordt gemarineerd in een mengsel van zout, peer en knoflook en boven houtskool gegrild.",
+          "De smaak is zuiver en het vlees aangenaam stevig.",
+          "Zowel de naturel als de gemarineerde ribben worden mals genoemd."
+        ],
+        "da": [
+          "Hanwoo-oksekød marineres i en blanding af salt, pære og hvidløg og grilles over trækul.",
+          "Smagen er ren, og kødet har en behagelig fasthed.",
+          "Både de naturelle og de marinerede ribben beskrives som møre."
+        ],
+        "nb": [
+          "Hanwoo-kjøtt marineres i en blanding av salt, pære og hvitløk og grilles over trekull.",
+          "Smaken er ren, og kjøttet har en behagelig fasthet.",
+          "Både de naturelle og de marinerte ribbene beskrives som møre."
+        ],
+        "sv": [
+          "Hanwoo-kött marineras i en blandning av salt, päron och vitlök och grillas över träkol.",
+          "Smaken är ren och köttet behagligt fast.",
+          "Både de naturella och de marinerade revbenen beskrivs som möra."
+        ],
+        "fi": [
+          "Hanwoo-naudanliha marinoidaan suolan, päärynän ja valkosipulin seoksessa ja grillataan puuhiilellä.",
+          "Maku on puhdas ja liha miellyttävän sitkeää.",
+          "Sekä maustamattomia että marinoituja kylkiluita kuvataan mureiksi."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/602895",
+        "https://www.esquirekorea.co.kr/article/77380"
+      ]
+    },
+    {
+      "id": "suwon-silla-galbi",
+      "language": "ko",
+      "name": {
+        "en": "Silla Galbi",
+        "ko": "신라갈비"
+      },
+      "city": {
+        "ko": "수원",
+        "en": "Suwon",
+        "ja": "水原",
+        "zh-Hans": "水原",
+        "zh-Hant": "水原",
+        "th": "ซูวอน",
+        "vi": "Suwon",
+        "id": "Suwon",
+        "es": "Suwon",
+        "fr": "Suwon",
+        "it": "Suwon",
+        "pt-BR": "Suwon",
+        "de": "Suwon",
+        "ru": "Сувон",
+        "cs": "Suwon",
+        "pl": "Suwon",
+        "el": "Σουγουόν",
+        "tr": "Suwon",
+        "nl": "Suwon",
+        "da": "Suwon",
+        "nb": "Suwon",
+        "sv": "Suwon",
+        "fi": "Suwon"
+      },
+      "cuisine": {
+        "ko": "수원 왕갈비 · 소갈비구이",
+        "en": "Suwon jumbo beef short ribs (galbi)",
+        "ja": "水原カルビ・牛カルビ焼き",
+        "zh-Hans": "水原大排骨·烤牛排骨",
+        "zh-Hant": "水原大排骨·烤牛排骨",
+        "th": "ซี่โครงวัวย่างซูวอน (คัลบี)",
+        "vi": "Sườn bò nướng Suwon (galbi)",
+        "id": "Iga sapi panggang khas Suwon (galbi)",
+        "es": "Costillas de ternera a la parrilla de Suwon (galbi)",
+        "fr": "Côtes de bœuf grillées de Suwon (galbi)",
+        "it": "Costine di manzo alla griglia di Suwon (galbi)",
+        "pt-BR": "Costela bovina grelhada de Suwon (galbi)",
+        "de": "Gegrillte Rinderrippen nach Suwon-Art (Galbi)",
+        "ru": "Говяжьи рёбрышки на гриле по-сувонски (кальби)",
+        "cs": "Grilovaná hovězí žebra po suwonsku (kalbi)",
+        "pl": "Grillowane żeberka wołowe po suwońsku (galbi)",
+        "el": "Ψητά μοσχαρίσια παϊδάκια Σουγουόν (κάλμπι)",
+        "tr": "Suwon usulü ızgara dana kaburga (galbi)",
+        "nl": "Gegrilde runderribben uit Suwon (galbi)",
+        "da": "Grillede oksekamme fra Suwon (galbi)",
+        "nb": "Grillede okseribbe fra Suwon (galbi)",
+        "sv": "Grillade nötrevben från Suwon (galbi)",
+        "fi": "Suwonilaiset grillatut naudan kylkiluut (galbi)"
+      },
+      "symbol": "flame.fill",
+      "address": "경기도 수원시 영통구 동수원로 538 (원천동)",
+      "latitude": 37.2737748,
+      "longitude": 127.0492142,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 4.0
+      },
+      "confidence": "high",
+      "signature": {
+        "ko": "왕생갈비",
+        "en": "Wang saeng-galbi (jumbo unmarinated beef ribs)",
+        "ja": "ワンセンカルビ（特大の生牛カルビ）",
+        "zh-Hans": "王生排骨（大块原味牛排骨）",
+        "zh-Hant": "王生排骨（大塊原味牛排骨）",
+        "th": "วังแซงคัลบี (ซี่โครงวัวสดชิ้นใหญ่)",
+        "vi": "Wang saeng-galbi (sườn bò tươi cỡ lớn)",
+        "id": "Wang saeng-galbi (iga sapi segar ukuran besar)",
+        "es": "Wang saeng-galbi (costillas grandes de ternera sin marinar)",
+        "fr": "Wang saeng-galbi (grandes côtes de bœuf nature)",
+        "it": "Wang saeng-galbi (grandi costine di manzo al naturale)",
+        "pt-BR": "Wang saeng-galbi (costelas bovinas grandes sem tempero)",
+        "de": "Wang Saeng-Galbi (große unmarinierte Rinderrippen)",
+        "ru": "Ван сэн-кальби (крупные рёбра без маринада)",
+        "cs": "Wang seng-kalbi (velká nemarinovaná hovězí žebra)",
+        "pl": "Wang saeng-galbi (duże niemarynowane żeberka wołowe)",
+        "el": "Γουάνγκ σενγκ-κάλμπι (μεγάλα αμαρινάριστα μοσχαρίσια παϊδάκια)",
+        "tr": "Wang saeng-galbi (iri marinesiz dana kaburga)",
+        "nl": "Wang saeng-galbi (grote ongemarineerde runderribben)",
+        "da": "Wang saeng-galbi (store umarinerede oksekamme)",
+        "nb": "Wang saeng-galbi (store umarinerte okseribbe)",
+        "sv": "Wang saeng-galbi (stora omarinerade nötrevben)",
+        "fi": "Wang saeng-galbi (isot marinoimattomat naudan kylkiluut)"
+      },
+      "notes": {
+        "ko": [
+          "냉동하지 않은 한우 1+ 등급 생갈비로 이름났다.",
+          "양념갈비는 간장 대신 소금 양념에 하루쯤 재어 고기 본래 맛을 살린다.",
+          "생갈비는 쫄깃하고, 자극적이지 않은 양념의 양념갈비는 더 부드럽다."
+        ],
+        "en": [
+          "It is known for never-frozen, grade 1+ Hanwoo ribs served unmarinated.",
+          "The marinated ribs rest about a day in a salt-based seasoning rather than soy sauce, so the meat’s own flavour stays.",
+          "The plain ribs are chewy, while the gently seasoned marinated ribs are softer."
+        ],
+        "ja": [
+          "冷凍していない韓牛1+等級の生カルビで知られる。",
+          "味付けカルビは醤油ではなく塩ダレに丸一日ほど漬け、肉本来の味を生かす。",
+          "生カルビは歯ごたえがあり、刺激の少ない味付けカルビはより柔らかい。"
+        ],
+        "zh-Hans": [
+          "以未经冷冻的1+等级韩牛原味排骨闻名。",
+          "调味排骨不用酱油，而用盐调的腌料腌约一天，保留肉本身的味道。",
+          "原味排骨有嚼劲，调味温和的调味排骨则更软嫩。"
+        ],
+        "zh-Hant": [
+          "以未經冷凍的1+等級韓牛原味排骨聞名。",
+          "調味排骨不用醬油，而用鹽調的醃料醃約一天，保留肉本身的味道。",
+          "原味排骨有嚼勁，調味溫和的調味排骨則更軟嫩。"
+        ],
+        "th": [
+          "ขึ้นชื่อเรื่องคัลบีสดเนื้อฮันอูเกรด 1+ ที่ไม่ผ่านการแช่แข็ง",
+          "คัลบีหมักใช้ซอสเกลือแทนซีอิ๊วและหมักราวหนึ่งวัน เพื่อคงรสเนื้อแท้",
+          "คัลบีสดเนื้อหนึบ ส่วนคัลบีหมักรสไม่จัดจะนุ่มกว่า"
+        ],
+        "vi": [
+          "Quán nổi tiếng với sườn bò Hanwoo hạng 1+ không qua cấp đông.",
+          "Sườn ướp được ngâm khoảng một ngày trong gia vị muối thay vì xì dầu để giữ vị thịt.",
+          "Sườn tươi dai, còn sườn ướp vị nhẹ thì mềm hơn."
+        ],
+        "id": [
+          "Terkenal dengan iga Hanwoo kelas 1+ segar yang tidak pernah dibekukan.",
+          "Iga berbumbu direndam sekitar sehari dalam bumbu garam, bukan kecap asin, agar rasa asli daging tetap terasa.",
+          "Iga segarnya kenyal, sedangkan iga berbumbu yang tidak tajam terasa lebih empuk."
+        ],
+        "es": [
+          "Es conocido por sus costillas hanwoo de grado 1+ que nunca se congelan.",
+          "Las marinadas reposan cerca de un día en un aliño de sal, no de soja, para conservar el sabor de la carne.",
+          "Las costillas al natural son firmes al morder; las marinadas, de aliño suave, son más tiernas."
+        ],
+        "fr": [
+          "La maison est connue pour ses côtes de hanwoo de catégorie 1+, jamais congelées.",
+          "Les côtes marinées reposent environ un jour dans un assaisonnement au sel plutôt qu’au soja, pour garder le goût de la viande.",
+          "Les côtes nature sont fermes sous la dent ; les marinées, peu relevées, sont plus tendres."
+        ],
+        "it": [
+          "È nota per le costine di hanwoo di grado 1+ mai congelate.",
+          "Le costine marinate riposano circa un giorno in un condimento a base di sale anziché di soia, per mantenere il sapore della carne.",
+          "Le costine al naturale sono consistenti; quelle marinate, dal condimento delicato, sono più tenere."
+        ],
+        "pt-BR": [
+          "É conhecido pelas costelas de hanwoo grau 1+ que nunca são congeladas.",
+          "As marinadas descansam cerca de um dia num tempero à base de sal, não de shoyu, para manter o sabor da carne.",
+          "As costelas ao natural são firmes; as marinadas, de tempero suave, são mais macias."
+        ],
+        "de": [
+          "Bekannt ist das Haus für nie eingefrorene Hanwoo-Rippen der Güteklasse 1+.",
+          "Die marinierten Rippen ruhen etwa einen Tag in einer Salz- statt Sojamarinade, damit der Eigengeschmack bleibt.",
+          "Die naturbelassenen Rippen sind bissfest, die mild marinierten zarter."
+        ],
+        "ru": [
+          "Ресторан известен незамороженными рёбрами ханву категории 1+.",
+          "Маринованные рёбра около суток выдерживают в солевом маринаде вместо соевого, чтобы сохранить вкус мяса.",
+          "Натуральные рёбра упругие, а мягко замаринованные — нежнее."
+        ],
+        "cs": [
+          "Podnik je známý nemraženými žebry hanwoo jakosti 1+.",
+          "Marinovaná žebra leží asi den v solné marinádě místo sójové, aby zůstala chuť masa.",
+          "Přírodní žebra jsou pevná na skus, jemně marinovaná jsou měkčí."
+        ],
+        "pl": [
+          "Lokal słynie z niemrożonych żeberek hanwoo klasy 1+.",
+          "Marynowane żeberka leżą około doby w marynacie na bazie soli, a nie sosu sojowego, by zachować smak mięsa.",
+          "Naturalne żeberka są sprężyste, a łagodnie marynowane – bardziej miękkie."
+        ],
+        "el": [
+          "Είναι γνωστό για τα ποτέ κατεψυγμένα παϊδάκια χάνγου κατηγορίας 1+.",
+          "Τα μαριναρισμένα μένουν περίπου μια μέρα σε μαρινάδα με αλάτι αντί για σόγια, ώστε να μένει η γεύση του κρέατος.",
+          "Τα σκέτα παϊδάκια είναι σφιχτά στη μάσηση, ενώ τα ήπια μαριναρισμένα πιο τρυφερά."
+        ],
+        "tr": [
+          "Hiç dondurulmamış 1+ sınıfı Hanwoo kaburgasıyla bilinir.",
+          "Marine kaburga, etin kendi tadı kalsın diye soya sosu yerine tuzlu bir harçta yaklaşık bir gün bekletilir.",
+          "Sade kaburga diri, hafif marine edilen ise daha yumuşaktır."
+        ],
+        "nl": [
+          "Het staat bekend om nooit ingevroren hanwoo-ribben van klasse 1+.",
+          "De gemarineerde ribben rusten ongeveer een dag in een zout- in plaats van sojamarinade, zodat de vleessmaak blijft.",
+          "De naturel ribben zijn stevig, de mild gemarineerde malser."
+        ],
+        "da": [
+          "Stedet er kendt for aldrig frosne hanwoo-ribben i kvalitet 1+.",
+          "De marinerede ribben hviler omkring et døgn i en saltmarinade i stedet for soja, så kødets egen smag bevares.",
+          "De naturelle ribben er faste i biddet, mens de mildt marinerede er mørere."
+        ],
+        "nb": [
+          "Stedet er kjent for aldri frosne hanwoo-ribbe av kvalitet 1+.",
+          "De marinerte ribbene hviler rundt et døgn i en saltmarinade i stedet for soya, så kjøttets egen smak beholdes.",
+          "De naturelle ribbene er faste, mens de mildt marinerte er mørere."
+        ],
+        "sv": [
+          "Stället är känt för aldrig frysta hanwoo-revben av kvalitet 1+.",
+          "De marinerade revbenen vilar ungefär ett dygn i en saltmarinad i stället för soja, så att köttets egen smak finns kvar.",
+          "De naturella revbenen är fasta i tuggan, de milt marinerade mörare."
+        ],
+        "fi": [
+          "Paikka tunnetaan pakastamattomista 1+-luokan hanwoo-kylkiluista.",
+          "Marinoidut kylkiluut lepäävät noin vuorokauden suolapohjaisessa marinadissa soijan sijaan, jotta lihan oma maku säilyy.",
+          "Maustamattomat kylkiluut ovat sitkeähköjä, miedosti marinoidut mureampia."
+        ]
+      },
+      "sources": [
+        "https://www.ktriptips.com/kor/food/2753992",
+        "https://www.esquirekorea.co.kr/article/77380"
+      ]
+    },
+    {
+      "id": "suwon-yongseong-tongdak",
+      "language": "ko",
+      "name": {
+        "en": "Yongseong Tongdak",
+        "ko": "용성통닭"
+      },
+      "city": {
+        "ko": "수원",
+        "en": "Suwon",
+        "ja": "水原",
+        "zh-Hans": "水原",
+        "zh-Hant": "水原",
+        "th": "ซูวอน",
+        "vi": "Suwon",
+        "id": "Suwon",
+        "es": "Suwon",
+        "fr": "Suwon",
+        "it": "Suwon",
+        "pt-BR": "Suwon",
+        "de": "Suwon",
+        "ru": "Сувон",
+        "cs": "Suwon",
+        "pl": "Suwon",
+        "el": "Σουγουόν",
+        "tr": "Suwon",
+        "nl": "Suwon",
+        "da": "Suwon",
+        "nb": "Suwon",
+        "sv": "Suwon",
+        "fi": "Suwon"
+      },
+      "cuisine": {
+        "ko": "통닭 · 가마솥 프라이드치킨",
+        "en": "Whole fried chicken from the cauldron",
+        "ja": "丸鶏の釜揚げフライドチキン",
+        "zh-Hans": "大锅炸整鸡",
+        "zh-Hant": "大鍋炸整雞",
+        "th": "ไก่ทอดทั้งตัวจากกระทะเหล็กใหญ่",
+        "vi": "Gà rán nguyên con trong chảo gang",
+        "id": "Ayam goreng utuh dari kuali besi",
+        "es": "Pollo entero frito en caldero",
+        "fr": "Poulet entier frit au chaudron",
+        "it": "Pollo intero fritto nel calderone",
+        "pt-BR": "Frango inteiro frito no caldeirão",
+        "de": "Ganzes frittiertes Hähnchen aus dem Kessel",
+        "ru": "Целая курица, жаренная в котле",
+        "cs": "Celé smažené kuře z kotle",
+        "pl": "Cały kurczak smażony w kotle",
+        "el": "Ολόκληρο τηγανητό κοτόπουλο από καζάνι",
+        "tr": "Kazanda kızartılmış bütün tavuk",
+        "nl": "Hele gefrituurde kip uit de ketel",
+        "da": "Hel friturestegt kylling fra gryden",
+        "nb": "Hel frityrstekt kylling fra gryten",
+        "sv": "Hel friterad kyckling från grytan",
+        "fi": "Padassa friteerattu kokonainen kana"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "경기도 수원시 팔달구 정조로800번길 15",
+      "latitude": 37.279577,
+      "longitude": 127.0177132,
+      "family": "meat",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.5,
+        "meatiness": 3.0
+      },
+      "confidence": "medium",
+      "signature": {
+        "ko": "프라이드 통닭",
+        "en": "Fried whole chicken",
+        "ja": "フライド丸鶏",
+        "zh-Hans": "炸整鸡",
+        "zh-Hant": "炸整雞",
+        "th": "ไก่ทอดทั้งตัว",
+        "vi": "Gà rán nguyên con",
+        "id": "Ayam goreng utuh",
+        "es": "Pollo frito entero",
+        "fr": "Poulet frit entier",
+        "it": "Pollo fritto intero",
+        "pt-BR": "Frango frito inteiro",
+        "de": "Frittiertes ganzes Hähnchen",
+        "ru": "Жареная целая курица",
+        "cs": "Smažené celé kuře",
+        "pl": "Smażony cały kurczak",
+        "el": "Τηγανητό ολόκληρο κοτόπουλο",
+        "tr": "Kızarmış bütün tavuk",
+        "nl": "Gefrituurde hele kip",
+        "da": "Friturestegt hel kylling",
+        "nb": "Frityrstekt hel kylling",
+        "sv": "Friterad hel kyckling",
+        "fi": "Friteerattu kokonainen kana"
+      },
+      "notes": {
+        "ko": [
+          "통닭은 가마솥에 튀기는 옛 방식을 이어 간다.",
+          "그날 잡은 닭을 소금 · 마늘 · 생강 등 스무 가지쯤 되는 재료로 재어 튀긴다.",
+          "튀긴 닭발과 모래집이 곁들여 나와 한 마리로도 상이 푸짐하다."
+        ],
+        "en": [
+          "The chicken is still fried the old way, in a large cast-iron cauldron.",
+          "Birds slaughtered that day are marinated with around twenty ingredients, including salt, garlic and ginger, before frying.",
+          "Fried chicken feet and gizzards come on the side, so one bird fills the table."
+        ],
+        "ja": [
+          "丸鶏は今も大きな釜で揚げる昔ながらのやり方を守る。",
+          "その日に処理した鶏を塩・ニンニク・生姜など二十種ほどの材料で漬け込んでから揚げる。",
+          "揚げた鶏足と砂肝が添えられ、一羽でも食卓がいっぱいになる。"
+        ],
+        "zh-Hans": [
+          "整鸡至今仍沿用大铁锅油炸的老做法。",
+          "当天宰杀的鸡用盐、大蒜、生姜等二十来种材料腌过再炸。",
+          "还附上炸鸡爪和鸡胗，一只鸡就能摆满一桌。"
+        ],
+        "zh-Hant": [
+          "整雞至今仍沿用大鐵鍋油炸的老做法。",
+          "當天宰殺的雞用鹽、大蒜、生薑等二十來種材料醃過再炸。",
+          "還附上炸雞爪和雞胗，一隻雞就能擺滿一桌。"
+        ],
+        "th": [
+          "ไก่ยังทอดแบบดั้งเดิมในกระทะเหล็กใบใหญ่",
+          "ไก่ที่เชือดในวันนั้นหมักด้วยวัตถุดิบราวยี่สิบอย่าง เช่น เกลือ กระเทียม และขิง ก่อนทอด",
+          "มีตีนไก่และกึ๋นทอดมาด้วย ไก่ตัวเดียวก็เต็มโต๊ะ"
+        ],
+        "vi": [
+          "Gà vẫn được rán theo lối xưa trong chảo gang lớn.",
+          "Gà làm trong ngày được ướp với khoảng hai mươi nguyên liệu như muối, tỏi, gừng rồi mới rán.",
+          "Kèm theo là chân gà và mề gà rán, nên chỉ một con cũng đầy bàn."
+        ],
+        "id": [
+          "Ayamnya masih digoreng dengan cara lama di kuali besi besar.",
+          "Ayam yang dipotong hari itu dibumbui sekitar dua puluh bahan, seperti garam, bawang putih, dan jahe, sebelum digoreng.",
+          "Ceker dan ampela goreng ikut disajikan, jadi satu ekor saja sudah memenuhi meja."
+        ],
+        "es": [
+          "El pollo se sigue friendo a la antigua, en un gran caldero de hierro.",
+          "Las aves sacrificadas ese mismo día se marinan con unos veinte ingredientes, como sal, ajo y jengibre, antes de freírlas.",
+          "Se acompañan de patas y mollejas fritas, así que un solo pollo llena la mesa."
+        ],
+        "fr": [
+          "Le poulet est toujours frit à l’ancienne, dans un grand chaudron en fonte.",
+          "Les volailles abattues le jour même sont marinées avec une vingtaine d’ingrédients, dont sel, ail et gingembre, avant la friture.",
+          "Pattes et gésiers frits l’accompagnent : un seul poulet remplit la table."
+        ],
+        "it": [
+          "Il pollo viene ancora fritto all’antica, in un grande calderone di ghisa.",
+          "I polli macellati in giornata sono marinati con una ventina di ingredienti, tra cui sale, aglio e zenzero, prima della frittura.",
+          "Arrivano anche zampe e ventrigli fritti, così un solo pollo riempie la tavola."
+        ],
+        "pt-BR": [
+          "O frango ainda é frito à moda antiga, num grande caldeirão de ferro.",
+          "As aves abatidas no dia são marinadas com uns vinte ingredientes, como sal, alho e gengibre, antes de fritar.",
+          "Pés e moelas fritos vêm junto, então um só frango enche a mesa."
+        ],
+        "de": [
+          "Das Hähnchen wird noch auf alte Art in einem großen gusseisernen Kessel frittiert.",
+          "Am selben Tag geschlachtete Hühner werden vor dem Frittieren mit rund zwanzig Zutaten wie Salz, Knoblauch und Ingwer mariniert.",
+          "Dazu kommen frittierte Hühnerfüße und Mägen, sodass ein Hähnchen den Tisch füllt."
+        ],
+        "ru": [
+          "Курицу по-прежнему жарят по-старому, в большом чугунном котле.",
+          "Птицу, забитую в тот же день, перед жаркой маринуют примерно с двадцатью ингредиентами, среди них соль, чеснок и имбирь.",
+          "К ней подают жареные куриные лапки и желудки, так что одной курицы хватает на весь стол."
+        ],
+        "cs": [
+          "Kuře se dosud smaží postaru ve velkém litinovém kotli.",
+          "Drůbež poražená týž den se před smažením marinuje asi s dvaceti přísadami včetně soli, česneku a zázvoru.",
+          "Přidávají se smažené pařátky a žaludky, takže jedno kuře zaplní stůl."
+        ],
+        "pl": [
+          "Kurczaka wciąż smaży się po staremu w dużym żeliwnym kotle.",
+          "Ptaki ubite tego samego dnia marynuje się przed smażeniem w około dwudziestu składnikach, m.in. soli, czosnku i imbirze.",
+          "Do tego podaje się smażone łapki i żołądki, więc jeden kurczak zapełnia stół."
+        ],
+        "el": [
+          "Το κοτόπουλο τηγανίζεται ακόμη με τον παλιό τρόπο, σε μεγάλο μαντεμένιο καζάνι.",
+          "Τα πουλερικά που σφάζονται την ίδια μέρα μαρινάρονται με περίπου είκοσι υλικά, όπως αλάτι, σκόρδο και τζίντζερ, πριν τηγανιστούν.",
+          "Συνοδεύονται από τηγανητά ποδαράκια και στομαχάκια, οπότε ένα κοτόπουλο γεμίζει το τραπέζι."
+        ],
+        "tr": [
+          "Tavuk hâlâ eski usulle, büyük bir döküm kazanda kızartılır.",
+          "O gün kesilen tavuklar kızartılmadan önce tuz, sarımsak ve zencefil gibi yirmi kadar malzemeyle marine edilir.",
+          "Yanında kızarmış tavuk ayağı ve taşlık gelir, tek tavuk masayı doldurur."
+        ],
+        "nl": [
+          "De kip wordt nog op de oude manier in een grote gietijzeren ketel gefrituurd.",
+          "Kippen die dezelfde dag geslacht zijn, worden vóór het frituren gemarineerd met zo’n twintig ingrediënten, waaronder zout, knoflook en gember.",
+          "Er komen gefrituurde kippenpootjes en maagjes bij, zodat één kip de tafel vult."
+        ],
+        "da": [
+          "Kyllingen friturestegs stadig på den gamle måde i en stor støbejernsgryde.",
+          "Fugle slagtet samme dag marineres med omkring tyve ingredienser, bl.a. salt, hvidløg og ingefær, før de steges.",
+          "Friturestegte kyllingefødder og kråser følger med, så én kylling fylder bordet."
+        ],
+        "nb": [
+          "Kyllingen frityrstekes fortsatt på gammelmåten i en stor støpejernsgryte.",
+          "Fugler slaktet samme dag marineres med rundt tjue ingredienser, blant annet salt, hvitløk og ingefær, før steking.",
+          "Frityrstekte kyllingføtter og kråser følger med, så én kylling fyller bordet."
+        ],
+        "sv": [
+          "Kycklingen friteras fortfarande på gammalt vis i en stor gjutjärnsgryta.",
+          "Fåglar som slaktats samma dag marineras med ett tjugotal ingredienser, bland annat salt, vitlök och ingefära, före friteringen.",
+          "Friterade kycklingfötter och krås följer med, så en kyckling fyller bordet."
+        ],
+        "fi": [
+          "Kana friteerataan yhä vanhaan tapaan isossa valurautapadassa.",
+          "Samana päivänä teurastetut kanat marinoidaan ennen paistamista noin kahdellakymmenellä aineksella, kuten suolalla, valkosipulilla ja inkiväärillä.",
+          "Mukana tulee friteerattuja kananjalkoja ja kivipiiroja, joten yksi kana täyttää pöydän."
+        ]
+      },
+      "sources": [
+        "https://www.newdaily.co.kr/site/data/html/2012/11/29/2012112900101.html",
+        "https://www.ktriptips.com/kor/tourspot/2613664"
+      ]
+    }
+  ]
+}
