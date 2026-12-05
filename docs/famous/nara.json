@@ -1,0 +1,866 @@
+{
+ "city": "nara",
+ "researchedAt": "2026-12-05",
+ "center": {
+  "latitude": 34.6845,
+  "longitude": 135.827
+ },
+ "places": [
+  {
+   "id": "nara-shizuka",
+   "language": "ja",
+   "name": {
+    "ja": "志津香 公園店",
+    "en": "Shizuka (Koen branch)",
+    "ko": "시즈카 공원점"
+   },
+   "cuisine": {
+    "ko": "가마메시(솥밥)",
+    "en": "Kamameshi (rice cooked in an iron pot)",
+    "ja": "釜めし",
+    "zh-Hans": "釜饭",
+    "zh-Hant": "釜飯",
+    "th": "คามะเมชิ (ข้าวหุงในหม้อเหล็ก)",
+    "vi": "Kamameshi (cơm nấu nồi gang)",
+    "id": "Kamameshi (nasi masak dalam panci besi)",
+    "es": "Kamameshi (arroz cocido en olla de hierro)",
+    "fr": "Kamameshi (riz cuit en marmite de fer)",
+    "it": "Kamameshi (riso cotto in pentola di ferro)",
+    "pt-BR": "Kamameshi (arroz cozido em panela de ferro)",
+    "de": "Kamameshi (Reis aus dem Eisentopf)",
+    "ru": "Камамэси (рис в чугунном котелке)",
+    "cs": "Kamameši (rýže vařená v železném hrnci)",
+    "pl": "Kamameshi (ryż gotowany w żeliwnym garnku)",
+    "el": "Καμαμέσι (ρύζι μαγειρεμένο σε σιδερένιο σκεύος)",
+    "tr": "Kamameshi (demir kapta pişen pilav)",
+    "nl": "Kamameshi (rijst uit een ijzeren pot)",
+    "da": "Kamameshi (ris kogt i jerngryde)",
+    "nb": "Kamameshi (ris kokt i jerngryte)",
+    "sv": "Kamameshi (ris kokt i järngryta)",
+    "fi": "Kamameshi (rautapadassa keitetty riisi)"
+   },
+   "symbol": "fork.knife",
+   "address": "奈良県奈良市登大路町59-11",
+   "family": "basic",
+   "depth": 3.0,
+   "kick": 2.5,
+   "axes": {},
+   "confidence": "medium",
+   "notes": {
+    "ko": [
+     "닭 뼈와 다시마 육수로 지어 밥과 건더기가 잘 어우러진다.",
+     "고소하고, 밥에 건더기의 감칠맛이 가득 배어 있다.",
+     "솥 바닥 누룽지에 감칠맛이 모여 있다."
+    ],
+    "en": [
+     "It is cooked in a chicken-bone and kombu stock, so the rice and toppings sit well together.",
+     "It is toasty, and the rice is packed with the savoriness of the toppings.",
+     "The savoriness gathers in the crust at the bottom of the pot."
+    ],
+    "ja": [
+     "鶏ガラと昆布のだしで炊き、ご飯と具がよくなじむ。",
+     "香ばしく、具のうまみがご飯に詰まっている。",
+     "釜底のおこげにうまみが凝縮している。"
+    ],
+    "zh-Hans": [
+     "用鸡骨和昆布高汤焖煮，米饭与配料很融洽。",
+     "香气焦香，米饭里满是配料的鲜味。",
+     "鲜味凝聚在锅底的锅巴里。"
+    ],
+    "zh-Hant": [
+     "用雞骨和昆布高湯燜煮，米飯與配料很融洽。",
+     "香氣焦香，米飯裡滿是配料的鮮味。",
+     "鮮味凝聚在鍋底的鍋巴裡。"
+    ],
+    "th": [
+     "หุงด้วยน้ำซุปกระดูกไก่และสาหร่ายคอมบุ ข้าวกับเครื่องจึงเข้ากันดี",
+     "หอมกรุ่น และข้าวอัดแน่นด้วยรสอูมามิจากเครื่อง",
+     "รสอูมามิรวมอยู่ที่ข้าวตังก้นหม้อ"
+    ],
+    "vi": [
+     "Cơm nấu bằng nước dùng xương gà và tảo kombu nên cơm và nhân hòa quyện.",
+     "Thơm mùi cháy nhẹ, cơm thấm đậm vị ngọt của nhân.",
+     "Vị ngon đọng lại ở lớp cơm cháy dưới đáy nồi."
+    ],
+    "id": [
+     "Dimasak dengan kaldu tulang ayam dan kombu, sehingga nasi dan isiannya menyatu.",
+     "Harum gurih, dan nasinya penuh rasa gurih dari isiannya.",
+     "Rasa gurihnya terkumpul di kerak nasi di dasar panci."
+    ],
+    "es": [
+     "Se cuece con caldo de huesos de pollo y kombu, y el arroz y los ingredientes casan bien.",
+     "Es tostado y el arroz está lleno del sabor de los ingredientes.",
+     "El sabor se concentra en el arroz tostado del fondo de la olla."
+    ],
+    "fr": [
+     "Il est cuit dans un bouillon d'os de poulet et de kombu, si bien que riz et garniture s'accordent.",
+     "Il a un goût grillé et le riz est gorgé de la saveur de la garniture.",
+     "La saveur se concentre dans la croûte de riz au fond de la marmite."
+    ],
+    "it": [
+     "È cotto in un brodo di ossa di pollo e kombu, così riso e ingredienti si fondono bene.",
+     "Ha un profumo tostato e il riso è pieno del sapore degli ingredienti.",
+     "Il sapore si concentra nella crosticina di riso sul fondo della pentola."
+    ],
+    "pt-BR": [
+     "É cozido em caldo de ossos de frango e kombu, e o arroz combina bem com os ingredientes.",
+     "Tem aroma tostado, e o arroz fica cheio do sabor dos ingredientes.",
+     "O sabor se concentra na crosta de arroz no fundo da panela."
+    ],
+    "de": [
+     "Er wird in einem Sud aus Hühnerknochen und Kombu gegart, Reis und Einlage passen gut zusammen.",
+     "Er schmeckt röstig, und der Reis ist voller Würze aus der Einlage.",
+     "Die Würze sammelt sich in der Reiskruste am Topfboden."
+    ],
+    "ru": [
+     "Его варят на бульоне из куриных костей и комбу, и рис хорошо сочетается с начинкой.",
+     "У него поджаристый аромат, а рис пропитан вкусом начинки.",
+     "Вкус сосредоточен в поджаристой корочке на дне котелка."
+    ],
+    "cs": [
+     "Vaří se ve vývaru z kuřecích kostí a kombu, takže rýže a přísady dobře ladí.",
+     "Je opečeně voňavý a rýže je plná chuti přísad.",
+     "Chuť se soustředí v připečené kůrce na dně hrnce."
+    ],
+    "pl": [
+     "Gotuje się go na wywarze z kości kurczaka i kombu, więc ryż dobrze łączy się z dodatkami.",
+     "Ma przypieczony aromat, a ryż jest pełen smaku dodatków.",
+     "Smak skupia się w przypieczonej skórce na dnie garnka."
+    ],
+    "el": [
+     "Μαγειρεύεται σε ζωμό από κόκαλα κοτόπουλου και κόμπου, κι έτσι το ρύζι δένει με τα υλικά.",
+     "Έχει καβουρδισμένο άρωμα και το ρύζι είναι γεμάτο από τη γεύση των υλικών.",
+     "Η γεύση συγκεντρώνεται στην τραγανή κρούστα στον πάτο του σκεύους."
+    ],
+    "tr": [
+     "Tavuk kemiği ve kombu suyuyla pişirildiği için pirinç ve malzemeler uyum içinde.",
+     "Kızarmış bir kokusu var, pirinç malzemelerin lezzetiyle dolu.",
+     "Lezzet tencerenin dibindeki kıtırda yoğunlaşıyor."
+    ],
+    "nl": [
+     "Hij wordt gegaard in bouillon van kippenbotten en kombu, zodat rijst en garnering goed samengaan.",
+     "Hij is geroosterd van smaak en de rijst zit vol smaak van de garnering.",
+     "De smaak zit geconcentreerd in de korst onderin de pot."
+    ],
+    "da": [
+     "Den koges i fond af hønseben og kombu, så ris og fyld passer godt sammen.",
+     "Den smager ristet, og risen er fuld af smag fra fyldet.",
+     "Smagen samler sig i skorpen i bunden af gryden."
+    ],
+    "nb": [
+     "Den kokes i kraft av kyllingbein og kombu, så ris og fyll passer godt sammen.",
+     "Den smaker ristet, og risen er full av smak fra fyllet.",
+     "Smaken samler seg i skorpen i bunnen av gryta."
+    ],
+    "sv": [
+     "Den kokas i buljong på kycklingben och kombu, så att ris och tillbehör går ihop väl.",
+     "Den smakar rostat, och riset är fullt av smak från tillbehören.",
+     "Smaken samlas i skorpan i botten av grytan."
+    ],
+    "fi": [
+     "Se keitetään kananluu- ja kombuliemessä, joten riisi ja täytteet sopivat hyvin yhteen.",
+     "Se maistuu paahteiselta, ja riisi on täynnä täytteiden makua.",
+     "Maku tiivistyy padan pohjan rapeaan kuoreen."
+    ]
+   },
+   "signature": {
+    "ko": "나라 칠종 가마메시",
+    "en": "Nara seven-ingredient kamameshi",
+    "ja": "奈良七種釜めし",
+    "zh-Hans": "奈良七种釜饭",
+    "zh-Hant": "奈良七種釜飯",
+    "th": "คามะเมชิเจ็ดอย่างแบบนารา",
+    "vi": "Kamameshi bảy loại nhân kiểu Nara",
+    "id": "Kamameshi tujuh isian ala Nara",
+    "es": "Kamameshi de siete ingredientes de Nara",
+    "fr": "Kamameshi aux sept garnitures de Nara",
+    "it": "Kamameshi ai sette ingredienti di Nara",
+    "pt-BR": "Kamameshi de sete ingredientes de Nara",
+    "de": "Nara-Kamameshi mit sieben Zutaten",
+    "ru": "Камамэси «семь начинок Нары»",
+    "cs": "Kamameši z Nary se sedmi přísadami",
+    "pl": "Kamameshi z Nary z siedmioma dodatkami",
+    "el": "Καμαμέσι Νάρα με επτά υλικά",
+    "tr": "Nara usulü yedi malzemeli kamameshi",
+    "nl": "Nara-kamameshi met zeven ingrediënten",
+    "da": "Nara-kamameshi med syv slags fyld",
+    "nb": "Nara-kamameshi med sju slags fyll",
+    "sv": "Nara-kamameshi med sju sorters tillbehör",
+    "fi": "Naran seitsemän täytteen kamameshi"
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/article/18151",
+    "https://www.mapple.net/region/a0506010100_g03050700/spot/"
+   ],
+   "city": {
+    "ko": "나라",
+    "en": "Nara",
+    "ja": "奈良",
+    "zh-Hans": "奈良",
+    "zh-Hant": "奈良",
+    "th": "นารา",
+    "vi": "Nara",
+    "id": "Nara",
+    "es": "Nara",
+    "fr": "Nara",
+    "it": "Nara",
+    "pt-BR": "Nara",
+    "de": "Nara",
+    "ru": "Нара",
+    "cs": "Nara",
+    "pl": "Nara",
+    "el": "Νάρα",
+    "tr": "Nara",
+    "nl": "Nara",
+    "da": "Nara",
+    "nb": "Nara",
+    "sv": "Nara",
+    "fi": "Nara"
+   }
+  },
+  {
+   "id": "nara-tengyokudo",
+   "language": "ja",
+   "name": {
+    "ja": "吉野本葛 天極堂 奈良本店",
+    "en": "Tengyokudo (Nara main shop)",
+    "ko": "덴교쿠도 나라 본점"
+   },
+   "cuisine": {
+    "ko": "칡 요리 · 칡 디저트",
+    "en": "Kudzu dishes and sweets",
+    "ja": "葛料理・葛菓子",
+    "zh-Hans": "葛粉料理与甜点",
+    "zh-Hant": "葛粉料理與甜點",
+    "th": "อาหารและขนมจากแป้งคุดสึ",
+    "vi": "Món ăn và bánh ngọt từ bột sắn dây",
+    "id": "Hidangan dan kudapan dari pati kudzu",
+    "es": "Platos y dulces de kudzu",
+    "fr": "Plats et douceurs au kuzu",
+    "it": "Piatti e dolci di kuzu",
+    "pt-BR": "Pratos e doces de kudzu",
+    "de": "Kudzu-Gerichte und -Süßes",
+    "ru": "Блюда и сладости из кудзу",
+    "cs": "Jídla a sladkosti z kudzu",
+    "pl": "Dania i słodycze z kudzu",
+    "el": "Πιάτα και γλυκά από κούτζου",
+    "tr": "Kudzu yemekleri ve tatlıları",
+    "nl": "Kudzugerechten en -zoetigheden",
+    "da": "Retter og søde sager af kudzu",
+    "nb": "Retter og søtsaker av kudzu",
+    "sv": "Rätter och sötsaker av kudzu",
+    "fi": "Kudzu-ruokia ja -makeisia"
+   },
+   "symbol": "birthday.cake",
+   "address": "奈良県奈良市押上町1-6",
+   "family": "sweet",
+   "depth": 2.0,
+   "kick": 1.0,
+   "axes": {
+    "sweetness": 2.5,
+    "heaviness": 1.5,
+    "acidity": 1.0
+   },
+   "confidence": "medium",
+   "notes": {
+    "ko": [
+     "갓 만든 구즈모치는 탱글탱글하다.",
+     "조금 따뜻하게 내는 구즈모치는 녹진하게 부드럽고, 차가운 흑밀과 잘 맞는다.",
+     "칡을 반죽에 넣은 우동은 매끈하고, 위에 넉넉히 끼얹은 칡 앙은 걸쭉하다."
+    ],
+    "en": [
+     "The freshly made kuzumochi is wobbly and bouncy.",
+     "Served slightly warm, the kuzumochi is meltingly soft and balances well with cold kuromitsu syrup.",
+     "The udon, with kudzu kneaded into the dough, is smooth, and the generous kudzu sauce on top is thick and silky."
+    ],
+    "ja": [
+     "作りたての葛餅はぷるぷるしている。",
+     "少し温かい状態で出る葛餅はとろとろで、ひんやりした黒蜜とよく合う。",
+     "葛を練り込んだうどんはつるりとなめらかで、たっぷりの葛餡はとろとろ。"
+    ],
+    "zh-Hans": [
+     "现做的葛饼弹嫩晃动。",
+     "葛饼微温上桌，口感软糯滑溜，与冰凉的黑糖蜜很平衡。",
+     "面团里揉入葛粉的乌冬顺滑，浇上大量的葛芡汁浓稠滑溜。"
+    ],
+    "zh-Hant": [
+     "現做的葛餅彈嫩晃動。",
+     "葛餅微溫上桌，口感軟糯滑溜，與冰涼的黑糖蜜很平衡。",
+     "麵團裡揉入葛粉的烏龍麵順滑，澆上大量的葛芡汁濃稠滑溜。"
+    ],
+    "th": [
+     "คุซุโมจิที่ทำสด ๆ นุ่มเด้งดึ๋ง",
+     "คุซุโมจิเสิร์ฟอุ่น ๆ เนื้อนุ่มละลาย เข้ากันดีกับน้ำเชื่อมน้ำตาลดำเย็น ๆ",
+     "อุด้งที่นวดแป้งคุดสึลงไปเนื้อลื่นเนียน ราดซอสคุดสึข้นหนืดมาเต็ม ๆ"
+    ],
+    "vi": [
+     "Bánh kuzumochi làm tại chỗ mềm rung rinh.",
+     "Kuzumochi dọn hơi ấm, mềm tan và cân bằng với mật đường đen mát lạnh.",
+     "Mì udon nhồi bột sắn dây trơn mượt, phần sốt sắn dây rưới nhiều sánh đặc."
+    ],
+    "id": [
+     "Kuzumochi yang baru dibuat kenyal bergoyang.",
+     "Kuzumochi disajikan agak hangat, lembut lumer dan seimbang dengan sirup gula hitam yang dingin.",
+     "Udon yang adonannya dicampur kudzu licin halus, dan saus kudzu yang melimpah di atasnya kental."
+    ],
+    "es": [
+     "El kuzumochi recién hecho es tembloroso y elástico.",
+     "Se sirve algo tibio, muy suave y en buen equilibrio con el almíbar de azúcar negro frío.",
+     "El udon, con kudzu en la masa, es liso, y la abundante salsa de kudzu por encima es espesa y sedosa."
+    ],
+    "fr": [
+     "Le kuzumochi tout juste préparé est tremblotant et élastique.",
+     "Servi un peu tiède, il est fondant et s'équilibre bien avec le sirop de sucre noir bien frais.",
+     "Les udon, avec du kuzu dans la pâte, sont lisses, et la généreuse sauce au kuzu est épaisse et nappante."
+    ],
+    "it": [
+     "Il kuzumochi appena fatto è tremolante ed elastico.",
+     "Servito appena tiepido, è morbidissimo e si bilancia bene con lo sciroppo di zucchero nero freddo.",
+     "Gli udon, con il kuzu nell'impasto, sono lisci, e l'abbondante salsa di kuzu sopra è densa e vellutata."
+    ],
+    "pt-BR": [
+     "O kuzumochi feito na hora é trêmulo e elástico.",
+     "Servido levemente morno, é bem macio e equilibra bem com a calda fria de açúcar mascavo.",
+     "O udon, com kudzu na massa, é liso, e o molho farto de kudzu por cima é espesso e sedoso."
+    ],
+    "de": [
+     "Das frisch gemachte Kuzumochi ist wabbelig und elastisch.",
+     "Leicht warm serviert ist es schmelzend weich und harmoniert mit kühlem Schwarzzuckersirup.",
+     "Die Udon mit Kudzu im Teig sind glatt, die reichliche Kudzu-Soße darüber ist dick und seidig."
+    ],
+    "ru": [
+     "Свежеприготовленный кудзумоти упругий и дрожащий.",
+     "Его подают чуть тёплым, он тающе мягкий и хорошо уравновешивается холодным сиропом из чёрного сахара.",
+     "Удон с кудзу в тесте гладкий, а щедрый соус из кудзу сверху густой и тягучий."
+    ],
+    "cs": [
+     "Čerstvě připravené kuzumoči je pružné a třese se.",
+     "Podává se mírně teplé, je rozplývavě měkké a dobře se snoubí s chladným sirupem z černého cukru.",
+     "Udon s kudzu v těstě jsou hladké a vydatná kudzu omáčka navrchu je hustá a sametová."
+    ],
+    "pl": [
+     "Świeżo zrobione kuzumochi jest sprężyste i drżące.",
+     "Podawane lekko ciepłe, jest rozpływająco miękkie i dobrze równoważy się z zimnym syropem z czarnego cukru.",
+     "Udon z kudzu w cieście jest gładki, a obfity sos z kudzu na wierzchu gęsty i aksamitny."
+    ],
+    "el": [
+     "Το φρεσκοφτιαγμένο κουζουμότσι είναι τρεμάμενο και ελαστικό.",
+     "Σερβίρεται ελαφρώς ζεστό, είναι λιωμένα μαλακό και ισορροπεί με το κρύο σιρόπι μαύρης ζάχαρης.",
+     "Τα ούντον με κούτζου στη ζύμη είναι λεία και η άφθονη σάλτσα κούτζου από πάνω πηχτή και βελούδινη."
+    ],
+    "tr": [
+     "Taze yapılan kuzumochi titrek ve esnek.",
+     "Hafif ılık servis edilir, eriyen bir yumuşaklıktadır ve soğuk kara şeker şurubuyla dengelenir.",
+     "Hamuruna kudzu katılan udon pürüzsüz, üzerine bolca dökülen kudzu sosu koyu ve ipeksi."
+    ],
+    "nl": [
+     "De vers gemaakte kuzumochi is trillerig en veerkrachtig.",
+     "Licht warm geserveerd is hij smeltend zacht en past hij goed bij koude zwarte-suikersiroop.",
+     "De udon met kudzu in het deeg zijn glad, en de royale kudzusaus erover is dik en zijdezacht."
+    ],
+    "da": [
+     "Den nylavede kuzumochi er blød og dirrende.",
+     "Serveret let lun er den smeltende blød og passer godt til kold sirup af sort sukker.",
+     "Udon med kudzu i dejen er glatte, og den rigelige kudzusauce ovenpå er tyk og silkeblød."
+    ],
+    "nb": [
+     "Den nylagde kuzumochien er spenstig og dirrende.",
+     "Servert lett lunken er den smeltende myk og balanserer godt med kald sirup av svart sukker.",
+     "Udon med kudzu i deigen er glatte, og den rikelige kudzusausen over er tykk og silkemyk."
+    ],
+    "sv": [
+     "Den nygjorda kuzumochin är darrig och spänstig.",
+     "Serverad lätt ljummen är den smältande mjuk och balanserar väl med kall sirap av svart socker.",
+     "Udon med kudzu i degen är släta, och den rikliga kudzusåsen ovanpå är tjock och sidenlen."
+    ],
+    "fi": [
+     "Juuri tehty kuzumochi on hyllyvä ja joustava.",
+     "Hieman lämpimänä tarjottuna se on sulavan pehmeä ja sopii kylmään mustasokerisiirappiin.",
+     "Kudzua taikinaan sisältävät udonit ovat sileitä, ja runsas kudzukastike päällä on paksua ja silkkistä."
+    ]
+   },
+   "signature": {
+    "ko": "구즈모치",
+    "en": "Kuzumochi (kudzu cake)",
+    "ja": "葛もち",
+    "zh-Hans": "葛饼",
+    "zh-Hant": "葛餅",
+    "th": "คุซุโมจิ",
+    "vi": "Bánh kuzumochi",
+    "id": "Kuzumochi (kue kudzu)",
+    "es": "Kuzumochi (pastel de kudzu)",
+    "fr": "Kuzumochi (gâteau de kuzu)",
+    "it": "Kuzumochi (dolce di kuzu)",
+    "pt-BR": "Kuzumochi (doce de kudzu)",
+    "de": "Kuzumochi (Kudzu-Kuchen)",
+    "ru": "Кудзумоти",
+    "cs": "Kuzumoči (kudzu dort)",
+    "pl": "Kuzumochi (ciastko z kudzu)",
+    "el": "Κουζουμότσι",
+    "tr": "Kuzumochi (kudzu tatlısı)",
+    "nl": "Kuzumochi (kudzucake)",
+    "da": "Kuzumochi (kudzukage)",
+    "nb": "Kuzumochi (kudzukake)",
+    "sv": "Kuzumochi (kudzukaka)",
+    "fi": "Kuzumochi (kudzukakku)"
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/article/18151",
+    "https://tabelog.com/matome/20763/"
+   ],
+   "city": {
+    "ko": "나라",
+    "en": "Nara",
+    "ja": "奈良",
+    "zh-Hans": "奈良",
+    "zh-Hant": "奈良",
+    "th": "นารา",
+    "vi": "Nara",
+    "id": "Nara",
+    "es": "Nara",
+    "fr": "Nara",
+    "it": "Nara",
+    "pt-BR": "Nara",
+    "de": "Nara",
+    "ru": "Нара",
+    "cs": "Nara",
+    "pl": "Nara",
+    "el": "Νάρα",
+    "tr": "Nara",
+    "nl": "Nara",
+    "da": "Nara",
+    "nb": "Nara",
+    "sv": "Nara",
+    "fi": "Nara"
+   }
+  },
+  {
+   "id": "nara-gen",
+   "language": "ja",
+   "name": {
+    "ja": "玄",
+    "en": "Gen",
+    "ko": "겐"
+   },
+   "cuisine": {
+    "ko": "주와리 소바(메밀 100%)",
+    "en": "Juwari soba (100% buckwheat)",
+    "ja": "十割そば",
+    "zh-Hans": "十割荞麦面",
+    "zh-Hant": "十割蕎麥麵",
+    "th": "โซบะจูวาริ (บักวีต 100%)",
+    "vi": "Mì soba juwari (100% kiều mạch)",
+    "id": "Soba juwari (100% soba)",
+    "es": "Soba juwari (100 % trigo sarraceno)",
+    "fr": "Soba juwari (100 % sarrasin)",
+    "it": "Soba juwari (100% grano saraceno)",
+    "pt-BR": "Soba juwari (100% trigo-sarraceno)",
+    "de": "Juwari-Soba (100 % Buchweizen)",
+    "ru": "Дзювари-соба (100% гречка)",
+    "cs": "Soba džuwari (100% pohanka)",
+    "pl": "Soba juwari (100% gryka)",
+    "el": "Σόμπα τζουβάρι (100% φαγόπυρο)",
+    "tr": "Juwari soba (%100 karabuğday)",
+    "nl": "Juwari-soba (100% boekweit)",
+    "da": "Juwari-soba (100 % boghvede)",
+    "nb": "Juwari-soba (100 % bokhvete)",
+    "sv": "Juwari-soba (100 % bovete)",
+    "fi": "Juwari-soba (100 % tattari)"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "奈良県奈良市福智院町23-2",
+   "family": "noodle",
+   "depth": 2.5,
+   "kick": 1.5,
+   "axes": {
+    "noodleBite": 4.0,
+    "broth": 1.5
+   },
+   "confidence": "medium",
+   "notes": {
+    "ko": [
+     "돌절구로 손수 갈아 친 주와리 소바는 향이 높고 맛이 단정하다.",
+     "소면처럼 가늘지만 쫄깃함과 씹는 맛이 분명하다.",
+     "아주 가늘게 썬 세이로 소바는 풍미와 목 넘김이 좋다."
+    ],
+    "en": [
+     "The juwari soba, from buckwheat hand-ground in a stone mill, is highly fragrant and refined in taste.",
+     "They are as thin as somen yet have firm chew and bite.",
+     "The very finely cut seiro soba has good flavor and goes down smoothly."
+    ],
+    "ja": [
+     "石臼で手挽きした十割そばは香り高く、上品な味わい。",
+     "そうめんのように細いのに、しっかりしたコシと歯ごたえがある。",
+     "極細に切ったせいろ蕎麦は風味とのど越しがよい。"
+    ],
+    "zh-Hans": [
+     "用石磨手工磨粉的十割荞麦面香气浓郁，味道雅致。",
+     "细如素面，却有扎实的嚼劲与弹性。",
+     "切得极细的蒸笼荞麦面风味好，入喉顺滑。"
+    ],
+    "zh-Hant": [
+     "用石磨手工磨粉的十割蕎麥麵香氣濃郁，味道雅致。",
+     "細如素麵，卻有扎實的嚼勁與彈性。",
+     "切得極細的蒸籠蕎麥麵風味好，入喉順滑。"
+    ],
+    "th": [
+     "โซบะจูวาริจากแป้งบักวีตที่โม่ด้วยโม่หินด้วยมือ หอมมากและรสละมุน",
+     "เส้นเล็กเหมือนโซเมง แต่เหนียวนุ่มและมีเนื้อให้เคี้ยวชัดเจน",
+     "เซย์โระโซบะที่หั่นเส้นเล็กมากมีรสชาติดีและกลืนลื่นคอ"
+    ],
+    "vi": [
+     "Soba juwari từ kiều mạch xay tay bằng cối đá rất thơm và vị thanh nhã.",
+     "Sợi mảnh như somen nhưng vẫn dai và có độ cắn rõ.",
+     "Soba seiro cắt rất mảnh có hương vị tốt và trôi mượt qua cổ họng."
+    ],
+    "id": [
+     "Soba juwari dari soba yang digiling tangan dengan batu sangat harum dan rasanya halus.",
+     "Setipis somen namun kenyal dan terasa saat digigit.",
+     "Seiro soba yang dipotong sangat tipis beraroma baik dan lembut ditelan."
+    ],
+    "es": [
+     "La soba juwari, de trigo sarraceno molido a mano en muela de piedra, es muy aromática y de sabor fino.",
+     "Es tan fina como el somen y aun así tiene firmeza y mordida.",
+     "La seiro soba, cortada muy fina, tiene buen sabor y pasa suave por la garganta."
+    ],
+    "fr": [
+     "Les soba juwari, au sarrasin moulu à la main à la meule de pierre, sont très parfumées et d'un goût délicat.",
+     "Elles sont fines comme des somen mais gardent du corps et du mordant.",
+     "Les seiro soba, taillées très finement, ont du goût et glissent bien en bouche."
+    ],
+    "it": [
+     "La soba juwari, con grano saraceno macinato a mano a pietra, è molto profumata e dal gusto raffinato.",
+     "È sottile come i somen eppure ha consistenza e morso decisi.",
+     "La seiro soba, tagliata finissima, ha buon sapore e scivola giù facilmente."
+    ],
+    "pt-BR": [
+     "O soba juwari, de trigo-sarraceno moído à mão em pedra, é bem aromático e de sabor delicado.",
+     "É fino como somen e ainda assim tem firmeza e mordida.",
+     "O seiro soba, cortado bem fino, tem bom sabor e desce suave."
+    ],
+    "de": [
+     "Die Juwari-Soba aus von Hand im Steinmühle gemahlenem Buchweizen duften stark und schmecken fein.",
+     "Sie sind dünn wie Somen und haben doch festen Biss.",
+     "Die sehr fein geschnittenen Seiro-Soba schmecken aromatisch und gleiten leicht hinunter."
+    ],
+    "ru": [
+     "Дзювари-соба из гречки, вручную смолотой на каменных жерновах, очень ароматна и изысканна на вкус.",
+     "Тонкая, как сомэн, но упругая и с ощутимым укусом.",
+     "Очень тонко нарезанная сэйро-соба ароматна и легко проскальзывает."
+    ],
+    "cs": [
+     "Soba džuwari z pohanky ručně mleté na kamenném mlýnku silně voní a chutná jemně.",
+     "Jsou tenké jako somen, a přesto pevné a se skusem.",
+     "Velmi jemně krájené seiro soba mají dobrou chuť a hladce kloužou."
+    ],
+    "pl": [
+     "Soba juwari z gryki mielonej ręcznie na kamiennych żarnach jest bardzo aromatyczna i subtelna w smaku.",
+     "Jest cienka jak somen, a mimo to sprężysta i wyraźna w gryzieniu.",
+     "Bardzo cienko krojona seiro soba ma dobry smak i gładko spływa."
+    ],
+    "el": [
+     "Τα σόμπα τζουβάρι από φαγόπυρο αλεσμένο στο χέρι σε πέτρινο μύλο είναι πολύ αρωματικά και φίνα.",
+     "Είναι λεπτά σαν σόμεν κι όμως έχουν σφριγηλότητα και μπουκιά.",
+     "Τα πολύ λεπτοκομμένα σεϊρό σόμπα έχουν ωραία γεύση και κατεβαίνουν απαλά."
+    ],
+    "tr": [
+     "Taş değirmende elle öğütülmüş karabuğdaydan juwari soba çok kokulu ve zarif tatlı.",
+     "Somen kadar ince ama sıkı ve dişe gelen bir dokusu var.",
+     "Çok ince kesilmiş seiro soba lezzetli ve boğazdan kolay kayıyor."
+    ],
+    "nl": [
+     "De juwari-soba van met de hand op een stenen molen gemalen boekweit zijn zeer geurig en verfijnd van smaak.",
+     "Ze zijn zo dun als somen en hebben toch een stevige beet.",
+     "De zeer fijn gesneden seiro-soba hebben veel smaak en glijden soepel weg."
+    ],
+    "da": [
+     "Juwari-soba af boghvede håndmalet på stenkværn dufter kraftigt og smager fint.",
+     "De er tynde som somen og har alligevel fast bid.",
+     "Den meget fint skårne seiro-soba har god smag og glider let ned."
+    ],
+    "nb": [
+     "Juwari-soba av bokhvete håndmalt på steinkvern dufter kraftig og smaker fint.",
+     "De er tynne som somen og har likevel fast bitt.",
+     "Den svært fint skårne seiro-sobaen har god smak og glir lett ned."
+    ],
+    "sv": [
+     "Juwari-soba av bovete handmalet på stenkvarn doftar starkt och smakar förfinat.",
+     "De är tunna som somen och har ändå fast tuggmotstånd.",
+     "Den mycket fint skurna seiro-soban har god smak och glider lätt ner."
+    ],
+    "fi": [
+     "Kivimyllyllä käsin jauhetusta tattarista tehty juwari-soba on hyvin tuoksuva ja maultaan hienostunut.",
+     "Ne ovat ohuita kuin somen mutta silti napakoita purtavia.",
+     "Hyvin ohueksi leikattu seiro-soba on maukas ja liukuu helposti alas."
+    ]
+   },
+   "signature": {
+    "ko": "세이로 소바",
+    "en": "Seiro soba (chilled, with dipping sauce)",
+    "ja": "せいろ蕎麦",
+    "zh-Hans": "蒸笼荞麦面（冷荞麦）",
+    "zh-Hant": "蒸籠蕎麥麵（冷蕎麥）",
+    "th": "เซย์โระโซบะ (โซบะเย็นจิ้มซอส)",
+    "vi": "Soba seiro (soba lạnh chấm nước sốt)",
+    "id": "Seiro soba (soba dingin dengan saus celup)",
+    "es": "Seiro soba (soba fría para mojar)",
+    "fr": "Seiro soba (soba froides à tremper)",
+    "it": "Seiro soba (soba fredda da intingere)",
+    "pt-BR": "Seiro soba (soba frio para molhar)",
+    "de": "Seiro-Soba (kalt, zum Dippen)",
+    "ru": "Сэйро-соба (холодная, с соусом для макания)",
+    "cs": "Seiro soba (studené, s omáčkou na namáčení)",
+    "pl": "Seiro soba (zimna, z sosem do maczania)",
+    "el": "Σεϊρό σόμπα (κρύα, με σάλτσα για βούτηγμα)",
+    "tr": "Seiro soba (soğuk, batırma soslu)",
+    "nl": "Seiro-soba (koud, met dipsaus)",
+    "da": "Seiro-soba (kold, med dyppesauce)",
+    "nb": "Seiro-soba (kald, med dyppesaus)",
+    "sv": "Seiro-soba (kall, med doppsås)",
+    "fi": "Seiro-soba (kylmä, dippikastikkeen kanssa)"
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/article/18335",
+    "https://tabelog.com/matome/14152/"
+   ],
+   "city": {
+    "ko": "나라",
+    "en": "Nara",
+    "ja": "奈良",
+    "zh-Hans": "奈良",
+    "zh-Hant": "奈良",
+    "th": "นารา",
+    "vi": "Nara",
+    "id": "Nara",
+    "es": "Nara",
+    "fr": "Nara",
+    "it": "Nara",
+    "pt-BR": "Nara",
+    "de": "Nara",
+    "ru": "Нара",
+    "cs": "Nara",
+    "pl": "Nara",
+    "el": "Νάρα",
+    "tr": "Nara",
+    "nl": "Nara",
+    "da": "Nara",
+    "nb": "Nara",
+    "sv": "Nara",
+    "fi": "Nara"
+   }
+  },
+  {
+   "id": "nara-awa-naramachi",
+   "language": "ja",
+   "name": {
+    "ja": "粟 ならまち店",
+    "en": "Awa (Naramachi)",
+    "ko": "아와 나라마치점"
+   },
+   "cuisine": {
+    "ko": "야마토 전통 채소 향토 요리",
+    "en": "Yamato heirloom-vegetable cuisine",
+    "ja": "大和伝統野菜の郷土料理",
+    "zh-Hans": "大和传统蔬菜乡土料理",
+    "zh-Hant": "大和傳統蔬菜鄉土料理",
+    "th": "อาหารพื้นถิ่นจากผักดั้งเดิมแห่งยามาโตะ",
+    "vi": "Ẩm thực rau truyền thống Yamato",
+    "id": "Masakan sayuran warisan Yamato",
+    "es": "Cocina de verduras tradicionales de Yamato",
+    "fr": "Cuisine de légumes anciens du Yamato",
+    "it": "Cucina di verdure tradizionali di Yamato",
+    "pt-BR": "Culinária de legumes tradicionais de Yamato",
+    "de": "Küche mit alten Yamato-Gemüsesorten",
+    "ru": "Кухня из старинных овощей Ямато",
+    "cs": "Kuchyně ze starých odrůd zeleniny Jamato",
+    "pl": "Kuchnia z dawnych odmian warzyw Yamato",
+    "el": "Κουζίνα με παραδοσιακά λαχανικά Γιαμάτο",
+    "tr": "Yamato'nun geleneksel sebzeleriyle yemekler",
+    "nl": "Keuken met oude Yamato-groenten",
+    "da": "Køkken med gamle Yamato-grøntsager",
+    "nb": "Kjøkken med gamle Yamato-grønnsaker",
+    "sv": "Kök med gamla Yamato-grönsaker",
+    "fi": "Yamaton perinnevihannesten keittiö"
+   },
+   "symbol": "leaf.fill",
+   "address": "奈良県奈良市勝南院町1",
+   "family": "basic",
+   "depth": 2.5,
+   "kick": 1.5,
+   "axes": {},
+   "confidence": "medium",
+   "notes": {
+    "ko": [
+     "한 접시씩 정성껏 만든 요리마다 재료 본래의 감칠맛과 단맛이 살아 있다.",
+     "요시노 칡으로 맛을 낸 채소 조림은 신선한 재료의 제맛이 두드러진다.",
+     "야마토규는 고기의 감칠맛이 확실하게 느껴진다."
+    ],
+    "en": [
+     "Each carefully made dish brings out the natural savoriness and sweetness of its ingredients.",
+     "The simmered vegetables finished with Yoshino kudzu let the character of the fresh ingredients stand out.",
+     "The Yamato beef has a clear, solid meaty savoriness."
+    ],
+    "ja": [
+     "一品ずつ丁寧に作られた料理は、どれも素材本来のうまみや甘みが際立つ。",
+     "吉野葛仕立ての野菜の炊き合わせは、新鮮な食材の持ち味が際立つ。",
+     "大和牛は肉のうまみがしっかり感じられる。"
+    ],
+    "zh-Hans": [
+     "每道精心制作的菜都突显食材本身的鲜味与甘甜。",
+     "以吉野葛勾芡的蔬菜炖煮，突显新鲜食材的本味。",
+     "大和牛的肉香鲜味十分扎实。"
+    ],
+    "zh-Hant": [
+     "每道精心製作的菜都突顯食材本身的鮮味與甘甜。",
+     "以吉野葛勾芡的蔬菜燉煮，突顯新鮮食材的本味。",
+     "大和牛的肉香鮮味十分紮實。"
+    ],
+    "th": [
+     "อาหารที่ทำอย่างประณีตทีละจานดึงรสอูมามิและความหวานตามธรรมชาติของวัตถุดิบออกมา",
+     "ผักต้มรวมที่ปรุงด้วยแป้งคุดสึโยชิโนะ ทำให้รสของวัตถุดิบสดเด่นชัด",
+     "เนื้อวัวยามาโตะให้รสอูมามิของเนื้อชัดเจน"
+    ],
+    "vi": [
+     "Mỗi món làm tỉ mỉ đều làm nổi vị ngọt và vị ngon vốn có của nguyên liệu.",
+     "Món rau om sánh bột sắn dây Yoshino làm nổi bật vị riêng của nguyên liệu tươi.",
+     "Bò Yamato có vị ngọt thịt rõ rệt."
+    ],
+    "id": [
+     "Setiap hidangan yang dibuat teliti menonjolkan gurih dan manis alami bahannya.",
+     "Sayuran rebus dengan kudzu Yoshino menonjolkan karakter bahan yang segar.",
+     "Daging sapi Yamato terasa jelas gurih dagingnya."
+    ],
+    "es": [
+     "Cada plato, hecho con cuidado, realza el sabor y el dulzor propios del producto.",
+     "Las verduras guisadas con kudzu de Yoshino dejan destacar el carácter del producto fresco.",
+     "La ternera Yamato tiene un sabor cárnico claro y firme."
+    ],
+    "fr": [
+     "Chaque plat, préparé avec soin, fait ressortir la saveur et la douceur propres aux produits.",
+     "Les légumes mijotés liés au kuzu de Yoshino laissent ressortir le caractère des produits frais.",
+     "Le bœuf Yamato a une saveur de viande nette et franche."
+    ],
+    "it": [
+     "Ogni piatto, preparato con cura, esalta il sapore e la dolcezza naturali degli ingredienti.",
+     "Le verdure stufate legate con kuzu di Yoshino fanno risaltare il carattere degli ingredienti freschi.",
+     "Il manzo Yamato ha un sapore di carne netto e deciso."
+    ],
+    "pt-BR": [
+     "Cada prato, feito com cuidado, realça o sabor e a doçura naturais dos ingredientes.",
+     "Os legumes cozidos com kudzu de Yoshino deixam sobressair o caráter dos ingredientes frescos.",
+     "A carne Yamato tem sabor de carne claro e marcado."
+    ],
+    "de": [
+     "Jedes sorgfältig zubereitete Gericht hebt die eigene Würze und Süße der Zutaten hervor.",
+     "Das mit Yoshino-Kudzu gebundene Schmorgemüse lässt den Eigengeschmack der frischen Zutaten hervortreten.",
+     "Das Yamato-Rind hat einen klaren, kräftigen Fleischgeschmack."
+    ],
+    "ru": [
+     "Каждое тщательно приготовленное блюдо подчёркивает природный вкус и сладость продуктов.",
+     "Тушёные овощи под соусом из кудзу Ёсино подчёркивают характер свежих продуктов.",
+     "У говядины Ямато отчётливый, насыщенный мясной вкус."
+    ],
+    "cs": [
+     "Každé pečlivě připravené jídlo vyzdvihuje přirozenou chuť a sladkost surovin.",
+     "Dušená zelenina zahuštěná kudzu z Jošina nechává vyniknout charakter čerstvých surovin.",
+     "Hovězí Jamato má výraznou, plnou masovou chuť."
+    ],
+    "pl": [
+     "Każde starannie przygotowane danie wydobywa naturalny smak i słodycz składników.",
+     "Duszone warzywa zagęszczone kudzu z Yoshino podkreślają charakter świeżych składników.",
+     "Wołowina Yamato ma wyraźny, pełny mięsny smak."
+    ],
+    "el": [
+     "Κάθε προσεγμένο πιάτο αναδεικνύει τη φυσική γεύση και γλύκα των υλικών.",
+     "Τα σιγομαγειρεμένα λαχανικά με κούτζου Γιοσίνο αναδεικνύουν τον χαρακτήρα των φρέσκων υλικών.",
+     "Το βοδινό Γιαμάτο έχει καθαρή, γεμάτη γεύση κρέατος."
+    ],
+    "tr": [
+     "Özenle hazırlanan her tabak malzemenin kendi lezzetini ve tatlılığını öne çıkarıyor.",
+     "Yoshino kudzusuyla bağlanmış sebze haşlaması taze malzemelerin karakterini öne çıkarıyor.",
+     "Yamato sığırının belirgin, dolgun bir et lezzeti var."
+    ],
+    "nl": [
+     "Elk zorgvuldig bereid gerecht laat de eigen smaak en zoetheid van de ingrediënten uitkomen.",
+     "De gestoofde groenten gebonden met Yoshino-kudzu laten het karakter van de verse ingrediënten uitkomen.",
+     "Het Yamato-rund heeft een duidelijke, stevige vleessmaak."
+    ],
+    "da": [
+     "Hver omhyggeligt lavet ret fremhæver råvarernes egen smag og sødme.",
+     "De simrede grøntsager jævnet med Yoshino-kudzu lader de friske råvarers karakter træde frem.",
+     "Yamato-oksekødet har en klar, fyldig kødsmag."
+    ],
+    "nb": [
+     "Hver omhyggelig laget rett får fram råvarenes egen smak og sødme.",
+     "De småkokte grønnsakene jevnet med Yoshino-kudzu lar de ferske råvarenes karakter tre fram.",
+     "Yamato-storfekjøttet har en tydelig, fyldig kjøttsmak."
+    ],
+    "sv": [
+     "Varje omsorgsfullt lagad rätt lyfter fram råvarornas egen smak och sötma.",
+     "De sjudna grönsakerna redda med Yoshino-kudzu låter de färska råvarornas karaktär träda fram.",
+     "Yamato-nötköttet har en tydlig, fyllig köttsmak."
+    ],
+    "fi": [
+     "Jokainen huolella tehty annos tuo esiin raaka-aineiden oman maun ja makeuden.",
+     "Yoshinon kudzulla suurustetut haudutetut vihannekset tuovat esiin tuoreiden raaka-aineiden luonteen.",
+     "Yamato-naudanlihassa on selvä, täyteläinen lihan maku."
+    ]
+   },
+   "signature": {
+    "ko": "가고모리(바구니 전채)",
+    "en": "Kagomori (basket of small appetizers)",
+    "ja": "籠盛",
+    "zh-Hans": "笼盛（竹篮前菜）",
+    "zh-Hant": "籠盛（竹籃前菜）",
+    "th": "คาโกะโมริ (ออเดิร์ฟในตะกร้า)",
+    "vi": "Kagomori (giỏ món khai vị)",
+    "id": "Kagomori (keranjang hidangan pembuka)",
+    "es": "Kagomori (cesta de entrantes)",
+    "fr": "Kagomori (panier de petites entrées)",
+    "it": "Kagomori (cestino di antipasti)",
+    "pt-BR": "Kagomori (cesta de entradas)",
+    "de": "Kagomori (Vorspeisenkorb)",
+    "ru": "Кагомори (корзинка закусок)",
+    "cs": "Kagomori (košík předkrmů)",
+    "pl": "Kagomori (koszyk przystawek)",
+    "el": "Καγκομόρι (καλάθι με ορεκτικά)",
+    "tr": "Kagomori (sepette mezeler)",
+    "nl": "Kagomori (mandje met voorgerechtjes)",
+    "da": "Kagomori (kurv med små forretter)",
+    "nb": "Kagomori (kurv med små forretter)",
+    "sv": "Kagomori (korg med små förrätter)",
+    "fi": "Kagomori (alkupalakori)"
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/article/18335",
+    "https://serai.jp/gourmet/1204286",
+    "https://tabelog.com/matome/20763/"
+   ],
+   "city": {
+    "ko": "나라",
+    "en": "Nara",
+    "ja": "奈良",
+    "zh-Hans": "奈良",
+    "zh-Hant": "奈良",
+    "th": "นารา",
+    "vi": "Nara",
+    "id": "Nara",
+    "es": "Nara",
+    "fr": "Nara",
+    "it": "Nara",
+    "pt-BR": "Nara",
+    "de": "Nara",
+    "ru": "Нара",
+    "cs": "Nara",
+    "pl": "Nara",
+    "el": "Νάρα",
+    "tr": "Nara",
+    "nl": "Nara",
+    "da": "Nara",
+    "nb": "Nara",
+    "sv": "Nara",
+    "fi": "Nara"
+   }
+  }
+ ]
+}
