@@ -12,6 +12,8 @@ enum ScreenshotScene: String {
     case mapcard, settings, paywall
     /// 스토어 그림 4번: 방문 기록에 맛을 적는 모습 (→ scripts/capture_iphone_screenshots.sh)
     case visit
+    /// 미리보기 영상: 앱이 정해진 시각에 스스로 한 바퀴 돈다 (→ ScreenshotDemo, scripts/take_demo_video.sh)
+    case demo
 
     static var current: ScreenshotScene? {
         UserDefaults.standard.string(forKey: "screenshotScene").flatMap(Self.init(rawValue:))
@@ -19,7 +21,7 @@ enum ScreenshotScene: String {
 
     var tab: Int {
         switch self {
-        case .map, .mapcard, .settings, .paywall, .visit: 0
+        case .map, .mapcard, .settings, .paywall, .visit, .demo: 0
         // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
         // 새 디자인을 켜지 않았으면 단골 후기는 제 탭에 있다
         case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
@@ -42,7 +44,9 @@ enum ScreenshotSeed {
 
         let names = Self.names(for: Locale.preferredLanguages.first ?? "en")
         let cats = FoodCategoryRepository.builtInCategories
-        let day: (Int) -> Date = { Calendar.current.date(byAdding: .day, value: -$0, to: .now)! }
+        // 미리보기 영상은 찍는 날과 상관없이 같은 날짜가 보이게 기준을 박아 둔다
+        let base = ScreenshotScene.current == .demo ? ScreenshotDemo.today : Date.now
+        let day: (Int) -> Date = { Calendar.current.date(byAdding: .day, value: -$0, to: base)! }
         // (이름 순서, 분류, 서울 성수 근처 좌표, 별점, 방문 수, 가볼 곳)
         // 방문은 한 달 간격이다 — 앞의 여섯 곳은 네 번 넘게 다녀와 나의 미슐랭에 오르고, 맨 앞 둘은 반년을 넘겨 인생 맛집이 된다.
         let rows: [(Int, Int, Double, Double, Int, Int, Bool)] = [
@@ -107,6 +111,44 @@ enum ScreenshotSeed {
         if code.hasPrefix("ru") { return ["Угли и дуб", "Суши Хару", "Мэнъя Сора", "Пробка", "Неаполь", "Лаки Дайнер", "Обжарка", "Бранч в цвету"] }
         if code.hasPrefix("el") { return ["Κάρβουνο & Βελανιδιά", "Sushi Haru", "Menya Sora", "Φελλός", "Napoli Oven", "Lucky Diner", "Roastery Moment", "Blooming Brunch"] }
         return ["Ember & Oak", "Sushi Haru", "Menya Sora", "Corkscrew Bar", "Napoli Oven", "Lucky Diner", "Roastery Moment", "Blooming Brunch"]
+    }
+}
+
+/// 미리보기 영상 한 바퀴 (DEBUG 전용, `-screenshotScene demo`). 손 대신 정해진 시각에 화면을 바꾼다.
+/// 시뮬레이터를 조작할 도구 없이 언어마다 **같은 동작**을 녹화하려는 것이다.
+/// 시각을 바꾸면 scripts/make_preview_video.py 의 자막 시각도 같이 바꾼다.
+///
+///   0     지도: 순위 핀이 꽂힌 맛집 지도
+///   3.5   1위 집에 방문 도장 → 맛을 하나씩 적는다 (고기 맛까지)
+///   9.0   도장 창을 닫고 목록: 내 이름을 건 맛집 여섯
+///   13.5  1위 집 상세: 다녀온 횟수 · 점수 흐름
+///   18.0  상세를 닫고 취향: 맛 지도
+enum ScreenshotDemo {
+    static let step = Notification.Name("ScreenshotDemo.step")
+    /// 예시 데이터의 '오늘'
+    static let today = DateComponents(calendar: .current, year: 2026, month: 11, day: 28, hour: 19).date!
+
+    static let timeline: [(TimeInterval, String)] = [
+        (3.5, "stamp"),
+        (5.3, "taste.depth"), (5.9, "taste.kick"), (6.5, "taste.doneness"), (7.1, "taste.fat"), (7.7, "taste.meatiness"),
+        (9.0, "unstamp"), (9.6, "tab.list"),
+        (13.5, "detail"), (18.0, "undetail"), (18.6, "tab.taste"),
+    ]
+
+    private static var started = false
+
+    /// 첫 화면이 뜬 순간을 기준(0초)으로 한 바퀴를 건다. 녹화본과 맞추려고 그 시각을 tmp/demo-t0 에 적는다.
+    @MainActor
+    static func start() {
+        guard ScreenshotScene.current == .demo, !started else { return }
+        started = true
+        let t0 = String(Date().timeIntervalSince1970)
+        try? t0.write(to: FileManager.default.temporaryDirectory.appendingPathComponent("demo-t0"), atomically: true, encoding: .utf8)
+        for (delay, name) in timeline {
+            DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
+                NotificationCenter.default.post(name: step, object: name)
+            }
+        }
     }
 }
 #endif

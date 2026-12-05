@@ -20,7 +20,11 @@ struct TasteInputSection: View {
         self.family = family
         _values = values
         // 이미 적어 둔 계열 축이 있으면 펼쳐서 보여 준다
-        _showsFamily = State(initialValue: family.axes.contains { values.wrappedValue[$0] != nil })
+        var shows = family.axes.contains { values.wrappedValue[$0] != nil }
+        #if DEBUG
+        if ScreenshotScene.current == .demo { shows = true }  // 미리보기 영상은 계열 맛까지 적는다
+        #endif
+        _showsFamily = State(initialValue: shows)
     }
 
     var body: some View {

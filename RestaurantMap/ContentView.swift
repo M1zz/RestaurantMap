@@ -131,6 +131,16 @@ struct ContentView: View {
             if let scene = ScreenshotScene.current {
                 selectedTab = scene.tab
                 if scene == .paywall { showsSalePaywall = true }
+                if scene == .demo { ScreenshotDemo.start() }
+            }
+        }
+        .onReceive(NotificationCenter.default.publisher(for: ScreenshotDemo.step)) { note in
+            switch note.object as? String {
+            case "tab.list": selectedTab = 1
+            case "tab.taste": selectedTab = 3
+            case "detail": router.restaurantID = restaurants.rankedRegulars().first?.persistentModelID
+            case "undetail": router.restaurantID = nil
+            default: break
             }
         }
         #endif

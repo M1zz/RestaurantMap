@@ -482,6 +482,13 @@ struct MapView: View {
                 default: break
                 }
             }
+            .onReceive(NotificationCenter.default.publisher(for: ScreenshotDemo.step)) { note in
+                switch note.object as? String {
+                case "stamp": stamping = restaurants.rankedRegulars().first
+                case "unstamp": stamping = nil
+                default: break
+                }
+            }
             #endif
             .onChange(of: focus?.wrappedValue) { _, id in moveToFocus(id) }
             .onAppear {

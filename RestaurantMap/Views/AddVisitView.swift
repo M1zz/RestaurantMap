@@ -39,6 +39,11 @@ struct AddVisitView: View {
             _rating = State(initialValue: 5)
             _tastes = State(initialValue: [.depth: 4, .kick: 2, .doneness: 2, .fat: 4, .meatiness: 5])
         }
+        // 미리보기 영상: 별점만 채워 열고, 맛은 ScreenshotDemo 가 하나씩 적는다
+        if ScreenshotScene.current == .demo {
+            _rating = State(initialValue: 5)
+            _visitDate = State(initialValue: ScreenshotDemo.today)
+        }
         #endif
     }
 
@@ -163,9 +168,16 @@ struct AddVisitView: View {
             }
             #if DEBUG
             .task {
-                guard ScreenshotScene.current == .visit else { return }
+                guard ScreenshotScene.current == .visit || ScreenshotScene.current == .demo else { return }
                 try? await Task.sleep(for: .seconds(1))
-                proxy.scrollTo("taste", anchor: .top)
+                withAnimation { proxy.scrollTo("taste", anchor: .top) }
+            }
+            .onReceive(NotificationCenter.default.publisher(for: ScreenshotDemo.step)) { note in
+                let demo: [String: (TasteAxis, Int)] = [
+                    "taste.depth": (.depth, 4), "taste.kick": (.kick, 2), "taste.doneness": (.doneness, 2),
+                    "taste.fat": (.fat, 4), "taste.meatiness": (.meatiness, 5)]
+                guard let name = note.object as? String, let (axis, value) = demo[name] else { return }
+                withAnimation(.snappy) { tastes[axis] = value }
             }
             #endif
             }
