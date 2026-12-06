@@ -3,6 +3,200 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.49.3
+
+### 앱스토어 (한국어)
+
+여정 탭이 첫 화면이 됐어요
+해외 식당도 훨씬 많이 찾을 수 있어요
+보스턴과 세비야 등 여러 도시의 유명 식당이 늘었어요
+모든 언어에서 점수가 바르게 보여요
+기록 버튼은 잘 보이고 지도는 깔끔해졌어요
+
+### 앱스토어 (English)
+
+The Journey tab now opens first
+Find far more restaurants abroad
+Famous spots in Boston, Seville and more
+Scores display right in every language
+Easier record button and a cleaner map
+
+### 앱스토어 (en-GB)
+
+The Journey tab now opens first
+Find far more restaurants abroad
+Famous spots in Boston, Seville and more
+Scores display right in every language
+Easier record button and a cleaner map
+
+### 앱스토어 (日本語)
+
+旅タブが最初に開くようになりました
+海外のお店がずっと見つかりやすくなりました
+ボストンやセビリアなど有名店のある街が増えました
+どの言語でもスコアが正しく表示されます
+記録ボタンが見やすく、マップがすっきりしました
+
+### 앱스토어 (简体中文)
+
+旅程页面现在最先显示
+能找到更多海外餐厅
+新增波士顿、塞维利亚等城市的知名餐厅
+所有语言下评分均正确显示
+记录按钮更醒目，地图首页更清爽
+
+### 앱스토어 (繁體中文)
+
+旅程頁面現在最先顯示
+能找到更多海外餐廳
+新增波士頓、塞維亞等城市的知名餐廳
+所有語言的評分都能正確顯示
+記錄按鈕更醒目，地圖首頁更清爽
+
+### 앱스토어 (Русский)
+
+Раздел «Путь» теперь открывается первым
+Находите гораздо больше мест за рубежом
+Новые города: Бостон, Севилья и другие
+Оценки верно видны на любом языке
+Кнопка записи заметнее, карта чище
+
+### 앱스토어 (Español)
+
+Recorrido ahora es la primera pantalla
+Muchos más restaurantes en el extranjero
+Sitios famosos de Boston, Sevilla y más
+Puntuaciones correctas en cada idioma
+Botón de registro y mapa más claros
+
+### 앱스토어 (Deutsch)
+
+Reise ist jetzt der erste Bildschirm
+Viel mehr Restaurants im Ausland finden
+Toplokale in Boston, Sevilla und mehr
+Bewertungen in jeder Sprache korrekt
+Aufgeräumte Karte, klarer Eintragsknopf
+
+### 앱스토어 (Français)
+
+Parcours s'ouvre désormais en premier
+Bien plus de restaurants à l'étranger
+Adresses connues de Boston ou Séville
+Notes correctes dans toutes les langues
+Carte épurée et bouton d'ajout visible
+
+### 앱스토어 (Italiano)
+
+Percorso ora è la prima schermata
+Molti più ristoranti all'estero
+Locali famosi a Boston, Siviglia e oltre
+Punteggi corretti in ogni lingua
+Tasto per annotare e mappa più chiari
+
+### 앱스토어 (pt-BR)
+
+Jornada agora é a primeira tela
+Muito mais restaurantes no exterior
+Pontos famosos em Boston, Sevilha e mais
+Notas certas em todos os idiomas
+Botão de registro e mapa mais claros
+
+### 앱스토어 (ไทย)
+
+หน้าเส้นทางเปิดขึ้นเป็นหน้าแรกแล้ว
+ค้นหาร้านในต่างประเทศได้มากขึ้นเยอะ
+เพิ่มร้านดังในบอสตัน เซบียา และเมืองอื่น
+คะแนนแสดงถูกต้องในทุกภาษา
+ปุ่มบันทึกเห็นชัดขึ้น แผนที่ดูสะอาดตา
+
+### 앱스토어 (Tiếng Việt)
+
+Hành trình giờ là màn hình đầu tiên
+Tìm được nhiều quán ở nước ngoài hơn
+Thêm quán nổi tiếng ở Boston, Seville
+Điểm hiển thị đúng ở mọi ngôn ngữ
+Nút ghi lại rõ hơn, bản đồ gọn gàng hơn
+
+### 앱스토어 (Čeština)
+
+Cesta se teď otevírá jako první
+Mnohem víc podniků v zahraničí
+Známé podniky v Bostonu, Seville a jinde
+Hodnocení správně ve všech jazycích
+Výraznější tlačítko záznamu, čistší mapa
+
+### 앱스토어 (Dansk)
+
+Rejse åbner nu som første skærm
+Find langt flere steder i udlandet
+Kendte steder i Boston, Sevilla og mere
+Bedømmelser vises rigtigt på alle sprog
+Tydelig noteknap og renere kort
+
+### 앱스토어 (Ελληνικά)
+
+Η Διαδρομή ανοίγει πλέον πρώτη
+Βρες πολύ περισσότερα μέρη στο εξωτερικό
+Γνωστά μέρη σε Βοστώνη, Σεβίλλη κι αλλού
+Σωστές βαθμολογίες σε κάθε γλώσσα
+Πιο καθαρός χάρτης, πιο εμφανές κουμπί
+
+### 앱스토어 (Suomi)
+
+Matka avautuu nyt ensimmäisenä
+Löydä paljon enemmän paikkoja ulkomailta
+Tunnetut paikat Bostonista Sevillaan
+Arviot näkyvät oikein kaikilla kielillä
+Selkeämpi kirjauspainike ja kartta
+
+### 앱스토어 (Indonesia)
+
+Perjalanan kini jadi layar pertama
+Jauh lebih banyak restoran luar negeri
+Tempat terkenal di Boston, Sevilla dll.
+Skor tampil benar di semua bahasa
+Tombol catat lebih jelas dan peta rapi
+
+### 앱스토어 (Norsk bokmål)
+
+Reise åpnes nå som første skjerm
+Finn langt flere steder i utlandet
+Kjente steder i Boston, Sevilla og mer
+Vurderinger vises riktig på alle språk
+Tydelig noteringsknapp og ryddigere kart
+
+### 앱스토어 (Nederlands)
+
+Reis opent nu als eerste scherm
+Veel meer zaken in het buitenland
+Bekende zaken in Boston, Sevilla en meer
+Scores kloppen nu in elke taal
+Duidelijke noteerknop, rustigere kaart
+
+### 앱스토어 (Polski)
+
+Podróż otwiera się teraz jako pierwsza
+Znacznie więcej miejsc za granicą
+Znane lokale w Bostonie i Sewilli
+Oceny poprawne w każdym języku
+Czytelniejsza mapa i przycisk zapisu
+
+### 앱스토어 (Svenska)
+
+Resa öppnas nu som första skärm
+Hitta mycket fler ställen utomlands
+Kända ställen i Boston, Sevilla med mera
+Betyg visas rätt på alla språk
+Tydligare anteckningsknapp, renare karta
+
+### 앱스토어 (Türkçe)
+
+Yolculuk artık ilk ekran olarak açılıyor
+Yurt dışında çok daha fazla mekân bul
+Boston, Sevilla ve ötesinde ünlü yerler
+Puanlar her dilde doğru görünüyor
+Kayıt düğmesi belirgin, harita daha sade
+
 ## 2026.49.2
 
 ### 앱스토어 (한국어)
