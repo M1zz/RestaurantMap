@@ -1,5 +1,6 @@
 {
   "city": "madrid",
+  "country": "ES",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 40.4168,
@@ -77,6 +78,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "장작 화덕에서 오래 구운 새끼돼지는 껍질이 바삭하고 속살이 촉촉하다.",
@@ -291,6 +293,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": "technique",
       "notes": {
         "ko": [
           "달걀프라이를 감자 위에서 깨뜨려 노른자가 감자에 고루 스민다.",
@@ -510,6 +513,7 @@
         "heaviness": 3.5
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "초콜릿은 진하고 향긋하다.",
@@ -703,6 +707,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "사람마다 따로 토기 냄비에 담아 참나무 숯불 위에서 네 시간 동안 약한 불로 끓인다.",
@@ -919,6 +924,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "토르티야는 촉촉하고 속을 덜 굳혀 낸다.",
@@ -1115,6 +1121,7 @@
         "heaviness": 3.0
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "토리하는 가게 공방에서 따로 굽는 브리오슈 빵으로 만든다.",
@@ -1330,6 +1337,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "뜨거운 육수를 오래된 사모바르에서 따라 주며 셰리를 조금 넣을 수 있다.",
@@ -1549,6 +1557,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "오래 끓여 끈적하게 부드럽고 포크로 살이 풀어진다.",
@@ -1742,6 +1751,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "국물은 맛이 힘차고 기름을 아끼지 않는다.",

@@ -1,5 +1,6 @@
 {
   "city": "london",
+  "country": "GB",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 51.5074,
@@ -72,6 +73,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "주문하면 바로 튀겨 튀김옷이 얇고 바삭하며 느끼하지 않다.",
@@ -289,6 +291,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "골수·간·혀 같은 내장 부위를 써서 맛이 진하고 묵직하다.",
@@ -502,6 +505,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "셀러리악 퓌레는 벨벳처럼 매끄럽고 고소하며 달큰하다.",
@@ -717,6 +721,7 @@
         "meatiness": 4.0
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "양갈비는 커민 · 고추 · 생강으로 은은하게 양념했고, 뼈 쪽이 검게 그을려도 살은 아주 부드럽다.",
@@ -930,6 +935,7 @@
         "fat": 4.0
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "콩피 감자는 겉이 바삭하고 수없이 많은 얇은 켜가 겹쳐 있으며, 속은 버터 맛이 난다.",
@@ -1143,6 +1149,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "초콜릿 네메시스 케이크는 터무니없이 진하면서도 가볍고 퍼지처럼 쫀득하다.",
@@ -1356,6 +1363,7 @@
       "kick": 4.5,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "숯불 요리는 강렬하고 불같이 맵고, 클레이팟 요리에는 깊고 어둡고 톡 쏘는 맛이 배어 있다.",
@@ -1573,6 +1581,7 @@
         "heaviness": 4.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "과일을 듬뿍 올린 타르트와 슈 과자에는 진하게 휘핑한 프랄린 크림이 든다.",
@@ -1786,6 +1795,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "커피는 뜨겁고 진하다.",

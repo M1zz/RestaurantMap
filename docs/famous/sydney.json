@@ -1,5 +1,6 @@
 {
   "city": "sydney",
+  "country": "AU",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": -33.8732,
@@ -70,6 +71,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "홍합과 조개를 마늘 · 올리브유 · 화이트 와인 · 토마토 조금으로 익힌 단순한 요리가 오래도록 메뉴에 있다.",
@@ -282,6 +284,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "스파게티 볼로네제는 남은 것을 싸 갈 만큼 산더미처럼 나온다.",
@@ -496,6 +499,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "1인분 라자네타는 가장자리가 물결진 면 사이로 볼로네제가 터질 듯 가득 찼다.",
@@ -712,6 +716,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "대표인 방목 닭 구이는 오레가노를 뿌리고 감칠맛 깊은 소스를 곁들이며, 살이 촉촉하다.",
@@ -907,6 +912,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "대표 '타이거'는 미트파이 위에 으깬 완두콩 · 크림 같은 매시 · 그레이비를 높이 쌓는다.",
@@ -1102,6 +1108,7 @@
         "meatiness": 3.5
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "바게트는 겉이 바삭하고 속이 폭신하며, 크래클링 · 삼겹살 · 파테를 가득 채운다.",

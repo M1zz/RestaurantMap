@@ -48,6 +48,103 @@ struct FamousPlacesSection: View {
     }
 }
 
+/// 취향 탭의 한 칸: 나의 미식 한 줄 + 나라별로 가볼 만한 곳(Pro).
+/// 사람과 식당을 같은 세 면(맛 · 계열 · 보는 눈)으로 그려 견준다 (→ Taste.swift `Gourmand`).
+struct CountryPicksSection: View {
+    let me: Gourmand
+    @Binding var paywallFeature: RestaurantFeature?
+    @State private var purchases = Purchases.shared
+
+    var body: some View {
+        Section {
+            if me.isEmpty {
+                Text("방문할 때 맛과 미식 기준을 적으면, 나의 미식에 맞는 곳을 나라마다 골라 드려요.")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            } else {
+                LabeledContent {
+                    Text(verbatim: me.line).multilineTextAlignment(.trailing)
+                } label: {
+                    Text("나의 미식")
+                }
+                if purchases.allows(.countryPicks) {
+                    NavigationLink { CountryPicksList(me: me) } label: {
+                        Label("나라별로 가볼 만한 곳", systemImage: "globe.asia.australia")
+                    }
+                } else {
+                    Button { paywallFeature = .countryPicks } label: {
+                        LockedLabel(title: "나라별로 가볼 만한 곳", systemImage: "globe.asia.australia", feature: .countryPicks)
+                    }
+                }
+            }
+        } footer: {
+            Text("맛, 즐겨 먹는 음식, 별을 많이 주는 기준을 함께 보고 나라마다 가장 가까운 세 곳을 골라요.")
+        }
+    }
+}
+
+/// 나라마다 나와 가장 맞는 세 곳. 누르면 그 도시를 받아 자세히 연다.
+struct CountryPicksList: View {
+    let me: Gourmand
+    @State private var store = FamousStore.shared
+    @State private var opened: FamousPlace?
+    @State private var opening: FamousPick?
+    @State private var failed = false
+
+    var body: some View {
+        List {
+            ForEach(store.countryPicks(for: me)) { country in
+                Section(country.title) {
+                    ForEach(country.picks) { pick in
+                        Button { open(pick) } label: { row(pick) }
+                            .buttonStyle(.plain)
+                            .disabled(opening != nil)
+                    }
+                }
+            }
+        }
+        .overlay {
+            if store.picks.isEmpty {
+                ContentUnavailableView {
+                    Label { Text("도시 목록을 불러오지 못했어요", comment: "Famous cities list failed to load") } icon: { Image(systemName: "wifi.slash") }
+                } actions: {
+                    Button("다시 시도") { Task { await store.refreshIndex(force: true) } }
+                }
+            }
+        }
+        .navigationTitle(Text("나라별로 가볼 만한 곳"))
+        .task { await store.refreshIndex() }
+        .refreshable { await store.refreshIndex(force: true) }
+        .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
+        .alert(Text("불러오지 못했어요. 연결을 확인해 주세요.", comment: "Alert: famous city download failed"), isPresented: $failed) {
+            Button("확인", role: .cancel) {}
+        }
+    }
+
+    private func row(_ pick: FamousPick) -> some View {
+        HStack(spacing: 12) {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(verbatim: pick.displayName).font(.subheadline.weight(.semibold))
+                Text(verbatim: [store.cities.first { $0.slug == pick.city }?.displayName ?? "", pick.gourmand.line]
+                    .filter { !$0.isEmpty }.joined(separator: " · "))
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            Spacer(minLength: 0)
+            if opening == pick { ProgressView() }
+        }
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
+    }
+
+    private func open(_ pick: FamousPick) {
+        opening = pick
+        Task {
+            defer { opening = nil }
+            if let place = await store.place(for: pick) { opened = place } else { failed = true }
+        }
+    }
+}
+
 /// 가까운 순서의 전체 목록 — 불러온 도시 안에서.
 struct FamousPlacesList: View {
     let me: TastePoint
@@ -192,6 +289,13 @@ struct FamousPlaceSheet: View {
                         LabeledContent("대표 메뉴") { Text(verbatim: signature.localized) }
                     }
                     Text(verbatim: place.address).font(.subheadline).foregroundStyle(.secondary)
+                }
+
+                // 이 집이 맞는 미식가 — 나의 미식과 같은 말로 (→ Taste.swift `Gourmand`)
+                if !place.gourmand.line.isEmpty {
+                    Section("이런 분께") {
+                        Text(verbatim: place.gourmand.line)
+                    }
                 }
 
                 Section("맛의 특징") {

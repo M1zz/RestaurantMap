@@ -6,7 +6,8 @@
 ## 자료가 놓이는 자리
 
 - 도시마다 `docs/famous/<슬러그>.json` — GitHub Pages(`https://m1zz.github.io/RestaurantMap/famous/`)로 나간다. **앱에 싣지 않는다.** 앱은 `index.json` 으로 어떤 도시가 있는지 알고, 지도가 그 도시에 가거나 내 식당이 있는 도시만 내려받아 지도에 보여 준다. 그래서 푸시하면 앱 업데이트 없이 바로 쓰인다 — 틀린 것도 바로 나간다.
-- 파일 꼴: `{ "city": "<슬러그>", "researchedAt": "YYYY-MM-DD", "center": {"latitude": …, "longitude": …}, "places": [ … ] }`. `center` 는 도시 한가운데(시청 · 중심가) 좌표 — 집 좌표가 하나도 없어도 앱이 도시를 찾을 수 있게 **꼭 넣는다**.
+- 파일 꼴: `{ "city": "<슬러그>", "country": "JP", "researchedAt": "YYYY-MM-DD", "center": {"latitude": …, "longitude": …}, "places": [ … ] }`. `center` 는 도시 한가운데(시청 · 중심가) 좌표 — 집 좌표가 하나도 없어도 앱이 도시를 찾을 수 있게 **꼭 넣는다**. `country` 는 ISO 두 글자(나라별 추천이 묶는 단위).
+- 집마다 `eye` — 맛 설명(`notes`)이 가장 분명하게 칭찬하는 미식 기준 하나: `ingredient`(재료의 질 · 신선함) · `technique`(익힘 · 손질 · 반죽 같은 솜씨) · `harmony`(소스 · 양념 · 곁들임의 어울림) · `personality`(그 집만의 맛). 맛을 묘사만 하고 무엇이 좋은지 말하지 않으면 `null`. 오래된 집이라는 사실만으로 personality 를 주지 않는다. 앱이 이것으로 "이 집이 맞는 미식가"를 그리고, 별을 많이 주는 기준이 같은 사람에게 먼저 권한다.
 - 슬러그: 영어 소문자, 낱말 사이는 `-` (예: `hong-kong`, `ho-chi-minh-city`).
 - **그 도시 파일이 이미 있으면**(세계 맛보기로 두 곳씩 들어 있는 도시가 많다) 새로 만들지 말고 거기에 더한다. 이미 있는 집은 건드리지 않고 겹치지 않게.
 - 도시 파일을 고친 뒤에는 `python3 scripts/famous-places/build_index.py` 로 `index.json` 을 다시 만들어 함께 커밋한다.

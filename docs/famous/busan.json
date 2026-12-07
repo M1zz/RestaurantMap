@@ -1,5 +1,6 @@
 {
   "city": "busan",
+  "country": "KR",
   "researchedAt": "2026-12-02",
   "places": [
     {
@@ -46,6 +47,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "뼈를 오래 고아 낸 국물이 뽀얗고 진하다.",
@@ -264,6 +266,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "국물이 기름지고 묵직한 편이다.",
@@ -482,6 +485,7 @@
         "meatiness": 3.5
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "국물이 맑고 가벼운데 돼지고기 감칠맛은 깊게 남는다.",
@@ -699,6 +703,7 @@
         "broth": 3.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "주문할 때마다 뽑는 면이 쫄깃하고 탄력 있다.",
@@ -916,6 +921,7 @@
         "broth": 3.0
       },
       "confidence": "low",
+      "eye": "personality",
       "notes": {
         "ko": [
           "한약재 없이 소뼈로 낸 육수라 다른 밀면집보다 순하고 둥글다.",
@@ -1133,6 +1139,7 @@
         "broth": 3.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "오래 끓인 뼈 육수에 약재 향이 돌고 끝맛이 달다.",
@@ -1346,6 +1353,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "갓 튀긴 어묵고로케는 겉이 바삭하고 안은 쫄깃하다.",
@@ -1559,6 +1567,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "low",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "매콤달콤한 양념에 해물과 곱창의 감칠맛이 진하게 어우러진다.",
@@ -1772,6 +1781,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "다른 낙곱새집보다 순하고 맵기가 약하다.",
@@ -1989,6 +1999,7 @@
         "acidity": 1.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "기름에 지지듯 구워 겉은 바삭하고 속은 떡처럼 쫀득하다.",
@@ -2206,6 +2217,7 @@
         "broth": 2.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "완당 피가 아주 얇아 입에서 부드럽게 풀린다.",
@@ -2424,6 +2436,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "양념갈비는 은근하게 달고 과하지 않다.",
@@ -2640,6 +2653,7 @@
         "aging": 1.5
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "국물이 맑고 담백하며 시원한 해장국 맛이 난다.",
@@ -2853,6 +2867,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "군만두는 피가 아주 바삭하게 구워진다.",
@@ -3066,6 +3081,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "꿀을 발라 구운 차슈와 오리는 달고 윤기가 돈다.",
@@ -3279,6 +3295,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "low",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "부산 제철 해산물을 써서 맛이 섬세하고 절제돼 있다.",
@@ -3498,6 +3515,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "숯불에 바로 구워 연기와 불향이 강하게 밴다.",
@@ -3711,6 +3729,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "치즈를 아주 넉넉하게 얹어 길게 늘어난다.",
@@ -3928,6 +3947,7 @@
         "drinkAcidity": 3.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "백도나 시트러스 같은 과일 산미가 기분 좋게 남는다.",
@@ -4147,6 +4167,7 @@
         "meatiness": 2.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "겨자 소스가 새콤달콤하고 코끝을 톡 쏜다.",

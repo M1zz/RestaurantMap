@@ -1,5 +1,6 @@
 {
  "city": "warsaw",
+ "country": "PL",
  "researchedAt": "2026-12-04",
  "center": {
   "latitude": 52.2318,
@@ -73,6 +74,7 @@
    "kick": 1.5,
    "axes": {},
    "confidence": "low",
+   "eye": null,
    "notes": {
     "ko": [
      "꾸밈없는 집밥 맛으로, 간이 약해 심심하게 느끼는 사람도 있다.",
@@ -288,6 +290,7 @@
    "kick": 2.5,
    "axes": {},
    "confidence": "medium",
+   "eye": "personality",
    "notes": {
     "ko": [
      "남은 빵으로 우린 콘소메처럼 깊고 진한 국물 맛이 바탕에 있다.",
@@ -507,6 +510,7 @@
     "acidity": 2.0
    },
    "confidence": "medium",
+   "eye": "technique",
    "notes": {
     "ko": [
      "손으로 빚어 여러 과일 마멀레이드를 채우고 전통 방식대로 라드에 지진다.",
@@ -726,6 +730,7 @@
     "acidity": 2.0
    },
    "confidence": "low",
+   "eye": null,
    "notes": {
     "ko": [
      "반죽이 폭신하고 가볍다.",

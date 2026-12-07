@@ -114,6 +114,9 @@ struct PaywallView: View {
         case .visitReminder:
             (String(localized: "다녀온 뒤 기록 알림은 Pro에서 열려요"),
              String(localized: "저장한 식당에서 먹고 나오면 40분 뒤에 기록을 남기라고 알려 드려요."))
+        case .countryPicks:
+            (String(localized: "나라별로 가볼 만한 곳은 Pro에서 열려요"),
+             String(localized: "맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 유명 식당을 나라마다 골라 드려요."))
         case .backup:
             (String(localized: "iCloud 백업은 Pro에서 열려요"),
              String(localized: "휴대폰을 바꿔도 방문 기록과 사진을 내 iCloud에서 되살려요."))
@@ -153,6 +156,7 @@ struct PaywallView: View {
                 row("square.stack.3d.up", "Plus의 모든 것")
                 row("bell.badge", "다녀온 뒤 기록 알림")
                 row("icloud", "iCloud 백업 · 복구")
+                row("globe.asia.australia", "나라별로 가볼 만한 곳")
             }
             // 이미 이 칸 이상이면 살 것이 없다. 구독을 평생으로 바꾸는 길은 설정에 있다.
             if purchases.tier < tier, hasAnyProduct(tier) {

@@ -1,5 +1,6 @@
 {
   "city": "osaka",
+  "country": "JP",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 34.6939,
@@ -73,6 +74,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "고운 빵가루 튀김옷이 얇고 바삭해 기름지게 남지 않는다.",
@@ -288,6 +290,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "마를 갈아 넣은 반죽이라 겉은 철판에서 바삭하고 속은 폭신하게 부푼다.",
@@ -478,6 +481,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "명물 카레 (밥과 섞은 카레에 날달걀)",
         "en": "Meibutsu curry (curry mixed into the rice, topped with a raw egg)",
@@ -716,6 +720,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "signature": {
         "ko": "치킨 오므라이스",
         "en": "Chicken omurice",
@@ -932,6 +937,7 @@
         "broth": 2.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "signature": {
         "ko": "기쓰네 우동 (유부 우동)",
         "en": "Kitsune udon (udon with sweet fried tofu)",
@@ -1150,6 +1156,7 @@
         "noodleBite": 2.0
       },
       "confidence": "medium",
+      "eye": "harmony",
       "signature": {
         "ko": "기쓰네 우동 (유부 우동)",
         "en": "Kitsune udon (udon with sweet fried tofu)",
@@ -1368,6 +1375,7 @@
         "drinkAcidity": 3.0
       },
       "confidence": "low",
+      "eye": "harmony",
       "signature": {
         "ko": "자가 배전 블렌드 커피",
         "en": "House-roasted blend coffee",

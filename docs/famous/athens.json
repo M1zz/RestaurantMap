@@ -1,5 +1,6 @@
 {
   "city": "athens",
+  "country": "GR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 37.9755,
@@ -76,6 +77,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "양념하지 않은 돼지 다리살 꼬치와 향신료를 아낀 소고기 패티라 고기 맛이 담백하고 정직하다.",
@@ -291,6 +293,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "메뉴 없이 그날 만든 몇 가지만 내는 소박한 요리로, 올리브유를 넉넉히 두르고 간을 확실히 한다.",
@@ -511,6 +514,7 @@
         "acidity": 3.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "요구르트는 시큼한 편이고, 그 위에 단 꿀과 바삭한 호두를 얹는다.",
@@ -707,6 +711,7 @@
         "acidity": 1.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "고리 모양 반죽이 가볍고 바삭하며, 꿀은 은은하게 끼얹는다.",
@@ -924,6 +929,7 @@
         "acidity": 1.0
       },
       "confidence": "high",
+      "eye": "personality",
       "notes": {
         "ko": [
           "꿀을 위에 붓지 않고 속에 시럽을 채워, 촉촉하고 부드러워 입에서 녹는다.",
@@ -1137,6 +1143,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "대구는 살이 연하고 튀김이 바삭하며, 곁들인 스코르달리아(마늘 소스)는 옛날식으로 맛이 세다.",
@@ -1356,6 +1363,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "양갈비는 얇게 썰어 촉촉하고, 알맞은 기름기가 붙어 있다.",
@@ -1572,6 +1580,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "양갈비는 촉촉하다.",

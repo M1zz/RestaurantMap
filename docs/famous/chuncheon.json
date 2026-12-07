@@ -1,5 +1,6 @@
 {
   "city": "chuncheon",
+  "country": "KR",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 37.8813,
@@ -73,6 +74,7 @@
         "broth": 2.0
       },
       "confidence": "high",
+      "eye": "ingredient",
       "signature": {
         "ko": "막국수",
         "en": "Makguksu",
@@ -284,6 +286,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "signature": {
         "ko": "2대 막국수",
         "en": "Second-generation makguksu",
@@ -472,6 +475,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "signature": {
         "ko": "막국수",
         "en": "Makguksu",
@@ -660,6 +664,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": "ingredient",
       "signature": {
         "ko": "막국수",
         "en": "Makguksu",
@@ -850,6 +855,7 @@
         "noodleBite": 4.0
       },
       "confidence": "medium",
+      "eye": "personality",
       "signature": {
         "ko": "짜장면",
         "en": "Jajangmyeon (black bean noodles)",

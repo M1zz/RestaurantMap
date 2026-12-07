@@ -1,5 +1,6 @@
 {
  "city": "nagoya",
+ "country": "JP",
  "researchedAt": "2026-12-04",
  "center": {
   "latitude": 35.1815,
@@ -75,6 +76,7 @@
     "doneness": 4.0
    },
    "confidence": "medium",
+   "eye": "technique",
    "notes": {
     "ko": [
      "감칠맛이 응축된 비전 양념에 담갔다가 비장탄에 구워, 겉은 바삭하고 속은 도톰하다.",
@@ -292,6 +294,7 @@
     "broth": 4.0
    },
    "confidence": "medium",
+   "eye": "ingredient",
    "notes": {
     "ko": [
      "면은 국산 밀가루 100%와 물로만 만들고 소금을 넣지 않아 씹는 맛이 있다.",
@@ -531,6 +534,7 @@
     "meatiness": 3.5
    },
    "confidence": "medium",
+   "eye": "ingredient",
    "notes": {
     "ko": [
      "미소 소스는 1년 반 숙성한 천연 양조 콩 된장으로 만든다.",
@@ -748,6 +752,7 @@
     "dryness": 3.5
    },
    "confidence": "medium",
+   "eye": null,
    "notes": {
     "ko": [
      "일본술은 히로시마 가모쓰루 양조장에 특별 주문한 통술과 나다의 기쿠마사무네만 낸다.",

@@ -1,5 +1,6 @@
 {
   "city": "suwon",
+  "country": "KR",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 37.2636,
@@ -75,6 +76,7 @@
         "meatiness": 4.0
       },
       "confidence": "high",
+      "eye": "personality",
       "signature": {
         "ko": "왕갈비",
         "en": "Wanggalbi (jumbo grilled beef ribs)",
@@ -290,6 +292,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "한우 양념갈비",
         "en": "Marinated Hanwoo beef ribs",
@@ -506,6 +509,7 @@
         "meatiness": 4.0
       },
       "confidence": "high",
+      "eye": "ingredient",
       "signature": {
         "ko": "왕생갈비",
         "en": "Wang saeng-galbi (jumbo unmarinated beef ribs)",
@@ -722,6 +726,7 @@
         "meatiness": 3.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "signature": {
         "ko": "프라이드 통닭",
         "en": "Fried whole chicken",

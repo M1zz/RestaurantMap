@@ -1,5 +1,6 @@
 {
   "city": "andong",
+  "country": "KR",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 36.5684,
@@ -72,6 +73,7 @@
       "kick": 1.0,
       "axes": {},
       "confidence": "high",
+      "eye": "ingredient",
       "signature": {
         "ko": "헛제사밥",
         "en": "Heotjesabap (namul rice bowl served like a memorial-rite table)",
@@ -284,6 +286,7 @@
       "kick": 1.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "signature": {
         "ko": "헛제사밥",
         "en": "Heotjesabap (namul rice bowl served like a memorial-rite table)",
@@ -496,6 +499,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "signature": {
         "ko": "안동찜닭",
         "en": "Andong jjimdak (soy-braised chicken with glass noodles)",
@@ -686,6 +690,7 @@
       "kick": 1.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "크림치즈빵",
         "en": "Cream cheese bun",
@@ -898,6 +903,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "low",
+      "eye": "technique",
       "signature": {
         "ko": "잉어 · 메기찜",
         "en": "Braised carp or catfish",

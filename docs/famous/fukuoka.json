@@ -1,5 +1,6 @@
 {
   "city": "fukuoka",
+  "country": "JP",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 33.5902,
@@ -73,6 +74,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "통닭과 닭뼈를 하루 동안 푹 끓인 뽀얀 국물이 특징이다.",
@@ -290,6 +292,7 @@
         "broth": 2
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "홋카이도 라우스 다시마와 이리코, 가쓰오부시로 낸 국물은 맛이 연하면서도 깊이가 있고 순하다.",
@@ -509,6 +512,7 @@
         "acidity": 1
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "방울 모양 모나카 '스즈노모나카'는 은은한 단맛의 껍질에 달지 않은 통팥소를 넣어 팥 맛이 살아 있다.",
@@ -723,6 +727,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "민치카츠레츠는 고운 빵가루를 입혀 겉이 바삭하다.",
@@ -940,6 +945,7 @@
         "broth": 4
       },
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "야키라멘은 감칠맛을 응축한 돈코츠 국물에 특제 소스가 면에 얽힌다.",
@@ -1154,6 +1160,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "교자를 무쇠 냄비에 동그랗게 둘러 깔아 고르게 구워 낸다.",
@@ -1391,6 +1398,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "마늘을 쓰지 않고 다진 고기와 양파, 부추에 독자적인 양념으로 소를 만든다.",
@@ -1631,6 +1639,7 @@
         "broth": 3
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "뽀얀 돈코츠 국물에 가늘고 곧은 면을 낸다.",
@@ -1848,6 +1857,7 @@
         "broth": 5
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "돼지뼈와 이 집 간장의 감칠맛에서 맛이 나온다.",

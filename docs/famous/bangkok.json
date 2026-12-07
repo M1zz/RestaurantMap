@@ -1,5 +1,6 @@
 {
  "city": "bangkok",
+ "country": "TH",
  "researchedAt": "2026-12-04",
  "center": {
   "latitude": 13.7563,
@@ -73,6 +74,7 @@
    "kick": 4.0,
    "axes": {},
    "confidence": "medium",
+   "eye": "technique",
    "notes": {
     "ko": [
      "숯불 웍에서 한 접시씩 볶아 면과 달걀에 불향이 짙게 붙는다.",
@@ -288,6 +290,7 @@
    "kick": 3.0,
    "axes": {},
    "confidence": "medium",
+   "eye": "harmony",
    "notes": {
     "ko": [
      "단맛이 먼저 오고 짠맛과 신맛이 뒤따라 맞물리는 팟타이다.",
@@ -506,6 +509,7 @@
     "heaviness": 3
    },
    "confidence": "low",
+   "eye": "ingredient",
    "notes": {
     "ko": [
      "춤폰산 코코넛으로 낸 코코넛 크림은 본래부터 향긋하고 고소하며 달다.",
@@ -700,6 +704,7 @@
     "meatiness": 4
    },
    "confidence": "medium",
+   "eye": "ingredient",
    "notes": {
     "ko": [
      "거위 고기는 부드럽고 누린내 없이 은은한 향이 돈다.",
@@ -915,6 +920,7 @@
    "kick": 1,
    "axes": {},
    "confidence": "medium",
+   "eye": "personality",
    "notes": {
     "ko": [
      "뜨겁게 나오는 죽은 결이 곱고 부드러우며, 돼지뼈 국물로 맛이 둥글고 달걀로 고소하다.",
@@ -1111,6 +1117,7 @@
     "broth": 3
    },
    "confidence": "medium",
+   "eye": null,
    "notes": {
     "ko": [
      "가는 쌀국수는 알맞게 쫄깃하고, 어묵과 생선 완자는 탱글하며 비린내가 없다.",
@@ -1328,6 +1335,7 @@
     "broth": 3
    },
    "confidence": "medium",
+   "eye": "harmony",
    "notes": {
     "ko": [
      "어묵은 종류마다 바로 데쳐 뜨겁게 나오고, 탱글하며 비린내가 없다.",
@@ -1542,6 +1550,7 @@
    "kick": 2,
    "axes": {},
    "confidence": "medium",
+   "eye": "ingredient",
    "notes": {
     "ko": [
      "생선은 싱싱하고 생선 머리 살은 달며 밥알은 부드럽다.",
@@ -1737,6 +1746,7 @@
     "heaviness": 2
    },
    "confidence": "medium",
+   "eye": "personality",
    "notes": {
     "ko": [
      "부드러운 빵을 무가당 연유를 끼얹은 카야에 찍으면 달고 향긋하며, 차가운 마일로와 잘 맞는다.",
@@ -1932,6 +1942,7 @@
     "noodleBite": 3
    },
    "confidence": "high",
+   "eye": null,
    "notes": {
     "ko": [
      "국물은 진득하고 약초 향이 나며 깊이 짭짤하고, 중국 약재 · 팔각 · 계피 향이 밴다.",
@@ -2123,6 +2134,7 @@
    "kick": 3,
    "axes": {},
    "confidence": "medium",
+   "eye": "technique",
    "notes": {
     "ko": [
      "소고기 카오소이는 사태를 푹 고아 씹기 편할 만큼 부드럽고, 카레 국물은 진하고 향긋하다.",
@@ -2315,6 +2327,7 @@
    "kick": 3,
    "axes": {},
    "confidence": "medium",
+   "eye": "technique",
    "notes": {
     "ko": [
      "팟타이는 너무 달지도 기름지지도 않게 알맞고, 웍 향이 은은하다.",

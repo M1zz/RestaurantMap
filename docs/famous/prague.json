@@ -1,5 +1,6 @@
 {
   "city": "prague",
+  "country": "CZ",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 50.0875,
@@ -73,6 +74,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "체코 가정식 그대로의 든든한 맛이고, 슈니첼은 버터에 튀겨 돼지기름 버전보다 가볍고 빵가루가 산뜻하다.",
@@ -288,6 +290,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "제철 체코 식재료를 쓰는 창의적인 코스로, 맛의 균형이 잘 잡혀 있다.",
@@ -507,6 +510,7 @@
         "drinkAcidity": 1.0
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "흑맥주는 달큰한 편이고, 몰트에서 다크 초콜릿과 커피 맛이 난다.",
@@ -725,6 +729,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "대표인 미트로프는 육즙이 많고 부드럽고 촉촉하다.",
@@ -920,6 +925,7 @@
         "drinkAcidity": 1.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "생맥주 필스너가 신선하고 크리미하며 맛이 풍부하다.",
@@ -1116,6 +1122,7 @@
         "drinkAcidity": 1.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "필스너는 산뜻하고 깔끔하다.",

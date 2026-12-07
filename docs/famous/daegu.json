@@ -1,5 +1,6 @@
 {
   "city": "daegu",
+  "country": "KR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 35.8714354,
@@ -70,6 +71,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "사골 국물에 쇠고기와 선지, 양념을 넣어 끓인다.",
@@ -284,6 +286,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "국물 없이 자작하게 볶아 내며, 적당히 매콤달콤한 맛에 불맛이 난다.",
@@ -520,6 +523,7 @@
         "fat": 2
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "기름기 없는 로스용 고기를 연하게 튀겨 뒷맛이 깔끔하다.",
@@ -731,6 +735,7 @@
       "kick": 1.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "진한 양념보다 재료로 맛을 내 삼삼하고 깔끔하다.",
@@ -965,6 +970,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "맑은 국물에 여러 고기 부위가 넉넉히 들어간 진국 곰탕이다.",

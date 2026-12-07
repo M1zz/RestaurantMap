@@ -1,5 +1,6 @@
 {
   "city": "new-orleans",
+  "country": "US",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 29.9511,
@@ -75,6 +76,7 @@
         "heaviness": 3.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "베녜는 언제나 뜨겁게 나오고 슈거파우더를 듬뿍 뒤집어쓰고 있다.",
@@ -287,6 +289,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "바비큐 새우는 볶아서 우스터소스를 살짝 친 갈색 버터 소스에 담겨 나오고, 소스는 빵으로 닦아 먹기 좋다.",
@@ -501,6 +504,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "해산물 튀김 포보이에 핫소스를 치면 식초 맛이 튀김을 산뜻하게 살린다.",
@@ -716,6 +720,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "로스트비프 포보이는 그레이비가 뚝뚝 떨어지게 나온다.",
@@ -928,6 +933,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "새우 포보이에는 주문 받아 튀긴 루이지애나 새우를 듬뿍 채우고, 튀김옷이 늘 벗겨지지 않고 붙어 있다.",
@@ -1143,6 +1149,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "굴은 날로 먹어도 튀겨 먹어도 훌륭하다.",
@@ -1357,6 +1364,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "로스트비프는 가게에서 직접 만들어 양장본 표지만큼 두툼하게 썰고, 걸쭉하고 마늘 향 나는 그레이비를 덮는다.",
@@ -1571,6 +1579,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "low",
+      "eye": "personality",
       "notes": {
         "ko": [
           "머풀레타를 차갑게 내는 옛 방식과 달리 따뜻하게 데워 낸다.",

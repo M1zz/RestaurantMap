@@ -1,5 +1,6 @@
 {
   "city": "seoul",
+  "country": "KR",
   "researchedAt": "2026-12-02",
   "places": [
     {
@@ -42,6 +43,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "간장·된장·고추장을 맛의 뼈대로 써서 감칠맛이 깊게 깔린다.",
@@ -256,6 +258,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "덜어내는 요리라 재료 맛이 또렷하고 양념은 절제돼 있다.",
@@ -471,6 +474,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "김밥·비빔밥 같은 익숙한 맛을 소스 중심으로 다시 짠다.",
@@ -684,6 +688,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "궁중 음식 기반이라 맑은 채수와 담백한 맛이 중심이다.",
@@ -898,6 +903,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "직접 담근 장과 간장으로 맛을 내 전통 한식에 가까운 편이다.",
@@ -1111,6 +1117,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "익숙한 한식의 맛과 식감을 그대로 두고 가볍고 깔끔하게 낸다.",
@@ -1325,6 +1332,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "멘보샤는 겉이 바삭하고 새우살이 촉촉하며 기름진 편이다.",
@@ -1543,6 +1551,7 @@
         "dryness": 2.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "클래식 칵테일 중심이라 버번·맨해튼처럼 술맛이 앞서는 잔이 많다.",
@@ -1760,6 +1769,7 @@
         "dryness": 3.5
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "과일·꽃 향을 살린 가볍고 달콤한 쪽의 칵테일이 많다.",
@@ -1977,6 +1987,7 @@
         "dryness": 2.0
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "위스키를 중심에 둔 바라 술맛이 분명한 잔이 많다.",
@@ -2194,6 +2205,7 @@
         "noodleBite": 2.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "한우 살코기를 오래 우린 육수라 평양냉면 중에서는 고기 향이 묵직하게 남는 편이다.",
@@ -2411,6 +2423,7 @@
         "noodleBite": 3.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "국물이 맑고 깔끔하며 고기 향이 은은하게 받쳐 준다.",
@@ -2628,6 +2641,7 @@
         "noodleBite": 1.5
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "닭 육수에 다진 고기 고명이 풀려 국물이 걸쭉하고 감칠맛이 짙다.",
@@ -2846,6 +2860,7 @@
         "noodleBite": 2.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "한우 사골 국물이지만 탁하거나 무겁지 않고 깔끔하게 떨어진다.",
@@ -3064,6 +3079,7 @@
         "noodleBite": 4.0
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "콩물이 크림처럼 걸쭉하고 비린 맛 없이 고소하다.",
@@ -3280,6 +3296,7 @@
         "noodleBite": 4.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "고구마 전분으로 바로 뽑은 면이라 질기다 싶을 만큼 쫄깃하다.",
@@ -3497,6 +3514,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "국물 빛은 맑고 옅지만 소고기 맛이 깊게 우러나 있고 끝에 살짝 단맛이 돈다.",
@@ -3714,6 +3732,7 @@
         "meatiness": 2.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "사골을 오래 고아 국물은 뽀얗지만 기름을 걷어 내 맛이 가볍다.",
@@ -3927,6 +3946,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "사골 국물에 된장으로 간해 구수하고 자극이 적으며, 단맛이 돈다는 평도 있다.",
@@ -4144,6 +4164,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "양지와 사골로만 끓여 국물이 무겁거나 끈적이지 않고 깔끔하게 끝난다.",
@@ -4357,6 +4378,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "소뼈를 고아 낸 국물이 진하고 묵직한데 잡내 없이 깔끔하다.",
@@ -4570,6 +4592,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "국물이 뽀얗고 걸쭉해 흔한 삼계탕보다 고소하고 진하다.",
@@ -4786,6 +4809,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "짚불에 그을린 소갈비에 연한 훈연향이 배어 있다.",
@@ -5002,6 +5026,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "두툼하게 썬 돼지고기가 단단하고 씹는 맛이 살아 있다.",
@@ -5218,6 +5243,7 @@
         "doneness": 4.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "얇게 썬 소고기를 양념에 재워 숯불 석쇠에 바싹 구워 낸다.",
@@ -5434,6 +5460,7 @@
         "doneness": 1.0
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "고추장 대신 참기름으로 무친 서울식 육회라 간이 세지 않다.",
@@ -5650,6 +5677,7 @@
         "fat": 4.0
       },
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "팔각, 정향, 계피 같은 다섯 향신료로 졸여 향이 독특하다.",
@@ -5864,6 +5892,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "얇게 썬 등심을 둥근 불판에서 익혀 국물에 적셔 먹는 전골식이다.",
@@ -6078,6 +6107,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "찹쌀가루 튀김옷이 얇고 바삭하며 살짝 고소하다.",
@@ -6294,6 +6324,7 @@
         "meatiness": 3.5
       },
       "confidence": "low",
+      "eye": "technique",
       "notes": {
         "ko": [
           "두툼한 돼지갈비에 칼집을 내 양념이 배고 숯불 향이 난다.",
@@ -6508,6 +6539,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "국물은 처음엔 맑고 순하다가 닭이 끓을수록 구수하게 진해진다.",
@@ -6726,6 +6758,7 @@
         "fat": 3.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "눌러 구운 소고기 패티는 겉이 그을려 있고 패티 자체 간은 약한 편이다.",
@@ -6941,6 +6974,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "튀긴 새우 패티는 새우살이 꽉 차 탱글하게 씹히고, 패티 자체 간은 순한 편이다.",
@@ -7157,6 +7191,7 @@
         "heaviness": 2.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "모나카는 바삭한 과자 사이에 우유 맛 아이스크림이 들어 있고, 단맛보다 고소함이 앞선다.",
@@ -7374,6 +7409,7 @@
         "heaviness": 2.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "팡도르는 슈가파우더를 듬뿍 뿌린 폭신한 빵으로, 단맛이 가볍고 맛 자체는 심심하다는 평도 있다.",
@@ -7591,6 +7627,7 @@
         "heaviness": 3.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "통팥빵은 길쭉한 빵에 통팥을 살린 촉촉한 팥소가 고르게 들어 있다.",
@@ -7807,6 +7844,7 @@
         "sweetness": 3.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "밤식빵은 반죽 속에 밤 조각이 박혀 촉촉하고 고소하다.",
@@ -8024,6 +8062,7 @@
         "dryness": 3.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "비엔나커피는 진한 에스프레소 위에 쫀쫀한 크림이 올라가고, 단맛이 지나치지 않다.",
@@ -8240,6 +8279,7 @@
         "drinkAcidity": 3.0
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "커피는 산미가 적당해 부담 없이 마시기 좋고, 라테는 고소하고 진하다.",
@@ -8455,6 +8495,7 @@
         "body": 3.5
       },
       "confidence": "low",
+      "eye": "technique",
       "notes": {
         "ko": [
           "직접 볶은 원두를 손으로 내려 진하게 뽑는 편이다.",
@@ -8670,6 +8711,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "간장이 짜거나 튀지 않고 깔끔해 꽃게 단맛이 앞에 선다.",
@@ -8888,6 +8930,7 @@
         "riceSeasoning": 1.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "회가 두툼하고 깔끔해 재료 맛이 담백하게 난다.",
@@ -9102,6 +9145,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "간장 맛이 매 입마다 또렷해 밥이나 반찬과 같이 먹게 된다.",
@@ -9315,6 +9359,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "전체 간이 세지 않고 섬세한 쪽이라 심심하다는 평도 있다.",
@@ -9529,6 +9574,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "기름에 튀기듯 부쳐 겉은 바삭하고 속은 촉촉하다.",
@@ -9743,6 +9789,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "고추장에 춘장을 섞어 짜장 같은 구수함이 살짝 돈다.",
@@ -9956,6 +10003,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "조선간장으로만 간한 소고기 국물이 맑고 삼삼하다.",
@@ -10171,6 +10219,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "감자튀김에 카르니타스, 치즈, 사워크림을 얹어 묵직하다.",
@@ -10385,6 +10434,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "반달 군만두는 바닥만 구워 한쪽은 바삭, 한쪽은 촉촉하다.",

@@ -1,5 +1,6 @@
 {
   "city": "jakarta",
+  "country": "ID",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": -6.1754,
@@ -71,6 +72,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "땅콩 소스가 진하고 간이 조금 짭짤한 편이다.",
@@ -289,6 +291,7 @@
         "broth": 2.5
       },
       "confidence": "low",
+      "eye": "technique",
       "notes": {
         "ko": [
           "면은 너무 부드럽지 않고 덜 익힌 듯한 결이 남아 퍼지지 않는다.",
@@ -502,6 +505,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "밀가루 반죽 특유의 향이 나고, 속은 구멍이 숭숭 비었으며 겉은 바삭하다.",
@@ -722,6 +726,7 @@
         "acidity": 1.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "버터가 아니라 우유 맛을 앞세운 아이스크림이다.",
@@ -936,6 +941,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "코코넛 밀크와 육수에 생우유를 조금 더해 고소하고 국물이 살짝 걸쭉하다.",
@@ -1152,6 +1158,7 @@
         "broth": 4.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "가는 쌀국수를 진한 소고기 카레에 담아 낸다.",
@@ -1370,6 +1377,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "염소고기와 닭고기 모두 놀랄 만큼 부드럽다.",
@@ -1582,6 +1590,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "땅콩 · 흑설탕 · 라임 · 타마린드 물 · 고추로 만든 소스가 고소함과 신맛, 단맛을 고르게 섞는다.",

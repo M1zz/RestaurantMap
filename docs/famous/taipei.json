@@ -1,5 +1,6 @@
 {
  "city": "taipei",
+ "country": "TW",
  "researchedAt": "2026-12-04",
  "center": {
   "latitude": 25.0375,
@@ -73,6 +74,7 @@
    "kick": 2.0,
    "axes": {},
    "confidence": "medium",
+   "eye": "harmony",
    "notes": {
     "ko": [
      "화덕에 구운 두툼한 빵은 겉이 바삭하고 깨와 숯 향이 나며 속은 폭신하다.",
@@ -287,6 +289,7 @@
    "kick": 1.5,
    "axes": {},
    "confidence": "high",
+   "eye": "technique",
    "notes": {
     "ko": [
      "18번 주름 잡은 피가 아주 얇은데도 국물을 넉넉히 품는다.",
@@ -503,6 +506,7 @@
    "kick": 3,
    "axes": {},
    "confidence": "medium",
+   "eye": "harmony",
    "signature": {
     "ko": "흑금 루러우판",
     "en": "\"Black gold\" braised pork rice",
@@ -718,6 +722,7 @@
    "kick": 2,
    "axes": {},
    "confidence": "medium",
+   "eye": "harmony",
    "signature": {
     "ko": "꽈바오",
     "en": "Gua bao with braised pork belly",
@@ -933,6 +938,7 @@
    "kick": 2.5,
    "axes": {},
    "confidence": "medium",
+   "eye": null,
    "signature": {
     "ko": "퉁쯔미가오",
     "en": "Tube rice pudding (tong zai mi gao)",
@@ -1151,6 +1157,7 @@
     "broth": 2
    },
    "confidence": "medium",
+   "eye": null,
    "signature": {
     "ko": "훙사오러우(돼지고기 튀김조림)",
     "en": "Hong shao rou (crispy red-cooked pork)",
@@ -1369,6 +1376,7 @@
     "broth": 3
    },
    "confidence": "medium",
+   "eye": "technique",
    "signature": {
     "ko": "훙사오 우육면(손으로 뽑은 넓은 면)",
     "en": "Red-braised beef noodles with hand-made wide noodles",
@@ -1588,6 +1596,7 @@
     "broth": 3
    },
    "confidence": "medium",
+   "eye": "personality",
    "signature": {
     "ko": "톈샤싼줴 우육면(꼬리 · 힘줄 · 사태 · 사태심)",
     "en": "Tien Hsia San Chueh beef noodles (tail, tendon, shank and shank heart)",
@@ -1804,6 +1813,7 @@
    "kick": 2,
    "axes": {},
    "confidence": "medium",
+   "eye": "ingredient",
    "signature": {
     "ko": "고기 성젠바오",
     "en": "Pork sheng jian bao",

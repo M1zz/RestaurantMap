@@ -34,6 +34,7 @@ struct TasteProfileView: View {
             List {
                 mapSection(report)
                 FamousPlacesSection(me: myTaste(report))
+                CountryPicksSection(me: Gourmand(report: report, selfPoint: selfPoint), paywallFeature: $paywallFeature)
                 selfSection
                 if !report.favorites.isEmpty { favoritesSection(report) }
                 insightSection(report)
@@ -46,6 +47,12 @@ struct TasteProfileView: View {
     }
 
     /// 나의 입맛: 기록의 나, 없으면 내가 찍은 점 (→ `TastePoint.mine` 과 같은 차례).
+    /// 내가 찍은 점 (맛 지도의 '내가 생각하는 나').
+    private var selfPoint: TastePoint? {
+        guard let depth = profile?.selfDepth, let kick = profile?.selfKick else { return nil }
+        return TastePoint(depth: depth, kick: kick)
+    }
+
     private func myTaste(_ report: TasteReport) -> TastePoint? {
         if let center = report.center { return TastePoint(depth: center.depth, kick: center.kick) }
         guard let depth = profile?.selfDepth, let kick = profile?.selfKick else { return nil }

@@ -1,5 +1,6 @@
 {
   "city": "sapporo",
+  "country": "JP",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 43.0621,
@@ -77,6 +78,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "매일 들여와 손으로 써는 신선한 머튼을 쓰고, 한 접시에 어깨등심 · 등심 · 다리살이 함께 나온다.",
@@ -293,6 +295,7 @@
         "broth": 3.5
       },
       "confidence": "low",
+      "eye": "personality",
       "notes": {
         "ko": [
           "채소를 듬뿍 넣은 미소 맛 국물을 처음 낸 집으로, 삿포로 라멘의 원조로 꼽힌다.",
@@ -512,6 +515,7 @@
         "broth": 5.0
       },
       "confidence": "high",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "집에서 만든 미소와 돼지뼈, 채소로 낸 국물이 바탕이다.",
@@ -753,6 +757,7 @@
         "broth": 5.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "국물은 진한 미소 베이스다.",
@@ -993,6 +998,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "신선한 머튼을 숯불 토기 화로에 굽는다.",
@@ -1210,6 +1216,7 @@
         "heaviness": 3.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "대표 아이스크림 스노로열은 유지방 15.6%에 달걀을 쓰지 않는다.",

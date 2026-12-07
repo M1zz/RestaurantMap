@@ -1,5 +1,6 @@
 {
   "city": "seattle",
+  "country": "US",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 47.6036,
@@ -97,6 +98,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "니기리는 단단한 생선은 알맞게 쫄깃하고, 킹연어 · 주토로처럼 부드러운 것은 입에서 풀어지듯 녹는다.",
@@ -313,6 +315,7 @@
         "noodleBite": 4.0
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "타야린은 쫄깃하고, 치즈 맛이 도는 매끄러운 세이지 버터가 면을 감싼다.",
@@ -528,6 +531,7 @@
         "doneness": 2.5
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "갈비 스테이크는 부드럽고, 살짝 단 양념을 입혀 구운 김치 위에 낸다.",
@@ -739,6 +743,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "돼지고기 아도보는 천천히 익힌 고기가 새콤하고, 밥이 조림 국물에 젖어 나온다.",
@@ -953,6 +958,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "피시소스 닭날개는 윤기가 흐르고 달면서 짭짤하다.",
@@ -1167,6 +1173,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "천천히 익힌 돼지고기에 달고 새콤한 양념이 흥건히 배어 있다.",
@@ -1380,6 +1387,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "생굴에는 샬롯 미뇨네트를 껍데기 안에 부어 먹는다.",
@@ -1594,6 +1602,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "라자냐는 시금치 파스타를 겹겹이 쌓아 보글보글 끓는 채로 나온다.",
@@ -1808,6 +1817,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "딜럭스는 패티 두 장 사이에 노란 아메리칸 치즈를 끼우고, 달콤한 타르타르소스가 양상추 사이로 스며든다.",

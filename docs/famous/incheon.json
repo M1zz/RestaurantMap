@@ -1,5 +1,6 @@
 {
   "city": "incheon",
+  "country": "KR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 37.4562557,
@@ -74,6 +75,7 @@
         "broth": 2.5
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "평양물냉면",
         "en": "Pyongyang mul-naengmyeon (cold noodles in broth)",
@@ -289,6 +291,7 @@
         "broth": 4.0
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "백짬뽕",
         "en": "Baek-jjamppong (white seafood noodle soup)",
@@ -504,6 +507,7 @@
         "noodleBite": 2.0
       },
       "confidence": "low",
+      "eye": null,
       "signature": {
         "ko": "간짜장",
         "en": "Gan-jjajang (stir-fried black bean sauce noodles)",
@@ -694,6 +698,7 @@
       "kick": 1.0,
       "axes": {},
       "confidence": "high",
+      "eye": null,
       "signature": {
         "ko": "설렁탕",
         "en": "Seolleongtang",

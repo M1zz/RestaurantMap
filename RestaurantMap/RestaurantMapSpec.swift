@@ -25,7 +25,8 @@ enum RestaurantMapSpec: LeeoAppSpec {
             gate: LeeoGatePolicy(
                 // 한도는 새 식당을 저장할 때만 본다. 이미 저장한 식당은 보기 · 고치기 · 지우기 모두 그대로다.
                 freeLimits: [RestaurantFeature.restaurants.rawValue: RestaurantPlan.freeRestaurants],
-                proOnly: [RestaurantFeature.visitReminder.rawValue, RestaurantFeature.backup.rawValue]),
+                proOnly: [RestaurantFeature.visitReminder.rawValue, RestaurantFeature.backup.rawValue,
+                          RestaurantFeature.countryPicks.rawValue]),
             // 개발자 응원하기(팁) — 소모성 셋. 기능을 열지 않는다.
             tipJar: LeeoTipJarConfig(productIDs: RestaurantPlan.tipProductIDs)))
 

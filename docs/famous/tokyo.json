@@ -1,5 +1,6 @@
 {
   "city": "tokyo",
+  "country": "JP",
   "researchedAt": "2026-12-02",
   "places": [
     {
@@ -72,6 +73,7 @@
         "noodleBite": 4.0
       },
       "confidence": "high",
+      "eye": null,
       "notes": {
         "ko": [
           "닭 백탕에 어패류와 갑각류를 겹쳐 국물이 진하고 걸쭉하다.",
@@ -290,6 +292,7 @@
         "noodleBite": 4.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "닭뼈와 생선 육수를 합친 국물이 크림처럼 걸쭉하다.",
@@ -509,6 +512,7 @@
         "noodleBite": 2.0
       },
       "confidence": "high",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "닭과 해산물로 낸 맑은 황금빛 국물이 가볍지만 감칠맛은 촘촘하다.",
@@ -728,6 +732,7 @@
         "riceSeasoning": 4.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "샤리를 체온 정도로 따뜻하게 내고, 식초와 소금 간이 뚜렷하게 세다.",
@@ -948,6 +953,7 @@
         "riceSeasoning": 2.0
       },
       "confidence": "low",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "신선한 생선을 큼직하게 썰어 값에 비해 넉넉하다는 평이 반복된다.",
@@ -1163,6 +1169,7 @@
       "kick": 1.0,
       "axes": {},
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "튀김옷이 얇고 가벼워 기름을 거의 먹지 않은 느낌이다.",
@@ -1378,6 +1385,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "바삭한 튀김을 산처럼 쌓아 양이 많고 든든하다.",
@@ -1596,6 +1604,7 @@
         "noodleBite": 2.5
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "면은 살짝 푸른빛이 돌고 가늘며, 단단함과 부드러움 사이로 매끈하다.",
@@ -1815,6 +1824,7 @@
         "noodleBite": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "손으로 친 면이 탄력 있게 씹히고 목으로 잘 넘어간다.",
@@ -2035,6 +2045,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "낮은 온도로 튀겨 튀김옷이 하얗고, 기름지지 않게 바삭하다.",
@@ -2254,6 +2265,7 @@
         "meatiness": 3.0
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "등심 비계를 다 걷어 내 안심처럼 살코기만 남아 아주 부드럽다.",
@@ -2473,6 +2485,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "아주 센 숯불에 짧게 구워 꼬치마다 육즙이 많이 남는다.",
@@ -2692,6 +2705,7 @@
         "meatiness": 3.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "에도식으로 먼저 쪄 기름을 뺀 뒤 구워 담백하고 아주 부드럽다.",
@@ -2911,6 +2925,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "주문을 받고 손질해 굽기 때문에 오래 기다리지만, 살이 입에서 녹을 만큼 부드럽다.",
@@ -3130,6 +3145,7 @@
         "drinkAcidity": 2.0
       },
       "confidence": "low",
+      "eye": "technique",
       "notes": {
         "ko": [
           "융으로 천천히 내려 잡맛 없이 깔끔하다.",
@@ -3350,6 +3366,7 @@
         "drinkAcidity": 2.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "깊게 볶은 원두라 바디가 묵직하고 힘이 있다.",
@@ -3568,6 +3585,7 @@
         "heaviness": 3.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "한 마리씩 틀에 구워 껍질이 얇고 바삭하며 고소하다.",
@@ -3786,6 +3804,7 @@
         "heaviness": 3.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "고운 팥앙금이 매끄럽고 단맛이 둥글게 퍼진다.",
@@ -4005,6 +4024,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "여러 부위의 소 내장을 흐물흐물해질 만큼 오래 조려 잡내 없이 녹는다.",
@@ -4221,6 +4241,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "닭 내장 냄비 국물에 조린 두부가 순하면서 감칠맛이 깊게 배어 있다.",
@@ -4438,6 +4459,7 @@
         "aging": 1.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "시장 안 가게라 생선이 갓 들어온 맛이고 살에 은은한 단맛이 돈다.",
@@ -4653,6 +4675,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "가이세키 틀에 장난기를 얹었지만 맛의 바탕은 제철 재료와 은근한 감칠맛이다.",

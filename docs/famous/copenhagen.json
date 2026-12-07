@@ -1,5 +1,6 @@
 {
   "city": "copenhagen",
+  "country": "DK",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 55.6753,
@@ -73,6 +74,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "식초·향신료에 절인 청어가 중심이라 새콤짭짤한 맛이 앞에 선다.",
@@ -290,6 +292,7 @@
         "aging": 1.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "그날 잡힌 생선을 날것이나 짧게 익혀 내서 살이 탱탱하고 맛이 깨끗하다.",
@@ -505,6 +508,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "대표 메뉴인 연어는 절인 뒤 차갑게, 다시 뜨겁게 훈연해 입에서 녹는 듯 크리미하다.",
@@ -701,6 +705,7 @@
         "acidity": 1
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "스포츠케이크는 휘핑크림에 부순 딱딱한 누가와 캐러멜을 입힌 작은 슈를 올리고 마카롱 바닥을 깐 케이크다.",
@@ -920,6 +925,7 @@
         "acidity": 1
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "카다멈 번은 속이 촘촘하고 버터가 배어 있으며 겉은 바삭하고, 설탕과 카다멈을 뿌려 낸다.",
@@ -1116,6 +1122,7 @@
         "meatiness": 3
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "구운 돼지고기 조각을 평범한 버거 빵에 피클 · 졸인 적양배추 · 베아르네즈 소스와 함께 넣는다.",
@@ -1332,6 +1339,7 @@
         "drinkAcidity": 4
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "원두를 밝게 볶아 산미가 도드라지는 커피를 낸다.",
@@ -1526,6 +1534,7 @@
         "meatiness": 3
       },
       "confidence": "low",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "옥수수 토르티야는 오악사카에서 들여온 말린 옥수수로 반죽(마사)을 만들어 가게에서 직접 굽는다.",

@@ -1,5 +1,6 @@
 {
   "city": "kobe",
+  "country": "JP",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 34.6901,
@@ -73,6 +74,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "중국에서 가져온 누룩으로 발효한 피는 술을 닮은 독특한 향과 쫀득한 식감을 낸다.",
@@ -287,6 +289,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "라유 대신 된장 소스를 내어 찍어 먹는다.",
@@ -503,6 +506,7 @@
         "body": 3.0
       },
       "confidence": "low",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "직접 볶은 원두를 나다의 이름난 물 '미야미즈'로 내린다.",
@@ -698,6 +702,7 @@
         "acidity": 2.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "브라운브레드는 호밀 특유의 신맛이 도는 반죽에 호두와 건포도가 들었다.",
@@ -916,6 +921,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "고베규 안심 비프카츠는 바삭한 튀김옷과 부드러운 고기가 잘 맞는다.",

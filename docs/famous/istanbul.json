@@ -1,5 +1,6 @@
 {
   "city": "istanbul",
+  "country": "TR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 41.0082,
@@ -77,6 +78,7 @@
         "acidity": 1.0
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "얇은 반죽 겹이 바삭하고, 버터와 시럽으로 윤기가 돌 만큼 촉촉하다.",
@@ -291,6 +293,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "지역에서 가져온 낯선 허브와 곡물을 써서 향이 다채롭고 계절마다 맛이 바뀐다.",
@@ -509,6 +512,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "쾨프테는 납작하고 쫄깃하다.",
@@ -727,6 +731,7 @@
         "acidity": 1.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "대표 선데는 바닐라와 캐러멜 아이스크림을 층층이 담고 꿀에 구운 아몬드와 캐러멜 소스를 올린다.",
@@ -922,6 +927,7 @@
         "acidity": 1.0
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "프로피테롤은 가벼운 슈 반죽에 진한 초콜릿 소스를 쓴다.",
@@ -1117,6 +1123,7 @@
         "meatiness": 4.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "대표 스튜는 결이 훌륭한 양고기와, 살짝 볶으면 단맛이 배어 나오는 진주 같은 작은 양파로 만든다.",
@@ -1335,6 +1342,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "원조 베이티는 양 갈빗살로 등심을 감싼 것으로, 흔히 다진 고기로 만드는 같은 이름의 케밥과 다르다.",

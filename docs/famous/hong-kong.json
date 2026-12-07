@@ -1,5 +1,6 @@
 {
   "city": "hong-kong",
+  "country": "HK",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 22.3193,
@@ -74,6 +75,7 @@
         "noodleBite": 4.5
       },
       "confidence": "high",
+      "eye": "technique",
       "signature": {
         "ko": "새우알 비빔국수",
         "en": "Shrimp roe dry noodles",
@@ -269,6 +271,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "로스트 구스(거위 구이)",
         "en": "Roast goose",
@@ -462,6 +465,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "로스트 구스 라이펀(굵은 쌀국수)",
         "en": "Roast goose with thick rice noodles in soup",
@@ -655,6 +659,7 @@
         "noodleBite": 3
       },
       "confidence": "medium",
+      "eye": "personality",
       "signature": {
         "ko": "맑은 국물 소 양지(청탕 우남)",
         "en": "Beef brisket in clear broth",
@@ -871,6 +876,7 @@
         "acidity": 1
       },
       "confidence": "medium",
+      "eye": "harmony",
       "signature": {
         "ko": "두부화(荳腐花)",
         "en": "Tofu pudding (tau fu fa)",
@@ -1087,6 +1093,7 @@
         "acidity": 1.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "버터 파인애플 번(보로야우)",
         "en": "Pineapple bun with butter (bo lo yau)",
@@ -1280,6 +1287,7 @@
         "acidity": 3.5
       },
       "confidence": "low",
+      "eye": "harmony",
       "signature": {
         "ko": "버터 레몬 꿀 바삭빵",
         "en": "Crispy bun with butter, lemon and honey",
@@ -1472,6 +1480,7 @@
         "noodleBite": 4
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "완탕면",
         "en": "Wonton noodles",

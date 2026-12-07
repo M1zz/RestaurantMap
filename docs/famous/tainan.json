@@ -1,5 +1,6 @@
 {
   "city": "tainan",
+  "country": "TW",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 22.9971,
@@ -73,6 +74,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "생선 국물은 자연스럽게 달큰하고, 우유어는 싱싱해 비린내가 없다.",
@@ -263,6 +265,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "굴은 알이 통통하고 부드럽다.",
@@ -456,6 +459,7 @@
         "broth": 2
       },
       "confidence": "high",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "꼴뚜기를 삶은 국물에 셀러리와 후추로 맛을 내, 단맛이 아주 강하다.",
@@ -650,6 +654,7 @@
         "broth": 3
       },
       "confidence": "high",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "국물이 향긋하고, 고기 소스(러우짜오)의 진한 향이 배어 있다.",
@@ -863,6 +868,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "삼치를 한 덩어리째 노릇하게 튀겨, 겉은 얇고 바삭하다.",
@@ -1053,6 +1059,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "소뼈와 양지로 우린 국물은 채소나 과일을 넣지 않았는데도 맑고 달다.",
@@ -1266,6 +1273,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "국물은 진하지만 물리지 않고, 자연스러운 단맛이 돈다.",
@@ -1460,6 +1468,7 @@
         "acidity": 1
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "토란은 포슬포슬하고 부드럽다.",
@@ -1651,6 +1660,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "쌀 반죽에 고기 조림 국물을 섞어 쪄서 짙은 호박색을 띤다.",

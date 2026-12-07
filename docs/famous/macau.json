@@ -1,5 +1,6 @@
 {
   "city": "macau",
+  "country": "MO",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 22.1987,
@@ -75,6 +76,7 @@
         "acidity": 1
       },
       "confidence": "high",
+      "eye": null,
       "signature": {
         "ko": "포르투갈식 에그타르트",
         "en": "Portuguese-style egg tart",
@@ -270,6 +272,7 @@
         "meatiness": 3
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "포크찹 번",
         "en": "Pork chop bun",
@@ -466,6 +469,7 @@
         "meatiness": 4
       },
       "confidence": "medium",
+      "eye": "harmony",
       "signature": {
         "ko": "파기름 닭",
         "en": "Scallion oil chicken",
@@ -679,6 +683,7 @@
       "kick": 3,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "signature": {
         "ko": "돼지고기 조개 스튜",
         "en": "Stewed pork with clams",
@@ -894,6 +899,7 @@
         "fat": 4
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "털게살 찐 만두",
         "en": "Steamed kegani crabmeat dumpling",

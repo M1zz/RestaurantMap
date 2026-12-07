@@ -1,5 +1,6 @@
 {
   "city": "gyeongju",
+  "country": "KR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 35.8560737,
@@ -76,6 +77,7 @@
         "acidity": 1.0
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "signature": {
         "ko": "황남빵",
         "en": "Hwangnam bread (red bean bun)",
@@ -315,6 +317,7 @@
         "broth": 4.0
       },
       "confidence": "medium",
+      "eye": "personality",
       "signature": {
         "ko": "우리밀 손칼국수",
         "en": "Korean-wheat hand-cut noodles",
@@ -552,6 +555,7 @@
       "kick": 3.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "signature": {
         "ko": "맷돌순두부찌개",
         "en": "Millstone soft tofu stew",

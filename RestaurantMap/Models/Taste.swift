@@ -354,3 +354,77 @@ extension GourmetCriterion {
         }
     }
 }
+
+// MARK: - 미식가 — 사람과 식당을 같은 말로
+
+/// 미식가 한 사람을 세 면으로 그린다: **맛**(진하기 · 자극) · **계열**(즐겨 먹는 음식) · **보는 눈**(별을 많이 주는 미식 기준).
+/// 나는 기록에서 세고(`init(report:selfPoint:)`), 유명 식당은 "이 집이 맞는 사람"을 자료에서 읽는다(`FamousPlace.gourmand`).
+/// 꼴이 같아서 "나는 어떤 미식가인가" 와 "이 집은 어떤 미식가에게 맞나" 를 같은 문장으로 쓰고, 둘이 얼마나 가까운지 잰다.
+struct Gourmand: Equatable {
+    var taste: TastePoint?
+    var families: Set<TasteFamily>
+    var eye: GourmetCriterion?
+
+    init(taste: TastePoint?, families: Set<TasteFamily>, eye: GourmetCriterion?) {
+        self.taste = taste
+        self.families = families.subtracting([.basic])
+        self.eye = eye
+    }
+
+    /// 나의 미식 — 맛은 기록의 나(없으면 내가 찍은 점), 계열은 자주 간 종류 둘, 보는 눈은 별과 같이 움직이는 기준.
+    init(report: TasteReport, selfPoint: TastePoint?) {
+        let taste = report.center.map { TastePoint(depth: $0.depth, kick: $0.kick) } ?? selfPoint
+        let families = report.favorites.map(\.category.tasteFamily).filter { $0 != .basic }.prefix(2)
+        self.init(taste: taste, families: Set(families), eye: report.drivingCriterion)
+    }
+
+    var isEmpty: Bool { taste == nil && families.isEmpty && eye == nil }
+
+    /// 한 줄 — "진하고 순한 맛 · 면 · 솜씨를 보는 눈". 아는 것만 잇는다.
+    var line: String {
+        var parts: [String] = []
+        if let taste, let phrase = Self.phrase(taste) { parts.append(phrase) }
+        parts += TasteFamily.allCases.filter(families.contains).map(\.title)
+        if let eye { parts.append(eye.eyePhrase) }
+        return parts.joined(separator: " · ")
+    }
+
+    /// 이 집이 나에게서 얼마나 먼가 — 작을수록 맞다.
+    /// 맛 거리(두 축, 1~5)가 바탕이고, 보는 눈이 같으면 0.5, 즐겨 먹는 계열이면 0.3 당긴다. 맛을 모르면 가운데쯤(1.5)으로 친다.
+    func distance(to place: Gourmand) -> Double {
+        var d = 1.5
+        if let taste, let other = place.taste { d = taste.distance(to: other) }
+        if let eye, eye == place.eye { d -= 0.5 }
+        if !families.isDisjoint(with: place.families) { d -= 0.3 }
+        return d
+    }
+
+    /// 맛 지도의 자리를 말로 — 두 축 모두 가운데면 말하지 않는다.
+    private static func phrase(_ p: TastePoint) -> String? {
+        let depth = p.depth < 2.5 ? -1 : (p.depth > 3.5 ? 1 : 0)
+        let kick = p.kick < 2.5 ? -1 : (p.kick > 3.5 ? 1 : 0)
+        switch (depth, kick) {
+        case (-1, -1): return String(localized: "담백하고 순한 맛", comment: "Gourmand: taste map position")
+        case (-1, 0): return String(localized: "담백한 맛", comment: "Gourmand: taste map position")
+        case (-1, 1): return String(localized: "담백하고 자극적인 맛", comment: "Gourmand: taste map position")
+        case (0, -1): return String(localized: "순한 맛", comment: "Gourmand: taste map position")
+        case (0, 1): return String(localized: "자극적인 맛", comment: "Gourmand: taste map position")
+        case (1, -1): return String(localized: "진하고 순한 맛", comment: "Gourmand: taste map position")
+        case (1, 0): return String(localized: "진한 맛", comment: "Gourmand: taste map position")
+        case (1, 1): return String(localized: "진하고 자극적인 맛", comment: "Gourmand: taste map position")
+        default: return nil
+        }
+    }
+}
+
+extension GourmetCriterion {
+    /// 미식가의 '보는 눈' — 이 기준에 별을 많이 주는 사람.
+    var eyePhrase: String {
+        switch self {
+        case .ingredient: String(localized: "재료를 보는 눈", comment: "Gourmand: judges by ingredients")
+        case .technique: String(localized: "솜씨를 보는 눈", comment: "Gourmand: judges by cooking technique")
+        case .harmony: String(localized: "어울림을 보는 눈", comment: "Gourmand: judges by harmony of flavours")
+        case .personality: String(localized: "그 집만의 맛을 보는 눈", comment: "Gourmand: judges by a place's own character")
+        }
+    }
+}

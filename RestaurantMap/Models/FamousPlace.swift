@@ -50,8 +50,14 @@ struct FamousPlace: Codable, Identifiable, Hashable {
     let notes: [String: [String]]
     let signature: Text?
     let sources: [String]
+    /// 출처의 맛 설명이 가장 칭찬하는 미식 기준(재료 · 조리 · 조화 · 개성). 뚜렷하지 않으면 nil.
+    let eye: String?
 
     var taste: TastePoint { TastePoint(depth: depth, kick: kick) }
+    /// 이 집이 맞는 미식가 (→ Taste.swift `Gourmand`).
+    var gourmand: Gourmand {
+        Gourmand(taste: taste, families: Set([tasteFamily].compactMap { $0 }), eye: eye.flatMap(GourmetCriterion.init(rawValue:)))
+    }
     var displayName: String { name.display(localLanguage: language) }
     var cityName: String? { city?.localized }
     /// 같은 도시인지 가를 때 쓰는 이름.
@@ -118,6 +124,8 @@ enum FamousPlaces {
 struct FamousCity: Codable, Identifiable, Hashable {
     let slug: String
     let name: FamousPlace.Text
+    /// 나라 (ISO 3166 두 글자: KR · JP …).
+    let country: String?
     let language: String?
     let count: Int
     let latitude: Double
@@ -128,6 +136,39 @@ struct FamousCity: Codable, Identifiable, Hashable {
     var id: String { slug }
     var displayName: String { name.localized }
     var location: CLLocation { CLLocation(latitude: latitude, longitude: longitude) }
+}
+
+/// 나라별 추천에 쓰는 한 곳 — 모든 도시의 식당을 맛 · 계열 · 보는 눈만 담아 가볍게 (picks.json).
+/// 도시 파일을 다 받지 않고도 나라마다 나와 맞는 집을 고를 수 있다. 누르면 그 도시만 받아 자세히 연다.
+struct FamousPick: Codable, Identifiable, Hashable {
+    let id: String
+    let city: String
+    let country: String
+    let language: String?
+    let name: FamousPlace.Text
+    let family: String
+    let depth: Double
+    let kick: Double
+    let eye: String?
+
+    var displayName: String { name.display(localLanguage: language) }
+    var gourmand: Gourmand {
+        Gourmand(taste: TastePoint(depth: depth, kick: kick), families: Set([TasteFamily(rawValue: family)].compactMap { $0 }),
+                 eye: eye.flatMap(GourmetCriterion.init(rawValue:)))
+    }
+}
+
+/// 한 나라에서 나와 맞는 집들.
+struct CountryPicks: Identifiable {
+    let country: String
+    let picks: [FamousPick]
+    var id: String { country }
+
+    /// 그 나라 이름을 지금 언어로, 앞에 국기.
+    var title: String {
+        let flag = country.uppercased().unicodeScalars.compactMap { UnicodeScalar(127_397 + $0.value) }.map(String.init).joined()
+        return "\(flag) \(Locale.current.localizedString(forRegionCode: country) ?? country)"
+    }
 }
 
 /// 도시별 유명 식당을 필요할 때 내려받아 기기에 둔다.
@@ -144,6 +185,8 @@ final class FamousStore {
     private(set) var loading: Set<String> = []
     /// 불러온 모든 식당.
     private(set) var places: [FamousPlace] = []
+    /// 모든 도시의 식당, 가볍게 — 나라별 추천용 (picks.json).
+    private(set) var picks: [FamousPick] = []
 
     private static let base = URL(string: "https://m1zz.github.io/RestaurantMap/famous/")!
     /// 도시 한가운데에서 이 거리 안이면 그 도시로 친다.
@@ -153,6 +196,7 @@ final class FamousStore {
     private static let indexCheckedKey = "famous.indexChecked"
 
     private struct Index: Codable { let cities: [FamousCity] }
+    private struct Picks: Codable { let places: [FamousPick] }
     private struct File: Decodable { let places: [FamousPlace] }
 
     private let folder: URL
@@ -178,6 +222,9 @@ final class FamousStore {
             }
         }
         places = loaded.values.flatMap { $0 }
+        if let data = try? Data(contentsOf: file("picks")), let decoded = try? JSONDecoder().decode(Picks.self, from: data) {
+            picks = decoded.places
+        }
     }
 
     private func file(_ name: String) -> URL { folder.appendingPathComponent("\(name).json") }
@@ -189,6 +236,30 @@ final class FamousStore {
         places.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
     }
 
+    /// 나라마다 나와 가장 맞는 집 몇 곳. 내 나라를 먼저, 그다음은 가장 잘 맞는 집이 있는 나라부터.
+    func countryPicks(for me: Gourmand, perCountry: Int = 3) -> [CountryPicks] {
+        let home = Locale.current.region?.identifier
+        return Dictionary(grouping: picks, by: \.country)
+            .map { country, picks in
+                CountryPicks(country: country,
+                             picks: Array(picks.sorted { me.distance(to: $0.gourmand) < me.distance(to: $1.gourmand) }.prefix(perCountry)))
+            }
+            .sorted { a, b in
+                if (a.country == home) != (b.country == home) { return a.country == home }
+                let da = a.picks.first.map { me.distance(to: $0.gourmand) } ?? .infinity
+                let db = b.picks.first.map { me.distance(to: $0.gourmand) } ?? .infinity
+                return da < db
+            }
+    }
+
+    /// 추천에서 고른 집을 자세히 — 그 도시가 아직 없으면 받아 온다.
+    func place(for pick: FamousPick) async -> FamousPlace? {
+        if loaded[pick.city] == nil, let city = cities.first(where: { $0.slug == pick.city }) {
+            await load(city)
+        }
+        return loaded[pick.city]?.first { $0.id == pick.id }
+    }
+
     /// 도시 목록을 새로 받는다(여섯 시간에 한 번). 이미 불러온 도시의 자료가 바뀌었으면 다시 받는다.
     func refreshIndex(force: Bool = false) async {
         let checked = UserDefaults.standard.double(forKey: Self.indexCheckedKey)
@@ -198,6 +269,10 @@ final class FamousStore {
         UserDefaults.standard.set(Date().timeIntervalSince1970, forKey: Self.indexCheckedKey)
         cities = index.cities
         failed = []
+        if let data = await fetch("picks"), let decoded = try? JSONDecoder().decode(Picks.self, from: data) {
+            try? data.write(to: file("picks"), options: .atomic)
+            picks = decoded.places
+        }
         for city in index.cities where loaded[city.slug] != nil && stamps[city.slug] != city.updated {
             await load(city)
         }

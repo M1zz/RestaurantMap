@@ -1,5 +1,6 @@
 {
   "city": "sokcho",
+  "country": "KR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 38.2073219,
@@ -73,6 +74,7 @@
         "broth": 3.0
       },
       "confidence": "medium",
+      "eye": "personality",
       "signature": {
         "ko": "함흥냉면(명태회냉면)",
         "en": "Hamhung naengmyeon with spicy raw pollack",
@@ -311,6 +313,7 @@
         "acidity": 1.0
       },
       "confidence": "low",
+      "eye": "harmony",
       "signature": {
         "ko": "오징어쌀빵",
         "en": "Squid rice bread",
@@ -522,6 +525,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "signature": {
         "ko": "감자옹심이",
         "en": "Potato dumpling soup (gamja ongsimi)",

@@ -1,5 +1,6 @@
 {
   "city": "beijing",
+  "country": "CN",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 39.9042,
@@ -71,6 +72,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "물고기·해산물 요리로 이름났고, 그 맛은 담백하고 신선하며 연하고 바삭하다는 평이다.",
@@ -267,6 +269,7 @@
         "meatiness": 4
       },
       "confidence": "low",
+      "eye": "technique",
       "notes": {
         "ko": [
           "구운 소고기는 센 불에 구워 겉이 노릇하고 바삭하게 그을려, 씹으면 바삭 소리가 난다.",
@@ -484,6 +487,7 @@
         "acidity": 1.5
       },
       "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
           "나이라오는 섬세하고 여린 질감이다.",
@@ -698,6 +702,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "정통 화이양 요리를 내며, 그중 드렁허리(장어) 요리가 특히 뛰어나다는 평이다.",
@@ -893,6 +898,7 @@
         "meatiness": 4
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "국물은 맑은 물에 파·생강·구기자만 넣어, 고기 본맛으로 승부한다.",
@@ -1136,6 +1142,7 @@
         "meatiness": 4
       },
       "confidence": "low",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "양고기가 아주 신선하고 연하다.",
@@ -1350,6 +1357,7 @@
       "kick": 2,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "소고기 찐빵은 피가 폭신하고 얇으며, 고기 향이 진하고 육즙이 가득하다.",

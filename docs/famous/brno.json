@@ -1,5 +1,6 @@
 {
   "city": "brno",
+  "country": "CZ",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 49.1937844,
@@ -102,6 +103,7 @@
         "drinkAcidity": 2
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "가게에서 빚은 라거 · 스타우트 · 16도 반흑맥주 · 상면발효 밀맥주를 낸다.",
@@ -321,6 +323,7 @@
         "drinkAcidity": 1.5
       },
       "confidence": "low",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "탱크에서 따르는 필스너 우르켈은 예부터 널리 이름났고 지금도 품질이 높다.",
@@ -537,6 +540,7 @@
         "meatiness": 4
       },
       "confidence": "medium",
+      "eye": "technique",
       "notes": {
         "ko": [
           "브르노에서 필스너 우르켈이 가장 좋은 집으로 많이 꼽힌다.",

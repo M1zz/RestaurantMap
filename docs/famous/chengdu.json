@@ -1,5 +1,6 @@
 {
   "city": "chengdu",
+  "country": "CN",
   "researchedAt": "2026-12-05",
   "center": {
     "latitude": 30.6574,
@@ -45,6 +46,7 @@
       "kick": 4.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "마파두부",
         "en": "Mapo tofu",
@@ -262,6 +264,7 @@
         "noodleBite": 4.0
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "푸가이몐(넓적한 탕면)",
         "en": "Pugaimian (flat noodle soup)",
@@ -479,6 +482,7 @@
         "broth": 2.0
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "자장몐(다진 돼지고기 양념 비빔면)",
         "en": "Za jiang mian (noodles with minced pork sauce)",
@@ -694,6 +698,7 @@
       "kick": 4.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "향신료 국물에 데친 드렁허리",
         "en": "Swamp eel poached in spiced broth",
@@ -909,6 +914,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "양념 간장에 졸인 돼지 곱창 볶음",
         "en": "Braised fatty pork intestine",

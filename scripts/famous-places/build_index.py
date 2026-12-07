@@ -14,9 +14,9 @@ ROOT = os.path.join(HERE, "..", "..")
 DATA = os.path.join(ROOT, "docs", "famous")
 STARTER = os.path.join(ROOT, "RestaurantMap", "Resources", "FamousPlaces", "famous-starter.json")
 
-cities, starter = [], []
+cities, starter, picks = [], [], []
 for f in sorted(glob.glob(os.path.join(DATA, "*.json"))):
-    if os.path.basename(f) == "index.json":
+    if os.path.basename(f) in ("index.json", "picks.json"):
         continue
     d = json.load(open(f, encoding="utf-8"))
     places = d.get("places") or []
@@ -33,16 +33,28 @@ for f in sorted(glob.glob(os.path.join(DATA, "*.json"))):
     cities.append({
         "slug": d["city"],
         "name": places[0]["city"],
+        "country": d.get("country"),
         "language": Counter(p.get("language") or "en" for p in places).most_common(1)[0][0],
         "count": len(places),
         "latitude": round(lat, 4), "longitude": round(lon, 4),
         "updated": d.get("researchedAt", ""),
     })
+    # 나라별 추천용 가벼운 목록 — 이름은 현지어와 영어만(앱은 현지 언어 사용자에게만 현지 표기를 보인다)
+    for p in places:
+        lang = p.get("language") or "en"
+        picks.append({
+            "id": p["id"], "city": d["city"], "country": d.get("country"), "language": p.get("language"),
+            "name": {k: v for k, v in p["name"].items() if k in (lang, "en")},
+            "family": p["family"], "depth": p["depth"], "kick": p["kick"], "eye": p.get("eye"),
+        })
     rank = {"high": 0, "medium": 1, "low": 2}
     starter.append(min(places, key=lambda p: (rank.get(p.get("confidence"), 3), p.get("latitude") is None)))
 with open(os.path.join(DATA, "index.json"), "w", encoding="utf-8") as o:
     json.dump({"version": 1, "cities": cities}, o, ensure_ascii=False, indent=1); o.write("\n")
 print(f"index.json · {len(cities)}개 도시 · {sum(c['count'] for c in cities)}곳")
+with open(os.path.join(DATA, "picks.json"), "w", encoding="utf-8") as o:
+    json.dump({"version": 1, "places": picks}, o, ensure_ascii=False, separators=(",", ":")); o.write("\n")
+print(f"picks.json · {len(picks)}곳 · {os.path.getsize(os.path.join(DATA, 'picks.json')) // 1024}KB")
 if "--starter" in sys.argv:
     os.makedirs(os.path.dirname(STARTER), exist_ok=True)
     with open(STARTER, "w", encoding="utf-8") as o:

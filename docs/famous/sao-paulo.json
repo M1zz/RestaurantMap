@@ -1,5 +1,6 @@
 {
   "city": "sao-paulo",
+  "country": "BR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": -23.5505,
@@ -76,6 +77,7 @@
         "meatiness": 4.0
       },
       "confidence": "high",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "얇게 썬 모르타델라를 300~400g 쌓아 올려 빵 밖으로 넘칠 만큼 푸짐하다.",
@@ -295,6 +297,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "직접 기른 돼지를 머리부터 꼬리까지 써서 돼지고기 풍미가 진하게 깔린다.",
@@ -512,6 +515,7 @@
         "meatiness": 3.5
       },
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "프랑스빵에 얇게 썬 로스트비프와 둥글게 썬 토마토, 오이 피클을 넣는다.",
@@ -727,6 +731,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "ingredient",
       "notes": {
         "ko": [
           "특별히 고른 모차렐라 위에 신선한 토마토소스를 얹는다.",
@@ -942,6 +947,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "personality",
       "notes": {
         "ko": [
           "얇게 편 반죽을 석쇠에 올려 장작 화덕의 아래 불로 구워 바삭하다.",
@@ -1138,6 +1144,7 @@
         "meatiness": 4.0
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "폴페토네는 고기를 둥글넓적하게 빚어 치즈를 채우고 빵가루를 입혀 튀긴다.",
@@ -1333,6 +1340,7 @@
         "meatiness": 4.0
       },
       "confidence": "low",
+      "eye": null,
       "notes": {
         "ko": [
           "햇볕에 말린 소고기 카르니 지 소우를 통마늘 한 통과 작은 고추를 곁들여 낸다.",

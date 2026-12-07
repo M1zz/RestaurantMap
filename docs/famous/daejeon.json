@@ -1,5 +1,6 @@
 {
   "city": "daejeon",
+  "country": "KR",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 36.3505508,
@@ -75,6 +76,7 @@
         "heaviness": 3.5
       },
       "confidence": "low",
+      "eye": null,
       "signature": {
         "ko": "튀김소보로",
         "en": "Twigim soboro (fried streusel bun with red bean)",
@@ -269,6 +271,7 @@
         "noodleBite": 3.5
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "칼국수",
         "en": "Kalguksu",
@@ -486,6 +489,7 @@
         "noodleBite": 2.0
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "물냉면",
         "en": "Mul-naengmyeon (cold noodles in broth)",
@@ -699,6 +703,7 @@
       "kick": 1.5,
       "axes": {},
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "소한마리탕",
         "en": "Sohanmari-tang (rich beef bone soup with assorted cuts)",

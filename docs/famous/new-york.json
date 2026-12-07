@@ -1,5 +1,6 @@
 {
   "city": "new-york",
+  "country": "US",
   "researchedAt": "2026-12-04",
   "center": {
     "latitude": 40.7128,
@@ -75,6 +76,7 @@
         "meatiness": 4.5
       },
       "confidence": "high",
+      "eye": "technique",
       "notes": {
         "ko": [
           "오래 염장하고 훈연한 파스트라미라 짭짤하고 향신료 향이 진하다.",
@@ -289,6 +291,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": "harmony",
       "notes": {
         "ko": [
           "생선은 날것에 가깝거나 살짝만 익혀 맛이 깨끗하고 담백하다.",
@@ -505,6 +508,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "머튼 찹",
         "en": "Mutton chop",
@@ -721,6 +725,7 @@
         "aging": 3.5
       },
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "훈제 철갑상어",
         "en": "Smoked sturgeon",
@@ -934,6 +939,7 @@
       "kick": 2.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "피로기",
         "en": "Pierogi",
@@ -1147,6 +1153,7 @@
       "kick": 2.5,
       "axes": {},
       "confidence": "high",
+      "eye": "harmony",
       "signature": {
         "ko": "플레인 피자",
         "en": "Plain pie",
@@ -1363,6 +1370,7 @@
         "meatiness": 4.5
       },
       "confidence": "medium",
+      "eye": "technique",
       "signature": {
         "ko": "포터하우스 스테이크",
         "en": "Porterhouse steak",
@@ -1577,6 +1585,7 @@
       "kick": 3.0,
       "axes": {},
       "confidence": "medium",
+      "eye": null,
       "signature": {
         "ko": "라운드 피자 (치즈 · 바질)",
         "en": "Round pie (cheese and basil)",

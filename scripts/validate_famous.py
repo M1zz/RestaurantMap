@@ -80,7 +80,7 @@ def scale(where, field, v):
 
 
 ids, keys = {}, {}
-files = sorted(f for f in glob.glob(os.path.join(ROOT, "*.json")) if os.path.basename(f) != "index.json")
+files = sorted(f for f in glob.glob(os.path.join(ROOT, "*.json")) if os.path.basename(f) not in ("index.json", "picks.json"))
 total = 0
 for path in files:
     fname = os.path.basename(path)
@@ -132,6 +132,8 @@ for path in files:
             if fam in FAMILY_AXES and ax not in FAMILY_AXES[fam]:
                 err(where, f"axes.{ax} 는 {fam} 계열 축이 아님")
             scale(where, f"axes.{ax}", v)
+        if p.get("eye") not in (None, "ingredient", "technique", "harmony", "personality"):
+            err(where, f"eye 가 ingredient · technique · harmony · personality · null 중 하나가 아님: {p.get('eye')!r}")
         if p.get("confidence") not in ("high", "medium", "low"):
             err(where, f"confidence 가 high · medium · low 가 아님: {p.get('confidence')!r}")
         srcs = p.get("sources") or []
@@ -167,6 +169,8 @@ for path in files:
     slug = fname[:-len(".json")]
     if data.get("city") != slug:
         err(fname, f"city 가 파일 이름과 다름: {data.get('city')!r}")
+    if not (isinstance(data.get("country"), str) and len(data["country"]) == 2 and data["country"].isupper()):
+        err(fname, f"country 가 ISO 두 글자(KR · JP …)가 아님: {data.get('country')!r}")
     c = data.get("center")
     has_center = isinstance(c, dict) and isinstance(c.get("latitude"), (int, float)) and isinstance(c.get("longitude"), (int, float))
     if not has_center and not any(p.get("latitude") is not None for p in data.get("places", [])):
