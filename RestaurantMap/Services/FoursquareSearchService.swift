@@ -3,7 +3,10 @@ import MapKit
 import OSLog
 
 /// 한국 밖 검색 보강 — Apple 지도가 못 찾거나 결과가 적을 때만 Foursquare 에 묻는다.
-/// 약관상 받은 장소 정보는 캐시하지 않는다: 결과는 화면에 띄우고 버린다.
+/// 약관(종량제)에 맞춰 쓴다 — https://foursquare.com/legal/terms/apilicenseagreement
+///   · 받은 장소 정보는 저장하지 않는다: 저장할 때는 `storable` 이 Apple 지도 것으로 바꾼다.
+///   · 다른 데이터와 섞지 않는다: 결과는 Apple 결과와 따로 묶어 보인다.
+///   · Foursquare 자료가 보이는 화면(결과 목록 · 지도)에는 'Powered by Foursquare' 를 단다.
 /// 키는 레포에 두지 않는다. Config/Secrets.xcconfig → Info.plist (→ Config/App.xcconfig).
 enum FoursquareSearchService {
     private static let logger = Logger(subsystem: "com.Ysoup.restaurantmap", category: "Foursquare")
@@ -61,6 +64,38 @@ enum FoursquareSearchService {
             logger.error("Foursquare 실패: \(error.localizedDescription)")
             return []
         }
+    }
+
+    /// 고른 Foursquare 결과를 저장할 수 있는 것으로 바꾼다.
+    /// 종량제 약관은 장소 ID 말고는 저장(캐시)을 허락하지 않는다 — 이름 · 주소 · 좌표 · 전화는 남길 수 없다.
+    /// 그래서 Apple 지도에서 같은 집(150m 안, 이름이 겹침)을 찾아 그것을 쓰고, 없으면 그 자리의 Apple 주소에
+    /// 사용자가 친 검색어를 이름으로 붙인다. 어느 쪽이든 Foursquare 가 준 값은 남지 않는다.
+    static func storable(_ item: MKMapItem, query: String) async -> MKMapItem {
+        let spot = item.placemark.coordinate
+        let here = CLLocation(latitude: spot.latitude, longitude: spot.longitude)
+        let key = Self.key(item.name ?? query)
+
+        let request = MKLocalSearch.Request()
+        request.naturalLanguageQuery = item.name ?? query
+        request.resultTypes = .pointOfInterest
+        request.region = MKCoordinateRegion(center: spot, latitudinalMeters: 600, longitudinalMeters: 600)
+        let candidates = (try? await MKLocalSearch(request: request).start().mapItems) ?? []
+        let match = candidates
+            .filter { ($0.placemark.location?.distance(from: here) ?? .infinity) < 150 }
+            .filter { let other = Self.key($0.name ?? ""); return !other.isEmpty && (other.contains(key) || key.contains(other)) }
+            .min { ($0.placemark.location?.distance(from: here) ?? 0) < ($1.placemark.location?.distance(from: here) ?? 0) }
+        if let match { return match }
+
+        let address = try? await CLGeocoder().reverseGeocodeLocation(here).first
+        let fallback = MKMapItem(placemark: address.map(MKPlacemark.init(placemark:)) ?? MKPlacemark(coordinate: spot))
+        fallback.name = query
+        logger.info("Foursquare 결과를 Apple 지도에서 못 찾음 — 그 자리 주소 + 검색어로 저장")
+        return fallback
+    }
+
+    /// 이름 견주기용: 소문자, 글자와 숫자만.
+    private static func key(_ name: String) -> String {
+        String(name.lowercased().unicodeScalars.filter(CharacterSet.alphanumerics.contains).map(Character.init))
     }
 
     private static func item(_ place: Response.Place) -> MKMapItem? {

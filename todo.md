@@ -12,9 +12,10 @@
 - [x] Foursquare 검색 보강(`FoursquareSearchService`): Apple 결과가 3개 미만일 때만 · 한국 밖에서만 묻고, 결과는 저장하지 않는다. 결과 목록에 'Powered by Foursquare'
 - [x] 새 '여정' 탭을 맨 앞에(`JourneyView`): 숫자 셋 · 기록하기(지도 검색을 연다) · 최근 발자취 · 단골이 되어 가는 집 · 가볼 곳
 - [x] 여정 화면(빈 상태)을 시뮬레이터에서 확인. 기록이 있는 상태 · 돋보기 검색은 기기에서 확인할 것
-- [ ] Foursquare 로 찾은 집을 저장하면 이름 · 주소가 기록에 남는다 — 약관(캐시 금지)에 걸리는지 확인. 걸리면 저장 때 Apple 지도 정보로 바꿔 넣기
+- [x] Foursquare 약관 확인(2026-12-07, EULA 2.1 · 2.2 · AUP IV): 종량제는 장소 ID 말고 저장 금지 · 다른 데이터와 섞기 금지 · 자료가 보이는 모든 화면에 출처. → 저장할 때 `FoursquareSearchService.storable` 이 Apple 지도의 같은 집(150m · 이름 겹침)으로 바꾸고, 없으면 그 자리 Apple 주소 + 검색어. 결과 목록은 Apple · Foursquare 묶음을 나누고, 지도에도 'Powered by Foursquare'
 - [ ] 개인정보 처리방침: 검색어와 지도 위치가 Foursquare 로 간다는 것 추가 (GitHub Pages 수신과 함께)
-- [ ] 출시 빌드(Xcode Cloud 등)에 FOURSQUARE_SERVICE_KEY 넣기 — 지금은 이 Mac 의 Secrets.xcconfig 에만 있다
+- [x] FOURSQUARE_SERVICE_KEY 를 이 Mac 의 Secrets.xcconfig 에 다시 넣음(2026-12-07, 한때 빠져 빌드에 비어 있었다). DeployBar 가 이 Mac 에서 빌드하므로 출시판에도 들어간다
+- [ ] Foursquare 콘솔에서 월 사용 한도(spending cap) 걸기 — 키가 앱 안에 있어 새어 나갈 수 있다
 - [ ] 기기에서 확인: 돋보기 검색 · 해외 주변 식당 핀 · 유명 식당 리본 핀
 
 ## 유명 식당 여섯 줄로 동시에 모으기 (2026-12-04)

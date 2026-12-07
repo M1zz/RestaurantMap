@@ -130,8 +130,10 @@ struct MapView: View {
     @FocusState private var searchFocused: Bool
     @State private var searchResults: [MKMapItem] = []
     @State private var isSearchingManual = false
-    /// 지금 검색 결과에 Foursquare 에서 온 것이 섞여 있다 — 출처를 밝혀야 한다.
-    @State private var resultsIncludeFoursquare = false
+    /// Foursquare 에서 온 결과 — 약관상 Apple 결과와 섞지 않고 따로 둔다 (→ FoursquareSearchService).
+    @State private var foursquareResults: [MKMapItem] = []
+    /// Foursquare 결과를 저장할 때 Apple 지도에서 못 찾으면 이름으로 쓴다 (사용자가 친 말).
+    @State private var lastSearchQuery = ""
     @State private var selectedMapItem: MKMapItem?
     @State private var selectedPOI: MKMapItem?
     @State private var showingPOIDetail = false
@@ -403,7 +405,7 @@ struct MapView: View {
             .sheet(isPresented: $isSearchingManual) {
                 SearchResultsView(
                     searchResults: searchResults,
-                    showsFoursquareCredit: resultsIncludeFoursquare,
+                    foursquareResults: foursquareResults,
                     onSelect: { mapItem in
                         selectSearchResult(mapItem)
                     },
@@ -413,6 +415,7 @@ struct MapView: View {
                     onDismiss: {
                         isSearchingManual = false
                         searchResults = []
+                        foursquareResults = []
                     }
                 )
                 .presentationDetents([.medium, .large])
@@ -560,7 +563,7 @@ struct MapView: View {
                     }
                 }
 
-                ForEach(searchResults, id: \.self) { item in
+                ForEach(searchResults + foursquareResults, id: \.self) { item in
                     if let coord = item.placemark.location?.coordinate, coord.isMappable {
                         Annotation(item.name ?? String(localized: "장소"), coordinate: coord) {
                             SearchResultPinView(mapItem: item) {
@@ -593,6 +596,14 @@ struct MapView: View {
         .mapControls {
             MapUserLocationButton()
             MapCompass()
+        }
+        // Foursquare 핀이 지도에 있으면 지도에도 출처를 단다 (약관: 자료가 보이는 모든 화면)
+        .overlay(alignment: .bottomLeading) {
+            if !foursquareResults.isEmpty {
+                FoursquareCredit()
+                    .padding(.leading, 12)
+                    .padding(.bottom, 28)
+            }
         }
         .onMapCameraChange(frequency: .onEnd) { context in
             logger.info("📍 지도 카메라 변경 감지 - 중심: \(context.region.center.latitude), \(context.region.center.longitude)")
@@ -716,7 +727,7 @@ struct MapView: View {
                 .filter { $0.placemark.coordinate.isMappable }
                 .sorted { ($0.placemark.location?.distance(from: here) ?? .infinity) < ($1.placemark.location?.distance(from: here) ?? .infinity) }
             searchResults = Array(items.prefix(40))
-            resultsIncludeFoursquare = false
+            foursquareResults = []
             logger.info("주변 식당(Apple): \(searchResults.count)개")
             if searchResults.isEmpty {
                 errorMessage = String(localized: "주변에서 식당을 찾지 못했어요.\n\n지도를 옮기거나 이름으로 검색해 보세요.", comment: "Nearby restaurants: nothing found outside Korea")
@@ -810,32 +821,31 @@ struct MapView: View {
                 logger.error("검색 실패: \(error.localizedDescription)")
             }
 
-            var fromFoursquare = false
+            var more: [MKMapItem] = []
             let outsideKorea = near.map { !KakaoLocalSearchService.covers($0) } ?? true
             if items.count < 3, FoursquareSearchService.isAvailable, anywhere || outsideKorea {
                 let known = Set(items.compactMap { $0.name?.lowercased() })
-                let more = await FoursquareSearchService.search(searchText, near: near)
+                more = await FoursquareSearchService.search(searchText, near: near)
                     .filter { !known.contains(($0.name ?? "").lowercased()) }
-                fromFoursquare = !more.isEmpty
-                items += more
             }
 
-            if items.isEmpty, let failure {
+            if items.isEmpty, more.isEmpty, let failure {
                 errorMessage = String(localized: "검색 실패\n\n\(failure.localizedDescription)\n\n인터넷 연결을 확인하거나\n다른 키워드로 시도해주세요.")
                 showingError = true
                 return
             }
             searchResults = items
-            resultsIncludeFoursquare = fromFoursquare
-            logger.info("검색 결과: \(items.count)개")
-            guard !items.isEmpty else {
+            foursquareResults = more
+            lastSearchQuery = searchText
+            logger.info("검색 결과: Apple \(items.count)개 · Foursquare \(more.count)개")
+            guard !items.isEmpty || !more.isEmpty else {
                 errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
                 showingError = true
                 return
             }
             isSearchingManual = true
             // 첫 번째 결과로 지도 이동
-            if let first = items.first(where: \.placemark.coordinate.isMappable) {
+            if let first = (items + more).first(where: \.placemark.coordinate.isMappable) {
                 withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.5)) {
                     position = .region(MKCoordinateRegion(
                         center: first.placemark.coordinate,
@@ -849,6 +859,20 @@ struct MapView: View {
     private func selectSearchResult(_ mapItem: MKMapItem) {
         logger.info("검색 결과 선택: \(mapItem.name ?? "이름 없음")")
 
+        // Foursquare 결과는 그대로 저장할 수 없다 — Apple 지도의 같은 집으로 바꾼 뒤 연다
+        if foursquareResults.contains(mapItem) {
+            let query = lastSearchQuery
+            Task { @MainActor in
+                let storable = await FoursquareSearchService.storable(mapItem, query: query)
+                foursquareResults = []
+                openAddSheet(for: storable)
+            }
+            return
+        }
+        openAddSheet(for: mapItem)
+    }
+
+    private func openAddSheet(for mapItem: MKMapItem) {
         // 좌표를 쓸 수 없는 결과면 지도는 그대로 두고 추가 화면만 연다 (추가 화면이 기본 위치에서 시작한다)
         let coordinate = mapItem.placemark.coordinate
         if coordinate.isMappable {
@@ -1142,8 +1166,8 @@ extension Restaurant {
 // MARK: - SearchResultsView
 struct SearchResultsView: View {
     let searchResults: [MKMapItem]
-    /// Foursquare 에서 온 결과가 섞였으면 출처를 밝힌다 (Foursquare 이용 조건).
-    var showsFoursquareCredit = false
+    /// Foursquare 에서 온 결과 — 약관상 Apple 결과와 섞지 않고 따로 묶고 출처를 단다.
+    var foursquareResults: [MKMapItem] = []
     let onSelect: (MKMapItem) -> Void
     let onViewOnMap: () -> Void
     let onDismiss: () -> Void
@@ -1185,49 +1209,64 @@ struct SearchResultsView: View {
 
                 Divider()
 
-                // 검색 결과 리스트
-                List(searchResults, id: \.self) { item in
-                    Button {
-                        onSelect(item)
-                    } label: {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(item.name ?? String(localized: "이름 없음"))
-                                .font(.headline)
-                                .foregroundStyle(.primary)
-
-                            if let address = item.placemark.title {
-                                Text(address)
-                                    .font(.subheadline)
-                                    .foregroundStyle(.secondary)
-                            }
-
-                            if let category = item.pointOfInterestCategory?.rawValue {
-                                Text(POICategoryMapper.displayName(category))
-                                    .font(.caption)
-                                    .padding(.horizontal, 8)
-                                    .padding(.vertical, 2)
-                                    .background(.chip)
-                                    .foregroundStyle(.subInk)
-                                    .clipShape(Capsule())
-                            }
+                // 검색 결과 리스트 — Apple 결과와 Foursquare 결과는 따로 묶는다
+                List {
+                    Section {
+                        ForEach(searchResults, id: \.self, content: row)
+                    }
+                    if !foursquareResults.isEmpty {
+                        Section {
+                            ForEach(foursquareResults, id: \.self, content: row)
+                        } header: {
+                            FoursquareCredit()
                         }
-                        .padding(.vertical, 4)
                     }
                 }
             }
-            .safeAreaInset(edge: .bottom) {
-                if showsFoursquareCredit {
-                    Text(verbatim: "Powered by Foursquare")
-                        .font(.body)
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 8)
-                        .background(.bar)
-                }
-            }
-            .navigationTitle("검색 결과 \(searchResults.count)개")
+            .navigationTitle("검색 결과 \(searchResults.count + foursquareResults.count)개")
             .inlineNavigationTitle()
         }
+    }
+
+    private func row(_ item: MKMapItem) -> some View {
+        Button {
+            onSelect(item)
+        } label: {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(item.name ?? String(localized: "이름 없음"))
+                    .font(.headline)
+                    .foregroundStyle(.primary)
+
+                if let address = item.placemark.title {
+                    Text(address)
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+
+                if let category = item.pointOfInterestCategory?.rawValue {
+                    Text(POICategoryMapper.displayName(category))
+                        .font(.caption)
+                        .padding(.horizontal, 8)
+                        .padding(.vertical, 2)
+                        .background(.chip)
+                        .foregroundStyle(.subInk)
+                        .clipShape(Capsule())
+                }
+            }
+            .padding(.vertical, 4)
+        }
+    }
+}
+
+/// Foursquare 출처 표시 — 결과 목록 묶음 머리와 지도 위에 단다 (약관 2.2: 자료가 보이는 모든 화면).
+struct FoursquareCredit: View {
+    var body: some View {
+        Text(verbatim: "Powered by Foursquare")
+            .font(.caption.weight(.semibold))
+            .foregroundStyle(.secondary)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 4)
+            .background(.regularMaterial, in: Capsule())
     }
 }
 
