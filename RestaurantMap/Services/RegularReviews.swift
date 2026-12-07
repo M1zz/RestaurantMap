@@ -86,7 +86,8 @@ final class RegularReviews {
     @ObservationIgnored private var cursor: CKQueryOperation.Cursor?
     @ObservationIgnored private let defaults = UserDefaults.standard
     @ObservationIgnored private let logger = Logger(subsystem: "com.restaurantmap", category: "RegularReviews")
-    @ObservationIgnored private let container = CKContainer(identifier: RestaurantMapApp.cloudContainer)
+    /// 처음 쓸 때 만든다 — 후기 탭은 실행하자마자 만들어지는데, 그때 메인 스레드에서 컨테이너를 열면 시동이 늦어 워치독에 걸린다.
+    @ObservationIgnored private lazy var container = CKContainer(identifier: RestaurantMapApp.cloudContainer)
     private var database: CKDatabase { container.publicCloudDatabase }
 
     private enum Key {

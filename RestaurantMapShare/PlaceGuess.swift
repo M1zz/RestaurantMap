@@ -127,7 +127,8 @@ struct PlaceGuess: Equatable {
 
     /// 인스타가 붙이는 머리('OO on Instagram: "…"' · '좋아요 12개, 댓글 3개 - OO: "…"')를 걷고 본문만.
     private static func caption(_ text: String) -> String {
-        guard let open = text.range(of: ": \""), text.hasSuffix("\""),
+        // 끝 따옴표가 여는 따옴표 자신이면(글이 `: "` 로 끝나면) 본문이 없다 — 범위가 뒤집혀 죽지 않게 거른다.
+        guard let open = text.range(of: ": \""), text.hasSuffix("\""), open.upperBound < text.endIndex,
               text[..<open.lowerBound].count < 120 else { return text }
         return String(text[open.upperBound..<text.index(before: text.endIndex)])
     }
