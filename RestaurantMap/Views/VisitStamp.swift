@@ -6,7 +6,7 @@
 //  지도 핀 · 도장첩 줄 · 식당 자세히가 모두 이 도장 하나를 쓴다.
 //
 //   · 인생 맛집    간장색 원 + 붉은 테 + 가운데 노란 별
-//   · 다녀온 곳    카드색 원 + 붉은 테 + 다녀온 횟수
+//   · 다녀온 곳    카드색 원 + 붉은 테 + 다녀온 횟수 (한 번 간 집은 숫자 대신 체크 — 횟수는 다시 간 날부터 뜻이 있다)
 //   · 가볼 곳      회색 테 + 책갈피
 //
 //  색은 에셋(Stamp · StampText · Star · StarText · Soy · Cream · Paper · Card · Chip · Ink · SubInk · StampRing)에 있고
@@ -41,9 +41,15 @@ struct VisitStamp: View {
             } else {
                 Circle().fill(.card)
                 Circle().strokeBorder(.stampText, lineWidth: max(size * 0.08, 2))
-                Text(verbatim: days > 99 ? "99+" : "\(days)")
-                    .font(.system(size: size * (days > 99 ? 0.3 : days > 9 ? 0.38 : 0.46), weight: .heavy, design: .rounded))
-                    .foregroundStyle(.stampText)
+                if days <= 1 {
+                    Image(systemName: "checkmark")
+                        .font(.system(size: size * 0.4, weight: .heavy))
+                        .foregroundStyle(.stampText)
+                } else {
+                    Text(verbatim: days > 99 ? "99+" : "\(days)")
+                        .font(.system(size: size * (days > 99 ? 0.3 : days > 9 ? 0.38 : 0.46), weight: .heavy, design: .rounded))
+                        .foregroundStyle(.stampText)
+                }
             }
         }
         .frame(width: size, height: size)
@@ -51,10 +57,11 @@ struct VisitStamp: View {
         .accessibilityLabel(Text(verbatim: label))
     }
 
-    /// VoiceOver 가 읽는 말: "인생 맛집" · "3회" · "가볼 곳".
+    /// VoiceOver 가 읽는 말: "인생 맛집" · "3회" · "가본 곳"(한 번) · "가볼 곳".
     private var label: String {
         if isWishlist { return RestaurantListType.wishlist.displayName }
         if isLifetime { return RegularLevel.lifetime.title }
+        if days <= 1 { return RegularLevel.none.title }
         return String(localized: "\(days)회")
     }
 }

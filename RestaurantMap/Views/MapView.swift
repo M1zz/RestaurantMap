@@ -1033,7 +1033,7 @@ struct RestaurantPinView: View {
     }
 
     private var pin: some View {
-        // 지도 핀도 도장이다 (→ VisitStamp.swift). 숫자는 다녀온 횟수, 별은 인생 맛집, 빈 테는 가볼 곳.
+        // 지도 핀도 도장이다 (→ VisitStamp.swift). 숫자는 다녀온 횟수(한 번은 체크), 별은 인생 맛집, 빈 테는 가볼 곳.
         VisitStamp(restaurant: restaurant, size: 40)
             .overlay { if isFocused { Circle().strokeBorder(.ink, lineWidth: 3).padding(-4) } }
             .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
@@ -1122,7 +1122,10 @@ extension Restaurant {
             return [RestaurantListType.wishlist.displayName, foodCategory.localizedName].joined(separator: " · ")
         }
         let regular = regular
-        var parts = [regular.title, String(localized: "도장 \(regular.days)개", comment: "Number of stamps (visits on different days) at a restaurant")]
+        var parts = [regular.title]
+        if regular.days > 1 {
+            parts.append(String(localized: "도장 \(regular.days)개", comment: "Number of stamps (visits on different days) at a restaurant"))
+        }
         if let rank { parts.append(String(localized: "나의 미슐랭 \(rank)위")) }
         return parts.joined(separator: " · ")
     }

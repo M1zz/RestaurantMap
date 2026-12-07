@@ -762,7 +762,7 @@ struct RestaurantRow: View {
             // 한때 단골은 오른쪽 딱지가 말한다
             if !regular.isLapsed { parts.append(regular.title) }
         } else if !restaurant.isWishlist {
-            parts.append(String(localized: "\(regular.days)회"))
+            parts.append(regular.days <= 1 ? regular.title : String(localized: "\(regular.days)회"))
         }
         return parts.joined(separator: ", ")
     }
@@ -794,7 +794,7 @@ struct RestaurantRow: View {
         .accessibilityValue(rank.map { Text("나의 미슐랭 \($0)위") } ?? Text(verbatim: ""))
     }
 
-    /// "인생 맛집 · 9회" · "단골 · 8회" · "1번 더 가면 단골이에요" · 가볼 곳은 음식 종류.
+    /// "인생 맛집 · 9회" · "단골 · 8회" · "1번 더 가면 단골이에요" · 한 번 간 집은 "가본 곳" · 가볼 곳은 음식 종류.
     static func line(_ restaurant: Restaurant, _ regular: Regular) -> String {
         if restaurant.isWishlist && (restaurant.visits ?? []).isEmpty {
             return restaurant.foodCategory.localizedName
@@ -802,6 +802,7 @@ struct RestaurantRow: View {
         if regular.level >= .regular {
             return [regular.title, String(localized: "\(regular.days)회")].joined(separator: " · ")
         }
+        if regular.days <= 1 { return regular.title }
         let left = Regular.regularDays - regular.days
         return String(localized: "\(left)번 더 가면 단골이에요", comment: "Hint: N more visits to become a regular")
     }
