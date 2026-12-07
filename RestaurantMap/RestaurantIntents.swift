@@ -7,6 +7,8 @@
 //  - Spotlight: 식당마다 이름 · 주소 · 종류 · 별점과 위치를 싣는다(iOS 18+). 누르면 그 식당이 열린다.
 //  - "인생맛집 근처 맛집": 지금 있는 곳에서 가까운 내 맛집을 알려 준다.
 //  - "인생맛집 가볼 곳": 가볼 곳으로 담아 둔 식당을 보여 준다.
+//  - "인생맛집에 <식당> 방문 기록해줘": 별점 · 먹은 메뉴 · 메모와 함께 방문을 남긴다(앱을 열지 않는다).
+//  - "인생맛집에서 <식당> 언제 갔었지": 몇 번 갔는지와 마지막 방문 날을 말하고 그 날짜를 돌려준다.
 //
 //  SwiftData 모델은 고유 문자열 id 가 없어 PersistentIdentifier 를 문자열로 바꿔 쓴다.
 //
@@ -14,7 +16,9 @@
 import AppIntents
 import CoreLocation
 import CoreSpotlight
+import CoreTransferable
 import Foundation
+import LeeoKit
 import SwiftData
 
 // MARK: - 앱 화면으로 넘기는 요청
@@ -103,11 +107,20 @@ struct RestaurantStore: Sendable {
 
 enum RestaurantIntentError: Error, CustomLocalizedStringResourceConvertible {
     case storeUnavailable
+    case restaurantNotFound
+    case saveFailed
+    case noVisits(String)
 
     var localizedStringResource: LocalizedStringResource {
         switch self {
         case .storeUnavailable:
             LocalizedStringResource("기록을 열지 못했어요")
+        case .restaurantNotFound:
+            LocalizedStringResource("그 식당을 찾지 못했어요.", comment: "Siri: the chosen restaurant no longer exists")
+        case .saveFailed:
+            LocalizedStringResource("기록을 저장하지 못했어요. 다시 시도해 주세요.", comment: "Siri: saving a visit failed")
+        case .noVisits(let name):
+            LocalizedStringResource("\(name)에는 아직 방문 기록이 없어요.", comment: "Siri: restaurant has no visits. Argument is the restaurant name")
         }
     }
 }
@@ -141,6 +154,13 @@ struct RestaurantEntity: AppEntity {
         rating = restaurant.rating
         latitude = restaurant.latitude
         longitude = restaurant.longitude
+    }
+}
+
+/// 단축어에서 글을 받는 동작으로 넘기면 이름과 주소가 간다(지도 · 메시지 · 메모로 이어진다).
+extension RestaurantEntity: Transferable {
+    static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation { $0.address.isEmpty ? $0.name : "\($0.name)\n\($0.address)" }
     }
 }
 
@@ -230,6 +250,107 @@ struct WishlistIntent: AppIntent {
     }
 }
 
+/// 다녀온 식당에 방문을 남긴다. 방문 기록 화면의 '저장' 과 같은 일을 한다(별점 · 메뉴 · 메모만).
+struct LogVisitIntent: AppIntent {
+    static let title = LocalizedStringResource("방문 기록 남기기", comment: "Siri: log a visit to a saved restaurant")
+    static let description = IntentDescription(
+        LocalizedStringResource("저장한 식당에 다녀온 기록을 별점 · 먹은 메뉴 · 메모와 함께 남깁니다.", comment: "Siri: log visit description")
+    )
+
+    @Parameter(title: LocalizedStringResource("맛집", comment: "Siri: restaurant parameter"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("어느 식당에 다녀왔어요?", comment: "Siri: ask which restaurant")))
+    var restaurant: RestaurantEntity
+
+    @Parameter(title: LocalizedStringResource("별점", comment: "Siri: star rating parameter"),
+               description: LocalizedStringResource("1에서 5까지", comment: "Siri: rating range"),
+               inclusiveRange: (1, 5))
+    var rating: Int?
+
+    @Parameter(title: LocalizedStringResource("먹은 메뉴", comment: "Siri: menu eaten parameter"))
+    var menu: String?
+
+    @Parameter(title: LocalizedStringResource("메모", comment: "Siri: note parameter"))
+    var notes: String?
+
+    @Parameter(title: LocalizedStringResource("방문 날짜", comment: "Siri: visit date parameter"),
+               description: LocalizedStringResource("비워 두면 지금", comment: "Siri: date defaults to now"))
+    var date: Date?
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$restaurant)에 방문 기록 남기기") {
+            \.$rating
+            \.$menu
+            \.$notes
+            \.$date
+        }
+    }
+
+    @Dependency private var store: RestaurantStore
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<RestaurantEntity> & ProvidesDialog {
+        // 화면과 같은 컨텍스트에 넣는다 — 지도 · 목록이 바로 새 방문을 본다.
+        let context = try store.container().mainContext
+        guard let place = RestaurantLibrary.restaurant(restaurant.id, in: context) else {
+            throw RestaurantIntentError.restaurantNotFound
+        }
+        let visit = Visit(restaurant: place, visitDate: date ?? .now, notes: notes ?? "", rating: rating ?? 0)
+        if let eaten = place.menu(named: menu ?? "", in: context) {
+            visit.menu = eaten
+            visit.menuItem = eaten.name
+        }
+        context.insert(visit)
+        // 가볼 곳이던 집에 다녀왔으면 가본 곳으로 옮긴다(사진으로 가져올 때와 같다).
+        if place.isWishlist { place.isWishlist = false }
+        do {
+            try context.save()
+        } catch {
+            context.rollback()
+            throw RestaurantIntentError.saveFailed
+        }
+        LeeoAnalyticsCenter.track(.custom(name: "visit_saved", parameters: [:]))
+        Task { await RegularReviews.shared.refreshSnapshot(for: place) }
+
+        let times = String(localized: "visit.count", defaultValue: "\(place.visitCount)번", comment: "How many times (cardinal). Argument is the count")
+        return .result(
+            value: RestaurantEntity(place),
+            dialog: IntentDialog(LocalizedStringResource("\(place.name) 방문을 남겼어요. 지금까지 \(times) 갔어요.", comment: "Siri: visit logged. Arguments: name, times text"))
+        )
+    }
+}
+
+/// 몇 번 갔는지, 마지막으로 언제 갔는지. 마지막 방문 날을 돌려준다(캘린더 · 미리 알림으로 이어진다).
+struct LastVisitIntent: AppIntent {
+    static let title = LocalizedStringResource("마지막 방문", comment: "Siri: when did I last visit a restaurant")
+    static let description = IntentDescription(
+        LocalizedStringResource("저장한 식당에 몇 번 갔는지와 마지막으로 간 날을 알려 줍니다.", comment: "Siri: last visit description")
+    )
+
+    @Parameter(title: LocalizedStringResource("맛집", comment: "Siri: restaurant parameter"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("어느 식당이요?", comment: "Siri: ask which restaurant (short)")))
+    var restaurant: RestaurantEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$restaurant)의 마지막 방문")
+    }
+
+    @Dependency private var store: RestaurantStore
+
+    func perform() async throws -> some IntentResult & ReturnsValue<Date> & ProvidesDialog {
+        let found = try RestaurantLibrary.read(in: store.container()) { all in
+            all.first { $0.persistentModelID.intentID == restaurant.id }.map { ($0.name, $0.visitCount, $0.lastVisitDate) }
+        }
+        guard let (name, count, last) = found else { throw RestaurantIntentError.restaurantNotFound }
+        guard let last else { throw RestaurantIntentError.noVisits(name) }
+        let times = String(localized: "visit.count", defaultValue: "\(count)번", comment: "How many times (cardinal). Argument is the count")
+        let day = RestaurantLibrary.dayText(last)
+        return .result(
+            value: last,
+            dialog: IntentDialog(LocalizedStringResource("\(name)에는 \(times) 갔어요. 마지막 방문은 \(day)이었어요.", comment: "Siri: visit history. Arguments: name, times text, date"))
+        )
+    }
+}
+
 /// 식당을 연다. Spotlight · Siri 결과를 누르면 여기로 온다.
 struct OpenRestaurantIntent: OpenIntent {
     static let title = LocalizedStringResource("맛집 열기", comment: "Siri/Spotlight: open a saved restaurant")
@@ -272,6 +393,26 @@ struct RestaurantMapShortcuts: AppShortcutsProvider {
             shortTitle: "Places to Try",
             systemImageName: "bookmark"
         )
+        AppShortcut(
+            intent: LogVisitIntent(),
+            phrases: [
+                "Log a visit to \(\.$restaurant) in \(.applicationName)",
+                "Add my visit to \(\.$restaurant) in \(.applicationName)",
+                "Log a visit in \(.applicationName)"
+            ],
+            shortTitle: "Log a Visit",
+            systemImageName: "fork.knife"
+        )
+        AppShortcut(
+            intent: LastVisitIntent(),
+            phrases: [
+                "When did I last go to \(\.$restaurant) in \(.applicationName)",
+                "How many times have I been to \(\.$restaurant) in \(.applicationName)",
+                "When was my last visit in \(.applicationName)"
+            ],
+            shortTitle: "Last Visit",
+            systemImageName: "clock.arrow.circlepath"
+        )
     }
 }
 
@@ -287,6 +428,22 @@ enum RestaurantLibrary {
         return withExtendedLifetime(context) { body(all) }
     }
 
+    /// 인텐트가 고른 식당을 이 컨텍스트에서 다시 찾는다. 지워졌으면 nil.
+    @MainActor
+    static func restaurant(_ intentID: String, in context: ModelContext) -> Restaurant? {
+        guard let id = PersistentIdentifier(intentID: intentID) else { return nil }
+        var descriptor = FetchDescriptor<Restaurant>(predicate: #Predicate { $0.persistentModelID == id })
+        descriptor.fetchLimit = 1
+        return try? context.fetch(descriptor).first
+    }
+
+    /// Siri 가 말할 날짜: "11월 14일", 올해가 아니면 "2025년 11월 14일".
+    static func dayText(_ date: Date, now: Date = .now, calendar: Calendar = .current) -> String {
+        calendar.isDate(date, equalTo: now, toGranularity: .year)
+            ? date.formatted(.dateTime.month(.wide).day())
+            : date.formatted(.dateTime.year().month(.wide).day())
+    }
+
     /// Spotlight 에 싣는 식당을 지금 것에 맞춘다. 앱을 열 때와 뒤로 보낼 때 부른다.
     static func reindex(_ container: ModelContainer) async {
         guard #available(iOS 18.0, *) else { return }
@@ -294,5 +451,7 @@ enum RestaurantLibrary {
         let index = CSSearchableIndex.default()
         try? await index.deleteAppEntities(ofType: RestaurantEntity.self)
         try? await index.indexAppEntities(entities)
+        // Siri 문구의 '<식당>' 자리에 들어갈 이름을 지금 식당들로 바꾼다.
+        RestaurantMapShortcuts.updateAppShortcutParameters()
     }
 }

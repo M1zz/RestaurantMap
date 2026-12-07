@@ -80,3 +80,16 @@ final class MenuItem {
         return formatter.string(from: NSNumber(value: price)) ?? "\(price)"
     }
 }
+
+extension Restaurant {
+    /// 먹은 메뉴 이름에 맞는 메뉴. 같은 이름이 있으면 그것을, 없으면 새로 만들어 넣는다.
+    /// 방문 기록 화면과 Siri '방문 기록 남기기' 가 같이 쓴다. 이름이 비면 nil.
+    func menu(named raw: String, in context: ModelContext) -> MenuItem? {
+        let name = raw.trimmingCharacters(in: .whitespaces)
+        guard !name.isEmpty else { return nil }
+        if let existing = menus?.first(where: { $0.name == name }) { return existing }
+        let created = MenuItem(name: name, restaurant: self)
+        context.insert(created)
+        return created
+    }
+}

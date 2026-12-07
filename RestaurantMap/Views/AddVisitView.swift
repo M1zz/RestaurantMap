@@ -227,31 +227,10 @@ struct AddVisitView: View {
         if let selectedMenu = selectedMenu {
             visit.menu = selectedMenu
             visit.menuItem = selectedMenu.name // 하위 호환용
-        } else if !menuItem.trimmingCharacters(in: .whitespaces).isEmpty {
-            // 직접 입력한 메뉴 처리
-            let trimmedMenuName = menuItem.trimmingCharacters(in: .whitespaces)
-
-            // 같은 이름의 메뉴가 이미 존재하는지 확인
-            if let existingMenu = restaurant.menus?.first(where: { $0.name == trimmedMenuName }) {
-                // 이미 존재하면 해당 메뉴 사용
-                logger.info("  - 기존 메뉴 사용: \(existingMenu.name)")
-                visit.menu = existingMenu
-                visit.menuItem = existingMenu.name
-            } else {
-                // 새로운 메뉴 자동 생성
-                let newMenuItem = MenuItem(
-                    name: trimmedMenuName,
-                    price: nil,
-                    menuDescription: "",
-                    isSignature: false,
-                    restaurant: restaurant
-                )
-                modelContext.insert(newMenuItem)
-                logger.info("  - 새 메뉴 자동 생성: \(trimmedMenuName)")
-
-                visit.menu = newMenuItem
-                visit.menuItem = trimmedMenuName
-            }
+        } else if let menu = restaurant.menu(named: menuItem, in: modelContext) {
+            // 직접 입력한 메뉴: 같은 이름이 있으면 그 메뉴, 없으면 새로 만든다
+            visit.menu = menu
+            visit.menuItem = menu.name
         }
 
         if let wouldOrderAgain, let menu = visit.menu {
