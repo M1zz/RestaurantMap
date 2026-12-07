@@ -83,7 +83,7 @@ enum FoldTabs {
             .init(value: 4, title: String(localized: "여정"), symbol: "book.pages"),
             .init(value: 0, title: String(localized: "지도"), symbol: "map"),
             .init(value: 1, title: String(localized: "목록"), symbol: "list.bullet"),
-        ] + (isPrivate ? [] : [.init(value: 2, title: String(localized: "단골 후기"), symbol: "heart.text.square")])
+        ] + (isPrivate ? [] : [.init(value: 2, title: String(localized: "후기", comment: "Tab title: reviews by regulars (keep it short)"), symbol: "heart.text.square")])
     }
 }
 #endif

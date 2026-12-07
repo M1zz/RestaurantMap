@@ -62,7 +62,7 @@ struct ContentView: View {
             if !newDesign && !isPrivate {
                 FoldTab { ReviewFeedView(restaurants: restaurants) }
                     .tabItem {
-                        Label("단골 후기", systemImage: "heart.text.square")
+                        Label(String(localized: "후기", comment: "Tab title: reviews by regulars (keep it short)"), systemImage: "heart.text.square")
                     }
                     .tag(2)
             }
