@@ -221,226 +221,7 @@
       },
       "sources": [
         "https://www.keihan.co.jp/navi/famous/famous110.html",
-        "https://rurubu.jp/andmore/spot/80026989",
-        "https://tabelog.com/en/kyoto/A2601/A260301/26000585/dtlrvwlst/"
-      ]
-    },
-    {
-      "id": "kyoto-shinpuku-saikan",
-      "language": "ja",
-      "name": {
-        "ja": "新福菜館 本店",
-        "en": "Shinpuku Saikan Main Store",
-        "ko": "신푸쿠사이칸 본점"
-      },
-      "city": {
-        "ko": "교토",
-        "en": "Kyoto",
-        "ja": "京都",
-        "zh-Hans": "京都",
-        "zh-Hant": "京都",
-        "th": "เกียวโต",
-        "vi": "Kyoto",
-        "id": "Kyoto",
-        "es": "Kioto",
-        "fr": "Kyoto",
-        "it": "Kyoto",
-        "pt-BR": "Quioto",
-        "de": "Kyoto",
-        "ru": "Киото",
-        "cs": "Kjóto",
-        "pl": "Kioto",
-        "el": "Κιότο",
-        "tr": "Kyoto",
-        "nl": "Kyoto",
-        "da": "Kyoto",
-        "nb": "Kyoto",
-        "sv": "Kyoto",
-        "fi": "Kioto"
-      },
-      "cuisine": {
-        "ko": "교토 라멘 (주카소바)",
-        "en": "Kyoto ramen (chuka soba)",
-        "ja": "京都ラーメン（中華そば）",
-        "zh-Hans": "京都拉面（中华荞麦面）",
-        "zh-Hant": "京都拉麵（中華蕎麥麵）",
-        "th": "ราเมงเกียวโต (จูกะโซบะ)",
-        "vi": "Ramen Kyoto (chuka soba)",
-        "id": "Ramen Kyoto (chuka soba)",
-        "es": "Ramen de Kioto (chuka soba)",
-        "fr": "Ramen de Kyoto (chuka soba)",
-        "it": "Ramen di Kyoto (chuka soba)",
-        "pt-BR": "Lámen de Quioto (chuka soba)",
-        "de": "Kyoto-Ramen (Chuka Soba)",
-        "ru": "Киотский рамен (тюка соба)",
-        "cs": "Kjótský ramen (čuka soba)",
-        "pl": "Ramen z Kioto (chuka soba)",
-        "el": "Ράμεν του Κιότο (τσούκα σόμπα)",
-        "tr": "Kyoto rameni (chuka soba)",
-        "nl": "Kyoto-ramen (chuka soba)",
-        "da": "Kyoto-ramen (chuka soba)",
-        "nb": "Kyoto-ramen (chuka soba)",
-        "sv": "Kyoto-ramen (chuka soba)",
-        "fi": "Kioton ramen (chuka soba)"
-      },
-      "symbol": "takeoutbag.and.cup.and.straw.fill",
-      "address": "京都府京都市下京区東塩小路向畑町569",
-      "latitude": null,
-      "longitude": null,
-      "family": "noodle",
-      "depth": 4.0,
-      "kick": 3.5,
-      "axes": {
-        "noodleBite": 3,
-        "broth": 4
-      },
-      "confidence": "medium",
-      "notes": {
-        "ko": [
-          "국물은 새까맣지만 보기만큼 짜지 않고 간장 향이 잘 난다.",
-          "의외로 술술 넘어가면서도 깊은 맛이 있어 중간 굵기 면과 잘 어울린다.",
-          "차슈는 돼지고기 맛을 살린 채 간장이 잘 배어 있다."
-        ],
-        "en": [
-          "The broth is jet black but not as salty as it looks, with a strong soy sauce aroma.",
-          "It is surprisingly easy to drink yet full-bodied, and it clings well to the medium-thick noodles.",
-          "The chashu keeps its pork flavor while soaking up plenty of soy sauce."
-        ],
-        "ja": [
-          "スープは真っ黒だが見た目ほどしょっぱくなく、醤油がよく香る。",
-          "意外なほど飲みやすいのにコクがあり、中太麺とよく絡む。",
-          "チャーシューは豚の旨味を残しつつ、醤油の味がよく染みている。"
-        ],
-        "zh-Hans": [
-          "汤头漆黑，却没有看上去那么咸，酱油香气浓郁。",
-          "意外地顺口又有醇厚感，和中粗面很搭。",
-          "叉烧保留了猪肉的鲜味，又吸足了酱油味。"
-        ],
-        "zh-Hant": [
-          "湯頭漆黑，卻沒有看起來那麼鹹，醬油香氣濃郁。",
-          "意外地順口又有醇厚感，和中粗麵很搭。",
-          "叉燒保留了豬肉的鮮味，又吸足了醬油味。"
-        ],
-        "th": [
-          "น้ำซุปดำสนิทแต่ไม่เค็มอย่างที่เห็น หอมกลิ่นโชยุชัดเจน",
-          "ซดง่ายเกินคาดแต่ยังกลมกล่อม เข้ากับเส้นขนาดกลางได้ดี",
-          "ชาชูยังคงรสหมู และซึมซับรสโชยุไว้เต็มที่"
-        ],
-        "vi": [
-          "Nước dùng đen tuyền nhưng không mặn như vẻ ngoài, thơm mùi xì dầu.",
-          "Dễ húp bất ngờ mà vẫn đậm đà, quyện tốt với sợi mì cỡ vừa.",
-          "Thịt chashu giữ được vị heo và thấm đẫm xì dầu."
-        ],
-        "id": [
-          "Kuahnya hitam pekat tetapi tidak seasin kelihatannya, dengan aroma kecap asin yang kuat.",
-          "Ternyata mudah diseruput namun tetap gurih dalam, dan menyatu dengan mi berukuran sedang.",
-          "Chashu-nya tetap terasa rasa babinya sekaligus menyerap banyak kecap asin."
-        ],
-        "es": [
-          "El caldo es negro como la tinta, pero no tan salado como parece, y huele intensamente a salsa de soja.",
-          "Se bebe con sorprendente facilidad sin perder cuerpo, y se adhiere bien a los fideos medianos.",
-          "El chashu conserva el sabor del cerdo y está bien impregnado de soja."
-        ],
-        "fr": [
-          "Le bouillon est d'un noir d'encre mais moins salé qu'il n'y paraît, avec un net parfum de sauce soja.",
-          "Il se boit étonnamment facilement tout en ayant du corps, et accroche bien les nouilles moyennes.",
-          "Le chashu garde le goût du porc tout en étant bien imprégné de soja."
-        ],
-        "it": [
-          "Il brodo è nero come l'inchiostro ma meno salato di quanto sembri, con un forte profumo di salsa di soia.",
-          "Si beve con sorprendente facilità pur avendo corpo, e si lega bene ai noodles di medio spessore.",
-          "Il chashu mantiene il sapore del maiale ed è ben impregnato di soia."
-        ],
-        "pt-BR": [
-          "O caldo é preto como tinta, mas não tão salgado quanto parece, com forte aroma de shoyu.",
-          "É surpreendentemente fácil de tomar e ainda encorpado, e envolve bem o macarrão de espessura média.",
-          "O chashu mantém o sabor do porco e fica bem impregnado de shoyu."
-        ],
-        "de": [
-          "Die Brühe ist pechschwarz, aber nicht so salzig, wie sie aussieht, und duftet deutlich nach Sojasauce.",
-          "Sie lässt sich überraschend leicht trinken, hat aber Tiefe und haftet gut an den mitteldicken Nudeln.",
-          "Das Chashu behält seinen Schweinegeschmack und ist gut mit Sojasauce durchzogen."
-        ],
-        "ru": [
-          "Бульон чёрный как смоль, но не такой солёный, как кажется, и хорошо пахнет соевым соусом.",
-          "Пьётся неожиданно легко, но с глубиной, и хорошо обволакивает лапшу средней толщины.",
-          "Тясю сохраняет вкус свинины и хорошо пропитано соевым соусом."
-        ],
-        "cs": [
-          "Vývar je černý jako inkoust, ale není tak slaný, jak vypadá, a výrazně voní sójovou omáčkou.",
-          "Pije se překvapivě snadno a přitom má plnost a dobře drží na středně silných nudlích.",
-          "Čašu si zachovává chuť vepřového a je dobře nasáklé sójovou omáčkou."
-        ],
-        "pl": [
-          "Bulion jest czarny jak smoła, ale nie tak słony, jak wygląda, i mocno pachnie sosem sojowym.",
-          "Pije się go zaskakująco łatwo, a mimo to ma głębię i dobrze oblepia średnio grube makarony.",
-          "Chashu zachowuje smak wieprzowiny i jest dobrze przesiąknięte sosem sojowym."
-        ],
-        "el": [
-          "Ο ζωμός είναι κατάμαυρος αλλά όχι τόσο αλμυρός όσο δείχνει, με έντονο άρωμα σόγιας.",
-          "Πίνεται εκπληκτικά εύκολα και έχει βάθος, ενώ δένει καλά με τα μεσαίου πάχους νουντλς.",
-          "Το τσάσου κρατά τη γεύση του χοιρινού και είναι καλά εμποτισμένο με σόγια."
-        ],
-        "tr": [
-          "Et suyu simsiyah ama göründüğü kadar tuzlu değil, soya sosu kokusu belirgin.",
-          "Şaşırtıcı derecede kolay içiliyor ama dolgun, orta kalınlıktaki eriştelere iyi tutunuyor.",
-          "Chashu domuz etinin lezzetini korurken soya sosunu iyice çekmiş."
-        ],
-        "nl": [
-          "De bouillon is gitzwart maar minder zout dan hij lijkt, met een duidelijke geur van sojasaus.",
-          "Hij laat zich verrassend makkelijk drinken en heeft toch diepgang, en hecht goed aan de middeldikke noedels.",
-          "De chashu behoudt de smaak van varkensvlees en is goed doortrokken van sojasaus."
-        ],
-        "da": [
-          "Bouillonen er kulsort, men ikke så salt, som den ser ud, og dufter tydeligt af sojasauce.",
-          "Den er overraskende let at drikke, men fyldig, og hænger godt fast i de mellemtykke nudler.",
-          "Chashuen bevarer smagen af svinekød og er godt gennemtrukket af soja."
-        ],
-        "nb": [
-          "Kraften er kullsvart, men ikke så salt som den ser ut, og dufter tydelig av soyasaus.",
-          "Den er overraskende lett å drikke, men fyldig, og fester seg godt til de middels tykke nudlene.",
-          "Chashuen beholder smaken av svinekjøtt og er godt gjennomtrukket av soya."
-        ],
-        "sv": [
-          "Buljongen är kolsvart men inte så salt som den ser ut, och doftar tydligt av sojasås.",
-          "Den är förvånansvärt lätt att dricka men fyllig, och fäster väl vid de mellantjocka nudlarna.",
-          "Chashun behåller smaken av fläsk och är väl genomdragen av soja."
-        ],
-        "fi": [
-          "Liemi on pikimusta mutta ei niin suolainen kuin näyttää, ja siitä tuoksuu selvästi soijakastike.",
-          "Sitä on yllättävän helppo juoda, silti se on täyteläistä ja tarttuu hyvin keskipaksuihin nuudeleihin.",
-          "Chashu säilyttää porsaan maun ja on imenyt runsaasti soijaa."
-        ]
-      },
-      "signature": {
-        "ko": "주카소바",
-        "en": "Chuka soba (soy sauce ramen)",
-        "ja": "中華そば",
-        "zh-Hans": "中华荞麦面（酱油拉面）",
-        "zh-Hant": "中華蕎麥麵（醬油拉麵）",
-        "th": "จูกะโซบะ (ราเมงโชยุ)",
-        "vi": "Chuka soba (ramen xì dầu)",
-        "id": "Chuka soba (ramen kecap asin)",
-        "es": "Chuka soba (ramen de soja)",
-        "fr": "Chuka soba (ramen au soja)",
-        "it": "Chuka soba (ramen alla soia)",
-        "pt-BR": "Chuka soba (lámen de shoyu)",
-        "de": "Chuka Soba (Soja-Ramen)",
-        "ru": "Тюка соба (рамен на соевом соусе)",
-        "cs": "Čuka soba (ramen se sójovou omáčkou)",
-        "pl": "Chuka soba (ramen sojowy)",
-        "el": "Τσούκα σόμπα (ράμεν σόγιας)",
-        "tr": "Chuka soba (soya soslu ramen)",
-        "nl": "Chuka soba (sojaramen)",
-        "da": "Chuka soba (soja-ramen)",
-        "nb": "Chuka soba (soya-ramen)",
-        "sv": "Chuka soba (soja-ramen)",
-        "fi": "Chuka soba (soijaramen)"
-      },
-      "sources": [
-        "https://gigazine.net/news/20140514-shinpukusaikan-real/",
-        "https://rurubu.jp/andmore/spot/80027047",
-        "https://tabelog.com/en/kyoto/A2601/A260101/26000791/dtlrvwlst/"
+        "https://rurubu.jp/andmore/spot/80026989"
       ]
     },
     {
@@ -658,8 +439,7 @@
       "sources": [
         "https://www.keihan.co.jp/navi/famous/famous37.html",
         "https://ja.kyoto.travel/times/night/article/single.php?id=473",
-        "https://rurubu.jp/andmore/spot/80026639",
-        "https://tabelog.com/en/kyoto/A2601/A260202/26000412/dtlrvwlst/"
+        "https://rurubu.jp/andmore/spot/80026639"
       ]
     },
     {
@@ -1290,8 +1070,7 @@
       },
       "sources": [
         "https://intojapanwaraku.com/travel/238570/",
-        "https://macaro-ni.jp/32536",
-        "https://tabelog.com/en/kyoto/A2601/A260503/26001669/dtlrvwlst/"
+        "https://macaro-ni.jp/32536"
       ]
     },
     {
@@ -1510,8 +1289,7 @@
       "sources": [
         "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/kagizen-yoshifusa",
         "https://intojapanwaraku.com/?p=130169",
-        "https://rurubu.jp/andmore/spot/80026852",
-        "https://tabelog.com/en/kyoto/A2601/A260301/26001887/dtlrvwlst/"
+        "https://rurubu.jp/andmore/spot/80026852"
       ]
     },
     {
@@ -1752,8 +1530,7 @@
       "sources": [
         "https://ja.kyoto.travel/times/night/article/single.php?id=471",
         "https://intojapanwaraku.com/travel/217561/",
-        "https://serai.jp/gourmet/1054142",
-        "https://tabelog.com/en/kyoto/A2601/A260202/26013227/dtlrvwlst/"
+        "https://serai.jp/gourmet/1054142"
       ]
     },
     {

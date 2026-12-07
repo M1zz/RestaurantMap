@@ -26,6 +26,38 @@ FAMILY_AXES = {
 REQUIRED = ["id", "language", "name", "city", "cuisine", "symbol", "address", "family",
             "depth", "kick", "confidence", "notes", "signature", "sources"]
 
+# 출처로 세지 않는 곳 — 업소가 돈을 내거나 자리를 신청해 오르는 목록, 이용자 후기 모음 (2026-12-07 표본 대조에서 걸림)
+NOT_SOURCES = {
+    "ktriptips.com": "K-TRIP TIPS — 관광공사 자료가 아닌 민간 사이트, 쿠폰 · 등록 문의가 있다",
+    "top10berlin.de": "Top10 Berlin — 'Top10 Partner werden', 실리는 방식을 밝히지 않는다",
+    "mesprestiges.com": "Mes Prestiges — 'Claim your listing' 이 있는 신생 목록",
+}
+# 같은 회사 매체는 한 곳으로 센다
+SAME_PUBLISHER = {
+    "foodrepublic.com": "staticmedia", "tastingtable.com": "staticmedia", "mashed.com": "staticmedia",
+    "thedailymeal.com": "staticmedia", "chowhound.com": "staticmedia",
+}
+
+
+def host(url):
+    h = url.split("//", 1)[-1].split("/", 1)[0].lower().split(":")[0]
+    return h[4:] if h.startswith("www.") else h
+
+
+def publisher(url):
+    """출처로 셀 때의 매체 이름. 세지 않는 곳이면 None."""
+    h = host(url)
+    for bad in NOT_SOURCES:
+        if h == bad or h.endswith("." + bad):
+            return None
+    # 타베로그: 백명점(award.tabelog.com)만 평가로 친다. 가게 · 후기 페이지는 이용자 글 모음이다
+    if h.endswith("tabelog.com") and h != "award.tabelog.com":
+        return None
+    parts = h.split(".")
+    base = ".".join(parts[-3:]) if len(parts) > 2 and parts[-2] in ("co", "com", "or", "ne", "go", "ac") else ".".join(parts[-2:])
+    return SAME_PUBLISHER.get(base, base)
+
+
 errors = []
 warnings = []
 
@@ -107,6 +139,11 @@ for path in files:
             err(where, "sources 가 웹 링크가 아니거나 비었음")
         elif len(srcs) < 2:
             err(where, "출처가 하나뿐 — 2곳 이상 읽은 집만 싣는다")
+        else:
+            pubs = {publisher(s) for s in srcs} - {None}
+            if len(pubs) < 2:
+                skipped = [s for s in srcs if publisher(s) is None]
+                err(where, f"출처로 치는 매체가 {len(pubs)}곳뿐 — 서로 다른 매체 2곳이 필요 (세지 않은 것: {', '.join(host(s) for s in skipped) or '같은 매체'})")
         lat, lon = p.get("latitude"), p.get("longitude")
         if (lat is None) != (lon is None):
             err(where, "위도 · 경도 중 하나만 있음")
