@@ -1764,6 +1764,664 @@
     "https://www.mapple.net/spot/37011111/",
     "https://www.my-kagawa.jp/udon/564"
    ]
+  },
+  {
+   "id": "takamatsu-yoridori-midori",
+   "language": "ja",
+   "name": {
+    "ja": "骨付鳥 寄鳥味鳥",
+    "en": "Honetsukidori Yoridori Midori",
+    "ko": "호네쓰키도리 요리도리 미도리"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "호네쓰키도리(뼈째 구운 닭다리)",
+    "en": "Honetsukidori (roasted bone-in chicken leg)",
+    "ja": "骨付鳥",
+    "zh-Hans": "带骨烤鸡腿",
+    "zh-Hant": "帶骨烤雞腿",
+    "th": "โฮเนะสึกิโดริ (น่องไก่ติดกระดูกอบ)",
+    "vi": "Honetsukidori (đùi gà nướng nguyên xương)",
+    "id": "Honetsukidori (paha ayam panggang bertulang)",
+    "es": "Honetsukidori (muslo de pollo asado con hueso)",
+    "fr": "Honetsukidori (cuisse de poulet rôtie avec l'os)",
+    "it": "Honetsukidori (coscia di pollo arrosto con l'osso)",
+    "pt-BR": "Honetsukidori (coxa de frango assada com osso)",
+    "de": "Honetsukidori (gebratene Hähnchenkeule mit Knochen)",
+    "ru": "Хонэцукидори (запечённая куриная ножка на кости)",
+    "cs": "Honecukidori (pečené kuřecí stehno s kostí)",
+    "pl": "Honetsukidori (pieczone udko kurczaka z kością)",
+    "el": "Χονετσουκιντόρι (ψητό μπούτι κοτόπουλου με κόκαλο)",
+    "tr": "Honetsukidori (kemikli fırın tavuk but)",
+    "nl": "Honetsukidori (geroosterde kippenpoot met bot)",
+    "da": "Honetsukidori (ristet kyllingelår med ben)",
+    "nb": "Honetsukidori (stekt kyllinglår med bein)",
+    "sv": "Honetsukidori (ugnsstekt kycklinglår med ben)",
+    "fi": "Honetsukidori (paistettu luullinen kanankoipi)"
+   },
+   "signature": {
+    "ko": "호네쓰키도리(어린 닭 · 노계 중 선택)",
+    "en": "Honetsukidori (young chicken or mature hen)",
+    "ja": "骨付鳥（若どり・親どり）",
+    "zh-Hans": "带骨烤鸡腿（嫩鸡或老母鸡）",
+    "zh-Hant": "帶骨烤雞腿（嫩雞或老母雞）",
+    "th": "โฮเนะสึกิโดริ (ไก่สาวหรือแม่ไก่)",
+    "vi": "Honetsukidori (gà non hoặc gà mái già)",
+    "id": "Honetsukidori (ayam muda atau induk ayam)",
+    "es": "Honetsukidori (pollo joven o gallina)",
+    "fr": "Honetsukidori (jeune poulet ou poule)",
+    "it": "Honetsukidori (pollo giovane o gallina)",
+    "pt-BR": "Honetsukidori (frango jovem ou galinha)",
+    "de": "Honetsukidori (junges Huhn oder Suppenhuhn)",
+    "ru": "Хонэцукидори (молодая курица или зрелая курица)",
+    "cs": "Honecukidori (mladé kuře nebo slepice)",
+    "pl": "Honetsukidori (młody kurczak lub kura)",
+    "el": "Χονετσουκιντόρι (νεαρό κοτόπουλο ή κότα)",
+    "tr": "Honetsukidori (genç tavuk ya da yetişkin tavuk)",
+    "nl": "Honetsukidori (jonge kip of soepkip)",
+    "da": "Honetsukidori (ung kylling eller høne)",
+    "nb": "Honetsukidori (ung kylling eller høne)",
+    "sv": "Honetsukidori (ung kyckling eller höna)",
+    "fi": "Honetsukidori (nuori kana tai täysikasvuinen kana)"
+   },
+   "symbol": "flame.fill",
+   "address": "香川県高松市兵庫町1-24",
+   "latitude": 34.3462895,
+   "longitude": 134.0494932,
+   "family": "meat",
+   "depth": 3.0,
+   "kick": 3.0,
+   "axes": {
+    "doneness": 4,
+    "fat": 2,
+    "meatiness": 4
+   },
+   "confidence": "high",
+   "eye": "ingredient",
+   "notes": {
+    "ko": [
+     "소금 · 후추 · 마늘만 쓴 단순한 양념이라 닭고기 본래의 감칠맛이 잘 느껴진다.",
+     "겉은 노릇하고 속은 촉촉하며, 소금과 후추가 알맞게 배어 있다.",
+     "다른 집보다 기름기가 적은 편이다."
+    ],
+    "en": [
+     "Seasoned simply with salt, pepper and garlic, it lets the chicken's own savoriness come through.",
+     "It is golden outside and juicy inside, with just the right amount of salt and pepper.",
+     "It is less oily than at other places."
+    ],
+    "ja": [
+     "塩・コショウ・ガーリックだけのシンプルな味付けで、鶏肉本来のうま味がよくわかる。",
+     "外はこんがり、中はジューシーで、塩こしょうがほどよく効いている。",
+     "ほかの店に比べて油は控えめ。"
+    ],
+    "zh-Hans": [
+     "只用盐、胡椒和大蒜简单调味，能充分吃出鸡肉本身的鲜美。",
+     "外皮焦香，里面多汁，盐和胡椒恰到好处。",
+     "比起别家，油脂较少。"
+    ],
+    "zh-Hant": [
+     "只用鹽、胡椒和大蒜簡單調味，能充分吃出雞肉本身的鮮美。",
+     "外皮焦香，裡面多汁，鹽和胡椒恰到好處。",
+     "比起別家，油脂較少。"
+    ],
+    "th": [
+     "ปรุงเรียบง่ายด้วยเกลือ พริกไทย และกระเทียมเท่านั้น จึงได้รสอูมามิของเนื้อไก่เต็มที่",
+     "ด้านนอกเกรียมหอม ด้านในฉ่ำ เกลือพริกไทยกำลังดี",
+     "มีน้ำมันน้อยกว่าร้านอื่น"
+    ],
+    "vi": [
+     "Chỉ nêm đơn giản bằng muối, tiêu và tỏi nên vị ngọt thịt gà hiện rõ.",
+     "Bên ngoài vàng giòn, bên trong mọng nước, muối tiêu vừa phải.",
+     "Ít dầu mỡ hơn so với các quán khác."
+    ],
+    "id": [
+     "Dibumbui sederhana dengan garam, merica, dan bawang putih, sehingga gurih alami ayamnya terasa.",
+     "Bagian luar kecokelatan, bagian dalam juicy, dengan garam dan merica yang pas.",
+     "Tidak seberminyak di tempat lain."
+    ],
+    "es": [
+     "Sazonado solo con sal, pimienta y ajo, deja que se note el sabor propio del pollo.",
+     "Está dorado por fuera y jugoso por dentro, con la sal y la pimienta justas.",
+     "Es menos grasiento que en otros locales."
+    ],
+    "fr": [
+     "Assaisonné simplement de sel, de poivre et d'ail, il laisse parler la saveur du poulet.",
+     "Il est doré dehors et juteux dedans, avec juste ce qu'il faut de sel et de poivre.",
+     "Il est moins gras qu'ailleurs."
+    ],
+    "it": [
+     "Condito solo con sale, pepe e aglio, lascia emergere il sapore del pollo.",
+     "È dorato fuori e succoso dentro, con sale e pepe nella giusta misura.",
+     "È meno unto che altrove."
+    ],
+    "pt-BR": [
+     "Temperado só com sal, pimenta e alho, deixa aparecer o sabor do próprio frango.",
+     "É dourado por fora e suculento por dentro, com sal e pimenta na medida.",
+     "É menos gorduroso do que em outras casas."
+    ],
+    "de": [
+     "Schlicht mit Salz, Pfeffer und Knoblauch gewürzt, kommt der Eigengeschmack des Huhns gut durch.",
+     "Außen gebräunt, innen saftig, mit genau passend Salz und Pfeffer.",
+     "Es ist weniger fettig als anderswo."
+    ],
+    "ru": [
+     "Простая приправа из соли, перца и чеснока позволяет почувствовать собственный вкус курицы.",
+     "Снаружи румяная, внутри сочная, соль и перец в меру.",
+     "Она менее жирная, чем в других местах."
+    ],
+    "cs": [
+     "Jednoduché koření ze soli, pepře a česneku nechá vyniknout vlastní chuť kuřete.",
+     "Zvenku je opečené dozlatova, uvnitř šťavnaté, se solí a pepřem tak akorát.",
+     "Je méně mastné než jinde."
+    ],
+    "pl": [
+     "Proste przyprawienie solą, pieprzem i czosnkiem pozwala poczuć własny smak kurczaka.",
+     "Z zewnątrz jest zrumienione, w środku soczyste, z solą i pieprzem w sam raz.",
+     "Jest mniej tłuste niż w innych lokalach."
+    ],
+    "el": [
+     "Με απλό καρύκευμα από αλάτι, πιπέρι και σκόρδο, αναδεικνύεται η γεύση του ίδιου του κοτόπουλου.",
+     "Είναι ροδισμένο απ' έξω και ζουμερό μέσα, με αλάτι και πιπέρι όσο πρέπει.",
+     "Είναι λιγότερο λιπαρό απ' ό,τι αλλού."
+    ],
+    "tr": [
+     "Yalnızca tuz, karabiber ve sarımsakla sade tatlandırıldığı için tavuğun kendi lezzeti hissediliyor.",
+     "Dışı kızarmış, içi sulu; tuzu ve biberi kararında.",
+     "Başka yerlere göre daha az yağlı."
+    ],
+    "nl": [
+     "Eenvoudig gekruid met zout, peper en knoflook laat het de eigen smaak van de kip spreken.",
+     "Buiten goudbruin, binnen sappig, met precies genoeg zout en peper.",
+     "Het is minder vet dan elders."
+    ],
+    "da": [
+     "Enkelt krydret med salt, peber og hvidløg lader den kyllingens egen smag komme frem.",
+     "Den er gyldenbrun udenpå og saftig indeni med tilpas salt og peber.",
+     "Den er mindre fedtet end andre steder."
+    ],
+    "nb": [
+     "Enkelt krydret med salt, pepper og hvitløk får kyllingens egen smak komme fram.",
+     "Den er gyllenbrun utenpå og saftig inni, med passe salt og pepper.",
+     "Den er mindre fet enn andre steder."
+    ],
+    "sv": [
+     "Enkelt kryddad med salt, peppar och vitlök får kycklingens egen smak komma fram.",
+     "Den är gyllenbrun utanpå och saftig inuti, med lagom salt och peppar.",
+     "Den är mindre flottig än på andra ställen."
+    ],
+    "fi": [
+     "Pelkällä suolalla, pippurilla ja valkosipulilla maustettuna kanan oma maku pääsee esiin.",
+     "Se on ulkoa kullanruskea ja sisältä mehukas, suolaa ja pippuria juuri sopivasti.",
+     "Se on vähemmän rasvainen kuin muualla."
+    ]
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/spot/80035896",
+    "https://rurubu.jp/andmore/article/18528",
+    "https://www.my-kagawa.jp/blog/blog-20220316b/blog-20220316b"
+   ]
+  },
+  {
+   "id": "takamatsu-yamadaya",
+   "language": "ja",
+   "name": {
+    "ja": "うどん本陣 山田家 本店",
+    "en": "Udon Honjin Yamadaya Honten",
+    "ko": "우동 혼진 야마다야 본점"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "사누키 우동",
+    "en": "Sanuki udon",
+    "ja": "讃岐うどん",
+    "zh-Hans": "赞岐乌冬",
+    "zh-Hant": "讚岐烏龍麵",
+    "th": "อุด้งซานุกิ",
+    "vi": "Udon Sanuki",
+    "id": "Udon Sanuki",
+    "es": "Udon de Sanuki",
+    "fr": "Udon de Sanuki",
+    "it": "Udon di Sanuki",
+    "pt-BR": "Udon de Sanuki",
+    "de": "Sanuki-Udon",
+    "ru": "Сануки-удон",
+    "cs": "Sanuki udon",
+    "pl": "Udon z Sanuki",
+    "el": "Ούντον Σανούκι",
+    "tr": "Sanuki udon",
+    "nl": "Sanuki-udon",
+    "da": "Sanuki-udon",
+    "nb": "Sanuki-udon",
+    "sv": "Sanuki-udon",
+    "fi": "Sanuki-udon"
+   },
+   "signature": {
+    "ko": "가마 붓카케(갓 삶은 면에 국물을 끼얹은 우동)",
+    "en": "Kama-bukkake (freshly boiled udon with broth poured over)",
+    "ja": "釜ぶっかけ",
+    "zh-Hans": "釜扬浇汁乌冬",
+    "zh-Hant": "釜揚澆汁烏龍麵",
+    "th": "คามะบุกกาเกะ (อุด้งต้มสดราดน้ำซุป)",
+    "vi": "Kama-bukkake (udon mới luộc rưới nước dùng)",
+    "id": "Kama-bukkake (udon baru direbus disiram kuah)",
+    "es": "Kama-bukkake (udon recién hervido con caldo por encima)",
+    "fr": "Kama-bukkake (udon tout juste cuites, arrosées de bouillon)",
+    "it": "Kama-bukkake (udon appena bolliti con brodo versato sopra)",
+    "pt-BR": "Kama-bukkake (udon recém-cozido regado com caldo)",
+    "de": "Kama-Bukkake (frisch gekochte Udon mit Brühe übergossen)",
+    "ru": "Кама-буккакэ (свежесваренный удон, политый бульоном)",
+    "cs": "Kama-bukkake (čerstvě uvařené udon zalité vývarem)",
+    "pl": "Kama-bukkake (świeżo ugotowany udon polany bulionem)",
+    "el": "Κάμα-μπουκάκε (φρεσκοβρασμένο ούντον με ζωμό από πάνω)",
+    "tr": "Kama-bukkake (üzerine et suyu dökülmüş taze haşlanmış udon)",
+    "nl": "Kama-bukkake (vers gekookte udon overgoten met bouillon)",
+    "da": "Kama-bukkake (nykogt udon overhældt med bouillon)",
+    "nb": "Kama-bukkake (nykokt udon overhelt med buljong)",
+    "sv": "Kama-bukkake (nykokt udon överhälld med buljong)",
+    "fi": "Kama-bukkake (juuri keitetty udon liemen kera)"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "香川県高松市牟礼町牟礼3186",
+   "latitude": null,
+   "longitude": null,
+   "family": "noodle",
+   "depth": 2.5,
+   "kick": 2.0,
+   "axes": {
+    "noodleBite": 4,
+    "broth": 2
+   },
+   "confidence": "high",
+   "eye": "ingredient",
+   "notes": {
+    "ko": [
+     "가게만의 밀가루로 뽑은 면은 쫀득한 탄력이 있다.",
+     "골라 쓴 멸치 · 가쓰오부시 · 다시마로 낸 국물은 부드럽다.",
+     "가마 붓카케 정식은 쫄깃한 면에 진한 달걀노른자를 더한다."
+    ],
+    "en": [
+     "Made with the house's own flour, the noodles have a dense, springy chew.",
+     "The broth, drawn from carefully chosen dried sardines, bonito and kombu, is mellow.",
+     "The kama-bukkake set adds a rich egg yolk to the chewy noodles."
+    ],
+    "ja": [
+     "山田家オリジナルの小麦粉で打つ麺は、もっちりとした弾力がある。",
+     "厳選したイリコやカツオ、昆布でとるだしはまろやか。",
+     "釜ぶっかけ定食は、モチモチの麺にコクのある卵黄を加える。"
+    ],
+    "zh-Hans": [
+     "用店家专属面粉做的面条软糯有弹性。",
+     "用精选小鱼干、鲣鱼和海带熬的高汤口感圆润。",
+     "釜扬浇汁乌冬套餐在软糯的面条上加入浓郁的蛋黄。"
+    ],
+    "zh-Hant": [
+     "用店家專屬麵粉做的麵條軟糯有彈性。",
+     "用精選小魚乾、鰹魚和昆布熬的高湯口感圓潤。",
+     "釜揚澆汁烏龍麵套餐在軟糯的麵條上加入濃郁的蛋黃。"
+    ],
+    "th": [
+     "เส้นที่ทำจากแป้งสาลีสูตรเฉพาะของร้านนุ่มหนึบเด้ง",
+     "น้ำซุปจากปลาอิริโกะ ปลาโอแห้ง และสาหร่ายคมบุคัดพิเศษรสกลมกล่อม",
+     "ชุดคามะบุกกาเกะเพิ่มไข่แดงรสเข้มลงบนเส้นนุ่มหนึบ"
+    ],
+    "vi": [
+     "Sợi mì làm từ bột mì riêng của quán dẻo và đàn hồi.",
+     "Nước dùng nấu từ cá cơm khô, cá ngừ bào và kombu chọn lọc có vị tròn dịu.",
+     "Suất kama-bukkake thêm lòng đỏ trứng béo ngậy lên sợi mì dai mềm."
+    ],
+    "id": [
+     "Mi dari tepung khas kedai ini kenyal dan memantul.",
+     "Kuah dari teri kering, cakalang, dan kombu pilihan terasa lembut.",
+     "Set kama-bukkake menambahkan kuning telur yang gurih pada mi yang kenyal."
+    ],
+    "es": [
+     "Hechos con harina propia de la casa, los fideos tienen una elasticidad densa.",
+     "El caldo, de sardina seca, bonito y kombu seleccionados, es suave.",
+     "El menú de kama-bukkake añade una yema intensa a los fideos elásticos."
+    ],
+    "fr": [
+     "Faites avec la farine propre à la maison, les nouilles ont une élasticité dense.",
+     "Le bouillon, tiré de sardines séchées, de bonite et de kombu choisis, est rond.",
+     "Le menu kama-bukkake ajoute un jaune d'œuf riche aux nouilles élastiques."
+    ],
+    "it": [
+     "Fatti con la farina propria della casa, i noodles hanno un'elasticità piena.",
+     "Il brodo, da sardine essiccate, bonito e kombu selezionati, è morbido.",
+     "Il set di kama-bukkake aggiunge un tuorlo ricco ai noodles elastici."
+    ],
+    "pt-BR": [
+     "Feito com a farinha própria da casa, o macarrão tem elasticidade densa.",
+     "O caldo, de sardinha seca, bonito e kombu selecionados, é suave.",
+     "O combo de kama-bukkake acrescenta uma gema intensa ao macarrão elástico."
+    ],
+    "de": [
+     "Aus hauseigenem Mehl gemacht, haben die Nudeln einen dichten, federnden Biss.",
+     "Die Brühe aus ausgewählten getrockneten Sardinen, Bonito und Kombu ist mild.",
+     "Das Kama-Bukkake-Menü gibt ein vollmundiges Eigelb zu den elastischen Nudeln."
+    ],
+    "ru": [
+     "Лапша из фирменной муки заведения плотная и упругая.",
+     "Бульон из отборных сушёных сардин, бонито и комбу мягкий.",
+     "В сете кама-буккакэ к упругой лапше добавляют насыщенный желток."
+    ],
+    "cs": [
+     "Nudle z vlastní mouky podniku mají hutnou pružnost.",
+     "Vývar z vybraných sušených sardinek, bonita a kombu je jemný.",
+     "Menu kama-bukkake přidává k pružným nudlím plný žloutek."
+    ],
+    "pl": [
+     "Makaron z własnej mąki lokalu ma gęstą sprężystość.",
+     "Bulion z wybranych suszonych sardynek, bonito i kombu jest łagodny.",
+     "Zestaw kama-bukkake dodaje do sprężystego makaronu treściwe żółtko."
+    ],
+    "el": [
+     "Φτιαγμένα με το δικό τους αλεύρι, τα νουντλς έχουν πυκνή ελαστικότητα.",
+     "Ο ζωμός από επιλεγμένη αποξηραμένη σαρδέλα, παλαμίδα και κόμπου είναι στρογγυλός.",
+     "Το σετ κάμα-μπουκάκε προσθέτει πλούσιο κρόκο στα ελαστικά νουντλς."
+    ],
+    "tr": [
+     "Dükkâna özel unla yapılan eriştelerin yoğun bir esnekliği var.",
+     "Seçme kurutulmuş sardalya, palamut ve kombuyla yapılan et suyu yumuşak.",
+     "Kama-bukkake menüsü esnek eriştelere yoğun bir yumurta sarısı ekliyor."
+    ],
+    "nl": [
+     "De noedels van het eigen meel van het huis hebben een stevige veerkracht.",
+     "De bouillon van uitgezochte gedroogde sardientjes, bonito en kombu is zacht.",
+     "Het kama-bukkake-menu voegt een volle eidooier toe aan de veerkrachtige noedels."
+    ],
+    "da": [
+     "Nudlerne af stedets eget mel har en tæt, spændstig bid.",
+     "Bouillonen af udvalgte tørrede sardiner, bonito og kombu er blid.",
+     "Kama-bukkake-menuen tilføjer en fyldig æggeblomme til de spændstige nudler."
+    ],
+    "nb": [
+     "Nudlene av stedets eget mel har en tett, spenstig tygg.",
+     "Buljongen av utvalgt tørket sardin, bonito og kombu er mild.",
+     "Kama-bukkake-menyen legger en fyldig eggeplomme til de spenstige nudlene."
+    ],
+    "sv": [
+     "Nudlarna av ställets eget mjöl har en tät, spänstig tugga.",
+     "Buljongen på utvald torkad sardin, bonito och kombu är mild.",
+     "Kama-bukkake-menyn lägger en fyllig äggula till de spänstiga nudlarna."
+    ],
+    "fi": [
+     "Talon omasta jauhosta tehdyt nuudelit ovat tiiviin kimmoisia.",
+     "Valikoiduista kuivatuista sardiineista, bonitosta ja kombusta keitetty liemi on pehmeä.",
+     "Kama-bukkake-ateria lisää kimmoisiin nuudeleihin täyteläisen keltuaisen."
+    ]
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/spot/80035979",
+    "https://www.mapple.net/article/235122/",
+    "https://www.mapple.net/spot/37000011/",
+    "https://www.my-kagawa.jp/udon/521"
+   ]
+  },
+  {
+   "id": "takamatsu-moriya",
+   "language": "ja",
+   "name": {
+    "ja": "本格手打 もり家",
+    "en": "Honkaku Teuchi Moriya",
+    "ko": "혼카쿠 데우치 모리야"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "사누키 우동",
+    "en": "Sanuki udon",
+    "ja": "讃岐うどん",
+    "zh-Hans": "赞岐乌冬",
+    "zh-Hant": "讚岐烏龍麵",
+    "th": "อุด้งซานุกิ",
+    "vi": "Udon Sanuki",
+    "id": "Udon Sanuki",
+    "es": "Udon de Sanuki",
+    "fr": "Udon de Sanuki",
+    "it": "Udon di Sanuki",
+    "pt-BR": "Udon de Sanuki",
+    "de": "Sanuki-Udon",
+    "ru": "Сануки-удон",
+    "cs": "Sanuki udon",
+    "pl": "Udon z Sanuki",
+    "el": "Ούντον Σανούκι",
+    "tr": "Sanuki udon",
+    "nl": "Sanuki-udon",
+    "da": "Sanuki-udon",
+    "nb": "Sanuki-udon",
+    "sv": "Sanuki-udon",
+    "fi": "Sanuki-udon"
+   },
+   "signature": {
+    "ko": "가키아게 오로시 우동(큼직한 튀김과 간 무를 올린 우동)",
+    "en": "Kakiage oroshi udon (udon with a big tempura fritter and grated daikon)",
+    "ja": "かき揚げおろしうどん",
+    "zh-Hans": "什锦天妇罗萝卜泥乌冬",
+    "zh-Hant": "什錦天婦羅蘿蔔泥烏龍麵",
+    "th": "คากิอาเงะโอโรชิอุด้ง (อุด้งกับเทมปุระชิ้นโตและหัวไชเท้าขูด)",
+    "vi": "Kakiage oroshi udon (udon với bánh tempura lớn và củ cải bào)",
+    "id": "Kakiage oroshi udon (udon dengan tempura besar dan parutan lobak)",
+    "es": "Kakiage oroshi udon (udon con gran buñuelo de tempura y daikon rallado)",
+    "fr": "Kakiage oroshi udon (udon, grand beignet tempura et daikon râpé)",
+    "it": "Kakiage oroshi udon (udon con grande frittella tempura e daikon grattugiato)",
+    "pt-BR": "Kakiage oroshi udon (udon com grande bolinho de tempurá e nabo ralado)",
+    "de": "Kakiage-Oroshi-Udon (Udon mit großem Tempura-Puffer und geriebenem Rettich)",
+    "ru": "Какиагэ-ороси-удон (удон с большой темпурой-оладьей и тёртым дайконом)",
+    "cs": "Kakiage oroshi udon (udon s velkou tempurovou plackou a strouhanou ředkví daikon)",
+    "pl": "Kakiage oroshi udon (udon z dużym plackiem tempura i tartą rzodkwią daikon)",
+    "el": "Κακιάγκε ορόσι ούντον (ούντον με μεγάλη τηγανίτα τεμπούρα και τριμμένο ντάικον)",
+    "tr": "Kakiage oroshi udon (büyük tempura ve rendelenmiş daikonlu udon)",
+    "nl": "Kakiage-oroshi-udon (udon met grote tempurakoek en geraspte daikon)",
+    "da": "Kakiage oroshi-udon (udon med stor tempurakage og revet daikon)",
+    "nb": "Kakiage oroshi-udon (udon med stor tempurakake og revet daikon)",
+    "sv": "Kakiage oroshi-udon (udon med stor tempurakaka och riven daikon)",
+    "fi": "Kakiage oroshi -udon (udon ison tempuraletun ja raastetun daikonin kera)"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "香川県高松市香川町川内原1575-1",
+   "latitude": null,
+   "longitude": null,
+   "family": "noodle",
+   "depth": 2.5,
+   "kick": 2.0,
+   "axes": {
+    "noodleBite": 5,
+    "broth": 2
+   },
+   "confidence": "high",
+   "eye": "technique",
+   "notes": {
+    "ko": [
+     "그릇 밖으로 삐져나올 만큼 큰 가키아게와 쫀득하고 쫄깃한 면이 잘 어울린다.",
+     "달큰하고 단정한 국물과도 잘 맞는다.",
+     "주인이 발로 밟는 일부터 손으로 뽑는 일까지 공들인 면은 쫄깃한 식감의 아주 굵은 곧은 면이다."
+    ],
+    "en": [
+     "A kakiage fritter big enough to spill over the bowl goes perfectly with the chewy, springy noodles.",
+     "It also pairs very well with the sweetish, refined broth.",
+     "The owner kneads the dough underfoot and cuts it by hand, making very thick, straight noodles with a chewy texture."
+    ],
+    "ja": [
+     "器から飛び出すほどのかき揚げと、もちもちでコシのある麺がよく合う。",
+     "甘めで上品なだしとの相性もいい。",
+     "店主が足踏みから手打ちまで丹念に行う麺は、モチモチ食感の極太ストレート麺。"
+    ],
+    "zh-Hans": [
+     "大得快溢出碗外的什锦天妇罗与软糯筋道的面条非常相配。",
+     "与偏甜而雅致的高汤也很搭。",
+     "店主从脚踩到手切都亲力亲为，做出口感软糯的超粗直面。"
+    ],
+    "zh-Hant": [
+     "大得快溢出碗外的什錦天婦羅與軟糯筋道的麵條非常相配。",
+     "與偏甜而雅緻的高湯也很搭。",
+     "店主從腳踩到手切都親力親為，做出口感軟糯的超粗直麵。"
+    ],
+    "th": [
+     "คากิอาเงะชิ้นโตจนล้นชามเข้ากันดีกับเส้นนุ่มหนึบ",
+     "เข้ากันดีกับน้ำซุปรสหวานนิด ๆ และประณีตด้วย",
+     "เจ้าของร้านทำเส้นเองอย่างพิถีพิถันตั้งแต่เหยียบแป้งจนตัดมือ ได้เส้นตรงหนาพิเศษเนื้อนุ่มหนึบ"
+    ],
+    "vi": [
+     "Miếng kakiage to tràn cả bát rất hợp với sợi mì dẻo dai.",
+     "Món này cũng rất hợp với nước dùng hơi ngọt và thanh nhã.",
+     "Chủ quán tự tay làm mì từ khâu đạp bột đến cắt sợi, tạo ra sợi mì thẳng rất to, dai mềm."
+    ],
+    "id": [
+     "Kakiage besar sampai keluar dari mangkuk berpadu pas dengan mi yang kenyal.",
+     "Juga sangat cocok dengan kuah yang agak manis dan anggun.",
+     "Pemilik mengolah adonan dari diinjak hingga dipotong tangan, menghasilkan mi lurus sangat tebal yang kenyal."
+    ],
+    "es": [
+     "Un kakiage tan grande que sobresale del cuenco combina muy bien con los fideos elásticos y firmes.",
+     "También casa muy bien con un caldo algo dulce y fino.",
+     "El dueño pisa la masa y la corta a mano con esmero: fideos rectos muy gruesos y elásticos."
+    ],
+    "fr": [
+     "Un kakiage qui déborde du bol s'accorde parfaitement aux nouilles élastiques et fermes.",
+     "Il va aussi très bien avec le bouillon légèrement sucré et raffiné.",
+     "Le patron foule la pâte au pied puis la coupe à la main : de très grosses nouilles droites, élastiques."
+    ],
+    "it": [
+     "Un kakiage così grande da uscire dalla ciotola si sposa bene con i noodles elastici e sodi.",
+     "Si abbina benissimo anche al brodo dolciastro ed elegante.",
+     "Il titolare pesta l'impasto con i piedi e lo taglia a mano: noodles dritti molto spessi ed elastici."
+    ],
+    "pt-BR": [
+     "Um kakiage tão grande que sai da tigela combina muito com o macarrão elástico e firme.",
+     "Também combina muito bem com o caldo adocicado e refinado.",
+     "O dono pisa a massa e corta à mão com capricho: macarrão reto, bem grosso e elástico."
+    ],
+    "de": [
+     "Ein Kakiage, so groß, dass er über die Schale ragt, passt bestens zu den elastischen, bissfesten Nudeln.",
+     "Auch zur leicht süßlichen, feinen Brühe passt er sehr gut.",
+     "Der Inhaber tritt den Teig mit den Füßen und schneidet ihn von Hand: sehr dicke, gerade, elastische Nudeln."
+    ],
+    "ru": [
+     "Огромная какиагэ, свисающая с миски, отлично сочетается с упругой лапшой.",
+     "Хорошо подходит она и к сладковатому изысканному бульону.",
+     "Хозяин сам месит тесто ногами и режет вручную: очень толстая прямая упругая лапша."
+    ],
+    "cs": [
+     "Kakiage tak velké, že přesahuje misku, se skvěle hodí k pružným, pevným nudlím.",
+     "Výborně se hodí i k nasládlému, jemnému vývaru.",
+     "Majitel těsto šlape nohama a krájí ručně: velmi silné rovné pružné nudle."
+    ],
+    "pl": [
+     "Kakiage tak duże, że wystaje z miski, świetnie pasuje do sprężystego, jędrnego makaronu.",
+     "Dobrze pasuje też do słodkawego, wytwornego bulionu.",
+     "Właściciel ugniata ciasto stopami i kroi ręcznie: bardzo gruby, prosty, sprężysty makaron."
+    ],
+    "el": [
+     "Ένα κακιάγκε τόσο μεγάλο που ξεχειλίζει από το μπολ ταιριάζει με τα ελαστικά, σφιχτά νουντλς.",
+     "Ταιριάζει πολύ και με τον γλυκούτσικο, κομψό ζωμό.",
+     "Ο ιδιοκτήτης πατάει τη ζύμη και την κόβει στο χέρι: πολύ χοντρά, ίσια, ελαστικά νουντλς."
+    ],
+    "tr": [
+     "Kâseden taşacak kadar büyük kakiage, esnek ve diri eriştelerle çok iyi uyuşuyor.",
+     "Hafif tatlı, zarif et suyuyla da çok iyi gidiyor.",
+     "Sahibi hamuru ayakla çiğneyip elle kesiyor: çok kalın, düz ve esnek erişteler."
+    ],
+    "nl": [
+     "Een kakiage zo groot dat hij over de kom uitsteekt, past perfect bij de veerkrachtige, stevige noedels.",
+     "Ook met de zoetige, verfijnde bouillon gaat hij goed samen.",
+     "De eigenaar trapt het deeg en snijdt het met de hand: heel dikke, rechte, veerkrachtige noedels."
+    ],
+    "da": [
+     "En kakiage så stor, at den stikker op over skålen, passer perfekt til de spændstige, faste nudler.",
+     "Den passer også godt til den sødlige, fine bouillon.",
+     "Ejeren træder dejen og skærer den i hånden: meget tykke, lige, spændstige nudler."
+    ],
+    "nb": [
+     "En kakiage så stor at den stikker over bollen, passer perfekt til de spenstige, faste nudlene.",
+     "Den passer også godt til den søtlige, fine buljongen.",
+     "Eieren tramper deigen og skjærer den for hånd: svært tykke, rette, spenstige nudler."
+    ],
+    "sv": [
+     "En kakiage så stor att den sticker upp ur skålen passar perfekt till de spänstiga, fasta nudlarna.",
+     "Den passar också bra till den sötaktiga, fina buljongen.",
+     "Ägaren trampar degen och skär den för hand: mycket tjocka, raka, spänstiga nudlar."
+    ],
+    "fi": [
+     "Kulhon reunan yli ulottuva kakiage sopii täydellisesti kimmoisiin, napakoihin nuudeleihin.",
+     "Se sopii hyvin myös makeahkoon, hienostuneeseen liemeen.",
+     "Omistaja tallaa taikinan jaloin ja leikkaa sen käsin: hyvin paksuja, suoria ja kimmoisia nuudeleita."
+    ]
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/spot/80035832",
+    "https://www.mapple.net/article/235122/"
+   ]
   }
  ]
 }
