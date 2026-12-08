@@ -234,7 +234,7 @@
 - [ ] 오슬로 (oslo)
 - [ ] 프랑크푸르트 (frankfurt)
 - [ ] 헬싱키 (helsinki)
-- [ ] 빈 (vienna)
+- [ ] 빈 (vienna) — 진행 중 2026-12-08 · 4곳
 - [ ] 쾰른 (cologne)
 - [ ] 슈투트가르트 (stuttgart)
 - [ ] 뒤셀도르프 (dusseldorf)

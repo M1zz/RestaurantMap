@@ -1,0 +1,842 @@
+{
+  "city": "vienna",
+  "country": "AT",
+  "researchedAt": "2026-12-08",
+  "center": {
+    "latitude": 48.2085,
+    "longitude": 16.3721
+  },
+  "places": [
+    {
+      "id": "vienna-cafe-hawelka",
+      "language": "de",
+      "name": {
+        "de": "Café Hawelka",
+        "en": "Café Hawelka",
+        "ko": "카페 하벨카"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "빈 커피하우스",
+        "en": "Viennese coffee house",
+        "ja": "ウィーンのカフェハウス",
+        "zh-Hans": "维也纳咖啡馆",
+        "zh-Hant": "維也納咖啡館",
+        "th": "คาเฟ่แบบเวียนนา",
+        "vi": "Quán cà phê kiểu Viên",
+        "id": "Kedai kopi khas Wina",
+        "es": "Café vienés",
+        "fr": "Café viennois",
+        "it": "Caffè viennese",
+        "pt-BR": "Café vienense",
+        "de": "Wiener Kaffeehaus",
+        "ru": "Венская кофейня",
+        "cs": "Vídeňská kavárna",
+        "pl": "Wiedeńska kawiarnia",
+        "el": "Βιεννέζικο καφενείο",
+        "tr": "Viyana kahvehanesi",
+        "nl": "Weens koffiehuis",
+        "da": "Wienerkaffehus",
+        "nb": "Wienerkaffehus",
+        "sv": "Wienskt kaffehus",
+        "fi": "Wieniläinen kahvila"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "Dorotheergasse 6, 1010 Wien",
+      "latitude": 48.2079556,
+      "longitude": 16.3698053,
+      "family": "sweet",
+      "depth": 2.5,
+      "kick": 1,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 3,
+        "acidity": 1.5
+      },
+      "confidence": "medium",
+      "eye": "personality",
+      "notes": {
+        "ko": [
+          "잼을 채운 발효 반죽 빵 부흐텔른이 이 집의 명물이다.",
+          "저녁 8시가 지나면 부흐텔른 굽는 냄새로 하벨카를 알아본다."
+        ],
+        "en": [
+          "The house speciality is Buchteln, yeast buns filled with jam.",
+          "After 8 pm you can recognise Hawelka by the smell of baking Buchteln."
+        ],
+        "ja": [
+          "名物はジャム入りの発酵生地のパン、ブフテルンだ。",
+          "夜8時を過ぎると、ブフテルンが焼ける香りでハヴェルカとわかる。"
+        ],
+        "zh-Hans": [
+          "招牌是夹果酱的发酵小面包 Buchteln。",
+          "晚上八点后，闻到烤 Buchteln 的香味就知道到了 Hawelka。"
+        ],
+        "zh-Hant": [
+          "招牌是夾果醬的發酵小麵包 Buchteln。",
+          "晚上八點後，聞到烤 Buchteln 的香味就知道到了 Hawelka。"
+        ],
+        "th": [
+          "ของขึ้นชื่อคือบุคเทิลน์ ขนมปังยีสต์ไส้แยม",
+          "หลังสองทุ่ม กลิ่นบุคเทิลน์อบใหม่บอกได้เลยว่าถึงฮาเวลกาแล้ว"
+        ],
+        "vi": [
+          "Món nổi tiếng là Buchteln, bánh men nhân mứt.",
+          "Sau 8 giờ tối, mùi Buchteln mới nướng cho biết đã đến Hawelka."
+        ],
+        "id": [
+          "Andalannya Buchteln, roti ragi berisi selai.",
+          "Lewat pukul 8 malam, aroma Buchteln yang dipanggang menandai Hawelka."
+        ],
+        "es": [
+          "La especialidad son los Buchteln, bollos de levadura rellenos de mermelada.",
+          "Pasadas las 8 de la tarde, el olor a Buchteln recién horneados delata al Hawelka."
+        ],
+        "fr": [
+          "La spécialité, ce sont les Buchteln, brioches fourrées à la confiture.",
+          "Après 20 h, on reconnaît le Hawelka à l'odeur des Buchteln au four."
+        ],
+        "it": [
+          "La specialità sono i Buchteln, panini lievitati ripieni di marmellata.",
+          "Dopo le 20 si riconosce l'Hawelka dal profumo dei Buchteln in forno."
+        ],
+        "pt-BR": [
+          "A especialidade são os Buchteln, pãezinhos de fermento recheados de geleia.",
+          "Depois das 20h, o cheiro de Buchteln assando denuncia o Hawelka."
+        ],
+        "de": [
+          "Spezialität sind die Buchteln, mit Marmelade gefüllte Germgebäcke.",
+          "Nach 20 Uhr erkennt man das Hawelka am Duft frisch gebackener Buchteln."
+        ],
+        "ru": [
+          "Фирменное угощение — бухтельн, дрожжевые булочки с джемом.",
+          "После восьми вечера «Гавелку» узнают по запаху пекущихся бухтельн."
+        ],
+        "cs": [
+          "Specialitou jsou buchtičky Buchteln z kynutého těsta plněné marmeládou.",
+          "Po osmé večer poznáte Hawelku podle vůně pečených buchtiček."
+        ],
+        "pl": [
+          "Specjalnością są Buchteln, drożdżowe bułeczki z dżemem.",
+          "Po 20.00 Hawelkę poznaje się po zapachu pieczonych Buchteln."
+        ],
+        "el": [
+          "Η σπεσιαλιτέ είναι τα Buchteln, ζυμωτά ψωμάκια γεμιστά με μαρμελάδα.",
+          "Μετά τις 8 το βράδυ αναγνωρίζεις το Hawelka από τη μυρωδιά των Buchteln στον φούρνο."
+        ],
+        "tr": [
+          "Evin özelliği reçelli mayalı çörek Buchteln.",
+          "Akşam 8'den sonra Hawelka'yı pişen Buchteln kokusundan tanırsınız."
+        ],
+        "nl": [
+          "De specialiteit zijn Buchteln, gistbroodjes gevuld met jam.",
+          "Na 20 uur herken je Hawelka aan de geur van bakkende Buchteln."
+        ],
+        "da": [
+          "Specialiteten er Buchteln, gærboller fyldt med syltetøj.",
+          "Efter kl. 20 kender man Hawelka på duften af Buchteln i ovnen."
+        ],
+        "nb": [
+          "Spesialiteten er Buchteln, gjærboller fylt med syltetøy.",
+          "Etter kl. 20 kjenner man Hawelka på duften av Buchteln i ovnen."
+        ],
+        "sv": [
+          "Specialiteten är Buchteln, jästbullar fyllda med sylt.",
+          "Efter klockan 20 känner man igen Hawelka på doften av nygräddade Buchteln."
+        ],
+        "fi": [
+          "Erikoisuus on Buchteln, hillolla täytetyt hiivapullat.",
+          "Kello 20 jälkeen Hawelkan tunnistaa paistuvien Buchtelnien tuoksusta."
+        ]
+      },
+      "signature": {
+        "ko": "부흐텔른 (잼 넣은 발효 빵)",
+        "en": "Buchteln (jam-filled yeast buns)",
+        "ja": "ブフテルン（ジャム入り発酵パン）",
+        "zh-Hans": "果酱发酵小面包 (Buchteln)",
+        "zh-Hant": "果醬發酵小麵包 (Buchteln)",
+        "th": "บุคเทิลน์ (ขนมปังยีสต์ไส้แยม)",
+        "vi": "Buchteln (bánh men nhân mứt)",
+        "id": "Buchteln (roti ragi isi selai)",
+        "es": "Buchteln (bollos rellenos de mermelada)",
+        "fr": "Buchteln (brioches à la confiture)",
+        "it": "Buchteln (panini lievitati alla marmellata)",
+        "pt-BR": "Buchteln (pãezinhos com geleia)",
+        "de": "Buchteln",
+        "ru": "Бухтельн (булочки с джемом)",
+        "cs": "Buchteln (buchtičky s marmeládou)",
+        "pl": "Buchteln (bułeczki z dżemem)",
+        "el": "Buchteln (ψωμάκια με μαρμελάδα)",
+        "tr": "Buchteln (reçelli mayalı çörek)",
+        "nl": "Buchteln (gistbroodjes met jam)",
+        "da": "Buchteln (gærboller med syltetøj)",
+        "nb": "Buchteln (gjærboller med syltetøy)",
+        "sv": "Buchteln (jästbullar med sylt)",
+        "fi": "Buchteln (hillotäytteiset hiivapullat)"
+      },
+      "sources": [
+        "https://www.wien.info/en/dine-drink/coffeehouses/in-the-old-city-348958",
+        "https://www.wien.info/en/dine-drink/coffeehouses/top-traditional-coffee-houses-in-vienna-361666",
+        "https://www.timeout.com/vienna/restaurants/best-cafes-in-vienna"
+      ]
+    },
+    {
+      "id": "vienna-cafe-landtmann",
+      "language": "de",
+      "name": {
+        "de": "Café Landtmann",
+        "en": "Café Landtmann",
+        "ko": "카페 란트만"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "빈 커피하우스",
+        "en": "Viennese coffee house",
+        "ja": "ウィーンのカフェハウス",
+        "zh-Hans": "维也纳咖啡馆",
+        "zh-Hant": "維也納咖啡館",
+        "th": "คาเฟ่แบบเวียนนา",
+        "vi": "Quán cà phê kiểu Viên",
+        "id": "Kedai kopi khas Wina",
+        "es": "Café vienés",
+        "fr": "Café viennois",
+        "it": "Caffè viennese",
+        "pt-BR": "Café vienense",
+        "de": "Wiener Kaffeehaus",
+        "ru": "Венская кофейня",
+        "cs": "Vídeňská kavárna",
+        "pl": "Wiedeńska kawiarnia",
+        "el": "Βιεννέζικο καφενείο",
+        "tr": "Viyana kahvehanesi",
+        "nl": "Weens koffiehuis",
+        "da": "Wienerkaffehus",
+        "nb": "Wienerkaffehus",
+        "sv": "Wienskt kaffehus",
+        "fi": "Wieniläinen kahvila"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "Universitätsring 4, 1010 Wien",
+      "latitude": 48.2115624,
+      "longitude": 16.3614497,
+      "family": "sweet",
+      "depth": 3,
+      "kick": 1,
+      "axes": {
+        "sweetness": 3,
+        "heaviness": 2.5,
+        "acidity": 2
+      },
+      "confidence": "medium",
+      "eye": "harmony",
+      "notes": {
+        "ko": [
+          "사과 슈트루델이 특히 훌륭하고, 바닐라 소스를 곁들이면 가장 좋다.",
+          "낮에는 뛰어난 파티세리를 갖춘 정통 빈 커피하우스다."
+        ],
+        "en": [
+          "The apple strudel is particularly fine, ideally with vanilla sauce.",
+          "By day it is a classic Viennese coffee house with an outstanding patisserie."
+        ],
+        "ja": [
+          "アプフェルシュトゥルーデルが格別で、バニラソース添えが一番だ。",
+          "昼は優れた菓子を揃える正統派のウィーンのカフェハウス。"
+        ],
+        "zh-Hans": [
+          "苹果卷格外出色，最好配香草酱。",
+          "白天是拥有出色甜点的经典维也纳咖啡馆。"
+        ],
+        "zh-Hant": [
+          "蘋果捲格外出色，最好配香草醬。",
+          "白天是擁有出色甜點的經典維也納咖啡館。"
+        ],
+        "th": [
+          "อัปเฟิลชตรูเดิลดีเป็นพิเศษ ควรกินกับซอสวานิลลา",
+          "ตอนกลางวันเป็นคาเฟ่เวียนนาแบบคลาสสิกที่มีขนมอบยอดเยี่ยม"
+        ],
+        "vi": [
+          "Bánh strudel táo đặc biệt ngon, tốt nhất ăn với sốt vani.",
+          "Ban ngày đây là quán cà phê Viên cổ điển với bánh ngọt xuất sắc."
+        ],
+        "id": [
+          "Strudel apelnya sangat istimewa, paling pas dengan saus vanila.",
+          "Siang hari ini kedai kopi Wina klasik dengan patiseri unggul."
+        ],
+        "es": [
+          "El strudel de manzana es especialmente bueno, mejor con salsa de vainilla.",
+          "De día es un café vienés clásico con una pastelería sobresaliente."
+        ],
+        "fr": [
+          "Le strudel aux pommes est particulièrement réussi, idéalement avec une sauce vanille.",
+          "Le jour, c'est un café viennois classique à la pâtisserie remarquable."
+        ],
+        "it": [
+          "Lo strudel di mele è particolarmente buono, ideale con salsa alla vaniglia.",
+          "Di giorno è un classico caffè viennese con una pasticceria eccellente."
+        ],
+        "pt-BR": [
+          "O strudel de maçã é especialmente bom, de preferência com molho de baunilha.",
+          "De dia é um café vienense clássico com confeitaria excelente."
+        ],
+        "de": [
+          "Der Apfelstrudel ist besonders gut, am besten mit Vanillesauce.",
+          "Tagsüber ein klassisches Wiener Kaffeehaus mit hervorragender Patisserie."
+        ],
+        "ru": [
+          "Яблочный штрудель особенно хорош, лучше всего с ванильным соусом.",
+          "Днём это классическая венская кофейня с превосходной кондитерской."
+        ],
+        "cs": [
+          "Jablečný štrúdl je obzvlášť dobrý, nejlépe s vanilkovou omáčkou.",
+          "Přes den je to klasická vídeňská kavárna s vynikající cukrárnou."
+        ],
+        "pl": [
+          "Strudel jabłkowy jest wyjątkowo dobry, najlepiej z sosem waniliowym.",
+          "Za dnia to klasyczna wiedeńska kawiarnia ze świetną cukiernią."
+        ],
+        "el": [
+          "Το στρούντελ μήλου είναι ιδιαίτερα καλό, ιδανικά με σάλτσα βανίλιας.",
+          "Τη μέρα είναι κλασικό βιεννέζικο καφενείο με εξαιρετική ζαχαροπλαστική."
+        ],
+        "tr": [
+          "Elmalı strudel özellikle iyi, en güzeli vanilya sosuyla.",
+          "Gündüzleri mükemmel pastaneli klasik bir Viyana kahvehanesi."
+        ],
+        "nl": [
+          "De appelstrudel is bijzonder goed, het liefst met vanillesaus.",
+          "Overdag een klassiek Weens koffiehuis met uitstekende patisserie."
+        ],
+        "da": [
+          "Æblestrudelen er særlig god, helst med vaniljesauce.",
+          "Om dagen et klassisk wienerkaffehus med fremragende konditori."
+        ],
+        "nb": [
+          "Eplestrudelen er særlig god, helst med vaniljesaus.",
+          "På dagtid et klassisk wienerkaffehus med fremragende konditori."
+        ],
+        "sv": [
+          "Äppelstrudeln är särskilt god, helst med vaniljsås.",
+          "Dagtid ett klassiskt wienskt kaffehus med utmärkt konditori."
+        ],
+        "fi": [
+          "Omenastrudeli on erityisen hyvä, mieluiten vaniljakastikkeen kera.",
+          "Päivisin se on klassinen wieniläinen kahvila erinomaisine leivonnaisineen."
+        ]
+      },
+      "signature": {
+        "ko": "사과 슈트루델과 바닐라 소스",
+        "en": "Apple strudel with vanilla sauce",
+        "ja": "アプフェルシュトゥルーデルのバニラソース添え",
+        "zh-Hans": "苹果卷配香草酱",
+        "zh-Hant": "蘋果捲配香草醬",
+        "th": "อัปเฟิลชตรูเดิลกับซอสวานิลลา",
+        "vi": "Strudel táo với sốt vani",
+        "id": "Strudel apel dengan saus vanila",
+        "es": "Strudel de manzana con salsa de vainilla",
+        "fr": "Strudel aux pommes, sauce vanille",
+        "it": "Strudel di mele con salsa alla vaniglia",
+        "pt-BR": "Strudel de maçã com molho de baunilha",
+        "de": "Apfelstrudel mit Vanillesauce",
+        "ru": "Яблочный штрудель с ванильным соусом",
+        "cs": "Jablečný štrúdl s vanilkovou omáčkou",
+        "pl": "Strudel jabłkowy z sosem waniliowym",
+        "el": "Στρούντελ μήλου με σάλτσα βανίλιας",
+        "tr": "Vanilya soslu elmalı strudel",
+        "nl": "Appelstrudel met vanillesaus",
+        "da": "Æblestrudel med vaniljesauce",
+        "nb": "Eplestrudel med vaniljesaus",
+        "sv": "Äppelstrudel med vaniljsås",
+        "fi": "Omenastrudeli vaniljakastikkeella"
+      },
+      "sources": [
+        "https://www.timeout.com/vienna/restaurants/best-cafes-in-vienna",
+        "https://www.wien.info/en/dine-drink/coffeehouses/in-the-old-city-348958"
+      ]
+    },
+    {
+      "id": "vienna-cafe-schwarzenberg",
+      "language": "de",
+      "name": {
+        "de": "Café Schwarzenberg",
+        "en": "Café Schwarzenberg",
+        "ko": "카페 슈바르첸베르크"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "빈 커피하우스",
+        "en": "Viennese coffee house",
+        "ja": "ウィーンのカフェハウス",
+        "zh-Hans": "维也纳咖啡馆",
+        "zh-Hant": "維也納咖啡館",
+        "th": "คาเฟ่แบบเวียนนา",
+        "vi": "Quán cà phê kiểu Viên",
+        "id": "Kedai kopi khas Wina",
+        "es": "Café vienés",
+        "fr": "Café viennois",
+        "it": "Caffè viennese",
+        "pt-BR": "Café vienense",
+        "de": "Wiener Kaffeehaus",
+        "ru": "Венская кофейня",
+        "cs": "Vídeňská kavárna",
+        "pl": "Wiedeńska kawiarnia",
+        "el": "Βιεννέζικο καφενείο",
+        "tr": "Viyana kahvehanesi",
+        "nl": "Weens koffiehuis",
+        "da": "Wienerkaffehus",
+        "nb": "Wienerkaffehus",
+        "sv": "Wienskt kaffehus",
+        "fi": "Wieniläinen kahvila"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "Kärntner Ring 17, 1010 Wien",
+      "latitude": 48.2018516,
+      "longitude": 16.3739176,
+      "family": "sweet",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 3,
+        "acidity": 1
+      },
+      "confidence": "medium",
+      "eye": "personality",
+      "notes": {
+        "ko": [
+          "시나몬 · 바닐라 · 휘핑크림을 곁들인 '알트 비너 아르트' 핫초콜릿을 권한다.",
+          "독특하고 술이 든 빈식 커피가 여러 가지 있다.",
+          "전통 커피 · 차와 케이크 한 조각을 즐기기 좋다."
+        ],
+        "en": [
+          "Try the 'Alt Wiener Art' hot chocolate with cinnamon, vanilla and whipped cream.",
+          "There is a wide range of curious, often boozy Viennese coffees.",
+          "It suits traditional coffee and tea with a slice of cake."
+        ],
+        "ja": [
+          "シナモン、バニラ、ホイップクリーム添えのホットチョコレート「アルト・ウィーナー・アルト」がおすすめ。",
+          "風変わりで酒入りのことも多いウィーン風コーヒーが豊富だ。",
+          "伝統のコーヒーや紅茶とケーキ一切れを楽しむのにいい。"
+        ],
+        "zh-Hans": [
+          "推荐配肉桂、香草和鲜奶油的“老维也纳式”热巧克力。",
+          "有多种别致、常常加酒的维也纳咖啡。",
+          "适合点传统咖啡或茶配一块蛋糕。"
+        ],
+        "zh-Hant": [
+          "推薦配肉桂、香草和鮮奶油的「老維也納式」熱巧克力。",
+          "有多種別緻、常常加酒的維也納咖啡。",
+          "適合點傳統咖啡或茶配一塊蛋糕。"
+        ],
+        "th": [
+          "ลองช็อกโกแลตร้อน 'อัลท์ วีเนอร์ อาร์ท' กับอบเชย วานิลลาและวิปครีม",
+          "มีกาแฟเวียนนาแปลกๆ หลายแบบ หลายแก้วใส่เหล้า",
+          "เหมาะกับกาแฟหรือชาแบบดั้งเดิมคู่เค้กสักชิ้น"
+        ],
+        "vi": [
+          "Nên thử sô-cô-la nóng 'Alt Wiener Art' với quế, vani và kem tươi.",
+          "Có nhiều loại cà phê Viên lạ, thường pha rượu.",
+          "Hợp để uống cà phê hay trà truyền thống với một miếng bánh."
+        ],
+        "id": [
+          "Cobalah cokelat panas 'Alt Wiener Art' dengan kayu manis, vanila, dan krim kocok.",
+          "Ada beragam kopi Wina yang unik, sering beralkohol.",
+          "Cocok untuk kopi atau teh tradisional dengan sepotong kue."
+        ],
+        "es": [
+          "Pruebe el chocolate caliente 'Alt Wiener Art' con canela, vainilla y nata montada.",
+          "Hay una amplia gama de cafés vieneses curiosos y a menudo con alcohol.",
+          "Va bien para un café o té tradicional con una porción de tarta."
+        ],
+        "fr": [
+          "Goûtez le chocolat chaud « Alt Wiener Art » à la cannelle, vanille et crème fouettée.",
+          "Il y a un large choix de cafés viennois insolites, souvent alcoolisés.",
+          "On y prend café ou thé traditionnels avec une part de gâteau."
+        ],
+        "it": [
+          "Provate la cioccolata calda 'Alt Wiener Art' con cannella, vaniglia e panna montata.",
+          "C'è un'ampia scelta di curiosi caffè viennesi, spesso alcolici.",
+          "È adatto a un caffè o tè tradizionale con una fetta di torta."
+        ],
+        "pt-BR": [
+          "Experimente o chocolate quente 'Alt Wiener Art' com canela, baunilha e chantili.",
+          "Há muitos cafés vienenses curiosos, muitas vezes com álcool.",
+          "Combina com café ou chá tradicional e uma fatia de bolo."
+        ],
+        "de": [
+          "Zu empfehlen ist die heiße Schokolade „Alt Wiener Art“ mit Zimt, Vanille und Schlagobers.",
+          "Es gibt eine große Auswahl an kuriosen, oft hochprozentigen Wiener Kaffees.",
+          "Ideal für traditionellen Kaffee oder Tee und ein Stück Torte."
+        ],
+        "ru": [
+          "Стоит попробовать горячий шоколад «по-старовенски» с корицей, ванилью и взбитыми сливками.",
+          "Большой выбор необычных, часто крепких венских кофейных напитков.",
+          "Хорошо подходит для традиционного кофе или чая с куском торта."
+        ],
+        "cs": [
+          "Ochutnejte horkou čokoládu „Alt Wiener Art“ se skořicí, vanilkou a šlehačkou.",
+          "Je tu široký výběr kuriózních, často alkoholických vídeňských káv.",
+          "Hodí se na tradiční kávu nebo čaj s kouskem dortu."
+        ],
+        "pl": [
+          "Warto spróbować gorącej czekolady „Alt Wiener Art” z cynamonem, wanilią i bitą śmietaną.",
+          "Jest szeroki wybór nietypowych, często mocnych kaw wiedeńskich.",
+          "Pasuje do tradycyjnej kawy lub herbaty z kawałkiem tortu."
+        ],
+        "el": [
+          "Δοκιμάστε τη ζεστή σοκολάτα «Alt Wiener Art» με κανέλα, βανίλια και σαντιγί.",
+          "Υπάρχει μεγάλη ποικιλία από ιδιόρρυθμους, συχνά αλκοολούχους βιεννέζικους καφέδες.",
+          "Ταιριάζει για παραδοσιακό καφέ ή τσάι με ένα κομμάτι κέικ."
+        ],
+        "tr": [
+          "Tarçın, vanilya ve krem şantili 'Alt Wiener Art' sıcak çikolatayı deneyin.",
+          "İlginç, çoğu zaman alkollü pek çok Viyana kahvesi var.",
+          "Geleneksel kahve ya da çayın yanında bir dilim pasta için uygun."
+        ],
+        "nl": [
+          "Probeer de warme chocolade ‘Alt Wiener Art’ met kaneel, vanille en slagroom.",
+          "Er is een ruime keus aan curieuze, vaak alcoholische Weense koffies.",
+          "Geschikt voor traditionele koffie of thee met een stuk taart."
+        ],
+        "da": [
+          "Prøv den varme chokolade ‘Alt Wiener Art’ med kanel, vanilje og flødeskum.",
+          "Der er et stort udvalg af kuriøse, ofte alkoholiske wienerkaffer.",
+          "Velegnet til traditionel kaffe eller te med et stykke kage."
+        ],
+        "nb": [
+          "Prøv den varme sjokoladen «Alt Wiener Art» med kanel, vanilje og krem.",
+          "Det er et stort utvalg av kuriøse, ofte alkoholholdige wienerkaffer.",
+          "Passer til tradisjonell kaffe eller te med et kakestykke."
+        ],
+        "sv": [
+          "Prova den varma chokladen ”Alt Wiener Art” med kanel, vanilj och vispgrädde.",
+          "Det finns ett stort urval av kuriösa, ofta spritiga wienerkaffer.",
+          "Passar för traditionellt kaffe eller te med en tårtbit."
+        ],
+        "fi": [
+          "Maista ”Alt Wiener Art” -kaakaota kanelin, vaniljan ja kermavaahdon kera.",
+          "Tarjolla on laaja valikoima erikoisia, usein alkoholipitoisia wieniläiskahveja.",
+          "Sopii perinteiselle kahville tai teelle kakunpalan kanssa."
+        ]
+      },
+      "signature": {
+        "ko": "알트 비너 아르트 핫초콜릿",
+        "en": "Hot chocolate 'Alt Wiener Art'",
+        "ja": "ホットチョコレート「アルト・ウィーナー・アルト」",
+        "zh-Hans": "老维也纳式热巧克力",
+        "zh-Hant": "老維也納式熱巧克力",
+        "th": "ช็อกโกแลตร้อนอัลท์ วีเนอร์ อาร์ท",
+        "vi": "Sô-cô-la nóng 'Alt Wiener Art'",
+        "id": "Cokelat panas 'Alt Wiener Art'",
+        "es": "Chocolate caliente 'Alt Wiener Art'",
+        "fr": "Chocolat chaud « Alt Wiener Art »",
+        "it": "Cioccolata calda 'Alt Wiener Art'",
+        "pt-BR": "Chocolate quente 'Alt Wiener Art'",
+        "de": "Heiße Schokolade „Alt Wiener Art“",
+        "ru": "Горячий шоколад по-старовенски",
+        "cs": "Horká čokoláda „Alt Wiener Art“",
+        "pl": "Gorąca czekolada „Alt Wiener Art”",
+        "el": "Ζεστή σοκολάτα «Alt Wiener Art»",
+        "tr": "'Alt Wiener Art' sıcak çikolata",
+        "nl": "Warme chocolade ‘Alt Wiener Art’",
+        "da": "Varm chokolade ‘Alt Wiener Art’",
+        "nb": "Varm sjokolade «Alt Wiener Art»",
+        "sv": "Varm choklad ”Alt Wiener Art”",
+        "fi": "”Alt Wiener Art” -kaakao"
+      },
+      "sources": [
+        "https://www.timeout.com/vienna/restaurants/best-cafes-in-vienna",
+        "https://www.wien.info/en/dine-drink/coffeehouses/top-traditional-coffee-houses-in-vienna-361666"
+      ]
+    },
+    {
+      "id": "vienna-demel",
+      "language": "de",
+      "name": {
+        "de": "Demel",
+        "en": "Demel",
+        "ko": "데멜"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "옛 황실 제과점 · 카페",
+        "en": "Former imperial confectioner and café",
+        "ja": "旧宮廷御用達の菓子店・カフェ",
+        "zh-Hans": "前皇家甜点铺与咖啡馆",
+        "zh-Hant": "前皇家甜點鋪與咖啡館",
+        "th": "ร้านขนมหลวงเก่าและคาเฟ่",
+        "vi": "Tiệm bánh ngự dụng cũ và quán cà phê",
+        "id": "Toko kue bekas pemasok istana dan kafe",
+        "es": "Antigua confitería imperial y café",
+        "fr": "Ancien confiseur impérial et café",
+        "it": "Ex pasticceria imperiale e caffè",
+        "pt-BR": "Antiga confeitaria imperial e café",
+        "de": "Ehemalige k. u. k. Hofzuckerbäckerei und Café",
+        "ru": "Бывшая императорская кондитерская и кафе",
+        "cs": "Bývalá císařská cukrárna a kavárna",
+        "pl": "Dawna cesarska cukiernia i kawiarnia",
+        "el": "Πρώην αυτοκρατορικό ζαχαροπλαστείο και καφέ",
+        "tr": "Eski saray şekercisi ve kafe",
+        "nl": "Voormalige keizerlijke banketbakkerij en café",
+        "da": "Tidligere kejserligt konditori og café",
+        "nb": "Tidligere keiserlig konditori og kafé",
+        "sv": "Före detta kejserligt konditori och kafé",
+        "fi": "Entinen keisarillinen konditoria ja kahvila"
+      },
+      "symbol": "birthday.cake.fill",
+      "address": "Kohlmarkt 14, 1010 Wien",
+      "latitude": 48.2086051,
+      "longitude": 16.367211,
+      "family": "sweet",
+      "depth": 3,
+      "kick": 1,
+      "axes": {
+        "sweetness": 4,
+        "heaviness": 3,
+        "acidity": 1.5
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "상상할 수 있는 모든 빈 케이크와 과자가 메뉴에 있다.",
+          "황후 엘리자베트의 입맛을 사로잡았던 과자들이 지금도 손님을 기쁘게 한다.",
+          "소시지와 머스터드, 슈니첼 같은 짭짤한 요리도 낸다."
+        ],
+        "en": [
+          "Every type of Viennese cake and pastry you can imagine is on the menu.",
+          "Pastries and sweets that once delighted Empress Elisabeth still please visitors today.",
+          "Savoury specialities such as sausages with mustard or schnitzel are also served."
+        ],
+        "ja": [
+          "想像できるあらゆるウィーンのケーキと菓子がメニューにある。",
+          "皇后エリーザベトを喜ばせた菓子が、今も客を楽しませる。",
+          "マスタード添えのソーセージやシュニッツェルなど塩味の料理もある。"
+        ],
+        "zh-Hans": [
+          "你能想到的每一种维也纳蛋糕和点心都在菜单上。",
+          "曾让伊丽莎白皇后欢喜的糕点，至今仍让客人开心。",
+          "也有芥末香肠、炸肉排等咸食。"
+        ],
+        "zh-Hant": [
+          "你能想到的每一種維也納蛋糕和點心都在菜單上。",
+          "曾讓伊莉莎白皇后歡喜的糕點，至今仍讓客人開心。",
+          "也有芥末香腸、炸肉排等鹹食。"
+        ],
+        "th": [
+          "เค้กและขนมเวียนนาทุกแบบที่นึกออกอยู่ในเมนู",
+          "ขนมที่เคยถูกปากจักรพรรดินีเอลิซาเบทยังทำให้ผู้มาเยือนชื่นใจจนวันนี้",
+          "มีของคาวอย่างไส้กรอกกับมัสตาร์ดหรือชนิทเซลด้วย"
+        ],
+        "vi": [
+          "Mọi loại bánh ngọt Viên có thể nghĩ ra đều có trong thực đơn.",
+          "Những món bánh từng làm Hoàng hậu Elisabeth hài lòng vẫn làm khách vui hôm nay.",
+          "Cũng có món mặn như xúc xích mù tạt hay schnitzel."
+        ],
+        "id": [
+          "Setiap jenis kue dan pastri Wina yang bisa dibayangkan ada di menu.",
+          "Kue-kue yang dulu memanjakan Permaisuri Elisabeth masih menyenangkan pengunjung kini.",
+          "Ada juga hidangan gurih seperti sosis dengan mustard atau schnitzel."
+        ],
+        "es": [
+          "En la carta está cada tarta y pastel vienés que se pueda imaginar.",
+          "Los dulces que deleitaron a la emperatriz Isabel siguen alegrando a los clientes.",
+          "También sirve platos salados como salchichas con mostaza o schnitzel."
+        ],
+        "fr": [
+          "Tous les gâteaux et pâtisseries viennois imaginables figurent à la carte.",
+          "Les douceurs qui ravissaient l'impératrice Élisabeth enchantent encore les visiteurs.",
+          "On y sert aussi du salé, saucisses à la moutarde ou schnitzel."
+        ],
+        "it": [
+          "In carta c'è ogni torta e pasticcino viennese immaginabile.",
+          "I dolci che deliziavano l'imperatrice Elisabetta rallegrano ancora oggi i clienti.",
+          "Ci sono anche piatti salati come salsicce con senape o schnitzel."
+        ],
+        "pt-BR": [
+          "Todo bolo e doce vienense imaginável está no cardápio.",
+          "Os doces que encantavam a imperatriz Elisabeth ainda agradam os visitantes.",
+          "Também há salgados como salsichas com mostarda ou schnitzel."
+        ],
+        "de": [
+          "Jede erdenkliche Wiener Torte und Mehlspeise steht auf der Karte.",
+          "Süßes, das einst Kaiserin Elisabeth begeisterte, erfreut Gäste bis heute.",
+          "Es gibt auch Pikantes wie Würstel mit Senf oder Schnitzel."
+        ],
+        "ru": [
+          "В меню есть все мыслимые венские торты и пирожные.",
+          "Сладости, когда-то радовавшие императрицу Елизавету, и сегодня радуют гостей.",
+          "Подают и несладкое — сосиски с горчицей или шницель."
+        ],
+        "cs": [
+          "Na lístku je každý myslitelný vídeňský dort a zákusek.",
+          "Sladkosti, které kdysi těšily císařovnu Alžbětu, těší hosty dodnes.",
+          "Podávají se i slaná jídla jako párky s hořčicí nebo řízek."
+        ],
+        "pl": [
+          "W karcie jest każde wiedeńskie ciasto i ciastko, jakie można sobie wyobrazić.",
+          "Słodycze, które zachwycały cesarzową Elżbietę, wciąż cieszą gości.",
+          "Są też dania wytrawne, jak kiełbaski z musztardą czy sznycel."
+        ],
+        "el": [
+          "Στο μενού υπάρχει κάθε βιεννέζικο γλυκό και κέικ που μπορεί να φανταστεί κανείς.",
+          "Γλυκά που κάποτε ευχαριστούσαν την αυτοκράτειρα Ελισάβετ χαροποιούν ακόμη τους επισκέπτες.",
+          "Σερβίρονται και αλμυρά, όπως λουκάνικα με μουστάρδα ή σνίτσελ."
+        ],
+        "tr": [
+          "Akla gelebilecek her Viyana pastası ve tatlısı menüde.",
+          "Bir zamanlar İmparatoriçe Elisabeth'i memnun eden tatlılar bugün de ziyaretçileri sevindiriyor.",
+          "Hardallı sosis ya da şnitzel gibi tuzlu yemekler de var."
+        ],
+        "nl": [
+          "Elke denkbare Weense taart en elk gebak staat op de kaart.",
+          "Zoetigheid die ooit keizerin Elisabeth verrukte, bekoort nog steeds bezoekers.",
+          "Er zijn ook hartige gerechten zoals worstjes met mosterd of schnitzel."
+        ],
+        "da": [
+          "Alle tænkelige wienerkager og -bagværk står på kortet.",
+          "Søde sager, der engang glædede kejserinde Elisabeth, glæder stadig gæsterne.",
+          "Der serveres også salt mad som pølser med sennep eller schnitzel."
+        ],
+        "nb": [
+          "Alle tenkelige wienerkaker og bakverk står på menyen.",
+          "Søtsaker som en gang gledet keiserinne Elisabeth, gleder fortsatt gjestene.",
+          "Det serveres også salt mat som pølser med sennep eller schnitzel."
+        ],
+        "sv": [
+          "Alla tänkbara wienska tårtor och bakverk finns på menyn.",
+          "Sötsaker som en gång gladde kejsarinnan Elisabeth gläder fortfarande gästerna.",
+          "Det serveras också salta rätter som korv med senap eller schnitzel."
+        ],
+        "fi": [
+          "Listalla on jokainen kuviteltavissa oleva wieniläinen kakku ja leivos.",
+          "Herkut, jotka aikoinaan ilahduttivat keisarinna Elisabethia, ilahduttavat yhä vieraita.",
+          "Tarjolla on myös suolaista, kuten makkaroita sinapin kera tai schnitzeliä."
+        ]
+      },
+      "signature": {
+        "ko": "빈 케이크와 과자",
+        "en": "Viennese cakes and pastries",
+        "ja": "ウィーンのケーキと菓子",
+        "zh-Hans": "维也纳蛋糕与点心",
+        "zh-Hant": "維也納蛋糕與點心",
+        "th": "เค้กและขนมเวียนนา",
+        "vi": "Bánh ngọt kiểu Viên",
+        "id": "Kue dan pastri Wina",
+        "es": "Tartas y pasteles vieneses",
+        "fr": "Gâteaux et pâtisseries viennois",
+        "it": "Torte e pasticceria viennese",
+        "pt-BR": "Bolos e doces vienenses",
+        "de": "Wiener Torten und Mehlspeisen",
+        "ru": "Венские торты и пирожные",
+        "cs": "Vídeňské dorty a zákusky",
+        "pl": "Wiedeńskie torty i ciastka",
+        "el": "Βιεννέζικα κέικ και γλυκά",
+        "tr": "Viyana pastaları ve tatlıları",
+        "nl": "Weense taarten en gebak",
+        "da": "Wienerkager og bagværk",
+        "nb": "Wienerkaker og bakverk",
+        "sv": "Wienska tårtor och bakverk",
+        "fi": "Wieniläiset kakut ja leivokset"
+      },
+      "sources": [
+        "https://www.timeout.com/vienna/restaurants/best-cafes-in-vienna",
+        "https://www.wien.info/en/dine-drink/coffeehouses/in-the-old-city-348958"
+      ]
+    }
+  ]
+}
