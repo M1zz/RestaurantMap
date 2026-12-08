@@ -123,7 +123,7 @@
 - [ ] 수라바야 (surabaya)
 - [ ] 가오슝 (kaohsiung)
 - [ ] 타이중 (taichung)
-- [ ] 싱가포르 (singapore)
+- [ ] 싱가포르 (singapore) — 진행 중 2026-12-08 · 4곳
 - [ ] 쿠알라룸푸르 (kuala-lumpur)
 - [ ] 페낭 (penang)
 - [ ] 우한 (wuhan)

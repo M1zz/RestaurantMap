@@ -1,0 +1,871 @@
+{
+  "city": "singapore",
+  "country": "SG",
+  "researchedAt": "2026-12-08",
+  "center": {
+    "latitude": 1.2932,
+    "longitude": 103.852
+  },
+  "places": [
+    {
+      "id": "singapore-kok-sen",
+      "language": "zh-Hans",
+      "name": {
+        "en": "Kok Sen",
+        "zh-Hans": "国成菜馆",
+        "ko": "콕센"
+      },
+      "city": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "ja": "シンガポール",
+        "zh-Hans": "新加坡",
+        "zh-Hant": "新加坡",
+        "th": "สิงคโปร์",
+        "vi": "Singapore",
+        "id": "Singapura",
+        "es": "Singapur",
+        "fr": "Singapour",
+        "it": "Singapore",
+        "pt-BR": "Singapura",
+        "de": "Singapur",
+        "ru": "Сингапур",
+        "cs": "Singapur",
+        "pl": "Singapur",
+        "el": "Σιγκαπούρη",
+        "tr": "Singapur",
+        "nl": "Singapore",
+        "da": "Singapore",
+        "nb": "Singapore",
+        "sv": "Singapore",
+        "fi": "Singapore"
+      },
+      "cuisine": {
+        "ko": "싱가포르 중식 볶음요리(쯔차)",
+        "en": "Zi char (Singaporean Chinese)",
+        "ja": "シンガポール式中華（ツーチャー）",
+        "zh-Hans": "煮炒（新加坡中餐）",
+        "zh-Hant": "煮炒（新加坡中菜）",
+        "th": "อาหารจีนสิงคโปร์ (จี่ชา)",
+        "vi": "Món xào Hoa kiểu Singapore (zi char)",
+        "id": "Masakan Tionghoa Singapura (zi char)",
+        "es": "Cocina china de Singapur (zi char)",
+        "fr": "Cuisine chinoise de Singapour (zi char)",
+        "it": "Cucina cinese di Singapore (zi char)",
+        "pt-BR": "Culinária chinesa de Singapura (zi char)",
+        "de": "Singapurisch-chinesische Küche (Zi Char)",
+        "ru": "Сингапурская китайская кухня (цзы-ча)",
+        "cs": "Singapurská čínská kuchyně (zi char)",
+        "pl": "Kuchnia chińska Singapuru (zi char)",
+        "el": "Κινεζική κουζίνα Σιγκαπούρης (zi char)",
+        "tr": "Singapur Çin mutfağı (zi char)",
+        "nl": "Singaporees-Chinese keuken (zi char)",
+        "da": "Singaporeansk-kinesisk køkken (zi char)",
+        "nb": "Singaporsk-kinesisk mat (zi char)",
+        "sv": "Singaporiansk-kinesiskt kök (zi char)",
+        "fi": "Singaporelais-kiinalainen keittiö (zi char)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "2/4 Keong Saik Road, Singapore 089112",
+      "latitude": 1.2792896,
+      "longitude": 103.841606,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "볶음요리마다 웍의 불맛이 뚜렷하다.",
+          "허펀은 불향이 배어 있고, 걸쭉한 새우 그레이비가 달면서도 짭조름하게 감싼다.",
+          "검은콩 소스의 여주 돼지갈비, 끓는 채로 나오는 뚝배기 양타오푸도 낸다."
+        ],
+        "en": [
+          "The stir-fries carry an exceptional wok hei.",
+          "The hor fun is smoky and coated in a thick prawn gravy that tastes sweet and briny at once.",
+          "There are also bitter gourd pork ribs in black bean gravy and a bubbling claypot yong tau foo."
+        ],
+        "ja": [
+          "炒め物にはどれも際立った鍋の香り（ウォックヘイ）がある。",
+          "ホーファンは香ばしく、甘さと磯の塩気を併せ持つ濃いエビのあんが絡む。",
+          "黒豆ソースのゴーヤと豚スペアリブ、ぐつぐつ煮立った土鍋の醸豆腐（ヨンタウフー）もある。"
+        ],
+        "zh-Hans": [
+          "小炒都带着出色的镬气。",
+          "河粉带着烟熏香，裹着浓稠的虾汁，甜中带咸鲜。",
+          "还有豆豉苦瓜排骨，以及滚烫上桌的砂煲酿豆腐。"
+        ],
+        "zh-Hant": [
+          "小炒都帶著出色的鑊氣。",
+          "河粉帶著煙燻香，裹著濃稠的蝦汁，甜中帶鹹鮮。",
+          "還有豆豉苦瓜排骨，以及滾燙上桌的砂煲釀豆腐。"
+        ],
+        "th": [
+          "ผัดทุกจานมีกลิ่นกระทะ (หวอกเฮ) โดดเด่น",
+          "เส้นหอมกลิ่นควัน คลุกน้ำราดกุ้งข้นที่ทั้งหวานและเค็มแบบทะเล",
+          "มีซี่โครงหมูมะระซอสเต้าซี่ และหย่งเต้าฟูหม้อดินเดือดปุด ๆ ด้วย"
+        ],
+        "vi": [
+          "Các món xào đều đậm hơi chảo (wok hei).",
+          "Sợi hor fun thơm khói, phủ lớp sốt tôm sệt vừa ngọt vừa mặn mòi.",
+          "Còn có sườn heo khổ qua sốt đậu đen và đậu hũ nhồi (yong tau foo) nấu niêu sôi sùng sục."
+        ],
+        "id": [
+          "Tumisannya punya aroma wajan (wok hei) yang menonjol.",
+          "Hor fun-nya beraroma asap dan berbalut kuah udang kental yang manis sekaligus gurih asin.",
+          "Ada pula iga babi pare bersaus tausi dan yong tau foo kuali tanah yang disajikan mendidih."
+        ],
+        "es": [
+          "Los salteados tienen un 'wok hei' (aroma de wok) excepcional.",
+          "El hor fun sabe ahumado y va cubierto de una salsa espesa de langostino, dulce y salina a la vez.",
+          "También hay costillas de cerdo con melón amargo en salsa de frijol negro y un yong tau foo en cazuela de barro hirviendo."
+        ],
+        "fr": [
+          "Les sautés ont un remarquable « wok hei », le souffle du wok.",
+          "Le hor fun, fumé, est nappé d'une sauce épaisse aux crevettes, à la fois douce et iodée.",
+          "Il y a aussi des travers de porc au melon amer sauce aux haricots noirs et un yong tau foo bouillonnant en marmite de terre."
+        ],
+        "it": [
+          "I saltati hanno uno spiccato 'wok hei', l'aroma del wok.",
+          "L'hor fun sa di affumicato ed è avvolto da un sugo denso di gamberi, dolce e sapido insieme.",
+          "Ci sono anche costine di maiale con melone amaro in salsa di fagioli neri e uno yong tau foo in pentola di coccio ribollente."
+        ],
+        "pt-BR": [
+          "Os salteados têm um 'wok hei' (sabor de wok) excepcional.",
+          "O hor fun tem sabor defumado e vem coberto por um molho espesso de camarão, doce e salgado ao mesmo tempo.",
+          "Há também costelinha de porco com melão-de-são-caetano em molho de feijão-preto e yong tau foo borbulhando na panela de barro."
+        ],
+        "de": [
+          "Die Pfannengerichte haben ein ausgeprägtes Wok-Hei, das Röstaroma des Woks.",
+          "Die Hor Fun schmecken rauchig und sind mit einer dicken Garnelensoße überzogen, süß und meeressalzig zugleich.",
+          "Dazu gibt es Schweinerippchen mit Bittermelone in Schwarzbohnensoße und brodelndes Yong Tau Foo im Tontopf."
+        ],
+        "ru": [
+          "Жареные блюда отличаются ярким «дыханием вока».",
+          "Хо-фан с дымком покрыт густой креветочной подливой — сладкой и солоноватой одновременно.",
+          "Есть и свиные рёбрышки с горькой тыквой в соусе из чёрных бобов, и бурлящий ён-тау-фу в глиняном горшке."
+        ],
+        "cs": [
+          "Restovaná jídla mají výrazné „wok hei“, vůni woku.",
+          "Hor fun je nakouřený a obalený hustou krevetovou omáčkou, sladkou a slanou zároveň.",
+          "Nabízejí také vepřová žebírka s hořkou okurkou v omáčce z černých bobů a bublající yong tau foo v hliněném hrnci."
+        ],
+        "pl": [
+          "Dania smażone mają wyraźny „wok hei”, aromat woka.",
+          "Hor fun jest dymny i oblany gęstym sosem krewetkowym, jednocześnie słodkim i słonawym.",
+          "Są też żeberka z gorzkim melonem w sosie z czarnej fasoli i bulgoczące yong tau foo w glinianym garnku."
+        ],
+        "el": [
+          "Τα σοταρισμένα πιάτα έχουν έντονο «wok hei», το άρωμα του γουόκ.",
+          "Το χορ φαν έχει καπνιστή γεύση και καλύπτεται από πηχτή σάλτσα γαρίδας, γλυκιά και αλμυρή μαζί.",
+          "Υπάρχουν επίσης χοιρινά παϊδάκια με πικροπεπονιά σε σάλτσα μαύρων φασολιών και αχνιστό γιονγκ τάου φου σε πήλινο σκεύος."
+        ],
+        "tr": [
+          "Sote yemeklerde belirgin bir 'wok hei', yani wok kokusu var.",
+          "Hor fun isli bir tat taşır ve hem tatlı hem tuzlu yoğun bir karides sosuna bulanır.",
+          "Siyah fasulye soslu acı kavunlu domuz kaburga ve fokur fokur kaynayan güveçte yong tau foo da var."
+        ],
+        "nl": [
+          "De roerbakgerechten hebben een uitgesproken 'wok hei', het aroma van de wok.",
+          "De hor fun is rokerig en bedekt met een dikke garnalensaus, zoet en zilt tegelijk.",
+          "Er zijn ook spareribs met bittere meloen in zwartebonensaus en borrelende yong tau foo uit de aarden pot."
+        ],
+        "da": [
+          "Wokretterne har en markant 'wok hei', woksens ristede aroma.",
+          "Hor fun'en er røget og dækket af en tyk rejesovs, der er sød og saltholdig på én gang.",
+          "Der er også svineribben med bittermelon i sortbønnesovs og boblende yong tau foo i lergryde."
+        ],
+        "nb": [
+          "Wokrettene har en tydelig 'wok hei', wokens ristede aroma.",
+          "Hor fun-en er røkt og dekket av en tykk rekesaus som er søt og salt på en gang.",
+          "Det finnes også svineribbe med bittermelon i svartbønnesaus og boblende yong tau foo i leirgryte."
+        ],
+        "sv": [
+          "Wokrätterna har en tydlig 'wok hei', wokens rostade arom.",
+          "Hor fun-nudlarna är rökiga och täckta av en tjock räksås, söt och salt på samma gång.",
+          "Det finns också revbensspjäll med bittergurka i svartbönssås och bubblande yong tau foo i lergryta."
+        ],
+        "fi": [
+          "Wokkiruoissa on vahva 'wok hei', wokin paahteinen aromi.",
+          "Hor fun on savuinen ja kuorrutettu paksulla katkarapukastikkeella, joka on yhtä aikaa makea ja suolainen.",
+          "Tarjolla on myös porsaan ribsejä katkerakurkun kanssa mustapapukastikkeessa sekä poreileva savipadan yong tau foo."
+        ]
+      },
+      "signature": {
+        "ko": "왕새우 허펀(넓적 쌀국수)",
+        "en": "Big prawn hor fun",
+        "ja": "大海老のホーファン（平打ち米麺）",
+        "zh-Hans": "大虾河粉",
+        "zh-Hant": "大蝦河粉",
+        "th": "เส้นใหญ่กุ้งราดหน้า (ฮอร์ฟัน)",
+        "vi": "Hủ tiếu bản tôm lớn (hor fun)",
+        "id": "Hor fun udang besar",
+        "es": "Hor fun con langostinos",
+        "fr": "Hor fun aux grosses crevettes",
+        "it": "Hor fun con gamberoni",
+        "pt-BR": "Hor fun com camarões grandes",
+        "de": "Hor Fun mit Riesengarnelen",
+        "ru": "Хо-фан с крупными креветками",
+        "cs": "Hor fun s velkými krevetami",
+        "pl": "Hor fun z dużymi krewetkami",
+        "el": "Χορ φαν με μεγάλες γαρίδες",
+        "tr": "Büyük karidesli hor fun",
+        "nl": "Hor fun met grote garnalen",
+        "da": "Hor fun med store rejer",
+        "nb": "Hor fun med store reker",
+        "sv": "Hor fun med stora räkor",
+        "fi": "Hor fun isoilla katkaravuilla"
+      },
+      "sources": [
+        "https://guide.michelin.com/sg/en/singapore-region/singapore/restaurant/kok-sen",
+        "https://www.theinfatuation.com/singapore/reviews/kok-sen"
+      ]
+    },
+    {
+      "id": "singapore-keng-eng-kee",
+      "language": "zh-Hans",
+      "name": {
+        "en": "Keng Eng Kee",
+        "zh-Hans": "琼荣记",
+        "ko": "켕엥키"
+      },
+      "city": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "ja": "シンガポール",
+        "zh-Hans": "新加坡",
+        "zh-Hant": "新加坡",
+        "th": "สิงคโปร์",
+        "vi": "Singapore",
+        "id": "Singapura",
+        "es": "Singapur",
+        "fr": "Singapour",
+        "it": "Singapore",
+        "pt-BR": "Singapura",
+        "de": "Singapur",
+        "ru": "Сингапур",
+        "cs": "Singapur",
+        "pl": "Singapur",
+        "el": "Σιγκαπούρη",
+        "tr": "Singapur",
+        "nl": "Singapore",
+        "da": "Singapore",
+        "nb": "Singapore",
+        "sv": "Singapore",
+        "fi": "Singapore"
+      },
+      "cuisine": {
+        "ko": "싱가포르 중식 볶음요리(쯔차)",
+        "en": "Zi char (Singaporean Chinese)",
+        "ja": "シンガポール式中華（ツーチャー）",
+        "zh-Hans": "煮炒（新加坡中餐）",
+        "zh-Hant": "煮炒（新加坡中菜）",
+        "th": "อาหารจีนสิงคโปร์ (จี่ชา)",
+        "vi": "Món xào Hoa kiểu Singapore (zi char)",
+        "id": "Masakan Tionghoa Singapura (zi char)",
+        "es": "Cocina china de Singapur (zi char)",
+        "fr": "Cuisine chinoise de Singapour (zi char)",
+        "it": "Cucina cinese di Singapore (zi char)",
+        "pt-BR": "Culinária chinesa de Singapura (zi char)",
+        "de": "Singapurisch-chinesische Küche (Zi Char)",
+        "ru": "Сингапурская китайская кухня (цзы-ча)",
+        "cs": "Singapurská čínská kuchyně (zi char)",
+        "pl": "Kuchnia chińska Singapuru (zi char)",
+        "el": "Κινεζική κουζίνα Σιγκαπούρης (zi char)",
+        "tr": "Singapur Çin mutfağı (zi char)",
+        "nl": "Singaporees-Chinese keuken (zi char)",
+        "da": "Singaporeansk-kinesisk køkken (zi char)",
+        "nb": "Singaporsk-kinesisk mat (zi char)",
+        "sv": "Singaporiansk-kinesiskt kök (zi char)",
+        "fi": "Singaporelais-kiinalainen keittiö (zi char)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Blk 124 Bukit Merah Lane 1, #01-136, Singapore 150124",
+      "latitude": 1.285903,
+      "longitude": 103.8037672,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "harmony",
+      "notes": {
+        "ko": [
+          "커피 돼지갈비는 끈적하고 부드러우며, 캐러멜처럼 졸인 커피 소스 향이 먼저 퍼진다.",
+          "처음엔 달고, 알맞은 쓴맛이 뒤를 받쳐 맛의 대비를 만든다.",
+          "칠리크랩은 다른 집보다 밝고 톡 쏘며 토마토의 새콤함이 두드러진다."
+        ],
+        "en": [
+          "The coffee pork ribs are sticky and tender, with the aroma of caramelised coffee gravy arriving first.",
+          "They taste sweet at first, with just enough bitterness to give a grounding contrast.",
+          "The chilli crab is brighter and punchier than most, with a pronounced tomato tang."
+        ],
+        "ja": [
+          "コーヒースペアリブはねっとりとやわらかく、キャラメル状に煮詰めたコーヒーソースの香りが先に立つ。",
+          "最初は甘く、ほどよい苦みが引き締めて対比を生む。",
+          "チリクラブはほかの店より明るく力強く、トマトの酸味がはっきりしている。"
+        ],
+        "zh-Hans": [
+          "咖啡排骨黏糯软嫩，焦糖化的咖啡酱汁香气先扑鼻而来。",
+          "入口先甜，恰到好处的苦味压住阵脚，形成对比。",
+          "辣椒蟹比多数店家更明亮有劲，番茄的酸香格外突出。"
+        ],
+        "zh-Hant": [
+          "咖啡排骨黏糯軟嫩，焦糖化的咖啡醬汁香氣先撲鼻而來。",
+          "入口先甜，恰到好處的苦味壓住陣腳，形成對比。",
+          "辣椒蟹比多數店家更明亮有勁，番茄的酸香格外突出。"
+        ],
+        "th": [
+          "ซี่โครงหมูซอสกาแฟเหนียวหนึบและนุ่ม กลิ่นซอสกาแฟเคี่ยวจนเป็นคาราเมลลอยมาก่อน",
+          "รสแรกหวาน แล้วมีความขมพอดีมาตัดให้เกิดความต่าง",
+          "ปูผัดพริกสดใสจัดจ้านกว่าร้านอื่น ๆ มีรสเปรี้ยวของมะเขือเทศเด่นชัด"
+        ],
+        "vi": [
+          "Sườn sốt cà phê dẻo dính và mềm, mùi sốt cà phê thắng caramel bay tới trước.",
+          "Ban đầu ngọt, rồi chút đắng vừa đủ tạo độ tương phản.",
+          "Cua sốt ớt tươi sáng và đậm đà hơn phần lớn nơi khác, vị chua cà chua nổi rõ."
+        ],
+        "id": [
+          "Iga saus kopinya lengket dan empuk, dengan aroma saus kopi berkaramel yang tercium lebih dulu.",
+          "Awalnya manis, lalu sedikit pahit memberi kontras yang menyeimbangkan.",
+          "Kepiting saus cabainya lebih cerah dan menggigit daripada kebanyakan, dengan rasa asam tomat yang menonjol."
+        ],
+        "es": [
+          "Las costillas al café son pegajosas y tiernas, y el aroma de la salsa de café caramelizada llega primero.",
+          "Primero son dulces, con el amargor justo para dar contraste.",
+          "El cangrejo al chile es más vivo y potente que la mayoría, con un marcado toque ácido de tomate."
+        ],
+        "fr": [
+          "Les travers au café sont collants et tendres, précédés par l'arôme de la sauce au café caramélisée.",
+          "Sucrés d'abord, ils ont juste assez d'amertume pour créer un contraste.",
+          "Le crabe au piment est plus vif et plus percutant que la plupart, avec une nette acidité de tomate."
+        ],
+        "it": [
+          "Le costine al caffè sono appiccicose e tenere, annunciate dal profumo del sugo di caffè caramellato.",
+          "All'inizio sono dolci, con quel tanto di amaro che crea contrasto.",
+          "Il granchio al peperoncino è più vivace e deciso della media, con una spiccata acidità di pomodoro."
+        ],
+        "pt-BR": [
+          "A costelinha ao café é pegajosa e macia, e o aroma do molho de café caramelizado chega primeiro.",
+          "Primeiro vem o doce, com o amargor na medida para dar contraste.",
+          "O caranguejo ao chili é mais vivo e marcante que a maioria, com uma acidez de tomate bem evidente."
+        ],
+        "de": [
+          "Die Kaffee-Rippchen sind klebrig und zart, der Duft der karamellisierten Kaffeesoße kommt zuerst.",
+          "Zuerst süß, dann gerade genug Bitterkeit für einen erdenden Kontrast.",
+          "Die Chili-Krabbe ist frischer und kräftiger als die meisten, mit deutlicher Tomatensäure."
+        ],
+        "ru": [
+          "Рёбрышки в кофейном соусе липкие и нежные, а аромат карамелизованного кофейного соуса чувствуется первым.",
+          "Сначала сладко, а затем ровно столько горечи, чтобы создать контраст.",
+          "Краб чили здесь ярче и резче, чем у большинства, с выраженной томатной кислинкой."
+        ],
+        "cs": [
+          "Kávová žebírka jsou lepkavá a měkká a jako první je cítit karamelizovaná kávová omáčka.",
+          "Nejprve sladká, s přesně takovou hořkostí, aby vznikl kontrast.",
+          "Chilli krab je jasnější a výraznější než jinde, s výraznou rajčatovou kyselostí."
+        ],
+        "pl": [
+          "Żeberka w sosie kawowym są kleiste i miękkie, a najpierw czuć aromat skarmelizowanego sosu kawowego.",
+          "Najpierw słodkie, potem akurat tyle goryczy, by dać kontrast.",
+          "Krab chili jest jaśniejszy i wyrazistszy niż gdzie indziej, z wyraźną pomidorową kwaskowością."
+        ],
+        "el": [
+          "Τα παϊδάκια με καφέ είναι κολλώδη και τρυφερά, με το άρωμα της καραμελωμένης σάλτσας καφέ να έρχεται πρώτο.",
+          "Στην αρχή γλυκά, με όση πικράδα χρειάζεται για να δώσει αντίθεση.",
+          "Το καβούρι τσίλι είναι πιο ζωηρό και έντονο από τα περισσότερα, με αισθητή οξύτητα ντομάτας."
+        ],
+        "tr": [
+          "Kahve soslu kaburgalar yapışkan ve yumuşaktır; karamelleşmiş kahve sosunun kokusu önden gelir.",
+          "Önce tatlıdır, ardından tam kararında bir acılık dengeleyici bir zıtlık kurar.",
+          "Acılı yengeç çoğu yerden daha canlı ve sert, belirgin bir domates ekşiliğiyle."
+        ],
+        "nl": [
+          "De koffie-spareribs zijn kleverig en mals, met eerst de geur van gekaramelliseerde koffiesaus.",
+          "Eerst zoet, met net genoeg bitterheid voor een aardend contrast.",
+          "De chilikrab is frisser en pittiger dan de meeste, met een uitgesproken tomatenzuur."
+        ],
+        "da": [
+          "Kafferibbenene er klæbrige og møre, og duften af karamelliseret kaffesovs kommer først.",
+          "Først søde, med lige nok bitterhed til at give en jordnær kontrast.",
+          "Chilikrabben er friskere og mere markant end de fleste, med tydelig tomatsyrlighed."
+        ],
+        "nb": [
+          "Kafferibba er klissete og mør, og duften av karamellisert kaffesaus kommer først.",
+          "Først søte, med akkurat nok bitterhet til å gi en jordnær kontrast.",
+          "Chilikrabben er friskere og mer markant enn de fleste, med tydelig tomatsyrlighet."
+        ],
+        "sv": [
+          "Kaffespjällen är kladdiga och möra, och doften av karamelliserad kaffesås kommer först.",
+          "Först söta, med precis lagom beska för en jordande kontrast.",
+          "Chilikrabban är friskare och mer slagkraftig än de flesta, med tydlig tomatsyra."
+        ],
+        "fi": [
+          "Kahviribsit ovat tahmeita ja mureita, ja karamellisoidun kahvikastikkeen tuoksu tulee ensin.",
+          "Ensin makeita, ja juuri sopivasti kitkeryyttä antamaan vastapainoa.",
+          "Chilirapu on useimpia raikkaampi ja napakampi, ja tomaatin hapokkuus erottuu selvästi."
+        ]
+      },
+      "signature": {
+        "ko": "커피 돼지갈비",
+        "en": "Coffee pork ribs",
+        "ja": "コーヒー風味の豚スペアリブ",
+        "zh-Hans": "咖啡排骨",
+        "zh-Hant": "咖啡排骨",
+        "th": "ซี่โครงหมูซอสกาแฟ",
+        "vi": "Sườn heo sốt cà phê",
+        "id": "Iga babi saus kopi",
+        "es": "Costillas de cerdo al café",
+        "fr": "Travers de porc au café",
+        "it": "Costine di maiale al caffè",
+        "pt-BR": "Costelinha de porco ao café",
+        "de": "Schweinerippchen mit Kaffeesoße",
+        "ru": "Свиные рёбрышки в кофейном соусе",
+        "cs": "Vepřová žebírka na kávě",
+        "pl": "Żeberka wieprzowe w sosie kawowym",
+        "el": "Χοιρινά παϊδάκια με σάλτσα καφέ",
+        "tr": "Kahve soslu domuz kaburga",
+        "nl": "Spareribs met koffiesaus",
+        "da": "Svineribben med kaffesovs",
+        "nb": "Svineribbe med kaffesaus",
+        "sv": "Revbensspjäll med kaffesås",
+        "fi": "Kahvikastikkeiset porsaanribsit"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/singapore/reviews/keng-eng-kee",
+        "https://guide.michelin.com/sg/en/singapore-region/singapore/restaurant/keng-eng-kee",
+        "https://mothership.sg/2019/08/the-wok-hei-of-alexandra-village-is-the-family-story-of-a-really-good-smell/"
+      ]
+    },
+    {
+      "id": "singapore-candlenut",
+      "language": "en",
+      "name": {
+        "en": "Candlenut",
+        "ko": "캔들넛"
+      },
+      "city": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "ja": "シンガポール",
+        "zh-Hans": "新加坡",
+        "zh-Hant": "新加坡",
+        "th": "สิงคโปร์",
+        "vi": "Singapore",
+        "id": "Singapura",
+        "es": "Singapur",
+        "fr": "Singapour",
+        "it": "Singapore",
+        "pt-BR": "Singapura",
+        "de": "Singapur",
+        "ru": "Сингапур",
+        "cs": "Singapur",
+        "pl": "Singapur",
+        "el": "Σιγκαπούρη",
+        "tr": "Singapur",
+        "nl": "Singapore",
+        "da": "Singapore",
+        "nb": "Singapore",
+        "sv": "Singapore",
+        "fi": "Singapore"
+      },
+      "cuisine": {
+        "ko": "페라나칸 요리",
+        "en": "Peranakan",
+        "ja": "プラナカン料理",
+        "zh-Hans": "娘惹菜",
+        "zh-Hant": "娘惹菜",
+        "th": "อาหารเปอรานากัน",
+        "vi": "Ẩm thực Peranakan",
+        "id": "Masakan Peranakan",
+        "es": "Cocina peranakan",
+        "fr": "Cuisine peranakan",
+        "it": "Cucina peranakan",
+        "pt-BR": "Culinária peranakan",
+        "de": "Peranakan-Küche",
+        "ru": "Перанаканская кухня",
+        "cs": "Peranakanská kuchyně",
+        "pl": "Kuchnia peranakańska",
+        "el": "Κουζίνα Περανακάν",
+        "tr": "Peranakan mutfağı",
+        "nl": "Peranakaanse keuken",
+        "da": "Peranakansk køkken",
+        "nb": "Peranakansk mat",
+        "sv": "Peranakanskt kök",
+        "fi": "Peranakan-keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "17A Dempsey Road, Singapore 249676",
+      "latitude": 1.3058126,
+      "longitude": 103.810034,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "harmony",
+      "notes": {
+        "ko": [
+          "날개콩 샐러드는 상큼한 칼라만시 라임 드레싱으로 대비를 준다.",
+          "응오히앙은 돼지고기와 새우를 채운 바삭한 두부피 말이로, 감칠맛이 깊다.",
+          "부아 클루악 열매는 다크초콜릿과 함께 쌉싸름하고 달콤한 아이스크림으로도 나온다."
+        ],
+        "en": [
+          "The wing bean salad plays on contrast with a zesty calamansi lime dressing.",
+          "The ngoh hiang comes as crisp beancurd rolls stuffed with pork and prawns, deeply savoury.",
+          "Buah keluak even turns up in an ice cream, bittersweet with dark chocolate."
+        ],
+        "ja": [
+          "シカクマメのサラダは、爽やかなカラマンシーライムのドレッシングで対比を効かせる。",
+          "ゴーヒョンは豚肉と海老を詰めたパリッとした湯葉巻きで、旨みが深い。",
+          "ブアクルアはダークチョコレートと合わせたほろ苦いアイスクリームにもなる。"
+        ],
+        "zh-Hans": [
+          "四棱豆沙拉以清爽的金桔青柠酱汁制造对比。",
+          "五香卷是包着猪肉和虾的酥脆腐皮卷，鲜味浓厚。",
+          "黑果甚至做成冰淇淋，配黑巧克力，甘中带苦。"
+        ],
+        "zh-Hant": [
+          "四稜豆沙拉以清爽的金桔青檸醬汁製造對比。",
+          "五香卷是包著豬肉和蝦的酥脆腐皮捲，鮮味濃厚。",
+          "黑果甚至做成冰淇淋，配黑巧克力，甘中帶苦。"
+        ],
+        "th": [
+          "สลัดถั่วพูเล่นกับความต่างด้วยน้ำสลัดส้มจี๊ดมะนาวที่สดชื่น",
+          "โงหยั่ง (หมูหยอง) เป็นฟองเต้าหู้ม้วนกรอบยัดไส้หมูและกุ้ง รสกลมกล่อมลึก",
+          "บัวห์เคอลูอักยังกลายเป็นไอศกรีมรสขมอมหวานกับดาร์กช็อกโกแลต"
+        ],
+        "vi": [
+          "Gỏi đậu rồng tạo tương phản với nước sốt tắc chanh tươi mát.",
+          "Ngoh hiang là cuộn tàu hũ ky giòn nhồi thịt heo và tôm, vị đậm đà sâu.",
+          "Buah keluak còn có mặt trong kem, đắng ngọt cùng sô-cô-la đen."
+        ],
+        "id": [
+          "Salad kecipirnya bermain kontras dengan saus jeruk calamansi yang segar.",
+          "Ngoh hiang berupa gulungan kulit tahu renyah berisi babi dan udang, gurihnya dalam.",
+          "Buah keluak bahkan dijadikan es krim, pahit-manis dengan cokelat hitam."
+        ],
+        "es": [
+          "La ensalada de judía alada juega con contrastes gracias a un aliño vivo de calamansi y lima.",
+          "El ngoh hiang llega en rollitos crujientes de piel de tofu rellenos de cerdo y langostino, de sabor profundo.",
+          "El buah keluak llega incluso a un helado, agridulce con chocolate negro."
+        ],
+        "fr": [
+          "La salade de haricots ailés joue sur les contrastes avec une vinaigrette vive au calamansi et citron vert.",
+          "Le ngoh hiang arrive en rouleaux croustillants de peau de tofu farcis de porc et de crevettes, très savoureux.",
+          "Le buah keluak se retrouve même dans une glace, douce-amère avec du chocolat noir."
+        ],
+        "it": [
+          "L'insalata di fagioli alati gioca sui contrasti con un vivace condimento di calamansi e lime.",
+          "Il ngoh hiang arriva in involtini croccanti di pelle di tofu ripieni di maiale e gamberi, molto saporiti.",
+          "Il buah keluak finisce persino in un gelato, agrodolce con cioccolato fondente."
+        ],
+        "pt-BR": [
+          "A salada de feijão-de-asa brinca com contrastes num tempero vivo de calamansi e limão.",
+          "O ngoh hiang vem em rolinhos crocantes de pele de tofu recheados de porco e camarão, de sabor profundo.",
+          "O buah keluak aparece até num sorvete, agridoce com chocolate amargo."
+        ],
+        "de": [
+          "Der Flügelbohnensalat spielt mit Kontrasten dank eines frischen Calamansi-Limetten-Dressings.",
+          "Ngoh Hiang kommt als knusprige Tofuhaut-Rollen mit Schwein und Garnelen, tief herzhaft.",
+          "Buah Keluak taucht sogar in einem Eis auf, bittersüß mit dunkler Schokolade."
+        ],
+        "ru": [
+          "Салат из крылатой фасоли построен на контрасте благодаря яркой заправке из каламанси и лайма.",
+          "Нго-хиан — хрустящие рулетики из тофу-плёнки со свининой и креветками, очень насыщенные.",
+          "Буах-келуак попадает даже в мороженое — горько-сладкое, с тёмным шоколадом."
+        ],
+        "cs": [
+          "Salát z křídlatých fazolí si hraje s kontrasty díky svěžímu dresinku z calamansi a limetky.",
+          "Ngoh hiang jsou křupavé závitky z tofu kůže plněné vepřovým a krevetami, hluboce chutné.",
+          "Buah keluak se objeví i ve zmrzlině, hořkosladké s tmavou čokoládou."
+        ],
+        "pl": [
+          "Sałatka z fasoli skrzydlatej gra kontrastami dzięki żywemu dressingowi z calamansi i limonki.",
+          "Ngoh hiang to chrupiące roladki ze skórki tofu z wieprzowiną i krewetkami, głęboko wytrawne.",
+          "Buah keluak trafia nawet do lodów, słodko-gorzkich z gorzką czekoladą."
+        ],
+        "el": [
+          "Η σαλάτα με φτερωτά φασόλια παίζει με αντιθέσεις χάρη σε ζωηρό ντρέσινγκ καλαμάνσι και λάιμ.",
+          "Το νγκο χιανγκ είναι τραγανά ρολά από φύλλο τόφου με χοιρινό και γαρίδες, βαθιά γευστικά.",
+          "Το μπούα κελουάκ μπαίνει ακόμη και σε παγωτό, γλυκόπικρο με μαύρη σοκολάτα."
+        ],
+        "tr": [
+          "Kanatlı fasulye salatası, canlı kalamansi-misket limonu sosuyla zıtlıklar kurar.",
+          "Ngoh hiang, domuz eti ve karidesle doldurulmuş çıtır tofu yaprağı rulolarıdır; derin bir lezzeti var.",
+          "Buah keluak bitter çikolatayla acı-tatlı bir dondurmada bile karşınıza çıkar."
+        ],
+        "nl": [
+          "De salade van kevertjesboon speelt met contrast dankzij een frisse dressing van calamansi en limoen.",
+          "Ngoh hiang zijn knapperige rolletjes van tofuvel gevuld met varkensvlees en garnalen, diep hartig.",
+          "Buah keluak duikt zelfs op in een ijsje, bitterzoet met pure chocolade."
+        ],
+        "da": [
+          "Salaten af vingebønner leger med kontraster i en frisk dressing af calamansi og lime.",
+          "Ngoh hiang er sprøde tofuskindsruller fyldt med svinekød og rejer, dybt krydrede.",
+          "Buah keluak dukker endda op i en is, bittersød med mørk chokolade."
+        ],
+        "nb": [
+          "Salaten av vingebønner leker med kontraster i en frisk dressing av calamansi og lime.",
+          "Ngoh hiang er sprø tofuskinnruller fylt med svinekjøtt og reker, dypt smaksrike.",
+          "Buah keluak dukker til og med opp i en is, bittersøt med mørk sjokolade."
+        ],
+        "sv": [
+          "Salladen på vingbönor leker med kontraster i en frisk dressing av calamansi och lime.",
+          "Ngoh hiang är krispiga tofuskinnsrullar fyllda med fläsk och räkor, djupt smakrika.",
+          "Buah keluak dyker till och med upp i en glass, bittersöt med mörk choklad."
+        ],
+        "fi": [
+          "Siivekäspapusalaatti leikittelee kontrasteilla raikkaan calamansi-limettikastikkeen ansiosta.",
+          "Ngoh hiang on rapeita tofukalvorullia, täytteenä porsasta ja katkarapuja, syvän suolaisia.",
+          "Buah keluak päätyy jopa jäätelöön, katkeranmakeaan tumman suklaan kanssa."
+        ]
+      },
+      "signature": {
+        "ko": "부아 클루악 요리",
+        "en": "Buah keluak dishes",
+        "ja": "ブアクルアの料理",
+        "zh-Hans": "黑果（buah keluak）料理",
+        "zh-Hant": "黑果（buah keluak）料理",
+        "th": "อาหารบัวห์เคอลูอัก",
+        "vi": "Các món buah keluak",
+        "id": "Hidangan buah keluak",
+        "es": "Platos de buah keluak",
+        "fr": "Plats au buah keluak",
+        "it": "Piatti al buah keluak",
+        "pt-BR": "Pratos de buah keluak",
+        "de": "Gerichte mit Buah Keluak",
+        "ru": "Блюда с буах-келуак",
+        "cs": "Jídla z buah keluak",
+        "pl": "Dania z buah keluak",
+        "el": "Πιάτα με μπούα κελουάκ",
+        "tr": "Buah keluak yemekleri",
+        "nl": "Gerechten met buah keluak",
+        "da": "Retter med buah keluak",
+        "nb": "Retter med buah keluak",
+        "sv": "Rätter med buah keluak",
+        "fi": "Buah keluak -ruoat"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/singapore/reviews/candlenut",
+        "https://guide.michelin.com/sg/en/singapore-region/singapore/restaurant/candlenut"
+      ]
+    },
+    {
+      "id": "singapore-da-dong-prawn-noodles",
+      "language": "en",
+      "name": {
+        "en": "Da Dong Prawn Noodles",
+        "ko": "다동 새우국수"
+      },
+      "city": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "ja": "シンガポール",
+        "zh-Hans": "新加坡",
+        "zh-Hant": "新加坡",
+        "th": "สิงคโปร์",
+        "vi": "Singapore",
+        "id": "Singapura",
+        "es": "Singapur",
+        "fr": "Singapour",
+        "it": "Singapore",
+        "pt-BR": "Singapura",
+        "de": "Singapur",
+        "ru": "Сингапур",
+        "cs": "Singapur",
+        "pl": "Singapur",
+        "el": "Σιγκαπούρη",
+        "tr": "Singapur",
+        "nl": "Singapore",
+        "da": "Singapore",
+        "nb": "Singapore",
+        "sv": "Singapore",
+        "fi": "Singapore"
+      },
+      "cuisine": {
+        "ko": "새우국수",
+        "en": "Prawn noodles",
+        "ja": "海老麺（プロウンミー）",
+        "zh-Hans": "虾面",
+        "zh-Hant": "蝦麵",
+        "th": "บะหมี่กุ้ง",
+        "vi": "Mì tôm",
+        "id": "Mi udang",
+        "es": "Fideos con langostinos",
+        "fr": "Nouilles aux crevettes",
+        "it": "Noodles ai gamberi",
+        "pt-BR": "Macarrão de camarão",
+        "de": "Garnelennudeln",
+        "ru": "Лапша с креветками",
+        "cs": "Krevetové nudle",
+        "pl": "Makaron z krewetkami",
+        "el": "Νουντλς με γαρίδες",
+        "tr": "Karidesli erişte",
+        "nl": "Garnalennoedels",
+        "da": "Rejenudler",
+        "nb": "Rekenudler",
+        "sv": "Räknudlar",
+        "fi": "Katkarapunuudelit"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "354 Joo Chiat Road, Singapore 427600",
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {
+        "broth": 4,
+        "noodleBite": 3
+      },
+      "confidence": "medium",
+      "eye": "ingredient",
+      "notes": {
+        "ko": [
+          "새우와 돼지갈비로 낸 국물은 살짝 탁하고 감칠맛이 깊으며, 갑각류의 단맛이 풍부하다.",
+          "노란 달걀면은 너무 퍼지지도 딱딱하지도 않게 씹힌다.",
+          "새우는 살이 달고 탱탱하게 씹힌다."
+        ],
+        "en": [
+          "The prawn and pork rib broth is deeply savoury and slightly cloudy, rich with crustacean sweetness.",
+          "The yellow egg noodles have a nice bite, neither soggy nor hard.",
+          "The prawns have sweet flesh and a firm bite."
+        ],
+        "ja": [
+          "海老と豚スペアリブのスープはほんのり濁って旨みが深く、甲殻類の甘みが豊かだ。",
+          "黄色い卵麺は柔らかすぎず硬すぎず、ほどよい歯ごたえがある。",
+          "海老は身が甘く、ぷりっとした歯ごたえだ。"
+        ],
+        "zh-Hans": [
+          "虾和排骨熬的汤微浊，鲜味深厚，满是甲壳类的甘甜。",
+          "黄色蛋面有嚼劲，不软烂也不硬。",
+          "虾肉清甜，口感紧实。"
+        ],
+        "zh-Hant": [
+          "蝦和排骨熬的湯微濁，鮮味深厚，滿是甲殼類的甘甜。",
+          "黃色蛋麵有嚼勁，不軟爛也不硬。",
+          "蝦肉清甜，口感緊實。"
+        ],
+        "th": [
+          "น้ำซุปกุ้งกับซี่โครงหมูขุ่นเล็กน้อย รสกลมกล่อมลึก หวานแบบกุ้งกั้งเต็มที่",
+          "เส้นบะหมี่ไข่สีเหลืองหนึบกำลังดี ไม่เละไม่แข็ง",
+          "กุ้งเนื้อหวานและเด้ง"
+        ],
+        "vi": [
+          "Nước dùng tôm và sườn heo hơi đục, đậm đà sâu, ngọt vị giáp xác.",
+          "Sợi mì trứng vàng dai vừa, không nhũn cũng không cứng.",
+          "Tôm ngọt thịt và chắc."
+        ],
+        "id": [
+          "Kuah udang dan iga babinya agak keruh, gurih mendalam, kaya rasa manis krustasea.",
+          "Mi telur kuningnya kenyal pas, tidak lembek dan tidak keras.",
+          "Udangnya berdaging manis dan kenyal padat."
+        ],
+        "es": [
+          "El caldo de langostino y costilla de cerdo es ligeramente turbio, muy sabroso y rico en dulzor de marisco.",
+          "Los fideos amarillos de huevo tienen buen bocado, ni blandos ni duros.",
+          "Los langostinos tienen carne dulce y textura firme."
+        ],
+        "fr": [
+          "Le bouillon de crevettes et de travers de porc, légèrement trouble, est profondément savoureux et riche de la douceur des crustacés.",
+          "Les nouilles jaunes aux œufs ont une bonne mâche, ni molles ni dures.",
+          "Les crevettes ont une chair sucrée et ferme."
+        ],
+        "it": [
+          "Il brodo di gamberi e costine è un po' torbido, molto saporito e ricco della dolcezza dei crostacei.",
+          "I noodles gialli all'uovo hanno una buona consistenza, né molli né duri.",
+          "I gamberi hanno polpa dolce e soda."
+        ],
+        "pt-BR": [
+          "O caldo de camarão e costela de porco é levemente turvo, muito saboroso e rico na doçura dos crustáceos.",
+          "O macarrão amarelo de ovo tem boa mordida, nem mole nem duro.",
+          "Os camarões têm carne doce e firme."
+        ],
+        "de": [
+          "Die Brühe aus Garnelen und Schweinerippen ist leicht trüb, tief herzhaft und voller Krustentiersüße.",
+          "Die gelben Eiernudeln haben guten Biss, weder matschig noch hart.",
+          "Die Garnelen haben süßes, festes Fleisch."
+        ],
+        "ru": [
+          "Бульон из креветок и свиных рёбер слегка мутный, глубоко насыщенный и богатый сладостью ракообразных.",
+          "Жёлтая яичная лапша приятно упругая — не разваренная и не жёсткая.",
+          "У креветок сладкое и упругое мясо."
+        ],
+        "cs": [
+          "Vývar z krevet a vepřových žeber je lehce kalný, hluboce chutný a plný sladkosti korýšů.",
+          "Žluté vaječné nudle mají pěkný skus, nejsou rozvařené ani tvrdé.",
+          "Krevety mají sladké a pevné maso."
+        ],
+        "pl": [
+          "Bulion z krewetek i żeberek jest lekko mętny, głęboko wytrawny i pełen słodyczy skorupiaków.",
+          "Żółty makaron jajeczny jest sprężysty, ani rozgotowany, ani twardy.",
+          "Krewetki mają słodkie, jędrne mięso."
+        ],
+        "el": [
+          "Ο ζωμός από γαρίδες και χοιρινά παϊδάκια είναι ελαφρώς θολός, βαθιά γευστικός και γεμάτος γλύκα οστρακοειδών.",
+          "Τα κίτρινα αυγονουντλς έχουν ωραία μπουκιά, ούτε λασπωμένα ούτε σκληρά.",
+          "Οι γαρίδες έχουν γλυκιά, σφιχτή σάρκα."
+        ],
+        "tr": [
+          "Karides ve domuz kaburgasından yapılan et suyu hafif bulanık, derin lezzetli ve kabuklu tatlılığıyla dolu.",
+          "Sarı yumurtalı erişte ne lapa ne sert, hoş bir dişe gelir.",
+          "Karideslerin eti tatlı ve sıkıdır."
+        ],
+        "nl": [
+          "De bouillon van garnalen en spareribs is licht troebel, diep hartig en rijk aan de zoetheid van schaaldieren.",
+          "De gele eiernoedels hebben een fijne beet, niet papperig en niet hard.",
+          "De garnalen hebben zoet, stevig vlees."
+        ],
+        "da": [
+          "Bouillonen af rejer og svineribben er let uklar, dybt krydret og fuld af skaldyrssødme.",
+          "De gule ægnudler har god bid, hverken bløde eller hårde.",
+          "Rejerne har sødt og fast kød."
+        ],
+        "nb": [
+          "Kraften av reker og svineribbe er litt uklar, dypt smaksrik og full av skalldyrsødme.",
+          "De gule eggnudlene har god tygg, verken bløte eller harde.",
+          "Rekene har søtt og fast kjøtt."
+        ],
+        "sv": [
+          "Buljongen på räkor och revben är lätt grumlig, djupt smakrik och full av skaldjurssötma.",
+          "De gula äggnudlarna har fint tuggmotstånd, varken sega eller hårda.",
+          "Räkorna har söt och fast kött."
+        ],
+        "fi": [
+          "Katkarapu-porsaanribsiliemi on hieman samea, syvän suolainen ja täynnä äyriäisten makeutta.",
+          "Keltaisissa munanuudeleissa on hyvä purutuntuma, ei liian pehmeä eikä kova.",
+          "Katkaravuissa on makea ja kiinteä liha."
+        ]
+      },
+      "signature": {
+        "ko": "새우국수(국물)",
+        "en": "Prawn noodle soup",
+        "ja": "海老麺スープ",
+        "zh-Hans": "虾面汤",
+        "zh-Hant": "蝦麵湯",
+        "th": "บะหมี่กุ้งน้ำ",
+        "vi": "Mì tôm nước",
+        "id": "Mi udang kuah",
+        "es": "Sopa de fideos con langostinos",
+        "fr": "Soupe de nouilles aux crevettes",
+        "it": "Zuppa di noodles ai gamberi",
+        "pt-BR": "Sopa de macarrão com camarão",
+        "de": "Garnelennudelsuppe",
+        "ru": "Суп с лапшой и креветками",
+        "cs": "Krevetová polévka s nudlemi",
+        "pl": "Zupa z makaronem i krewetkami",
+        "el": "Σούπα με νουντλς και γαρίδες",
+        "tr": "Karidesli erişte çorbası",
+        "nl": "Garnalennoedelsoep",
+        "da": "Rejenudelsuppe",
+        "nb": "Rekenudelsuppe",
+        "sv": "Räknudelsoppa",
+        "fi": "Katkarapunuudelikeitto"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/singapore/reviews/da-dong-prawn-noodles",
+        "https://eatbook.sg/da-dong-prawn-noodles-joo-chiat/"
+      ]
+    }
+  ]
+}
