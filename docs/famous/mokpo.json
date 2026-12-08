@@ -656,7 +656,8 @@
       },
       "sources": [
         "https://bizhankook.com/articles/11787.html",
-        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3af1d77a-1ad8-46c0-81d8-6ecddf06b9bb"
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3af1d77a-1ad8-46c0-81d8-6ecddf06b9bb",
+        "https://biz.mokpo.go.kr/tour/amusement/restaurant/all/total?mode=view&idx=80155"
       ]
     },
     {
@@ -1111,6 +1112,864 @@
         "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=b5a63a97-2e5b-4b4f-b2d7-e7e234bb080d",
         "https://www.hankookilbo.com/News/Read/201512301860556848",
         "https://biz.mokpo.go.kr/tour/amusement/restaurant/model?mode=view&idx=80215"
+      ]
+    },
+    {
+      "id": "mokpo-junghwaru",
+      "language": "ko",
+      "name": {
+        "en": "Junghwaru",
+        "ko": "중화루"
+      },
+      "city": {
+        "ko": "목포",
+        "en": "Mokpo",
+        "ja": "木浦",
+        "zh-Hans": "木浦",
+        "zh-Hant": "木浦",
+        "th": "มกโพ",
+        "vi": "Mokpo",
+        "id": "Mokpo",
+        "es": "Mokpo",
+        "fr": "Mokpo",
+        "it": "Mokpo",
+        "pt-BR": "Mokpo",
+        "de": "Mokpo",
+        "ru": "Мокпхо",
+        "cs": "Mokpo",
+        "pl": "Mokpo",
+        "el": "Μόκπο",
+        "tr": "Mokpo",
+        "nl": "Mokpo",
+        "da": "Mokpo",
+        "nb": "Mokpo",
+        "sv": "Mokpo",
+        "fi": "Mokpo"
+      },
+      "cuisine": {
+        "ko": "한국식 중화요리 노포",
+        "en": "Old-school Korean-Chinese restaurant",
+        "ja": "老舗の韓国式中華料理店",
+        "zh-Hans": "韩式中餐老店",
+        "zh-Hant": "韓式中餐老店",
+        "th": "ร้านอาหารจีนสไตล์เกาหลีเก่าแก่",
+        "vi": "Quán món Hoa kiểu Hàn lâu đời",
+        "id": "Restoran tua masakan Tionghoa ala Korea",
+        "es": "Restaurante chino-coreano de toda la vida",
+        "fr": "Vieux restaurant sino-coréen",
+        "it": "Storico ristorante cino-coreano",
+        "pt-BR": "Restaurante sino-coreano tradicional",
+        "de": "Traditionsreiches koreanisch-chinesisches Lokal",
+        "ru": "Старый ресторан корейско-китайской кухни",
+        "cs": "Tradiční korejsko-čínská restaurace",
+        "pl": "Stara restauracja kuchni koreańsko-chińskiej",
+        "el": "Παλιό κορεατοκινέζικο εστιατόριο",
+        "tr": "Köklü Kore usulü Çin lokantası",
+        "nl": "Oud Koreaans-Chinees restaurant",
+        "da": "Gammelt koreansk-kinesisk spisested",
+        "nb": "Gammelt koreansk-kinesisk spisested",
+        "sv": "Gammal koreansk-kinesisk restaurang",
+        "fi": "Vanha korealais-kiinalainen ravintola"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "전남광주통합특별시 목포시 영산로75번길 6 (상락동2가)",
+      "family": "noodle",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "noodleBite": 3.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "중깐",
+        "en": "Junggan (fine noodles with minced black-bean sauce)",
+        "ja": "チュンカン（細麺の刻み具ジャージャー麺）",
+        "zh-Hans": "中干（细面配碎料炸酱）",
+        "zh-Hant": "中乾（細麵配碎料炸醬）",
+        "th": "จุงกัน (บะหมี่เส้นเล็กราดซอสเต้าเจี้ยวดำสับละเอียด)",
+        "vi": "Junggan (mì sợi mảnh với sốt tương đen băm nhỏ)",
+        "id": "Junggan (mi halus dengan saus tauco hitam cincang)",
+        "es": "Junggan (fideos finos con salsa de soja negra picada)",
+        "fr": "Junggan (nouilles fines, sauce aux haricots noirs hachée)",
+        "it": "Junggan (spaghettini con salsa di soia nera tritata)",
+        "pt-BR": "Junggan (macarrão fino com molho de soja preta picado)",
+        "de": "Junggan (feine Nudeln mit fein gehackter Schwarzbohnensauce)",
+        "ru": "Чжунган (тонкая лапша с мелко рубленным соусом из чёрной бобовой пасты)",
+        "cs": "Džunggan (tenké nudle s jemně sekanou omáčkou z černých fazolí)",
+        "pl": "Junggan (cienki makaron z drobno siekanym sosem z czarnej fasoli)",
+        "el": "Τζουνγκάν (λεπτά νουντλς με ψιλοκομμένη σάλτσα μαύρης σόγιας)",
+        "tr": "Junggan (ince erişte, kıyılmış kara fasulye sosu)",
+        "nl": "Junggan (dunne noedels met fijngehakte zwartebonensaus)",
+        "da": "Junggan (tynde nudler med finthakket sortbønnesauce)",
+        "nb": "Junggan (tynne nudler med finhakket svartbønnesaus)",
+        "sv": "Junggan (tunna nudlar med finhackad svartbönsås)",
+        "fi": "Junggan (ohuet nuudelit ja hienonnettu mustapapukastike)"
+      },
+      "notes": {
+        "ko": [
+          "중깐은 가늘게 뽑은 면 위에, 잘게 다진 채소와 고기를 듬뿍 넣어 센 불에 볶은 소스를 얹는다.",
+          "탕수육은 숙성한 튀김옷을 입혀 양파 기름에 튀겨, 폭신하고 부드럽다.",
+          "대를 이어 옛날 방식 짜장면과 짬뽕을 낸다."
+        ],
+        "en": [
+          "Junggan puts a sauce of finely minced vegetables and meat, stir-fried over fierce heat, on thin hand-pulled noodles.",
+          "The sweet-and-sour pork is coated in an aged batter and fried in onion oil, so it is fluffy and soft.",
+          "Across generations it has kept making jajangmyeon and jjamppong the old way."
+        ],
+        "ja": [
+          "チュンカンは細く打った麺に、細かく刻んだ野菜と肉をたっぷり入れて強火で炒めたソースをのせる。",
+          "酢豚は熟成させた衣をつけて玉ねぎ油で揚げ、ふんわりやわらかい。",
+          "代々、昔ながらのジャージャー麺とチャンポンを出している。"
+        ],
+        "zh-Hans": [
+          "中干是在细面上浇上用大火炒的酱，酱里放了大量切碎的蔬菜和肉。",
+          "糖醋肉裹上熟成的面糊，用洋葱油炸，口感蓬松柔软。",
+          "几代人一直用老方法做炸酱面和炒码面。"
+        ],
+        "zh-Hant": [
+          "中乾是在細麵上澆上用大火炒的醬，醬裡放了大量切碎的蔬菜和肉。",
+          "糖醋肉裹上熟成的麵糊，用洋蔥油炸，口感蓬鬆柔軟。",
+          "幾代人一直用老方法做炸醬麵和炒碼麵。"
+        ],
+        "th": [
+          "จุงกันคือบะหมี่เส้นเล็กราดซอสที่ผัดไฟแรงกับผักและเนื้อสับละเอียดจำนวนมาก",
+          "หมูเปรี้ยวหวานชุบแป้งที่หมักไว้แล้วทอดในน้ำมันหอมใหญ่ เนื้อฟูนุ่ม",
+          "ทำจาจังมยอนและจัมปงแบบดั้งเดิมสืบต่อกันหลายรุ่น"
+        ],
+        "vi": [
+          "Junggan là mì sợi mảnh rưới sốt xào lửa lớn với nhiều rau và thịt băm nhỏ.",
+          "Thịt chiên sốt chua ngọt được nhúng bột đã ủ rồi chiên bằng dầu hành tây, xốp và mềm.",
+          "Qua nhiều thế hệ, quán vẫn làm mì tương đen và mì hải sản cay theo cách xưa."
+        ],
+        "id": [
+          "Junggan adalah mi halus yang disiram saus berisi banyak sayur dan daging cincang halus, ditumis di api besar.",
+          "Babi asam manisnya dibalut adonan yang diperam lalu digoreng dengan minyak bawang bombai, empuk dan lembut.",
+          "Turun-temurun, jajangmyeon dan jjamppong dibuat dengan cara lama."
+        ],
+        "es": [
+          "El junggan lleva sobre fideos finos una salsa de verduras y carne muy picadas, salteada a fuego vivo.",
+          "El cerdo agridulce se reboza en una masa reposada y se fríe en aceite de cebolla, quedando esponjoso y tierno.",
+          "Generación tras generación prepara el jajangmyeon y el jjamppong a la antigua."
+        ],
+        "fr": [
+          "Le junggan nappe de fines nouilles d'une sauce de légumes et de viande finement hachés, sautée à feu vif.",
+          "Le porc aigre-doux est enrobé d'une pâte reposée puis frit à l'huile d'oignon, moelleux et tendre.",
+          "De génération en génération, on y fait le jajangmyeon et le jjamppong à l'ancienne."
+        ],
+        "it": [
+          "Il junggan copre spaghettini sottili con una salsa di verdure e carne tritate finemente, saltata a fuoco vivo.",
+          "Il maiale in agrodolce è passato in una pastella fatta riposare e fritto in olio di cipolla: soffice e tenero.",
+          "Di generazione in generazione prepara jajangmyeon e jjamppong alla vecchia maniera."
+        ],
+        "pt-BR": [
+          "O junggan cobre macarrão fino com um molho de legumes e carne bem picados, salteado em fogo alto.",
+          "O porco agridoce leva uma massa descansada e é frito em óleo de cebola, ficando fofo e macio.",
+          "Há gerações a casa faz jajangmyeon e jjamppong do jeito antigo."
+        ],
+        "de": [
+          "Junggan sind dünne Nudeln mit einer Sauce aus fein gehacktem Gemüse und Fleisch, bei starker Hitze gebraten.",
+          "Das süßsaure Schweinefleisch wird in einem gereiften Teig in Zwiebelöl frittiert und ist locker und weich.",
+          "Über Generationen kocht man hier Jajangmyeon und Jjamppong nach alter Art."
+        ],
+        "ru": [
+          "Чжунган — тонкая лапша под соусом из мелко рубленных овощей и мяса, обжаренных на сильном огне.",
+          "Свинину в кисло-сладком соусе обваливают в выдержанном кляре и жарят на луковом масле — она пышная и мягкая.",
+          "Из поколения в поколение здесь готовят чаджанмён и ччамппон по-старому."
+        ],
+        "cs": [
+          "Džunggan jsou tenké nudle s omáčkou z jemně nasekané zeleniny a masa, restovanou na prudkém ohni.",
+          "Sladkokyselé vepřové se obaluje v odleželém těstíčku a smaží na cibulovém oleji, je nadýchané a měkké.",
+          "Po generace se tu vaří čadžangmjon a čamppong postaru."
+        ],
+        "pl": [
+          "Junggan to cienki makaron z sosem z drobno posiekanych warzyw i mięsa, smażonym na dużym ogniu.",
+          "Wieprzowina w sosie słodko-kwaśnym w leżakowanym cieście, smażona na oleju cebulowym, jest puszysta i miękka.",
+          "Od pokoleń robi się tu jajangmyeon i jjamppong po staremu."
+        ],
+        "el": [
+          "Το τζουνγκάν είναι λεπτά νουντλς με σάλτσα από ψιλοκομμένα λαχανικά και κρέας, σοταρισμένη σε δυνατή φωτιά.",
+          "Το γλυκόξινο χοιρινό τυλίγεται σε κουρκούτι που έχει ωριμάσει και τηγανίζεται σε λάδι κρεμμυδιού, αφράτο και μαλακό.",
+          "Από γενιά σε γενιά φτιάχνει τζατζανγκμιόν και τσαμπόνγκ με τον παλιό τρόπο."
+        ],
+        "tr": [
+          "Junggan, ince eriştenin üzerine bolca ince kıyılmış sebze ve etle yüksek ateşte kavrulmuş sos konarak yapılır.",
+          "Tatlı ekşi domuz, dinlendirilmiş bir hamura bulanıp soğan yağında kızartılır; kabarık ve yumuşaktır.",
+          "Kuşaklar boyunca jajangmyeon ve jjamppong eski usulle yapılır."
+        ],
+        "nl": [
+          "Junggan zijn dunne noedels met een saus van fijngehakte groenten en vlees, op hoog vuur gebakken.",
+          "Het zoetzure varkensvlees gaat door een gerijpt beslag en wordt in uienolie gefrituurd: luchtig en zacht.",
+          "Al generaties maakt men hier jajangmyeon en jjamppong op de oude manier."
+        ],
+        "da": [
+          "Junggan er tynde nudler med en sauce af finthakkede grøntsager og kød, stegt ved høj varme.",
+          "Den sursøde svinekød vendes i en modnet dej og friteres i løgolie, så den bliver luftig og blød.",
+          "Gennem generationer laves jajangmyeon og jjamppong på den gamle måde."
+        ],
+        "nb": [
+          "Junggan er tynne nudler med en saus av finhakkede grønnsaker og kjøtt, stekt på høy varme.",
+          "Det søtsure svinekjøttet vendes i en modnet røre og friteres i løkolje, så det blir luftig og mykt.",
+          "Gjennom generasjoner lages jajangmyeon og jjamppong på gamlemåten."
+        ],
+        "sv": [
+          "Junggan är tunna nudlar med en sås av finhackade grönsaker och kött, stekt på hög värme.",
+          "Det sötsura fläsket doppas i en mognad smet och friteras i lökolja, så det blir luftigt och mjukt.",
+          "I generationer har man lagat jajangmyeon och jjamppong på gammalt vis."
+        ],
+        "fi": [
+          "Junggan on ohuita nuudeleita, joiden päällä on kovalla lämmöllä paistettu kastike hienonnetuista kasviksista ja lihasta.",
+          "Hapanimelä porsas kastetaan kypsytettyyn taikinaan ja paistetaan sipuliöljyssä, joten se on kuohkea ja pehmeä.",
+          "Sukupolvesta toiseen täällä tehdään jajangmyeonia ja jjamppongia vanhaan tapaan."
+        ]
+      },
+      "sources": [
+        "https://biz.mokpo.go.kr/tour/amusement/restaurant/all/total?mode=view&idx=80179",
+        "https://www.seoul.co.kr/news/newsView.php?id=20211230014001"
+      ]
+    },
+    {
+      "id": "mokpo-seongyeong-junchi-hoetjip",
+      "language": "ko",
+      "name": {
+        "en": "Seongyeong Junchi Hoetjip",
+        "ko": "선경준치횟집"
+      },
+      "city": {
+        "ko": "목포",
+        "en": "Mokpo",
+        "ja": "木浦",
+        "zh-Hans": "木浦",
+        "zh-Hant": "木浦",
+        "th": "มกโพ",
+        "vi": "Mokpo",
+        "id": "Mokpo",
+        "es": "Mokpo",
+        "fr": "Mokpo",
+        "it": "Mokpo",
+        "pt-BR": "Mokpo",
+        "de": "Mokpo",
+        "ru": "Мокпхо",
+        "cs": "Mokpo",
+        "pl": "Mokpo",
+        "el": "Μόκπο",
+        "tr": "Mokpo",
+        "nl": "Mokpo",
+        "da": "Mokpo",
+        "nb": "Mokpo",
+        "sv": "Mokpo",
+        "fi": "Mokpo"
+      },
+      "cuisine": {
+        "ko": "준치회무침 · 생선구이 · 조림",
+        "en": "Junchi raw-fish salad, grilled and braised fish",
+        "ja": "ヒラのフェムチム・焼き魚・煮魚",
+        "zh-Hans": "拌鲥鱼生鱼片·烤鱼·炖鱼",
+        "zh-Hant": "拌鰣魚生魚片·烤魚·燉魚",
+        "th": "ยำปลาจุนชีดิบ ปลาย่าง และปลาต้มเค็ม",
+        "vi": "Gỏi trộn cá junchi, cá nướng và cá kho",
+        "id": "Salad ikan junchi mentah, ikan bakar, dan ikan masak bumbu",
+        "es": "Ensalada de junchi crudo, pescado a la parrilla y guisado",
+        "fr": "Salade de junchi cru, poissons grillés et mijotés",
+        "it": "Insalata di junchi crudo, pesce alla griglia e brasato",
+        "pt-BR": "Salada de junchi cru, peixe grelhado e ensopado",
+        "de": "Roher Junchi-Salat, gegrillter und geschmorter Fisch",
+        "ru": "Салат из сырого чунчи, жареная и тушёная рыба",
+        "cs": "Salát ze syrové ryby džunči, grilované a dušené ryby",
+        "pl": "Sałatka z surowego junchi, ryby z grilla i duszone",
+        "el": "Σαλάτα με ωμό τζούντσι, ψητά και μαγειρευτά ψάρια",
+        "tr": "Çiğ junchi salatası, ızgara ve pişmiş balık",
+        "nl": "Salade van rauwe junchi, gegrilde en gestoofde vis",
+        "da": "Salat af rå junchi, grillet og braiseret fisk",
+        "nb": "Salat av rå junchi, grillet og braisert fisk",
+        "sv": "Sallad på rå junchi, grillad och bräserad fisk",
+        "fi": "Raaka junchi-salaatti, grillattu ja haudutettu kala"
+      },
+      "symbol": "fish.fill",
+      "address": "전남광주통합특별시 목포시 해안로57번길 2 (온금동)",
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "low",
+      "eye": null,
+      "signature": {
+        "ko": "준치회무침",
+        "en": "Junchi-hoe muchim (raw Chinese herring tossed in sweet-sour chili)",
+        "ja": "ジュンチフェムチム（ヒラの刺身の和え物）",
+        "zh-Hans": "凉拌鲥鱼生鱼片",
+        "zh-Hant": "涼拌鰣魚生魚片",
+        "th": "จุนชีฮเวมูชิม (ยำปลาจุนชีดิบ)",
+        "vi": "Junchi-hoe muchim (gỏi cá junchi trộn)",
+        "id": "Junchi-hoe muchim (ikan junchi mentah berbumbu)",
+        "es": "Junchi-hoe muchim (junchi crudo aliñado)",
+        "fr": "Junchi-hoe muchim (junchi cru assaisonné)",
+        "it": "Junchi-hoe muchim (junchi crudo condito)",
+        "pt-BR": "Junchi-hoe muchim (junchi cru temperado)",
+        "de": "Junchi-hoe muchim (angemachter roher Junchi)",
+        "ru": "Чунчи-хве мучхим (заправленный сырой чунчи)",
+        "cs": "Džunči-hoe mučim (ochucená syrová ryba džunči)",
+        "pl": "Junchi-hoe muchim (doprawiony surowy junchi)",
+        "el": "Τζούντσι-χουέ μουτσίμ (καρυκευμένο ωμό τζούντσι)",
+        "tr": "Junchi-hoe muchim (soslu çiğ junchi)",
+        "nl": "Junchi-hoe muchim (aangemaakte rauwe junchi)",
+        "da": "Junchi-hoe muchim (rå junchi vendt i dressing)",
+        "nb": "Junchi-hoe muchim (rå junchi vendt i dressing)",
+        "sv": "Junchi-hoe muchim (rå junchi vänd i dressing)",
+        "fi": "Junchi-hoe muchim (maustettu raaka junchi)"
+      },
+      "notes": {
+        "ko": [
+          "준치회무침을 시키면 밥을 비벼 먹도록 참기름을 살짝 두른 대접을 함께 낸다.",
+          "준치는 새콤한 오이 · 양파와 함께 먹는다.",
+          "갈치 · 준치회와 여러 생선구이 · 조림도 낸다."
+        ],
+        "en": [
+          "Order the junchi salad and a bowl lightly brushed with sesame oil comes with it for mixing with rice.",
+          "The junchi is eaten with tangy cucumber and onion.",
+          "Hairtail, junchi sashimi and various grilled and braised fish are also served."
+        ],
+        "ja": [
+          "ジュンチの和え物を頼むと、ご飯を混ぜて食べるようにごま油を少し引いた器が一緒に出る。",
+          "ジュンチは酸味のあるキュウリや玉ねぎと一緒に食べる。",
+          "タチウオやジュンチの刺身、さまざまな焼き魚・煮魚も出す。"
+        ],
+        "zh-Hans": [
+          "点凉拌鲥鱼会一起端来一只抹了少许香油的大碗，方便拌饭吃。",
+          "鲥鱼配着酸爽的黄瓜和洋葱吃。",
+          "也有带鱼、鲥鱼生鱼片和多种烤鱼、炖鱼。"
+        ],
+        "zh-Hant": [
+          "點涼拌鰣魚會一起端來一隻抹了少許香油的大碗，方便拌飯吃。",
+          "鰣魚配著酸爽的黃瓜和洋蔥吃。",
+          "也有白帶魚、鰣魚生魚片和多種烤魚、燉魚。"
+        ],
+        "th": [
+          "สั่งยำปลาจุนชีจะได้ชามที่ทาน้ำมันงาบาง ๆ มาด้วยสำหรับคลุกข้าว",
+          "กินปลาจุนชีกับแตงกวาและหอมใหญ่รสเปรี้ยว",
+          "มีปลาดาบเงิน ปลาจุนชีดิบ และปลาย่างปลาต้มเค็มหลายแบบด้วย"
+        ],
+        "vi": [
+          "Gọi gỏi cá junchi sẽ kèm một bát quét chút dầu mè để trộn với cơm.",
+          "Cá junchi được ăn cùng dưa chuột và hành tây chua dịu.",
+          "Quán còn có cá hố, gỏi cá junchi và nhiều món cá nướng, cá kho."
+        ],
+        "id": [
+          "Pesan salad junchi dan datang mangkuk yang diolesi sedikit minyak wijen untuk mengaduknya dengan nasi.",
+          "Junchi dimakan bersama mentimun dan bawang bombai yang asam segar.",
+          "Ada juga ikan layur, sashimi junchi, serta aneka ikan bakar dan masak bumbu."
+        ],
+        "es": [
+          "Al pedir la ensalada de junchi llega un cuenco untado con un poco de aceite de sésamo para mezclarla con arroz.",
+          "El junchi se come con pepino y cebolla ácidos.",
+          "También sirven pez sable, junchi crudo y varios pescados a la parrilla y guisados."
+        ],
+        "fr": [
+          "Avec la salade de junchi arrive un bol légèrement huilé au sésame pour la mélanger au riz.",
+          "Le junchi se mange avec du concombre et de l'oignon acidulés.",
+          "On y sert aussi du poisson-sabre, du junchi cru et divers poissons grillés ou mijotés."
+        ],
+        "it": [
+          "Ordinando l'insalata di junchi arriva una ciotola appena unta d'olio di sesamo per mescolarla al riso.",
+          "Il junchi si mangia con cetriolo e cipolla acidulati.",
+          "Ci sono anche pesce sciabola, junchi crudo e vari pesci alla griglia o brasati."
+        ],
+        "pt-BR": [
+          "Ao pedir a salada de junchi, vem uma tigela com um fio de óleo de gergelim para misturar com arroz.",
+          "O junchi é comido com pepino e cebola azedinhos.",
+          "Também há peixe-espada, junchi cru e vários peixes grelhados e ensopados."
+        ],
+        "de": [
+          "Zum Junchi-Salat kommt eine leicht mit Sesamöl ausgestrichene Schale, um ihn mit Reis zu mischen.",
+          "Der Junchi wird mit säuerlicher Gurke und Zwiebel gegessen.",
+          "Es gibt auch Degenfisch, rohen Junchi sowie verschiedene gegrillte und geschmorte Fische."
+        ],
+        "ru": [
+          "К салату из чунчи приносят миску, слегка смазанную кунжутным маслом, чтобы перемешать его с рисом.",
+          "Чунчи едят с кисловатыми огурцом и луком.",
+          "Подают также рыбу-саблю, сырой чунчи и разную жареную и тушёную рыбу."
+        ],
+        "cs": [
+          "K salátu z džunči přinesou misku lehce potřenou sezamovým olejem na promíchání s rýží.",
+          "Džunči se jí s nakyslou okurkou a cibulí.",
+          "Podává se i šavlozubka, syrová džunči a různé grilované a dušené ryby."
+        ],
+        "pl": [
+          "Do sałatki z junchi podaje się miskę lekko posmarowaną olejem sezamowym, by wymieszać ją z ryżem.",
+          "Junchi je się z kwaskowym ogórkiem i cebulą.",
+          "Jest też pałasz, surowy junchi i różne ryby z grilla oraz duszone."
+        ],
+        "el": [
+          "Με τη σαλάτα τζούντσι έρχεται ένα μπολ ελαφρά αλειμμένο με σησαμέλαιο για να ανακατευτεί με ρύζι.",
+          "Το τζούντσι τρώγεται με ξινούτσικο αγγούρι και κρεμμύδι.",
+          "Σερβίρονται επίσης σπαθόψαρο, ωμό τζούντσι και διάφορα ψητά και μαγειρευτά ψάρια."
+        ],
+        "tr": [
+          "Junchi salatası sipariş edilince pilavla karıştırmak için hafif susam yağı sürülmüş bir kâse gelir.",
+          "Junchi ekşimsi salatalık ve soğanla yenir.",
+          "Kılıç balığı, çiğ junchi ve çeşitli ızgara ve pişmiş balıklar da var."
+        ],
+        "nl": [
+          "Bij de junchi-salade komt een kom die licht met sesamolie is ingesmeerd om met rijst te mengen.",
+          "De junchi wordt gegeten met friszure komkommer en ui.",
+          "Er zijn ook degenvis, rauwe junchi en allerlei gegrilde en gestoofde vis."
+        ],
+        "da": [
+          "Til junchi-salaten følger en skål let smurt med sesamolie, så den kan blandes med ris.",
+          "Junchi spises med syrlig agurk og løg.",
+          "Der serveres også hårhale, rå junchi og forskellige grillede og braiserede fisk."
+        ],
+        "nb": [
+          "Til junchi-salaten følger en bolle lett smurt med sesamolje, så den kan blandes med ris.",
+          "Junchi spises med syrlig agurk og løk.",
+          "Det serveres også hårhale, rå junchi og ulike grillede og braiserte fisker."
+        ],
+        "sv": [
+          "Till junchisalladen följer en skål lätt penslad med sesamolja för att blanda den med ris.",
+          "Junchi äts med syrlig gurka och lök.",
+          "Här serveras också hårstjärt, rå junchi och olika grillade och bräserade fiskar."
+        ],
+        "fi": [
+          "Junchi-salaatin kanssa tulee seesamiöljyllä kevyesti voideltu kulho riisin sekoittamista varten.",
+          "Junchia syödään happaman kurkun ja sipulin kanssa.",
+          "Tarjolla on myös huotrakalaa, raakaa junchia sekä erilaisia grillattuja ja haudutettuja kaloja."
+        ]
+      },
+      "sources": [
+        "https://biz.mokpo.go.kr/tour/amusement/restaurant/all/total?mode=view&idx=80167",
+        "https://www.seoul.co.kr/news/newsView.php?id=20211230014001"
+      ]
+    },
+    {
+      "id": "mokpo-ssukkulle",
+      "language": "ko",
+      "name": {
+        "en": "Ssukkulle",
+        "ko": "쑥꿀레"
+      },
+      "city": {
+        "ko": "목포",
+        "en": "Mokpo",
+        "ja": "木浦",
+        "zh-Hans": "木浦",
+        "zh-Hant": "木浦",
+        "th": "มกโพ",
+        "vi": "Mokpo",
+        "id": "Mokpo",
+        "es": "Mokpo",
+        "fr": "Mokpo",
+        "it": "Mokpo",
+        "pt-BR": "Mokpo",
+        "de": "Mokpo",
+        "ru": "Мокпхо",
+        "cs": "Mokpo",
+        "pl": "Mokpo",
+        "el": "Μόκπο",
+        "tr": "Mokpo",
+        "nl": "Mokpo",
+        "da": "Mokpo",
+        "nb": "Mokpo",
+        "sv": "Mokpo",
+        "fi": "Mokpo"
+      },
+      "cuisine": {
+        "ko": "쑥꿀레 · 분식",
+        "en": "Ssukkulle (mugwort rice cakes) and snacks",
+        "ja": "スックルレ（ヨモギ餅）と軽食",
+        "zh-Hans": "艾草糕团·小吃",
+        "zh-Hant": "艾草糕團·小吃",
+        "th": "ซุกกุลเล (ต๊อกใบโกฐจุฬาลัมพา) และของว่าง",
+        "vi": "Ssukkulle (bánh gạo ngải cứu) và món ăn vặt",
+        "id": "Ssukkulle (kue beras mugwort) dan jajanan",
+        "es": "Ssukkulle (pastelitos de arroz con artemisa) y tentempiés",
+        "fr": "Ssukkulle (gâteaux de riz à l'armoise) et en-cas",
+        "it": "Ssukkulle (gnocchetti di riso all'artemisia) e spuntini",
+        "pt-BR": "Ssukkulle (bolinhos de arroz com artemísia) e lanches",
+        "de": "Ssukkulle (Reiskuchen mit Beifuß) und Snacks",
+        "ru": "Суккулле (рисовые клёцки с полынью) и закуски",
+        "cs": "Ssukkulle (rýžové knedlíčky s pelyňkem) a občerstvení",
+        "pl": "Ssukkulle (kluseczki ryżowe z bylicą) i przekąski",
+        "el": "Σουκκουλέ (ρυζοκέικ με αρτεμισία) και σνακ",
+        "tr": "Ssukkulle (pelinli pirinç keki) ve atıştırmalıklar",
+        "nl": "Ssukkulle (rijstcakejes met bijvoet) en snacks",
+        "da": "Ssukkulle (riskager med bynke) og snacks",
+        "nb": "Ssukkulle (riskaker med burot) og snacks",
+        "sv": "Ssukkulle (riskakor med gråbo) och snacks",
+        "fi": "Ssukkulle (pujoriisikakut) ja välipalat"
+      },
+      "symbol": "birthday.cake",
+      "address": "전남광주통합특별시 목포시 영산로59번길 43-1 (죽동)",
+      "latitude": 34.7918199097,
+      "longitude": 126.3830913656,
+      "family": "sweet",
+      "depth": 2.5,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 3.5,
+        "heaviness": 2.5
+      },
+      "confidence": "medium",
+      "eye": "harmony",
+      "signature": {
+        "ko": "쑥꿀레",
+        "en": "Ssukkulle (mugwort rice balls in grain syrup)",
+        "ja": "スックルレ（水飴をかけたヨモギ団子）",
+        "zh-Hans": "艾草糯米团浇谷物糖浆",
+        "zh-Hant": "艾草糯米糰澆穀物糖漿",
+        "th": "ซุกกุลเล (ต๊อกโกฐจุฬาลัมพาราดน้ำเชื่อมข้าว)",
+        "vi": "Ssukkulle (viên bánh ngải cứu chan mạch nha)",
+        "id": "Ssukkulle (bola kue mugwort bersiram sirup beras)",
+        "es": "Ssukkulle (bolitas de arroz con artemisa en jarabe de cereal)",
+        "fr": "Ssukkulle (boulettes de riz à l'armoise au sirop de céréales)",
+        "it": "Ssukkulle (palline di riso all'artemisia in sciroppo di cereali)",
+        "pt-BR": "Ssukkulle (bolinhas de arroz com artemísia em xarope de cereal)",
+        "de": "Ssukkulle (Beifuß-Reisbällchen in Getreidesirup)",
+        "ru": "Суккулле (полынные рисовые шарики в зерновом сиропе)",
+        "cs": "Ssukkulle (pelyňkové rýžové kuličky v obilném sirupu)",
+        "pl": "Ssukkulle (kulki ryżowe z bylicą w syropie zbożowym)",
+        "el": "Σουκκουλέ (μπαλίτσες ρυζιού με αρτεμισία σε σιρόπι δημητριακών)",
+        "tr": "Ssukkulle (tahıl şuruplu pelinli pirinç topları)",
+        "nl": "Ssukkulle (bijvoet-rijstballetjes in graanstroop)",
+        "da": "Ssukkulle (riskugler med bynke i kornsirup)",
+        "nb": "Ssukkulle (riskuler med burot i kornsirup)",
+        "sv": "Ssukkulle (riskulor med gråbo i spannmålssirap)",
+        "fi": "Ssukkulle (pujoriisipallot viljasiirapissa)"
+      },
+      "notes": {
+        "ko": [
+          "쑥을 넣어 동그랗게 빚은 떡에 고물을 묻히고 조청을 부어 떠먹는다.",
+          "은은한 쑥 향과 달달한 조청 맛이 어울린다.",
+          "직접 뽑은 가래떡으로 만든 떡볶이도 낸다."
+        ],
+        "en": [
+          "Round rice cakes made with mugwort are coated in bean powder, doused in grain syrup and eaten with a spoon.",
+          "The gentle mugwort aroma goes well with the sweet grain syrup.",
+          "There is also tteokbokki made with rice cake rolled in-house."
+        ],
+        "ja": [
+          "ヨモギを入れて丸めた餅にきな粉をまぶし、水飴をかけてスプーンですくって食べる。",
+          "ほのかなヨモギの香りと甘い水飴がよく合う。",
+          "自家製の棒餅で作るトッポッキもある。"
+        ],
+        "zh-Hans": [
+          "加了艾草的圆形年糕裹上豆粉，浇上谷物糖浆，用勺子舀着吃。",
+          "淡淡的艾草香和甜甜的糖浆很搭。",
+          "也有用自家压制的条糕做的炒年糕。"
+        ],
+        "zh-Hant": [
+          "加了艾草的圓形年糕裹上豆粉，澆上穀物糖漿，用湯匙舀著吃。",
+          "淡淡的艾草香和甜甜的糖漿很搭。",
+          "也有用自家壓製的條糕做的炒年糕。"
+        ],
+        "th": [
+          "ต๊อกกลมใส่โกฐจุฬาลัมพาคลุกผงถั่ว ราดน้ำเชื่อมข้าวแล้วตักกินด้วยช้อน",
+          "กลิ่นโกฐจุฬาลัมพาอ่อน ๆ เข้ากับความหวานของน้ำเชื่อม",
+          "มีต๊อกโบกีที่ทำจากต๊อกแท่งที่ร้านทำเองด้วย"
+        ],
+        "vi": [
+          "Bánh gạo tròn trộn ngải cứu được lăn bột đậu, chan mạch nha rồi múc ăn bằng thìa.",
+          "Hương ngải cứu nhẹ hợp với vị ngọt của mạch nha.",
+          "Quán còn có tteokbokki làm từ bánh gạo thanh tự ép."
+        ],
+        "id": [
+          "Kue beras bulat dengan mugwort dibalur bubuk kacang, disiram sirup beras, lalu disendok.",
+          "Aroma mugwort yang lembut cocok dengan manisnya sirup.",
+          "Ada juga tteokbokki dari kue beras batang buatan sendiri."
+        ],
+        "es": [
+          "Bolitas de arroz con artemisa se rebozan en polvo de legumbres, se bañan en jarabe de cereal y se comen a cucharadas.",
+          "El suave aroma de la artemisa combina con el dulzor del jarabe.",
+          "También hay tteokbokki hecho con barras de arroz de elaboración propia."
+        ],
+        "fr": [
+          "Des boulettes de riz à l'armoise sont roulées dans une poudre de haricots, nappées de sirop de céréales et mangées à la cuillère.",
+          "Le parfum discret de l'armoise s'accorde avec la douceur du sirop.",
+          "On y sert aussi des tteokbokki faits avec des bâtonnets de riz maison."
+        ],
+        "it": [
+          "Palline di riso all'artemisia passate nella farina di legumi, coperte di sciroppo di cereali e mangiate col cucchiaio.",
+          "Il profumo leggero dell'artemisia si sposa con la dolcezza dello sciroppo.",
+          "C'è anche il tteokbokki fatto con bastoncini di riso preparati in casa."
+        ],
+        "pt-BR": [
+          "Bolinhas de arroz com artemísia passadas em farinha de feijão, cobertas com xarope de cereal e comidas de colher.",
+          "O aroma suave da artemísia combina com a doçura do xarope.",
+          "Há também tteokbokki feito com bastões de arroz da casa."
+        ],
+        "de": [
+          "Runde Reiskuchen mit Beifuß werden in Bohnenmehl gewälzt, mit Getreidesirup übergossen und gelöffelt.",
+          "Das zarte Beifußaroma passt zum süßen Sirup.",
+          "Es gibt auch Tteokbokki aus selbst gemachten Reisstangen."
+        ],
+        "ru": [
+          "Круглые рисовые клёцки с полынью обваливают в бобовой муке, заливают зерновым сиропом и едят ложкой.",
+          "Лёгкий аромат полыни хорошо сочетается со сладким сиропом.",
+          "Есть и ттокпокки из рисовых палочек собственного приготовления."
+        ],
+        "cs": [
+          "Kulaté rýžové knedlíčky s pelyňkem se obalí v luštěninové moučce, polijí obilným sirupem a jedí lžící.",
+          "Jemná vůně pelyňku se hodí ke sladkému sirupu.",
+          "Je tu i tteokpokki z domácích rýžových válečků."
+        ],
+        "pl": [
+          "Okrągłe kluseczki ryżowe z bylicą obtacza się w mące z fasoli, polewa syropem zbożowym i je łyżką.",
+          "Delikatny aromat bylicy pasuje do słodkiego syropu.",
+          "Jest też tteokbokki z domowych wałeczków ryżowych."
+        ],
+        "el": [
+          "Στρογγυλά ρυζοκέικ με αρτεμισία πασπαλίζονται με αλεύρι οσπρίων, περιχύνονται με σιρόπι δημητριακών και τρώγονται με κουτάλι.",
+          "Το απαλό άρωμα της αρτεμισίας ταιριάζει με το γλυκό σιρόπι.",
+          "Υπάρχει και τοκμπόκι από σπιτικά ρυζοκέικ σε ράβδους."
+        ],
+        "tr": [
+          "Pelinli yuvarlak pirinç kekleri fasulye unu ile kaplanır, tahıl şurubu dökülür ve kaşıkla yenir.",
+          "Pelinin hafif kokusu tatlı şurupla iyi gider.",
+          "Evde çekilen pirinç çubuklarıyla yapılan tteokbokki de var."
+        ],
+        "nl": [
+          "Ronde rijstcakejes met bijvoet worden door bonenmeel gerold, met graanstroop overgoten en met een lepel gegeten.",
+          "Het zachte bijvoetaroma past bij de zoete stroop.",
+          "Er is ook tteokbokki van zelfgemaakte rijststengels."
+        ],
+        "da": [
+          "Runde riskager med bynke vendes i bønnemel, overhældes med kornsirup og spises med ske.",
+          "Den milde bynkeduft passer til den søde sirup.",
+          "Der er også tteokbokki lavet af hjemmelavede risstænger."
+        ],
+        "nb": [
+          "Runde riskaker med burot vendes i bønnemel, overøses med kornsirup og spises med skje.",
+          "Den milde burotduften passer til den søte sirupen.",
+          "Det er også tteokbokki laget av hjemmelagde risstenger."
+        ],
+        "sv": [
+          "Runda riskakor med gråbo vänds i bönmjöl, överhälls med spannmålssirap och äts med sked.",
+          "Den milda gråbodoften passar till den söta sirapen.",
+          "Det finns också tteokbokki gjord på hemgjorda risstänger."
+        ],
+        "fi": [
+          "Pyöreät pujoriisikakut pyöritellään papujauhossa, valellaan viljasiirapilla ja syödään lusikalla.",
+          "Pujon hento tuoksu sopii makeaan siirappiin.",
+          "Tarjolla on myös tteokbokkia itse tehdyistä riisitangoista."
+        ]
+      },
+      "sources": [
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=68f5c913-cf19-4324-902a-ba9bc9aed5da",
+        "https://biz.mokpo.go.kr/tour/amusement/restaurant/all/total?mode=view&idx=80119",
+        "https://www.khan.co.kr/article/202406010900001"
+      ]
+    },
+    {
+      "id": "mokpo-dol-jip",
+      "language": "ko",
+      "name": {
+        "en": "Dol-jip",
+        "ko": "돌집"
+      },
+      "city": {
+        "ko": "목포",
+        "en": "Mokpo",
+        "ja": "木浦",
+        "zh-Hans": "木浦",
+        "zh-Hant": "木浦",
+        "th": "มกโพ",
+        "vi": "Mokpo",
+        "id": "Mokpo",
+        "es": "Mokpo",
+        "fr": "Mokpo",
+        "it": "Mokpo",
+        "pt-BR": "Mokpo",
+        "de": "Mokpo",
+        "ru": "Мокпхо",
+        "cs": "Mokpo",
+        "pl": "Mokpo",
+        "el": "Μόκπο",
+        "tr": "Mokpo",
+        "nl": "Mokpo",
+        "da": "Mokpo",
+        "nb": "Mokpo",
+        "sv": "Mokpo",
+        "fi": "Mokpo"
+      },
+      "cuisine": {
+        "ko": "남도 백반",
+        "en": "Namdo-style baekban set meals",
+        "ja": "南道式ペッパン（定食）",
+        "zh-Hans": "南道家常套餐",
+        "zh-Hant": "南道家常套餐",
+        "th": "สำรับแพ็กบันแบบนัมโด",
+        "vi": "Cơm phần baekban kiểu Namdo",
+        "id": "Set makan baekban ala Namdo",
+        "es": "Baekban, menú casero al estilo de Namdo",
+        "fr": "Baekban, repas familial à la mode de Namdo",
+        "it": "Baekban, pasto casalingo in stile Namdo",
+        "pt-BR": "Baekban, refeição caseira ao estilo de Namdo",
+        "de": "Baekban, Hausmannskost im Namdo-Stil",
+        "ru": "Пэкпан — домашний обед в стиле Намдо",
+        "cs": "Baekban, domácí menu ve stylu Namdo",
+        "pl": "Baekban, domowy zestaw w stylu Namdo",
+        "el": "Μπεκμπάν, σπιτικό γεύμα στο ύφος του Νάμντο",
+        "tr": "Namdo usulü baekban ev yemeği",
+        "nl": "Baekban, huiselijke maaltijd in Namdo-stijl",
+        "da": "Baekban, hjemmelavet måltid i Namdo-stil",
+        "nb": "Baekban, hjemmelaget måltid i Namdo-stil",
+        "sv": "Baekban, husmanskost i Namdo-stil",
+        "fi": "Baekban, Namdon tyylinen kotiruoka-ateria"
+      },
+      "symbol": "fork.knife",
+      "address": "전남광주통합특별시 목포시 번화로 67",
+      "latitude": 34.7877623075552,
+      "longitude": 126.385987533424,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.5,
+      "axes": {},
+      "confidence": "low",
+      "eye": null,
+      "signature": {
+        "ko": "갈치찜 백반",
+        "en": "Galchi-jjim baekban (braised hairtail set meal)",
+        "ja": "タチウオ煮付けの定食",
+        "zh-Hans": "焖带鱼套餐",
+        "zh-Hant": "燜白帶魚套餐",
+        "th": "สำรับแพ็กบันกับปลาดาบเงินตุ๋น",
+        "vi": "Cơm phần cá hố om",
+        "id": "Set makan ikan layur rebus bumbu",
+        "es": "Menú baekban con pez sable guisado",
+        "fr": "Baekban au poisson-sabre mijoté",
+        "it": "Baekban con pesce sciabola brasato",
+        "pt-BR": "Baekban com peixe-espada ensopado",
+        "de": "Baekban mit geschmortem Degenfisch",
+        "ru": "Пэкпан с тушёной рыбой-саблей",
+        "cs": "Baekban s dušenou šavlozubkou",
+        "pl": "Baekban z duszonym pałaszem",
+        "el": "Μπεκμπάν με μαγειρευτό σπαθόψαρο",
+        "tr": "Pişmiş kılıç balıklı baekban",
+        "nl": "Baekban met gestoofde degenvis",
+        "da": "Baekban med braiseret hårhale",
+        "nb": "Baekban med braisert hårhale",
+        "sv": "Baekban med bräserad hårstjärt",
+        "fi": "Baekban haudutetulla huotrakalalla"
+      },
+      "notes": {
+        "ko": [
+          "백반을 시키면 찌개, 생선구이, 조림, 젓갈, 나물 등 열다섯 가지 넘는 반찬이 큰 양은 쟁반에 담겨 나온다.",
+          "먹갈치찜 백반은 목포 먹갈치를 얼큰하게 조려 낸다.",
+          "반찬은 제철 채소, 김치, 장아찌, 젓갈로 고루 짜여 있다."
+        ],
+        "en": [
+          "Order baekban and more than fifteen dishes, including stew, grilled fish, braised dishes, salted seafood and namul, arrive on a large aluminum tray.",
+          "The hairtail set features Mokpo's dark hairtail braised in a spicy, warming sauce.",
+          "The side dishes are a varied mix of seasonal vegetables, kimchi, pickles and salted seafood."
+        ],
+        "ja": [
+          "ペッパンを頼むと、チゲ、焼き魚、煮物、塩辛、ナムルなど15品以上が大きなアルミのお盆に載って出てくる。",
+          "タチウオ煮付けの定食は、木浦産のタチウオをピリ辛に煮て出す。",
+          "おかずは旬の野菜、キムチ、漬物、塩辛とバランスよくそろう。"
+        ],
+        "zh-Hans": [
+          "点家常套餐，炖菜、烤鱼、炖鱼、咸鲜酱、野菜等十五样以上的小菜盛在大铝盘里端上来。",
+          "焖带鱼套餐用木浦黑带鱼烧得香辣够味。",
+          "小菜由时令蔬菜、泡菜、酱菜和咸鲜酱均衡组成。"
+        ],
+        "zh-Hant": [
+          "點家常套餐，燉菜、烤魚、燉魚、鹹鮮醬、野菜等十五樣以上的小菜盛在大鋁盤裡端上來。",
+          "燜白帶魚套餐用木浦黑白帶魚燒得香辣夠味。",
+          "小菜由時令蔬菜、泡菜、醬菜和鹹鮮醬均衡組成。"
+        ],
+        "th": [
+          "สั่งแพ็กบันจะได้กับข้าวกว่าสิบห้าอย่าง ทั้งซุป ปลาย่าง ของต้มเค็ม อาหารทะเลหมักเกลือ และผักนามุล วางมาบนถาดอะลูมิเนียมใบใหญ่",
+          "สำรับปลาดาบเงินใช้ปลาดาบเงินมกโพต้มเผ็ดร้อนถึงเครื่อง",
+          "กับข้าวมีผักตามฤดู กิมจิ ผักดอง และอาหารทะเลหมักเกลือหลากหลาย"
+        ],
+        "vi": [
+          "Gọi cơm phần sẽ có hơn mười lăm món kèm như canh hầm, cá nướng, món kho, mắm và rau namul, bày trên khay nhôm lớn.",
+          "Phần cá hố om dùng cá hố đen Mokpo kho cay nồng.",
+          "Món kèm gồm rau theo mùa, kimchi, đồ muối chua và mắm khá đa dạng."
+        ],
+        "id": [
+          "Pesan baekban dan lebih dari lima belas lauk, seperti rebusan, ikan bakar, masakan bumbu, ikan asin fermentasi, dan namul, datang di nampan aluminium besar.",
+          "Set ikan layur memakai ikan layur hitam Mokpo yang dimasak pedas menghangatkan.",
+          "Lauknya beragam: sayur musiman, kimchi, acar, dan hidangan laut asin."
+        ],
+        "es": [
+          "Al pedir baekban llegan en una gran bandeja de aluminio más de quince platillos: guiso, pescado a la parrilla, guisados, salazones y namul.",
+          "El menú de pez sable lleva el pez sable oscuro de Mokpo guisado en una salsa picante y reconfortante.",
+          "Los acompañamientos combinan verduras de temporada, kimchi, encurtidos y salazones de mar."
+        ],
+        "fr": [
+          "Avec le baekban arrivent, sur un grand plateau en aluminium, plus de quinze plats : ragoût, poisson grillé, mijotés, salaisons de la mer et namul.",
+          "Le menu au poisson-sabre propose le poisson-sabre sombre de Mokpo mijoté dans une sauce relevée.",
+          "Les accompagnements mêlent légumes de saison, kimchi, pickles et salaisons de la mer."
+        ],
+        "it": [
+          "Ordinando il baekban arrivano su un grande vassoio d'alluminio più di quindici piatti: stufato, pesce alla griglia, brasati, salagioni di mare e namul.",
+          "Il menu con pesce sciabola porta il pesce sciabola scuro di Mokpo brasato in una salsa piccante.",
+          "I contorni alternano verdure di stagione, kimchi, sottaceti e salagioni di mare."
+        ],
+        "pt-BR": [
+          "Ao pedir baekban chegam, numa grande bandeja de alumínio, mais de quinze pratinhos: ensopado, peixe grelhado, cozidos, conservas salgadas e namul.",
+          "O baekban de peixe-espada traz o peixe-espada escuro de Mokpo cozido num molho picante.",
+          "Os acompanhamentos misturam legumes da estação, kimchi, picles e conservas salgadas do mar."
+        ],
+        "de": [
+          "Zum Baekban kommen auf einem großen Aluminiumtablett über fünfzehn Beilagen: Eintopf, gegrillter Fisch, Geschmortes, Salzmeeresfrüchte und Namul.",
+          "Das Degenfisch-Menü bringt dunklen Degenfisch aus Mokpo, scharf und wärmend geschmort.",
+          "Die Beilagen mischen Saisongemüse, Kimchi, Eingelegtes und gesalzene Meeresfrüchte."
+        ],
+        "ru": [
+          "К пэкпану на большом алюминиевом подносе приносят больше пятнадцати блюд: рагу, жареную рыбу, тушёное, солёные морепродукты и намуль.",
+          "В обеде с рыбой-саблей мокпхоскую тёмную рыбу-саблю тушат в остром согревающем соусе.",
+          "Закуски разнообразны: сезонные овощи, кимчи, соленья и солёные морепродукты."
+        ],
+        "cs": [
+          "K baekbanu přijde na velkém hliníkovém podnosu přes patnáct misek: dušené jídlo, grilovaná ryba, dušené pokrmy, solené plody moře a namul.",
+          "Menu se šavlozubkou nabízí tmavou šavlozubku z Mokpa dušenou v pálivé, hřejivé omáčce.",
+          "Přílohy kombinují sezónní zeleninu, kimči, nakládanou zeleninu a solené plody moře."
+        ],
+        "pl": [
+          "Do baekbanu przychodzi na dużej aluminiowej tacy ponad piętnaście dodatków: gulasz, ryba z grilla, duszone dania, solone owoce morza i namul.",
+          "Zestaw z pałaszem to ciemny pałasz z Mokpo duszony w ostrym, rozgrzewającym sosie.",
+          "Dodatki to sezonowe warzywa, kimchi, marynaty i solone owoce morza."
+        ],
+        "el": [
+          "Με το μπεκμπάν έρχονται σε μεγάλο δίσκο αλουμινίου πάνω από δεκαπέντε πιατάκια: γιαχνί, ψητό ψάρι, μαγειρευτά, αλίπαστα θαλασσινά και νάμουλ.",
+          "Το γεύμα με σπαθόψαρο φέρνει σκούρο σπαθόψαρο του Μόκπο μαγειρεμένο σε πικάντικη, ζεστή σάλτσα.",
+          "Τα συνοδευτικά συνδυάζουν λαχανικά εποχής, κίμτσι, τουρσιά και αλίπαστα θαλασσινά."
+        ],
+        "tr": [
+          "Baekban sipariş edince büyük bir alüminyum tepside güveç, ızgara balık, pişmiş yemekler, tuzlu deniz ürünleri ve namul dahil on beşten fazla yan yemek gelir.",
+          "Kılıç balıklı menüde Mokpo'nun koyu kılıç balığı acı ve ısıtan bir sosla pişirilir.",
+          "Yan yemekler mevsim sebzeleri, kimchi, turşu ve tuzlu deniz ürünlerinden oluşur."
+        ],
+        "nl": [
+          "Bij de baekban komen op een groot aluminium dienblad meer dan vijftien gerechtjes: stoofpot, gegrilde vis, gestoofde gerechten, gezouten zeevruchten en namul.",
+          "Het degenvismenu brengt donkere degenvis uit Mokpo, pittig en verwarmend gestoofd.",
+          "De bijgerechten mengen seizoensgroenten, kimchi, zuur en gezouten zeevruchten."
+        ],
+        "da": [
+          "Til baekban kommer over femten småretter på en stor aluminiumsbakke: gryde, grillet fisk, braiserede retter, saltede fisk og skaldyr samt namul.",
+          "Hårhalemenuen byder på mørk hårhale fra Mokpo braiseret i en stærk, varmende sauce.",
+          "Tilbehøret blander sæsonens grøntsager, kimchi, syltede grøntsager og saltede havprodukter."
+        ],
+        "nb": [
+          "Til baekban kommer over femten småretter på et stort aluminiumsbrett: gryte, grillet fisk, braiserte retter, saltet sjømat og namul.",
+          "Hårhalemenyen byr på mørk hårhale fra Mokpo braisert i en sterk, varmende saus.",
+          "Tilbehøret blander sesongens grønnsaker, kimchi, syltet og saltet sjømat."
+        ],
+        "sv": [
+          "Till baekban kommer över femton smårätter på en stor aluminiumbricka: gryta, grillad fisk, bräserade rätter, saltade skaldjur och namul.",
+          "Hårstjärtsmenyn bjuder på mörk hårstjärt från Mokpo bräserad i en stark, värmande sås.",
+          "Tillbehören blandar säsongens grönsaker, kimchi, inläggningar och saltade havsprodukter."
+        ],
+        "fi": [
+          "Baekbanin mukana tulee isolla alumiinitarjottimella yli viisitoista lisuketta: pataa, grillikalaa, haudutettuja ruokia, suolattuja mereneläviä ja namulia.",
+          "Huotrakala-ateriassa Mokpon tumma huotrakala haudutetaan tulisessa, lämmittävässä kastikkeessa.",
+          "Lisukkeissa on kauden kasviksia, kimchiä, säilykkeitä ja suolattuja mereneläviä."
+        ]
+      },
+      "sources": [
+        "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=10a5cb76-3abd-417f-a938-f8d469f4cd0b",
+        "https://biz.mokpo.go.kr/tour/amusement/restaurant/all/total?mode=view&idx=80159"
       ]
     }
   ]
