@@ -886,6 +886,884 @@
     "https://rurubu.jp/andmore/spot/80035877",
     "https://www.my-kagawa.jp/udon/570"
    ]
+  },
+  {
+   "id": "takamatsu-tsurumaru",
+   "language": "ja",
+   "name": {
+    "ja": "手打ちうどん 鶴丸",
+    "en": "Teuchi Udon Tsurumaru",
+    "ko": "데우치 우동 쓰루마루"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "사누키 우동 · 카레 우동",
+    "en": "Sanuki udon and curry udon",
+    "ja": "讃岐うどん・カレーうどん",
+    "zh-Hans": "赞岐乌冬・咖喱乌冬",
+    "zh-Hant": "讚岐烏龍麵・咖哩烏龍麵",
+    "th": "อุด้งซานุกิและอุด้งแกงกะหรี่",
+    "vi": "Udon Sanuki và udon cà ri",
+    "id": "Udon Sanuki dan udon kari",
+    "es": "Udon de Sanuki y udon al curry",
+    "fr": "Udon de Sanuki et udon au curry",
+    "it": "Udon di Sanuki e udon al curry",
+    "pt-BR": "Udon de Sanuki e udon de curry",
+    "de": "Sanuki-Udon und Curry-Udon",
+    "ru": "Сануки-удон и карри-удон",
+    "cs": "Sanuki udon a kari udon",
+    "pl": "Udon z Sanuki i udon z curry",
+    "el": "Ούντον Σανούκι και ούντον με κάρι",
+    "tr": "Sanuki udon ve köri udon",
+    "nl": "Sanuki-udon en curry-udon",
+    "da": "Sanuki-udon og karry-udon",
+    "nb": "Sanuki-udon og karri-udon",
+    "sv": "Sanuki-udon och curry-udon",
+    "fi": "Sanuki-udon ja curry-udon"
+   },
+   "signature": {
+    "ko": "카레 우동",
+    "en": "Curry udon",
+    "ja": "カレーうどん",
+    "zh-Hans": "咖喱乌冬",
+    "zh-Hant": "咖哩烏龍麵",
+    "th": "อุด้งแกงกะหรี่",
+    "vi": "Udon cà ri",
+    "id": "Udon kari",
+    "es": "Udon al curry",
+    "fr": "Udon au curry",
+    "it": "Udon al curry",
+    "pt-BR": "Udon de curry",
+    "de": "Curry-Udon",
+    "ru": "Карри-удон",
+    "cs": "Kari udon",
+    "pl": "Udon z curry",
+    "el": "Ούντον με κάρι",
+    "tr": "Köri udon",
+    "nl": "Curry-udon",
+    "da": "Karry-udon",
+    "nb": "Karri-udon",
+    "sv": "Curry-udon",
+    "fi": "Curry-udon"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "香川県高松市古馬場町9-34",
+   "latitude": null,
+   "longitude": null,
+   "family": "noodle",
+   "depth": 3.5,
+   "kick": 3.0,
+   "axes": {
+    "noodleBite": 3,
+    "broth": 4
+   },
+   "confidence": "medium",
+   "eye": "harmony",
+   "notes": {
+    "ko": [
+     "최고급 밀가루로 손으로 뽑은 면은 표면이 곱고 아주 매끄럽다.",
+     "국물로 묽힌 일본식 카레는 단맛이 순하고, 뒤이어 향신료가 은은하게 돈다.",
+     "특제 향신료가 든 카레는 진한 맛이다."
+    ],
+    "en": [
+     "Hand-made from top-grade flour, the noodles have a fine surface and are remarkably smooth.",
+     "The Japanese-style curry, thinned with dashi, is gently sweet, with spice that creeps in softly afterwards.",
+     "The curry, made with a house spice blend, tastes rich."
+    ],
+    "ja": [
+     "最高級の小麦粉で打つ手打ち麺は、表面がきめ細かく、じつになめらか。",
+     "だしで割った和風カレーは優しい甘さで、後からほんのりスパイスが利いてくる。",
+     "特製スパイスが利いたカレーは濃厚な味わい。"
+    ],
+    "zh-Hans": [
+     "用顶级面粉手工制作的面条表面细腻，十分顺滑。",
+     "用高汤调开的日式咖喱甜味温和，随后慢慢透出淡淡的香料味。",
+     "加入特制香料的咖喱味道浓郁。"
+    ],
+    "zh-Hant": [
+     "用頂級麵粉手工製作的麵條表面細緻，十分順滑。",
+     "用高湯調開的日式咖哩甜味溫和，隨後慢慢透出淡淡的香料味。",
+     "加入特製香料的咖哩味道濃郁。"
+    ],
+    "th": [
+     "เส้นนวดมือจากแป้งสาลีชั้นดีที่สุด ผิวเนียนละเอียดและลื่นมาก",
+     "แกงกะหรี่แบบญี่ปุ่นที่ผสมน้ำซุปดาชิหวานนุ่ม แล้วค่อยมีกลิ่นเครื่องเทศตามมาอ่อน ๆ",
+     "แกงกะหรี่ที่ใส่เครื่องเทศสูตรพิเศษมีรสเข้มข้น"
+    ],
+    "vi": [
+     "Sợi mì cán tay từ bột mì hảo hạng có bề mặt mịn và rất trơn.",
+     "Cà ri kiểu Nhật pha loãng bằng nước dashi có vị ngọt dịu, sau đó vị gia vị thoảng dần lên.",
+     "Cà ri với gia vị pha chế riêng có vị đậm đà."
+    ],
+    "id": [
+     "Mi buatan tangan dari tepung terbaik permukaannya halus dan sangat licin.",
+     "Kari Jepang yang diencerkan dengan dashi manisnya lembut, lalu rempahnya terasa samar setelahnya.",
+     "Kari dengan racikan rempah khusus terasa pekat."
+    ],
+    "es": [
+     "Hechos a mano con harina de primera, los fideos tienen una superficie fina y son muy lisos.",
+     "El curry japonés, aligerado con dashi, es suavemente dulce y deja aparecer después un toque de especias.",
+     "El curry, con una mezcla de especias de la casa, tiene un sabor intenso."
+    ],
+    "fr": [
+     "Faites main avec une farine de premier choix, les nouilles ont une surface fine et sont très lisses.",
+     "Le curry japonais, allongé au dashi, est doucement sucré, puis les épices se font sentir discrètement.",
+     "Le curry, relevé d'un mélange d'épices maison, a un goût riche."
+    ],
+    "it": [
+     "Fatti a mano con farina di prima scelta, i noodles hanno superficie fine e sono molto lisci.",
+     "Il curry giapponese, allungato con dashi, è dolce e delicato, poi le spezie emergono piano.",
+     "Il curry, con un mix di spezie della casa, ha un sapore intenso."
+    ],
+    "pt-BR": [
+     "Feito à mão com farinha de primeira, o macarrão tem superfície fina e é muito liso.",
+     "O curry japonês, diluído com dashi, é suavemente doce e depois deixa as especiarias aparecerem de leve.",
+     "O curry, com mistura de especiarias da casa, tem sabor intenso."
+    ],
+    "de": [
+     "Die aus feinstem Mehl handgemachten Nudeln haben eine feine Oberfläche und sind sehr glatt.",
+     "Das mit Dashi verlängerte japanische Curry ist sanft süß, die Gewürze kommen erst danach leise durch.",
+     "Das Curry mit hauseigener Gewürzmischung schmeckt kräftig."
+    ],
+    "ru": [
+     "Лапша ручной работы из муки высшего сорта с тонкой поверхностью и очень гладкая.",
+     "Японское карри, разбавленное даси, мягко-сладкое, а специи проступают потом, едва заметно.",
+     "Карри с фирменной смесью специй насыщенное на вкус."
+    ],
+    "cs": [
+     "Ručně dělané nudle z nejlepší mouky mají jemný povrch a jsou velmi hladké.",
+     "Japonské kari ředěné dashi je jemně sladké a koření se ozve až později, nenápadně.",
+     "Kari s domácí směsí koření má plnou chuť."
+    ],
+    "pl": [
+     "Ręcznie robiony makaron z najlepszej mąki ma delikatną powierzchnię i jest bardzo gładki.",
+     "Japońskie curry rozrzedzone dashi jest łagodnie słodkie, a przyprawy dają o sobie znać dopiero później.",
+     "Curry z firmową mieszanką przypraw ma intensywny smak."
+    ],
+    "el": [
+     "Χειροποίητα από αλεύρι κορυφαίας ποιότητας, τα νουντλς έχουν λεπτή επιφάνεια και είναι πολύ λεία.",
+     "Το ιαπωνικό κάρι, αραιωμένο με ντάσι, είναι απαλά γλυκό και τα μπαχαρικά έρχονται διακριτικά μετά.",
+     "Το κάρι με το μείγμα μπαχαρικών του μαγαζιού έχει πλούσια γεύση."
+    ],
+    "tr": [
+     "En iyi undan elde açılan eriştelerin yüzeyi ince ve oldukça pürüzsüz.",
+     "Dashi ile inceltilen Japon usulü köri yumuşak tatlılıkta, baharat ise ardından hafifçe hissediliyor.",
+     "Dükkâna özel baharat karışımlı köri yoğun bir tada sahip."
+    ],
+    "nl": [
+     "De met de hand gemaakte noedels van topbloem hebben een fijn oppervlak en zijn heel glad.",
+     "De Japanse curry, aangelengd met dashi, is zacht zoet; de specerijen komen pas daarna subtiel door.",
+     "De curry met eigen kruidenmengsel smaakt vol."
+    ],
+    "da": [
+     "De håndlavede nudler af førsteklasses mel har en fin overflade og er meget glatte.",
+     "Den japanske karry, fortyndet med dashi, er mildt sød, og krydderierne kommer stille frem bagefter.",
+     "Karryen med husets krydderiblanding smager fyldigt."
+    ],
+    "nb": [
+     "De håndlagde nudlene av førsteklasses mel har en fin overflate og er svært glatte.",
+     "Den japanske karrien, spedd med dashi, er mildt søt, og krydderne kommer svakt frem etterpå.",
+     "Karrien med husets krydderblanding smaker fyldig."
+    ],
+    "sv": [
+     "De handgjorda nudlarna av förstklassigt mjöl har en fin yta och är mycket släta.",
+     "Den japanska curryn, spädd med dashi, är milt söt och kryddorna smyger sig fram efteråt.",
+     "Curryn med husets kryddblandning smakar fylligt."
+    ],
+    "fi": [
+     "Huippulaatuisesta jauhosta käsin tehtyjen nuudelien pinta on hieno ja hyvin sileä.",
+     "Dashilla ohennettu japanilainen curry on lempeän makea, ja mausteet nousevat esiin hienovaraisesti vasta jälkeenpäin.",
+     "Talon maustesekoituksella tehty curry maistuu täyteläiseltä."
+    ]
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/article/16848",
+    "https://www.mapple.net/article/235122/",
+    "https://www.mapple.net/spot/37010088/"
+   ]
+  },
+  {
+   "id": "takamatsu-ueharaya-honten",
+   "language": "ja",
+   "name": {
+    "ja": "上原屋本店",
+    "en": "Ueharaya Honten",
+    "ko": "우에하라야 본점"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "사누키 우동(셀프)",
+    "en": "Sanuki udon (self-service)",
+    "ja": "讃岐うどん（セルフ）",
+    "zh-Hans": "赞岐乌冬（自助式）",
+    "zh-Hant": "讚岐烏龍麵（自助式）",
+    "th": "อุด้งซานุกิ (บริการตนเอง)",
+    "vi": "Udon Sanuki (tự phục vụ)",
+    "id": "Udon Sanuki (layan diri)",
+    "es": "Udon de Sanuki (autoservicio)",
+    "fr": "Udon de Sanuki (libre-service)",
+    "it": "Udon di Sanuki (self-service)",
+    "pt-BR": "Udon de Sanuki (self-service)",
+    "de": "Sanuki-Udon (Selbstbedienung)",
+    "ru": "Сануки-удон (самообслуживание)",
+    "cs": "Sanuki udon (samoobsluha)",
+    "pl": "Udon Sanuki (samoobsługa)",
+    "el": "Ούντον Σανούκι (σελφ σέρβις)",
+    "tr": "Sanuki udon (self servis)",
+    "nl": "Sanuki-udon (zelfbediening)",
+    "da": "Sanuki-udon (selvbetjening)",
+    "nb": "Sanuki-udon (selvbetjening)",
+    "sv": "Sanuki-udon (självservering)",
+    "fi": "Sanuki-udon (itsepalvelu)"
+   },
+   "signature": {
+    "ko": "가케우동(뜨거운 국물 우동)",
+    "en": "Kake udon (udon in hot broth)",
+    "ja": "かけうどん",
+    "zh-Hans": "清汤乌冬（热汤乌冬面）",
+    "zh-Hant": "清湯烏龍麵（熱湯烏龍麵）",
+    "th": "คาเกะอุด้ง (อุด้งน้ำซุปร้อน)",
+    "vi": "Kake udon (udon nước dùng nóng)",
+    "id": "Kake udon (udon kuah panas)",
+    "es": "Kake udon (udon en caldo caliente)",
+    "fr": "Kake udon (udon en bouillon chaud)",
+    "it": "Kake udon (udon in brodo caldo)",
+    "pt-BR": "Kake udon (udon em caldo quente)",
+    "de": "Kake-Udon (Udon in heißer Brühe)",
+    "ru": "Какэ-удон (удон в горячем бульоне)",
+    "cs": "Kake udon (udon v horkém vývaru)",
+    "pl": "Kake udon (udon w gorącym bulionie)",
+    "el": "Κάκε ούντον (ούντον σε ζεστό ζωμό)",
+    "tr": "Kake udon (sıcak et suyunda udon)",
+    "nl": "Kake-udon (udon in hete bouillon)",
+    "da": "Kake-udon (udon i varm bouillon)",
+    "nb": "Kake-udon (udon i varm buljong)",
+    "sv": "Kake-udon (udon i varm buljong)",
+    "fi": "Kake-udon (udon kuumassa liemessä)"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "香川県高松市栗林町1丁目18-8",
+   "latitude": 34.3270871,
+   "longitude": 134.0453662,
+   "family": "noodle",
+   "depth": 2.0,
+   "kick": 1.5,
+   "axes": {
+    "noodleBite": 3,
+    "broth": 2
+   },
+   "confidence": "high",
+   "eye": "harmony",
+   "notes": {
+    "ko": [
+     "우동마다 국물을 달리 쓰며, 가케우동 국물은 다시마와 우루메 정어리로 내어 뒷맛이 산뜻하다.",
+     "결이 곱고 쫄깃한 면은 탄력이 있고 부드럽게 넘어간다.",
+     "면도 국물도 튀지 않고 단정하며 품위 있는 한 그릇이다."
+    ],
+    "en": [
+     "Each udon gets its own broth; the one for kake udon is made from kombu and round herring and leaves a clean finish.",
+     "The fine-textured, chewy noodles are springy and slide down supplely.",
+     "Neither noodles nor broth overstate themselves; it is a restrained, refined bowl."
+    ],
+    "ja": [
+     "うどんによってだしを使い分け、かけうどんは昆布やうるめでとったあと口のあっさりしただし。",
+     "きめが細かくモチモチの麺は弾力があり、しなやかなのどごし。",
+     "麺もダシも主張しすぎず、控えめで上品な一杯。"
+    ],
+    "zh-Hans": [
+     "不同的乌冬配不同的高汤，清汤乌冬用海带和圆腹鲱熬制，余味清爽。",
+     "质地细腻、软糯的面条富有弹性，入喉柔顺。",
+     "面和汤都不张扬，是一碗含蓄而高雅的乌冬。"
+    ],
+    "zh-Hant": [
+     "不同的烏龍麵配不同的高湯，清湯烏龍麵用昆布和圓腹鯡熬製，餘味清爽。",
+     "質地細緻、軟糯的麵條富有彈性，入喉柔順。",
+     "麵和湯都不張揚，是一碗含蓄而高雅的烏龍麵。"
+    ],
+    "th": [
+     "ร้านใช้น้ำซุปต่างกันตามชนิดอุด้ง น้ำซุปของคาเกะอุด้งทำจากสาหร่ายคมบุและปลาอุรุเมะ ให้รสท้ายเบาสะอาด",
+     "เส้นเนื้อละเอียดนุ่มหนึบ มีความเด้งและลื่นคอ",
+     "ทั้งเส้นและน้ำซุปไม่โดดเกินไป เป็นอุด้งชามเรียบร้อยและประณีต"
+    ],
+    "vi": [
+     "Mỗi loại udon dùng một loại nước dùng riêng; nước dùng kake udon nấu từ tảo kombu và cá trích tròn, hậu vị thanh.",
+     "Sợi mì mịn, dai mềm, đàn hồi và trôi xuống nhẹ nhàng.",
+     "Cả mì lẫn nước dùng đều không phô trương, là một bát udon nhã nhặn, tinh tế."
+    ],
+    "id": [
+     "Setiap udon memakai kuah berbeda; kuah kake udon dibuat dari kombu dan ikan urume, dengan rasa akhir yang bersih.",
+     "Mi bertekstur halus dan kenyal, memantul dan mudah ditelan.",
+     "Mi maupun kuahnya tidak menonjol berlebihan; semangkuk udon yang kalem dan anggun."
+    ],
+    "es": [
+     "Cada udon lleva su propio caldo; el del kake udon se hace con kombu y arenque redondo y deja un final limpio.",
+     "Los fideos, de textura fina y elásticos, rebotan y se deslizan con suavidad.",
+     "Ni los fideos ni el caldo se imponen: es un cuenco contenido y elegante."
+    ],
+    "fr": [
+     "Chaque udon a son bouillon ; celui des kake udon, au kombu et au hareng rond, laisse une finale nette.",
+     "Les nouilles, au grain fin et élastiques, sont rebondies et glissent souplement.",
+     "Ni les nouilles ni le bouillon ne cherchent à s'imposer : un bol sobre et raffiné."
+    ],
+    "it": [
+     "Ogni udon ha il suo brodo; quello del kake udon è fatto con kombu e aringa rotonda e chiude pulito.",
+     "I noodles, dalla grana fine ed elastici, rimbalzano e scivolano morbidi.",
+     "Né i noodles né il brodo si impongono: una ciotola misurata ed elegante."
+    ],
+    "pt-BR": [
+     "Cada udon tem seu caldo; o do kake udon é feito com kombu e arenque-redondo e termina limpo.",
+     "O macarrão, de textura fina e elástico, tem boa mola e desce macio.",
+     "Nem o macarrão nem o caldo se impõem: é uma tigela contida e refinada."
+    ],
+    "de": [
+     "Jede Udon bekommt ihre eigene Brühe; die für Kake-Udon aus Kombu und Rundhering hat einen klaren Abgang.",
+     "Die feinporigen, elastischen Nudeln federn und gleiten geschmeidig hinunter.",
+     "Weder Nudeln noch Brühe drängen sich vor – eine zurückhaltende, feine Schale."
+    ],
+    "ru": [
+     "К каждому удону свой бульон; для какэ-удона его варят из комбу и круглой сельди, послевкусие чистое.",
+     "Лапша тонкой текстуры, упругая и пружинистая, мягко проскальзывает.",
+     "Ни лапша, ни бульон не перетягивают внимание: сдержанная, изящная миска."
+    ],
+    "cs": [
+     "Každé udon má vlastní vývar; ten pro kake udon z kombu a sledě kulatého má čistý dozvuk.",
+     "Nudle jemné struktury jsou pružné a hladce kloužou.",
+     "Nudle ani vývar se nevnucují – zdrženlivá, ušlechtilá miska."
+    ],
+    "pl": [
+     "Każdy udon ma własny bulion; ten do kake udon z kombu i śledzia okrągłego ma czysty finisz.",
+     "Makaron o delikatnej strukturze jest sprężysty i gładko się połyka.",
+     "Ani makaron, ani bulion się nie narzucają – to powściągliwa, wytworna miska."
+    ],
+    "el": [
+     "Κάθε ούντον έχει δικό του ζωμό· του κάκε ούντον γίνεται με κόμπου και στρογγυλή ρέγγα και αφήνει καθαρή επίγευση.",
+     "Τα νουντλς λεπτής υφής είναι ελαστικά και γλιστρούν απαλά.",
+     "Ούτε τα νουντλς ούτε ο ζωμός επιβάλλονται· ένα συγκρατημένο, εκλεπτυσμένο μπολ."
+    ],
+    "tr": [
+     "Her udon için ayrı et suyu kullanılıyor; kake udonunki kombu ve yuvarlak ringa ile yapılıyor ve temiz bir bitiş bırakıyor.",
+     "İnce dokulu, esnek erişteler zıplak ve yumuşakça kayıyor.",
+     "Ne erişte ne et suyu öne çıkmaya çalışıyor; ölçülü, zarif bir kâse."
+    ],
+    "nl": [
+     "Elke udon krijgt zijn eigen bouillon; die voor kake-udon, van kombu en rondharing, heeft een schone afdronk.",
+     "De fijne, veerkrachtige noedels verend en glijden soepel weg.",
+     "Noedels noch bouillon dringen zich op: een ingetogen, verfijnde kom."
+    ],
+    "da": [
+     "Hver udon får sin egen bouillon; den til kake-udon af kombu og rundsild har en ren eftersmag.",
+     "De fintteksturerede, spændstige nudler fjedrer og glider smidigt ned.",
+     "Hverken nudler eller bouillon trænger sig på – en afdæmpet, fin skål."
+    ],
+    "nb": [
+     "Hver udon får sin egen buljong; den til kake-udon av kombu og rundsild har en ren ettersmak.",
+     "De finteksturerte, spenstige nudlene fjærer og glir smidig ned.",
+     "Verken nudler eller buljong trenger seg på – en avdempet, fin bolle."
+    ],
+    "sv": [
+     "Varje udon får sin egen buljong; den till kake-udon av kombu och rundsill har en ren eftersmak.",
+     "De finstrukturerade, spänstiga nudlarna fjädrar och glider smidigt ner.",
+     "Varken nudlar eller buljong tränger sig på – en återhållsam, förfinad skål."
+    ],
+    "fi": [
+     "Jokaiselle udonille on oma liemensä; kake-udonin liemi keitetään kombusta ja pyöreäsillistä, ja jälkimaku on puhdas.",
+     "Hienorakenteiset, kimmoisat nuudelit joustavat ja liukuvat notkeasti.",
+     "Nuudelit tai liemi eivät korosta itseään – hillitty, hienostunut kulhollinen."
+    ]
+   },
+   "sources": [
+    "https://www.mapple.net/article/235122/",
+    "https://www.mapple.net/spot/37000577/",
+    "https://www.my-kagawa.jp/udon/565",
+    "https://ueharayahonten.com/"
+   ]
+  },
+  {
+   "id": "takamatsu-ippuku",
+   "language": "ja",
+   "name": {
+    "ja": "うどん 一福",
+    "en": "Udon Ippuku",
+    "ko": "우동 잇푸쿠"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "사누키 우동(셀프)",
+    "en": "Sanuki udon (self-service)",
+    "ja": "讃岐うどん（セルフ）",
+    "zh-Hans": "赞岐乌冬（自助式）",
+    "zh-Hant": "讚岐烏龍麵（自助式）",
+    "th": "อุด้งซานุกิ (บริการตนเอง)",
+    "vi": "Udon Sanuki (tự phục vụ)",
+    "id": "Udon Sanuki (layan diri)",
+    "es": "Udon de Sanuki (autoservicio)",
+    "fr": "Udon de Sanuki (libre-service)",
+    "it": "Udon di Sanuki (self-service)",
+    "pt-BR": "Udon de Sanuki (self-service)",
+    "de": "Sanuki-Udon (Selbstbedienung)",
+    "ru": "Сануки-удон (самообслуживание)",
+    "cs": "Sanuki udon (samoobsluha)",
+    "pl": "Udon Sanuki (samoobsługa)",
+    "el": "Ούντον Σανούκι (σελφ σέρβις)",
+    "tr": "Sanuki udon (self servis)",
+    "nl": "Sanuki-udon (zelfbediening)",
+    "da": "Sanuki-udon (selvbetjening)",
+    "nb": "Sanuki-udon (selvbetjening)",
+    "sv": "Sanuki-udon (självservering)",
+    "fi": "Sanuki-udon (itsepalvelu)"
+   },
+   "signature": {
+    "ko": "가케우동(뜨거운 국물 우동)",
+    "en": "Kake udon (udon in hot broth)",
+    "ja": "かけうどん",
+    "zh-Hans": "清汤乌冬（热汤乌冬面）",
+    "zh-Hant": "清湯烏龍麵（熱湯烏龍麵）",
+    "th": "คาเกะอุด้ง (อุด้งน้ำซุปร้อน)",
+    "vi": "Kake udon (udon nước dùng nóng)",
+    "id": "Kake udon (udon kuah panas)",
+    "es": "Kake udon (udon en caldo caliente)",
+    "fr": "Kake udon (udon en bouillon chaud)",
+    "it": "Kake udon (udon in brodo caldo)",
+    "pt-BR": "Kake udon (udon em caldo quente)",
+    "de": "Kake-Udon (Udon in heißer Brühe)",
+    "ru": "Какэ-удон (удон в горячем бульоне)",
+    "cs": "Kake udon (udon v horkém vývaru)",
+    "pl": "Kake udon (udon w gorącym bulionie)",
+    "el": "Κάκε ούντον (ούντον σε ζεστό ζωμό)",
+    "tr": "Kake udon (sıcak et suyunda udon)",
+    "nl": "Kake-udon (udon in hete bouillon)",
+    "da": "Kake-udon (udon i varm bouillon)",
+    "nb": "Kake-udon (udon i varm buljong)",
+    "sv": "Kake-udon (udon i varm buljong)",
+    "fi": "Kake-udon (udon kuumassa liemessä)"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "香川県高松市国分寺町新居169-1",
+   "latitude": 34.3080589,
+   "longitude": 133.9752452,
+   "family": "noodle",
+   "depth": 2.0,
+   "kick": 1.5,
+   "axes": {
+    "noodleBite": 4,
+    "broth": 2
+   },
+   "confidence": "high",
+   "eye": "technique",
+   "notes": {
+    "ko": [
+     "주인이 수업한 나카무라 우동에서 이어받은 쫄깃한 식감의 가는 면은 젤리처럼 탄력이 있다.",
+     "목 넘김 좋은 면에 멸치 계열의 깔끔하고 맑은 국물이 어울린다.",
+     "공들여 낸 국물과 목 넘김 좋은 가는 면이 이 집의 특징이다."
+    ],
+    "en": [
+     "The thin noodles, with a chewy texture handed down from Nakamura Udon where the owner trained, are as springy as gummy candy.",
+     "A clean, clear dried-sardine broth suits the smooth noodles.",
+     "The shop is defined by its carefully made broth and thin noodles that go down easily."
+    ],
+    "ja": [
+     "店主の修業先・中村うどん譲りのモチモチした食感の細麺は、グミのような弾力がある。",
+     "のどごしのよい麺に、いりこ系のスッキリとした透明なだしが合う。",
+     "手間暇かけて仕上げるダシと、喉ごしのいい細麺が特徴。"
+    ],
+    "zh-Hans": [
+     "细面继承了店主拜师的中村乌冬那种软糯口感，弹性像软糖一样。",
+     "顺滑的面条配上清爽透明的小鱼干高汤很相宜。",
+     "这家店的特色是精心熬制的高汤和顺滑的细面。"
+    ],
+    "zh-Hant": [
+     "細麵繼承了店主拜師的中村烏龍麵那種軟糯口感，彈性像軟糖一樣。",
+     "順滑的麵條配上清爽透明的小魚乾高湯很相宜。",
+     "這家店的特色是精心熬製的高湯和順滑的細麵。"
+    ],
+    "th": [
+     "เส้นเล็กที่สืบทอดความหนึบนุ่มจากร้านนาคามูระอุด้งซึ่งเจ้าของเคยฝึกงาน เด้งเหมือนเยลลี่กัมมี่",
+     "น้ำซุปปลาอิริโกะใสสะอาดเข้ากับเส้นที่ลื่นคอ",
+     "จุดเด่นของร้านคือน้ำซุปที่ทำอย่างพิถีพิถันและเส้นเล็กที่กลืนลื่น"
+    ],
+    "vi": [
+     "Sợi mì mảnh, dai mềm theo kiểu Nakamura Udon nơi chủ quán học nghề, đàn hồi như kẹo dẻo.",
+     "Nước dùng cá cơm khô trong và thanh hợp với sợi mì trơn dễ nuốt.",
+     "Điểm đặc trưng của quán là nước dùng nấu công phu và sợi mì mảnh dễ nuốt."
+    ],
+    "id": [
+     "Mi tipisnya, dengan kekenyalan warisan Nakamura Udon tempat pemiliknya berguru, memantul seperti permen jeli.",
+     "Kuah teri kering yang bening dan bersih cocok dengan mi yang licin ditelan.",
+     "Ciri kedai ini adalah kuah yang dibuat dengan telaten dan mi tipis yang mudah ditelan."
+    ],
+    "es": [
+     "Los fideos finos, con la textura elástica heredada de Nakamura Udon, donde se formó el dueño, rebotan como una gominola.",
+     "Un caldo de sardina seca, limpio y transparente, acompaña bien a los fideos suaves.",
+     "Lo definen un caldo elaborado con esmero y unos fideos finos que pasan con facilidad."
+    ],
+    "fr": [
+     "Les nouilles fines, à la mâche héritée de Nakamura Udon où le patron s'est formé, rebondissent comme un bonbon gélifié.",
+     "Un bouillon de sardine séchée, net et limpide, accompagne les nouilles soyeuses.",
+     "La maison se distingue par un bouillon soigné et des nouilles fines qui se laissent avaler."
+    ],
+    "it": [
+     "I noodles sottili, con la consistenza ereditata da Nakamura Udon dove il titolare si è formato, rimbalzano come una caramella gommosa.",
+     "Un brodo di sardine essiccate, pulito e limpido, accompagna i noodles scorrevoli.",
+     "Lo distinguono un brodo curato e noodles sottili che scendono facilmente."
+    ],
+    "pt-BR": [
+     "O macarrão fino, com a textura herdada da Nakamura Udon, onde o dono aprendeu, tem elasticidade de bala de goma.",
+     "Um caldo de sardinha seca, limpo e transparente, acompanha bem o macarrão liso.",
+     "A casa se destaca pelo caldo feito com capricho e pelo macarrão fino que desce fácil."
+    ],
+    "de": [
+     "Die dünnen Nudeln mit dem Biss von Nakamura Udon, wo der Inhaber lernte, federn wie Fruchtgummi.",
+     "Eine klare, saubere Brühe aus getrockneten Sardinen passt zu den glatten Nudeln.",
+     "Kennzeichen sind eine sorgfältig gezogene Brühe und dünne Nudeln, die leicht hinuntergleiten."
+    ],
+    "ru": [
+     "Тонкая лапша с упругостью, унаследованной от Nakamura Udon, где учился хозяин, пружинит, как мармелад.",
+     "Чистый прозрачный бульон из сушёных сардин подходит к гладкой лапше.",
+     "Отличают заведение тщательно сваренный бульон и тонкая лапша, которая легко проскальзывает."
+    ],
+    "cs": [
+     "Tenké nudle s pružností převzatou z Nakamura Udon, kde se majitel učil, jsou pružné jako želé bonbon.",
+     "Čistý průzračný vývar ze sušených sardinek se hodí k hladkým nudlím.",
+     "Podnik se vyznačuje pečlivě připraveným vývarem a tenkými nudlemi, které snadno kloužou."
+    ],
+    "pl": [
+     "Cienki makaron o sprężystości przejętej z Nakamura Udon, gdzie uczył się właściciel, odbija jak żelka.",
+     "Czysty, przejrzysty bulion z suszonych sardynek pasuje do gładkiego makaronu.",
+     "Wyróżniają go starannie przygotowany bulion i cienki makaron, który łatwo się połyka."
+    ],
+    "el": [
+     "Τα λεπτά νουντλς, με την υφή που κληρονόμησαν από το Nakamura Udon όπου μαθήτευσε ο ιδιοκτήτης, είναι ελαστικά σαν ζελεδάκι.",
+     "Ένας καθαρός, διάφανος ζωμός από αποξηραμένη σαρδέλα ταιριάζει στα απαλά νουντλς.",
+     "Το χαρακτηρίζουν ένας προσεγμένος ζωμός και λεπτά νουντλς που κατεβαίνουν εύκολα."
+    ],
+    "tr": [
+     "Sahibinin çıraklık yaptığı Nakamura Udon'dan gelen dokudaki ince erişteler, jelibon gibi esnek.",
+     "Temiz, berrak kurutulmuş sardalya suyu kaygan eriştelerle uyumlu.",
+     "Mekânı özenle hazırlanan et suyu ve kolay yutulan ince erişteler tanımlıyor."
+    ],
+    "nl": [
+     "De dunne noedels, met de beet van Nakamura Udon waar de eigenaar leerde, veren als winegum.",
+     "Een heldere, schone bouillon van gedroogde sardientjes past bij de gladde noedels.",
+     "Kenmerkend zijn een zorgvuldig getrokken bouillon en dunne noedels die makkelijk weggaan."
+    ],
+    "da": [
+     "De tynde nudler med biddet fra Nakamura Udon, hvor ejeren gik i lære, fjedrer som vingummi.",
+     "En klar, ren bouillon af tørrede sardiner passer til de glatte nudler.",
+     "Stedet kendes på en omhyggeligt lavet bouillon og tynde nudler, der glider let ned."
+    ],
+    "nb": [
+     "De tynne nudlene med tyggen fra Nakamura Udon, der eieren gikk i lære, fjærer som vingummi.",
+     "En klar, ren buljong av tørket sardin passer til de glatte nudlene.",
+     "Stedet kjennetegnes av en nøye laget buljong og tynne nudler som glir lett ned."
+    ],
+    "sv": [
+     "De tunna nudlarna med tuggan från Nakamura Udon, där ägaren gick i lära, fjädrar som vingummi.",
+     "En klar, ren buljong på torkad sardin passar till de släta nudlarna.",
+     "Stället kännetecknas av en omsorgsfullt kokad buljong och tunna nudlar som glider lätt ner."
+    ],
+    "fi": [
+     "Ohuet nuudelit, joiden purutuntuma on peräisin Nakamura Udonista, jossa omistaja oli opissa, joustavat kuin viinikumi.",
+     "Kirkas, puhdas kuivatun sardiinin liemi sopii sileisiin nuudeleihin.",
+     "Paikan tunnusmerkkejä ovat huolella keitetty liemi ja helposti nieltävät ohuet nuudelit."
+    ]
+   },
+   "sources": [
+    "https://www.mapple.net/article/235122/",
+    "https://www.mapple.net/spot/37010589/",
+    "https://www.my-kagawa.jp/udon/509",
+    "https://www.udon-ippuku.jp/"
+   ]
+  },
+  {
+   "id": "takamatsu-fugetsu",
+   "language": "ja",
+   "name": {
+    "ja": "手打うどん 風月",
+    "en": "Teuchi Udon Fugetsu",
+    "ko": "데우치 우동 후게쓰"
+   },
+   "city": {
+    "ko": "다카마쓰",
+    "en": "Takamatsu",
+    "ja": "高松",
+    "zh-Hans": "高松",
+    "zh-Hant": "高松",
+    "th": "ทากามัตสึ",
+    "vi": "Takamatsu",
+    "id": "Takamatsu",
+    "es": "Takamatsu",
+    "fr": "Takamatsu",
+    "it": "Takamatsu",
+    "pt-BR": "Takamatsu",
+    "de": "Takamatsu",
+    "ru": "Такамацу",
+    "cs": "Takamacu",
+    "pl": "Takamatsu",
+    "el": "Τακαμάτσου",
+    "tr": "Takamatsu",
+    "nl": "Takamatsu",
+    "da": "Takamatsu",
+    "nb": "Takamatsu",
+    "sv": "Takamatsu",
+    "fi": "Takamatsu"
+   },
+   "cuisine": {
+    "ko": "사누키 우동",
+    "en": "Sanuki udon",
+    "ja": "讃岐うどん",
+    "zh-Hans": "赞岐乌冬",
+    "zh-Hant": "讚岐烏龍麵",
+    "th": "อุด้งซานุกิ",
+    "vi": "Udon Sanuki",
+    "id": "Udon Sanuki",
+    "es": "Udon de Sanuki",
+    "fr": "Udon de Sanuki",
+    "it": "Udon di Sanuki",
+    "pt-BR": "Udon de Sanuki",
+    "de": "Sanuki-Udon",
+    "ru": "Сануки-удон",
+    "cs": "Sanuki udon",
+    "pl": "Udon z Sanuki",
+    "el": "Ούντον Σανούκι",
+    "tr": "Sanuki udon",
+    "nl": "Sanuki-udon",
+    "da": "Sanuki-udon",
+    "nb": "Sanuki-udon",
+    "sv": "Sanuki-udon",
+    "fi": "Sanuki-udon"
+   },
+   "signature": {
+    "ko": "가시와텐 자루(닭튀김 곁들인 차가운 우동)",
+    "en": "Kashiwa-ten zaru (chilled udon with chicken tempura)",
+    "ja": "かしわ天ざる",
+    "zh-Hans": "鸡肉天妇罗笊篱乌冬（凉面）",
+    "zh-Hant": "雞肉天婦羅笊籬烏龍麵（涼麵）",
+    "th": "คาชิวะเท็นซารุ (อุด้งเย็นกับเทมปุระไก่)",
+    "vi": "Kashiwa-ten zaru (udon lạnh kèm tempura gà)",
+    "id": "Kashiwa-ten zaru (udon dingin dengan tempura ayam)",
+    "es": "Kashiwa-ten zaru (udon frío con tempura de pollo)",
+    "fr": "Kashiwa-ten zaru (udon froides et tempura de poulet)",
+    "it": "Kashiwa-ten zaru (udon freddi con tempura di pollo)",
+    "pt-BR": "Kashiwa-ten zaru (udon frio com tempurá de frango)",
+    "de": "Kashiwa-ten Zaru (kalte Udon mit Hähnchen-Tempura)",
+    "ru": "Касива-тэн дзару (холодный удон с темпурой из курицы)",
+    "cs": "Kašiwa-ten zaru (studené udon s kuřecí tempurou)",
+    "pl": "Kashiwa-ten zaru (zimny udon z tempurą z kurczaka)",
+    "el": "Κασίουα-τεν ζάρου (κρύο ούντον με τεμπούρα κοτόπουλου)",
+    "tr": "Kashiwa-ten zaru (tavuk tempuralı soğuk udon)",
+    "nl": "Kashiwa-ten zaru (koude udon met kiptempura)",
+    "da": "Kashiwa-ten zaru (kold udon med kyllingetempura)",
+    "nb": "Kashiwa-ten zaru (kald udon med kyllingtempura)",
+    "sv": "Kashiwa-ten zaru (kall udon med kycklingtempura)",
+    "fi": "Kashiwa-ten zaru (kylmä udon ja kanatempura)"
+   },
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "address": "香川県高松市紺屋町4-13（中井ビル1F）",
+   "latitude": null,
+   "longitude": null,
+   "family": "noodle",
+   "depth": 2.5,
+   "kick": 2.0,
+   "axes": {
+    "noodleBite": 3,
+    "broth": 2
+   },
+   "confidence": "medium",
+   "eye": "technique",
+   "notes": {
+    "ko": [
+     "계절에 따라 면이 국물과 잘 어우러지도록 면 굵기를 조금씩 조절한다.",
+     "닭튀김은 주문을 받고 튀겨 갓 튀긴 채로 나온다.",
+     "매끄럽게 넘어가는 조금 가는 면이 닭튀김과 잘 맞는다."
+    ],
+    "en": [
+     "The noodle thickness is fine-tuned with the seasons so the noodles and broth come together well.",
+     "The chicken tempura is fried to order and arrives fresh from the oil.",
+     "The slightly thin noodles, which slip down easily, pair well with the chicken tempura."
+    ],
+    "ja": [
+     "季節によって麺とダシがよく絡むよう、麺の太さを微調整している。",
+     "かしわ天は注文を受けてから揚げるので揚げたて。",
+     "するりとのどを通るやや細めの麺も、かしわ天とよく合う。"
+    ],
+    "zh-Hans": [
+     "会随季节微调面条粗细，让面与高汤更好地交融。",
+     "鸡肉天妇罗接单后现炸，上桌时刚出锅。",
+     "顺滑入喉、稍细的面条与鸡肉天妇罗很相配。"
+    ],
+    "zh-Hant": [
+     "會隨季節微調麵條粗細，讓麵與高湯更好地交融。",
+     "雞肉天婦羅接單後現炸，上桌時剛起鍋。",
+     "順滑入喉、稍細的麵條與雞肉天婦羅很相配。"
+    ],
+    "th": [
+     "ปรับความหนาของเส้นเล็กน้อยตามฤดูกาลเพื่อให้เส้นเข้ากับน้ำซุป",
+     "เทมปุระไก่ทอดเมื่อสั่ง จึงเสิร์ฟร้อน ๆ เพิ่งขึ้นจากกระทะ",
+     "เส้นค่อนข้างเล็กที่ลื่นคอเข้ากันดีกับเทมปุระไก่"
+    ],
+    "vi": [
+     "Độ dày sợi mì được tinh chỉnh theo mùa để mì quyện với nước dùng.",
+     "Tempura gà được chiên khi có gọi món nên ra bàn còn nóng giòn.",
+     "Sợi mì hơi mảnh, trôi xuống dễ dàng, hợp với tempura gà."
+    ],
+    "id": [
+     "Ketebalan mi disesuaikan sedikit menurut musim agar mi menyatu dengan kuah.",
+     "Tempura ayam digoreng saat dipesan sehingga disajikan baru diangkat dari minyak.",
+     "Mi yang agak tipis dan mudah ditelan cocok dengan tempura ayam."
+    ],
+    "es": [
+     "El grosor de los fideos se ajusta según la estación para que se integren bien con el caldo.",
+     "La tempura de pollo se fríe al momento y llega recién hecha.",
+     "Los fideos, algo finos y fáciles de tragar, combinan bien con la tempura de pollo."
+    ],
+    "fr": [
+     "L'épaisseur des nouilles est ajustée selon la saison pour qu'elles se marient bien au bouillon.",
+     "La tempura de poulet est frite à la commande et arrive tout juste sortie de l'huile.",
+     "Les nouilles assez fines, qui glissent facilement, vont bien avec la tempura de poulet."
+    ],
+    "it": [
+     "Lo spessore dei noodles viene regolato secondo la stagione perché si leghino bene al brodo.",
+     "La tempura di pollo è fritta al momento e arriva appena uscita dall'olio.",
+     "I noodles piuttosto sottili, che scendono facilmente, si sposano con la tempura di pollo."
+    ],
+    "pt-BR": [
+     "A espessura do macarrão é ajustada conforme a estação para que ele combine bem com o caldo.",
+     "O tempurá de frango é frito na hora e chega recém-saído do óleo.",
+     "O macarrão um pouco fino, que desce fácil, combina com o tempurá de frango."
+    ],
+    "de": [
+     "Die Nudeldicke wird je nach Jahreszeit fein angepasst, damit Nudeln und Brühe gut zusammenfinden.",
+     "Die Hähnchen-Tempura wird auf Bestellung frittiert und kommt frisch aus dem Öl.",
+     "Die etwas dünneren, leicht hinuntergleitenden Nudeln passen gut zur Hähnchen-Tempura."
+    ],
+    "ru": [
+     "Толщину лапши подстраивают по сезону, чтобы она лучше сочеталась с бульоном.",
+     "Темпуру из курицы жарят под заказ, и её подают прямо из масла.",
+     "Довольно тонкая лапша, легко проскальзывающая, хорошо сочетается с куриной темпурой."
+    ],
+    "cs": [
+     "Tloušťka nudlí se podle ročního období jemně upravuje, aby se dobře pojily s vývarem.",
+     "Kuřecí tempura se smaží na objednávku a přichází čerstvě z oleje.",
+     "Trochu tenčí nudle, které snadno kloužou, se ke kuřecí tempuře dobře hodí."
+    ],
+    "pl": [
+     "Grubość makaronu dostosowuje się do pory roku, by dobrze łączył się z bulionem.",
+     "Tempurę z kurczaka smaży się na zamówienie i podaje prosto z oleju.",
+     "Nieco cieńszy, łatwo połykany makaron dobrze pasuje do tempury z kurczaka."
+    ],
+    "el": [
+     "Το πάχος των νουντλς ρυθμίζεται ανάλογα με την εποχή ώστε να δένουν με τον ζωμό.",
+     "Η τεμπούρα κοτόπουλου τηγανίζεται κατά παραγγελία και έρχεται φρεσκοτηγανισμένη.",
+     "Τα κάπως λεπτά νουντλς, που κατεβαίνουν εύκολα, ταιριάζουν με την τεμπούρα κοτόπουλου."
+    ],
+    "tr": [
+     "Erişte kalınlığı mevsime göre ince ayarlanıyor ki et suyuyla iyi bütünleşsin.",
+     "Tavuk tempurası siparişle kızartılıyor ve yağdan yeni çıkmış geliyor.",
+     "Kolayca kayan biraz ince erişteler tavuk tempurasıyla iyi gidiyor."
+    ],
+    "nl": [
+     "De dikte van de noedels wordt per seizoen fijn bijgesteld zodat ze goed samengaan met de bouillon.",
+     "De kiptempura wordt op bestelling gefrituurd en komt vers uit het vet.",
+     "De wat dunnere noedels, die makkelijk wegglijden, passen goed bij de kiptempura."
+    ],
+    "da": [
+     "Nudlernes tykkelse finjusteres efter årstiden, så de spiller godt sammen med bouillonen.",
+     "Kyllingetempuraen steges ved bestilling og kommer lige fra olien.",
+     "De lidt tynde nudler, der glider let ned, passer godt til kyllingetempuraen."
+    ],
+    "nb": [
+     "Nudlenes tykkelse finjusteres etter årstiden slik at de spiller godt sammen med buljongen.",
+     "Kyllingtempuraen stekes ved bestilling og kommer rett fra oljen.",
+     "De litt tynne nudlene, som glir lett ned, passer godt til kyllingtempuraen."
+    ],
+    "sv": [
+     "Nudlarnas tjocklek finjusteras efter årstid så att de går väl ihop med buljongen.",
+     "Kycklingtempuran friteras vid beställning och kommer direkt från oljan.",
+     "De lite tunna nudlarna, som glider lätt ner, passar bra till kycklingtempuran."
+    ],
+    "fi": [
+     "Nuudelien paksuutta hienosäädetään vuodenajan mukaan, jotta ne sopivat hyvin liemeen.",
+     "Kanatempura paistetaan tilauksesta ja tuodaan suoraan öljystä.",
+     "Hieman ohuet, helposti liukuvat nuudelit sopivat kanatempuran kanssa."
+    ]
+   },
+   "sources": [
+    "https://www.mapple.net/article/235122/",
+    "https://www.mapple.net/spot/37011111/",
+    "https://www.my-kagawa.jp/udon/564"
+   ]
   }
  ]
 }
