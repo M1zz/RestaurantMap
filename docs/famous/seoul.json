@@ -693,123 +693,123 @@
    "depth": 2.5,
    "kick": 1.5,
    "axes": {},
-   "confidence": "medium",
-   "eye": "harmony",
+   "confidence": "low",
+   "eye": null,
    "notes": {
     "ko": [
-     "궁중 음식 기반이라 맑은 채수와 담백한 맛이 중심이다.",
-     "고소한 기름 맛과 은은한 향으로 맛을 내고 매운맛은 거의 없다.",
-     "시원한 김치나 장아찌가 곁들여져 입을 정리해 준다."
+     "오랜 연구와 제철 재료, 현대 조리법으로 전통 한식의 맛을 다시 풀어낸다.",
+     "요리마다 역사에 뿌리를 두면서도 오늘의 입맛에 맞춘다.",
+     "메뉴는 두 달마다 바뀌며 골동면 같은 계절 음식이 오른다."
     ],
     "en": [
-     "Rooted in royal court cooking, it centers on clear vegetable broths and clean flavors.",
-     "Flavor comes from nutty oils and gentle aromas, with almost no heat.",
-     "Cool kimchi and pickles on the side reset the palate."
-    ],
-    "ru": [
-     "Кухня опирается на традиции королевского двора: прозрачные овощные бульоны и чистые вкусы.",
-     "Вкус строится на ореховых маслах и деликатных ароматах, остроты почти нет.",
-     "Холодное кимчи и соленья на гарнир освежают вкус между блюдами."
-    ],
-    "cs": [
-     "Vychází z královské dvorní kuchyně a stojí na čirých zeleninových vývarech a čistých chutích.",
-     "Chuť dodávají oříškové oleje a jemné vůně, pálivost téměř chybí.",
-     "Chladné kimči a nakládaná zelenina na straně osvěží patro."
-    ],
-    "pl": [
-     "Kuchnia wywodzi się z tradycji dworu królewskiego i opiera się na klarownych wywarach warzywnych oraz czystych smakach.",
-     "Smak budują orzechowe oleje i subtelne aromaty, ostrości prawie nie ma.",
-     "Chłodne kimchi i pikle podawane obok odświeżają podniebienie."
-    ],
-    "el": [
-     "Με ρίζες στη μαγειρική της βασιλικής αυλής, στηρίζεται σε διαυγείς ζωμούς λαχανικών και καθαρές γεύσεις.",
-     "Η γεύση έρχεται από λάδια με νότες ξηρών καρπών και ήπια αρώματα, σχεδόν χωρίς καυτερό.",
-     "Δροσερό κίμτσι και τουρσιά στο πλάι καθαρίζουν τον ουρανίσκο."
-    ],
-    "tr": [
-     "Saray mutfağından beslenen menü, berrak sebze suları ve temiz tatlar üzerine kurulu.",
-     "Lezzet, fındıksı yağlardan ve yumuşak aromalardan geliyor; acı neredeyse hiç yok.",
-     "Yanında gelen serin kimchi ve turşular damağı tazeliyor."
-    ],
-    "es": [
-     "Basada en la cocina de la corte real, gira en torno a caldos claros de verdura y sabores limpios.",
-     "El sabor sale de aceites de notas a fruto seco y aromas suaves, casi sin picante.",
-     "El kimchi fresco y los encurtidos de acompañamiento limpian el paladar."
-    ],
-    "fr": [
-     "Inspirée de la cuisine de la cour royale, elle s'articule autour de bouillons de légumes clairs et de saveurs nettes.",
-     "Le goût vient d'huiles aux notes de noisette et d'arômes discrets, presque sans piquant.",
-     "Le kimchi frais et les légumes marinés servis à côté remettent le palais à zéro."
-    ],
-    "it": [
-     "Nasce dalla cucina di corte, quindi al centro ci sono brodi vegetali limpidi e sapori puliti.",
-     "Il gusto viene da oli dal sapore di frutta secca e profumi delicati, quasi senza piccante.",
-     "Kimchi freschi e verdure in salamoia di accompagnamento puliscono il palato."
-    ],
-    "pt-BR": [
-     "Com raízes na cozinha da corte real, gira em torno de caldos claros de legumes e sabores limpos.",
-     "O sabor vem de óleos de notas tostadas e aromas suaves, quase sem picância.",
-     "Kimchi fresco e conservas servidos à parte limpam o paladar."
-    ],
-    "de": [
-     "Die Küche wurzelt in der Hofküche und dreht sich um klare Gemüsebrühen und reine Aromen.",
-     "Geschmack entsteht aus nussigen Ölen und sanften Aromen, Schärfe gibt es kaum.",
-     "Kühles Kimchi und eingelegtes Gemüse als Beilage neutralisieren den Gaumen."
-    ],
-    "nl": [
-     "Geworteld in de koninklijke hofkeuken draait het om heldere groentebouillons en zuivere smaken.",
-     "De smaak komt van nootachtige oliën en zachte aroma's, vrijwel zonder pit.",
-     "Koele kimchi en ingemaakte groenten ernaast maken de mond weer fris."
-    ],
-    "da": [
-     "Med rødder i det kongelige hofkøkken handler det om klare grøntsagsbouillons og rene smage.",
-     "Smagen kommer fra nøddeagtige olier og blide aromaer, næsten uden styrke.",
-     "Kølig kimchi og syltede grøntsager ved siden af renser ganen."
-    ],
-    "nb": [
-     "Med røtter i det kongelige hoffkjøkkenet handler det om klare grønnsakskrafter og rene smaker.",
-     "Smaken kommer fra nøtteaktige oljer og milde aromaer, nesten uten styrke.",
-     "Kjølig kimchi og syltede grønnsaker ved siden av renser ganen."
-    ],
-    "sv": [
-     "Med rötterna i det kungliga hovköket kretsar allt kring klara grönsaksbuljonger och rena smaker.",
-     "Smaken kommer från nötiga oljor och milda aromer, nästan utan hetta.",
-     "Sval kimchi och inlagda grönsaker vid sidan rensar gommen."
-    ],
-    "fi": [
-     "Kuninkaalliseen hovikeittiöön juurtuvana se keskittyy kirkkaisiin kasvisliemiin ja puhtaisiin makuihin.",
-     "Maku syntyy pähkinäisistä öljyistä ja lempeistä aromeista, lähes ilman tulisuutta.",
-     "Viileä kimchi ja säilötyt kasvikset raikastavat suuta."
+     "Traditional Korean flavors are reinterpreted through modern technique, seasonal ingredients and years of research.",
+     "Each dish is rooted in history yet speaks to today's palate.",
+     "The menu changes every two months, with seasonal dishes such as goldongmyeon."
     ],
     "ja": [
-     "宮廷料理に根ざし、澄んだ野菜のだしとすっきりした味が中心。",
-     "香ばしい油とやさしい香りで味を作り、辛さはほとんどない。",
-     "添えられた冷たいキムチや漬物が口の中をリセットしてくれる。"
+     "長年の研究と旬の食材、現代の技法で、伝統的な韓国の味を解き直す。",
+     "どの皿も歴史に根ざしながら、今の舌に語りかける。",
+     "献立は二か月ごとに替わり、骨董麺のような季節の料理が並ぶ。"
     ],
     "zh-Hans": [
-     "以宫廷料理为根基，重心在清澈的蔬菜汤和干净的味道。",
-     "味道来自坚果香的油脂与温和的香气，几乎不辣。",
-     "旁边清凉的泡菜和腌菜让口腔重新清爽。"
+     "以多年研究、时令食材和现代手法，重新诠释传统韩国风味。",
+     "每道菜都扎根于历史，却贴合今天的口味。",
+     "菜单每两个月更换一次，会出现骨董面这类应季菜。"
     ],
     "zh-Hant": [
-     "以宮廷料理為根，重心在清澈的蔬菜高湯與乾淨的味道。",
-     "味道來自堅果香的油脂與溫和的香氣，幾乎不辣。",
-     "一旁冰涼的泡菜和醬菜能讓味蕾重新歸零。"
+     "以多年研究、當季食材與現代手法，重新詮釋傳統韓國風味。",
+     "每道菜都扎根於歷史，卻貼合今日的口味。",
+     "菜單每兩個月更換一次，會出現骨董麵這類當季料理。"
     ],
     "th": [
-     "มีรากจากอาหารชาววัง เน้นน้ำซุปผักใสและรสชาติที่สะอาด",
-     "รสชาติมาจากความหอมมันของน้ำมันและกลิ่นที่นุ่มนวล แทบไม่มีความเผ็ด",
-     "กิมจิและผักดองเย็นๆ ที่มาข้างกันช่วยล้างปาก"
+     "ตีความรสชาติเกาหลีดั้งเดิมใหม่ด้วยการค้นคว้าหลายปี วัตถุดิบตามฤดูกาล และเทคนิคสมัยใหม่",
+     "ทุกจานมีรากจากประวัติศาสตร์ แต่ยังถูกปากคนยุคนี้",
+     "เมนูเปลี่ยนทุกสองเดือน มีอาหารตามฤดูกาลอย่างโกลดงมยอน"
     ],
     "vi": [
-     "Bắt nguồn từ ẩm thực cung đình, xoay quanh nước dùng rau củ trong và vị thanh.",
-     "Hương vị đến từ dầu bùi và mùi thơm dịu, gần như không cay.",
-     "Kim chi và đồ muối mát ăn kèm giúp làm sạch vị giác."
+     "Hương vị Hàn truyền thống được diễn giải lại bằng kỹ thuật hiện đại, nguyên liệu theo mùa và nhiều năm nghiên cứu.",
+     "Mỗi món đều bắt rễ từ lịch sử nhưng vẫn hợp khẩu vị hôm nay.",
+     "Thực đơn đổi hai tháng một lần, có các món theo mùa như mì trộn goldongmyeon."
     ],
     "id": [
-     "Berakar pada masakan istana, intinya adalah kaldu sayur yang bening dan rasa yang bersih.",
-     "Rasanya datang dari minyak yang gurih dan aroma yang lembut, nyaris tanpa pedas.",
-     "Kimchi dan acar dingin sebagai pendamping menyegarkan kembali lidah."
+     "Cita rasa tradisional Korea ditafsir ulang lewat teknik modern, bahan musiman, dan riset bertahun-tahun.",
+     "Setiap hidangan berakar pada sejarah, tetapi tetap cocok dengan selera masa kini.",
+     "Menu berganti setiap dua bulan, dengan hidangan musiman seperti goldongmyeon."
+    ],
+    "es": [
+     "Los sabores tradicionales coreanos se reinterpretan con técnica moderna, producto de temporada y años de investigación.",
+     "Cada plato hunde sus raíces en la historia, pero habla al paladar de hoy.",
+     "La carta cambia cada dos meses, con platos de temporada como el goldongmyeon."
+    ],
+    "fr": [
+     "Les saveurs coréennes traditionnelles sont réinterprétées grâce à des techniques modernes, des produits de saison et des années de recherche.",
+     "Chaque plat s'enracine dans l'histoire tout en parlant au palais d'aujourd'hui.",
+     "Le menu change tous les deux mois, avec des plats de saison comme le goldongmyeon."
+    ],
+    "it": [
+     "I sapori tradizionali coreani vengono reinterpretati con tecniche moderne, ingredienti di stagione e anni di ricerca.",
+     "Ogni piatto affonda le radici nella storia, ma parla al palato di oggi.",
+     "Il menu cambia ogni due mesi, con piatti stagionali come il goldongmyeon."
+    ],
+    "pt-BR": [
+     "Sabores tradicionais coreanos são reinterpretados com técnica moderna, ingredientes da estação e anos de pesquisa.",
+     "Cada prato tem raízes na história, mas conversa com o paladar de hoje.",
+     "O cardápio muda a cada dois meses, com pratos da estação como o goldongmyeon."
+    ],
+    "de": [
+     "Traditionelle koreanische Aromen werden mit modernen Techniken, saisonalen Zutaten und jahrelanger Forschung neu gedeutet.",
+     "Jedes Gericht wurzelt in der Geschichte und spricht doch den heutigen Gaumen an.",
+     "Das Menü wechselt alle zwei Monate, mit saisonalen Gerichten wie Goldongmyeon."
+    ],
+    "ru": [
+     "Традиционные корейские вкусы переосмыслены с помощью современных техник, сезонных продуктов и многолетних исследований.",
+     "Каждое блюдо уходит корнями в историю, но говорит на языке сегодняшнего вкуса.",
+     "Меню меняется раз в два месяца, в нём бывают сезонные блюда вроде колтонмёна."
+    ],
+    "cs": [
+     "Tradiční korejské chutě jsou nově vyloženy moderními technikami, sezonními surovinami a léty výzkumu.",
+     "Každý pokrm má kořeny v historii, a přesto mluví k dnešnímu jazyku.",
+     "Menu se mění každé dva měsíce a objevují se v něm sezonní jídla jako goldongmyeon."
+    ],
+    "pl": [
+     "Tradycyjne koreańskie smaki są reinterpretowane dzięki nowoczesnym technikom, sezonowym produktom i latom badań.",
+     "Każde danie wyrasta z historii, a mimo to trafia w dzisiejsze podniebienie.",
+     "Menu zmienia się co dwa miesiące, pojawiają się w nim sezonowe dania, jak goldongmyeon."
+    ],
+    "el": [
+     "Οι παραδοσιακές κορεατικές γεύσεις επανερμηνεύονται με σύγχρονες τεχνικές, εποχικά υλικά και χρόνια έρευνας.",
+     "Κάθε πιάτο έχει ρίζες στην ιστορία, αλλά μιλά στον σημερινό ουρανίσκο.",
+     "Το μενού αλλάζει κάθε δύο μήνες, με εποχικά πιάτα όπως το γκολντονγκμιόν."
+    ],
+    "tr": [
+     "Geleneksel Kore tatları modern tekniklerle, mevsim malzemeleriyle ve yılların araştırmasıyla yeniden yorumlanır.",
+     "Her tabak tarihe kök salar ama bugünün damak zevkine hitap eder.",
+     "Menü iki ayda bir değişir; goldongmyeon gibi mevsim yemekleri yer alır."
+    ],
+    "nl": [
+     "Traditionele Koreaanse smaken worden herijkt met moderne technieken, seizoensproducten en jaren onderzoek.",
+     "Elk gerecht is geworteld in de geschiedenis en spreekt toch het hedendaagse gehemelte aan.",
+     "Het menu wisselt om de twee maanden, met seizoensgerechten zoals goldongmyeon."
+    ],
+    "da": [
+     "Traditionelle koreanske smage nyfortolkes med moderne teknik, sæsonens råvarer og mange års forskning.",
+     "Hver ret har rødder i historien, men taler til nutidens gane.",
+     "Menuen skifter hver anden måned med sæsonretter som goldongmyeon."
+    ],
+    "nb": [
+     "Tradisjonelle koreanske smaker nytolkes med moderne teknikk, sesongens råvarer og mange års forskning.",
+     "Hver rett har røtter i historien, men taler til dagens gane.",
+     "Menyen skifter annenhver måned, med sesongretter som goldongmyeon."
+    ],
+    "sv": [
+     "Traditionella koreanska smaker tolkas på nytt med modern teknik, säsongens råvaror och många års forskning.",
+     "Varje rätt har rötter i historien men talar till dagens gom.",
+     "Menyn byts varannan månad, med säsongsrätter som goldongmyeon."
+    ],
+    "fi": [
+     "Perinteiset korealaiset maut tulkitaan uudelleen nykyaikaisin tekniikoin, sesongin raaka-ainein ja vuosien tutkimuksella.",
+     "Jokainen annos juontaa juurensa historiaan mutta puhuttelee tämän päivän makuaistia.",
+     "Menu vaihtuu kahden kuukauden välein, ja siinä on sesonkiruokia kuten goldongmyeonia."
     ]
    },
    "signature": {
@@ -839,7 +839,7 @@
    },
    "sources": [
     "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/onjium",
-    "https://polle.com/derwent/posts/51",
+    "https://www.the50.com/asia/en/the-list/onjium.html",
     "https://www.vogue.co.kr/?p=538865"
    ],
    "language": "ko",
@@ -2857,129 +2857,129 @@
    "latitude": 37.58003,
    "longitude": 126.98065,
    "family": "noodle",
-   "depth": 3.0,
-   "kick": 2.5,
+   "depth": 3.5,
+   "kick": 2.0,
    "axes": {
-    "broth": 3.0,
-    "noodleBite": 2.5
+    "broth": 3.5,
+    "noodleBite": 2.0
    },
    "confidence": "medium",
    "eye": "technique",
    "notes": {
     "ko": [
-     "한우 사골 국물이지만 탁하거나 무겁지 않고 깔끔하게 떨어진다.",
-     "국물 간은 짭짤한 편이라는 말이 자주 나온다.",
-     "손으로 썬 면은 부드럽고, 큼직한 손만두가 함께 많이 나간다."
+     "한우 사골만으로 우린 국물에 손으로 만든 면을 말아, 면은 부드럽고 사골 맛이 깊다.",
+     "입구에서 시장에서 들여온 신선한 재료로 큼직한 만두를 바로 빚어, 만두가 푸짐하고 신선하다.",
+     "가게에서 바로 담근 배추김치를 곁들여 낸다."
     ],
     "en": [
-     "It is a Korean beef-bone broth, yet it finishes clean rather than cloudy or heavy.",
-     "Diners often note the broth is on the salty side.",
-     "The hand-cut noodles are soft, and large handmade dumplings are a common companion."
-    ],
-    "ru": [
-     "Бульон из говяжьих костей, но послевкусие чистое, без мутности и тяжести.",
-     "Гости нередко отмечают, что бульон солоноват.",
-     "Лапша ручной нарезки мягкая, а к ней часто берут крупные домашние манду."
-    ],
-    "cs": [
-     "Jde o vývar z korejských hovězích kostí, a přesto končí čistě, ne zakaleně či těžce.",
-     "Hosté často zmiňují, že vývar je spíš slanější.",
-     "Ručně krájené nudle jsou měkké a obvyklým doprovodem jsou velké ručně dělané knedlíčky."
-    ],
-    "pl": [
-     "To wywar z kości koreańskiej wołowiny, a jednak kończy się czysto, nie jest mętny ani ciężki.",
-     "Goście często zauważają, że bulion jest raczej słony.",
-     "Ręcznie krojony makaron jest miękki, a często zamawia się do niego duże, ręcznie lepione pierożki."
-    ],
-    "el": [
-     "Είναι ζωμός από κόκαλα κορεατικού βοδινού, κι όμως τελειώνει καθαρός, όχι θολός ή βαρύς.",
-     "Πολλοί σημειώνουν ότι ο ζωμός γέρνει προς το αλμυρό.",
-     "Τα νουντλς κομμένα στο χέρι είναι μαλακά, και συχνά τα συνοδεύουν μεγάλα χειροποίητα ντάμπλινγκ."
-    ],
-    "tr": [
-     "Kore sığır kemiği suyu olmasına rağmen bulanık ya da ağır değil, temiz bitiyor.",
-     "Yiyenler çorbanın tuzlu tarafta olduğunu sık sık belirtiyor.",
-     "Elde kesilen erişteler yumuşak; yanında genellikle iri, el yapımı mantılar da söyleniyor."
-    ],
-    "es": [
-     "Es un caldo de hueso de ternera coreana, pero termina limpio, ni turbio ni pesado.",
-     "Los comensales suelen comentar que el caldo tira a salado.",
-     "Los fideos cortados a mano son tiernos y a menudo se acompañan de unas grandes empanadillas caseras."
-    ],
-    "fr": [
-     "C'est un bouillon d'os de bœuf coréen, mais il finit net plutôt que trouble ou lourd.",
-     "Les clients font souvent remarquer que le bouillon est plutôt salé.",
-     "Les nouilles coupées à la main sont tendres, et de gros raviolis maison les accompagnent souvent."
-    ],
-    "it": [
-     "È un brodo di ossa di manzo coreano, eppure chiude pulito, senza risultare torbido o pesante.",
-     "Chi lo mangia nota spesso che il brodo tende al salato.",
-     "I noodles tagliati a mano sono morbidi e spesso arrivano insieme a grossi ravioli fatti a mano."
-    ],
-    "pt-BR": [
-     "É um caldo de ossos de boi coreano, mas termina limpo, sem ficar turvo ou pesado.",
-     "Muitos clientes comentam que o caldo puxa para o salgado.",
-     "O macarrão cortado à mão é macio, e grandes mandu caseiros costumam vir junto."
-    ],
-    "de": [
-     "Es ist eine koreanische Rinderknochenbrühe, die dennoch klar statt trüb oder schwer endet.",
-     "Gäste merken oft an, dass die Brühe eher salzig ist.",
-     "Die handgeschnittenen Nudeln sind weich, dazu werden oft große handgemachte Teigtaschen bestellt."
-    ],
-    "nl": [
-     "Het is een Koreaanse bouillon van runderbotten, toch eindigt hij zuiver in plaats van troebel of zwaar.",
-     "Gasten merken vaak op dat de bouillon aan de zoute kant is.",
-     "De met de hand gesneden noedels zijn zacht, en grote zelfgemaakte dumplings worden er vaak bij besteld."
-    ],
-    "da": [
-     "Det er en koreansk bouillon på oksekødsben, men den slutter ren frem for grumset eller tung.",
-     "Gæster bemærker ofte, at bouillonen er til den salte side.",
-     "De håndskårne nudler er bløde, og store hjemmelavede dumplings følger ofte med."
-    ],
-    "nb": [
-     "Det er en koreansk kraft på storfebein, likevel ender den ren heller enn grumsete eller tung.",
-     "Gjester påpeker ofte at kraften er på den salte siden.",
-     "De håndskårne nudlene er myke, og store hjemmelagde dumplings bestilles ofte til."
-    ],
-    "sv": [
-     "Det är en koreansk buljong på nötben, ändå slutar den ren snarare än grumlig eller tung.",
-     "Gäster påpekar ofta att buljongen är åt det salta hållet.",
-     "De handskurna nudlarna är mjuka, och stora hemgjorda dumplings beställs ofta till."
-    ],
-    "fi": [
-     "Se on korealainen naudanluuliemi, mutta jälkimaku on puhdas eikä samea tai raskas.",
-     "Ruokailijat mainitsevat usein, että liemi on suolaisella puolella.",
-     "Käsin leikatut nuudelit ovat pehmeitä, ja seuraksi tilataan usein isoja itse tehtyjä nyyttejä."
+     "Handmade noodles go into a broth of 100 percent Hanwoo beef bones, so the noodles are soft and the bone flavour runs deep.",
+     "Staff at the entrance shape oversized mandu from fresh market produce, making the dumplings generous and notably fresh.",
+     "It comes with napa cabbage kimchi freshly made in-house."
     ],
     "ja": [
-     "韓牛の骨だしだが、濁りや重さはなくすっきり終わる。",
-     "スープはしょっぱめだという声が多い。",
-     "手切りの麺は柔らかく、大ぶりの手作り餃子と一緒に頼む人が多い。"
+     "韓牛の牛骨だけで取ったスープに手打ち麺を入れ、麺は柔らかく、牛骨の味わいが深い。",
+     "入口では市場で仕入れた新鮮な材料で大きなマンドゥをその場で包み、ボリュームがあって新鮮だ。",
+     "店で漬けたばかりの白菜キムチが添えられる。"
     ],
     "zh-Hans": [
-     "虽是牛骨汤，收尾却干净，不浑也不腻。",
-     "食客常说汤偏咸。",
-     "手切面条软，常配大个手工饺子一起吃。"
+     "手工面条泡在百分之百韩牛骨熬的汤里，面条软，牛骨味醇厚。",
+     "门口的师傅用市场采买的新鲜食材现包大饺子，个头大又新鲜。",
+     "配店里现腌的白菜泡菜。"
     ],
     "zh-Hant": [
-     "雖是韓式牛骨湯，收尾卻乾淨，不混濁也不厚重。",
-     "不少人提到湯頭偏鹹。",
-     "手切麵條柔軟，常和大顆手工餃子一起點。"
+     "手工麵條泡在百分之百韓牛骨熬的湯裡，麵條軟，牛骨味醇厚。",
+     "門口的師傅用市場採買的新鮮食材現包大水餃，個頭大又新鮮。",
+     "搭配店裡現醃的白菜泡菜。"
     ],
     "th": [
-     "เป็นน้ำซุปกระดูกวัวเกาหลี แต่จบรสอย่างสะอาด ไม่ขุ่นหรือหนัก",
-     "ผู้กินหลายคนบอกว่าน้ำซุปค่อนไปทางเค็ม",
-     "เส้นตัดมือนุ่ม และมักสั่งเกี๊ยวทำมือลูกใหญ่คู่กัน"
+     "เส้นทำมือลงในน้ำซุปกระดูกวัวฮันอู 100% เส้นนุ่มและรสกระดูกวัวลึก",
+     "ที่หน้าร้านพนักงานห่อเกี๊ยวมันดูลูกโตจากวัตถุดิบสดจากตลาด จึงทั้งอิ่มและสด",
+     "เสิร์ฟพร้อมกิมจิผักกาดขาวที่ร้านดองเอง"
     ],
     "vi": [
-     "Dù là nước dùng xương bò Hàn nhưng hậu vị thanh, không đục hay nặng.",
-     "Thực khách hay nhận xét nước dùng hơi mặn.",
-     "Sợi mì cắt tay mềm, thường ăn kèm bánh xếp to làm thủ công."
+     "Mì làm tay thả vào nước dùng ninh từ 100% xương bò Hanwoo, sợi mì mềm và vị xương đậm sâu.",
+     "Ngay cửa ra vào, nhân viên gói bánh mandu cỡ lớn bằng nguyên liệu tươi từ chợ nên bánh đầy đặn và rất tươi.",
+     "Ăn kèm kim chi cải thảo quán tự muối."
     ],
     "id": [
-     "Kaldunya dari tulang sapi Korea, tetapi akhirnya terasa bersih, tidak keruh atau berat.",
-     "Banyak pengunjung menyebut kuahnya cenderung asin.",
-     "Mi potong tangannya lembut, dan pangsit besar buatan tangan sering menjadi pendamping."
+     "Mi buatan tangan disajikan dalam kaldu tulang sapi Hanwoo 100 persen, sehingga minya lembut dan rasa tulangnya dalam.",
+     "Di pintu masuk, staf membuat mandu besar dari bahan segar pasar, jadi pangsitnya besar dan sangat segar.",
+     "Disajikan dengan kimci sawi putih buatan sendiri."
+    ],
+    "es": [
+     "Los fideos hechos a mano van en un caldo de huesos de ternera hanwoo al cien por cien: los fideos son suaves y el sabor a hueso, profundo.",
+     "En la entrada preparan al momento grandes empanadillas mandu con producto fresco del mercado, generosas y muy frescas.",
+     "Se acompaña de kimchi de col china hecho en casa."
+    ],
+    "fr": [
+     "Les nouilles faites main baignent dans un bouillon d'os de bœuf hanwoo à 100 %, d'où des nouilles tendres et un goût d'os profond.",
+     "À l'entrée, l'équipe façonne de gros mandu avec des produits frais du marché, des raviolis généreux et très frais.",
+     "Le tout est servi avec un kimchi de chou chinois fait maison."
+    ],
+    "it": [
+     "I noodles fatti a mano sono serviti in un brodo di ossa di manzo hanwoo al cento per cento: morbidi, con un sapore d'osso profondo.",
+     "All'ingresso si chiudono al momento grandi mandu con ingredienti freschi del mercato, abbondanti e freschissimi.",
+     "Si accompagna con kimchi di cavolo cinese fatto in casa."
+    ],
+    "pt-BR": [
+     "O macarrão feito à mão vai num caldo de ossos 100% de boi hanwoo, com fios macios e sabor de osso profundo.",
+     "Na entrada, a equipe monta na hora grandes mandu com ingredientes frescos do mercado, fartos e bem frescos.",
+     "Acompanha kimchi de acelga feito na casa."
+    ],
+    "de": [
+     "Handgemachte Nudeln schwimmen in einer Brühe aus reinen Hanwoo-Rinderknochen – die Nudeln sind weich, der Knochengeschmack ist tief.",
+     "Am Eingang formt das Team große Mandu aus frischen Marktzutaten, üppig und spürbar frisch.",
+     "Dazu gibt es hausgemachtes Chinakohl-Kimchi."
+    ],
+    "ru": [
+     "Лапшу ручной работы подают в бульоне только из костей говядины ханву: лапша мягкая, вкус костного бульона глубокий.",
+     "У входа лепят крупные манду из свежих продуктов с рынка — сытные и заметно свежие.",
+     "К ним подают кимчхи из пекинской капусты собственного приготовления."
+    ],
+    "cs": [
+     "Ručně dělané nudle se podávají ve vývaru ze stoprocentních kostí hovězího hanwoo, nudle jsou měkké a chuť kostí hluboká.",
+     "U vchodu se z čerstvých surovin z trhu přímo balí velké taštičky mandu, vydatné a znatelně čerstvé.",
+     "Přikusuje se kimči z čínského zelí z vlastní výroby."
+    ],
+    "pl": [
+     "Ręcznie robiony makaron trafia do bulionu ze stuprocentowych kości wołowiny hanwoo, więc jest miękki, a smak kości głęboki.",
+     "Przy wejściu na bieżąco lepi się duże pierogi mandu ze świeżych produktów z targu, obfite i wyraźnie świeże.",
+     "Podaje się do tego domowe kimchi z kapusty pekińskiej."
+    ],
+    "el": [
+     "Χειροποίητα νουντλς σερβίρονται σε ζωμό από 100% κόκαλα μοσχαριού hanwoo· είναι μαλακά και η γεύση του κόκαλου βαθιά.",
+     "Στην είσοδο φτιάχνουν επί τόπου μεγάλα mandu με φρέσκα υλικά της αγοράς, χορταστικά και φανερά φρέσκα.",
+     "Συνοδεύονται από σπιτικό κίμτσι κινέζικου λάχανου."
+    ],
+    "tr": [
+     "El yapımı erişte yüzde yüz Hanwoo sığır kemiği suyuna konur; erişte yumuşak, kemik tadı derindir.",
+     "Girişte pazardan gelen taze malzemelerle iri mandu mantıları anında sarılır; hem doyurucu hem belirgin şekilde tazedir.",
+     "Yanında evde kurulmuş Çin lahanası kimçisi gelir."
+    ],
+    "nl": [
+     "Handgemaakte noedels liggen in een bouillon van honderd procent hanwoo-runderbotten; ze zijn zacht en de botsmaak is diep.",
+     "Bij de ingang vouwt het personeel grote mandu van verse marktproducten, royaal en duidelijk vers.",
+     "Erbij komt zelfgemaakte Chinese-koolkimchi."
+    ],
+    "da": [
+     "Håndlavede nudler serveres i en bouillon af 100 procent hanwoo-oksekødsben, så nudlerne er bløde og bensmagen dyb.",
+     "Ved indgangen former personalet store mandu af friske råvarer fra markedet, rigelige og tydeligt friske.",
+     "Til serveres hjemmelavet kinakålskimchi."
+    ],
+    "nb": [
+     "Håndlagde nudler serveres i en buljong av 100 prosent hanwoo-storfebein, så nudlene er myke og beinsmaken dyp.",
+     "Ved inngangen former de store mandu av ferske råvarer fra markedet, rause og tydelig ferske.",
+     "Til serveres hjemmelaget kinakålkimchi."
+    ],
+    "sv": [
+     "Handgjorda nudlar serveras i en buljong på hundra procent hanwoo-nötben, så nudlarna är mjuka och bensmaken djup.",
+     "Vid entrén formar personalen stora mandu av färska råvaror från marknaden, rejäla och märkbart färska.",
+     "Till serveras hemgjord kinakålskimchi."
+    ],
+    "fi": [
+     "Käsin tehdyt nuudelit tarjoillaan liemessä, joka on keitetty pelkistä hanwoo-naudan luista; nuudelit ovat pehmeitä ja luun maku syvä.",
+     "Sisäänkäynnillä taitellaan isoja mandu-nyyttejä torin tuoreista raaka-aineista, runsaita ja selvästi tuoreita.",
+     "Kyytipoikana on talon itse tekemää kiinankaalikimchiä."
     ]
    },
    "signature": {
@@ -3009,9 +3009,7 @@
    },
    "sources": [
     "https://guide.michelin.com/ae-du/en/seoul-capital-area/kr-seoul/restaurant/hwangsaengga-kalguksu",
-    "https://www.asiae.co.kr/en/article/2021033012252535912",
-    "https://polle.com/place/4GpNip/%ED%99%A9%EC%83%9D%EA%B0%80%20%EC%B9%BC%EA%B5%AD%EC%88%98",
-    "https://www.ktriptips.com/kor/food/837020"
+    "https://www.asiae.co.kr/en/article/2021033012252535912"
    ],
    "language": "ko",
    "city": {
@@ -5034,119 +5032,119 @@
    "eye": "technique",
    "notes": {
     "ko": [
-     "얇게 썬 소고기를 양념에 재워 숯불 석쇠에 바싹 구워 낸다.",
-     "가장자리는 바삭하고 속은 부드러우며 숯 향이 은근히 남는다.",
-     "양념 단맛은 예전보다 줄여 짭조름한 맛이 더 앞선다."
+     "양념한 소고기를 석쇠에 얇게 펴 가장 센 불에 재빨리 뒤집어 가며 굽는다.",
+     "불향과 씹는 맛이 그대로 살아 있다.",
+     "맑은 국물의 선짓국도 손꼽히는 메뉴다."
     ],
     "en": [
-     "Thin marinated beef is grilled crisp on a charcoal mesh grate.",
-     "Edges turn crunchy while the inside stays tender, with a faint charcoal smoke.",
-     "The marinade has been made less sweet than before, so the savory side leads."
-    ],
-    "ru": [
-     "Тонкую маринованную говядину жарят до хруста на решётке над углями.",
-     "Края становятся хрустящими, середина остаётся нежной, с лёгким дымком углей.",
-     "Маринад сделали менее сладким, чем раньше, поэтому на первый план выходит солоноватый вкус."
-    ],
-    "cs": [
-     "Tenké marinované hovězí se griluje do křupava na mřížce nad dřevěným uhlím.",
-     "Okraje jsou křupavé, vnitřek zůstává měkký a cítit je slabý kouř z uhlí.",
-     "Marináda je méně sladká než dřív, takže vede slaná, plná chuť."
-    ],
-    "pl": [
-     "Cienka marynowana wołowina jest grillowana na chrupko na siatce nad węglem drzewnym.",
-     "Brzegi robią się chrupiące, środek pozostaje miękki, a w tle czuć delikatny dym z węgla.",
-     "Marynata jest mniej słodka niż dawniej, więc na pierwszy plan wychodzi wytrawność."
-    ],
-    "el": [
-     "Λεπτό μαριναρισμένο βοδινό ψήνεται τραγανό σε σχάρα πάνω από κάρβουνα.",
-     "Οι άκρες γίνονται τραγανές ενώ το εσωτερικό μένει τρυφερό, με ένα αχνό καπνιστό άρωμα κάρβουνου.",
-     "Η μαρινάδα έγινε λιγότερο γλυκιά από παλιά, έτσι μπροστά βγαίνει η αλμυρή, γευστική πλευρά."
-    ],
-    "tr": [
-     "İnce marine edilmiş dana eti kömür ateşinde tel ızgarada çıtır çıtır pişiriliyor.",
-     "Kenarları kıtır olurken içi yumuşak kalıyor, hafif bir kömür dumanı var.",
-     "Marine eskisine göre daha az tatlı yapılıyor, bu yüzden tuzlu-lezzetli taraf öne çıkıyor."
-    ],
-    "es": [
-     "La ternera, cortada fina y adobada, se asa hasta quedar crujiente sobre una rejilla al carbón.",
-     "Los bordes quedan crujientes y el interior tierno, con un leve humo de carbón.",
-     "El adobo es menos dulce que antes, así que domina el lado salado."
-    ],
-    "fr": [
-     "Du bœuf finement tranché et mariné est grillé jusqu'à être croustillant sur une grille au charbon.",
-     "Les bords deviennent croquants tandis que l'intérieur reste tendre, avec une légère fumée de charbon.",
-     "La marinade est moins sucrée qu'autrefois, si bien que le côté salé prend le dessus."
-    ],
-    "it": [
-     "Il manzo sottile e marinato viene grigliato fino a diventare croccante su una griglia a rete sopra la brace.",
-     "I bordi diventano croccanti mentre l'interno resta tenero, con un leggero sentore di brace.",
-     "La marinata è stata resa meno dolce di un tempo, quindi prevale il lato sapido."
-    ],
-    "pt-BR": [
-     "Fatias finas de carne marinada são grelhadas até ficarem crocantes numa grelha de tela sobre carvão.",
-     "As bordas ficam crocantes e o interior continua macio, com um leve aroma de carvão.",
-     "A marinada ficou menos doce do que antes, então o lado salgado se destaca."
-    ],
-    "de": [
-     "Dünnes, mariniertes Rindfleisch wird auf einem Gitterrost über Holzkohle knusprig gegrillt.",
-     "Die Ränder werden knusprig, innen bleibt es zart, mit einem Hauch Holzkohlerauch.",
-     "Die Marinade ist heute weniger süß als früher, sodass das Herzhafte überwiegt."
-    ],
-    "nl": [
-     "Dun gemarineerd rundvlees wordt krokant gegrild op een rooster boven houtskool.",
-     "De randen worden knapperig terwijl de binnenkant mals blijft, met een vleugje houtskoolrook.",
-     "De marinade is minder zoet gemaakt dan vroeger, dus het hartige voert de boventoon."
-    ],
-    "da": [
-     "Tyndt, marineret oksekød grilles sprødt på en rist over trækul.",
-     "Kanterne bliver sprøde, mens indersiden forbliver mør, med et strejf af trækulsrøg.",
-     "Marinaden er gjort mindre sød end før, så det krydrede tager føringen."
-    ],
-    "nb": [
-     "Tynt, marinert storfekjøtt grilles sprøtt på en rist over trekull.",
-     "Kantene blir sprø mens innsiden holder seg mør, med et snev av trekullrøyk.",
-     "Marinaden er gjort mindre søt enn før, så det smaksrike tar ledelsen."
-    ],
-    "sv": [
-     "Tunt marinerat nötkött grillas krispigt på ett galler över kol.",
-     "Kanterna blir knapriga medan insidan förblir mör, med en svag kolrök.",
-     "Marinaden har gjorts mindre söt än förr, så det smakrika tar ledningen."
-    ],
-    "fi": [
-     "Ohut marinoitu naudanliha grillataan rapeaksi hiilten päällä olevalla ritilällä.",
-     "Reunat rapeutuvat ja sisus pysyy mureana, ja mukana on häivähdys hiilen savua.",
-     "Marinadi on tehty aiempaa vähemmän makeaksi, joten suolainen umami on etualalla."
+     "Marinated beef is spread thin on a wire grill and flipped quickly over the fiercest flame.",
+     "The smoky char and the bite of the meat come through intact.",
+     "The clear-broth beef blood soup is another standout."
     ],
     "ja": [
-     "薄い味付け牛肉を炭火の網でカリッと焼く。",
-     "縁はカリカリ、中は柔らかく、ほのかに炭の香りがする。",
-     "タレは以前より甘さを抑え、旨みが前に出ている。"
+     "味付けした牛肉を網に薄く広げ、いちばん強い火で手早く返しながら焼く。",
+     "炭火の香りと肉の歯ごたえがそのまま生きている。",
+     "澄んだスープのソンジクク(牛血のスープ)も評判の一品だ。"
     ],
     "zh-Hans": [
-     "腌好的薄牛肉在炭火铁网上烤到焦脆。",
-     "边缘酥脆，里面仍嫩，带一丝炭火烟熏。",
-     "腌汁比以前少了甜，咸鲜在前。"
+     "腌好的牛肉薄薄摊在铁网上，用最猛的火快速翻面烤成。",
+     "炭火香气和肉的嚼劲都完整保留。",
+     "清汤牛血汤也是一道出色的菜。"
     ],
     "zh-Hant": [
-     "醃過的薄切牛肉在炭火網架上烤得焦脆。",
-     "邊緣酥脆、內裡軟嫩，帶著淡淡炭火煙燻味。",
-     "醃料比以前少了甜度，鹹香為主。"
+     "醃好的牛肉薄薄攤在鐵網上，用最猛的火快速翻面烤成。",
+     "炭火香氣和肉的嚼勁都完整保留。",
+     "清湯牛血湯也是一道出色的菜。"
     ],
     "th": [
-     "เนื้อหมักสไลซ์บางย่างบนตะแกรงถ่านจนกรอบ",
-     "ขอบกรอบ ข้างในนุ่ม มีกลิ่นควันถ่านบางๆ",
-     "ซอสหมักหวานน้อยลงกว่าเดิม รสเค็มกลมกล่อมจึงนำ"
+     "เนื้อวัวหมักถูกแผ่บาง ๆ บนตะแกรง แล้วย่างบนไฟแรงที่สุดพลางพลิกอย่างรวดเร็ว",
+     "กลิ่นไฟและความหนึบของเนื้อยังคงอยู่ครบ",
+     "ซุปเลือดวัวน้ำใสก็เป็นอีกเมนูเด่น"
     ],
     "vi": [
-     "Thịt bò ướp thái mỏng được nướng giòn trên vỉ lưới than.",
-     "Mép thịt giòn rụm, bên trong vẫn mềm, phảng phất khói than.",
-     "Nước ướp nay bớt ngọt hơn trước nên vị mặn mà dẫn đầu."
+     "Thịt bò ướp được trải mỏng trên vỉ, nướng trên lửa lớn nhất và trở tay thật nhanh.",
+     "Mùi khói lửa và độ dai của thịt được giữ trọn.",
+     "Canh tiết bò nước trong cũng là một món nổi bật."
     ],
     "id": [
-     "Daging sapi tipis berbumbu dipanggang renyah di atas jaring arang.",
-     "Pinggirnya garing sementara bagian dalamnya tetap empuk, dengan sedikit aroma asap arang.",
-     "Bumbunya dibuat kurang manis dibanding dulu, jadi rasa gurihnya yang menonjol."
+     "Daging sapi berbumbu dibentangkan tipis di atas panggangan kawat dan dibalik cepat di atas api paling besar.",
+     "Aroma bakaran dan gigitan dagingnya tetap utuh.",
+     "Sup darah sapi berkuah bening juga menjadi andalan."
+    ],
+    "es": [
+     "La ternera marinada se extiende fina sobre la parrilla y se voltea rápido sobre el fuego más fuerte.",
+     "Conserva intactos el aroma a brasa y la textura de la carne.",
+     "La sopa de sangre de res de caldo claro es otro plato destacado."
+    ],
+    "fr": [
+     "Le bœuf mariné est étalé finement sur une grille et retourné vivement sur le feu le plus vif.",
+     "Le goût de flamme et la mâche de la viande restent intacts.",
+     "La soupe au sang de bœuf, au bouillon clair, est un autre point fort."
+    ],
+    "it": [
+     "Il manzo marinato viene steso sottile sulla griglia e girato in fretta sulla fiamma più viva.",
+     "Il sapore di fiamma e la consistenza della carne restano intatti.",
+     "Anche la zuppa di sangue di manzo dal brodo limpido è notevole."
+    ],
+    "pt-BR": [
+     "A carne bovina marinada é espalhada fina na grelha e virada rapidamente sobre o fogo mais alto.",
+     "O aroma de brasa e a textura da carne ficam intactos.",
+     "A sopa de sangue bovino de caldo claro é outro destaque."
+    ],
+    "de": [
+     "Mariniertes Rindfleisch wird dünn auf dem Rost ausgebreitet und über stärkster Flamme rasch gewendet.",
+     "Das Flammenaroma und der Biss des Fleisches bleiben voll erhalten.",
+     "Auch die Rinderblutsuppe mit klarer Brühe ist ein Glanzstück."
+    ],
+    "ru": [
+     "Маринованную говядину тонко раскладывают на решётке и быстро переворачивают на самом сильном огне.",
+     "Аромат огня и упругость мяса сохраняются полностью.",
+     "Ещё одно сильное блюдо — суп с говяжьей кровяной колбасой на прозрачном бульоне."
+    ],
+    "cs": [
+     "Marinované hovězí se rozprostře natenko na rošt a nad nejprudším plamenem se rychle obrací.",
+     "Vůně ohně i skus masa zůstávají zachované.",
+     "Vynikající je také polévka s hovězí krví v čirém vývaru."
+    ],
+    "pl": [
+     "Marynowaną wołowinę rozkłada się cienko na ruszcie i szybko przewraca nad najmocniejszym ogniem.",
+     "Aromat ognia i sprężystość mięsa zostają w pełni zachowane.",
+     "Wyróżnia się też zupa z wołowej krwi na klarownym bulionie."
+    ],
+    "el": [
+     "Το μαριναρισμένο μοσχάρι απλώνεται λεπτό στη σχάρα και γυρίζει γρήγορα πάνω στην πιο δυνατή φλόγα.",
+     "Το άρωμα φωτιάς και η υφή του κρέατος μένουν ανέπαφα.",
+     "Η σούπα με μοσχαρίσιο αίμα σε διαυγή ζωμό είναι ακόμη ένα δυνατό πιάτο."
+    ],
+    "tr": [
+     "Marine edilmiş sığır eti ızgaraya ince serilip en yüksek ateşte hızla çevrilerek pişiriliyor.",
+     "Ateş aroması ve etin dokusu olduğu gibi korunuyor.",
+     "Berrak suyuyla sığır kanı çorbası da öne çıkan bir yemek."
+    ],
+    "nl": [
+     "Gemarineerd rundvlees wordt dun op een rooster uitgespreid en boven het felste vuur snel gekeerd.",
+     "Het vuuraroma en de beet van het vlees blijven helemaal intact.",
+     "Ook de runderbloedsoep met heldere bouillon springt eruit."
+    ],
+    "da": [
+     "Marineret oksekød bredes tyndt ud på en rist og vendes hurtigt over den kraftigste flamme.",
+     "Flammesmagen og kødets bid bevares helt.",
+     "Suppen med oksekødsblod i klar bouillon er en anden stjerne."
+    ],
+    "nb": [
+     "Marinert storfekjøtt bres tynt ut på en rist og snus raskt over den kraftigste flammen.",
+     "Flammesmaken og tyggemotstanden i kjøttet bevares helt.",
+     "Suppen med storfeblod i klar kraft er en annen høydare."
+    ],
+    "sv": [
+     "Marinerat nötkött bres ut tunt på ett galler och vänds snabbt över den kraftigaste lågan.",
+     "Flamsmaken och köttets tuggmotstånd finns kvar helt.",
+     "Soppan med nötblod i klar buljong är en annan höjdpunkt."
+    ],
+    "fi": [
+     "Marinoitu naudanliha levitetään ohueksi ritilälle ja käännellään nopeasti kovimmalla liekillä.",
+     "Liekin aromi ja lihan purutuntuma säilyvät täysin.",
+     "Myös kirkasliemistä naudanverikeittoa kehutaan."
     ]
    },
    "signature": {
@@ -5176,7 +5174,6 @@
    },
    "sources": [
     "https://guide.michelin.com/us/en/seoul-capital-area/kr-seoul/restaurant/yukjeon-hoekwan",
-    "https://guide.michelin.com/kr/en/article/dining-out/behind-the-bib-a-legacy-lives-on-through-reminiscence",
     "https://www.nocutnews.co.kr/news/4644702"
    ],
    "language": "ko",
@@ -7188,129 +7185,152 @@
    "latitude": null,
    "longitude": null,
    "family": "drink",
-   "depth": 3.5,
+   "depth": 4.0,
    "kick": 2.0,
    "axes": {
     "body": 4.0,
-    "dryness": 3.5
+    "dryness": 3.0
    },
    "confidence": "medium",
-   "eye": null,
+   "eye": "technique",
    "notes": {
     "ko": [
-     "비엔나커피는 진한 에스프레소 위에 쫀쫀한 크림이 올라가고, 단맛이 지나치지 않다.",
-     "크림은 꽤 단 편이라 디저트와 함께 먹으면 달게 느껴진다는 평이 있다.",
-     "따뜻하게 마실 때 맛이 살고, 아이스는 밍밍하다는 의견이 있다."
+     "커피는 모두 가게에서 직접 볶는다.",
+     "로얄 블렌드는 서너 잔 분량의 원두를 한 잔의 물로 내려 맛과 향이 진하다.",
+     "비엔나 커피는 우유를 섞은 커피 위에 설탕을 넣은 크림을 올린다.",
+     "단맛이 과하지 않고 바디감이 안정적이다."
     ],
     "en": [
-     "The Vienna coffee tops strong espresso with a thick, firm cream, without overdoing the sweetness.",
-     "The cream itself is fairly sweet, so with dessert it can feel sugary.",
-     "It tastes best hot; some find the iced version thin."
-    ],
-    "ru": [
-     "В кофе по-венски крепкий эспрессо накрыт толстым плотным слоем сливок, без лишней сладости.",
-     "Сами сливки довольно сладкие, поэтому с десертом может быть приторно.",
-     "Вкуснее всего горячий вариант, холодный некоторым кажется жидковатым."
-    ],
-    "cs": [
-     "Vídeňská káva kryje silné espresso hustou, pevnou smetanou a se sladkostí to nepřehání.",
-     "Samotná smetana je dost sladká, takže s dezertem může působit přeslazeně.",
-     "Nejlépe chutná horká, ledová verze připadá některým řídká."
-    ],
-    "pl": [
-     "Kawa po wiedeńsku to mocne espresso pod grubą, zwartą warstwą śmietanki, bez przesadnej słodyczy.",
-     "Sama śmietanka jest dość słodka, więc z deserem całość może wydać się przesłodzona.",
-     "Najlepiej smakuje na gorąco, a wersja mrożona niektórym wydaje się wodnista."
-    ],
-    "el": [
-     "Ο καφές Βιέννης βάζει πάνω από δυνατό εσπρέσο μια πηχτή, σφιχτή κρέμα, χωρίς υπερβολική γλύκα.",
-     "Η ίδια η κρέμα είναι αρκετά γλυκιά, έτσι μαζί με επιδόρπιο μπορεί να φανεί ζαχαρώδης.",
-     "Πίνεται καλύτερα ζεστός· σε κάποιους ο παγωμένος φαίνεται νερουλός."
-    ],
-    "tr": [
-     "Viyana kahvesi sert espressonun üstüne kalın ve sıkı bir krema koyuyor, tatlılığı da abartmıyor.",
-     "Kremanın kendisi oldukça tatlı, bu yüzden tatlıyla birlikte şekerli gelebiliyor.",
-     "En iyisi sıcak içmek; bazılarına buzlu hâli sulu geliyor."
-    ],
-    "es": [
-     "El café vienés corona un espresso intenso con una nata espesa y firme, sin pasarse de dulce.",
-     "La nata en sí es bastante dulce, así que con un postre puede resultar empalagoso.",
-     "Sabe mejor caliente; a algunos la versión con hielo les parece aguada."
-    ],
-    "fr": [
-     "Le café viennois coiffe un espresso corsé d'une crème épaisse et ferme, sans excès de sucre.",
-     "La crème elle-même est assez sucrée, si bien qu'avec un dessert l'ensemble peut paraître sucré.",
-     "Il est meilleur chaud ; certains trouvent la version glacée fade."
-    ],
-    "it": [
-     "Il caffè viennese copre un espresso forte con una panna densa e soda, senza esagerare con la dolcezza.",
-     "La panna in sé è piuttosto dolce, quindi con un dessert può risultare stucchevole.",
-     "Dà il meglio caldo; alcuni trovano la versione fredda acquosa."
-    ],
-    "pt-BR": [
-     "O café vienense cobre um espresso forte com um creme grosso e firme, sem exagerar no doce.",
-     "O creme em si é bem doce, então com sobremesa pode ficar açucarado demais.",
-     "Fica melhor quente; há quem ache a versão gelada aguada."
-    ],
-    "de": [
-     "Der Wiener Kaffee setzt eine dicke, feste Sahnehaube auf starken Espresso, ohne zu süß zu sein.",
-     "Die Sahne selbst ist recht süß, zusammen mit einem Dessert kann es zuckrig wirken.",
-     "Am besten schmeckt er heiß, die Eisvariante finden manche dünn."
-    ],
-    "nl": [
-     "De Weense koffie zet een dikke, stevige room op sterke espresso, zonder te zoet te worden.",
-     "De room zelf is vrij zoet, dus met een dessert erbij kan het suikerig aanvoelen.",
-     "Hij smaakt het best warm; sommigen vinden de ijsversie dun."
-    ],
-    "da": [
-     "Wienerkaffen lægger en tyk, fast flødetop på stærk espresso uden at overdrive sødmen.",
-     "Selve fløden er ret sød, så sammen med dessert kan det blive for sukkersødt.",
-     "Den smager bedst varm, og nogle synes, at iskaffeudgaven er tynd."
-    ],
-    "nb": [
-     "Wienerkaffen legger en tykk, fast krem over sterk espresso uten å overdrive sødmen.",
-     "Selve kremen er ganske søt, så sammen med dessert kan det bli for søtt.",
-     "Den smaker best varm, og noen synes isversjonen er tynn."
-    ],
-    "sv": [
-     "Wienerkaffet lägger en tjock, fast grädde på stark espresso utan att överdriva sötman.",
-     "Själva grädden är ganska söt, så tillsammans med dessert kan det bli sockrigt.",
-     "Det smakar bäst varmt, och vissa tycker att den iskalla varianten är tunn."
-    ],
-    "fi": [
-     "Wieninkahvissa vahvan espresson päällä on paksu, kiinteä kerma, eikä makeutta liioitella.",
-     "Kerma itse on melko makeaa, joten jälkiruoan kanssa kokonaisuus voi tuntua sokeriselta.",
-     "Se maistuu parhaalta kuumana; joidenkin mielestä jääversio on laiha."
+     "All the coffee is roasted in-house.",
+     "The Royal Blend runs three or four cups’ worth of beans through one cup of water, for a strong taste and aroma.",
+     "The Vienna coffee tops milky coffee with sweetened cream.",
+     "Its sweetness is restrained and its body steady."
     ],
     "ja": [
-     "ウインナーコーヒーは濃いエスプレッソに厚くしっかりしたクリームをのせ、甘くしすぎていない。",
-     "クリーム自体はかなり甘いので、デザートと一緒だと甘く感じることもある。",
-     "ホットがいちばんおいしく、アイスは薄いと感じる人もいる。"
+     "コーヒーはすべて店で自家焙煎している。",
+     "ロイヤルブレンドは三、四杯分の豆を一杯分の湯で淹れ、味も香りも濃い。",
+     "ウィンナーコーヒーはミルクを合わせたコーヒーに、砂糖入りのクリームをのせる。",
+     "甘さは控えめで、ボディは安定している。"
     ],
     "zh-Hans": [
-     "维也纳咖啡在浓缩咖啡上盖一层厚实紧致的奶油，甜度不过头。",
-     "奶油本身相当甜，配甜点吃会觉得腻。",
-     "热的最好喝，有人觉得冰的偏淡。"
+     "所有咖啡都由店里自家烘焙。",
+     "皇家拼配用三四杯份的咖啡豆冲一杯水，味道和香气都很浓。",
+     "维也纳咖啡是在加了牛奶的咖啡上铺一层加糖的奶油。",
+     "甜味不过分，醇厚度很稳定。"
     ],
     "zh-Hant": [
-     "維也納咖啡在濃縮咖啡上蓋一層厚實的鮮奶油，甜度不過頭。",
-     "鮮奶油本身頗甜，配甜點會覺得膩。",
-     "熱的最好喝；有人覺得冰的版本味道太淡。"
+     "所有咖啡都由店裡自家烘焙。",
+     "皇家綜合用三四杯份的咖啡豆沖一杯水，味道和香氣都很濃。",
+     "維也納咖啡是在加了牛奶的咖啡上鋪一層加糖的奶油。",
+     "甜味不過頭，醇厚度很穩定。"
     ],
     "th": [
-     "กาแฟเวียนนาโปะครีมหนาแน่นบนเอสเปรสโซเข้ม โดยไม่หวานเกินไป",
-     "ตัวครีมค่อนข้างหวาน ถ้ากินกับของหวานอาจรู้สึกหวานไป",
-     "อร่อยที่สุดตอนร้อน บางคนว่าแบบเย็นรสบางไป"
+     "กาแฟทั้งหมดคั่วเองที่ร้าน",
+     "รอยัลเบลนด์ใช้เมล็ดกาแฟปริมาณสามสี่แก้วชงกับน้ำแก้วเดียว รสและกลิ่นจึงเข้มข้น",
+     "เวียนนาคอฟฟี่คือกาแฟผสมนมที่โปะด้วยครีมใส่น้ำตาล",
+     "ความหวานไม่มากเกินไป และบอดี้สม่ำเสมอ"
     ],
     "vi": [
-     "Cà phê Vienna phủ lớp kem dày, chắc lên espresso đậm, không quá ngọt.",
-     "Bản thân lớp kem khá ngọt nên ăn kèm tráng miệng có thể thấy ngọt nhiều.",
-     "Uống nóng ngon nhất; có người thấy bản đá bị loãng."
+     "Toàn bộ cà phê đều do quán tự rang.",
+     "Royal Blend dùng lượng hạt của ba bốn ly pha với nước của một ly, nên vị và hương đậm.",
+     "Cà phê Vienna là cà phê pha sữa phủ lớp kem có đường.",
+     "Vị ngọt không quá đà, thân vị ổn định."
     ],
     "id": [
-     "Kopi Vienna-nya menaruh krim tebal dan padat di atas espreso yang kuat, tanpa berlebihan manisnya.",
-     "Krimnya sendiri cukup manis, jadi bila disantap dengan hidangan penutup bisa terasa kemanisan.",
-     "Paling enak diminum panas; sebagian orang merasa versi esnya encer."
+     "Semua kopinya disangrai sendiri di kedai.",
+     "Royal Blend menyeduh biji untuk tiga atau empat cangkir dengan air satu cangkir, sehingga rasa dan aromanya pekat.",
+     "Kopi Vienna berupa kopi susu yang diberi krim manis di atasnya.",
+     "Manisnya tidak berlebihan dan body-nya stabil."
+    ],
+    "es": [
+     "Todo el café se tuesta en casa.",
+     "El Royal Blend pasa el grano de tres o cuatro tazas con el agua de una sola, para un sabor y un aroma intensos.",
+     "El café vienés lleva crema azucarada sobre un café con leche.",
+     "El dulzor es comedido y el cuerpo, estable."
+    ],
+    "fr": [
+     "Tout le café est torréfié sur place.",
+     "Le Royal Blend fait passer l’équivalent de trois ou quatre tasses de grains dans l’eau d’une seule, pour un goût et un arôme intenses.",
+     "Le café viennois coiffe un café au lait de crème sucrée.",
+     "La douceur reste mesurée et le corps, régulier."
+    ],
+    "it": [
+     "Tutto il caffè è tostato in casa.",
+     "Il Royal Blend usa i chicchi di tre o quattro tazze per l’acqua di una sola, con gusto e aroma intensi.",
+     "Il caffè viennese copre un caffè con latte di panna zuccherata.",
+     "La dolcezza è misurata e il corpo stabile."
+    ],
+    "pt-BR": [
+     "Todo o café é torrado na casa.",
+     "O Royal Blend passa grãos de três ou quatro xícaras com a água de uma só, para sabor e aroma intensos.",
+     "O café vienense leva creme adoçado sobre um café com leite.",
+     "A doçura é contida e o corpo, firme."
+    ],
+    "de": [
+     "Der gesamte Kaffee wird im Haus geröstet.",
+     "Für den Royal Blend kommt die Bohnenmenge von drei, vier Tassen auf das Wasser einer Tasse, mit kräftigem Geschmack und Aroma.",
+     "Der Wiener Kaffee ist Milchkaffee mit gesüßter Sahne obenauf.",
+     "Die Süße bleibt zurückhaltend, der Körper stabil."
+    ],
+    "ru": [
+     "Весь кофе обжаривают прямо здесь.",
+     "Для «Роял бленда» зёрна на три-четыре чашки заваривают водой на одну, поэтому вкус и аромат густые.",
+     "Венский кофе — кофе с молоком под шапкой сладких сливок.",
+     "Сладость сдержанная, тело ровное."
+    ],
+    "cs": [
+     "Veškerá káva se praží přímo v podniku.",
+     "Royal Blend se připravuje z množství zrn na tři až čtyři šálky a vody na jeden, takže má silnou chuť i vůni.",
+     "Vídeňská káva je káva s mlékem s oslazenou smetanou navrchu.",
+     "Sladkost je střídmá a tělo vyrovnané."
+    ],
+    "pl": [
+     "Całą kawę palą na miejscu.",
+     "Royal Blend parzy się z ilości ziaren na trzy–cztery filiżanki i wody na jedną, więc smak i aromat są mocne.",
+     "Kawa wiedeńska to kawa z mlekiem pod czapą słodzonej śmietanki.",
+     "Słodycz jest umiarkowana, a body stabilne."
+    ],
+    "el": [
+     "Όλος ο καφές καβουρδίζεται στο μαγαζί.",
+     "Το Royal Blend φτιάχνεται με κόκκους για τρία-τέσσερα φλιτζάνια και νερό για ένα, με έντονη γεύση και άρωμα.",
+     "Ο καφές Βιέννης είναι καφές με γάλα και από πάνω ζαχαρωμένη κρέμα.",
+     "Η γλύκα είναι συγκρατημένη και το σώμα σταθερό."
+    ],
+    "tr": [
+     "Kahvelerin hepsi dükkânda kavrulur.",
+     "Royal Blend, üç dört fincanlık çekirdeği tek fincanlık suyla demler; tadı ve kokusu yoğundur.",
+     "Viyana kahvesi, sütlü kahvenin üzerine şekerli krema konarak yapılır.",
+     "Tatlılığı abartısız, gövdesi dengelidir."
+    ],
+    "nl": [
+     "Alle koffie wordt in huis gebrand.",
+     "Voor de Royal Blend gaan de bonen van drie à vier kopjes door het water van één, met een krachtige smaak en geur.",
+     "De Weense koffie is koffie met melk en gezoete room erop.",
+     "De zoetheid is ingehouden en de body stabiel."
+    ],
+    "da": [
+     "Al kaffen ristes i huset.",
+     "Til Royal Blend bruges bønner til tre-fire kopper med vand til én, så smag og duft er kraftige.",
+     "Wienerkaffen er kaffe med mælk og sødet fløde på toppen.",
+     "Sødmen er afdæmpet, og fylden stabil."
+    ],
+    "nb": [
+     "All kaffen brennes på stedet.",
+     "Til Royal Blend brukes bønner for tre–fire kopper med vann for én, så smak og duft er kraftige.",
+     "Wienerkaffen er kaffe med melk og søtet krem på toppen.",
+     "Sødmen er dempet, og fylden stabil."
+    ],
+    "sv": [
+     "Allt kaffe rostas på plats.",
+     "Till Royal Blend används bönor för tre–fyra koppar med vatten för en, så smak och doft blir kraftiga.",
+     "Wienerkaffet är kaffe med mjölk och sötad grädde ovanpå.",
+     "Sötman är återhållsam och kroppen stabil."
+    ],
+    "fi": [
+     "Kaikki kahvi paahdetaan talossa.",
+     "Royal Blendiin käytetään kolmen–neljän kupin pavut yhden kupin vedellä, joten maku ja tuoksu ovat voimakkaat.",
+     "Wieninkahvi on maitokahvia, jonka päällä on makeutettua kermaa.",
+     "Makeus on hillitty ja täyteläisyys tasainen."
     ]
    },
    "signature": {
@@ -7339,7 +7359,7 @@
     "id": "Kopi Vienna"
    },
    "sources": [
-    "https://polle.com/place/3TwiDO/%ED%95%99%EB%A6%BC%EB%8B%A4%EB%B0%A9",
+    "https://mediahub.seoul.go.kr/archives/1072611",
     "https://www.esquirekorea.co.kr/article/1898058"
    ],
    "language": "ko",
@@ -8207,221 +8227,6 @@
     "https://m.seoul.co.kr/news/2022/04/15/20220415018003",
     "https://www.koreatimes.co.kr/economy/20130118/pro-soy-crab",
     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=91cb8f2d-b9b3-40d3-9496-6ee10ca6a98e"
-   ],
-   "language": "ko",
-   "city": {
-    "ko": "서울",
-    "en": "Seoul",
-    "ru": "Сеул",
-    "cs": "Soul",
-    "pl": "Seul",
-    "el": "Σεούλ",
-    "tr": "Seul",
-    "es": "Seúl",
-    "fr": "Séoul",
-    "it": "Seul",
-    "pt-BR": "Seul",
-    "de": "Seoul",
-    "nl": "Seoel",
-    "da": "Seoul",
-    "nb": "Seoul",
-    "sv": "Seoul",
-    "fi": "Soul",
-    "ja": "ソウル",
-    "zh-Hans": "首尔",
-    "zh-Hant": "首爾",
-    "th": "โซล",
-    "vi": "Seoul",
-    "id": "Seoul"
-   }
-  },
-  {
-   "id": "seoul-sushi-cho",
-   "name": {
-    "ko": "스시조",
-    "en": "Sushi Cho"
-   },
-   "cuisine": {
-    "ko": "스시 오마카세",
-    "en": "Sushi omakase",
-    "ru": "Суши омакасе",
-    "cs": "Sushi omakase",
-    "pl": "Sushi omakase",
-    "el": "Σούσι ομακάσε",
-    "tr": "Suşi omakase",
-    "es": "Omakase de sushi",
-    "fr": "Omakase de sushis",
-    "it": "Omakase di sushi",
-    "pt-BR": "Omakase de sushi",
-    "de": "Sushi-Omakase",
-    "nl": "Sushi-omakase",
-    "da": "Sushi-omakase",
-    "nb": "Sushi-omakase",
-    "sv": "Sushi-omakase",
-    "fi": "Sushi-omakase",
-    "ja": "寿司のおまかせ",
-    "zh-Hans": "寿司无菜单料理",
-    "zh-Hant": "壽司無菜單料理",
-    "th": "ซูชิโอมากาเสะ",
-    "vi": "Sushi omakase",
-    "id": "Omakase sushi"
-   },
-   "symbol": "fish.fill",
-   "address": "서울 중구 소공로 106 웨스틴 조선 서울 20층",
-   "latitude": 37.564395,
-   "longitude": 126.98003,
-   "family": "seafood",
-   "depth": 2.5,
-   "kick": 2.0,
-   "axes": {},
-   "confidence": "low",
-   "eye": "ingredient",
-   "notes": {
-    "ko": [
-     "전체 간이 세지 않고 섬세한 쪽이라 심심하다는 평도 있다.",
-     "참치 뱃살과 새우처럼 재료 자체의 맛을 살린 점이 자주 꼽힌다.",
-     "생선 외에 은대구 미소구이 같은 익힌 요리도 곁들여진다."
-    ],
-    "en": [
-     "Seasoning is restrained and delicate; some find it a little plain.",
-     "Reviews single out ingredient-led pieces like fatty tuna and shrimp.",
-     "Cooked dishes such as miso-glazed black cod round out the meal."
-    ],
-    "ru": [
-     "Приправы сдержанные и деликатные, некоторым вкус кажется простоватым.",
-     "В отзывах особо отмечают суши, где ведёт продукт, например с жирным тунцом и креветкой.",
-     "Горячие блюда вроде угольной рыбы в мисо дополняют ужин."
-    ],
-    "cs": [
-     "Dochucení je střídmé a jemné, někomu připadá trochu fádní.",
-     "Recenze vyzdvihují kousky postavené na surovině, jako tučný tuňák a krevety.",
-     "Vařené chody, například treska sobolí glazovaná misem, jídlo doplňují."
-    ],
-    "pl": [
-     "Przyprawy są powściągliwe i delikatne, niektórym wydają się nieco mdłe.",
-     "Recenzje wyróżniają kawałki oparte na składniku, jak tłusty tuńczyk i krewetka.",
-     "Dania gotowane, takie jak czarniak glazurowany miso, dopełniają posiłek."
-    ],
-    "el": [
-     "Το καρύκευμα είναι συγκρατημένο και λεπτό· σε κάποιους φαίνεται λίγο απλό.",
-     "Οι κριτικές ξεχωρίζουν κομμάτια όπου πρωταγωνιστεί η πρώτη ύλη, όπως ο λιπαρός τόνος και η γαρίδα.",
-     "Μαγειρεμένα πιάτα, όπως ο μαύρος μπακαλιάρος γλασαρισμένος με μίσο, ολοκληρώνουν το γεύμα."
-    ],
-    "tr": [
-     "Baharat ölçülü ve narin; bazılarına biraz sade geliyor.",
-     "Yorumlar yağlı ton balığı ve karides gibi malzemenin öne çıktığı parçaları özellikle anıyor.",
-     "Misolu sırlı kara morina gibi pişmiş tabaklar öğünü tamamlıyor."
-    ],
-    "es": [
-     "El sazonado es contenido y delicado; a algunos les parece algo soso.",
-     "Las reseñas destacan piezas que dejan hablar al producto, como la ventresca de atún y la gamba.",
-     "Platos cocinados, como el bacalao negro glaseado con miso, completan la comida."
-    ],
-    "fr": [
-     "L'assaisonnement est retenu et délicat ; certains le trouvent un peu simple.",
-     "Les avis citent les pièces qui misent sur le produit, comme le thon gras et la crevette.",
-     "Des plats cuits, comme la morue charbonnière glacée au miso, complètent le repas."
-    ],
-    "it": [
-     "La sapidità è misurata e delicata; qualcuno la trova un po' piatta.",
-     "Le recensioni citano i pezzi che puntano sulla materia prima, come ventresca di tonno e gamberi.",
-     "Piatti cotti come il merluzzo nero glassato al miso completano il pasto."
-    ],
-    "pt-BR": [
-     "O tempero é contido e delicado; há quem o ache um pouco sem graça.",
-     "As avaliações destacam peças que valorizam o ingrediente, como a barriga de atum e o camarão.",
-     "Pratos cozidos, como o black cod com missô, completam a refeição."
-    ],
-    "de": [
-     "Die Würze ist zurückhaltend und fein, manche finden sie etwas schlicht.",
-     "Bewertungen heben Stücke hervor, die vom Produkt leben, etwa fetten Thunfisch und Garnele.",
-     "Gegarte Gerichte wie Kohlenfisch mit Miso-Glasur runden das Essen ab."
-    ],
-    "nl": [
-     "De kruiding is ingetogen en verfijnd; sommigen vinden het wat vlak.",
-     "Recensies noemen vooral stukken waarin het product spreekt, zoals vette tonijn en garnaal.",
-     "Warme gerechten zoals zwarte kabeljauw met misoglazuur maken de maaltijd rond."
-    ],
-    "da": [
-     "Krydringen er afdæmpet og fin, og nogle synes, den er lidt flad.",
-     "Anmeldelser fremhæver stykker, hvor råvaren bærer, som fed tun og rejer.",
-     "Tilberedte retter som misoglaseret sortfisk runder måltidet af."
-    ],
-    "nb": [
-     "Krydringen er behersket og finstemt, og noen synes den er litt flat.",
-     "Anmeldelser trekker fram biter der råvaren bærer, som fet tunfisk og reker.",
-     "Tilberedte retter som misoglasert sabelfisk runder av måltidet."
-    ],
-    "sv": [
-     "Kryddningen är återhållsam och finstämd, och vissa tycker att den är lite platt.",
-     "Recensioner lyfter fram bitar där råvaran bär, som fet tonfisk och räka.",
-     "Tillagade rätter som misoglaserad svart torsk rundar av måltiden."
-    ],
-    "fi": [
-     "Maustus on hillittyä ja hienovaraista; joidenkin mielestä hieman lattea.",
-     "Arvioissa nostetaan esiin raaka-aineen varassa olevat palat, kuten rasvainen tonnikala ja katkarapu.",
-     "Kypsennetyt ruoat, kuten misolla lasitettu mustaturska, täydentävät aterian."
-    ],
-    "ja": [
-     "味付けは控えめで繊細、少し物足りないと感じる人もいる。",
-     "大トロやエビなど、素材が主役のネタが特に評価されている。",
-     "銀ダラの西京焼きのような火を通した料理がコースを締めくくる。"
-    ],
-    "zh-Hans": [
-     "调味克制细腻，有人觉得略淡。",
-     "食评特别提到大腹、甜虾这类以食材取胜的寿司。",
-     "味噌烤银鳕鱼等熟食让整餐更完整。"
-    ],
-    "zh-Hant": [
-     "調味克制細膩，有人覺得稍嫌清淡。",
-     "評論特別提到鮪魚腹、甜蝦等以食材取勝的握壽司。",
-     "味噌烤銀鱈等熟食讓整套餐更完整。"
-    ],
-    "th": [
-     "ปรุงรสอย่างยับยั้งและละเมียด บางคนว่าเรียบไปหน่อย",
-     "รีวิวยกให้คำที่เน้นวัตถุดิบอย่างโอโทโระและกุ้ง",
-     "จานปรุงสุกอย่างปลาเก๋าดำเคลือบมิโซะช่วยเติมมื้อให้ครบ"
-    ],
-    "vi": [
-     "Nêm nếm tiết chế và tinh tế; có người thấy hơi nhạt.",
-     "Đánh giá thường nhắc đến những miếng đề cao nguyên liệu như cá ngừ béo và tôm.",
-     "Các món nấu chín như cá tuyết đen nướng miso hoàn thiện bữa ăn."
-    ],
-    "id": [
-     "Bumbunya tertahan dan halus; sebagian orang merasa agak polos.",
-     "Ulasan menyoroti potongan yang mengandalkan bahan, seperti tuna berlemak dan udang.",
-     "Hidangan matang seperti ikan kod hitam berglasir miso melengkapi santapan."
-    ]
-   },
-   "signature": {
-    "ko": "오마카세",
-    "en": "Omakase",
-    "ru": "Омакасе",
-    "cs": "Omakase",
-    "pl": "Omakase",
-    "el": "Ομακάσε",
-    "tr": "Omakase",
-    "es": "Omakase",
-    "fr": "Omakase",
-    "it": "Omakase",
-    "pt-BR": "Omakase",
-    "de": "Omakase",
-    "nl": "Omakase",
-    "da": "Omakase",
-    "nb": "Omakase",
-    "sv": "Omakase",
-    "fi": "Omakase",
-    "ja": "おまかせ",
-    "zh-Hans": "无菜单料理",
-    "zh-Hant": "無菜單料理",
-    "th": "โอมากาเสะ",
-    "vi": "Omakase",
-    "id": "Omakase"
-   },
-   "sources": [
-    "https://polle.com/place/3o0wKL/%EC%8A%A4%EC%8B%9C%20%EC%A1%B0",
-    "https://wanderlog.com/place/details/1434476/sushi-cho",
-    "https://www.marriott.com/ko/hotels/selwi-the-westin-josun-seoul/dining/"
    ],
    "language": "ko",
    "city": {
