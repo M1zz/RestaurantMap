@@ -139,14 +139,6 @@
       }
     ]
   },
-  "_skipped": {
-    "Checchino dal 1887": "1887년 · 로마시 Bottega storica 확인됐으나 최근 12달 안 영업 근거(날짜 있는 독립 글)를 못 찾음 — Gambero Rosso 페이지 막힘",
-    "Piperno": "1860년이지만 평이 엇갈림(싱겁다 · 비싸다) — 1차에서 뺌",
-    "Antico Forno Roscioli": "1972년(1824년 기록) 확인, 최근 12달 영업 근거가 날짜 바뀐 옛 기사 · 회원제 목록뿐 — 다음에 다시",
-    "Giolitti": "창업 연도(1890/1900) · 주소 번지(40/45)가 출처마다 다르고 Dissapore 평이 엇갈림",
-    "Supplì Roma": "1979년이 다른 가게(La Casa del Supplì)와 섞여 있어 확인 안 됨",
-    "Trapizzino": "창업 연도가 출처마다 다름(2008/2013), 여러 지점 체인"
-  },
   "rome-pasticceria-regoli": {
     "longevity": {
       "url": "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7",
@@ -216,5 +208,83 @@
         "quote": "The suppli (fried rice balls) and olive ascolane (fried olives stuffed with minced meat) are also some of the best in the city."
       }
     ]
+  },
+  "rome-roscioli": {
+    "longevity": {
+      "url": "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+      "quote": "Since 2002, a few meters from the Campo de’ Fiori, Alessandro and Pierluigi Roscioli have transformed the family delicatessen into a multipurpose shop and kitchen",
+      "note": "2002년부터 지금 자리(Via dei Giubbonari 21)에서 살루메리아 겸 식당"
+    },
+    "open": {
+      "url": "https://guide.michelin.com/it/it/lazio/roma/ristorante/roscioli",
+      "quote": "\"datePublished\":\"2026-11-12T08:44\"",
+      "date": "2026-11-12",
+      "note": "미쉐린 가이드 현행 게재 페이지(JSON-LD 게재일 2026-11-12), 매일 영업 시간 표기"
+    },
+    "address": {
+      "url": "https://guide.michelin.com/it/it/lazio/roma/ristorante/roscioli",
+      "quote": "Via dei Giubbonari 21, Roma, 00186, Italia"
+    },
+    "signature": {
+      "url": "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+      "quote": "He pays careful attention to his selection of ingredients for the preparation of the spaghetti alla carbonara, a historic symbol of the city."
+    },
+    "notes": [
+      {
+        "url": "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "quote": "The taste of Roscioli’s carbonara is extremely creamy and refined"
+      },
+      {
+        "url": "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "quote": "with a savory boost from the crispy-on-the-outside, soft-on-the-inside guanciale."
+      },
+      {
+        "url": "https://guide.michelin.com/it/it/lazio/roma/ristorante/roscioli",
+        "quote": "Eccezionale selezione di salumi - italiani, spagnoli e dal resto del mondo - acciughe e formaggi"
+      }
+    ]
+  },
+  "rome-armando-al-pantheon": {
+    "longevity": {
+      "url": "https://guide.michelin.com/ch/it/lazio/roma/ristorante/da-armando-al-pantheon",
+      "quote": "A pochi metri dal Pantheon, dal 1961 questo localino è gestito dalla famiglia Gargioli, giunta alla terza generazione.",
+      "note": "1961년부터 가르졸리 집안이 운영"
+    },
+    "open": {
+      "url": "https://guide.michelin.com/ch/it/lazio/roma/ristorante/da-armando-al-pantheon",
+      "quote": "\"datePublished\":\"2026-11-12T08:37\"",
+      "date": "2026-11-12",
+      "note": "미쉐린 가이드 현행 게재 페이지(JSON-LD 게재일 2026-11-12), 요일별 영업 시간 표기"
+    },
+    "address": {
+      "url": "https://guide.michelin.com/ch/it/lazio/roma/ristorante/da-armando-al-pantheon",
+      "quote": "Salita de' Crescenzi 31, Roma, 00186, Italia"
+    },
+    "signature": {
+      "url": "https://theinfatuation.com/rome/reviews/armando-al-pantheon",
+      "quote": "Armando Al Pantheon serves the best amatriciana in the city."
+    },
+    "notes": [
+      {
+        "url": "https://theinfatuation.com/rome/reviews/armando-al-pantheon",
+        "quote": "Their signature sauce, perfected over six decades, has the perfect punch of meaty guanciale"
+      },
+      {
+        "url": "https://theinfatuation.com/rome/reviews/armando-al-pantheon",
+        "quote": "which gets caught in every mouthful of rigatoni alongside perfectly crisp bits of pork cheek."
+      },
+      {
+        "url": "https://www.romeing.it/where-to-eat-the-best-carbonara-in-rome/",
+        "quote": "the pecorino from the dairy maker Lopez with a small percentage of parmesan and toasted and coarsely crumbled black pepper. The pasta is prepared in the pan, and an abundance of pecorino is then served on the platter."
+      }
+    ]
+  },
+  "_skipped": {
+    "Checchino dal 1887": "1887년 · 로마시 Bottega storica 확인됐으나 최근 12달 안 영업 근거(날짜 있는 독립 글)를 못 찾음 — Gambero Rosso 페이지 막힘",
+    "Piperno": "1860년이지만 평이 엇갈림(싱겁다 · 비싸다) — 1차에서 뺌",
+    "Antico Forno Roscioli": "1972년(1824년 기록) 확인, 최근 12달 영업 근거가 날짜 바뀐 옛 기사 · 회원제 목록뿐 — 다음에 다시",
+    "Giolitti": "창업 연도(1890/1900) · 주소 번지(40/45)가 출처마다 다르고 Dissapore 평이 엇갈림",
+    "Supplì Roma": "1979년이 다른 가게(La Casa del Supplì)와 섞여 있어 확인 안 됨",
+    "Trapizzino": "창업 연도가 출처마다 다름(2008/2013), 여러 지점 체인"
   }
 }

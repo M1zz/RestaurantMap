@@ -8,226 +8,6 @@
   },
   "places": [
     {
-      "id": "saopaulo-bar-do-mane",
-      "language": "pt-BR",
-      "name": {
-        "pt-BR": "Bar do Mané",
-        "en": "Bar do Mané",
-        "ko": "바 두 마네"
-      },
-      "city": {
-        "en": "São Paulo",
-        "ko": "상파울루",
-        "pt-BR": "São Paulo",
-        "ru": "Сан-Паулу",
-        "cs": "São Paulo",
-        "pl": "São Paulo",
-        "el": "Σάο Πάολο",
-        "tr": "São Paulo",
-        "es": "São Paulo",
-        "fr": "São Paulo",
-        "it": "San Paolo",
-        "de": "São Paulo",
-        "nl": "São Paulo",
-        "da": "São Paulo",
-        "nb": "São Paulo",
-        "sv": "São Paulo",
-        "fi": "São Paulo",
-        "ja": "サンパウロ",
-        "zh-Hans": "圣保罗",
-        "zh-Hant": "聖保羅",
-        "th": "เซาเปาโล",
-        "vi": "São Paulo",
-        "id": "São Paulo"
-      },
-      "cuisine": {
-        "pt-BR": "Sanduíche de mortadela",
-        "en": "Mortadella sandwich",
-        "ko": "모르타델라 샌드위치",
-        "ru": "Сэндвич с мортаделлой",
-        "cs": "Sendvič s mortadelou",
-        "pl": "Kanapka z mortadelą",
-        "el": "Σάντουιτς μορταδέλας",
-        "tr": "Mortadellalı sandviç",
-        "es": "Bocadillo de mortadela",
-        "fr": "Sandwich à la mortadelle",
-        "it": "Panino con mortadella",
-        "de": "Mortadella-Sandwich",
-        "nl": "Broodje mortadella",
-        "da": "Mortadellasandwich",
-        "nb": "Mortadellasmørbrød",
-        "sv": "Mortadellasmörgås",
-        "fi": "Mortadellavoileipä",
-        "ja": "モルタデッラのサンドイッチ",
-        "zh-Hans": "摩泰台拉香肠三明治",
-        "zh-Hant": "摩塔德拉香腸三明治",
-        "th": "แซนด์วิชมอร์ตาเดลลา",
-        "vi": "Bánh mì kẹp mortadella",
-        "id": "Roti lapis mortadella"
-      },
-      "symbol": "takeoutbag.and.cup.and.straw.fill",
-      "address": "Rua da Cantareira, 306 – Rua E, Box 14 (Mercado Municipal), Centro, São Paulo – SP",
-      "latitude": -23.5414872,
-      "longitude": -46.6295999,
-      "family": "meat",
-      "depth": 4.0,
-      "kick": 4.0,
-      "axes": {
-        "fat": 4.5,
-        "meatiness": 4.0
-      },
-      "confidence": "high",
-      "eye": "harmony",
-      "notes": {
-        "ko": [
-          "얇게 썬 모르타델라를 300~400g 쌓아 올려 빵 밖으로 넘칠 만큼 푸짐하다.",
-          "녹인 치즈가 기름진 맛을 더해 몇 입 만에 짠맛이 강하게 올라온다.",
-          "갓 구운 프렌치 빵이 받치고, 매운 머스터드를 곁들이면 짠맛이 정리된다."
-        ],
-        "en": [
-          "Some 300 to 400 g of thin-sliced mortadella is piled until it spills out of the bread.",
-          "Melted cheese adds fat, and the saltiness builds quickly after a few bites.",
-          "Fresh pão francês holds it together, and spicy mustard helps cut the salt."
-        ],
-        "ru": [
-          "Около 300–400 г тонко нарезанной мортаделлы укладывают так, что она вываливается из хлеба.",
-          "Расплавленный сыр добавляет жира, и после нескольких укусов солёность быстро нарастает.",
-          "Свежий пан-франсес держит всё вместе, а острая горчица помогает сбить соль."
-        ],
-        "cs": [
-          "Asi 300 až 400 g tence krájené mortadely se vrší, až přetéká z chleba.",
-          "Rozpuštěný sýr přidává tuk a slanost po pár soustech rychle narůstá.",
-          "Čerstvý pão francês vše drží pohromadě a pálivá hořčice pomáhá slanost utnout."
-        ],
-        "pl": [
-          "Około 300–400 g cienko krojonej mortadeli piętrzy się tak, że wylewa się z pieczywa.",
-          "Roztopiony ser dodaje tłuszczu, a słoność szybko narasta po kilku kęsach.",
-          "Świeże pão francês trzyma całość, a ostra musztarda pomaga przełamać sól."
-        ],
-        "el": [
-          "Περίπου 300 με 400 γραμμάρια μορταδέλα σε λεπτές φέτες στοιβάζονται μέχρι να ξεχειλίζουν από το ψωμί.",
-          "Το λιωμένο τυρί προσθέτει λίπος, και η αλμύρα ανεβαίνει γρήγορα μετά από λίγες μπουκιές.",
-          "Το φρέσκο pão francês τα κρατά μαζί, και η καυτερή μουστάρδα βοηθά να κοπεί το αλάτι."
-        ],
-        "tr": [
-          "300 ila 400 gram ince dilimlenmiş mortadella ekmekten taşana kadar üst üste diziliyor.",
-          "Eriyen peynir yağ katıyor ve birkaç lokmadan sonra tuzluluk hızla artıyor.",
-          "Taze pão francês her şeyi bir arada tutuyor, acı hardal da tuzu kesmeye yardım ediyor."
-        ],
-        "es": [
-          "Se apilan unos 300 a 400 g de mortadela en lonchas finas hasta que se sale del pan.",
-          "El queso fundido aporta grasa, y lo salado se acumula rápido tras unos bocados.",
-          "Un pão francês recién hecho lo sostiene todo, y la mostaza picante ayuda a cortar la sal."
-        ],
-        "fr": [
-          "300 à 400 g de mortadelle finement tranchée sont empilés jusqu'à déborder du pain.",
-          "Le fromage fondu ajoute du gras, et le sel monte vite après quelques bouchées.",
-          "Un pão francês frais tient le tout, et la moutarde forte aide à couper le sel."
-        ],
-        "it": [
-          "Tra i 300 e i 400 g di mortadella a fette sottili vengono impilati fino a uscire dal pane.",
-          "Il formaggio fuso aggiunge grasso, e il salato cresce in fretta dopo pochi morsi.",
-          "Un pão francês appena sfornato tiene tutto insieme, e la senape piccante aiuta a smorzare il sale."
-        ],
-        "pt-BR": [
-          "Uns 300 a 400 g de mortadela fatiada fina são empilhados até transbordar do pão.",
-          "O queijo derretido acrescenta gordura, e o sal se acumula rápido depois de algumas mordidas.",
-          "O pão francês fresquinho segura tudo, e a mostarda picante ajuda a cortar o sal."
-        ],
-        "de": [
-          "Rund 300 bis 400 g dünn geschnittene Mortadella werden gestapelt, bis sie aus dem Brot quellen.",
-          "Geschmolzener Käse bringt Fett dazu, und nach ein paar Bissen nimmt die Salzigkeit schnell zu.",
-          "Frisches Pão francês hält alles zusammen, scharfer Senf hilft gegen das Salz."
-        ],
-        "nl": [
-          "Zo'n 300 tot 400 g dun gesneden mortadella wordt opgestapeld tot het uit het brood puilt.",
-          "Gesmolten kaas voegt vet toe, en het zout stapelt zich na een paar happen snel op.",
-          "Vers pão francês houdt het bij elkaar, en pittige mosterd helpt het zout te breken."
-        ],
-        "da": [
-          "Omkring 300 til 400 g tyndt skåret mortadella stables, til det vælter ud af brødet.",
-          "Smeltet ost tilføjer fedme, og saltheden bygger sig hurtigt op efter et par bidder.",
-          "Friskt pão francês holder det sammen, og stærk sennep hjælper med at bryde saltet."
-        ],
-        "nb": [
-          "Rundt 300 til 400 g tynt skåret mortadella stables til det velter ut av brødet.",
-          "Smeltet ost gir fett, og saltheten bygger seg raskt opp etter noen biter.",
-          "Ferskt pão francês holder det sammen, og sterk sennep hjelper med å bryte saltet."
-        ],
-        "sv": [
-          "Omkring 300 till 400 g tunt skivad mortadella staplas tills den väller ut ur brödet.",
-          "Smält ost tillför fett, och sältan byggs snabbt upp efter några tuggor.",
-          "Färskt pão francês håller ihop det, och stark senap hjälper till att bryta sältan."
-        ],
-        "fi": [
-          "Noin 300–400 g ohuiksi leikattua mortadellaa kasataan, kunnes se pursuaa leivän reunoilta.",
-          "Sulanut juusto tuo rasvaa, ja suolaisuus kasvaa nopeasti muutaman suupalan jälkeen.",
-          "Tuore pão francês pitää kokonaisuuden koossa, ja tulinen sinappi auttaa katkaisemaan suolaisuutta."
-        ],
-        "ja": [
-          "薄切りのモルタデッラを300〜400gほど、パンからはみ出すまで積み上げる。",
-          "溶けたチーズが脂を加え、数口で塩気がどんどん重なってくる。",
-          "焼きたてのパン・フランセスが全体をまとめ、辛いマスタードが塩気を和らげる。"
-        ],
-        "zh-Hans": [
-          "三四百克薄切摩泰台拉香肠堆到从面包里溢出来。",
-          "融化的奶酪添了油脂，吃几口咸味就迅速累积。",
-          "新鲜的法式小面包兜住一切，辣芥末帮着化解咸味。"
-        ],
-        "zh-Hant": [
-          "約三、四百克的薄切摩塔德拉香腸堆到從麵包裡滿出來。",
-          "融化的起司添上油脂，吃幾口後鹹味很快累積。",
-          "新鮮的法式小麵包撐住整體，辣芥末醬幫忙壓住鹹味。"
-        ],
-        "th": [
-          "มอร์ตาเดลลาหั่นบางราว 300 ถึง 400 กรัม ถูกซ้อนจนล้นออกจากขนมปัง",
-          "ชีสละลายเพิ่มความมัน และความเค็มสะสมเร็วหลังกินไปไม่กี่คำ",
-          "ขนมปังเปาฟรานเซสสดๆ ช่วยจับทุกอย่างไว้ และมัสตาร์ดเผ็ดช่วยตัดความเค็ม"
-        ],
-        "vi": [
-          "Khoảng 300 đến 400 g mortadella thái mỏng được xếp chồng đến tràn ra khỏi bánh mì.",
-          "Phô mai tan chảy thêm béo, và vị mặn tăng nhanh sau vài miếng.",
-          "Bánh pão francês tươi giữ cho chiếc bánh chắc, mù tạt cay giúp bớt mặn."
-        ],
-        "id": [
-          "Sekitar 300 hingga 400 g mortadella iris tipis ditumpuk sampai meluber dari rotinya.",
-          "Keju leleh menambah lemak, dan rasa asinnya cepat menumpuk setelah beberapa gigitan.",
-          "Pão francês yang segar menahannya, dan mustard pedas membantu memotong rasa asin."
-        ]
-      },
-      "signature": {
-        "pt-BR": "Sanduíche de mortadela",
-        "en": "Mortadella sandwich",
-        "ko": "모르타델라 샌드위치",
-        "ru": "Сэндвич с мортаделлой",
-        "cs": "Sendvič s mortadelou",
-        "pl": "Kanapka z mortadelą",
-        "el": "Σάντουιτς μορταδέλας",
-        "tr": "Mortadellalı sandviç",
-        "es": "Bocadillo de mortadela",
-        "fr": "Sandwich à la mortadelle",
-        "it": "Panino con mortadella",
-        "de": "Mortadella-Sandwich",
-        "nl": "Broodje mortadella",
-        "da": "Mortadellasandwich",
-        "nb": "Mortadellasmørbrød",
-        "sv": "Mortadellasmörgås",
-        "fi": "Mortadellavoileipä",
-        "ja": "モルタデッラのサンドイッチ",
-        "zh-Hans": "摩泰台拉香肠三明治",
-        "zh-Hant": "摩塔德拉香腸三明治",
-        "th": "แซนด์วิชมอร์ตาเดลลา",
-        "vi": "Bánh mì kẹp mortadella",
-        "id": "Roti lapis mortadella"
-      },
-      "sources": [
-        "https://saopaulosecreto.com/bar-do-mane-sanduiche-de-mortadela/",
-        "https://baressp.com.br/bares/bar-do-mane-mercado-municipal-de-sao-paulo",
-        "https://www.tudogostoso.com.br/noticias/o-pao-com-mortadela-mais-famoso-do-brasil-fica-pronto-em-minutos-e-e-meu-sanduiche-favorito-a21730.htm",
-        "https://wanderlog.com/place/details/2427127/bar-do-mané"
-      ]
-    },
-    {
       "id": "saopaulo-a-casa-do-porco",
       "language": "pt-BR",
       "name": {
@@ -300,119 +80,119 @@
       "eye": "ingredient",
       "notes": {
         "ko": [
-          "직접 기른 돼지를 머리부터 꼬리까지 써서 돼지고기 풍미가 진하게 깔린다.",
-          "대표 메뉴 포르쿠 산제는 여섯 시간 넘게 천천히 구워 깊고 묵직하다.",
-          "칠리·코코넛밀크를 더한 숙성 돼지고기 타르타르, 시소를 넣은 생돼지고기 테마키가 맵고 상큼하게 균형을 잡는다."
+          "셰프가 놓아 기른 돼지를 존중해 부엌은 돼지 한 마리를 마지막 부위까지 다 쓴다.",
+          "이 집의 고전 포르쿠 산제는 여섯 시간 동안 천천히 굽는다.",
+          "숙성 돼지고기 타르타르에는 생선알, 향긋한 고추, 코코넛밀크를 곁들인다."
         ],
         "en": [
-          "Home-raised pigs are used nose to tail, so a strong pork flavor runs through everything.",
-          "The signature Porco San Zé is slow-roasted for six hours or more, deep and heavy.",
-          "Aged pork tartare with chili and coconut milk and a raw-pork temaki with shiso add heat and freshness for balance."
-        ],
-        "ru": [
-          "Свиней выращивают сами и используют целиком, поэтому во всём чувствуется яркий свиной вкус.",
-          "Фирменное Porco San Zé запекают шесть часов и дольше, оно глубокое и тяжёлое.",
-          "Тартар из выдержанной свинины с чили и кокосовым молоком и темаки с сырой свининой и шисо добавляют остроты и свежести для баланса."
-        ],
-        "cs": [
-          "Prasata z vlastního chovu se zpracovávají celá, takže vším prostupuje výrazná vepřová chuť.",
-          "Typické Porco San Zé se peče pomalu šest a více hodin, je hluboké a těžké.",
-          "Tatarák ze zrajícího vepřového s chilli a kokosovým mlékem a temaki se syrovým vepřovým a shiso přidávají pálivost a svěžest pro rovnováhu."
-        ],
-        "pl": [
-          "Świnie z własnej hodowli wykorzystuje się w całości, więc mocny smak wieprzowiny przewija się przez wszystko.",
-          "Flagowe Porco San Zé piecze się powoli przez sześć godzin lub dłużej, jest głębokie i ciężkie.",
-          "Tatar z dojrzewającej wieprzowiny z chili i mlekiem kokosowym oraz temaki z surową wieprzowiną i shiso dodają ostrości i świeżości dla równowagi."
-        ],
-        "el": [
-          "Χοίροι από δική τους εκτροφή χρησιμοποιούνται ολόκληροι, έτσι μια έντονη γεύση χοιρινού διατρέχει τα πάντα.",
-          "Το χαρακτηριστικό Porco San Zé ψήνεται αργά έξι ώρες ή περισσότερο, βαθύ και βαρύ.",
-          "Ταρτάρ από ωριμασμένο χοιρινό με τσίλι και γάλα καρύδας και ένα τεμάκι με ωμό χοιρινό και σίσο προσθέτουν καυτερό και φρεσκάδα για ισορροπία."
-        ],
-        "tr": [
-          "Kendi yetiştirdikleri domuzlar burundan kuyruğa kullanılıyor, bu yüzden her şeyde güçlü bir domuz tadı var.",
-          "İmza tabak Porco San Zé altı saat ya da daha uzun süre yavaşça kızartılıyor; derin ve ağır.",
-          "Biberli ve hindistancevizi sütlü dinlendirilmiş domuz tartarı ile shisolu çiğ domuz temaki, acılık ve tazelikle dengeyi kuruyor."
-        ],
-        "es": [
-          "Usan cerdos de cría propia de la cabeza al rabo, así que un sabor intenso a cerdo lo recorre todo.",
-          "El plato estrella, el Porco San Zé, se asa despacio durante seis horas o más, profundo y contundente.",
-          "Un tartar de cerdo madurado con guindilla y leche de coco y un temaki de cerdo crudo con shiso aportan picante y frescor para equilibrar."
-        ],
-        "fr": [
-          "Les porcs élevés par la maison sont utilisés de la tête à la queue, d'où un goût de porc marqué dans tous les plats.",
-          "Le plat signature, le Porco San Zé, rôti lentement pendant six heures ou plus, est profond et consistant.",
-          "Un tartare de porc maturé au piment et au lait de coco et un temaki de porc cru au shiso apportent piquant et fraîcheur pour l'équilibre."
-        ],
-        "it": [
-          "I maiali allevati in proprio vengono usati dalla testa alla coda, quindi un sapore di maiale deciso attraversa tutto.",
-          "Il piatto simbolo, il Porco San Zé, cuoce lentamente per sei ore o più ed è profondo e pesante.",
-          "La tartare di maiale frollato con peperoncino e latte di cocco e il temaki di maiale crudo con shiso aggiungono piccante e freschezza per bilanciare."
-        ],
-        "pt-BR": [
-          "Os porcos criados pela própria casa são usados do focinho ao rabo, então um sabor marcante de porco atravessa tudo.",
-          "O carro-chefe, Porco San Zé, é assado lentamente por seis horas ou mais, profundo e pesado.",
-          "Um tartare de porco maturado com pimenta e leite de coco e um temaki de porco cru com shissô trazem picância e frescor para equilibrar."
-        ],
-        "de": [
-          "Selbst aufgezogene Schweine werden von Kopf bis Schwanz verwertet, daher zieht sich ein kräftiger Schweinefleischgeschmack durch alles.",
-          "Das Aushängeschild Porco San Zé wird sechs Stunden und länger langsam gegart, tief und schwer.",
-          "Gereiftes Schweinetatar mit Chili und Kokosmilch und ein Temaki mit rohem Schweinefleisch und Shiso bringen Schärfe und Frische ins Gleichgewicht."
-        ],
-        "nl": [
-          "Zelf gefokte varkens worden van kop tot staart gebruikt, dus een sterke varkenssmaak loopt door alles heen.",
-          "Het signatuurgerecht Porco San Zé wordt zes uur of langer langzaam geroosterd, diep en zwaar.",
-          "Tartaar van gerijpt varkensvlees met chili en kokosmelk en een temaki van rauw varkensvlees met shiso brengen pit en frisheid voor balans."
-        ],
-        "da": [
-          "Egne opdrættede grise bruges fra snude til hale, så en kraftig svinekødssmag går igen i alt.",
-          "Signaturretten Porco San Zé langtidssteges i seks timer eller mere og er dyb og tung.",
-          "Tatar af modnet svinekød med chili og kokosmælk og en temaki med råt svinekød og shiso giver styrke og friskhed til balance."
-        ],
-        "nb": [
-          "Egenoppdrettede griser brukes fra snute til hale, så en kraftig svinesmak går igjen i alt.",
-          "Signaturretten Porco San Zé langtidsstekes i seks timer eller mer og er dyp og tung.",
-          "Tartar av modnet svinekjøtt med chili og kokosmelk og en temaki med rått svinekjøtt og shiso gir styrke og friskhet til balanse."
-        ],
-        "sv": [
-          "Egenuppfödda grisar används från tryne till svans, så en kraftig fläsksmak går igen i allt.",
-          "Signaturrätten Porco San Zé långsteks i sex timmar eller mer och är djup och mäktig.",
-          "Tartar på lagrat fläsk med chili och kokosmjölk och en temaki med rått fläsk och shiso ger hetta och friskhet för balans."
-        ],
-        "fi": [
-          "Omassa kasvatuksessa olleet siat käytetään kärsästä häntään, joten voimakas porsaan maku kulkee kaiken läpi.",
-          "Talon tunnusruoka Porco San Zé paahdetaan hitaasti vähintään kuusi tuntia, ja se on syvä ja raskas.",
-          "Kypsytetty porsastartar chilin ja kookosmaidon kera sekä raakaporsas-temaki shison kanssa tuovat tasapainoksi tulisuutta ja raikkautta."
+          "Out of respect for the chef's free-range pigs, the kitchen uses every last part of the animal.",
+          "The house classic, Porco San Zé, is slow-roasted for six hours.",
+          "Aged pork tartare comes with fish roe, aromatic chilli and coconut milk."
         ],
         "ja": [
-          "自家飼育の豚を頭から尾まで使い、どの料理にも豚の味が強く通っている。",
-          "看板のポルコ・サン・ゼーは6時間以上じっくり焼き、深く重い味。",
-          "唐辛子とココナッツミルクの熟成豚タルタルや、しそを添えた生豚の手巻きが、辛さと爽やかさで釣り合いを取る。"
+          "シェフが放し飼いで育てる豚への敬意から、厨房は豚を最後の部位まで使い切る。",
+          "店の定番ポルコ・サンゼは、6時間かけてじっくり焼き上げる。",
+          "熟成豚肉のタルタルには、魚卵、香りのよい唐辛子、ココナッツミルクを合わせる。"
         ],
         "zh-Hans": [
-          "自家养的猪从头到尾全用上，浓厚的猪肉味贯穿所有菜。",
-          "招牌Porco San Zé慢烤六小时以上，味道深沉厚重。",
-          "配辣椒和椰奶的熟成猪肉鞑靼、配紫苏的生猪肉手卷添了辣和清新，达成平衡。"
+          "出于对主厨散养猪的尊重，厨房把整头猪用到最后一个部位。",
+          "招牌经典 Porco San Zé 要慢烤六个小时。",
+          "熟成猪肉鞑靼配鱼子、芳香辣椒和椰奶。"
         ],
         "zh-Hant": [
-          "用自家飼養的豬從頭吃到尾，濃厚的豬肉味貫穿所有菜色。",
-          "招牌聖澤烤豬慢烤六小時以上，味道深沉厚重。",
-          "辣椒椰奶熟成豬肉韃靼和紫蘇生豬肉手捲，以辣味和清新取得平衡。"
+          "出於對主廚放養豬的尊重，廚房把整頭豬用到最後一個部位。",
+          "招牌經典 Porco San Zé 要慢烤六個小時。",
+          "熟成豬肉韃靼搭配魚卵、芳香辣椒和椰奶。"
         ],
         "th": [
-          "ใช้หมูที่เลี้ยงเองทุกส่วนตั้งแต่หัวจรดหาง รสหมูจึงเข้มชัดในทุกจาน",
-          "ปอร์กูซานเซ จานเด่นของร้าน อบช้ากว่าหกชั่วโมง รสลึกและหนักแน่น",
-          "ทาร์ทาร์หมูบ่มกับพริกและกะทิ และเทมากิหมูดิบกับใบชิโสะ เพิ่มความเผ็ดและความสดมาสมดุล"
+          "ด้วยความเคารพต่อหมูที่เชฟเลี้ยงแบบปล่อย ครัวจึงใช้ทุกส่วนของหมูจนหมด",
+          "เมนูคลาสสิกของร้าน ปอร์คู ซันเซ อบช้าๆ นานหกชั่วโมง",
+          "ทาร์ทาร์หมูบ่มมาพร้อมไข่ปลา พริกหอม และกะทิ"
         ],
         "vi": [
-          "Heo tự nuôi được dùng trọn con nên vị thịt heo đậm xuyên suốt mọi món.",
-          "Món đặc trưng Porco San Zé được quay chậm từ sáu giờ trở lên, sâu và nặng vị.",
-          "Tartare heo ủ với ớt và nước cốt dừa cùng temaki thịt heo sống với tía tô thêm cay và tươi mát để cân bằng."
+          "Vì trân trọng những con heo thả vườn của đầu bếp, bếp dùng đến tận phần cuối cùng của con vật.",
+          "Món kinh điển của quán, Porco San Zé, được quay chậm trong sáu tiếng.",
+          "Tartare thịt heo ủ được ăn cùng trứng cá, ớt thơm và nước cốt dừa."
         ],
         "id": [
-          "Babi yang diternakkan sendiri dipakai dari ujung ke ujung, jadi rasa babi yang kuat terasa di semua hidangan.",
-          "Porco San Zé andalannya dipanggang perlahan enam jam atau lebih, dalam dan berat.",
-          "Tartar babi yang diperam dengan cabai dan santan serta temaki babi mentah dengan shiso menambah pedas dan kesegaran sebagai penyeimbang."
+          "Demi menghargai babi umbaran milik sang koki, dapur memakai setiap bagian hewannya sampai habis.",
+          "Menu klasik rumah ini, Porco San Zé, dipanggang perlahan selama enam jam.",
+          "Tartar babi yang diperam disajikan dengan telur ikan, cabai harum, dan santan."
+        ],
+        "es": [
+          "Por respeto a los cerdos criados en libertad del chef, la cocina aprovecha hasta la última parte del animal.",
+          "El clásico de la casa, el Porco San Zé, se asa lentamente durante seis horas.",
+          "El tartar de cerdo madurado lleva huevas de pescado, chile aromático y leche de coco."
+        ],
+        "fr": [
+          "Par respect pour les cochons élevés en plein air du chef, la cuisine utilise l'animal jusqu'au dernier morceau.",
+          "Le classique de la maison, le Porco San Zé, rôtit lentement pendant six heures.",
+          "Le tartare de porc maturé s'accompagne d'œufs de poisson, de piment parfumé et de lait de coco."
+        ],
+        "it": [
+          "Per rispetto dei maiali allevati all'aperto dallo chef, la cucina usa l'animale fino all'ultima parte.",
+          "Il classico della casa, il Porco San Zé, viene arrostito lentamente per sei ore.",
+          "La tartare di maiale frollato arriva con uova di pesce, peperoncino aromatico e latte di cocco."
+        ],
+        "pt-BR": [
+          "Por respeito aos porcos criados soltos pelo chef, a cozinha aproveita o animal até a última parte.",
+          "O clássico da casa, o Porco San Zé, assa lentamente por seis horas.",
+          "O tartare de porco maturado vem com ovas de peixe, pimenta aromática e leite de coco."
+        ],
+        "de": [
+          "Aus Respekt vor den Freilandschweinen des Küchenchefs verwertet die Küche das Tier bis zum letzten Teil.",
+          "Der Hausklassiker Porco San Zé wird sechs Stunden lang langsam gebraten.",
+          "Das gereifte Schweinetatar kommt mit Fischrogen, aromatischem Chili und Kokosmilch."
+        ],
+        "ru": [
+          "Из уважения к свиньям свободного выгула, которых растит шеф, кухня использует животное до последней части.",
+          "Классика дома, порку сан-зе, медленно запекается шесть часов.",
+          "Тартар из выдержанной свинины подают с рыбной икрой, ароматным чили и кокосовым молоком."
+        ],
+        "cs": [
+          "Z úcty k šéfkuchařovým prasatům z volného chovu kuchyně využije zvíře do posledního kousku.",
+          "Klasika podniku, Porco San Zé, se pomalu peče šest hodin.",
+          "Tatarák ze zrajícího vepřového se podává s rybími jikrami, aromatickým chilli a kokosovým mlékem."
+        ],
+        "pl": [
+          "Z szacunku dla świń z wolnego wybiegu, które hoduje szef, kuchnia wykorzystuje zwierzę do ostatniej części.",
+          "Klasyk lokalu, Porco San Zé, piecze się powoli przez sześć godzin.",
+          "Tatar z sezonowanej wieprzowiny podaje się z ikrą rybną, aromatycznym chili i mleczkiem kokosowym."
+        ],
+        "el": [
+          "Από σεβασμό στα ελεύθερης βοσκής γουρούνια του σεφ, η κουζίνα αξιοποιεί το ζώο ως το τελευταίο κομμάτι.",
+          "Το κλασικό πιάτο του μαγαζιού, το Porco San Zé, ψήνεται αργά για έξι ώρες.",
+          "Το ταρτάρ από ωριμασμένο χοιρινό συνοδεύεται από αυγά ψαριού, αρωματικό τσίλι και γάλα καρύδας."
+        ],
+        "tr": [
+          "Şefin serbest dolaşan domuzlarına saygıdan, mutfak hayvanın her parçasını sonuna kadar kullanıyor.",
+          "Evin klasiği Porco San Zé, altı saat boyunca yavaşça kızartılıyor.",
+          "Dinlendirilmiş domuz tartarı balık yumurtası, aromatik acı biber ve hindistan cevizi sütüyle geliyor."
+        ],
+        "nl": [
+          "Uit respect voor de scharrelvarkens van de chef gebruikt de keuken het dier tot het laatste deel.",
+          "De huisklassieker Porco San Zé wordt zes uur lang langzaam geroosterd.",
+          "De tartaar van gerijpt varkensvlees komt met viskuit, aromatische chili en kokosmelk."
+        ],
+        "da": [
+          "Af respekt for kokkens frilandsgrise bruger køkkenet dyret helt ned til sidste del.",
+          "Husets klassiker, Porco San Zé, langtidssteges i seks timer.",
+          "Tatar af modnet svinekød serveres med fiskerogn, aromatisk chili og kokosmælk."
+        ],
+        "nb": [
+          "Av respekt for kokkens frittgående griser bruker kjøkkenet dyret helt ned til siste del.",
+          "Husets klassiker, Porco San Zé, langtidsstekes i seks timer.",
+          "Tartar av modnet svinekjøtt serveres med fiskerogn, aromatisk chili og kokosmelk."
+        ],
+        "sv": [
+          "Av respekt för kockens frigående grisar använder köket djuret ända till sista delen.",
+          "Husets klassiker, Porco San Zé, långsamsteks i sex timmar.",
+          "Tartar på mörad fläsk serveras med fiskrom, aromatisk chili och kokosmjölk."
+        ],
+        "fi": [
+          "Keittiö käyttää kokin vapaana kasvattamat siat viimeistä osaa myöten.",
+          "Talon klassikko Porco San Zé paahdetaan hitaasti kuuden tunnin ajan.",
+          "Kypsytetyn porsaan tartar tarjoillaan kalanmädin, aromaattisen chilin ja kookosmaidon kanssa."
         ]
       },
       "signature": {
@@ -442,7 +222,8 @@
       },
       "sources": [
         "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/a-casa-do-porco",
-        "https://www.the50.com/the-list/21-30/a-casa-do-porco.html"
+        "https://www.the50.com/the-list/21-30/a-casa-do-porco.html",
+        "https://exame.com/casual/rueda-o-redentor-de-uma-potencia-nacional-o-porco/"
       ]
     },
     {
