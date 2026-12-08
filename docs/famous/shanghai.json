@@ -8,223 +8,6 @@
   },
   "places": [
     {
-      "id": "shanghai-jia-jia-tang-bao",
-      "language": "zh-Hans",
-      "name": {
-        "zh-Hans": "佳家汤包",
-        "en": "Jia Jia Tang Bao",
-        "ko": "자자탕바오"
-      },
-      "city": {
-        "en": "Shanghai",
-        "ko": "상하이",
-        "zh-Hans": "上海",
-        "ru": "Шанхай",
-        "cs": "Šanghaj",
-        "pl": "Szanghaj",
-        "el": "Σαγκάη",
-        "tr": "Şanghay",
-        "es": "Shanghái",
-        "fr": "Shanghai",
-        "it": "Shanghai",
-        "pt-BR": "Xangai",
-        "de": "Shanghai",
-        "nl": "Shanghai",
-        "da": "Shanghai",
-        "nb": "Shanghai",
-        "sv": "Shanghai",
-        "fi": "Shanghai",
-        "ja": "上海",
-        "zh-Hant": "上海",
-        "th": "เซี่ยงไฮ้",
-        "vi": "Thượng Hải",
-        "id": "Shanghai"
-      },
-      "cuisine": {
-        "zh-Hans": "小笼汤包",
-        "en": "Xiaolongbao soup dumplings",
-        "ko": "샤오룽바오",
-        "ru": "Сяолунбао (пельмени с бульоном)",
-        "cs": "Xiaolongbao (knedlíčky s vývarem)",
-        "pl": "Xiaolongbao (pierożki z zupą)",
-        "el": "Σιαολονγκμπάο (ντάμπλινγκ με σούπα)",
-        "tr": "Xiaolongbao (sulu mantı)",
-        "es": "Xiaolongbao (empanadillas con caldo)",
-        "fr": "Xiaolongbao",
-        "it": "Xiaolongbao (ravioli in brodo)",
-        "pt-BR": "Xiaolongbao (dumplings com caldo)",
-        "de": "Xiaolongbao (Suppenteigtaschen)",
-        "nl": "Xiaolongbao (soepdumplings)",
-        "da": "Xiaolongbao (suppedumplings)",
-        "nb": "Xiaolongbao (suppedumplings)",
-        "sv": "Xiaolongbao (soppdumplings)",
-        "fi": "Xiaolongbao (keittonyytit)",
-        "ja": "小籠包",
-        "zh-Hant": "小籠湯包",
-        "th": "เสี่ยวหลงเปา",
-        "vi": "Tiểu long bao",
-        "id": "Pangsit kuah xiaolongbao"
-      },
-      "symbol": "takeoutbag.and.cup.and.straw.fill",
-      "address": "上海市黄浦区黄河路127号",
-      "latitude": 31.23628,
-      "longitude": 121.46647,
-      "family": "basic",
-      "depth": 2.5,
-      "kick": 1.5,
-      "axes": {},
-      "confidence": "medium",
-      "eye": "technique",
-      "notes": {
-        "ko": [
-          "피가 얇지만 질겨서 젓가락으로 들어도 터지지 않고 뜨거운 국물을 가둔다.",
-          "돼지고기 소는 담백하고 순한 편이라 자극 없이 고기 맛이 깔끔하다.",
-          "게살·게장을 섞은 것은 게 향이 진하게 터져 순한 기본 맛에 무게를 더한다."
-        ],
-        "en": [
-          "The skin is thin yet strong, holding the hot soup even when lifted by chopsticks.",
-          "The pork filling is mild and clean, with plain meaty flavor and no sharp seasoning.",
-          "The crab versions burst with deep crab flavor, adding weight to the gentle base."
-        ],
-        "ru": [
-          "Тесто тонкое, но прочное и удерживает горячий бульон, даже когда пельмень поднимают палочками.",
-          "Свиная начинка мягкая и чистая, с простым мясным вкусом без резких приправ.",
-          "Крабовые варианты взрываются глубоким крабовым вкусом и добавляют веса мягкой основе."
-        ],
-        "cs": [
-          "Těsto je tenké, ale pevné a udrží horký vývar i při zvednutí hůlkami.",
-          "Vepřová náplň je mírná a čistá, s prostou masovou chutí bez ostrého dochucení.",
-          "Krabí varianty praskají hlubokou krabí chutí a dodávají jemnému základu váhu."
-        ],
-        "pl": [
-          "Ciasto jest cienkie, a jednak mocne, utrzymuje gorącą zupę nawet podniesione pałeczkami.",
-          "Farsz wieprzowy jest łagodny i czysty, o prostym mięsnym smaku bez ostrych przypraw.",
-          "Wersje z krabem wybuchają głębokim smakiem kraba, dodając wagi łagodnej bazie."
-        ],
-        "el": [
-          "Το φύλλο είναι λεπτό αλλά γερό και κρατά την καυτή σούπα ακόμη κι όταν σηκώνεται με ξυλάκια.",
-          "Η γέμιση χοιρινού είναι ήπια και καθαρή, με απλή γεύση κρέατος χωρίς έντονο καρύκευμα.",
-          "Οι εκδοχές με καβούρι σκάνε με βαθιά γεύση καβουριού και δίνουν βάρος στην ήπια βάση."
-        ],
-        "tr": [
-          "Hamur ince ama sağlam; çubukla kaldırıldığında bile sıcak suyu tutuyor.",
-          "Domuz etli iç harç yumuşak ve temiz; keskin baharat olmadan sade et tadı.",
-          "Yengeçli çeşitler derin yengeç lezzetiyle patlıyor ve yumuşak temele ağırlık katıyor."
-        ],
-        "es": [
-          "La masa es fina pero resistente y retiene el caldo caliente aunque se levante con los palillos.",
-          "El relleno de cerdo es suave y limpio, con un sabor sencillo a carne y sin sazonado agresivo.",
-          "Las versiones de cangrejo estallan con un sabor intenso a cangrejo que da peso a la base suave."
-        ],
-        "fr": [
-          "La pâte est fine mais résistante et retient le bouillon brûlant même soulevée aux baguettes.",
-          "La farce de porc est douce et nette, avec un simple goût de viande, sans assaisonnement agressif.",
-          "Les versions au crabe éclatent d'un goût de crabe profond qui donne du corps à cette base douce."
-        ],
-        "it": [
-          "La sfoglia è sottile ma resistente e trattiene il brodo bollente anche quando la si solleva con le bacchette.",
-          "Il ripieno di maiale è delicato e pulito, con un sapore di carne semplice e senza condimenti aggressivi.",
-          "Le versioni al granchio esplodono di un sapore di granchio intenso, che dà peso alla base delicata."
-        ],
-        "pt-BR": [
-          "A massa é fina, mas resistente, e segura o caldo quente mesmo levantada pelos hashis.",
-          "O recheio de porco é suave e limpo, com sabor simples de carne e sem tempero agressivo.",
-          "As versões de caranguejo estouram com um sabor intenso de caranguejo, dando peso à base suave."
-        ],
-        "de": [
-          "Die Hülle ist dünn und doch stabil und hält die heiße Suppe, selbst wenn man sie mit Stäbchen anhebt.",
-          "Die Schweinefleischfüllung ist mild und klar, mit schlichtem Fleischgeschmack ohne scharfe Würze.",
-          "Die Varianten mit Krabbe platzen vor tiefem Krabbenaroma und geben der sanften Basis Gewicht."
-        ],
-        "nl": [
-          "Het velletje is dun maar sterk en houdt de hete soep vast, ook als je het met stokjes optilt.",
-          "De varkensvulling is mild en zuiver, met een eenvoudige vleessmaak en geen scherpe kruiding.",
-          "De krabversies barsten van de diepe krabsmaak en geven de zachte basis meer gewicht."
-        ],
-        "da": [
-          "Dejen er tynd, men stærk og holder på den varme suppe, selv når du løfter dem med spisepinde.",
-          "Fyldet af svinekød er mildt og rent med enkel kødsmag og ingen skarp krydring.",
-          "Krabbeudgaverne er fulde af dyb krabbesmag og giver den blide base mere tyngde."
-        ],
-        "nb": [
-          "Deigen er tynn, men sterk og holder på den varme suppen selv når du løfter med spisepinner.",
-          "Fyllet av svinekjøtt er mildt og rent, med enkel kjøttsmak og ingen skarp krydring.",
-          "Krabbeversjonene er fulle av dyp krabbesmak og gir den milde basen mer tyngde."
-        ],
-        "sv": [
-          "Degen är tunn men stark och håller den heta soppan även när du lyfter med pinnar.",
-          "Fläskfyllningen är mild och ren, med enkel köttsmak och ingen skarp kryddning.",
-          "Krabbvarianterna är fulla av djup krabbsmak och ger den milda basen mer tyngd."
-        ],
-        "fi": [
-          "Kuori on ohut mutta vahva ja pitää kuuman liemen sisällään, vaikka nyyttiä nostaisi puikoilla.",
-          "Porsastäyte on mieto ja puhdas, yksinkertaisen lihaisa ilman terävää maustusta.",
-          "Rapuversiot ovat täynnä syvää ravun makua ja tuovat lempeään pohjaan painoa."
-        ],
-        "ja": [
-          "皮は薄いが丈夫で、箸で持ち上げても熱いスープをしっかり包む。",
-          "豚肉の餡は穏やかですっきりし、尖った味付けのない素直な肉の味。",
-          "カニ入りは濃いカニの味があふれ、穏やかな土台に重みを加える。"
-        ],
-        "zh-Hans": [
-          "皮薄却有韧劲，用筷子夹起来也兜得住热汤。",
-          "猪肉馅温和干净，是朴素的肉味，没有冲的调味。",
-          "蟹粉款一咬就涌出浓郁蟹味，为清淡的底子添了分量。"
-        ],
-        "zh-Hant": [
-          "皮薄卻有韌性，用筷子夾起也兜得住滾燙湯汁。",
-          "豬肉餡溫和乾淨，是單純的肉味，沒有尖銳調味。",
-          "蟹粉口味一咬就是濃厚蟹香，替清淡的底子增添份量。"
-        ],
-        "th": [
-          "แป้งบางแต่เหนียว ใช้ตะเกียบคีบขึ้นมาน้ำซุปร้อนก็ไม่รั่ว",
-          "ไส้หมูรสอ่อนและสะอาด ได้รสเนื้อเรียบๆ ไม่ปรุงจัด",
-          "แบบไส้ปูให้รสปูเข้มข้นทะลักออกมา เพิ่มน้ำหนักให้พื้นรสที่นุ่มนวล"
-        ],
-        "vi": [
-          "Vỏ mỏng nhưng dai, giữ được nước súp nóng ngay cả khi nhấc lên bằng đũa.",
-          "Nhân thịt heo dịu và sạch vị, vị thịt mộc, không nêm gắt.",
-          "Các loại nhân cua bùng vị cua đậm, tăng độ nặng cho nền vị nhẹ."
-        ],
-        "id": [
-          "Kulitnya tipis tetapi kuat, tetap menahan kuah panas meski diangkat dengan sumpit.",
-          "Isian babinya lembut dan bersih, dengan rasa daging yang polos tanpa bumbu tajam.",
-          "Versi kepitingnya meledak dengan rasa kepiting yang dalam, menambah bobot pada dasar yang lembut."
-        ]
-      },
-      "signature": {
-        "zh-Hans": "纯蟹粉汤包",
-        "en": "Pure crab soup dumplings",
-        "ko": "게살 탕바오",
-        "ru": "Сяолунбао с одним крабом",
-        "cs": "Knedlíčky s vývarem a čistým krabím masem",
-        "pl": "Pierożki z zupą z samym krabem",
-        "el": "Ντάμπλινγκ σούπας μόνο με καβούρι",
-        "tr": "Saf yengeçli sulu mantı",
-        "es": "Empanadillas con caldo de cangrejo",
-        "fr": "Raviolis à soupe au crabe",
-        "it": "Ravioli in brodo di solo granchio",
-        "pt-BR": "Dumplings com caldo de caranguejo puro",
-        "de": "Suppenteigtaschen mit reiner Krabbe",
-        "nl": "Soepdumplings met puur krab",
-        "da": "Suppedumplings med ren krabbe",
-        "nb": "Suppedumplings med ren krabbe",
-        "sv": "Soppdumplings med ren krabba",
-        "fi": "Puhtaat rapukeittonyytit",
-        "ja": "純蟹粉の小籠包",
-        "zh-Hant": "純蟹粉湯包",
-        "th": "เสี่ยวหลงเปาไส้ปูล้วน",
-        "vi": "Tiểu long bao nhân cua nguyên chất",
-        "id": "Pangsit kuah kepiting murni"
-      },
-      "sources": [
-        "https://www.smartshanghai.com/venue/22056/jia_jia_tang_bao_Huanghe_lu",
-        "https://tinyurbankitchen.com/jia-jia-tang-bao-shanghai-china/",
-        "https://www.afar.com/places/jia-jia-tang-bao-shanghai",
-        "https://www.hungryonion.org/t/shanghai-jia-jia-tang-bao-xiao-long-bao-specialist/45567"
-      ]
-    },
-    {
       "id": "shanghai-lao-zheng-xing",
       "language": "zh-Hans",
       "name": {
@@ -287,126 +70,126 @@
       "latitude": 31.23513,
       "longitude": 121.47564,
       "family": "basic",
-      "depth": 3.5,
-      "kick": 2.0,
+      "depth": 3.0,
+      "kick": 2.5,
       "axes": {},
       "confidence": "medium",
       "eye": "harmony",
       "notes": {
-        "ko": [
-          "간장과 설탕을 함께 쓰는 상하이식이라 달고 짭짤한 맛이 진하게 배어 있다.",
-          "민물새우 볶음은 껍질이 바삭하고 살이 탱글하며 짭조름한 단맛이 돈다.",
-          "술지게미 소스 조기처럼 가볍게 새콤한 요리가 무거운 맛 사이를 풀어 준다."
-        ],
         "en": [
-          "Shanghai-style cooking with soy and sugar together leaves a deep sweet-savory glaze.",
-          "The fried river shrimp have crisp shells, bouncy flesh and a briny sweetness.",
-          "Lighter, mildly sour dishes like yellow croaker in wine-lees sauce ease the richer ones."
+          "Yellow croaker fillet in wine-lees sauce is velvety, under a light, mildly sour glaze.",
+          "The stir-fried river shrimp have crisp shells, bouncy flesh and a briny-sweet sauce.",
+          "Plates are neatly presented, though the seasoning can lean salty."
         ],
-        "ru": [
-          "По-шанхайски соевый соус и сахар идут вместе и оставляют глубокую сладко-солёную глазурь.",
-          "У жареных речных креветок хрустящий панцирь, упругое мясо и солоновато-сладкий вкус.",
-          "Более лёгкие кисловатые блюда, например жёлтый горбыль в соусе из винной барды, смягчают насыщенные."
-        ],
-        "cs": [
-          "Šanghajská kuchyně spojuje sóju s cukrem a zanechává hlubokou sladkoslanou glazuru.",
-          "Smažené říční krevety mají křupavé krunýře, pružné maso a slanou sladkost.",
-          "Lehčí, mírně kyselá jídla jako žlutý krokan v omáčce z vinných kalů vyvažují ta těžší."
-        ],
-        "pl": [
-          "Szanghajska kuchnia łączy sos sojowy z cukrem i zostawia głęboką słodko-wytrawną glazurę.",
-          "Smażone krewetki rzeczne mają chrupiące pancerzyki, sprężyste mięso i słonawą słodycz.",
-          "Lżejsze, lekko kwaśne dania, jak żółty kulbak w sosie z osadu winnego, równoważą te cięższe."
-        ],
-        "el": [
-          "Η μαγειρική της Σαγκάης, με σόγια και ζάχαρη μαζί, αφήνει ένα βαθύ γλυκοαλμυρό γλάσο.",
-          "Οι τηγανητές γαρίδες ποταμού έχουν τραγανό κέλυφος, ελαστική σάρκα και αλμυρή γλύκα.",
-          "Πιο ελαφριά, ήπια ξινά πιάτα, όπως η κιτρινούλα σε σάλτσα από υπολείμματα κρασιού, μαλακώνουν τα πιο πλούσια."
-        ],
-        "tr": [
-          "Soya ve şekeri birlikte kullanan Şanghay usulü mutfak, derin bir tatlı-tuzlu sır bırakıyor.",
-          "Kızarmış nehir karideslerinin kabuğu çıtır, eti esnek; deniz tuzluluğunda bir tatlılığı var.",
-          "Şarap tortulu soslu sarı balık gibi daha hafif, hafif ekşi tabaklar ağır olanları dengeliyor."
-        ],
-        "es": [
-          "La cocina de Shanghái, que usa soja y azúcar a la vez, deja un glaseado profundo, dulce y salado.",
-          "Las gambas de río fritas tienen la cáscara crujiente, la carne firme y un dulzor salino.",
-          "Platos más ligeros y levemente ácidos, como la corvina amarilla en salsa de lías de vino, alivian a los más contundentes."
-        ],
-        "fr": [
-          "La cuisine de Shanghai associe soja et sucre, laissant un laquage sucré-salé profond.",
-          "Les crevettes d'eau douce frites ont une carapace croustillante, une chair rebondie et une douceur iodée.",
-          "Des plats plus légers et doucement acidulés, comme le poisson jaune à la sauce de lie de vin, soulagent les plus riches."
-        ],
-        "it": [
-          "La cucina di Shanghai, con soia e zucchero insieme, lascia una glassa profonda, dolce e sapida.",
-          "I gamberi di fiume fritti hanno il guscio croccante, la polpa soda e una dolcezza salmastra.",
-          "Piatti più leggeri e appena acidi, come la corvina gialla in salsa di feccia di vino, alleggeriscono quelli più ricchi."
-        ],
-        "pt-BR": [
-          "A cozinha de Xangai usa shoyu e açúcar juntos, o que deixa um glaceado doce e salgado intenso.",
-          "Os camarões de rio fritos têm casca crocante, carne firme e um doce salgadinho.",
-          "Pratos mais leves e levemente ácidos, como a corvina-amarela no molho de borra de vinho, aliviam os mais ricos."
-        ],
-        "de": [
-          "Die Shanghaier Küche mit Soja und Zucker zusammen hinterlässt eine tiefe, süß-würzige Glasur.",
-          "Die frittierten Flussgarnelen haben knusprige Schalen, festes Fleisch und eine salzige Süße.",
-          "Leichtere, mild säuerliche Gerichte wie Gelber Umberfisch in Weintrester-Sauce lockern die gehaltvolleren auf."
-        ],
-        "nl": [
-          "De Shanghainese keuken met soja en suiker samen laat een diep, zoet-hartig glazuur achter.",
-          "De gebakken riviergarnalen hebben een krokante schaal, veerkrachtig vlees en een ziltige zoetheid.",
-          "Lichtere, mild zure gerechten zoals gele ombervis in saus van wijnmoer verlichten de rijkere."
-        ],
-        "da": [
-          "Shanghai-køkkenets brug af soja og sukker sammen efterlader en dyb sød-salt glasering.",
-          "De stegte flodrejer har sprøde skaller, spændstigt kød og en saltvandssød smag.",
-          "Lettere, mildt syrlige retter som gul trommefisk i sauce af vinbærme letter de fyldigere."
-        ],
-        "nb": [
-          "Shanghai-kjøkkenet bruker soya og sukker sammen og etterlater en dyp, søtsalt glasur.",
-          "De stekte elverekene har sprø skall, spenstig kjøtt og en saltvannssøt smak.",
-          "Lettere, mildt syrlige retter som gul trommefisk i saus av vinbærme letter de fyldigere."
-        ],
-        "sv": [
-          "Shanghaiköket använder soja och socker tillsammans och lämnar en djup, sötsalt glaze.",
-          "De stekta flodräkorna har krispiga skal, spänstigt kött och en havssälta med sötma.",
-          "Lättare, milt syrliga rätter som gul trumfisk i sås av vinjäst lättar upp de fylligare."
-        ],
-        "fi": [
-          "Shanghailainen tapa käyttää soijaa ja sokeria yhdessä jättää syvän, makean suolaisen lasituksen.",
-          "Paistetuissa jokikatkaravuissa on rapea kuori, kimmoisa liha ja suolaisen meren makeus.",
-          "Kevyemmät, miedosti happamat ruoat, kuten keltakurnukala viinisakkakastikkeessa, keventävät täyteläisempiä."
+        "ko": [
+          "술지게미 소스를 끼얹은 조기살은 매끄럽게 부드럽고, 가볍고 은은하게 새콤한 소스가 감싼다.",
+          "민물새우 볶음은 껍질이 바삭하고 살이 탱글하며, 소스는 짭짤하면서 달다.",
+          "담음새는 정갈하지만 간이 짠 쪽으로 기울 때가 있다."
         ],
         "ja": [
-          "醤油と砂糖を合わせる上海料理らしく、甘辛く深い照りが残る。",
-          "川エビの油爆げは殻がカリッとして、身はぷりぷり、潮の香りのある甘み。",
-          "黄魚の糟溜（酒粕あんかけ）のような軽く穏やかな酸味の料理が、濃い料理を和らげる。"
+          "イシモチの酒粕ソースは身がなめらかで、軽くほのかに酸味のあるあんをまとう。",
+          "川エビの炒めは殻がカリッと、身はぷりっとして、甘じょっぱいソースが絡む。",
+          "盛り付けは丁寧だが、味付けは塩気が強めに出ることがある。"
         ],
         "zh-Hans": [
-          "本帮菜酱油和糖并用，留下浓油赤酱的咸甜光泽。",
-          "油爆虾壳脆肉弹，带着河鲜的鲜甜。",
-          "糟熘黄鱼这类清淡微酸的菜，能缓和浓重的菜。"
+          "糟溜黄鱼片鲜嫩如脂，芡汁清爽，带着淡淡的酸香。",
+          "油爆河虾壳脆肉弹，酱汁咸中带甜。",
+          "摆盘讲究，不过口味有时偏咸。"
         ],
         "zh-Hant": [
-          "醬油與糖並用的上海做法，留下深沉的甜鹹醬色。",
-          "油爆河蝦殼脆肉彈，帶著鮮甜。",
-          "糟溜黃魚這類清淡微酸的菜，能緩和較濃的菜色。"
+          "糟溜黃魚片鮮嫩如脂，芡汁清爽，帶著淡淡的酸香。",
+          "油爆河蝦殼脆肉彈，醬汁鹹中帶甜。",
+          "擺盤講究，不過口味有時偏鹹。"
         ],
         "th": [
-          "อาหารเซี่ยงไฮ้ที่ใช้ซีอิ๊วกับน้ำตาลคู่กัน ทิ้งซอสเคลือบหวานเค็มเข้มข้นไว้",
-          "กุ้งแม่น้ำผัดเปลือกกรอบ เนื้อเด้ง มีความหวานเค็มแบบทะเล",
-          "จานที่เบาและเปรี้ยวอ่อนๆ อย่างปลาจวดเหลืองในซอสกากเหล้า ช่วยพักจากจานที่หนักกว่า"
+          "ปลาจวดเหลืองในซอสกากเหล้ามีเนื้อนุ่มเนียน เคลือบด้วยซอสบางเบาที่เปรี้ยวอ่อนๆ",
+          "กุ้งแม่น้ำผัดมีเปลือกกรอบ เนื้อเด้ง และซอสรสเค็มอมหวาน",
+          "จัดจานอย่างประณีต แต่บางครั้งรสชาติออกเค็ม"
         ],
         "vi": [
-          "Lối nấu Thượng Hải dùng nước tương và đường cùng nhau, để lại lớp sốt ngọt mặn sâu.",
-          "Tôm sông chiên có vỏ giòn, thịt dai và vị ngọt mặn mòi.",
-          "Các món nhẹ, chua dịu như cá đù vàng sốt bã rượu giúp đỡ ngấy cho các món đậm."
+          "Phi lê cá đù vàng sốt bã rượu mềm mượt, phủ lớp sốt nhẹ, thoang thoảng vị chua.",
+          "Tôm sông xào có vỏ giòn, thịt săn chắc và nước sốt mặn ngọt.",
+          "Món ăn được bày biện chỉn chu, dù đôi khi nêm hơi mặn."
         ],
         "id": [
-          "Masakan gaya Shanghai dengan kecap dan gula bersamaan meninggalkan lapisan manis gurih yang dalam.",
-          "Udang sungai gorengnya berkulit renyah, berdaging kenyal, dengan manis yang sedikit asin.",
-          "Hidangan yang lebih ringan dan sedikit asam, seperti ikan croaker kuning dalam saus ampas arak, meredakan hidangan yang lebih berat."
+          "Fillet ikan kuning dalam saus ampas arak terasa lembut, berbalut saus ringan yang sedikit asam.",
+          "Udang sungai tumisnya bercangkang renyah, berdaging kenyal, dengan saus asin manis.",
+          "Penyajiannya rapi, meski bumbunya kadang cenderung asin."
+        ],
+        "es": [
+          "El filete de corvina amarilla en salsa de lías de vino es aterciopelado, bajo un glaseado ligero y suavemente ácido.",
+          "Las gambas de río salteadas tienen cáscara crujiente, carne elástica y una salsa salada y dulce.",
+          "Los platos se presentan con cuidado, aunque la sazón a veces tira a salada."
+        ],
+        "fr": [
+          "Le filet de courbine jaune à la sauce de lie de vin est velouté, sous un nappage léger et légèrement acidulé.",
+          "Les crevettes de rivière sautées ont une carapace croustillante, une chair rebondie et une sauce sucrée-salée.",
+          "Les assiettes sont soignées, même si l'assaisonnement penche parfois vers le salé."
+        ],
+        "it": [
+          "Il filetto di ombrina gialla in salsa di feccia di vino è vellutato, sotto una glassa leggera e appena acidula.",
+          "I gamberi di fiume saltati hanno guscio croccante, polpa elastica e una salsa sapida e dolce.",
+          "I piatti sono presentati con cura, anche se il condimento a volte tende al salato."
+        ],
+        "pt-BR": [
+          "O filé de corvina-amarela no molho de borra de vinho é aveludado, sob uma cobertura leve e levemente ácida.",
+          "Os camarões de rio salteados têm casca crocante, carne elástica e um molho salgado e adocicado.",
+          "Os pratos são bem apresentados, embora o tempero às vezes puxe para o salgado."
+        ],
+        "de": [
+          "Das Filet vom Gelben Umberfisch in Weintrestersauce ist samtig, unter einer leichten, mild säuerlichen Glasur.",
+          "Die gebratenen Flussgarnelen haben knusprige Schalen, federndes Fleisch und eine salzig-süße Sauce.",
+          "Die Teller sind sorgfältig angerichtet, die Würzung fällt aber manchmal salzig aus."
+        ],
+        "ru": [
+          "Филе жёлтого горбыля в соусе из винного осадка бархатистое, под лёгкой, слегка кисловатой глазурью.",
+          "У жареных речных креветок хрустящий панцирь, упругое мясо и солоновато-сладкий соус.",
+          "Подача аккуратная, хотя порой блюда солоноваты."
+        ],
+        "cs": [
+          "Filet ze žlutého smuhoně v omáčce z vinných kalů je sametový, pod lehkou, jemně nakyslou glazurou.",
+          "Restované říční krevety mají křupavé krunýře, pružné maso a slanosladkou omáčku.",
+          "Talíře jsou pečlivě naservírované, i když dochucení bývá někdy slanější."
+        ],
+        "pl": [
+          "Filet z żółtego kulbina w sosie z osadu winnego jest aksamitny, pod lekką, delikatnie kwaskową glazurą.",
+          "Smażone krewetki rzeczne mają chrupiące pancerzyki, sprężyste mięso i słono-słodki sos.",
+          "Dania są starannie podane, choć przyprawienie bywa zbyt słone."
+        ],
+        "el": [
+          "Το φιλέτο κίτρινης μυλοκοπής σε σάλτσα από κατακάθι κρασιού είναι βελούδινο, κάτω από ένα ελαφρύ, απαλά ξινό γλάσο.",
+          "Οι σοταρισμένες γαρίδες ποταμού έχουν τραγανό κέλυφος, ελαστική σάρκα και αλμυρόγλυκη σάλτσα.",
+          "Τα πιάτα σερβίρονται προσεγμένα, αν και το αλάτι μερικές φορές περισσεύει."
+        ],
+        "tr": [
+          "Şarap tortusu soslu sarı minekop filetosu kadifemsi; üzerinde hafif, belli belirsiz ekşi bir sos var.",
+          "Sotelenmiş nehir karidesinin kabuğu çıtır, eti esnek, sosu tuzlu ve tatlı.",
+          "Tabaklar özenle sunuluyor, ama tuz bazen fazla kaçabiliyor."
+        ],
+        "nl": [
+          "De filet van gele ombervis in wijndroessaus is fluweelzacht, onder een lichte, mild zure glazuur.",
+          "De gewokte rivierengarnalen hebben knapperige schalen, verend vlees en een zoutzoete saus.",
+          "De borden zijn verzorgd opgemaakt, al valt de kruiding soms aan de zoute kant uit."
+        ],
+        "da": [
+          "Fileten af gul trommefisk i sauce af vinbærme er fløjlsblød under en let, mildt syrlig glace.",
+          "De stegte flodrejer har sprøde skaller, spændstigt kød og en salt-sød sauce.",
+          "Anretningen er omhyggelig, men krydringen kan trække i den salte retning."
+        ],
+        "nb": [
+          "Fileten av gul trommefisk i saus av vinberme er fløyelsmyk under en lett, mildt syrlig glasur.",
+          "De stekte elvrekene har sprø skall, spenstig kjøtt og en salt-søt saus.",
+          "Rettene er pent anrettet, men krydringen kan bli i salteste laget."
+        ],
+        "sv": [
+          "Filén av gul trumfisk i sås på vindrägg är sammetslen under en lätt, milt syrlig glasyr.",
+          "De wokade flodräkorna har krispiga skal, spänstigt kött och en salt-söt sås.",
+          "Tallrikarna är omsorgsfullt upplagda, men kryddningen kan dra åt det salta hållet."
+        ],
+        "fi": [
+          "Keltarummunkalafilee viinisakkakastikkeessa on samettinen, kevyen ja miedosti hapokkaan kuorrutteen alla.",
+          "Paistetuissa jokikatkaravuissa on rapea kuori, kimmoisa liha ja suolaisenmakea kastike.",
+          "Annokset on aseteltu huolella, mutta maustus voi kallistua suolaiseen."
         ]
       },
       "signature": {
@@ -436,7 +219,8 @@
       },
       "sources": [
         "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/lao-zheng-xing-huangpu",
-        "https://m.thepaper.cn/baijiahao_16056464"
+        "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/lao-zheng-xing-huangpu",
+        "https://www.smartshanghai.com/articles/dining/shanghais-century-old-restaurants"
       ]
     },
     {
