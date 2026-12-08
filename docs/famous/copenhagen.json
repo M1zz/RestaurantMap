@@ -70,157 +70,160 @@
       "latitude": 55.682815,
       "longitude": 12.576023,
       "family": "seafood",
-      "depth": 3.5,
-      "kick": 3.5,
-      "axes": {},
-      "confidence": "medium",
+      "depth": 3.0,
+      "kick": 2.5,
+      "axes": {
+        "aging": 4.0
+      },
+      "confidence": "low",
       "eye": "harmony",
       "notes": {
         "ko": [
-          "식초·향신료에 절인 청어가 중심이라 새콤짭짤한 맛이 앞에 선다.",
-          "카레·후추·머스터드처럼 절임마다 양념이 달라 고르는 재미가 있다.",
-          "크렘 프레슈·삶은 달걀·호밀빵이 짠맛과 산미를 부드럽게 눌러 준다."
+          "갓 만든 스뫼레브뢰와 함께 오래 숙성한 청어를 낸다.",
+          "그라블락스는 맛이 깨끗하고 기름기가 알맞으며 식감과 맛이 잘 어울린다.",
+          "곁들이는 호밀빵은 단단하면서도 촉촉하다."
         ],
         "en": [
-          "Herring cured in vinegar and spices leads, so tangy and salty notes come first.",
-          "Each cure, from curry to pepper to mustard, brings its own seasoning.",
-          "Crème fraîche, soft egg and rye bread soften the salt and acidity."
-        ],
-        "ru": [
-          "Главная здесь сельдь в уксусе и специях, поэтому первыми приходят кислые и солёные ноты.",
-          "Каждый посол, от карри до перца и горчицы, приносит свои приправы.",
-          "Крем-фреш, яйцо всмятку и ржаной хлеб смягчают соль и кислоту."
-        ],
-        "cs": [
-          "Vede sleď naložený v octě a koření, takže první přichází kyselost a slanost.",
-          "Každé naložení, od kari přes pepř po hořčici, nese vlastní dochucení.",
-          "Crème fraîche, měkké vejce a žitný chléb zjemní slanost a kyselost."
-        ],
-        "pl": [
-          "Prowadzi śledź marynowany w occie i przyprawach, więc najpierw czuć kwaskowość i słoność.",
-          "Każda marynata, od curry przez pieprz po musztardę, wnosi własne przyprawy.",
-          "Crème fraîche, jajko na miękko i chleb żytni łagodzą sól i kwasowość."
-        ],
-        "el": [
-          "Πρωταγωνιστεί η ρέγγα ωριμασμένη σε ξίδι και μπαχαρικά, έτσι πρώτα έρχονται οι ξινές και αλμυρές νότες.",
-          "Κάθε εκδοχή, από κάρι ως πιπέρι και μουστάρδα, φέρνει το δικό της καρύκευμα.",
-          "Η κρεμ φρες, το μελάτο αυγό και το ψωμί σίκαλης μαλακώνουν το αλάτι και την οξύτητα."
-        ],
-        "tr": [
-          "Sirke ve baharatla kürlenmiş ringa balığı başrolde, bu yüzden önce ekşi ve tuzlu notalar geliyor.",
-          "Köriliden karabiberliye, hardallıya kadar her kür kendi baharatını getiriyor.",
-          "Crème fraîche, rafadan yumurta ve çavdar ekmeği tuzu ve ekşiliği yumuşatıyor."
-        ],
-        "es": [
-          "Manda el arenque curado en vinagre y especias, así que las notas ácidas y saladas llegan primero.",
-          "Cada curado, del curry a la pimienta o la mostaza, aporta su propio aliño.",
-          "La crème fraîche, el huevo tierno y el pan de centeno suavizan la sal y la acidez."
-        ],
-        "fr": [
-          "Le hareng mariné au vinaigre et aux épices domine, si bien que l'acidulé et le salé arrivent en premier.",
-          "Chaque marinade, du curry au poivre en passant par la moutarde, apporte son propre assaisonnement.",
-          "Crème fraîche, œuf mollet et pain de seigle adoucissent le sel et l'acidité."
-        ],
-        "it": [
-          "Protagonista è l'aringa marinata in aceto e spezie, quindi arrivano prima le note acidule e salate.",
-          "Ogni marinatura, dal curry al pepe alla senape, ha il suo condimento.",
-          "Crème fraîche, uovo morbido e pane di segale ammorbidiscono sale e acidità."
-        ],
-        "pt-BR": [
-          "O arenque curado em vinagre e especiarias é o protagonista, então o ácido e o salgado vêm primeiro.",
-          "Cada cura, de curry a pimenta-do-reino e mostarda, traz seu próprio tempero.",
-          "Crème fraîche, ovo cozido mole e pão de centeio suavizam o sal e a acidez."
-        ],
-        "de": [
-          "Im Mittelpunkt steht in Essig und Gewürzen eingelegter Hering, daher kommen säuerliche und salzige Noten zuerst.",
-          "Jede Marinade, von Curry über Pfeffer bis Senf, bringt ihre eigene Würze.",
-          "Crème fraîche, weiches Ei und Roggenbrot mildern Salz und Säure."
-        ],
-        "nl": [
-          "Haring ingelegd in azijn en specerijen voert de boventoon, dus zuur en zout komen eerst.",
-          "Elke inleg, van kerrie tot peper tot mosterd, brengt zijn eigen kruiding.",
-          "Crème fraîche, zacht ei en roggebrood verzachten het zout en het zuur."
-        ],
-        "da": [
-          "Sild, der er marineret i eddike og krydderier, fører an, så syre og salt kommer først.",
-          "Hver marinade, fra karry til peber til sennep, bringer sin egen krydring.",
-          "Creme fraiche, blødkogt æg og rugbrød blødgør saltet og syren."
-        ],
-        "nb": [
-          "Sild nedlagt i eddik og krydder leder an, så syrlig og salt kommer først.",
-          "Hver nedlegging, fra karri til pepper til sennep, har sin egen krydring.",
-          "Crème fraîche, bløtkokt egg og rugbrød myker opp saltet og syren."
-        ],
-        "sv": [
-          "Sill inlagd i ättika och kryddor leder, så syrligt och salt kommer först.",
-          "Varje inläggning, från curry till peppar till senap, har sin egen kryddning.",
-          "Crème fraiche, löskokt ägg och rågbröd mildrar sältan och syran."
-        ],
-        "fi": [
-          "Etikkaan ja mausteisiin säilötty silli on pääosassa, joten kirpeä ja suolainen tulevat ensin.",
-          "Jokainen säilöntä, currysta pippuriin ja sinappiin, tuo oman maustuksensa.",
-          "Ranskankerma, pehmeäksi keitetty kananmuna ja ruisleipä pehmentävät suolaa ja happamuutta."
+          "Long-matured herring is served alongside freshly made smørrebrød.",
+          "The gravlax tastes clean and fine with good richness, its texture and flavour in harmony.",
+          "The rye bread on the side is firm yet moist."
         ],
         "ja": [
-          "酢と香辛料で漬けたニシンが中心なので、まず酸味と塩気が来る。",
-          "カレー、胡椒、マスタードなど、漬け方ごとに味付けが違う。",
-          "クレームフレッシュ、半熟卵、ライ麦パンが塩気と酸味を和らげる。"
+          "作りたてのスモーブローとともに、長く熟成させたニシンを出す。",
+          "グラブラックスは味がすっきりと上品で脂ものり、食感と味が調和している。",
+          "添えられるライ麦パンは、しっかりしていながらしっとりしている。"
         ],
         "zh-Hans": [
-          "以醋和香料腌制的鲱鱼为主，酸和咸最先到来。",
-          "从咖喱到胡椒到芥末，每种腌法各有调味。",
-          "法式酸奶油、半熟蛋和黑麦面包缓和了咸和酸。"
+          "这里供应现做的开放式三明治，也有长期熟成的鲱鱼。",
+          "腌三文鱼味道干净细致，油脂恰到好处，口感与味道和谐。",
+          "配的黑麦面包紧实又湿润。"
         ],
         "zh-Hant": [
-          "以醋和香料醃漬的鯡魚為主，酸味和鹹味先到。",
-          "咖哩、胡椒、芥末等每種醃法都有各自的調味。",
-          "法式酸奶油、半熟蛋和黑麥麵包能緩和鹹味和酸味。"
+          "這裡供應現做的開放式三明治，也有長期熟成的鯡魚。",
+          "醃鮭魚味道乾淨細緻，油脂恰到好處，口感與味道和諧。",
+          "搭配的黑麥麵包紮實又濕潤。"
         ],
         "th": [
-          "ปลาเฮร์ริงหมักน้ำส้มสายชูและเครื่องเทศเป็นตัวนำ รสเปรี้ยวและเค็มจึงมาก่อน",
-          "แต่ละสูตรหมัก ตั้งแต่กะหรี่ พริกไทย ไปจนถึงมัสตาร์ด ให้รสปรุงต่างกัน",
-          "ครีมเฟรช ไข่ต้มยางมะตูม และขนมปังไรย์ ช่วยลดความเค็มและเปรี้ยวลง"
+          "เสิร์ฟปลาเฮร์ริงที่หมักบ่มมานานคู่กับสเมอร์เรอเบรอที่ทำสดใหม่",
+          "แกรฟแลกซ์รสสะอาดละเอียด มีไขมันพอดี เนื้อสัมผัสกับรสเข้ากันดี",
+          "ขนมปังไรย์ที่เสิร์ฟคู่กันแน่นแต่ยังชุ่มชื้น"
         ],
         "vi": [
-          "Cá trích ngâm giấm và gia vị dẫn đầu nên vị chua và mặn đến trước tiên.",
-          "Mỗi kiểu ngâm, từ cà ri đến tiêu đến mù tạt, mang cách nêm riêng.",
-          "Crème fraîche, trứng lòng đào và bánh mì lúa mạch đen làm dịu vị mặn và chua."
+          "Cá trích ủ lâu được dọn cùng smørrebrød làm tươi.",
+          "Cá hồi gravlax vị sạch, thanh, béo vừa phải, kết cấu và hương vị hài hòa.",
+          "Bánh mì lúa mạch đen ăn kèm chắc mà vẫn ẩm."
         ],
         "id": [
-          "Ikan haring yang diawetkan dalam cuka dan rempah memimpin, jadi rasa asam dan asin datang lebih dulu.",
-          "Setiap rendaman, dari kari hingga lada dan mustard, membawa bumbunya sendiri.",
-          "Crème fraîche, telur setengah matang, dan roti gandum hitam melunakkan asin dan asamnya."
+          "Ikan haring yang dimatangkan lama disajikan bersama smørrebrød yang baru dibuat.",
+          "Gravlaks-nya berasa bersih dan halus dengan lemak yang pas, tekstur dan rasanya selaras.",
+          "Roti gandum hitam pendampingnya padat namun tetap lembap."
+        ],
+        "es": [
+          "Sirven arenque de larga maduración junto a smørrebrød recién hecho.",
+          "El gravlax sabe limpio y fino, con buena grasa, y textura y sabor van en armonía.",
+          "El pan de centeno que lo acompaña es firme pero jugoso."
+        ],
+        "fr": [
+          "Le hareng longuement maturé est servi avec des smørrebrød faits minute.",
+          "Le gravlax a un goût net et fin, avec un bon gras, texture et saveur en harmonie.",
+          "Le pain de seigle qui l'accompagne est ferme tout en restant moelleux."
+        ],
+        "it": [
+          "L'aringa a lunga maturazione si serve insieme a smørrebrød appena preparati.",
+          "Il gravlax ha un gusto pulito e fine, con la giusta grassezza, consistenza e sapore in armonia.",
+          "Il pane di segale di accompagnamento è compatto ma umido."
+        ],
+        "pt-BR": [
+          "O arenque de longa maturação vem ao lado de smørrebrød feito na hora.",
+          "O gravlax tem sabor limpo e delicado, com boa gordura, e textura e sabor em harmonia.",
+          "O pão de centeio que acompanha é firme, mas úmido."
+        ],
+        "de": [
+          "Lange gereifter Hering kommt neben frisch belegtem Smørrebrød auf den Tisch.",
+          "Der Gravad Lachs schmeckt rein und fein, mit gutem Fett, Konsistenz und Geschmack im Einklang.",
+          "Das Roggenbrot dazu ist fest und trotzdem saftig."
+        ],
+        "ru": [
+          "Сельдь долгого созревания подают вместе со свежеприготовленными смёрребрёдами.",
+          "Гравлакс чистого, тонкого вкуса, в меру жирный, текстура и вкус в гармонии.",
+          "Ржаной хлеб к нему плотный, но сочный."
+        ],
+        "cs": [
+          "Dlouho zrající sleď se podává spolu s čerstvě připraveným smørrebrødem.",
+          "Gravlax chutná čistě a jemně, s dobrou tučností, textura i chuť jsou v souladu.",
+          "Žitný chléb k tomu je pevný, a přesto vláčný."
+        ],
+        "pl": [
+          "Długo dojrzewający śledź podawany jest obok świeżo przygotowanych smørrebrød.",
+          "Gravlax ma czysty, delikatny smak i dobrą tłustość, a tekstura i smak są w harmonii.",
+          "Podawany obok chleb żytni jest zwarty, a mimo to wilgotny."
+        ],
+        "el": [
+          "Η ρέγγα μακράς ωρίμανσης σερβίρεται μαζί με φρεσκοφτιαγμένο smørrebrød.",
+          "Το γκράβλαξ έχει καθαρή, λεπτή γεύση με σωστό λίπος, και υφή και γεύση δένουν αρμονικά.",
+          "Το ψωμί σίκαλης που το συνοδεύει είναι σφιχτό αλλά υγρό."
+        ],
+        "tr": [
+          "Uzun süre olgunlaştırılmış ringa, taze hazırlanmış smørrebrød ile birlikte geliyor.",
+          "Gravlaks temiz ve ince tatlı, yağı yerinde; dokusu ile tadı uyum içinde.",
+          "Yanındaki çavdar ekmeği sıkı ama nemli."
+        ],
+        "nl": [
+          "Lang gerijpte haring wordt geserveerd naast vers belegd smørrebrød.",
+          "De gravlax smaakt zuiver en fijn, met goed vet, en textuur en smaak zijn in balans.",
+          "Het roggebrood erbij is stevig en toch sappig."
+        ],
+        "da": [
+          "Langtidsmodnet sild serveres side om side med friskmurede smørrebrød.",
+          "Gravad laksen er ren og fin i smagen med god fedme, og konsistens og smag går i ét.",
+          "Rugbrødet til er fast, men alligevel saftigt."
+        ],
+        "nb": [
+          "Langtidsmodnet sild serveres side om side med nysmurt smørbrød.",
+          "Gravlaksen smaker rent og fint med god fett, og konsistens og smak er i harmoni.",
+          "Rugbrødet ved siden av er fast, men likevel saftig."
+        ],
+        "sv": [
+          "Långlagrad sill serveras bredvid nybredda smørrebrød.",
+          "Gravlaxen smakar rent och fint med lagom fett, och konsistens och smak är i harmoni.",
+          "Rågbrödet till är fast men ändå saftigt."
+        ],
+        "fi": [
+          "Pitkään kypsytettyä silliä tarjotaan vastatehtyjen smørrebrødien rinnalla.",
+          "Graavilohi maistuu puhtaalta ja hienolta, rasvaa on sopivasti, ja rakenne ja maku ovat sopusoinnussa.",
+          "Kylkeen tuleva ruisleipä on tiivistä mutta mehevää."
         ]
       },
       "signature": {
-        "da": "Karrysild og dagens sildetallerken",
-        "en": "Curry herring and the daily herring plate",
-        "ko": "카레 청어·오늘의 청어 모둠",
-        "ru": "Сельдь с карри и дневная тарелка сельди",
-        "cs": "Sleď na kari a denní sleďový talíř",
-        "pl": "Śledź w curry i talerz śledzi dnia",
-        "el": "Ρέγγα με κάρι και η πιατέλα ρέγγας της ημέρας",
-        "tr": "Körili ringa ve günün ringa tabağı",
-        "es": "Arenque al curry y surtido de arenques del día",
-        "fr": "Hareng au curry et assiette de harengs du jour",
-        "it": "Aringa al curry e piatto di aringhe del giorno",
-        "pt-BR": "Arenque ao curry e o prato de arenques do dia",
-        "de": "Curryhering und der Heringsteller des Tages",
-        "nl": "Kerrieharing en de haringschotel van de dag",
-        "nb": "Karrisild og dagens sildetallerken",
-        "sv": "Currysill och dagens silltallrik",
-        "fi": "Currysilli ja päivän sillilautanen",
-        "ja": "カレー漬けニシンと日替わりニシンの盛り合わせ",
-        "zh-Hans": "咖喱鲱鱼·当日鲱鱼拼盘",
-        "zh-Hant": "咖哩鯡魚與當日鯡魚拼盤",
-        "th": "ปลาเฮร์ริงแกงกะหรี่ และจานปลาเฮร์ริงประจำวัน",
-        "vi": "Cá trích cà ri và đĩa cá trích trong ngày",
-        "id": "Haring kari dan piring haring harian"
+        "ko": "오래 숙성한 청어",
+        "en": "Long-matured herring",
+        "ja": "長期熟成のニシン",
+        "zh-Hans": "长期熟成鲱鱼",
+        "zh-Hant": "長期熟成鯡魚",
+        "th": "ปลาเฮร์ริงหมักบ่มนาน",
+        "vi": "Cá trích ủ lâu",
+        "id": "Ikan haring yang dimatangkan lama",
+        "es": "Arenque de larga maduración",
+        "fr": "Hareng longuement maturé",
+        "it": "Aringa a lunga maturazione",
+        "pt-BR": "Arenque de longa maturação",
+        "de": "Lange gereifter Hering",
+        "ru": "Сельдь долгого созревания",
+        "cs": "Dlouho zrající sleď",
+        "pl": "Długo dojrzewający śledź",
+        "el": "Ρέγγα μακράς ωρίμανσης",
+        "tr": "Uzun süre olgunlaştırılmış ringa",
+        "nl": "Lang gerijpte haring",
+        "da": "Langtidsmodnet sild",
+        "nb": "Langtidsmodnet sild",
+        "sv": "Långlagrad sill",
+        "fi": "Pitkään kypsytetty silli"
       },
       "sources": [
-        "https://www.restaurantschonnemann.dk/en/menukort/herring/",
+        "https://www.visitcopenhagen.com/copenhagen/planning/schonnemann-gdk412669",
+        "https://feinschmeckeren.dk/anmeldelser/schoennemann-saadan-skal-klassisk-smoerrebroed-smage/",
         "https://andershusa.com/?p=59539",
-        "https://concreteplayground.com/copenhagen/restaurants/schonnemann/amp"
+        "https://www.restaurantschonnemann.dk/en/menukort/herring/"
       ]
     },
     {
@@ -287,158 +290,158 @@
       "longitude": 12.5594649,
       "family": "seafood",
       "depth": 2.5,
-      "kick": 2.5,
+      "kick": 2.0,
       "axes": {
-        "aging": 1.5
+        "aging": 1.0
       },
       "confidence": "medium",
       "eye": "ingredient",
       "notes": {
         "ko": [
-          "그날 잡힌 생선을 날것이나 짧게 익혀 내서 살이 탱탱하고 맛이 깨끗하다.",
-          "사이다·허브·레몬 같은 가벼운 산미로 간을 해 해산물 맛을 가리지 않는다.",
-          "버터에 구운 생선이나 버터 소스가 담백한 접시 사이에 고소함을 더한다."
+          "메뉴는 근해에서 그날 잡힌 것을 따르고, 가게 안에서 직접 손질해 그날 어획을 남김없이 쓴다.",
+          "림피오르 홍합은 사과주와 허브 말고는 거의 더하지 않아 그 자체로 맛있다.",
+          "날로 내는 외레순 고등어는 아주 신선한 생선만큼 윤이 나고 탱탱하게 씹힌다."
         ],
         "en": [
-          "The day's catch is served raw or lightly cooked, so flesh stays springy and clean.",
-          "Light acidity from cider, herbs and lemon seasons without masking the seafood.",
-          "Butter-seared fish and butter sauces add richness between the cleaner plates."
-        ],
-        "ru": [
-          "Улов дня подают сырым или слегка приготовленным, мясо упругое и чистое на вкус.",
-          "Лёгкая кислинка сидра, трав и лимона приправляет, не заглушая морепродукты.",
-          "Рыба, обжаренная на сливочном масле, и масляные соусы добавляют насыщенности между более лёгкими блюдами."
-        ],
-        "cs": [
-          "Denní úlovek se podává syrový nebo lehce tepelně upravený, takže maso zůstává pružné a čisté.",
-          "Lehká kyselost z cideru, bylinek a citronu dochucuje, aniž by zakryla mořské plody.",
-          "Ryba opečená na másle a máslové omáčky přidávají mezi čistšími talíři plnost."
-        ],
-        "pl": [
-          "Połów dnia podaje się na surowo lub lekko ścięty, więc mięso jest sprężyste i czyste w smaku.",
-          "Lekka kwasowość cydru, ziół i cytryny doprawia, nie przykrywając owoców morza.",
-          "Ryby smażone na maśle i sosy maślane dodają pełni między lżejszymi talerzami."
-        ],
-        "el": [
-          "Η ψαριά της ημέρας σερβίρεται ωμή ή ελαφρά μαγειρεμένη, έτσι η σάρκα μένει ελαστική και καθαρή.",
-          "Η ελαφριά οξύτητα από μηλίτη, μυρωδικά και λεμόνι καρυκεύει χωρίς να σκεπάζει τα θαλασσινά.",
-          "Ψάρι σοταρισμένο σε βούτυρο και σάλτσες βουτύρου προσθέτουν πλούτο ανάμεσα στα πιο καθαρά πιάτα."
-        ],
-        "tr": [
-          "Günün avı çiğ ya da hafif pişmiş geliyor, bu yüzden et esnek ve temiz kalıyor.",
-          "Elma şarabı, otlar ve limondan gelen hafif ekşilik deniz ürünlerini örtmeden tatlandırıyor.",
-          "Tereyağında mühürlenen balık ve tereyağlı soslar daha sade tabakların arasına zenginlik katıyor."
-        ],
-        "es": [
-          "La pesca del día se sirve cruda o apenas cocinada, así que la carne se mantiene firme y limpia.",
-          "Una acidez ligera de sidra, hierbas y limón sazona sin tapar el marisco.",
-          "El pescado marcado en mantequilla y las salsas de mantequilla aportan untuosidad entre los platos más limpios."
-        ],
-        "fr": [
-          "La pêche du jour est servie crue ou à peine cuite, la chair reste donc ferme et nette.",
-          "Une acidité légère, venue du cidre, des herbes et du citron, assaisonne sans masquer les produits de la mer.",
-          "Le poisson saisi au beurre et les sauces au beurre ajoutent de la rondeur entre les assiettes plus épurées."
-        ],
-        "it": [
-          "Il pescato del giorno arriva crudo o appena cotto, quindi la carne resta soda e pulita.",
-          "Una leggera acidità di sidro, erbe e limone condisce senza coprire il pesce.",
-          "Pesce scottato nel burro e salse al burro aggiungono ricchezza tra i piatti più puliti."
-        ],
-        "pt-BR": [
-          "O pescado do dia é servido cru ou levemente cozido, então a carne fica firme e limpa.",
-          "Uma acidez leve, de sidra, ervas e limão, tempera sem esconder os frutos do mar.",
-          "Peixe selado na manteiga e molhos de manteiga trazem riqueza entre os pratos mais limpos."
-        ],
-        "de": [
-          "Der Fang des Tages kommt roh oder kurz gegart, so bleibt das Fleisch fest und klar.",
-          "Leichte Säure von Cidre, Kräutern und Zitrone würzt, ohne die Meeresfrüchte zu überdecken.",
-          "In Butter gebratener Fisch und Buttersaucen bringen Fülle zwischen die klareren Teller."
-        ],
-        "nl": [
-          "De vangst van de dag wordt rauw of licht gegaard geserveerd, dus het vlees blijft veerkrachtig en zuiver.",
-          "Licht zuur van cider, kruiden en citroen kruidt zonder de zeevruchten te maskeren.",
-          "In boter gebakken vis en botersauzen voegen rijkheid toe tussen de zuiverdere borden door."
-        ],
-        "da": [
-          "Dagens fangst serveres rå eller let tilberedt, så kødet forbliver spændstigt og rent.",
-          "Let syre fra cider, krydderurter og citron krydrer uden at skjule fisken og skaldyrene.",
-          "Smørstegt fisk og smørsaucer tilføjer fylde mellem de renere tallerkener."
-        ],
-        "nb": [
-          "Dagens fangst serveres rå eller lett tilberedt, så kjøttet holder seg spenstig og rent.",
-          "Lett syre fra sider, urter og sitron krydrer uten å skjule sjømaten.",
-          "Smørstekt fisk og smørsauser gir fylde mellom de renere tallerkenene."
-        ],
-        "sv": [
-          "Dagens fångst serveras rå eller lätt tillagad, så köttet förblir spänstigt och rent.",
-          "Lätt syra från cider, örter och citron kryddar utan att dölja fisken och skaldjuren.",
-          "Smörstekt fisk och smörsåser tillför fyllighet mellan de renare tallrikarna."
-        ],
-        "fi": [
-          "Päivän saalis tarjoillaan raakana tai kevyesti kypsennettynä, joten liha pysyy kimmoisana ja puhtaana.",
-          "Siiderin, yrttien ja sitruunan kevyt happamuus maustaa peittämättä mereneläviä.",
-          "Voissa paistettu kala ja voikastikkeet tuovat täyteläisyyttä puhtaampien annosten väliin."
+          "The menu follows the local catch, and the on-site fish butchery makes full use of each day's haul.",
+          "Limfjord mussels get little more than cider and herbs, and are delicious for it.",
+          "Raw Øresund mackerel is glossy and springy in the way only the freshest fish is."
         ],
         "ja": [
-          "その日の魚介を生か軽く火を通して出すので、身は弾力がありすっきりしている。",
-          "シードル、ハーブ、レモンの軽い酸味が、魚介の味を隠さずに味を付ける。",
-          "バターで焼いた魚やバターソースが、すっきりした皿の合間にコクを添える。"
+          "メニューは近海のその日の水揚げ次第で、店内で魚をさばいてその日の漁獲を余さず使う。",
+          "リムフィヨルドのムール貝はシードルとハーブ以外ほとんど足さず、それでこそおいしい。",
+          "生で出すエーレスンドのサバは、とびきり新鮮な魚ならではのつやと弾力がある。"
         ],
         "zh-Hans": [
-          "当天的渔获生吃或稍微做熟，肉质弹牙干净。",
-          "苹果酒、香草和柠檬的轻酸调味，却不盖过海鲜。",
-          "黄油煎鱼和黄油酱汁在清爽的菜之间添了丰腴。"
+          "菜单随当地渔获而定，店内自设鱼档处理，把当天的渔获用到极致。",
+          "利姆峡湾青口几乎只加苹果酒和香草，正因如此才好吃。",
+          "生吃的厄勒海峡鲭鱼油亮有弹性，只有最新鲜的鱼才会这样。"
         ],
         "zh-Hant": [
-          "當天漁獲生食或稍微烹調，肉質彈牙乾淨。",
-          "蘋果酒、香草和檸檬的淡淡酸味調味，卻不蓋過海鮮。",
-          "奶油煎魚和奶油醬汁在清爽的菜色之間增添濃郁。"
+          "菜單隨當地漁獲而定，店內自設魚檔處理，把當天的漁獲用到極致。",
+          "利姆峽灣淡菜幾乎只加蘋果酒和香草，正因如此才好吃。",
+          "生吃的厄勒海峽鯖魚油亮有彈性，只有最新鮮的魚才會這樣。"
         ],
         "th": [
-          "ของที่จับได้ในวันนั้นเสิร์ฟดิบหรือปรุงสุกเพียงเล็กน้อย เนื้อจึงเด้งและสะอาด",
-          "ความเปรี้ยวเบาๆ จากไซเดอร์ สมุนไพร และเลมอน ปรุงรสโดยไม่กลบอาหารทะเล",
-          "ปลาจี่เนยและซอสเนยเพิ่มความเข้มข้นแทรกระหว่างจานที่สะอาดกว่า"
+          "เมนูเปลี่ยนตามปลาที่จับได้ในท้องถิ่น และร้านแล่ปลาเองจึงใช้ของที่จับได้แต่ละวันอย่างเต็มที่",
+          "หอยแมลงภู่ลิมฟยอร์ดแทบไม่ใส่อะไรนอกจากไซเดอร์กับสมุนไพร และอร่อยเพราะแบบนั้น",
+          "ปลาแมกเคอเรลจากเออเรซุนด์ที่เสิร์ฟดิบเงาวาวและเด้ง แบบที่มีแต่ปลาสดที่สุดเท่านั้น"
         ],
         "vi": [
-          "Hải sản đánh bắt trong ngày được dọn sống hoặc nấu sơ nên thịt dai giòn và sạch vị.",
-          "Vị chua nhẹ từ rượu táo, thảo mộc và chanh nêm nếm mà không che lấp hải sản.",
-          "Cá áp chảo bơ và sốt bơ thêm béo xen giữa các đĩa thanh hơn."
+          "Thực đơn theo mẻ cá đánh bắt tại địa phương, và quầy làm cá tại chỗ tận dụng trọn mẻ cá mỗi ngày.",
+          "Vẹm Limfjord hầu như chỉ thêm rượu táo và thảo mộc, và ngon chính nhờ thế.",
+          "Cá thu Øresund ăn sống bóng mượt và dai giòn, kiểu chỉ cá tươi nhất mới có."
         ],
         "id": [
-          "Tangkapan hari itu disajikan mentah atau dimasak ringan, jadi dagingnya tetap kenyal dan bersih.",
-          "Asam ringan dari sider, daun-daunan, dan lemon membumbui tanpa menutupi rasa hidangan laut.",
-          "Ikan yang digoreng dengan mentega dan saus mentega menambah kekayaan rasa di antara hidangan yang lebih bersih."
+          "Menunya mengikuti tangkapan lokal, dan tempat pengolahan ikan di dapur memanfaatkan hasil tangkapan harian sepenuhnya.",
+          "Kerang Limfjord hampir hanya diberi sider dan rempah daun, dan justru itu yang membuatnya lezat.",
+          "Makarel Øresund mentahnya mengilap dan kenyal, seperti hanya ikan paling segar."
+        ],
+        "es": [
+          "La carta sigue la pesca local, y la pescadería propia aprovecha al máximo la captura de cada día.",
+          "Los mejillones del Limfjord llevan poco más que sidra y hierbas, y están deliciosos por eso.",
+          "La caballa cruda del Øresund brilla y rebota al morder, como solo lo hace el pescado más fresco."
+        ],
+        "fr": [
+          "La carte suit la pêche locale, et la poissonnerie maison exploite au mieux la prise du jour.",
+          "Les moules du Limfjord ne reçoivent guère que du cidre et des herbes, et n'en sont que meilleures.",
+          "Le maquereau cru de l'Øresund est brillant et ferme sous la dent, comme seul l'est le poisson le plus frais."
+        ],
+        "it": [
+          "Il menu segue il pescato locale, e la pescheria interna sfrutta al massimo quello che arriva ogni giorno.",
+          "Le cozze del Limfjord hanno poco più di sidro ed erbe, e sono deliziose proprio per questo.",
+          "Lo sgombro crudo dell'Øresund è lucido e sodo sotto i denti, come solo il pesce più fresco."
+        ],
+        "pt-BR": [
+          "O cardápio segue a pesca local, e a peixaria da casa aproveita ao máximo o que chega a cada dia.",
+          "Os mexilhões do Limfjord levam pouco mais que sidra e ervas, e ficam deliciosos justamente por isso.",
+          "A cavala crua do Øresund é brilhante e firme na mordida, como só o peixe mais fresco."
+        ],
+        "de": [
+          "Die Karte richtet sich nach dem lokalen Fang, und die hauseigene Fischmetzgerei nutzt den Tagesfang voll aus.",
+          "Die Limfjord-Muscheln bekommen kaum mehr als Cidre und Kräuter und sind gerade deshalb köstlich.",
+          "Rohe Makrele aus dem Øresund glänzt und federt beim Kauen, wie es nur ganz frischer Fisch tut."
+        ],
+        "ru": [
+          "Меню следует местному улову, а собственный рыбный цех использует дневной улов без остатка.",
+          "К мидиям из Лим-фьорда добавляют разве что сидр и травы — и именно поэтому они так вкусны.",
+          "Сырая скумбрия из Эресунна блестит и пружинит на зубах, как бывает только у самой свежей рыбы."
+        ],
+        "cs": [
+          "Menu se řídí místním úlovkem a vlastní rybí bourárna využije denní úlovek naplno.",
+          "Slávky z Limfjordu dostanou sotva víc než cidre a bylinky, a právě proto jsou výborné.",
+          "Syrová makrela z Øresundu se leskne a pruží v zubech, jak to umí jen nejčerstvější ryba."
+        ],
+        "pl": [
+          "Karta podąża za lokalnym połowem, a własna rozbiórka ryb wykorzystuje dzienny połów do maksimum.",
+          "Do małży z Limfjordu dodaje się niewiele poza cydrem i ziołami, i właśnie dlatego są pyszne.",
+          "Surowa makrela z Øresundu lśni i sprężyście stawia opór zębom, jak tylko najświeższa ryba."
+        ],
+        "el": [
+          "Το μενού ακολουθεί την τοπική ψαριά, και το δικό τους ψαράδικο αξιοποιεί πλήρως τη σοδειά κάθε μέρας.",
+          "Τα μύδια του Λιμφιόρδ παίρνουν ελάχιστα πέρα από μηλίτη και μυρωδικά, και γι' αυτό είναι νόστιμα.",
+          "Το ωμό σκουμπρί του Έρεσουντ γυαλίζει και είναι ελαστικό στο δάγκωμα, όπως μόνο το πιο φρέσκο ψάρι."
+        ],
+        "tr": [
+          "Menü yerel avı izliyor; mekândaki balık atölyesi her günün avını sonuna kadar değerlendiriyor.",
+          "Limfjord midyesine elma şarabı ve otlardan başka neredeyse bir şey katılmıyor, lezzeti de buradan geliyor.",
+          "Çiğ verilen Øresund uskumrusu, yalnızca en taze balıkta olduğu gibi parlak ve diri."
+        ],
+        "nl": [
+          "De kaart volgt de lokale vangst, en de eigen visslagerij benut de dagvangst volledig.",
+          "Limfjord-mosselen krijgen weinig meer dan cider en kruiden, en zijn juist daardoor heerlijk.",
+          "Rauwe makreel uit de Sont glanst en veert tussen de tanden, zoals alleen de verste vis doet."
+        ],
+        "da": [
+          "Menuen følger den lokale fangst, og husets eget fiskeslagteri udnytter dagens fangst fuldt ud.",
+          "Limfjordsmuslingerne får knap andet end cider og krydderurter og er lækre netop derfor.",
+          "Rå makrel fra Øresund glinser og fjedrer mellem tænderne, som kun den friskeste fisk gør."
+        ],
+        "nb": [
+          "Menyen følger den lokale fangsten, og det egne fiskeslakteriet utnytter dagens fangst fullt ut.",
+          "Limfjord-blåskjellene får knapt annet enn sider og urter, og er nettopp derfor deilige.",
+          "Rå makrell fra Øresund glinser og spretter mellom tennene, slik bare den ferskeste fisken gjør."
+        ],
+        "sv": [
+          "Menyn följer den lokala fångsten, och det egna fiskstyckeriet tar till vara dagens fångst fullt ut.",
+          "Limfjordsmusslorna får knappt mer än cider och örter, och är goda just därför.",
+          "Rå makrill från Öresund glänser och fjädrar mellan tänderna, som bara den färskaste fisken gör."
+        ],
+        "fi": [
+          "Ruokalista seuraa paikallista saalista, ja oma kalanleikkaamo käyttää päivän saaliin täysimääräisesti.",
+          "Limvuonon simpukoihin lisätään tuskin muuta kuin siideriä ja yrttejä, ja juuri siksi ne ovat herkullisia.",
+          "Raaka Juutinrauman makrilli kiiltää ja joustaa hampaissa niin kuin vain tuorein kala."
         ]
       },
       "signature": {
-        "da": "Limfjordsmuslinger i cider",
-        "en": "Limfjord mussels steamed in cider",
-        "ko": "사이다로 찐 림피오르 홍합",
-        "ru": "Мидии из Лимфьорда на пару в сидре",
-        "cs": "Slávky z Limfjordu dušené v cideru",
-        "pl": "Mule z Limfjordu gotowane w cydrze",
-        "el": "Μύδια του Λίμφιορντ αχνιστά σε μηλίτη",
-        "tr": "Elma şarabında buharda Limfjord midyesi",
-        "es": "Mejillones del Limfjord al vapor con sidra",
-        "fr": "Moules du Limfjord cuites au cidre",
-        "it": "Cozze del Limfjord al vapore nel sidro",
-        "pt-BR": "Mexilhões de Limfjord cozidos na sidra",
-        "de": "In Cidre gedämpfte Limfjord-Muscheln",
-        "nl": "Limfjord-mosselen gestoomd in cider",
-        "nb": "Limfjord-blåskjell dampet i sider",
-        "sv": "Limfjordsmusslor ångade i cider",
-        "fi": "Siiderissä höyrytetyt Limfjordin simpukat",
-        "ja": "リムフィヨルドのムール貝のシードル蒸し",
-        "zh-Hans": "苹果酒蒸利姆峡湾青口",
-        "zh-Hant": "蘋果酒蒸林姆峽灣淡菜",
-        "th": "หอยแมลงภู่ลิมฟยอร์ดนึ่งไซเดอร์",
-        "vi": "Vẹm Limfjord hấp rượu táo",
-        "id": "Kerang hijau Limfjord kukus sider"
+        "ko": "사과주와 허브로 맛을 낸 림피오르 홍합",
+        "en": "Limfjord mussels with cider and herbs",
+        "ja": "シードルとハーブで仕上げたリムフィヨルドのムール貝",
+        "zh-Hans": "苹果酒香草煮利姆峡湾青口",
+        "zh-Hant": "蘋果酒香草煮利姆峽灣淡菜",
+        "th": "หอยแมลงภู่ลิมฟยอร์ดกับไซเดอร์และสมุนไพร",
+        "vi": "Vẹm Limfjord với rượu táo và thảo mộc",
+        "id": "Kerang hijau Limfjord dengan sider dan rempah daun",
+        "es": "Mejillones del Limfjord con sidra y hierbas",
+        "fr": "Moules du Limfjord au cidre et aux herbes",
+        "it": "Cozze del Limfjord con sidro ed erbe",
+        "pt-BR": "Mexilhões do Limfjord com sidra e ervas",
+        "de": "Limfjord-Muscheln mit Cidre und Kräutern",
+        "ru": "Мидии из Лим-фьорда с сидром и травами",
+        "cs": "Slávky z Limfjordu s cidrem a bylinkami",
+        "pl": "Małże z Limfjordu z cydrem i ziołami",
+        "el": "Μύδια Λιμφιόρδ με μηλίτη και μυρωδικά",
+        "tr": "Elma şarabı ve otlarla Limfjord midyesi",
+        "nl": "Limfjord-mosselen met cider en kruiden",
+        "da": "Limfjordsmuslinger med cider og krydderurter",
+        "nb": "Limfjord-blåskjell med sider og urter",
+        "sv": "Limfjordsmusslor med cider och örter",
+        "fi": "Limvuonon simpukat siiderin ja yrttien kera"
       },
       "sources": [
         "https://guide.michelin.com/en/capital-region/kobenhavn/restaurant/kodbyens-fiskebar",
         "https://idealmagazine.co.uk/restaurant-review-kodbyens-fiskebar-copenhagen",
-        "https://foodle.pro/stuffbeneats/meals/copenhagen/koedbyens-fiskebar-1/47996"
+        "https://cphpost.dk/2012-06-03/general/surrounded-by-meat-were-hooked-on-this-fish-out-of-water"
       ]
     },
     {

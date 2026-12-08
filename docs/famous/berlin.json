@@ -66,133 +66,130 @@
         "id": "Kedai currywurst"
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
-      "address": "Schönhauser Allee 44b, 10435 Berlin",
+      "address": "Schönhauser Allee 44B, 10435 Berlin",
       "latitude": 52.5404746,
       "longitude": 13.412219,
       "family": "meat",
       "depth": 3.0,
-      "kick": 2.5,
-      "axes": {
-        "fat": 3.5,
-        "meatiness": 2.5
-      },
-      "confidence": "high",
-      "eye": "harmony",
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": null,
       "notes": {
         "ko": [
-          "껍질 없는 소시지를 돼지기름에 구워 겉은 고소하고 속은 부드럽다.",
-          "집안 비법 토마토소스는 달고 과일 향이 나는 쪽이다.",
-          "커리 가루가 단맛을 받쳐 주고 매운 정도는 골라서 올릴 수 있다."
+          "커리부어스트는 1960년대 처음 낼 때부터 껍질 없는 소시지로 만든다.",
+          "소시지 위에 끼얹는 집안 비법 토마토소스는 예전 그대로 달고 과일 향이 난다.",
+          "잘라서 종이 접시에 내고 커리 가루를 더 뿌리며, 매운 정도는 다섯 단계 가운데 고른다."
         ],
         "en": [
-          "Skinless sausage fried in lard is savory outside and soft inside.",
-          "The family tomato sauce leans sweet and fruity.",
-          "Curry powder balances the sweetness, with heat you can choose."
-        ],
-        "ru": [
-          "Колбаса без оболочки, жаренная на смальце, пикантная снаружи и мягкая внутри.",
-          "Семейный томатный соус сладковатый и фруктовый.",
-          "Порошок карри уравновешивает сладость, остроту можно выбрать."
-        ],
-        "cs": [
-          "Párek bez střívka smažený na sádle je zvenku pikantní a uvnitř měkký.",
-          "Rodinná rajčatová omáčka je spíš sladká a ovocná.",
-          "Kari koření vyvažuje sladkost a pálivost si lze zvolit."
-        ],
-        "pl": [
-          "Kiełbasa bez osłonki smażona na smalcu jest wytrawna z zewnątrz i miękka w środku.",
-          "Rodzinny sos pomidorowy jest raczej słodki i owocowy.",
-          "Curry w proszku równoważy słodycz, a ostrość można wybrać."
-        ],
-        "el": [
-          "Το λουκάνικο χωρίς πέτσα, τηγανισμένο σε λαρδί, είναι γευστικό απ' έξω και μαλακό μέσα.",
-          "Η οικογενειακή σάλτσα ντομάτας γέρνει προς το γλυκό και φρουτώδες.",
-          "Η σκόνη κάρι ισορροπεί τη γλύκα, με καυτερό βαθμό της επιλογής σας."
-        ],
-        "tr": [
-          "Domuz yağında kızartılan kabuksuz sosisin dışı lezzetli, içi yumuşak.",
-          "Ailenin domates sosu tatlı ve meyvemsi tarafta.",
-          "Köri tozu tatlılığı dengeliyor; acılığı seçebiliyorsunuz."
-        ],
-        "es": [
-          "La salchicha sin piel, frita en manteca, queda sabrosa por fuera y tierna por dentro.",
-          "La salsa de tomate de la familia tira a dulce y afrutada.",
-          "El curry en polvo equilibra el dulzor, con un picante a elegir."
-        ],
-        "fr": [
-          "La saucisse sans boyau, frite au saindoux, est savoureuse dehors et tendre dedans.",
-          "La sauce tomate de la maison penche vers le sucré et le fruité.",
-          "La poudre de curry équilibre le sucre, avec un piquant au choix."
-        ],
-        "it": [
-          "La salsiccia senza budello, fritta nello strutto, è saporita fuori e morbida dentro.",
-          "La salsa di pomodoro di famiglia tende al dolce e al fruttato.",
-          "Il curry in polvere bilancia la dolcezza, con un piccante a scelta."
-        ],
-        "pt-BR": [
-          "A salsicha sem pele, frita na banha, fica saborosa por fora e macia por dentro.",
-          "O molho de tomate da família puxa para o doce e o frutado.",
-          "O curry em pó equilibra o doce, e a picância é você quem escolhe."
-        ],
-        "de": [
-          "Die in Schmalz gebratene Wurst ohne Darm ist außen würzig und innen weich.",
-          "Die Tomatensauce nach Familienrezept ist eher süß und fruchtig.",
-          "Currypulver gleicht die Süße aus, die Schärfe kann man wählen."
-        ],
-        "nl": [
-          "Worst zonder vel, gebakken in reuzel, is hartig van buiten en zacht vanbinnen.",
-          "De tomatensaus volgens familierecept is eerder zoet en fruitig.",
-          "Kerriepoeder brengt de zoetheid in balans, met pit naar keuze."
-        ],
-        "da": [
-          "Pølse uden skind, stegt i svinefedt, er krydret udenpå og blød indeni.",
-          "Familiens tomatsauce hælder mod det søde og frugtige.",
-          "Karrypulver afbalancerer sødmen, og du vælger selv styrken."
-        ],
-        "nb": [
-          "Pølse uten skinn, stekt i smult, er smaksrik utenpå og myk inni.",
-          "Familiens tomatsaus heller mot det søte og fruktige.",
-          "Karri balanserer sødmen, og du velger selv styrken."
-        ],
-        "sv": [
-          "Skinnfri korv stekt i ister är smakrik utanpå och mjuk inuti.",
-          "Familjens tomatsås lutar åt det söta och fruktiga.",
-          "Curry balanserar sötman, och du väljer själv hettan."
-        ],
-        "fi": [
-          "Laardissa paistettu kuoreton makkara on ulkoa suolainen ja sisältä pehmeä.",
-          "Suvun oma tomaattikastike kallistuu makeaan ja hedelmäiseen.",
-          "Curryjauhe tasapainottaa makeutta, ja tulisuuden saa valita."
+          "The currywurst has been made with skinless sausage since it was first served in the 1960s.",
+          "The family-recipe tomato sauce poured over it is sweet and fruity, as it always has been.",
+          "It comes sliced on a paper tray with extra curry powder, in five levels of heat."
         ],
         "ja": [
-          "ラードで揚げた皮なしソーセージは、外が香ばしく中は柔らかい。",
-          "家伝のトマトソースは甘く、フルーティー寄り。",
-          "カレー粉が甘さと釣り合いを取り、辛さは選べる。"
+          "カリーヴルストは1960年代に出し始めた頃から皮なしのソーセージで作る。",
+          "上からかける家伝のトマトソースは、昔と変わらず甘くフルーティー。",
+          "切り分けて紙皿で出し、カレー粉を追加でふる。辛さは5段階から選べる。"
         ],
         "zh-Hans": [
-          "用猪油炸的无肠衣香肠外面香，里面软。",
-          "家传番茄酱偏甜，带果香。",
-          "咖喱粉平衡了甜味，辣度可以自选。"
+          "咖喱香肠从20世纪60年代开卖起就用无肠衣香肠。",
+          "浇在上面的家传番茄酱一如既往，甜而带果香。",
+          "切块后装在纸盘里，再撒上咖喱粉，辣度分五级可选。"
         ],
         "zh-Hant": [
-          "用豬油炸的無腸衣香腸，外香內軟。",
-          "家傳番茄醬偏甜，帶水果味。",
-          "咖哩粉平衡甜味，辣度可以自己選。"
+          "咖哩香腸從1960年代開賣起就用無腸衣香腸。",
+          "淋在上面的家傳番茄醬一如往昔，甜而帶果香。",
+          "切塊後盛在紙盤上，再撒咖哩粉，辣度分五級可選。"
         ],
         "th": [
-          "ไส้กรอกแบบไม่มีหนังหุ้มทอดในน้ำมันหมู ด้านนอกหอม ด้านในนุ่ม",
-          "ซอสมะเขือเทศสูตรครอบครัวค่อนไปทางหวานและมีรสผลไม้",
-          "ผงกะหรี่ช่วยสมดุลความหวาน และเลือกระดับความเผ็ดได้"
+          "เคอร์รีเวิสต์ที่นี่ใช้ไส้กรอกไม่มีหนังหุ้มมาตั้งแต่เริ่มขายในทศวรรษ 1960",
+          "ซอสมะเขือเทศสูตรครอบครัวที่ราดด้านบนยังหวานและมีกลิ่นผลไม้เหมือนเดิม",
+          "หั่นเป็นชิ้นเสิร์ฟบนถาดกระดาษ โรยผงกะหรี่เพิ่ม และเลือกความเผ็ดได้ห้าระดับ"
         ],
         "vi": [
-          "Xúc xích không vỏ chiên mỡ heo, bên ngoài thơm đậm, bên trong mềm.",
-          "Sốt cà chua công thức gia đình thiên về ngọt và vị trái cây.",
-          "Bột cà ri cân lại vị ngọt, độ cay tùy chọn."
+          "Từ khi bán lần đầu vào thập niên 1960, currywurst ở đây đã dùng xúc xích không vỏ.",
+          "Sốt cà chua công thức gia đình rưới lên trên vẫn ngọt và thơm vị trái cây như xưa.",
+          "Xúc xích được cắt khúc, đặt trên khay giấy, rắc thêm bột cà ri, độ cay chọn trong năm mức."
         ],
         "id": [
-          "Sosis tanpa selongsong yang digoreng dengan lemak babi gurih di luar dan lembut di dalam.",
-          "Saus tomat resep keluarganya cenderung manis dan bernuansa buah.",
-          "Bubuk kari menyeimbangkan manisnya, dengan tingkat pedas yang bisa dipilih."
+          "Sejak pertama dijual pada 1960-an, currywurst di sini memakai sosis tanpa selongsong.",
+          "Saus tomat resep keluarga yang disiramkan di atasnya tetap manis dan beraroma buah seperti dulu.",
+          "Disajikan terpotong di nampan kertas dengan taburan bubuk kari, dan tingkat pedasnya bisa dipilih dari lima level."
+        ],
+        "es": [
+          "Desde que empezaron a servirla en los años sesenta, la currywurst se hace con salchicha sin piel.",
+          "La salsa de tomate de receta familiar que la cubre es dulce y afrutada, como siempre.",
+          "Se sirve cortada en bandeja de cartón, con curry en polvo extra y cinco niveles de picante."
+        ],
+        "fr": [
+          "Depuis ses débuts dans les années 1960, la currywurst est faite avec une saucisse sans boyau.",
+          "La sauce tomate de recette familiale versée dessus est sucrée et fruitée, comme toujours.",
+          "Elle arrive coupée sur une barquette en carton, avec du curry en poudre en plus et cinq niveaux de piquant."
+        ],
+        "it": [
+          "Da quando è stata servita per la prima volta negli anni Sessanta, la currywurst è fatta con salsiccia senza budello.",
+          "La salsa di pomodoro di ricetta familiare versata sopra è dolce e fruttata, come sempre.",
+          "Arriva tagliata su un vassoio di cartone, con curry in polvere in più e cinque livelli di piccantezza."
+        ],
+        "pt-BR": [
+          "Desde que começou a ser servida nos anos 1960, a currywurst é feita com salsicha sem pele.",
+          "O molho de tomate de receita da família, despejado por cima, é doce e frutado como sempre.",
+          "Vem fatiada numa bandeja de papelão, com curry em pó extra e cinco níveis de picância."
+        ],
+        "de": [
+          "Die Currywurst gibt es seit den 1960er-Jahren ohne Darm.",
+          "Die Tomatensoße nach Familienrezept, die darüber läuft, ist wie eh und je süß und fruchtig.",
+          "Sie kommt geschnitten auf Pappe, mit extra Currypulver und in fünf Schärfegraden."
+        ],
+        "ru": [
+          "С тех пор как карривурст начали подавать в 1960-х, его делают из колбаски без оболочки.",
+          "Томатный соус по семейному рецепту, которым её поливают, как и прежде сладкий и фруктовый.",
+          "Её подают нарезанной на картонной тарелке, с добавкой порошка карри и на выбор из пяти степеней остроты."
+        ],
+        "cs": [
+          "Currywurst se tu od prvního prodeje v 60. letech dělá z párku bez střívka.",
+          "Rajčatová omáčka podle rodinného receptu, kterou se polévá, je jako vždy sladká a ovocná.",
+          "Podává se nakrájená na papírovém tácku, s dalším kari kořením a v pěti stupních pálivosti."
+        ],
+        "pl": [
+          "Odkąd zaczęto ją podawać w latach 60., currywurst robi się tu z kiełbasy bez osłonki.",
+          "Sos pomidorowy z rodzinnego przepisu, którym jest polana, jak zawsze jest słodki i owocowy.",
+          "Podaje się ją pokrojoną na tekturowej tacce, z dodatkowym curry w proszku i w pięciu stopniach ostrości."
+        ],
+        "el": [
+          "Από τότε που πρωτοσερβιρίστηκε τη δεκαετία του 1960, το currywurst φτιάχνεται με λουκάνικο χωρίς πέτσα.",
+          "Η σάλτσα ντομάτας με οικογενειακή συνταγή που περιχύνεται από πάνω είναι γλυκιά και φρουτώδης, όπως πάντα.",
+          "Σερβίρεται κομμένο σε χάρτινο δισκάκι, με επιπλέον σκόνη κάρι και πέντε βαθμούς καυτερού."
+        ],
+        "tr": [
+          "Currywurst, 1960'larda ilk satılmaya başladığından beri kabuksuz sosisle yapılıyor.",
+          "Üzerine dökülen aile tarifi domates sosu her zamanki gibi tatlı ve meyvemsi.",
+          "Dilimlenip karton tabakta, ekstra köri tozuyla ve beş acılık derecesinden biriyle geliyor."
+        ],
+        "nl": [
+          "Sinds de currywurst in de jaren zestig voor het eerst werd verkocht, is het een worst zonder vel.",
+          "De tomatensaus volgens familierecept die eroverheen gaat, is zoals altijd zoet en fruitig.",
+          "Hij komt in stukjes op een kartonnen bakje, met extra kerriepoeder en in vijf pittigheidsgraden."
+        ],
+        "da": [
+          "Currywursten er lavet med pølse uden skind, siden den første gang blev solgt i 1960'erne.",
+          "Tomatsaucen efter familieopskrift, der hældes over, er sød og frugtig, som den altid har været.",
+          "Den serveres skåret i stykker på en papbakke med ekstra karrypulver og i fem styrker."
+        ],
+        "nb": [
+          "Currywursten er laget med pølse uten skinn helt siden den først ble solgt på 1960-tallet.",
+          "Tomatsausen etter familieoppskrift som helles over, er søt og fruktig, slik den alltid har vært.",
+          "Den serveres i skiver på et papptrau med ekstra karripulver og i fem styrkegrader."
+        ],
+        "sv": [
+          "Currywursten har gjorts på korv utan skinn ända sedan den först såldes på 1960-talet.",
+          "Tomatsåsen efter familjerecept som hälls över är söt och fruktig, precis som alltid.",
+          "Den serveras skivad på ett papptråg med extra currypulver och i fem styrkor."
+        ],
+        "fi": [
+          "Currywurst on tehty kuorettomasta makkarasta siitä asti, kun sitä alettiin myydä 1960-luvulla.",
+          "Päälle valutettava suvun reseptin tomaattikastike on yhä makea ja hedelmäinen.",
+          "Se tarjoillaan paloiteltuna pahvivuoalla, lisäcurryjauheen kera ja viidellä tulisuusasteella."
         ]
       },
       "signature": {
@@ -221,9 +218,10 @@
         "id": "Currywurst tanpa selongsong"
       },
       "sources": [
-        "https://www.berliner-zeitung.de/article/bei-konnopkes-an-der-eberswalder-schmeckt-berlin-noch-wie-frueher-2360190",
         "https://www.berliner-kurier.de/berlin/95-jahre-konnopkes-hier-schreibt-berlin-wurst-geschichte-li.2360274",
-        "https://www.top10berlin.de/de/cat/essen-267/currywurstbuden-414/konnopkes-imbiss-69"
+        "https://www.berliner-zeitung.de/article/bei-konnopkes-an-der-eberswalder-schmeckt-berlin-noch-wie-frueher-2360190",
+        "https://www.konnopke-imbiss.de/",
+        "https://www.handelsblatt.com/meinung/kommentare/kommentar-stromsteuersenkung-drei-currywuerste-im-monat-retten-koalition/100270730.html"
       ]
     },
     {
@@ -290,125 +288,125 @@
       "longitude": 13.3915317,
       "family": "basic",
       "depth": 4.0,
-      "kick": 4.0,
+      "kick": 3.5,
       "axes": {},
       "confidence": "medium",
       "eye": "harmony",
       "notes": {
         "ko": [
-          "아시아 요리처럼 단맛·신맛·매운맛을 한 접시에 강하게 겹친다.",
-          "와사비와 미소 같은 재료로 맛이 힘차고 또렷하다.",
-          "밥·면·빵 없이 내 재료 맛이 앞에 선다."
+          "아시아에서 영감을 얻은 유럽 요리를 새롭고 산뜻하게, 자기만의 방식으로 풀어낸다.",
+          "접시마다 아시아 요리에 뿌리를 둔 조합이 단맛 · 신맛 · 매운맛을 함께 살린다.",
+          "구성이 힘 있고 맛이 풍부하다."
         ],
         "en": [
-          "Like Asian cooking, sweet, sour and spicy are layered boldly on one plate.",
-          "Wasabi and miso make the flavors forceful and distinct.",
-          "No rice, noodles or bread, so the main ingredients stay up front."
-        ],
-        "ru": [
-          "Как в азиатской кухне, сладкое, кислое и острое смело наслаиваются на одной тарелке.",
-          "Васаби и мисо делают вкусы напористыми и отчётливыми.",
-          "Нет ни риса, ни лапши, ни хлеба, поэтому главные продукты остаются на первом плане."
-        ],
-        "cs": [
-          "Jako v asijské kuchyni se na jednom talíři odvážně vrství sladká, kyselá a pálivá chuť.",
-          "Wasabi a miso dělají chutě důraznými a zřetelnými.",
-          "Bez rýže, nudlí a chleba, takže hlavní suroviny zůstávají v popředí."
-        ],
-        "pl": [
-          "Jak w kuchni azjatyckiej, słodycz, kwaśność i ostrość nakładają się odważnie na jednym talerzu.",
-          "Wasabi i miso sprawiają, że smaki są mocne i wyraźne.",
-          "Nie ma ryżu, makaronu ani pieczywa, więc główne składniki pozostają na pierwszym planie."
-        ],
-        "el": [
-          "Όπως στην ασιατική κουζίνα, το γλυκό, το ξινό και το καυτερό στρώνονται τολμηρά στο ίδιο πιάτο.",
-          "Το γουασάμπι και το μίσο κάνουν τις γεύσεις δυναμικές και ξεκάθαρες.",
-          "Δεν υπάρχει ρύζι, νουντλς ή ψωμί, έτσι τα κύρια υλικά μένουν μπροστά."
-        ],
-        "tr": [
-          "Asya mutfağında olduğu gibi tatlı, ekşi ve acı tek tabakta cesurca üst üste biniyor.",
-          "Wasabi ve miso tatları güçlü ve belirgin kılıyor.",
-          "Pilav, erişte ya da ekmek yok; bu yüzden ana malzemeler önde kalıyor."
-        ],
-        "es": [
-          "Como en la cocina asiática, lo dulce, lo ácido y lo picante se superponen con audacia en un mismo plato.",
-          "El wasabi y el miso dan sabores enérgicos y bien definidos.",
-          "No hay arroz, fideos ni pan, así que los ingredientes principales quedan en primer plano."
-        ],
-        "fr": [
-          "Comme dans la cuisine asiatique, sucré, acide et piquant se superposent franchement dans une même assiette.",
-          "Le wasabi et le miso rendent les saveurs puissantes et nettes.",
-          "Ni riz, ni nouilles, ni pain : les produits principaux restent au premier plan."
-        ],
-        "it": [
-          "Come nella cucina asiatica, dolce, acido e piccante si sovrappongono con decisione nello stesso piatto.",
-          "Wasabi e miso rendono i sapori potenti e netti.",
-          "Niente riso, noodles o pane, quindi gli ingredienti principali restano in primo piano."
-        ],
-        "pt-BR": [
-          "Como na cozinha asiática, doce, ácido e picante se sobrepõem com ousadia no mesmo prato.",
-          "Wasabi e missô deixam os sabores fortes e bem definidos.",
-          "Não há arroz, massa nem pão, então os ingredientes principais ficam em primeiro plano."
-        ],
-        "de": [
-          "Wie in der asiatischen Küche werden Süße, Säure und Schärfe kräftig auf einem Teller geschichtet.",
-          "Wasabi und Miso machen die Aromen kraftvoll und klar.",
-          "Es gibt weder Reis noch Nudeln oder Brot, daher bleiben die Hauptzutaten im Vordergrund."
-        ],
-        "nl": [
-          "Net als in de Aziatische keuken worden zoet, zuur en pittig gedurfd op één bord gestapeld.",
-          "Wasabi en miso maken de smaken krachtig en uitgesproken.",
-          "Geen rijst, noedels of brood, dus de hoofdingrediënten blijven vooraan staan."
-        ],
-        "da": [
-          "Som i det asiatiske køkken lægges sødt, surt og stærkt modigt i lag på én tallerken.",
-          "Wasabi og miso gør smagene kraftfulde og tydelige.",
-          "Ingen ris, nudler eller brød, så hovedråvarerne bliver i forgrunden."
-        ],
-        "nb": [
-          "Som i asiatisk mat legges søtt, surt og sterkt dristig lagvis på én tallerken.",
-          "Wasabi og miso gjør smakene kraftige og tydelige.",
-          "Ingen ris, nudler eller brød, så hovedråvarene blir stående i front."
-        ],
-        "sv": [
-          "Som i det asiatiska köket läggs sött, surt och starkt djärvt i lager på en och samma tallrik.",
-          "Wasabi och miso gör smakerna kraftfulla och tydliga.",
-          "Inget ris, inga nudlar och inget bröd, så huvudråvarorna står kvar i förgrunden."
-        ],
-        "fi": [
-          "Aasialaisen keittiön tapaan makea, hapan ja tulinen kerrostetaan rohkeasti samalle lautaselle.",
-          "Wasabi ja miso tekevät mauista voimakkaita ja selkeitä.",
-          "Ei riisiä, nuudeleita eikä leipää, joten pääraaka-aineet pysyvät etualalla."
+          "European cooking inspired by Asia, done in a fresh, modern and entirely personal way.",
+          "Each plate builds combinations rooted in Asian cuisine, with sweetness, acidity and spice all in play.",
+          "The compositions are bold and full of flavour."
         ],
         "ja": [
-          "アジアの料理のように、一皿に甘味・酸味・辛味を大胆に重ねる。",
-          "わさびと味噌で、味は力強くはっきりしている。",
-          "米や麺、パンを出さないので、主役の素材が前に立ち続ける。"
+          "アジアに着想を得たヨーロッパ料理を、新しく爽やかに、独自のやり方で仕上げる。",
+          "どの皿もアジア料理に根ざした組み合わせで、甘み・酸味・辛みを一緒に生かす。",
+          "構成は力強く、味わいが豊か。"
         ],
         "zh-Hans": [
-          "像亚洲菜一样，甜、酸、辣大胆地叠在同一盘里。",
-          "芥末和味噌让味道强烈而分明。",
-          "不配米饭、面条或面包，主食材始终在前。"
+          "以亚洲为灵感的欧洲菜，做得新颖清爽，风格独树一帜。",
+          "每道菜的搭配都扎根于亚洲菜，甜、酸、辣一并呈现。",
+          "组合有力，滋味丰富。"
         ],
         "zh-Hant": [
-          "像亞洲料理一樣，甜、酸、辣大膽地疊在同一盤。",
-          "山葵和味噌讓味道強烈而分明。",
-          "不供應米飯、麵或麵包，主食材始終站在前面。"
+          "以亞洲為靈感的歐洲菜，做得新穎清爽，風格獨樹一幟。",
+          "每道菜的搭配都紮根於亞洲菜，甜、酸、辣一併呈現。",
+          "組合有力，滋味豐富。"
         ],
         "th": [
-          "เหมือนอาหารเอเชีย มีทั้งหวาน เปรี้ยว และเผ็ดซ้อนกันอย่างกล้าในจานเดียว",
-          "วาซาบิและมิโซะทำให้รสชาติแรงและชัด",
-          "ไม่มีข้าว เส้น หรือขนมปัง วัตถุดิบหลักจึงอยู่ด้านหน้า"
+          "อาหารยุโรปที่ได้แรงบันดาลใจจากเอเชีย ทำออกมาสดใหม่และเป็นแบบฉบับของเชฟเอง",
+          "แต่ละจานจับคู่รสที่มีรากจากอาหารเอเชีย ทั้งหวาน เปรี้ยว และเผ็ดไปพร้อมกัน",
+          "การจัดองค์ประกอบมีพลังและรสชาติเข้มข้น"
         ],
         "vi": [
-          "Giống ẩm thực châu Á, ngọt, chua, cay được xếp lớp mạnh mẽ trên cùng một đĩa.",
-          "Wasabi và miso làm hương vị mạnh và rõ nét.",
-          "Không có cơm, mì hay bánh mì nên nguyên liệu chính luôn ở hàng đầu."
+          "Món Âu lấy cảm hứng từ châu Á, làm theo cách mới mẻ, tươi tắn và rất riêng.",
+          "Mỗi đĩa là những kết hợp bắt rễ từ ẩm thực châu Á, có cả ngọt, chua và cay.",
+          "Cách phối hợp mạnh mẽ và đậm vị."
         ],
         "id": [
-          "Seperti masakan Asia, manis, asam, dan pedas ditumpuk dengan berani dalam satu piring.",
-          "Wasabi dan miso membuat rasanya kuat dan tegas.",
-          "Tanpa nasi, mi, atau roti, jadi bahan utamanya tetap di depan."
+          "Masakan Eropa berinspirasi Asia, digarap dengan cara segar, modern, dan sangat khas sang koki.",
+          "Tiap piring memadukan rasa yang berakar pada masakan Asia, dengan manis, asam, dan pedas sekaligus.",
+          "Komposisinya berani dan kaya rasa."
+        ],
+        "es": [
+          "Cocina europea inspirada en Asia, resuelta de forma fresca, moderna y muy personal.",
+          "Cada plato combina sabores con raíz en la cocina asiática, con dulzor, acidez y picante a la vez.",
+          "Las composiciones son contundentes y llenas de sabor."
+        ],
+        "fr": [
+          "Une cuisine européenne inspirée de l'Asie, traitée de façon fraîche, moderne et très personnelle.",
+          "Chaque assiette associe des saveurs ancrées dans la cuisine asiatique, avec sucre, acidité et piquant à la fois.",
+          "Les compositions sont puissantes et pleines de saveur."
+        ],
+        "it": [
+          "Cucina europea ispirata all'Asia, interpretata in modo fresco, moderno e del tutto personale.",
+          "Ogni piatto costruisce abbinamenti radicati nella cucina asiatica, con dolcezza, acidità e piccante insieme.",
+          "Le composizioni sono decise e ricche di sapore."
+        ],
+        "pt-BR": [
+          "Cozinha europeia inspirada na Ásia, feita de um jeito fresco, moderno e bem pessoal.",
+          "Cada prato monta combinações enraizadas na cozinha asiática, com doce, ácido e picante ao mesmo tempo.",
+          "As composições são marcantes e cheias de sabor."
+        ],
+        "de": [
+          "Europäische Küche mit asiatischer Inspiration, frisch, modern und ganz eigenständig umgesetzt.",
+          "Jeder Teller verbindet Kombinationen mit Wurzeln in der asiatischen Küche, mit Süße, Säure und Schärfe zugleich.",
+          "Die Kompositionen sind kraftvoll und geschmacksintensiv."
+        ],
+        "ru": [
+          "Европейская кухня, вдохновлённая Азией, — свежо, современно и совершенно по-своему.",
+          "В каждой тарелке сочетания, восходящие к азиатской кухне, где вместе звучат сладость, кислинка и острота.",
+          "Композиции мощные и насыщенные по вкусу."
+        ],
+        "cs": [
+          "Evropská kuchyně inspirovaná Asií, pojatá svěže, moderně a zcela osobitě.",
+          "Každý talíř staví na kombinacích z asijské kuchyně, se sladkostí, kyselostí i pálivostí zároveň.",
+          "Kompozice jsou výrazné a plné chuti."
+        ],
+        "pl": [
+          "Kuchnia europejska inspirowana Azją, podana świeżo, nowocześnie i bardzo po swojemu.",
+          "Każdy talerz łączy smaki zakorzenione w kuchni azjatyckiej, ze słodyczą, kwasowością i ostrością naraz.",
+          "Kompozycje są wyraziste i pełne smaku."
+        ],
+        "el": [
+          "Ευρωπαϊκή κουζίνα με έμπνευση από την Ασία, φρέσκια, σύγχρονη και εντελώς προσωπική.",
+          "Κάθε πιάτο στήνει συνδυασμούς με ρίζες στην ασιατική κουζίνα, με γλύκα, οξύτητα και καυτερό μαζί.",
+          "Οι συνθέσεις είναι δυναμικές και γεμάτες γεύση."
+        ],
+        "tr": [
+          "Asya'dan ilham alan Avrupa mutfağı; taze, modern ve tamamen kendine özgü biçimde yorumlanıyor.",
+          "Her tabak Asya mutfağına dayanan eşleşmeler kuruyor; tatlı, ekşi ve acı bir arada.",
+          "Kompozisyonlar güçlü ve lezzet dolu."
+        ],
+        "nl": [
+          "Europese keuken met Aziatische inspiratie, fris, modern en heel eigen uitgevoerd.",
+          "Elk bord bouwt combinaties met wortels in de Aziatische keuken, met zoet, zuur en pit tegelijk.",
+          "De composities zijn krachtig en vol smaak."
+        ],
+        "da": [
+          "Europæisk køkken med asiatisk inspiration, udført friskt, moderne og helt personligt.",
+          "Hver tallerken bygger på kombinationer med rødder i det asiatiske køkken, med sødme, syre og styrke på én gang.",
+          "Kompositionerne er kraftfulde og fulde af smag."
+        ],
+        "nb": [
+          "Europeisk kjøkken med asiatisk inspirasjon, gjort friskt, moderne og helt personlig.",
+          "Hver tallerken bygger på kombinasjoner med røtter i asiatisk mat, med sødme, syre og styrke på én gang.",
+          "Komposisjonene er kraftfulle og fulle av smak."
+        ],
+        "sv": [
+          "Europeisk mat med asiatisk inspiration, gjord fräscht, modernt och helt personligt.",
+          "Varje tallrik bygger på kombinationer med rötter i det asiatiska köket, med sötma, syra och hetta på en gång.",
+          "Kompositionerna är kraftfulla och smakrika."
+        ],
+        "fi": [
+          "Aasiasta inspiroitunutta eurooppalaista ruokaa, tehty raikkaasti, modernisti ja täysin omalla tavalla.",
+          "Jokainen annos rakentuu aasialaiseen keittiöön juurtuvista yhdistelmistä, joissa makeus, happamuus ja tulisuus kohtaavat.",
+          "Kokonaisuudet ovat voimakkaita ja täyteläisen makuisia."
         ]
       },
       "signature": {
@@ -437,9 +435,10 @@
         "id": "Langoustine wasabi"
       },
       "sources": [
-        "https://guide.michelin.com/de/de/berlin-region/berlin/restaurant/tim-raue",
+        "https://guide.michelin.com/en/berlin-region/berlin/restaurant/tim-raue",
         "https://www.visitberlin.de/en/restaurant-tim-raue",
-        "https://www.timeout.com/berlin/restaurants/tim-raue"
+        "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/les-grandes-tables-du-monde-tim-raue-geehrt/?page=2",
+        "https://www.berliner-zeitung.de/article/berlin-behaelt-sein-einziges-drei-sterne-restaurant-erneut-hoechste-michelin-auszeichnung-fuer-rutz-10126826"
       ]
     },
     {
