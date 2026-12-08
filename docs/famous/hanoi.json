@@ -66,134 +66,157 @@
         "id": "Bun cha (babi bakar dengan bihun)"
       },
       "symbol": "flame.fill",
-      "address": "24 Lê Văn Hưu, Hai Bà Trưng, Hà Nội",
+      "address": "24 Lê Văn Hưu, Phan Chu Trinh, Hai Bà Trưng, Hà Nội",
       "latitude": 21.01805,
       "longitude": 105.85388,
       "family": "meat",
       "depth": 3.0,
-      "kick": 2.5,
+      "kick": 2.0,
       "axes": {
         "doneness": 4.5,
         "fat": 3.5,
         "meatiness": 3.5
       },
       "confidence": "medium",
-      "eye": "harmony",
+      "eye": "technique",
       "notes": {
         "ko": [
-          "숯불에 구운 떡갈비와 삼겹살에서 연기 향과 살짝 캐러멜 같은 단맛이 난다.",
-          "찍어 먹는 국물은 가볍고 은근히 달며 피시소스와 식초가 새콤짭짤하게 받친다.",
-          "생허브와 차가운 쌀국수가 고기의 기름기를 산뜻하게 덜어 준다."
+          "고기를 조금씩 나눠 숯불에 구워 연기 향이 배고 살짝 캐러멜처럼 익지만 마르지 않는다.",
+          "완자는 촉촉하고 부드러워 국물에 담가도 흐트러지지 않고, 삼겹살은 비계와 살코기가 섞여 씹는 맛이 겹겹이다.",
+          "찍어 먹는 국물은 가볍고 은근히 달다.",
+          "향긋한 허브와 싱싱한 잎채소가 곁들여져 소박한 맛이 흐뭇하게 어우러진다."
         ],
         "en": [
-          "Charcoal-grilled patties and pork belly bring smoke and a light caramelized sweetness.",
-          "The dipping broth is light and gently sweet, with fish sauce and vinegar for tang.",
-          "Fresh herbs and cold rice noodles lighten the pork fat."
-        ],
-        "ru": [
-          "Котлетки и свиная грудинка на углях дают дымок и лёгкую карамельную сладость.",
-          "Бульон для макания лёгкий и мягко сладкий, кислинку добавляют рыбный соус и уксус.",
-          "Свежая зелень и холодная рисовая лапша облегчают свиной жир."
-        ],
-        "cs": [
-          "Placičky a bůček grilované na dřevěném uhlí přinášejí kouř a lehkou karamelovou sladkost.",
-          "Omáčka k namáčení je lehká a jemně sladká, s rybí omáčkou a octem pro kyselost.",
-          "Čerstvé bylinky a studené rýžové nudle odlehčí vepřový tuk."
-        ],
-        "pl": [
-          "Kotleciki i boczek grillowane na węglu drzewnym dają dym i lekką karmelową słodycz.",
-          "Bulion do maczania jest lekki i delikatnie słodki, z sosem rybnym i octem dla kwaskowości.",
-          "Świeże zioła i zimny makaron ryżowy odciążają wieprzowy tłuszcz."
-        ],
-        "el": [
-          "Τα μπιφτεκάκια και η πανσέτα ψημένα στα κάρβουνα φέρνουν καπνό και μια ελαφριά καραμελωμένη γλύκα.",
-          "Ο ζωμός για βούτηγμα είναι ελαφρύς και ήπια γλυκός, με σάλτσα ψαριού και ξίδι για ξινάδα.",
-          "Τα φρέσκα μυρωδικά και τα κρύα νουντλς ρυζιού ελαφραίνουν το λίπος του χοιρινού."
-        ],
-        "tr": [
-          "Kömürde ızgara edilen köfteler ve domuz göğsü duman ve hafif karamelize bir tatlılık getiriyor.",
-          "Batırma suyu hafif ve yumuşak tatlı; balık sosu ve sirke ekşilik katıyor.",
-          "Taze otlar ve soğuk pirinç eriştesi domuz yağını hafifletiyor."
-        ],
-        "es": [
-          "Las hamburguesitas y la panceta a la brasa aportan humo y un ligero dulzor caramelizado.",
-          "El caldo para mojar es ligero y suavemente dulce, con salsa de pescado y vinagre que le dan un punto ácido.",
-          "Las hierbas frescas y los fideos de arroz fríos aligeran la grasa del cerdo."
-        ],
-        "fr": [
-          "Les galettes de porc et la poitrine grillées au charbon apportent fumée et légère douceur caramélisée.",
-          "Le bouillon pour tremper est léger et doucement sucré, avec nuoc-mâm et vinaigre pour l'acidité.",
-          "Les herbes fraîches et les vermicelles de riz froids allègent le gras du porc."
-        ],
-        "it": [
-          "Polpette e pancetta di maiale grigliate sulla brace portano fumo e una leggera dolcezza caramellata.",
-          "Il brodo da intingere è leggero e appena dolce, con salsa di pesce e aceto per l'acidità.",
-          "Erbe fresche e noodles di riso freddi alleggeriscono il grasso del maiale."
-        ],
-        "pt-BR": [
-          "Os bolinhos e a barriga de porco grelhados no carvão trazem fumaça e um leve dulçor caramelizado.",
-          "O caldo para molhar é leve e levemente adocicado, com molho de peixe e vinagre dando acidez.",
-          "Ervas frescas e macarrão de arroz frio aliviam a gordura do porco."
-        ],
-        "de": [
-          "Über Holzkohle gegrillte Frikadellen und Schweinebauch bringen Rauch und eine leicht karamellige Süße.",
-          "Die Dipbrühe ist leicht und sanft süß, mit Fischsauce und Essig für Säure.",
-          "Frische Kräuter und kalte Reisnudeln machen das Schweinefett leichter."
-        ],
-        "nl": [
-          "Op houtskool gegrilde burgertjes en buikspek brengen rook en een lichte, gekarameliseerde zoetheid.",
-          "De dipbouillon is licht en zacht zoet, met vissaus en azijn voor het zuur.",
-          "Verse kruiden en koude rijstnoedels maken het varkensvet lichter."
-        ],
-        "da": [
-          "Trækulsgrillede frikadeller og flæsk giver røg og en let karamelliseret sødme.",
-          "Dyppebouillonen er let og mildt sød, med fiskesauce og eddike til syre.",
-          "Friske krydderurter og kolde risnudler letter svinefedtet."
-        ],
-        "nb": [
-          "Trekullgrillede kjøttkaker og sideflesk gir røyk og en lett karamellisert sødme.",
-          "Dippekraften er lett og mildt søt, med fiskesaus og eddik for syre.",
-          "Friske urter og kalde risnudler letter svinefettet."
-        ],
-        "sv": [
-          "Kolgrillade färsbiffar och sidfläsk ger rök och en lätt karamelliserad sötma.",
-          "Doppbuljongen är lätt och milt söt, med fisksås och ättika för syra.",
-          "Färska örter och kalla risnudlar lättar upp fläskfettet."
-        ],
-        "fi": [
-          "Hiilillä grillatut pihvit ja porsaankylki tuovat savua ja kevyttä karamellisoitunutta makeutta.",
-          "Dippiliemi on kevyt ja miedon makea, ja kalakastike ja etikka tuovat happamuutta.",
-          "Tuoreet yrtit ja kylmät riisinuudelit keventävät porsaan rasvaa."
+          "The pork is grilled over charcoal in small batches, so it turns smoky and lightly caramelized without drying out.",
+          "The patties are juicy and soft yet stay intact in the broth, while the pork belly mixes fat and lean for a layered bite.",
+          "The dipping broth is light and gently sweet.",
+          "Fragrant herbs and fresh salad leaves round it out into a satisfying, rustic bowl."
         ],
         "ja": [
-          "炭火で焼いたつくねと豚バラが、燻した香りと軽いカラメルの甘みを運ぶ。",
-          "つけ汁は軽くほんのり甘く、ヌックマムと酢で酸味が立つ。",
-          "生のハーブと冷たい米麺が豚の脂を軽くする。"
+          "豚肉は少しずつ炭火で焼かれ、スモーキーでほのかにキャラメル状の焼き色がつきながらもパサつかない。",
+          "つくねはジューシーで柔らかく、スープに浸しても崩れない。豚バラは脂と赤身が混ざり、噛むほどに層のある食感だ。",
+          "つけ汁は軽く、やさしい甘さがある。",
+          "香りのよいハーブと新鮮な葉野菜が添えられ、素朴な味わいに満足感がある。"
         ],
         "zh-Hans": [
-          "炭烤肉饼和五花肉带着烟熏味和淡淡的焦糖甜。",
-          "蘸汁清淡微甜，用鱼露和醋带出酸味。",
-          "新鲜香草和冰凉的米线让猪油不显腻。"
+          "猪肉分小批用炭火烤，带着烟熏香和淡淡的焦糖色，却不发干。",
+          "肉饼多汁柔软，泡在汤里也不散；五花肉肥瘦相间，口感层次分明。",
+          "蘸汤清淡，带着柔和的甜味。",
+          "配上芬芳的香草和新鲜的生菜，朴实的味道令人满足。"
         ],
         "zh-Hant": [
-          "炭烤肉餅和五花肉帶著煙燻香與淡淡焦糖甜味。",
-          "沾汁清淡微甜，魚露和醋帶出酸味。",
-          "新鮮香草和冰涼米線讓豬油感變輕。"
+          "豬肉分小批以炭火燒烤，帶著煙燻香與淡淡的焦糖色，卻不乾柴。",
+          "肉餅多汁柔軟，泡在湯裡也不散；五花肉肥瘦相間，口感層次分明。",
+          "沾湯清爽，帶著柔和的甜味。",
+          "搭配芬芳的香草與新鮮生菜，樸實的滋味令人滿足。"
         ],
         "th": [
-          "หมูบดปั้นและหมูสามชั้นย่างถ่านให้กลิ่นควันและความหวานคาราเมลบางๆ",
-          "น้ำจิ้มรสเบาหวานอ่อน มีน้ำปลาและน้ำส้มสายชูให้ความเปรี้ยว",
-          "ผักสมุนไพรสดและเส้นขนมจีนเย็นช่วยให้มันหมูเบาลง"
+          "หมูย่างบนเตาถ่านทีละน้อย จึงหอมควันและเกรียมคาราเมลเล็กน้อยโดยไม่แห้ง",
+          "หมูบดปั้นชุ่มฉ่ำและนุ่ม แช่ในน้ำซุปก็ไม่แตก ส่วนหมูสามชั้นมีทั้งมันและเนื้อแดง เคี้ยวแล้วได้หลายสัมผัส",
+          "น้ำซุปสำหรับจิ้มเบาและหวานอ่อน ๆ",
+          "เสิร์ฟพร้อมสมุนไพรหอมและผักสลัดสด ได้รสชาติบ้าน ๆ ที่อิ่มใจ"
         ],
         "vi": [
-          "Chả viên và ba chỉ nướng than mang mùi khói và vị ngọt caramel nhẹ.",
-          "Nước chấm nhẹ và ngọt dịu, có nước mắm và giấm cho vị chua.",
-          "Rau thơm và bún nguội giúp bớt ngấy mỡ heo."
+          "Thịt được nướng than từng mẻ nhỏ nên thơm mùi khói, hơi cháy cạnh như caramel mà không bị khô.",
+          "Chả mọng nước, mềm nhưng ngâm trong nước chấm vẫn không nát; thịt ba chỉ có cả mỡ lẫn nạc nên ăn có nhiều tầng.",
+          "Nước chấm nhẹ và ngọt dịu.",
+          "Ăn kèm rau thơm và xà lách tươi, hương vị mộc mạc mà thỏa mãn."
         ],
         "id": [
-          "Patty dan samcan babi yang dibakar di atas arang membawa aroma asap dan manis karamel yang ringan.",
-          "Kuah celupnya ringan dan sedikit manis, dengan kecap ikan dan cuka untuk rasa asam.",
-          "Daun-daunan segar dan bihun dingin meringankan lemak babinya."
+          "Daging babi dipanggang di atas arang sedikit demi sedikit, jadi beraroma asap dan sedikit karamel tanpa menjadi kering.",
+          "Patty-nya juicy dan lembut tetapi tetap utuh di dalam kuah, sementara samcan yang berlemak dan berdaging memberi gigitan berlapis.",
+          "Kuah celupnya ringan dan manis lembut.",
+          "Daun herba yang harum dan selada segar melengkapinya menjadi semangkuk sederhana yang memuaskan."
+        ],
+        "es": [
+          "El cerdo se asa al carbón en tandas pequeñas, así queda ahumado y ligeramente caramelizado sin resecarse.",
+          "Las albóndigas son jugosas y tiernas, pero no se deshacen en el caldo; la panceta mezcla grasa y carne magra en cada bocado.",
+          "El caldo para mojar es ligero y suavemente dulce.",
+          "Hierbas aromáticas y hojas frescas completan un plato rústico y satisfactorio."
+        ],
+        "fr": [
+          "Le porc est grillé au charbon par petites quantités : il prend un goût fumé et légèrement caramélisé sans se dessécher.",
+          "Les boulettes sont juteuses et tendres mais tiennent dans le bouillon, tandis que la poitrine mêle gras et maigre pour une mâche en couches.",
+          "Le bouillon à tremper est léger et doucement sucré.",
+          "Herbes parfumées et salade fraîche complètent un bol rustique et généreux."
+        ],
+        "it": [
+          "Il maiale è grigliato sulla brace a piccoli lotti, così diventa affumicato e leggermente caramellato senza seccarsi.",
+          "Le polpettine sono succose e morbide ma restano intere nel brodo, mentre la pancetta alterna grasso e magro a ogni morso.",
+          "Il brodo in cui intingere è leggero e delicatamente dolce.",
+          "Erbe profumate e insalata fresca completano un piatto rustico e appagante."
+        ],
+        "pt-BR": [
+          "O porco é grelhado no carvão em pequenas levas, ficando defumado e levemente caramelizado sem ressecar.",
+          "Os bolinhos são suculentos e macios, mas não se desmancham no caldo; a barriga mistura gordura e carne magra numa mordida em camadas.",
+          "O caldo para molhar é leve e suavemente doce.",
+          "Ervas perfumadas e folhas frescas completam um prato rústico e satisfatório."
+        ],
+        "de": [
+          "Das Schweinefleisch wird in kleinen Portionen über Holzkohle gegrillt und wird dadurch rauchig und leicht karamellisiert, ohne auszutrocknen.",
+          "Die Frikadellen sind saftig und weich, zerfallen aber nicht in der Brühe; der Bauch mischt Fett und mageres Fleisch zu einem vielschichtigen Biss.",
+          "Die Dip-Brühe ist leicht und sanft süß.",
+          "Duftende Kräuter und frischer Salat runden die rustikale Schale zufriedenstellend ab."
+        ],
+        "ru": [
+          "Свинину жарят на углях небольшими порциями, поэтому она пахнет дымком и слегка карамелизуется, не пересыхая.",
+          "Котлетки сочные и мягкие, но не разваливаются в бульоне, а грудинка сочетает жир и мясо, давая многослойный укус.",
+          "Бульон для макания лёгкий и мягко сладкий.",
+          "Ароматная зелень и свежие листья салата дополняют простое, но сытное блюдо."
+        ],
+        "cs": [
+          "Vepřové se griluje na dřevěném uhlí po malých dávkách, takže je kouřové a lehce karamelizované, ale nevysuší se.",
+          "Karbanátky jsou šťavnaté a měkké, a přesto se ve vývaru nerozpadnou; bůček spojuje tuk a libové maso do vrstveného sousta.",
+          "Vývar na namáčení je lehký a jemně nasládlý.",
+          "Voňavé bylinky a čerstvé listy salátu z toho dělají prosté, uspokojivé jídlo."
+        ],
+        "pl": [
+          "Wieprzowina jest grillowana na węglu drzewnym małymi porcjami, więc nabiera dymnego, lekko karmelowego smaku, nie wysychając.",
+          "Kotleciki są soczyste i miękkie, ale nie rozpadają się w bulionie, a boczek łączy tłuszcz i chude mięso w warstwowym kęsie.",
+          "Bulion do maczania jest lekki i delikatnie słodki.",
+          "Aromatyczne zioła i świeże liście sałaty dopełniają proste, sycące danie."
+        ],
+        "el": [
+          "Το χοιρινό ψήνεται στα κάρβουνα σε μικρές παρτίδες, έτσι αποκτά καπνιστή γεύση και ελαφριά καραμελωμένη όψη χωρίς να στεγνώνει.",
+          "Τα μπιφτεκάκια είναι ζουμερά και μαλακά αλλά δεν διαλύονται στον ζωμό, ενώ η πανσέτα συνδυάζει λίπος και άπαχο κρέας σε πολυεπίπεδη μπουκιά.",
+          "Ο ζωμός για βούτηγμα είναι ελαφρύς και απαλά γλυκός.",
+          "Αρωματικά μυρωδικά και φρέσκα φύλλα σαλάτας ολοκληρώνουν ένα απλό, χορταστικό πιάτο."
+        ],
+        "tr": [
+          "Domuz eti kömür ateşinde küçük partiler halinde ızgara yapıldığı için kurumadan isli ve hafif karamelize olur.",
+          "Köfteler sulu ve yumuşaktır ama et suyunda dağılmaz; göğüs eti ise yağlı ve yağsız kısımları birleştirip katmanlı bir lokma verir.",
+          "Banmalık et suyu hafif ve yumuşak bir tatlılıktadır.",
+          "Mis kokulu otlar ve taze salata yaprakları bu sade kâseyi doyurucu biçimde tamamlar."
+        ],
+        "nl": [
+          "Het varkensvlees wordt in kleine porties boven houtskool gegrild, waardoor het rokerig en licht gekaramelliseerd wordt zonder uit te drogen.",
+          "De balletjes zijn sappig en zacht maar blijven heel in de bouillon, terwijl het buikspek vet en mager mengt tot een gelaagde hap.",
+          "De dipbouillon is licht en zacht zoet.",
+          "Geurige kruiden en verse slablaadjes maken er een eenvoudige, voldoening gevende kom van."
+        ],
+        "da": [
+          "Svinekødet grilles over trækul i små portioner, så det bliver røget og let karamelliseret uden at tørre ud.",
+          "Frikadellerne er saftige og bløde men holder sammen i bouillonen, mens flæsket blander fedt og magert kød til en lagdelt bid.",
+          "Dyppebouillonen er let og mildt sød.",
+          "Duftende krydderurter og friske salatblade gør det til en enkel og tilfredsstillende skål."
+        ],
+        "nb": [
+          "Svinekjøttet grilles over trekull i små porsjoner, så det blir røykete og lett karamellisert uten å tørke ut.",
+          "Kjøttkakene er saftige og myke, men holder seg hele i buljongen, mens sideflesket blander fett og magert kjøtt til en lagdelt bit.",
+          "Dyppebuljongen er lett og mildt søt.",
+          "Duftende urter og friske salatblader gjør det til en enkel og mettende bolle."
+        ],
+        "sv": [
+          "Fläsket grillas över träkol i små omgångar, så att det blir rökigt och lätt karamelliserat utan att torka ut.",
+          "Biffarna är saftiga och mjuka men håller ihop i buljongen, medan sidfläsket blandar fett och magert kött till en lagrad tugga.",
+          "Doppbuljongen är lätt och milt söt.",
+          "Doftande örter och färska salladsblad gör det till en enkel och tillfredsställande skål."
+        ],
+        "fi": [
+          "Porsas grillataan hiilillä pienissä erissä, joten se saa savuisen, kevyesti karamellisoituneen pinnan kuivumatta.",
+          "Pihvit ovat mehukkaita ja pehmeitä mutta pysyvät liemessä koossa, ja kylki yhdistää rasvan ja vähärasvaisen lihan kerroksellisiksi suupaloiksi.",
+          "Dippiliemi on kevyt ja miedon makea.",
+          "Tuoksuvat yrtit ja tuoreet salaatinlehdet tekevät siitä yksinkertaisen ja täyttävän annoksen."
         ]
       },
       "signature": {
@@ -222,9 +245,9 @@
         "id": "Paket Obama (bun cha, lumpia seafood, bir Hanoi)"
       },
       "sources": [
-        "https://guide.michelin.com/vn/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien",
+        "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/bun-cha-huong-lien",
         "https://danielfooddiary.com/2025/12/11/bunchahuonglien/",
-        "https://joinpearl.co/restaurants/hanoi/bun-cha-huong-lien-hai-ba-trung"
+        "https://baodautu.vn/nhieu-nguoi-doi-mua-toi-an-bun-cha-obama-d45617.html"
       ]
     },
     {
@@ -290,129 +313,152 @@
       "latitude": 21.03364,
       "longitude": 105.84638,
       "family": "noodle",
-      "depth": 2.5,
+      "depth": 3.0,
       "kick": 1.5,
       "axes": {
         "noodleBite": 3.0,
-        "broth": 2.0
+        "broth": 3.0
       },
       "confidence": "medium",
-      "eye": "technique",
+      "eye": "personality",
       "notes": {
         "ko": [
-          "소뼈를 오래 고아 국물이 맑고 조미료 없이 뼈와 피시소스에서 나온 단맛이 은은하다.",
-          "쌀국수는 퍼지지 않고 살짝 쫄깃하게 씹힌다.",
-          "얇게 썬 생고기, 양지, 차돌을 고를 수 있고 꽈이를 적셔 먹으면 고소함이 더해진다."
+          "국물은 오래 고은 소뼈와 소고기에 파 · 생강 · 전통 느억맘을 더한 것으로, 향신료를 겹겹이 쓰지 않아 달고 고소하면서도 맑다.",
+          "단맛을 내려고 화학조미료를 쓰지 않고, 계피나 팔각도 넣지 않는다.",
+          "라임이나 마늘 식초 대신 고추를 담근 식초 몇 방울만 곁들여 소고기 맛이 묻히지 않게 한다.",
+          "고기는 살짝 익힌 치맛살, 미디엄 레어 우둔살, 푹 익힌 양지머리 가운데 고르고, 바삭한 꽈이나 노른자를 더해 풍성하게 먹는다."
         ],
         "en": [
-          "Long-simmered beef bones give a clear broth with a soft sweetness from bones and fish sauce, no MSG.",
-          "The rice noodles hold their shape with a gentle chew.",
-          "Choose rare beef, flank or brisket, and dunk quay crullers for extra richness."
-        ],
-        "ru": [
-          "Говяжьи кости долго варят, бульон прозрачный, с мягкой сладостью от костей и рыбного соуса, без глутамата.",
-          "Рисовая лапша держит форму и слегка упругая.",
-          "Можно выбрать полусырую говядину, пашину или грудинку, а пончики куай макают в бульон для насыщенности."
-        ],
-        "cs": [
-          "Dlouho vařené hovězí kosti dávají čirý vývar s měkkou sladkostí z kostí a rybí omáčky, bez glutamátu.",
-          "Rýžové nudle drží tvar a jsou jemně pružné.",
-          "Na výběr je syrové hovězí, bok nebo hrudí a namáčení smažených quẩy přidá plnost."
-        ],
-        "pl": [
-          "Długo gotowane kości wołowe dają klarowny bulion o miękkiej słodyczy z kości i sosu rybnego, bez glutaminianu.",
-          "Makaron ryżowy trzyma kształt i jest delikatnie sprężysty.",
-          "Można wybrać surową wołowinę, łatę albo mostek, a maczane pączki quay dodają pełni."
-        ],
-        "el": [
-          "Κόκαλα βοδινού σιγοβρασμένα πολλές ώρες δίνουν διαυγή ζωμό με απαλή γλύκα από τα κόκαλα και τη σάλτσα ψαριού, χωρίς γλουταμινικό.",
-          "Τα νουντλς ρυζιού κρατούν το σχήμα τους με ήπια μάσηση.",
-          "Μπορείτε να διαλέξετε ωμό βοδινό, λάπα ή στήθος, και να βουτήξετε κουάι για περισσότερο πλούτο."
-        ],
-        "tr": [
-          "Uzun süre kaynatılan dana kemikleri berrak bir su veriyor; kemik ve balık sosundan gelen yumuşak bir tatlılık var, MSG yok.",
-          "Pirinç erişteleri şeklini koruyor, hafif çiğnemelik.",
-          "Az pişmiş dana, böğür ya da döş seçilebiliyor; daha fazla zenginlik için quẩy hamur kızartması batırılıyor."
-        ],
-        "es": [
-          "Los huesos de ternera cocidos largo rato dan un caldo claro con un dulzor suave que sale del hueso y la salsa de pescado, sin glutamato.",
-          "Los fideos de arroz mantienen la forma y tienen un mordisco suave.",
-          "Se puede elegir ternera poco hecha, falda o pecho, y mojar churros quay para más untuosidad."
-        ],
-        "fr": [
-          "Les os de bœuf mijotés longuement donnent un bouillon clair à la douceur légère venue des os et du nuoc-mâm, sans glutamate.",
-          "Les nouilles de riz tiennent bien, avec une mâche douce.",
-          "On choisit bœuf saignant, flanchet ou poitrine, et on y trempe des beignets quay pour plus de richesse."
-        ],
-        "it": [
-          "Le ossa di manzo cotte a lungo danno un brodo limpido con una dolcezza morbida che viene da ossa e salsa di pesce, senza glutammato.",
-          "I noodles di riso tengono la forma, con una leggera masticabilità.",
-          "Si sceglie tra manzo al sangue, pancia o punta di petto, e si intingono i quẩy fritti per avere più ricchezza."
-        ],
-        "pt-BR": [
-          "Ossos de boi cozidos longamente dão um caldo claro, com um dulçor suave vindo dos ossos e do molho de peixe, sem glutamato.",
-          "O macarrão de arroz mantém a forma, com uma leve elasticidade.",
-          "Dá para escolher carne malpassada, fraldinha ou peito, e mergulhar os bolinhos fritos quay deixa tudo mais rico."
-        ],
-        "de": [
-          "Lange ausgekochte Rinderknochen ergeben eine klare Brühe mit sanfter Süße aus Knochen und Fischsauce, ohne Glutamat.",
-          "Die Reisnudeln behalten ihre Form und haben sanften Biss.",
-          "Man wählt rohes Rindfleisch, Flanke oder Brust und tunkt Quẩy-Krapfen ein für mehr Fülle."
-        ],
-        "nl": [
-          "Lang getrokken runderbotten geven een heldere bouillon met een zachte zoetheid van botten en vissaus, zonder ve-tsin.",
-          "De rijstnoedels houden hun vorm en hebben een zachte beet.",
-          "Kies rosé rundvlees, flank of borst, en doop quay-soepstengels erin voor extra rijkheid."
-        ],
-        "da": [
-          "Længe kogte okseben giver en klar bouillon med en blød sødme fra ben og fiskesauce, uden MSG.",
-          "Risnudlerne holder formen med en blid bid.",
-          "Vælg rosa oksekød, flanke eller bryst, og dyp quay-crullere i for ekstra fylde."
-        ],
-        "nb": [
-          "Lenge kokte storfebein gir en klar kraft med en myk sødme fra bein og fiskesaus, uten MSG.",
-          "Risnudlene holder formen og har en mild tyggemotstand.",
-          "Velg rosa storfekjøtt, flanke eller bryst, og dypp quay-smultringer i for ekstra fylde."
-        ],
-        "sv": [
-          "Långkokta nötben ger en klar buljong med en mjuk sötma från ben och fisksås, utan MSG.",
-          "Risnudlarna håller formen och har ett milt tuggmotstånd.",
-          "Välj rosa nötkött, flankstek eller bringa, och doppa quay-munkar för extra fyllighet."
-        ],
-        "fi": [
-          "Pitkään keitetyt naudanluut antavat kirkkaan liemen, jossa on luiden ja kalakastikkeen pehmeää makeutta ilman glutamaattia.",
-          "Riisinuudelit pitävät muotonsa, ja niissä on lempeää purutuntumaa.",
-          "Valitse raaka naudanliha, kuve tai rinta, ja kasta quay-munkkeja liemeen lisätäyteläisyyden saamiseksi."
+          "The broth comes from long-simmered beef bones and beef with scallion, ginger and traditional fish sauce, sweet, aromatic and rich yet clean rather than heavily spiced.",
+          "No MSG is used for sweetness, and there is no cinnamon or star anise.",
+          "Instead of lime or garlic vinegar, only a few drops of chili vinegar are offered so the beef flavor is not masked.",
+          "Choose rare flank, medium-rare round or well-done brisket, and add crisp quay or a golden egg yolk for richness."
         ],
         "ja": [
-          "牛骨を長時間煮出した澄んだスープで、骨とヌックマムのやわらかな甘みがあり、化学調味料は使わない。",
-          "米麺は形が崩れず、やさしいコシがある。",
-          "レアの牛肉、フランク、ブリスケットから選び、揚げパンのクワイを浸すとコクが増す。"
+          "スープは長時間煮込んだ牛骨と牛肉にネギ、生姜、伝統的なヌックマムを合わせたもので、香辛料を重ねず、甘く香り高くコクがありながら澄んでいる。",
+          "甘みを出すための化学調味料は使わず、シナモンや八角も入れない。",
+          "ライムやにんにく酢の代わりに唐辛子を漬けた酢を数滴添えるだけで、牛肉の味を消さないようにしている。",
+          "肉はレアのフランク、ミディアムレアのもも、よく火を通したブリスケットから選び、揚げパンのクワイや卵黄を加えて濃厚に楽しむ。"
         ],
         "zh-Hans": [
-          "长时间熬煮的牛骨汤清澈，骨头和鱼露带来柔和的甜，不加味精。",
-          "河粉不易断，口感柔中带韧。",
-          "可选生牛肉、牛腩或牛胸，蘸油条吃更香浓。"
+          "汤底用久熬的牛骨和牛肉，加葱、姜和传统鱼露，不靠繁复香料，甜香醇厚又清爽。",
+          "不用味精提甜，也不放肉桂和八角。",
+          "不配青柠或蒜醋，只备几滴泡辣椒的醋，免得盖住牛肉的味道。",
+          "牛肉可选半生牛腩、五分熟牛腿肉或全熟胸腩，再加酥脆的油条或金黄蛋黄，更显丰腴。"
         ],
         "zh-Hant": [
-          "長時間熬煮的牛骨帶出清澈湯頭，骨頭和魚露的甜味柔和，不加味精。",
-          "河粉不易爛，帶溫和的嚼勁。",
-          "可選生牛肉、牛腩或牛胸，泡入油條更添濃郁。"
+          "湯底以久熬的牛骨與牛肉，加入蔥、薑與傳統魚露，不靠繁複香料，甘香醇厚又清爽。",
+          "不用味精提甜，也不放肉桂與八角。",
+          "不配青檸或蒜醋，只備幾滴泡辣椒的醋，免得蓋過牛肉的滋味。",
+          "牛肉可選半生牛腩、五分熟牛腿肉或全熟胸腩，再加酥脆的油條或金黃蛋黃，更顯豐腴。"
         ],
         "th": [
-          "กระดูกวัวเคี่ยวนานให้น้ำซุปใส หวานนุ่มจากกระดูกและน้ำปลา ไม่ใส่ผงชูรส",
-          "เส้นก๋วยเตี๋ยวคงรูป เคี้ยวหนึบเบาๆ",
-          "เลือกได้ทั้งเนื้อลวก เนื้อน่อง หรือเนื้อเสือร้องไห้ และจุ่มปาท่องโก๋เพิ่มความมัน"
+          "น้ำซุปเคี่ยวจากกระดูกวัวและเนื้อวัวนาน ใส่ต้นหอม ขิง และน้ำปลาแบบดั้งเดิม ไม่ใช้เครื่องเทศมาก จึงหวาน หอม กลมกล่อมแต่ใส",
+          "ไม่ใช้ผงชูรสเพื่อเพิ่มความหวาน และไม่ใส่อบเชยหรือโป๊ยกั๊ก",
+          "แทนที่จะให้มะนาวหรือน้ำส้มกระเทียม ร้านมีเพียงน้ำส้มพริกดองไม่กี่หยด เพื่อไม่ให้กลบรสเนื้อ",
+          "เลือกได้ทั้งเนื้อส่วนท้องลวก เนื้อสะโพกสุกปานกลาง หรือเนื้อหน้าอกสุก แล้วเติมปาท่องโก๋กรอบหรือไข่แดงให้รสเข้มข้นขึ้น"
         ],
         "vi": [
-          "Xương bò ninh lâu cho nước dùng trong, ngọt dịu từ xương và nước mắm, không dùng mì chính.",
-          "Bánh phở giữ được hình dạng, dai nhẹ.",
-          "Chọn tái, nạm hoặc gầu, và chấm quẩy để thêm béo."
+          "Nước dùng ninh kỹ từ xương bò và thịt bò, thêm hành, gừng và nước mắm truyền thống, không nhiều gia vị nên ngọt, thơm, béo mà vẫn thanh.",
+          "Quán không dùng mì chính để tạo vị ngọt, cũng không cho quế hay hồi.",
+          "Thay vì chanh hay giấm tỏi, quán chỉ có vài giọt giấm ngâm ớt để không át vị thịt bò.",
+          "Khách chọn tái nạm, tái hay chín, rồi thêm quẩy giòn hoặc lòng đỏ trứng cho đậm đà."
         ],
         "id": [
-          "Tulang sapi yang direbus lama menghasilkan kuah bening dengan manis lembut dari tulang dan kecap ikan, tanpa MSG.",
-          "Mi berasnya tetap utuh dengan kekenyalan yang lembut.",
-          "Pilih daging sapi setengah matang, sengkel, atau sandung lamur, lalu celupkan cakwe quay untuk rasa lebih kaya."
+          "Kuahnya dari tulang dan daging sapi yang direbus lama dengan daun bawang, jahe, dan kecap ikan tradisional, manis, harum, gurih namun bening karena tak banyak rempah.",
+          "Tidak memakai MSG untuk rasa manis, juga tanpa kayu manis atau bunga lawang.",
+          "Alih-alih jeruk nipis atau cuka bawang putih, hanya disediakan beberapa tetes cuka cabai agar rasa sapi tidak tertutup.",
+          "Pilih sengkel setengah matang, paha medium rare, atau sandung lamur matang, lalu tambahkan cakwe renyah atau kuning telur agar lebih kaya."
+        ],
+        "es": [
+          "El caldo se hace con huesos y carne de res cocidos largo rato, con cebolleta, jengibre y salsa de pescado tradicional; es dulce, aromático y sabroso, pero limpio, sin exceso de especias.",
+          "No se usa glutamato para endulzar, ni canela ni anís estrellado.",
+          "En lugar de lima o vinagre de ajo, solo se ofrecen unas gotas de vinagre con chile para no tapar el sabor de la carne.",
+          "Se elige entre falda poco hecha, babilla al punto menos o pecho bien hecho, y se añade quẩy crujiente o una yema dorada para darle riqueza."
+        ],
+        "fr": [
+          "Le bouillon vient d'os et de viande de bœuf longuement mijotés avec ciboule, gingembre et nuoc-mâm traditionnel : doux, parfumé et riche, mais limpide, sans excès d'épices.",
+          "Pas de glutamate pour sucrer, ni cannelle ni badiane.",
+          "Au lieu du citron vert ou du vinaigre à l'ail, seules quelques gouttes de vinaigre au piment sont proposées pour ne pas masquer le goût du bœuf.",
+          "On choisit flanchet saignant, rond à point ou poitrine bien cuite, et l'on ajoute un quẩy croustillant ou un jaune d'œuf pour plus de richesse."
+        ],
+        "it": [
+          "Il brodo nasce da ossa e carne di manzo cotte a lungo con cipollotto, zenzero e salsa di pesce tradizionale: dolce, profumato e ricco, ma limpido, senza troppe spezie.",
+          "Non si usa glutammato per addolcire, né cannella né anice stellato.",
+          "Al posto di lime o aceto all'aglio, ci sono solo poche gocce di aceto al peperoncino per non coprire il sapore del manzo.",
+          "Si sceglie tra pancia al sangue, girello media cottura o punta di petto ben cotta, aggiungendo quẩy croccante o un tuorlo dorato per più ricchezza."
+        ],
+        "pt-BR": [
+          "O caldo vem de ossos e carne bovina cozidos por muito tempo com cebolinha, gengibre e molho de peixe tradicional: doce, perfumado e encorpado, mas límpido, sem excesso de especiarias.",
+          "Não se usa glutamato para adoçar, nem canela ou anis-estrelado.",
+          "Em vez de limão ou vinagre de alho, há apenas algumas gotas de vinagre com pimenta para não encobrir o sabor da carne.",
+          "Escolhe-se fraldinha malpassada, coxão ao ponto para malpassado ou peito bem passado, e acrescenta-se quẩy crocante ou uma gema dourada para mais riqueza."
+        ],
+        "de": [
+          "Die Brühe entsteht aus lange gekochten Rinderknochen und Rindfleisch mit Frühlingszwiebel, Ingwer und traditioneller Fischsauce – süß, duftend und gehaltvoll, aber klar, ohne viele Gewürze.",
+          "Für die Süße wird kein Glutamat verwendet, auch kein Zimt oder Sternanis.",
+          "Statt Limette oder Knoblauchessig gibt es nur ein paar Tropfen Chiliessig, damit der Rindfleischgeschmack nicht überdeckt wird.",
+          "Man wählt rohe Flanke, medium-rare Oberschale oder durchgegarte Brust und gibt knusprige Quẩy oder ein goldenes Eigelb für mehr Fülle dazu."
+        ],
+        "ru": [
+          "Бульон варят долго из говяжьих костей и мяса с зелёным луком, имбирём и традиционным рыбным соусом: он сладковатый, ароматный и насыщенный, но чистый, без обилия специй.",
+          "Глутамат для сладости не добавляют, как и корицу или бадьян.",
+          "Вместо лайма или чесночного уксуса подают лишь несколько капель уксуса с перцем чили, чтобы не заглушать вкус говядины.",
+          "Можно выбрать полусырую пашину, кострец средней прожарки или хорошо проваренную грудинку и добавить хрустящие куай или золотистый желток для насыщенности."
+        ],
+        "cs": [
+          "Vývar vzniká z dlouho vařených hovězích kostí a masa se jarní cibulkou, zázvorem a tradiční rybí omáčkou – je nasládlý, voňavý a plný, ale čistý, bez spousty koření.",
+          "Glutamát na sladkost se nepoužívá, stejně jako skořice či badyán.",
+          "Místo limetky nebo česnekového octa je k dispozici jen pár kapek octa s chilli, aby nepřebily chuť hovězího.",
+          "Vybírá se syrový bok, květová špička medium rare nebo propečený hrudí, a pro plnost se přidává křupavé quẩy nebo zlatý žloutek."
+        ],
+        "pl": [
+          "Bulion gotuje się długo z wołowych kości i mięsa z dymką, imbirem i tradycyjnym sosem rybnym – jest słodkawy, aromatyczny i treściwy, a zarazem klarowny, bez nadmiaru przypraw.",
+          "Nie używa się glutaminianu dla słodyczy ani cynamonu czy anyżu gwiazdkowatego.",
+          "Zamiast limonki czy octu czosnkowego podaje się tylko kilka kropel octu z chili, by nie zagłuszyć smaku wołowiny.",
+          "Do wyboru jest surowa łata, zrazowa medium rare lub dobrze ugotowany mostek, a dla pełni smaku dodaje się chrupiące quẩy albo złote żółtko."
+        ],
+        "el": [
+          "Ο ζωμός φτιάχνεται από κόκαλα και κρέας βοδινού που σιγοβράζουν ώρες με φρέσκο κρεμμυδάκι, τζίντζερ και παραδοσιακή σάλτσα ψαριού· είναι γλυκός, αρωματικός και πλούσιος αλλά καθαρός, χωρίς πολλά μπαχαρικά.",
+          "Δεν χρησιμοποιείται γλουταμινικό για γλύκα, ούτε κανέλα ή γλυκάνισος.",
+          "Αντί για λάιμ ή ξίδι με σκόρδο, υπάρχουν μόνο λίγες σταγόνες ξιδιού με τσίλι, ώστε να μη σκεπάζεται η γεύση του βοδινού.",
+          "Διαλέγεις ωμή λάπα, μέτρια ψημένο ποντίκι ή καλοψημένο στήθος, και προσθέτεις τραγανό quẩy ή χρυσό κρόκο αυγού για περισσότερο πλούτο."
+        ],
+        "tr": [
+          "Et suyu uzun süre kaynatılan dana kemiği ve etiyle, yeşil soğan, zencefil ve geleneksel balık sosuyla yapılır; tatlı, kokulu ve dolgundur ama bol baharat olmadığı için berraktır.",
+          "Tatlılık için MSG kullanılmaz, tarçın ya da yıldız anason da konmaz.",
+          "Misket limonu ya da sarımsaklı sirke yerine, dananın tadını bastırmasın diye yalnızca birkaç damla acı biberli sirke verilir.",
+          "Az pişmiş böğür, orta az pişmiş but ya da iyi pişmiş döş arasından seçilir; zenginlik için çıtır quẩy ya da altın sarısı yumurta sarısı eklenir."
+        ],
+        "nl": [
+          "De bouillon komt van lang getrokken runderbotten en rundvlees met lente-ui, gember en traditionele vissaus: zoet, geurig en vol, maar helder, zonder veel specerijen.",
+          "Er wordt geen MSG gebruikt voor zoetheid, en ook geen kaneel of steranijs.",
+          "In plaats van limoen of knoflookazijn zijn er alleen een paar druppels chiliazijn, zodat de smaak van het rundvlees niet wordt overstemd.",
+          "Je kiest rosé flank, medium-rare fricandeau of doorgegaarde borst, en voegt knapperige quẩy of een gouden eidooier toe voor extra rijkdom."
+        ],
+        "da": [
+          "Bouillonen koges længe på oksekødsben og oksekød med forårsløg, ingefær og traditionel fiskesauce – sød, aromatisk og fyldig, men klar, uden mange krydderier.",
+          "Der bruges ikke MSG for sødmens skyld, og heller ikke kanel eller stjerneanis.",
+          "I stedet for lime eller hvidløgseddike er der kun et par dråber chilieddike, så oksesmagen ikke overdøves.",
+          "Man vælger rå flanke, medium-rare inderlår eller gennemkogt bryst og tilføjer sprøde quẩy eller en gylden æggeblomme for mere fylde."
+        ],
+        "nb": [
+          "Buljongen kokes lenge på storfebein og storfekjøtt med vårløk, ingefær og tradisjonell fiskesaus – søt, aromatisk og fyldig, men klar, uten mye krydder.",
+          "Det brukes ikke MSG for sødmens skyld, og heller ikke kanel eller stjerneanis.",
+          "I stedet for lime eller hvitløkseddik er det bare noen dråper chilieddik, så smaken av storfe ikke drukner.",
+          "Man velger rå flanke, medium-rare lår eller gjennomkokt bryst og legger til sprø quẩy eller en gyllen eggeplomme for mer fylde."
+        ],
+        "sv": [
+          "Buljongen kokas länge på nötben och nötkött med salladslök, ingefära och traditionell fisksås – söt, aromatisk och fyllig men klar, utan mycket kryddor.",
+          "Ingen MSG används för sötma, och inte heller kanel eller stjärnanis.",
+          "I stället för lime eller vitlöksvinäger finns bara några droppar chilivinäger, så att nötsmaken inte döljs.",
+          "Man väljer rå flankstek, medium rare fransyska eller genomkokt bringa och lägger till krispig quẩy eller en gyllene äggula för mer fyllighet."
+        ],
+        "fi": [
+          "Liemi keitetään pitkään naudan luista ja lihasta kevätsipulin, inkiväärin ja perinteisen kalakastikkeen kanssa: makea, tuoksuva ja täyteläinen mutta kirkas, ilman runsaita mausteita.",
+          "Makeuteen ei käytetä glutamaattia, eikä kanelia tai tähtianista.",
+          "Limetin tai valkosipulietikan sijaan tarjolla on vain muutama tippa chilietikkaa, jotta naudan maku ei peity.",
+          "Valittavana on raaka kuve, medium rare -paisti tai kypsä rinta, ja rikkautta saa rapeasta quẩysta tai kultaisesta keltuaisesta."
         ]
       },
       "signature": {
@@ -441,8 +487,10 @@
         "id": "Pho dengan sapi setengah matang dan sengkel"
       },
       "sources": [
-        "https://guide.michelin.com/ca/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
-        "https://mia.vn/cam-nang-du-lich/pho-bat-dan-pho-gia-truyen-100-nam-tuoi-tai-ha-noi-2638"
+        "https://guide.michelin.com/en/ha-noi/ha-noi_2974158/restaurant/pho-gia-truyen",
+        "https://tuoitre.vn/pho-gia-truyen-49a-bat-dan-nuc-tieng-tu-pho-co-ha-noi-sang-uc-100260703174527403.htm",
+        "https://guide.michelin.com/vn/en/article/dining-out/13-bib-gourmand-hanoi",
+        "https://vietnamnet.vn/pho-ha-noi-la-di-san-quoc-gia-quan-nao-dong-nghet-khach-xep-hang-lay-so-2311353.html"
       ]
     },
     {
