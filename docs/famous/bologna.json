@@ -1,0 +1,980 @@
+{
+  "city": "bologna",
+  "country": "IT",
+  "researchedAt": "2026-12-08",
+  "center": {
+    "latitude": 44.4939,
+    "longitude": 11.3428
+  },
+  "places": [
+    {
+      "id": "bologna-trattoria-di-via-serra",
+      "language": "it",
+      "name": {
+        "it": "Trattoria di Via Serra",
+        "en": "Trattoria di Via Serra",
+        "ko": "트라토리아 디 비아 세라"
+      },
+      "city": {
+        "ko": "볼로냐",
+        "en": "Bologna",
+        "ja": "ボローニャ",
+        "zh-Hans": "博洛尼亚",
+        "zh-Hant": "波隆那",
+        "th": "โบโลญญา",
+        "vi": "Bologna",
+        "id": "Bologna",
+        "es": "Bolonia",
+        "fr": "Bologne",
+        "it": "Bologna",
+        "pt-BR": "Bolonha",
+        "de": "Bologna",
+        "ru": "Болонья",
+        "cs": "Bologna",
+        "pl": "Bolonia",
+        "el": "Μπολόνια",
+        "tr": "Bologna",
+        "nl": "Bologna",
+        "da": "Bologna",
+        "nb": "Bologna",
+        "sv": "Bologna",
+        "fi": "Bologna"
+      },
+      "cuisine": {
+        "ko": "볼로냐 전통 요리",
+        "en": "Traditional Bolognese",
+        "ja": "ボローニャの伝統料理",
+        "zh-Hans": "博洛尼亚传统菜",
+        "zh-Hant": "波隆那傳統菜",
+        "th": "อาหารพื้นเมืองโบโลญญา",
+        "vi": "Món truyền thống Bologna",
+        "id": "Masakan tradisional Bologna",
+        "es": "Cocina tradicional boloñesa",
+        "fr": "Cuisine bolonaise traditionnelle",
+        "it": "Cucina tradizionale bolognese",
+        "pt-BR": "Cozinha tradicional bolonhesa",
+        "de": "Traditionelle Bologneser Küche",
+        "ru": "Традиционная болонская кухня",
+        "cs": "Tradiční boloňská kuchyně",
+        "pl": "Tradycyjna kuchnia bolońska",
+        "el": "Παραδοσιακή κουζίνα της Μπολόνια",
+        "tr": "Geleneksel Bologna mutfağı",
+        "nl": "Traditionele Bolognese keuken",
+        "da": "Traditionelt bolognesisk køkken",
+        "nb": "Tradisjonelt bolognesisk kjøkken",
+        "sv": "Traditionellt bolognesiskt kök",
+        "fi": "Perinteinen bolognalainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "Via Luigi Serra 9/b, 40129 Bologna",
+      "latitude": 44.509428,
+      "longitude": 11.3455696,
+      "family": "noodle",
+      "depth": 3.5,
+      "kick": 1,
+      "axes": {
+        "broth": 3.5,
+        "noodleBite": 4
+      },
+      "confidence": "high",
+      "eye": "ingredient",
+      "notes": {
+        "ko": [
+          "거세 수탉 육수의 토르텔리니 인 브로도는 부드럽고 프로슈토 · 파르미자노 향이 나며, 볼로냐에서 손꼽히는 육수와 함께 나온다.",
+          "비앙카 모데네세 소의 리코타로 채운 토르텔로니도 대표 메뉴다.",
+          "모데나식 크레센티네는 라드 · 판체타 · 마늘 · 로즈메리 양념을 발라 파르미자노와 먹는다.",
+          "모데나 · 볼로냐 산골 요리에서 가져온 브라사토와 구운 토조네도 있다."
+        ],
+        "en": [
+          "Tortellini in capon broth are soft and fragrant with prosciutto and Parmigiano, served in one of the best broths in Bologna.",
+          "Tortelloni filled with ricotta from Bianca Modenese cows are another signature.",
+          "Modenese crescentine come with a lard, pancetta, garlic and rosemary spread and Parmigiano.",
+          "Braised meats and roasted tosone draw on the mountain cooking of Modena and Bologna."
+        ],
+        "ja": [
+          "去勢鶏のブロードのトルテッリーニはやわらかく、生ハムとパルミジャーノが香り、ボローニャ屈指のブロードで出る。",
+          "ビアンカ・モデネーゼ牛のリコッタを詰めたトルテッローニも看板だ。",
+          "モデナ風クレシェンティーネはラード、パンチェッタ、ニンニク、ローズマリーのペーストとパルミジャーノで食べる。",
+          "モデナとボローニャの山の料理から来た煮込み肉や焼いたトゾーネもある。"
+        ],
+        "zh-Hans": [
+          "阉鸡汤小馄饨柔软，带火腿和帕玛森香气，汤底是博洛尼亚最好的之一。",
+          "用 Bianca Modenese 牛乳里科塔做馅的大馄饨也是招牌。",
+          "摩德纳式小面饼配猪油、培根、大蒜和迷迭香抹酱及帕玛森。",
+          "还有源自摩德纳与博洛尼亚山区菜的炖肉和烤 tosone 奶酪。"
+        ],
+        "zh-Hant": [
+          "閹雞湯小餛飩柔軟，帶火腿和帕瑪森香氣，湯底是波隆那最好的之一。",
+          "用 Bianca Modenese 牛乳瑞可塔做餡的大餛飩也是招牌。",
+          "摩德納式小麵餅配豬油、培根、大蒜和迷迭香抹醬及帕瑪森。",
+          "還有源自摩德納與波隆那山區菜的燉肉和烤 tosone 起司。"
+        ],
+        "th": [
+          "ทอร์เทลลินีในน้ำซุปไก่ตอนนุ่ม หอมโปรชุตโตและพาร์มิจาโน เสิร์ฟในน้ำซุปที่ดีที่สุดแห่งหนึ่งของโบโลญญา",
+          "ทอร์เทลโลนีไส้ริคอตตาจากวัวบิอังกา โมเดเนเซก็เป็นจานเด่น",
+          "เครสเชนตีเนแบบโมเดนากินกับเครื่องทาน้ำมันหมู แพนเชตตา กระเทียม โรสแมรีและพาร์มิจาโน",
+          "มีเนื้อตุ๋นและโตโซเนย่างจากอาหารภูเขาของโมเดนาและโบโลญญา"
+        ],
+        "vi": [
+          "Tortellini trong nước dùng gà thiến mềm, thơm prosciutto và Parmigiano, ăn với một trong những nước dùng ngon nhất Bologna.",
+          "Tortelloni nhân ricotta từ bò Bianca Modenese cũng là món đặc trưng.",
+          "Crescentine kiểu Modena ăn kèm sốt mỡ heo, pancetta, tỏi, hương thảo và Parmigiano.",
+          "Có thịt hầm và tosone nướng theo lối ẩm thực vùng núi Modena và Bologna."
+        ],
+        "id": [
+          "Tortellini dalam kaldu ayam kebiri lembut dan harum prosciutto serta Parmigiano, disajikan dengan salah satu kaldu terbaik di Bologna.",
+          "Tortelloni isi ricotta dari sapi Bianca Modenese juga andalan.",
+          "Crescentine ala Modena disantap dengan olesan lemak babi, pancetta, bawang putih, rosemary, dan Parmigiano.",
+          "Ada daging rebus dan tosone panggang dari masakan pegunungan Modena dan Bologna."
+        ],
+        "es": [
+          "Los tortellini en caldo de capón son tiernos y huelen a jamón y Parmigiano, en uno de los mejores caldos de Bolonia.",
+          "Los tortelloni rellenos de ricota de vaca Bianca Modenese son otro emblema.",
+          "Las crescentine modenesas se comen con una pasta de manteca, panceta, ajo y romero y Parmigiano.",
+          "Hay carnes estofadas y tosone asado de la cocina de montaña de Módena y Bolonia."
+        ],
+        "fr": [
+          "Les tortellini en bouillon de chapon sont tendres et parfumés au jambon et au Parmigiano, dans l'un des meilleurs bouillons de Bologne.",
+          "Les tortelloni à la ricotta de vache Bianca Modenese sont l'autre signature.",
+          "Les crescentine modénaises se mangent avec une pâte de lard, pancetta, ail et romarin et du Parmigiano.",
+          "Viandes braisées et tosone rôti viennent de la cuisine de montagne de Modène et de Bologne."
+        ],
+        "it": [
+          "I tortellini in brodo di cappone sono morbidi e fragranti di prosciutto e parmigiano, in uno dei brodi migliori di Bologna.",
+          "I tortelloni di ricotta di Bianca Modenese sono l'altro cavallo di battaglia.",
+          "Le crescentine modenesi si mangiano con la concia di lardo, pancetta, aglio e rosmarino e il parmigiano.",
+          "Ci sono carni brasate e tosone arrostito dalla cucina montanara modenese e bolognese."
+        ],
+        "pt-BR": [
+          "Os tortellini em caldo de capão são macios e perfumados de presunto e Parmigiano, num dos melhores caldos de Bolonha.",
+          "Os tortelloni recheados de ricota de vaca Bianca Modenese são outro destaque.",
+          "As crescentine modenesas vêm com pasta de banha, pancetta, alho e alecrim e Parmigiano.",
+          "Há carnes braseadas e tosone assado da cozinha de montanha de Módena e Bolonha."
+        ],
+        "de": [
+          "Die Tortellini in Kapaunbrühe sind zart und duften nach Prosciutto und Parmigiano, in einer der besten Brühen Bolognas.",
+          "Tortelloni mit Ricotta von Bianca-Modenese-Kühen sind die zweite Spezialität.",
+          "Modeneser Crescentine gibt es mit einer Paste aus Schmalz, Pancetta, Knoblauch und Rosmarin und Parmigiano.",
+          "Schmorfleisch und gerösteter Tosone stammen aus der Bergküche von Modena und Bologna."
+        ],
+        "ru": [
+          "Тортеллини в бульоне из каплуна нежные, пахнут прошутто и пармиджано, а бульон — один из лучших в Болонье.",
+          "Ещё одно фирменное блюдо — тортеллони с рикоттой от коров бьянка моденезе.",
+          "Моденские крещентины едят с пастой из сала, панчетты, чеснока и розмарина и с пармиджано.",
+          "Есть тушёное мясо и жареный тозоне из горной кухни Модены и Болоньи."
+        ],
+        "cs": [
+          "Tortellini v kapouním vývaru jsou jemné a voní prosciuttem a parmazánem, ve vývaru z nejlepších v Boloni.",
+          "Tortelloni s ricottou z krav Bianca Modenese jsou další specialitou.",
+          "Modenské crescentine se jedí s pomazánkou ze sádla, pancetty, česneku a rozmarýnu a s parmazánem.",
+          "Jsou tu dušená masa a pečený tosone z horské kuchyně Modeny a Bologni."
+        ],
+        "pl": [
+          "Tortellini w bulionie z kapłona są delikatne, pachną prosciutto i parmezanem, a bulion należy do najlepszych w Bolonii.",
+          "Tortelloni z ricottą od krów Bianca Modenese to kolejna specjalność.",
+          "Modeńskie crescentine je się z pastą ze smalcu, pancetty, czosnku i rozmarynu oraz parmezanem.",
+          "Są duszone mięsa i pieczony tosone z górskiej kuchni Modeny i Bolonii."
+        ],
+        "el": [
+          "Τα τορτελίνι σε ζωμό καπονιού είναι μαλακά και μυρίζουν προσούτο και παρμεζάνα, σε έναν από τους καλύτερους ζωμούς της Μπολόνια.",
+          "Τα τορτελόνι με ρικότα από αγελάδες Bianca Modenese είναι άλλη μια σπεσιαλιτέ.",
+          "Οι κρεσεντίνε της Μόντενα τρώγονται με πάστα από λαρδί, πανσέτα, σκόρδο και δεντρολίβανο και παρμεζάνα.",
+          "Υπάρχουν μαγειρευτά κρέατα και ψητό tosone από την ορεινή κουζίνα της Μόντενα και της Μπολόνια."
+        ],
+        "tr": [
+          "İğdiş horoz suyundaki tortellini yumuşak, prosciutto ve Parmigiano kokulu; et suyu Bologna'nın en iyilerinden.",
+          "Bianca Modenese ineklerinin ricottasıyla doldurulan tortelloni de imza yemek.",
+          "Modena usulü crescentine domuz yağı, pancetta, sarımsak ve biberiye ezmesi ile Parmigiano'yla yeniyor.",
+          "Modena ve Bologna dağ mutfağından gelen kızartılmış tosone ve uzun pişen etler var."
+        ],
+        "nl": [
+          "De tortellini in kapoenbouillon zijn zacht en geuren naar prosciutto en Parmigiano, in een van de beste bouillons van Bologna.",
+          "Tortelloni met ricotta van Bianca Modenese-koeien zijn een tweede specialiteit.",
+          "Modenese crescentine eet je met een smeersel van reuzel, pancetta, knoflook en rozemarijn en Parmigiano.",
+          "Er zijn gestoofd vlees en geroosterde tosone uit de bergkeuken van Modena en Bologna."
+        ],
+        "da": [
+          "Tortellini i kapunbouillon er bløde og dufter af prosciutto og Parmigiano i en af Bolognas bedste bouilloner.",
+          "Tortelloni med ricotta fra Bianca Modenese-køer er endnu en specialitet.",
+          "Modenesiske crescentine spises med en smørepasta af svinefedt, pancetta, hvidløg og rosmarin og Parmigiano.",
+          "Der er braiseret kød og ristet tosone fra bjergkøkkenet i Modena og Bologna."
+        ],
+        "nb": [
+          "Tortellini i kapunkraft er myke og dufter av prosciutto og Parmigiano, i en av Bolognas beste kraft.",
+          "Tortelloni med ricotta fra Bianca Modenese-kyr er en annen spesialitet.",
+          "Modenesiske crescentine spises med smøring av smult, pancetta, hvitløk og rosmarin og Parmigiano.",
+          "Det finnes braisert kjøtt og stekt tosone fra fjellkjøkkenet i Modena og Bologna."
+        ],
+        "sv": [
+          "Tortellini i kapunbuljong är mjuka och doftar prosciutto och Parmigiano, i en av Bolognas bästa buljonger.",
+          "Tortelloni med ricotta från Bianca Modenese-kor är en annan specialitet.",
+          "Modenesiska crescentine äts med en röra av ister, pancetta, vitlök och rosmarin och Parmigiano.",
+          "Det finns bräserat kött och rostad tosone från bergsköket i Modena och Bologna."
+        ],
+        "fi": [
+          "Kuohilaslihaliemen tortellinit ovat pehmeitä ja tuoksuvat prosciutolta ja parmesaanilta, ja liemi on Bolognan parhaita.",
+          "Bianca Modenese -lehmien ricottalla täytetyt tortellonit ovat toinen erikoisuus.",
+          "Modenalaiset crescentinet syödään laardi-pancetta-valkosipuli-rosmariinitahnan ja parmesaanin kanssa.",
+          "Tarjolla on haudutettuja lihoja ja paahdettua tosonea Modenan ja Bolognan vuoristokeittiöstä."
+        ]
+      },
+      "signature": {
+        "ko": "토르텔리니 인 브로도",
+        "en": "Tortellini in broth",
+        "ja": "トルテッリーニ・イン・ブロード",
+        "zh-Hans": "清汤小馄饨 (Tortellini in brodo)",
+        "zh-Hant": "清湯小餛飩 (Tortellini in brodo)",
+        "th": "ทอร์เทลลินีในน้ำซุป",
+        "vi": "Tortellini nước dùng",
+        "id": "Tortellini kuah kaldu",
+        "es": "Tortellini en caldo",
+        "fr": "Tortellini en bouillon",
+        "it": "Tortellini in brodo",
+        "pt-BR": "Tortellini em caldo",
+        "de": "Tortellini in Brühe",
+        "ru": "Тортеллини в бульоне",
+        "cs": "Tortellini ve vývaru",
+        "pl": "Tortellini w bulionie",
+        "el": "Τορτελίνι σε ζωμό",
+        "tr": "Et sulu tortellini",
+        "nl": "Tortellini in bouillon",
+        "da": "Tortellini i bouillon",
+        "nb": "Tortellini i kraft",
+        "sv": "Tortellini i buljong",
+        "fi": "Tortellinit liemessä"
+      },
+      "sources": [
+        "https://www.dissapore.com/trattorie/trattoria-di-via-serra-a-bologna-la-recensione-una-grande-cucina-a-servizio-della-tradizione/",
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html",
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/trattorie-economiche-a-bologna.html",
+        "https://guide.michelin.com/en/emilia-romagna/bologna/restaurant/trattoria-di-via-serra"
+      ]
+    },
+    {
+      "id": "bologna-al-cambio",
+      "language": "it",
+      "name": {
+        "it": "Al Cambio",
+        "en": "Al Cambio",
+        "ko": "알 캄비오"
+      },
+      "city": {
+        "ko": "볼로냐",
+        "en": "Bologna",
+        "ja": "ボローニャ",
+        "zh-Hans": "博洛尼亚",
+        "zh-Hant": "波隆那",
+        "th": "โบโลญญา",
+        "vi": "Bologna",
+        "id": "Bologna",
+        "es": "Bolonia",
+        "fr": "Bologne",
+        "it": "Bologna",
+        "pt-BR": "Bolonha",
+        "de": "Bologna",
+        "ru": "Болонья",
+        "cs": "Bologna",
+        "pl": "Bolonia",
+        "el": "Μπολόνια",
+        "tr": "Bologna",
+        "nl": "Bologna",
+        "da": "Bologna",
+        "nb": "Bologna",
+        "sv": "Bologna",
+        "fi": "Bologna"
+      },
+      "cuisine": {
+        "ko": "볼로냐 전통 요리",
+        "en": "Traditional Bolognese",
+        "ja": "ボローニャの伝統料理",
+        "zh-Hans": "博洛尼亚传统菜",
+        "zh-Hant": "波隆那傳統菜",
+        "th": "อาหารพื้นเมืองโบโลญญา",
+        "vi": "Món truyền thống Bologna",
+        "id": "Masakan tradisional Bologna",
+        "es": "Cocina tradicional boloñesa",
+        "fr": "Cuisine bolonaise traditionnelle",
+        "it": "Cucina tradizionale bolognese",
+        "pt-BR": "Cozinha tradicional bolonhesa",
+        "de": "Traditionelle Bologneser Küche",
+        "ru": "Традиционная болонская кухня",
+        "cs": "Tradiční boloňská kuchyně",
+        "pl": "Tradycyjna kuchnia bolońska",
+        "el": "Παραδοσιακή κουζίνα της Μπολόνια",
+        "tr": "Geleneksel Bologna mutfağı",
+        "nl": "Traditionele Bolognese keuken",
+        "da": "Traditionelt bolognesisk køkken",
+        "nb": "Tradisjonelt bolognesisk kjøkken",
+        "sv": "Traditionellt bolognesiskt kök",
+        "fi": "Perinteinen bolognalainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "Via Stalingrado 150, 40128 Bologna",
+      "latitude": 44.5284956,
+      "longitude": 11.3667413,
+      "family": "noodle",
+      "depth": 4,
+      "kick": 1,
+      "axes": {
+        "broth": 3.5,
+        "noodleBite": 4
+      },
+      "confidence": "high",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "대표 요리 라자냐 베르데는 벨벳처럼 부드럽고 묵직하면서도 무겁지 않다.",
+          "탈리아텔레는 전통 라구를 얹는데, 굵게 다진 고기가 씹히고 기름지지 않으며 토마토가 맛을 덮지 않는다.",
+          "코톨레타 알라 볼로녜제는 두툼하고 고기를 분홍빛으로 익힌다.",
+          "토르텔리니는 이중 육수에 낸다."
+        ],
+        "en": [
+          "The signature green lasagne are velvety and full-bodied without being heavy.",
+          "Tagliatelle come with a traditional ragù of coarsely minced meat that stays firm, never greasy, with tomato that doesn't mask the flavours.",
+          "The cotoletta alla bolognese is thick and cooked pink.",
+          "Tortellini are served in a double broth."
+        ],
+        "ja": [
+          "看板の緑のラザニアはなめらかでコクがあるのに重くない。",
+          "タリアテッレには伝統のラグー、粗挽き肉は歯ごたえを残し脂っこくなく、トマトが味を覆わない。",
+          "コトレッタ・アッラ・ボロニェーゼは厚みがあり、肉をロゼに焼き上げる。",
+          "トルテッリーニはダブルブロードで出る。"
+        ],
+        "zh-Hans": [
+          "招牌绿色千层面丝滑浓厚却不腻。",
+          "宽面配传统肉酱，粗切的肉保有嚼劲不油腻，番茄也不盖过味道。",
+          "博洛尼亚炸肉排厚实，肉煎成粉红。",
+          "小馄饨用双重高汤上桌。"
+        ],
+        "zh-Hant": [
+          "招牌綠色千層麵絲滑濃厚卻不膩。",
+          "寬麵配傳統肉醬，粗切的肉保有嚼勁不油膩，番茄也不蓋過味道。",
+          "波隆那炸肉排厚實，肉煎成粉紅。",
+          "小餛飩用雙重高湯上桌。"
+        ],
+        "th": [
+          "ลาซานญาเขียวจานเด่นเนียนนุ่มเข้มข้นแต่ไม่หนัก",
+          "ตายาเตลเลราดรากูดั้งเดิม เนื้อสับหยาบยังมีเนื้อสัมผัส ไม่เลี่ยน มะเขือเทศไม่กลบรส",
+          "โกโตเลตตาอัลลาโบโลเนเซหนาและทอดให้เนื้อยังสีชมพู",
+          "ทอร์เทลลินีเสิร์ฟในน้ำซุปสองชั้น"
+        ],
+        "vi": [
+          "Lasagne xanh đặc trưng mịn như nhung, đậm đà mà không nặng.",
+          "Tagliatelle với ragù truyền thống, thịt băm thô vẫn giữ độ dai, không ngấy, cà chua không lấn vị.",
+          "Cotoletta alla bolognese dày, thịt chín hồng.",
+          "Tortellini được dọn trong nước dùng kép."
+        ],
+        "id": [
+          "Lasagne hijau andalan terasa lembut dan padat tanpa berat.",
+          "Tagliatelle dengan ragù tradisional, daging cincang kasar tetap kenyal, tidak berminyak, tomat tak menutupi rasa.",
+          "Cotoletta alla bolognese tebal dan dimasak hingga merah muda.",
+          "Tortellini disajikan dalam kaldu ganda."
+        ],
+        "es": [
+          "La emblemática lasaña verde es aterciopelada y con cuerpo sin resultar pesada.",
+          "Las tagliatelle llevan un ragú tradicional de carne picada gruesa que sigue firme, sin grasa, con un tomate que no tapa los sabores.",
+          "La cotoletta alla bolognese es gruesa y con la carne rosada.",
+          "Los tortellini se sirven en doble caldo."
+        ],
+        "fr": [
+          "Les lasagnes vertes, plat phare, sont veloutées et corsées sans être lourdes.",
+          "Les tagliatelle portent un ragù traditionnel de viande hachée grossièrement, ferme et jamais grasse, où la tomate ne masque rien.",
+          "La cotoletta alla bolognese est épaisse et la viande rosée.",
+          "Les tortellini sont servis en double bouillon."
+        ],
+        "it": [
+          "Le lasagne verdi, piatto di punta, sono vellutate e corpose senza essere pesanti.",
+          "Le tagliatelle hanno un ragù tradizionale con carne tritata in pezzi generosi, consistente al morso, non grasso, col pomodoro che non copre i sapori.",
+          "La cotoletta alla bolognese ha spessore importante e cottura rosata.",
+          "I tortellini arrivano in doppio brodo."
+        ],
+        "pt-BR": [
+          "A emblemática lasanha verde é aveludada e encorpada sem pesar.",
+          "O tagliatelle leva um ragù tradicional de carne picada grossa que fica firme, sem gordura, com tomate que não encobre os sabores.",
+          "A cotoletta alla bolognese é grossa e com a carne rosada.",
+          "Os tortellini vêm em caldo duplo."
+        ],
+        "de": [
+          "Die grünen Lasagne, das Aushängeschild, sind samtig und vollmundig, ohne schwer zu sein.",
+          "Die Tagliatelle tragen ein traditionelles Ragù aus grob gehacktem Fleisch, bissfest und nicht fettig, die Tomate überdeckt nichts.",
+          "Die Cotoletta alla bolognese ist dick und rosa gebraten.",
+          "Tortellini kommen in doppelter Brühe."
+        ],
+        "ru": [
+          "Фирменная зелёная лазанья бархатная и насыщенная, но не тяжёлая.",
+          "Тальятелле с традиционным рагу: крупно рубленное мясо упругое, не жирное, томат не перебивает вкус.",
+          "Котолетта по-болонски толстая, мясо розовое внутри.",
+          "Тортеллини подают в двойном бульоне."
+        ],
+        "cs": [
+          "Vlajkové zelené lasagne jsou sametové a plné, a přitom ne těžké.",
+          "Tagliatelle mají tradiční ragù z hrubě sekaného masa, které zůstává pevné, není mastné a rajče nepřebíjí chutě.",
+          "Cotoletta alla bolognese je silná a maso růžové.",
+          "Tortellini se podávají ve dvojitém vývaru."
+        ],
+        "pl": [
+          "Sztandarowa zielona lasagne jest aksamitna i treściwa, ale nie ciężka.",
+          "Tagliatelle mają tradycyjne ragù z grubo siekanego mięsa, sprężystego i nietłustego, a pomidor nie zagłusza smaków.",
+          "Cotoletta alla bolognese jest gruba, a mięso różowe.",
+          "Tortellini podaje się w podwójnym bulionie."
+        ],
+        "el": [
+          "Τα πράσινα λαζάνια, το σήμα του μαγαζιού, είναι βελούδινα και πλούσια χωρίς να βαραίνουν.",
+          "Οι ταλιατέλες έχουν παραδοσιακό ραγού με χοντροκομμένο κιμά που μένει σφιχτός, όχι λιπαρός, και η ντομάτα δεν σκεπάζει τις γεύσεις.",
+          "Η cotoletta alla bolognese είναι χοντρή και το κρέας ροζ.",
+          "Τα τορτελίνι σερβίρονται σε διπλό ζωμό."
+        ],
+        "tr": [
+          "İmza yeşil lazanya kadifemsi ve dolgun ama ağır değil.",
+          "Tagliatelle, iri kıyılmış etin diri kaldığı, yağlı olmayan ve domatesin tadı örtmediği geleneksel ragù ile geliyor.",
+          "Cotoletta alla bolognese kalın ve eti pembe pişiyor.",
+          "Tortellini çift et suyunda servis ediliyor."
+        ],
+        "nl": [
+          "De groene lasagne, het paradepaardje, is fluweelzacht en vol zonder zwaar te zijn.",
+          "De tagliatelle krijgen een traditionele ragù van grof gehakt vlees dat stevig blijft, niet vet, met tomaat die niets overstemt.",
+          "De cotoletta alla bolognese is dik en roze gebakken.",
+          "Tortellini komen in dubbele bouillon."
+        ],
+        "da": [
+          "Husets grønne lasagne er fløjlsblød og fyldig uden at være tung.",
+          "Tagliatelle får en traditionel ragù af groft hakket kød, der bevarer bid, ikke er fedtet, og hvor tomaten ikke overdøver.",
+          "Cotoletta alla bolognese er tyk og rosa stegt.",
+          "Tortellini serveres i dobbelt bouillon."
+        ],
+        "nb": [
+          "Husets grønne lasagne er fløyelsmyk og fyldig uten å være tung.",
+          "Tagliatelle får en tradisjonell ragù av grovhakket kjøtt som har bitt, ikke er fet, og der tomaten ikke overdøver.",
+          "Cotoletta alla bolognese er tykk og rosa stekt.",
+          "Tortellini serveres i dobbel kraft."
+        ],
+        "sv": [
+          "Husets gröna lasagne är sammetslen och fyllig utan att vara tung.",
+          "Tagliatelle får en traditionell ragù av grovhackat kött som har tuggmotstånd, inte är flottigt och där tomaten inte tar över.",
+          "Cotoletta alla bolognese är tjock och rosastekt.",
+          "Tortellini serveras i dubbel buljong."
+        ],
+        "fi": [
+          "Talon vihreä lasagne on samettinen ja täyteläinen olematta raskas.",
+          "Tagliatellen perinteisessä ragùssa karkeasti jauhettu liha pysyy napakkana eikä rasvaisena, eikä tomaatti peitä makuja.",
+          "Cotoletta alla bolognese on paksu ja paistettu punertavaksi.",
+          "Tortellinit tarjotaan tuplaliemessä."
+        ]
+      },
+      "signature": {
+        "ko": "라자냐 베르데",
+        "en": "Green lasagne",
+        "ja": "緑のラザニア",
+        "zh-Hans": "绿色千层面",
+        "zh-Hant": "綠色千層麵",
+        "th": "ลาซานญาเขียว",
+        "vi": "Lasagne xanh",
+        "id": "Lasagne hijau",
+        "es": "Lasaña verde",
+        "fr": "Lasagnes vertes",
+        "it": "Lasagne verdi",
+        "pt-BR": "Lasanha verde",
+        "de": "Grüne Lasagne",
+        "ru": "Зелёная лазанья",
+        "cs": "Zelené lasagne",
+        "pl": "Zielona lasagne",
+        "el": "Πράσινα λαζάνια",
+        "tr": "Yeşil lazanya",
+        "nl": "Groene lasagne",
+        "da": "Grøn lasagne",
+        "nb": "Grønn lasagne",
+        "sv": "Grön lasagne",
+        "fi": "Vihreä lasagne"
+      },
+      "sources": [
+        "https://www.dissapore.com/trattorie/ristorante-al-cambio-a-bologna-recensione-la-certezza/",
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/trattorie-economiche-a-bologna.html",
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html"
+      ]
+    },
+    {
+      "id": "bologna-trattoria-da-me",
+      "language": "it",
+      "name": {
+        "it": "Trattoria da Me",
+        "en": "Trattoria da Me",
+        "ko": "트라토리아 다 메"
+      },
+      "city": {
+        "ko": "볼로냐",
+        "en": "Bologna",
+        "ja": "ボローニャ",
+        "zh-Hans": "博洛尼亚",
+        "zh-Hant": "波隆那",
+        "th": "โบโลญญา",
+        "vi": "Bologna",
+        "id": "Bologna",
+        "es": "Bolonia",
+        "fr": "Bologne",
+        "it": "Bologna",
+        "pt-BR": "Bolonha",
+        "de": "Bologna",
+        "ru": "Болонья",
+        "cs": "Bologna",
+        "pl": "Bolonia",
+        "el": "Μπολόνια",
+        "tr": "Bologna",
+        "nl": "Bologna",
+        "da": "Bologna",
+        "nb": "Bologna",
+        "sv": "Bologna",
+        "fi": "Bologna"
+      },
+      "cuisine": {
+        "ko": "볼로냐 전통 요리",
+        "en": "Traditional Bolognese",
+        "ja": "ボローニャの伝統料理",
+        "zh-Hans": "博洛尼亚传统菜",
+        "zh-Hant": "波隆那傳統菜",
+        "th": "อาหารพื้นเมืองโบโลญญา",
+        "vi": "Món truyền thống Bologna",
+        "id": "Masakan tradisional Bologna",
+        "es": "Cocina tradicional boloñesa",
+        "fr": "Cuisine bolonaise traditionnelle",
+        "it": "Cucina tradizionale bolognese",
+        "pt-BR": "Cozinha tradicional bolonhesa",
+        "de": "Traditionelle Bologneser Küche",
+        "ru": "Традиционная болонская кухня",
+        "cs": "Tradiční boloňská kuchyně",
+        "pl": "Tradycyjna kuchnia bolońska",
+        "el": "Παραδοσιακή κουζίνα της Μπολόνια",
+        "tr": "Geleneksel Bologna mutfağı",
+        "nl": "Traditionele Bolognese keuken",
+        "da": "Traditionelt bolognesisk køkken",
+        "nb": "Tradisjonelt bolognesisk kjøkken",
+        "sv": "Traditionellt bolognesiskt kök",
+        "fi": "Perinteinen bolognalainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "Via San Felice 50/a, 40122 Bologna",
+      "latitude": 44.4972713,
+      "longitude": 11.3324574,
+      "family": "noodle",
+      "depth": 3,
+      "kick": 1,
+      "axes": {
+        "broth": 3,
+        "noodleBite": 3.5
+      },
+      "confidence": "medium",
+      "eye": "personality",
+      "notes": {
+        "ko": [
+          "옆 공방에서 빚은 생파스타로 토르텔리니 인 브로도, 라구 탈리아텔레, 일요일의 라자냐를 낸다.",
+          "은은한 훈연과 시트러스를 더하는 등 요즘식 손길도 있다.",
+          "코톨레타 알라 볼로녜제는 특히 크리미한 버전이다.",
+          "크레센티네는 폭신하고 잘 부푼다."
+        ],
+        "en": [
+          "Fresh pasta from the adjoining workshop goes into tortellini in broth, tagliatelle al ragù and Sunday lasagne.",
+          "There are modern touches such as measured smoking and hints of citrus.",
+          "The cotoletta alla bolognese comes in a particularly creamy version.",
+          "The crescentine are soft and well puffed."
+        ],
+        "ja": [
+          "隣の工房で打つ生パスタで、トルテッリーニ・イン・ブロード、ラグーのタリアテッレ、日曜のラザニアを出す。",
+          "控えめな燻香や柑橘の香りなど、今風の工夫もある。",
+          "コトレッタ・アッラ・ボロニェーゼはとりわけクリーミーな仕立て。",
+          "クレシェンティーネはふんわりよく膨らむ。"
+        ],
+        "zh-Hans": [
+          "用隔壁工坊的鲜面做清汤小馄饨、肉酱宽面和周日千层面。",
+          "也有适度烟熏、柑橘点缀等现代手法。",
+          "博洛尼亚炸肉排做得格外绵滑。",
+          "小面饼松软膨胀。"
+        ],
+        "zh-Hant": [
+          "用隔壁工坊的鮮麵做清湯小餛飩、肉醬寬麵和週日千層麵。",
+          "也有適度煙燻、柑橘點綴等現代手法。",
+          "波隆那炸肉排做得格外綿滑。",
+          "小麵餅鬆軟膨脹。"
+        ],
+        "th": [
+          "พาสต้าสดจากห้องทำเส้นข้างร้านใช้ทำทอร์เทลลินีในน้ำซุป ตายาเตลเลรากู และลาซานญาวันอาทิตย์",
+          "มีลูกเล่นร่วมสมัยอย่างการรมควันพอดีๆ และกลิ่นส้ม",
+          "โกโตเลตตาอัลลาโบโลเนเซเป็นแบบครีมมี่เป็นพิเศษ",
+          "เครสเชนตีเนนุ่มและพองดี"
+        ],
+        "vi": [
+          "Mì tươi từ xưởng bên cạnh làm tortellini nước dùng, tagliatelle ragù và lasagne Chủ nhật.",
+          "Có nét hiện đại như xông khói vừa phải và chút hương cam chanh.",
+          "Cotoletta alla bolognese ở đây đặc biệt béo mịn.",
+          "Crescentine mềm và phồng đẹp."
+        ],
+        "id": [
+          "Pasta segar dari dapur sebelah dipakai untuk tortellini kuah, tagliatelle ragù, dan lasagne hari Minggu.",
+          "Ada sentuhan modern seperti asap yang terukur dan aroma jeruk.",
+          "Cotoletta alla bolognese-nya versi yang sangat creamy.",
+          "Crescentine-nya lembut dan mengembang."
+        ],
+        "es": [
+          "La pasta fresca del obrador contiguo va a los tortellini en caldo, las tagliatelle al ragú y la lasaña del domingo.",
+          "Hay toques actuales como ahumados medidos y notas cítricas.",
+          "La cotoletta alla bolognese es una versión especialmente cremosa.",
+          "Las crescentine salen tiernas y bien hinchadas."
+        ],
+        "fr": [
+          "Les pâtes fraîches de l'atelier voisin servent aux tortellini en bouillon, aux tagliatelle al ragù et aux lasagnes du dimanche.",
+          "On y trouve des touches actuelles comme des fumages mesurés et des notes d'agrumes.",
+          "La cotoletta alla bolognese est en version particulièrement crémeuse.",
+          "Les crescentine sont moelleuses et bien gonflées."
+        ],
+        "it": [
+          "Le paste fresche del laboratorio adiacente diventano tortellini in brodo, tagliatelle al ragù e lasagne della domenica.",
+          "Ci sono dettagli attuali come affumicature misurate e tocchi agrumati.",
+          "La cotoletta alla bolognese è in una versione particolarmente cremosa.",
+          "Le crescentine sono soffici e ben gonfie."
+        ],
+        "pt-BR": [
+          "A massa fresca do laboratório vizinho vira tortellini em caldo, tagliatelle ao ragù e lasanha de domingo.",
+          "Há toques atuais como defumações comedidas e notas cítricas.",
+          "A cotoletta alla bolognese vem numa versão especialmente cremosa.",
+          "As crescentine são macias e bem estufadas."
+        ],
+        "de": [
+          "Frische Pasta aus der Werkstatt nebenan wird zu Tortellini in Brühe, Tagliatelle al ragù und Sonntagslasagne.",
+          "Es gibt moderne Akzente wie dezentes Räuchern und Zitrusnoten.",
+          "Die Cotoletta alla bolognese ist besonders cremig.",
+          "Die Crescentine sind weich und gut aufgegangen."
+        ],
+        "ru": [
+          "Свежая паста из соседней мастерской идёт на тортеллини в бульоне, тальятелле с рагу и воскресную лазанью.",
+          "Есть и современные штрихи — сдержанное копчение и цитрусовые ноты.",
+          "Котолетта по-болонски здесь особенно сливочная.",
+          "Крещентины мягкие и хорошо поднявшиеся."
+        ],
+        "cs": [
+          "Čerstvé těstoviny z vedlejší dílny jdou do tortellini ve vývaru, tagliatelle al ragù a nedělních lasagní.",
+          "Najdete tu i moderní prvky jako střídmé uzení a citrusové tóny.",
+          "Cotoletta alla bolognese je ve zvlášť krémové verzi.",
+          "Crescentine jsou nadýchané a pěkně nakynuté."
+        ],
+        "pl": [
+          "Świeży makaron z pracowni obok trafia do tortellini w bulionie, tagliatelle al ragù i niedzielnej lasagne.",
+          "Są nowoczesne akcenty, jak oszczędne wędzenie i nuty cytrusów.",
+          "Cotoletta alla bolognese jest w wyjątkowo kremowej wersji.",
+          "Crescentine są puszyste i dobrze wyrośnięte."
+        ],
+        "el": [
+          "Τα φρέσκα ζυμαρικά από το διπλανό εργαστήριο γίνονται τορτελίνι σε ζωμό, ταλιατέλες με ραγού και λαζάνια της Κυριακής.",
+          "Υπάρχουν σύγχρονες πινελιές όπως μετρημένο κάπνισμα και νότες εσπεριδοειδών.",
+          "Η cotoletta alla bolognese έρχεται σε ιδιαίτερα κρεμώδη εκδοχή.",
+          "Οι κρεσεντίνε είναι αφράτες και καλά φουσκωμένες."
+        ],
+        "tr": [
+          "Yandaki atölyede açılan taze makarna et sulu tortellini, ragùlu tagliatelle ve pazar lazanyası oluyor.",
+          "Ölçülü tütsüleme ve narenciye dokunuşları gibi modern ayrıntılar da var.",
+          "Cotoletta alla bolognese özellikle kremalı bir yorum.",
+          "Crescentine yumuşak ve iyi kabarmış."
+        ],
+        "nl": [
+          "Verse pasta uit de werkplaats ernaast wordt tortellini in bouillon, tagliatelle al ragù en zondagse lasagne.",
+          "Er zijn moderne accenten zoals ingetogen roken en citrustoetsen.",
+          "De cotoletta alla bolognese is een bijzonder romige versie.",
+          "De crescentine zijn zacht en mooi gerezen."
+        ],
+        "da": [
+          "Frisk pasta fra værkstedet ved siden af bliver til tortellini i bouillon, tagliatelle al ragù og søndagslasagne.",
+          "Der er moderne indslag som afmålt røg og citrustoner.",
+          "Cotoletta alla bolognese er en særlig cremet version.",
+          "Crescentine er bløde og godt hævede."
+        ],
+        "nb": [
+          "Fersk pasta fra verkstedet ved siden av blir til tortellini i kraft, tagliatelle al ragù og søndagslasagne.",
+          "Det finnes moderne innslag som avmålt røyk og sitrustoner.",
+          "Cotoletta alla bolognese er en særlig kremet versjon.",
+          "Crescentine er myke og godt hevet."
+        ],
+        "sv": [
+          "Färsk pasta från verkstaden bredvid blir tortellini i buljong, tagliatelle al ragù och söndagslasagne.",
+          "Det finns moderna inslag som återhållen rökning och citrustoner.",
+          "Cotoletta alla bolognese är en särskilt krämig version.",
+          "Crescentine är mjuka och väl jästa."
+        ],
+        "fi": [
+          "Viereisen pajan tuoreesta pastasta tehdään tortellineja liemessä, tagliatellea ragùlla ja sunnuntain lasagnea.",
+          "Mukana on nykyaikaisia vivahteita, kuten maltillista savustusta ja sitrusta.",
+          "Cotoletta alla bolognese on erityisen kermainen versio.",
+          "Crescentinet ovat pehmeitä ja hyvin kohonneita."
+        ]
+      },
+      "signature": {
+        "ko": "코톨레타 알라 볼로녜제",
+        "en": "Cotoletta alla bolognese",
+        "ja": "コトレッタ・アッラ・ボロニェーゼ",
+        "zh-Hans": "博洛尼亚炸肉排",
+        "zh-Hant": "波隆那炸肉排",
+        "th": "โกโตเลตตาอัลลาโบโลเนเซ",
+        "vi": "Cotoletta alla bolognese",
+        "id": "Cotoletta alla bolognese",
+        "es": "Cotoletta alla bolognese",
+        "fr": "Cotoletta alla bolognese",
+        "it": "Cotoletta alla bolognese",
+        "pt-BR": "Cotoletta alla bolognese",
+        "de": "Cotoletta alla bolognese",
+        "ru": "Котолетта по-болонски",
+        "cs": "Cotoletta alla bolognese",
+        "pl": "Cotoletta alla bolognese",
+        "el": "Cotoletta alla bolognese",
+        "tr": "Cotoletta alla bolognese",
+        "nl": "Cotoletta alla bolognese",
+        "da": "Cotoletta alla bolognese",
+        "nb": "Cotoletta alla bolognese",
+        "sv": "Cotoletta alla bolognese",
+        "fi": "Cotoletta alla bolognese"
+      },
+      "sources": [
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/trattorie-economiche-a-bologna.html",
+        "https://www.dissapore.com/trattorie/le-migliori-trattorie-di-bologna/",
+        "https://www.dissapore.com/trattorie/trattoria-da-me-a-bologna-recensione-il-coraggio-che-basta-a-unosteria-del-centro/"
+      ]
+    },
+    {
+      "id": "bologna-osteria-bottega",
+      "language": "it",
+      "name": {
+        "it": "All'Osteria Bottega",
+        "en": "All'Osteria Bottega",
+        "ko": "알로스테리아 보테가"
+      },
+      "city": {
+        "ko": "볼로냐",
+        "en": "Bologna",
+        "ja": "ボローニャ",
+        "zh-Hans": "博洛尼亚",
+        "zh-Hant": "波隆那",
+        "th": "โบโลญญา",
+        "vi": "Bologna",
+        "id": "Bologna",
+        "es": "Bolonia",
+        "fr": "Bologne",
+        "it": "Bologna",
+        "pt-BR": "Bolonha",
+        "de": "Bologna",
+        "ru": "Болонья",
+        "cs": "Bologna",
+        "pl": "Bolonia",
+        "el": "Μπολόνια",
+        "tr": "Bologna",
+        "nl": "Bologna",
+        "da": "Bologna",
+        "nb": "Bologna",
+        "sv": "Bologna",
+        "fi": "Bologna"
+      },
+      "cuisine": {
+        "ko": "볼로냐 전통 요리",
+        "en": "Traditional Bolognese",
+        "ja": "ボローニャの伝統料理",
+        "zh-Hans": "博洛尼亚传统菜",
+        "zh-Hant": "波隆那傳統菜",
+        "th": "อาหารพื้นเมืองโบโลญญา",
+        "vi": "Món truyền thống Bologna",
+        "id": "Masakan tradisional Bologna",
+        "es": "Cocina tradicional boloñesa",
+        "fr": "Cuisine bolonaise traditionnelle",
+        "it": "Cucina tradizionale bolognese",
+        "pt-BR": "Cozinha tradicional bolonhesa",
+        "de": "Traditionelle Bologneser Küche",
+        "ru": "Традиционная болонская кухня",
+        "cs": "Tradiční boloňská kuchyně",
+        "pl": "Tradycyjna kuchnia bolońska",
+        "el": "Παραδοσιακή κουζίνα της Μπολόνια",
+        "tr": "Geleneksel Bologna mutfağı",
+        "nl": "Traditionele Bolognese keuken",
+        "da": "Traditionelt bolognesisk køkken",
+        "nb": "Tradisjonelt bolognesisk kjøkken",
+        "sv": "Traditionellt bolognesiskt kök",
+        "fi": "Perinteinen bolognalainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "Via Santa Caterina 51b/55, 40123 Bologna",
+      "latitude": 44.4910746,
+      "longitude": 11.3326619,
+      "family": "noodle",
+      "depth": 4,
+      "kick": 1,
+      "axes": {
+        "broth": 3,
+        "noodleBite": 4
+      },
+      "confidence": "medium",
+      "eye": "ingredient",
+      "notes": {
+        "ko": [
+          "주인 다니엘레 미나렐리가 잊힌 옛 볼로냐 요리를 꼼꼼히 되살린다.",
+          "대표 요리는 닭 내장 라구를 얹은 리가토니로, 두툼한 달걀 파스타에 라구는 뜻밖에 섬세하다.",
+          "주인이 직접 숙성한 코파 디 테스타와 라르도가 든 살루미 접시는 감동적이다.",
+          "토르텔리니를 전통 그대로 맛보는 고전적인 곳이다."
+        ],
+        "en": [
+          "Owner Daniele Minarelli painstakingly revives forgotten Bolognese dishes.",
+          "The signature rigatoni with farmyard giblets pair thick egg pasta with a surprisingly delicate ragù.",
+          "The salumi board with lard and coppa di testa aged by the owner is moving.",
+          "It remains a classic for tortellini made the traditional way."
+        ],
+        "ja": [
+          "店主ダニエレ・ミナレッリが忘れられたボローニャ料理を丹念に掘り起こす。",
+          "看板は鶏の内臓ラグーのリガトーニで、厚い卵パスタに意外なほど繊細なラグーが合う。",
+          "店主自ら熟成させたコッパ・ディ・テスタやラルドの盛り合わせは感動的だ。",
+          "伝統どおりのトルテッリーニを味わう定番の店だ。"
+        ],
+        "zh-Hans": [
+          "店主 Daniele Minarelli 细心复原被遗忘的博洛尼亚菜。",
+          "招牌鸡杂肉酱粗管面，厚实的蛋面配意外细腻的肉酱。",
+          "有店主亲自熟成的猪头肉肠和猪油的冷肉拼盘令人感动。",
+          "这里仍是按传统吃小馄饨的经典去处。"
+        ],
+        "zh-Hant": [
+          "店主 Daniele Minarelli 細心復原被遺忘的波隆那菜。",
+          "招牌雞雜肉醬粗管麵，厚實的蛋麵配意外細膩的肉醬。",
+          "有店主親自熟成的豬頭肉腸和豬油的冷肉拼盤令人感動。",
+          "這裡仍是按傳統吃小餛飩的經典去處。"
+        ],
+        "th": [
+          "เจ้าของร้าน ดานิเอเล มินาเรลลี ฟื้นอาหารโบโลญญาที่ถูกลืมอย่างพิถีพิถัน",
+          "จานเด่นคือริกาโตนีรากูเครื่องในไก่ เส้นไข่หนาคู่กับรากูที่ละมุนเกินคาด",
+          "จานซาลูมีที่มีลาร์โดและกอปปาดีเตสตาที่เจ้าของบ่มเองนั้นน่าประทับใจ",
+          "ยังเป็นร้านคลาสสิกสำหรับทอร์เทลลินีแบบดั้งเดิม"
+        ],
+        "vi": [
+          "Chủ quán Daniele Minarelli tỉ mỉ phục dựng những món Bologna bị lãng quên.",
+          "Món đặc trưng rigatoni ragù lòng gà: mì trứng dày đi với ragù tinh tế bất ngờ.",
+          "Đĩa salumi có mỡ lardo và coppa di testa do chủ quán tự ủ thật đáng nhớ.",
+          "Đây vẫn là địa chỉ kinh điển để ăn tortellini đúng kiểu truyền thống."
+        ],
+        "id": [
+          "Pemilik Daniele Minarelli dengan teliti menghidupkan kembali hidangan Bologna yang terlupa.",
+          "Andalannya rigatoni ragù jeroan ayam, pasta telur tebal dengan ragù yang ternyata lembut.",
+          "Piring salumi dengan lardo dan coppa di testa yang diperam sendiri oleh pemilik sungguh memukau.",
+          "Tempat ini tetap klasik untuk tortellini cara tradisional."
+        ],
+        "es": [
+          "El dueño, Daniele Minarelli, recupera con esmero platos boloñeses olvidados.",
+          "Los emblemáticos rigatoni con menudillos de corral unen una pasta al huevo gruesa con un ragú sorprendentemente delicado.",
+          "La tabla de embutidos con lardo y coppa di testa curada por el dueño emociona.",
+          "Sigue siendo un clásico para tortellini a la manera tradicional."
+        ],
+        "fr": [
+          "Le patron Daniele Minarelli fait revivre avec minutie des plats bolonais oubliés.",
+          "Les rigatoni aux abats de basse-cour, plat phare, marient pâte aux œufs épaisse et ragù étonnamment délicat.",
+          "La planche de salaisons avec lard et coppa di testa affinée par le patron est émouvante.",
+          "C'est toujours un classique pour des tortellini dans la tradition."
+        ],
+        "it": [
+          "Il patron Daniele Minarelli recupera con puntiglio piatti bolognesi ormai dimenticati.",
+          "Il cavallo di battaglia sono i rigatoni con frattaglie di cortile: pasta all'uovo spessa e ragù insospettabilmente delicato.",
+          "Il tagliere con lardo e coppa di testa affinata dal patron è commovente.",
+          "Resta un grande classico per i tortellini come vuole la tradizione."
+        ],
+        "pt-BR": [
+          "O dono, Daniele Minarelli, resgata com esmero pratos bolonheses esquecidos.",
+          "O carro-chefe, rigatoni com miúdos de quintal, une massa de ovo grossa a um ragù surpreendentemente delicado.",
+          "A tábua de frios com lardo e coppa di testa maturada pelo dono emociona.",
+          "Segue um clássico para tortellini do jeito tradicional."
+        ],
+        "de": [
+          "Inhaber Daniele Minarelli belebt mit Akribie vergessene Bologneser Gerichte.",
+          "Die Spezialität, Rigatoni mit Hofgeflügelinnereien, verbindet dicke Eierpasta mit einem überraschend feinen Ragù.",
+          "Die Salumi-Platte mit Lardo und vom Inhaber gereifter Coppa di testa ist berührend.",
+          "Es bleibt ein Klassiker für Tortellini nach alter Tradition."
+        ],
+        "ru": [
+          "Владелец Даниэле Минарелли кропотливо возрождает забытые болонские блюда.",
+          "Фирменные ригатони с потрохами птицы — толстая яичная паста с неожиданно деликатным рагу.",
+          "Ассорти с ларом и коппа ди теста собственной выдержки хозяина трогает до глубины души.",
+          "Это по-прежнему классика для тортеллини по традиции."
+        ],
+        "cs": [
+          "Majitel Daniele Minarelli pečlivě oživuje zapomenutá boloňská jídla.",
+          "Specialita rigatoni s drůbežími drůbky spojuje silné vaječné těstoviny s překvapivě jemným ragù.",
+          "Prkénko s lardem a coppa di testa, kterou zrál sám majitel, dojímá.",
+          "Zůstává klasikou pro tortellini podle tradice."
+        ],
+        "pl": [
+          "Właściciel Daniele Minarelli skrupulatnie przywraca zapomniane dania bolońskie.",
+          "Sztandarowe rigatoni z podrobami drobiowymi łączą gruby makaron jajeczny z zaskakująco delikatnym ragù.",
+          "Deska wędlin z lardo i coppa di testa dojrzewaną przez właściciela wzrusza.",
+          "To wciąż klasyk dla tortellini według tradycji."
+        ],
+        "el": [
+          "Ο ιδιοκτήτης Daniele Minarelli αναβιώνει με σχολαστικότητα ξεχασμένα πιάτα της Μπολόνια.",
+          "Η σπεσιαλιτέ, ριγκατόνι με εντόσθια πουλερικών, ενώνει χοντρό αυγοζυμαρικό με απρόσμενα λεπτό ραγού.",
+          "Η πιατέλα αλλαντικών με λαρδί και coppa di testa ωριμασμένη από τον ιδιοκτήτη συγκινεί.",
+          "Παραμένει κλασικός προορισμός για τορτελίνι όπως τα θέλει η παράδοση."
+        ],
+        "tr": [
+          "Sahibi Daniele Minarelli unutulmuş Bologna yemeklerini titizlikle yeniden canlandırıyor.",
+          "İmza yemek kümes sakatatlı rigatoni; kalın yumurtalı makarna şaşırtıcı derecede zarif bir ragùyla buluşuyor.",
+          "Lardo ve sahibin bizzat olgunlaştırdığı coppa di testa'lı şarküteri tabağı insanı duygulandırıyor.",
+          "Geleneğe uygun tortellini için hâlâ bir klasik."
+        ],
+        "nl": [
+          "Eigenaar Daniele Minarelli brengt met precisie vergeten Bolognese gerechten terug.",
+          "De specialiteit, rigatoni met erfgevogelte-orgaanvlees, combineert dikke eierpasta met een verrassend delicate ragù.",
+          "De vleeswarenplank met lardo en door de eigenaar gerijpte coppa di testa ontroert.",
+          "Het blijft een klassieker voor tortellini volgens de traditie."
+        ],
+        "da": [
+          "Ejeren Daniele Minarelli genopliver omhyggeligt glemte retter fra Bologna.",
+          "Specialiteten, rigatoni med fjerkræindmad, forener tyk æggepasta med en overraskende delikat ragù.",
+          "Pålægsbrættet med lardo og coppa di testa modnet af ejeren er rørende.",
+          "Det er stadig en klassiker for tortellini efter traditionen."
+        ],
+        "nb": [
+          "Eieren Daniele Minarelli gjenoppliver omhyggelig glemte retter fra Bologna.",
+          "Spesialiteten, rigatoni med fjærkreinnmat, forener tykk eggepasta med en overraskende delikat ragù.",
+          "Spekefjølen med lardo og coppa di testa modnet av eieren er rørende.",
+          "Det er fortsatt en klassiker for tortellini etter tradisjonen."
+        ],
+        "sv": [
+          "Ägaren Daniele Minarelli återupplivar noggrant bortglömda rätter från Bologna.",
+          "Specialiteten, rigatoni med fjäderfäinälvor, förenar tjock äggpasta med en överraskande delikat ragù.",
+          "Charkbrädan med lardo och coppa di testa lagrad av ägaren är rörande.",
+          "Det är fortfarande en klassiker för tortellini enligt traditionen."
+        ],
+        "fi": [
+          "Omistaja Daniele Minarelli herättää huolella henkiin unohdettuja bolognalaisia ruokia.",
+          "Erikoisuus, rigatonit siipikarjan sisälmysragùlla, yhdistää paksun munapastan yllättävän hienovaraiseen ragùun.",
+          "Leikkelelauta, jossa on lardoa ja omistajan kypsyttämää coppa di testaa, on liikuttava.",
+          "Se on yhä klassikko perinteisille tortelleneille."
+        ]
+      },
+      "signature": {
+        "ko": "닭 내장 라구 리가토니",
+        "en": "Rigatoni with farmyard giblet ragù",
+        "ja": "鶏内臓ラグーのリガトーニ",
+        "zh-Hans": "鸡杂肉酱粗管面",
+        "zh-Hant": "雞雜肉醬粗管麵",
+        "th": "ริกาโตนีรากูเครื่องในไก่",
+        "vi": "Rigatoni ragù lòng gà",
+        "id": "Rigatoni ragù jeroan ayam",
+        "es": "Rigatoni con ragú de menudillos de corral",
+        "fr": "Rigatoni au ragù d'abats de basse-cour",
+        "it": "Rigatoni al ragù di cortile",
+        "pt-BR": "Rigatoni com ragù de miúdos",
+        "de": "Rigatoni mit Geflügelinnereien-Ragù",
+        "ru": "Ригатони с рагу из птичьих потрохов",
+        "cs": "Rigatoni s ragù z drůbežích drůbků",
+        "pl": "Rigatoni z ragù z podrobów drobiowych",
+        "el": "Ριγκατόνι με ραγού από εντόσθια πουλερικών",
+        "tr": "Kümes sakatatı ragùlu rigatoni",
+        "nl": "Rigatoni met ragù van gevogelte-orgaanvlees",
+        "da": "Rigatoni med ragù af fjerkræindmad",
+        "nb": "Rigatoni med ragù av fjærkreinnmat",
+        "sv": "Rigatoni med ragù på fjäderfäinälvor",
+        "fi": "Rigatonit siipikarjan sisälmysragùlla"
+      },
+      "sources": [
+        "https://www.dissapore.com/trattorie/allosteria-bottega-di-bologna-recensione-di-un-posto-e-di-un-conto-certo/",
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/trattorie-economiche-a-bologna.html",
+        "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-a-bologna.html"
+      ]
+    }
+  ]
+}
