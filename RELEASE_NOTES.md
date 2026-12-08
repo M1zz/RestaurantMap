@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+오래 인정받은 검증된 식당만 골라 보여 줘요
+백 곳 넘는 도시의 식당을 인터넷 없이도 봐요
+아는 식당을 제보하고 틀린 정보를 알려 주세요
+목포와 싱가포르 등 새 도시가 늘었어요
+
+### 앱스토어 (English)
+
+Only verified, long-loved restaurants now
+Over 100 cities of picks work offline
+Suggest a place or report wrong details
+Added Singapore, Hakodate and more
+
+### 앱스토어 (en-GB)
+
+Only verified, long-loved restaurants now
+Over 100 cities of picks work offline
+Suggest a place or report wrong details
+Added Singapore, Hakodate and more
+
+### 앱스토어 (日本語)
+
+長く愛される厳選店だけを紹介します
+100以上の街の厳選店をオフラインでも見られます
+お店の情報提供や誤りの報告ができます
+シンガポールや函館など街が増えました
+
+### 앱스토어 (简体中文)
+
+只展示经过验证、久负盛名的严选餐厅
+100多座城市的严选餐厅离线也能看
+可以推荐餐厅或报告错误信息
+新增新加坡、函馆等城市
+
+### 앱스토어 (繁體中文)
+
+只展示經過驗證、久負盛名的嚴選餐廳
+100多座城市的嚴選餐廳離線也能看
+可以推薦餐廳或回報錯誤資訊
+新增新加坡、函館等城市
+
+### 앱스토어 (Русский)
+
+Только проверенные, давно любимые места
+Места в 100+ городах доступны без сети
+Предложите место или сообщите об ошибке
+Добавлены Сингапур, Хакодате и другие
+
+### 앱스토어 (Español)
+
+Solo restaurantes verificados y con historia
+Más de 100 ciudades disponibles sin conexión
+Sugiere un sitio o avisa de un error
+Nuevas ciudades como Singapur y Hakodate
+
+### 앱스토어 (Deutsch)
+
+Nur geprüfte, lang bewährte Restaurants
+Über 100 Städte auch offline verfügbar
+Lokal vorschlagen oder Fehler melden
+Neu: Singapur, Hakodate und mehr
+
+### 앱스토어 (Français)
+
+Des adresses vérifiées et reconnues
+Plus de 100 villes disponibles hors ligne
+Proposez une adresse ou une correction
+Nouvelles villes : Singapour, Hakodate…
+
+### 앱스토어 (Italiano)
+
+Solo locali verificati e storici
+Oltre 100 città disponibili anche offline
+Suggerisci un locale o una correzione
+Nuove città come Singapore e Hakodate
+
+### 앱스토어 (pt-BR)
+
+Só restaurantes verificados e consagrados
+Mais de 100 cidades disponíveis offline
+Sugira um lugar ou aponte um erro
+Novas cidades como Singapura e Hakodate
+
+### 앱스토어 (ไทย)
+
+แสดงเฉพาะร้านที่ผ่านการคัดสรรและพิสูจน์แล้ว
+ดูร้านในกว่า 100 เมืองได้แม้ไม่มีเน็ต
+แนะนำร้านหรือแจ้งข้อมูลผิดได้
+เพิ่มเมืองใหม่ เช่น สิงคโปร์และฮาโกดาเตะ
+
+### 앱스토어 (Tiếng Việt)
+
+Chỉ giới thiệu quán đã kiểm chứng, lâu năm
+Xem quán ở hơn 100 thành phố không cần mạng
+Gợi ý quán hoặc báo thông tin sai
+Thêm thành phố mới như Singapore, Hakodate
+
+### 앱스토어 (Čeština)
+
+Jen ověřené a léty prověřené restaurace
+Přes 100 měst i bez připojení
+Navrhněte podnik nebo nahlaste chybu
+Nově Singapur, Hakodate a další
+
+### 앱스토어 (Dansk)
+
+Kun verificerede, gennemprøvede steder
+Over 100 byer virker også offline
+Foreslå et sted eller meld en fejl
+Nye byer som Singapore og Hakodate
+
+### 앱스토어 (Ελληνικά)
+
+Μόνο επαληθευμένα, καταξιωμένα εστιατόρια
+Πάνω από 100 πόλεις και χωρίς σύνδεση
+Προτείνετε ένα μέρος ή αναφέρετε λάθος
+Νέες πόλεις όπως Σιγκαπούρη και Χακοντάτε
+
+### 앱스토어 (Suomi)
+
+Vain tarkistetut, arvostetut ravintolat
+Yli 100 kaupunkia myös ilman verkkoa
+Ehdota paikkaa tai ilmoita virheestä
+Uutena Singapore, Hakodate ja muita
+
+### 앱스토어 (Indonesia)
+
+Hanya restoran terverifikasi dan legendaris
+Lebih dari 100 kota bisa dilihat offline
+Usulkan tempat atau laporkan info salah
+Kota baru seperti Singapura dan Hakodate
+
+### 앱스토어 (Norsk bokmål)
+
+Bare verifiserte, velprøvde restauranter
+Over 100 byer fungerer også uten nett
+Foreslå et sted eller meld fra om feil
+Nye byer som Singapore og Hakodate
+
+### 앱스토어 (Nederlands)
+
+Alleen geverifieerde, beproefde restaurants
+Ruim 100 steden ook offline te zien
+Stel een zaak voor of meld een fout
+Nieuwe steden zoals Singapore en Hakodate
+
+### 앱스토어 (Polski)
+
+Tylko sprawdzone, cenione od lat lokale
+Ponad 100 miast dostępnych offline
+Zaproponuj lokal lub zgłoś błąd
+Nowe miasta, m.in. Singapur i Hakodate
+
+### 앱스토어 (Svenska)
+
+Bara verifierade, beprövade restauranger
+Över 100 städer fungerar även offline
+Tipsa om ett ställe eller rapportera fel
+Nya städer som Singapore och Hakodate
+
+### 앱스토어 (Türkçe)
+
+Yalnızca doğrulanmış, köklü restoranlar
+100'den fazla şehir çevrimdışı da görünür
+Mekân önerin ya da hatalı bilgiyi bildirin
+Singapur ve Hakodate gibi yeni şehirler
+
 ## 2026.49.3
 
 ### 앱스토어 (한국어)
