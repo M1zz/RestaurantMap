@@ -162,7 +162,7 @@
 - [ ] 내슈빌 (nashville)
 - [ ] 찰스턴 (charleston)
 - [ ] 샌디에이고 (san-diego)
-- [ ] 밴쿠버 (vancouver)
+- [ ] 밴쿠버 (vancouver) — 진행 중 2026-12-08 · 4곳
 - [ ] 몬트리올 (montreal)
 - [ ] 맨체스터 (manchester)
 - [ ] 글래스고 (glasgow)

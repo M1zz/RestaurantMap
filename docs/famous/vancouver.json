@@ -1,0 +1,873 @@
+{
+  "city": "vancouver",
+  "country": "CA",
+  "researchedAt": "2026-12-08",
+  "center": {
+    "latitude": 49.2827,
+    "longitude": -123.1207
+  },
+  "places": [
+    {
+      "id": "vancouver-kissa-tanto",
+      "language": "en",
+      "name": {
+        "en": "Kissa Tanto",
+        "ko": "키사 탄토"
+      },
+      "city": {
+        "ko": "밴쿠버",
+        "en": "Vancouver",
+        "ja": "バンクーバー",
+        "zh-Hans": "温哥华",
+        "zh-Hant": "溫哥華",
+        "th": "แวนคูเวอร์",
+        "vi": "Vancouver",
+        "id": "Vancouver",
+        "es": "Vancouver",
+        "fr": "Vancouver",
+        "it": "Vancouver",
+        "pt-BR": "Vancouver",
+        "de": "Vancouver",
+        "ru": "Ванкувер",
+        "cs": "Vancouver",
+        "pl": "Vancouver",
+        "el": "Βανκούβερ",
+        "tr": "Vancouver",
+        "nl": "Vancouver",
+        "da": "Vancouver",
+        "nb": "Vancouver",
+        "sv": "Vancouver",
+        "fi": "Vancouver"
+      },
+      "cuisine": {
+        "ko": "일식 · 이탈리아 요리",
+        "en": "Japanese-Italian",
+        "ja": "和伊折衷料理",
+        "zh-Hans": "日意融合菜",
+        "zh-Hant": "日義融合菜",
+        "th": "อาหารญี่ปุ่น-อิตาเลียน",
+        "vi": "Ẩm thực Nhật - Ý",
+        "id": "Masakan Jepang-Italia",
+        "es": "Cocina japonesa e italiana",
+        "fr": "Cuisine italo-japonaise",
+        "it": "Cucina italo-giapponese",
+        "pt-BR": "Culinária ítalo-japonesa",
+        "de": "Japanisch-italienische Küche",
+        "ru": "Японо-итальянская кухня",
+        "cs": "Japonsko-italská kuchyně",
+        "pl": "Kuchnia japońsko-włoska",
+        "el": "Ιαπωνοϊταλική κουζίνα",
+        "tr": "Japon-İtalyan mutfağı",
+        "nl": "Japans-Italiaanse keuken",
+        "da": "Japansk-italiensk køkken",
+        "nb": "Japansk-italiensk mat",
+        "sv": "Japansk-italienskt kök",
+        "fi": "Japanilais-italialainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "263 E Pender St, Vancouver, BC V6A 1T8",
+      "latitude": 49.2804783,
+      "longitude": -123.0981769,
+      "family": "noodle",
+      "depth": 4.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "personality",
+      "notes": {
+        "ko": [
+          "직접 뽑은 파스타에 해산물, 진한 라구, 일본풍 작은 요리를 함께 낸다.",
+          "일본과 이탈리아가 만나는 대표 예가 타야린으로, 손으로 자른 파스타에 버터와 미소에 절인 달걀노른자를 버무린다.",
+          "티라미수는 매실주에 적신 가벼운 두부 속을 넣어 동양식으로 바꿨다."
+        ],
+        "en": [
+          "It serves silky house-made pasta alongside pristine seafood, rich ragùs and Japanese-inspired small plates.",
+          "The meeting of cuisines shows best in the tajarin, hand-cut pasta dressed in butter and miso-cured egg yolk.",
+          "The tiramisu takes an Eastern turn with an ethereal, plum wine-soaked tofu filling."
+        ],
+        "ja": [
+          "なめらかな自家製パスタに、上質な魚介、濃厚なラグー、和風の小皿を合わせて出す。",
+          "和と伊の出会いが最もよく表れるのがタヤリンで、手切りのパスタにバターと味噌漬け卵黄を絡める。",
+          "ティラミスは梅酒を染み込ませた軽やかな豆腐のフィリングで東洋風に仕立てる。"
+        ],
+        "zh-Hans": [
+          "供应丝滑的自制意面，配上新鲜海鲜、浓郁肉酱和日式小菜。",
+          "两种菜系的碰撞在 tajarin 中最明显：手切意面拌黄油和味噌腌蛋黄。",
+          "提拉米苏换成浸了梅酒的轻盈豆腐馅，带上东方风味。"
+        ],
+        "zh-Hant": [
+          "供應絲滑的自製義大利麵，配上新鮮海鮮、濃郁肉醬和日式小菜。",
+          "兩種菜系的碰撞在 tajarin 中最明顯：手切義大利麵拌奶油和味噌醃蛋黃。",
+          "提拉米蘇換成浸了梅酒的輕盈豆腐餡，帶上東方風味。"
+        ],
+        "th": [
+          "เสิร์ฟพาสต้าทำเองเนื้อเนียน คู่กับซีฟู้ดสด รากูเข้มข้น และจานเล็กสไตล์ญี่ปุ่น",
+          "การผสานสองครัวเห็นชัดที่สุดในทาจาริน พาสต้าตัดมือคลุกเนยและไข่แดงหมักมิโซะ",
+          "ทีรามิสุเปลี่ยนเป็นแบบตะวันออกด้วยไส้เต้าหู้เบาบางชุ่มเหล้าบ๊วย"
+        ],
+        "vi": [
+          "Quán phục vụ mì Ý tự làm mượt mà cùng hải sản tươi, sốt ragù đậm đà và các món nhỏ kiểu Nhật.",
+          "Sự giao thoa thể hiện rõ nhất ở món tajarin: mì cắt tay trộn bơ và lòng đỏ trứng ướp miso.",
+          "Tiramisu mang phong vị phương Đông với nhân đậu hũ nhẹ tênh thấm rượu mơ."
+        ],
+        "id": [
+          "Menyajikan pasta buatan sendiri yang lembut, makanan laut segar, ragù pekat, dan hidangan kecil bergaya Jepang.",
+          "Perpaduan keduanya paling terasa pada tajarin, pasta potong tangan berbalut mentega dan kuning telur yang diawetkan dengan miso.",
+          "Tiramisunya bernuansa Timur dengan isian tahu ringan yang direndam anggur plum."
+        ],
+        "es": [
+          "Sirve pasta casera sedosa junto a marisco impecable, ragús intensos y platitos de inspiración japonesa.",
+          "El cruce de cocinas se ve mejor en el tajarin, pasta cortada a mano con mantequilla y yema curada en miso.",
+          "El tiramisú gira hacia Oriente con un relleno etéreo de tofu empapado en vino de ciruela."
+        ],
+        "fr": [
+          "On y sert des pâtes maison soyeuses, des fruits de mer impeccables, des ragùs riches et des petites assiettes d'inspiration japonaise.",
+          "La rencontre des deux cuisines s'exprime le mieux dans les tajarin, pâtes coupées à la main au beurre et au jaune d'œuf mariné au miso.",
+          "Le tiramisu prend un virage oriental avec une garniture aérienne de tofu imbibée de vin de prune."
+        ],
+        "it": [
+          "Serve pasta fatta in casa setosa con pesce freschissimo, ragù ricchi e piattini di ispirazione giapponese.",
+          "L'incontro delle due cucine si vede meglio nei tajarin, pasta tagliata a mano con burro e tuorlo marinato al miso.",
+          "Il tiramisù prende una piega orientale con un ripieno etereo di tofu imbevuto di vino di prugna."
+        ],
+        "pt-BR": [
+          "Serve massa caseira sedosa com frutos do mar impecáveis, ragùs encorpados e pratinhos de inspiração japonesa.",
+          "O encontro das cozinhas aparece melhor no tajarin, massa cortada à mão com manteiga e gema curada no missô.",
+          "O tiramisù ganha um toque oriental com recheio etéreo de tofu embebido em vinho de ameixa."
+        ],
+        "de": [
+          "Es gibt seidige hausgemachte Pasta, makellose Meeresfrüchte, kräftige Ragùs und japanisch inspirierte kleine Teller.",
+          "Am deutlichsten zeigt sich die Verbindung im Tajarin, handgeschnittener Pasta mit Butter und in Miso gereiftem Eigelb.",
+          "Das Tiramisu nimmt mit einer luftigen, in Pflaumenwein getränkten Tofufüllung eine östliche Wendung."
+        ],
+        "ru": [
+          "Здесь подают шелковистую домашнюю пасту, безупречные морепродукты, насыщенные рагу и закуски в японском духе.",
+          "Встреча кухонь лучше всего видна в тахарине — пасте ручной нарезки со сливочным маслом и выдержанным в мисо желтком.",
+          "Тирамису уходит на Восток — с воздушной начинкой из тофу, пропитанной сливовым вином."
+        ],
+        "cs": [
+          "Podávají hedvábné domácí těstoviny, bezvadné plody moře, bohatá ragú a malé talíře v japonském duchu.",
+          "Setkání kuchyní nejlépe ukazuje tajarin, ručně krájené těstoviny s máslem a žloutkem naloženým v miso.",
+          "Tiramisu se stáčí na východ se vzdušnou tofu náplní nasáklou švestkovým vínem."
+        ],
+        "pl": [
+          "Serwuje jedwabisty domowy makaron, nieskazitelne owoce morza, gęste ragù i małe dania w japońskim stylu.",
+          "Spotkanie kuchni najlepiej widać w tajarin, ręcznie krojonym makaronie z masłem i żółtkiem marynowanym w miso.",
+          "Tiramisu skręca na Wschód dzięki zwiewnemu nadzieniu z tofu nasączonemu winem śliwkowym."
+        ],
+        "el": [
+          "Σερβίρει μεταξένια σπιτικά ζυμαρικά, άψογα θαλασσινά, πλούσια ραγού και μικρά πιάτα ιαπωνικής έμπνευσης.",
+          "Η συνάντηση των κουζινών φαίνεται καλύτερα στο ταγιαρίν, χειροποίητα ζυμαρικά με βούτυρο και κρόκο ωριμασμένο σε μίσο.",
+          "Το τιραμισού παίρνει ανατολική τροπή με αέρινη γέμιση τόφου βρεγμένη σε κρασί δαμάσκηνου."
+        ],
+        "tr": [
+          "İpeksi ev yapımı makarna, kusursuz deniz ürünleri, zengin ragù'lar ve Japon esintili küçük tabaklar sunuyor.",
+          "İki mutfağın buluşması en iyi tajarin'de görülür: tereyağı ve misoda kürlenmiş yumurta sarısıyla elde kesilmiş makarna.",
+          "Tiramisu, erik şarabına batırılmış hafif bir tofu dolgusuyla Doğu'ya döner."
+        ],
+        "nl": [
+          "Er is zijdezachte huisgemaakte pasta met smetteloze zeevruchten, rijke ragù's en Japans geïnspireerde kleine gerechten.",
+          "De ontmoeting van keukens zie je het best in de tajarin, met de hand gesneden pasta met boter en in miso gerijpte eidooier.",
+          "De tiramisu krijgt een oosterse draai met een luchtige, in pruimenwijn gedrenkte tofuvulling."
+        ],
+        "da": [
+          "Der serveres silkeblød hjemmelavet pasta med førsteklasses skaldyr, fyldige ragùer og japansk inspirerede småretter.",
+          "Mødet mellem køkkenerne ses bedst i tajarin, håndskåret pasta med smør og misomodnet æggeblomme.",
+          "Tiramisuen får et østligt twist med et luftigt tofufyld dyppet i blommevin."
+        ],
+        "nb": [
+          "Her serveres silkemyk hjemmelaget pasta med førsteklasses sjømat, fyldige ragùer og japanskinspirerte småretter.",
+          "Møtet mellom kjøkkenene ses best i tajarin, håndskåret pasta med smør og misomodnet eggeplomme.",
+          "Tiramisuen får en østlig vri med et luftig tofufyll dynket i plommevin."
+        ],
+        "sv": [
+          "Här serveras sidenlen hemgjord pasta med förstklassig skaldjur, fylliga ragùer och japanskt inspirerade smårätter.",
+          "Mötet mellan köken syns bäst i tajarin, handskuren pasta med smör och misomarinerad äggula.",
+          "Tiramisun får en österländsk vändning med en luftig tofufyllning dränkt i plommonvin."
+        ],
+        "fi": [
+          "Tarjolla on silkkistä talon pastaa, moitteettomia mereneläviä, täyteläisiä raguja ja japanilaishenkisiä pikkuannoksia.",
+          "Keittiöiden kohtaaminen näkyy parhaiten tajarinissa: käsin leikattua pastaa voin ja misossa kypsytetyn keltuaisen kera.",
+          "Tiramisu kääntyy itään ilmavalla, luumuviiniin kastetulla tofutäytteellä."
+        ]
+      },
+      "signature": {
+        "ko": "숯 우동",
+        "en": "Charcoal udon",
+        "ja": "炭うどん",
+        "zh-Hans": "炭黑乌冬",
+        "zh-Hant": "炭黑烏龍麵",
+        "th": "อุด้งชาร์โคล",
+        "vi": "Mì udon than tre",
+        "id": "Udon arang",
+        "es": "Udon de carbón",
+        "fr": "Udon au charbon",
+        "it": "Udon al carbone",
+        "pt-BR": "Udon de carvão",
+        "de": "Kohle-Udon",
+        "ru": "Угольный удон",
+        "cs": "Uhlové udon",
+        "pl": "Udon z węglem",
+        "el": "Ούντον με κάρβουνο",
+        "tr": "Kömürlü udon",
+        "nl": "Houtskool-udon",
+        "da": "Kul-udon",
+        "nb": "Kull-udon",
+        "sv": "Kol-udon",
+        "fi": "Hiiliudon"
+      },
+      "sources": [
+        "https://guide.michelin.com/ca/en/british-columbia/vancouver/restaurant/kissa-tanto",
+        "https://www.timeout.com/vancouver/restaurants/best-restaurants-in-vancouver",
+        "https://www.theinfatuation.com/vancouver/reviews/kissa-tanto"
+      ]
+    },
+    {
+      "id": "vancouver-burdock-and-co",
+      "language": "en",
+      "name": {
+        "en": "Burdock & Co",
+        "ko": "버독 앤 코"
+      },
+      "city": {
+        "ko": "밴쿠버",
+        "en": "Vancouver",
+        "ja": "バンクーバー",
+        "zh-Hans": "温哥华",
+        "zh-Hant": "溫哥華",
+        "th": "แวนคูเวอร์",
+        "vi": "Vancouver",
+        "id": "Vancouver",
+        "es": "Vancouver",
+        "fr": "Vancouver",
+        "it": "Vancouver",
+        "pt-BR": "Vancouver",
+        "de": "Vancouver",
+        "ru": "Ванкувер",
+        "cs": "Vancouver",
+        "pl": "Vancouver",
+        "el": "Βανκούβερ",
+        "tr": "Vancouver",
+        "nl": "Vancouver",
+        "da": "Vancouver",
+        "nb": "Vancouver",
+        "sv": "Vancouver",
+        "fi": "Vancouver"
+      },
+      "cuisine": {
+        "ko": "모던 캐나다 요리",
+        "en": "Contemporary Canadian",
+        "ja": "モダンなカナダ料理",
+        "zh-Hans": "现代加拿大菜",
+        "zh-Hant": "現代加拿大菜",
+        "th": "อาหารแคนาดาร่วมสมัย",
+        "vi": "Ẩm thực Canada đương đại",
+        "id": "Masakan Kanada kontemporer",
+        "es": "Cocina canadiense contemporánea",
+        "fr": "Cuisine canadienne contemporaine",
+        "it": "Cucina canadese contemporanea",
+        "pt-BR": "Culinária canadense contemporânea",
+        "de": "Moderne kanadische Küche",
+        "ru": "Современная канадская кухня",
+        "cs": "Moderní kanadská kuchyně",
+        "pl": "Nowoczesna kuchnia kanadyjska",
+        "el": "Σύγχρονη καναδική κουζίνα",
+        "tr": "Çağdaş Kanada mutfağı",
+        "nl": "Hedendaagse Canadese keuken",
+        "da": "Moderne canadisk køkken",
+        "nb": "Moderne kanadisk mat",
+        "sv": "Modernt kanadensiskt kök",
+        "fi": "Moderni kanadalainen keittiö"
+      },
+      "symbol": "leaf.fill",
+      "address": "2702 Main St, Vancouver, BC V5T 3E8",
+      "latitude": 49.2609848,
+      "longitude": -123.1007601,
+      "family": "basic",
+      "depth": 2.0,
+      "kick": 1.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "ingredient",
+      "notes": {
+        "ko": [
+          "요리는 우아하고 채소를 앞세우며 계절에 깊이 맞춘다.",
+          "섬세한 국물, 갓 거둔 채소, 야생 버섯, 좋은 해산물이 저마다 돋보인다.",
+          "가문비나무로 만든 발효 'BBQ 소스'를 바른 은대구에 테이블에서 다시 육수를 붓는다."
+        ],
+        "en": [
+          "The cooking is elegant, vegetable-forward and closely tied to the seasons.",
+          "Delicate broths, freshly harvested greens, wild mushrooms and pristine seafood each get their moment.",
+          "Sablefish glazed with a fermented spruce 'bbq sauce' gets a tableside pour of dashi broth."
+        ],
+        "ja": [
+          "料理は優雅で野菜が主役、季節と深く結びついている。",
+          "繊細なスープ、摘みたての青菜、野生のきのこ、上質な魚介がそれぞれ主役になる。",
+          "発酵させたトウヒの「BBQソース」を塗ったギンダラに、テーブルで出汁を注ぐ。"
+        ],
+        "zh-Hans": [
+          "菜肴优雅，以蔬菜为主，紧扣时令。",
+          "清雅的汤、新采的青菜、野生菌菇和新鲜海鲜各有亮点。",
+          "涂上发酵云杉“烧烤酱”的银鳕鱼，在桌边淋上日式高汤。"
+        ],
+        "zh-Hant": [
+          "菜餚優雅，以蔬菜為主，緊扣時令。",
+          "清雅的湯、新採的青菜、野生菇菌和新鮮海鮮各有亮點。",
+          "塗上發酵雲杉「烤肉醬」的銀鱈魚，在桌邊淋上日式高湯。"
+        ],
+        "th": [
+          "อาหารสง่างาม เน้นผัก และผูกพันกับฤดูกาลอย่างลึกซึ้ง",
+          "น้ำซุปละเอียดอ่อน ผักเพิ่งเก็บ เห็ดป่า และซีฟู้ดสด ต่างได้โดดเด่น",
+          "ปลาซาเบิลฟิชเคลือบ 'ซอสบาร์บีคิว' สปรูซหมัก แล้วรินน้ำซุปดาชิที่โต๊ะ"
+        ],
+        "vi": [
+          "Món ăn thanh lịch, đề cao rau củ và gắn chặt với mùa vụ.",
+          "Nước dùng thanh tao, rau vừa hái, nấm rừng và hải sản tươi đều có lúc tỏa sáng.",
+          "Cá tuyết đen phết 'sốt BBQ' vân sam lên men, được chan nước dùng dashi ngay tại bàn."
+        ],
+        "id": [
+          "Masakannya elegan, mengutamakan sayuran, dan erat dengan musim.",
+          "Kaldu yang lembut, sayuran baru dipetik, jamur liar, dan makanan laut segar masing-masing mendapat sorotan.",
+          "Sablefish berlapis 'saus BBQ' cemara fermentasi disiram kaldu dashi di meja."
+        ],
+        "es": [
+          "La cocina es elegante, centrada en las verduras y muy ligada a las estaciones.",
+          "Caldos delicados, verduras recién cosechadas, setas silvestres y marisco impecable tienen cada uno su momento.",
+          "El bacalao negro glaseado con una 'salsa bbq' de abeto fermentado recibe en la mesa un chorro de caldo dashi."
+        ],
+        "fr": [
+          "La cuisine est élégante, axée sur les légumes et étroitement liée aux saisons.",
+          "Bouillons délicats, verdures fraîchement cueillies, champignons sauvages et fruits de mer impeccables ont chacun leur moment.",
+          "La morue charbonnière laquée d'une « sauce bbq » à l'épinette fermentée reçoit à table un bouillon dashi."
+        ],
+        "it": [
+          "La cucina è elegante, incentrata sulle verdure e legata alle stagioni.",
+          "Brodi delicati, verdure appena raccolte, funghi selvatici e pesce freschissimo hanno ciascuno il loro momento.",
+          "Il merluzzo nero glassato con una 'salsa bbq' di abete fermentato riceve al tavolo un brodo dashi."
+        ],
+        "pt-BR": [
+          "A cozinha é elegante, focada em vegetais e muito ligada às estações.",
+          "Caldos delicados, folhas recém-colhidas, cogumelos silvestres e frutos do mar impecáveis têm cada um seu momento.",
+          "O peixe-carvão glaceado com 'molho barbecue' de abeto fermentado recebe à mesa um caldo dashi."
+        ],
+        "de": [
+          "Die Küche ist elegant, gemüsebetont und eng an die Jahreszeiten gebunden.",
+          "Zarte Brühen, frisch geerntetes Grün, Wildpilze und makellose Meeresfrüchte bekommen jeweils ihren Auftritt.",
+          "Kohlenfisch mit fermentierter Fichten-'BBQ-Soße' wird am Tisch mit Dashi übergossen."
+        ],
+        "ru": [
+          "Кухня элегантная, с упором на овощи и тесно связана с сезонами.",
+          "Деликатные бульоны, только что собранная зелень, дикие грибы и безупречные морепродукты — у каждого свой момент.",
+          "Угольную рыбу в ферментированном еловом «соусе барбекю» прямо за столом заливают бульоном даси."
+        ],
+        "cs": [
+          "Kuchyně je elegantní, zeleninová a úzce spjatá s ročními obdobími.",
+          "Jemné vývary, čerstvě sklizená zelenina, lesní houby a bezvadné plody moře mají každý svou chvíli.",
+          "Treska uhlířka se smrkovou fermentovanou „BBQ omáčkou“ dostane u stolu přeliv dashi."
+        ],
+        "pl": [
+          "Kuchnia jest elegancka, oparta na warzywach i ściśle związana z porami roku.",
+          "Delikatne buliony, świeżo zebrane zielenie, dzikie grzyby i nieskazitelne owoce morza mają swoje chwile.",
+          "Czarniak w sfermentowanym świerkowym „sosie bbq” dostaje przy stole bulion dashi."
+        ],
+        "el": [
+          "Η μαγειρική είναι κομψή, με έμφαση στα λαχανικά και δεμένη με τις εποχές.",
+          "Λεπτοί ζωμοί, φρεσκοκομμένα χόρτα, άγρια μανιτάρια και άψογα θαλασσινά έχουν τη στιγμή τους.",
+          "Ο μαύρος μπακαλιάρος με ζυμωμένη «σάλτσα μπάρμπεκιου» ελάτης δέχεται στο τραπέζι ζωμό ντάσι."
+        ],
+        "tr": [
+          "Mutfak zarif, sebze ağırlıklı ve mevsimlere sıkı sıkıya bağlı.",
+          "Narin et suları, yeni toplanmış yeşillikler, yabani mantarlar ve kusursuz deniz ürünleri sırayla öne çıkar.",
+          "Fermente ladin 'barbekü sosu' sürülmüş kömür balığına masada dashi suyu dökülür."
+        ],
+        "nl": [
+          "De keuken is elegant, groentegericht en nauw verbonden met de seizoenen.",
+          "Delicate bouillons, vers geoogst groen, wilde paddenstoelen en smetteloze zeevruchten krijgen elk hun moment.",
+          "Zwarte kabeljauw met gefermenteerde sparren-'bbq-saus' krijgt aan tafel een scheut dashi."
+        ],
+        "da": [
+          "Køkkenet er elegant, grøntsagsdrevet og tæt knyttet til årstiderne.",
+          "Delikate bouillons, nyhøstet grønt, vilde svampe og førsteklasses skaldyr får hver deres øjeblik.",
+          "Sortfisk glaseret med fermenteret gran-'bbq-sovs' får dashi hældt over ved bordet."
+        ],
+        "nb": [
+          "Kjøkkenet er elegant, grønnsaksdrevet og tett knyttet til årstidene.",
+          "Delikate kraft, nyhøstet grønt, vill sopp og førsteklasses sjømat får hvert sitt øyeblikk.",
+          "Sablefisk glasert med fermentert gran-'bbq-saus' får dashi helt over ved bordet."
+        ],
+        "sv": [
+          "Köket är elegant, grönsaksdrivet och nära knutet till årstiderna.",
+          "Delikata buljonger, nyskördade gröna blad, vild svamp och förstklassiga skaldjur får var sitt ögonblick.",
+          "Sabelfisk glaserad med fermenterad gran-'bbq-sås' får dashi hälld över vid bordet."
+        ],
+        "fi": [
+          "Ruoka on eleganttia, kasvispainotteista ja tiiviisti vuodenaikoihin sidottua.",
+          "Hienovaraiset liemet, juuri korjatut vihreät, metsäsienet ja moitteettomat äyriäiset saavat kukin hetkensä.",
+          "Fermentoidulla kuusi-'bbq-kastikkeella' lasitetun sysikalan päälle kaadetaan pöydässä dashilientä."
+        ]
+      },
+      "signature": {
+        "ko": "가문비 소스 은대구",
+        "en": "Spruce-glazed sablefish",
+        "ja": "トウヒ風味のギンダラ",
+        "zh-Hans": "云杉酱银鳕鱼",
+        "zh-Hant": "雲杉醬銀鱈魚",
+        "th": "ปลาซาเบิลฟิชเคลือบซอสสปรูซ",
+        "vi": "Cá tuyết đen phết sốt vân sam",
+        "id": "Ikan sablefish berlapis saus cemara",
+        "es": "Bacalao negro glaseado con abeto",
+        "fr": "Morue charbonnière laquée à l'épinette",
+        "it": "Merluzzo nero glassato all'abete",
+        "pt-BR": "Peixe-carvão glaceado com abeto",
+        "de": "Kohlenfisch mit Fichtenglasur",
+        "ru": "Угольная рыба в еловой глазури",
+        "cs": "Treska uhlířka se smrkovou glazurou",
+        "pl": "Czarniak w glazurze świerkowej",
+        "el": "Μαύρος μπακαλιάρος με γλάσο ελάτης",
+        "tr": "Ladin soslu kömür balığı",
+        "nl": "Zwarte kabeljauw met sparrenglazuur",
+        "da": "Sortfisk med granglasur",
+        "nb": "Sablefisk med granglasur",
+        "sv": "Sabelfisk med granglasyr",
+        "fi": "Kuusilasitettu sysikala"
+      },
+      "sources": [
+        "https://guide.michelin.com/ca/en/british-columbia/vancouver/restaurant/burdock-co",
+        "https://www.timeout.com/vancouver/restaurants/best-restaurants-in-vancouver"
+      ]
+    },
+    {
+      "id": "vancouver-annalena",
+      "language": "en",
+      "name": {
+        "en": "AnnaLena",
+        "ko": "애나레나"
+      },
+      "city": {
+        "ko": "밴쿠버",
+        "en": "Vancouver",
+        "ja": "バンクーバー",
+        "zh-Hans": "温哥华",
+        "zh-Hant": "溫哥華",
+        "th": "แวนคูเวอร์",
+        "vi": "Vancouver",
+        "id": "Vancouver",
+        "es": "Vancouver",
+        "fr": "Vancouver",
+        "it": "Vancouver",
+        "pt-BR": "Vancouver",
+        "de": "Vancouver",
+        "ru": "Ванкувер",
+        "cs": "Vancouver",
+        "pl": "Vancouver",
+        "el": "Βανκούβερ",
+        "tr": "Vancouver",
+        "nl": "Vancouver",
+        "da": "Vancouver",
+        "nb": "Vancouver",
+        "sv": "Vancouver",
+        "fi": "Vancouver"
+      },
+      "cuisine": {
+        "ko": "모던 캐나다 요리",
+        "en": "Contemporary Canadian",
+        "ja": "モダンなカナダ料理",
+        "zh-Hans": "现代加拿大菜",
+        "zh-Hant": "現代加拿大菜",
+        "th": "อาหารแคนาดาร่วมสมัย",
+        "vi": "Ẩm thực Canada đương đại",
+        "id": "Masakan Kanada kontemporer",
+        "es": "Cocina canadiense contemporánea",
+        "fr": "Cuisine canadienne contemporaine",
+        "it": "Cucina canadese contemporanea",
+        "pt-BR": "Culinária canadense contemporânea",
+        "de": "Moderne kanadische Küche",
+        "ru": "Современная канадская кухня",
+        "cs": "Moderní kanadská kuchyně",
+        "pl": "Nowoczesna kuchnia kanadyjska",
+        "el": "Σύγχρονη καναδική κουζίνα",
+        "tr": "Çağdaş Kanada mutfağı",
+        "nl": "Hedendaagse Canadese keuken",
+        "da": "Moderne canadisk køkken",
+        "nb": "Moderne kanadisk mat",
+        "sv": "Modernt kanadensiskt kök",
+        "fi": "Moderni kanadalainen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "1809 W 1st Ave, Vancouver, BC V6J 5B8",
+      "latitude": 49.2708255,
+      "longitude": -123.1467646,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "세계 곳곳의 맛을 더한 요리가 정밀한 기술과 최상급 재료를 함께 보여 준다.",
+          "테이스팅 메뉴에는 버터처럼 부드러운 은대구, 로제로 익힌 오리 같은 요리가 놀라움과 함께 담긴다.",
+          "'치즈버거 2050'은 미몰레트 수프, 와규 타르타르, 우지에 졸인 양파 셋으로 풀어낸 요리다."
+        ],
+        "en": [
+          "The globally accented cooking marries precise technique with top-flight ingredients.",
+          "The tasting menus are full of surprises, from buttery sablefish to duck cooked perfectly rosé.",
+          "Cheeseburger 2050 is a deconstructed trio of mimolette velouté, wagyu tartare and tallow-caramelised onion."
+        ],
+        "ja": [
+          "世界各地の要素を取り入れた料理は、精密な技術と一流の食材を結びつける。",
+          "テイスティングメニューには、バターのようなギンダラやロゼに火入れした鴨など、驚きが詰まっている。",
+          "「チーズバーガー2050」は、ミモレットのヴルーテ、和牛タルタル、牛脂でキャラメリゼした玉ねぎの3品に分解した一皿だ。"
+        ],
+        "zh-Hans": [
+          "带有世界风味的菜肴结合了精准技法与顶级食材。",
+          "品鉴菜单充满惊喜，从如黄油般的银鳕鱼到火候恰好的玫瑰色鸭肉。",
+          "“芝士汉堡2050”拆解成三样：米莫雷特奶酪浓汤、和牛鞑靼和牛油焦糖洋葱。"
+        ],
+        "zh-Hant": [
+          "帶有世界風味的菜餚結合了精準技法與頂級食材。",
+          "品嚐菜單充滿驚喜，從如奶油般的銀鱈魚到火候恰好的玫瑰色鴨肉。",
+          "「起司漢堡2050」拆解成三樣：米莫雷特起司濃湯、和牛韃靼和牛油焦糖洋蔥。"
+        ],
+        "th": [
+          "อาหารกลิ่นอายนานาชาติผสานเทคนิคแม่นยำกับวัตถุดิบชั้นยอด",
+          "เมนูชิมเต็มไปด้วยความประหลาดใจ ตั้งแต่ปลาซาเบิลฟิชนุ่มเนยไปจนถึงเป็ดสุกสีชมพูพอดี",
+          "'ชีสเบอร์เกอร์ 2050' แยกเป็นสามอย่าง: ซุปข้นชีสมิโมเล็ต ทาร์ทาร์วากิว และหัวหอมเคี่ยวไขวัว"
+        ],
+        "vi": [
+          "Món ăn mang dấu ấn toàn cầu kết hợp kỹ thuật chính xác với nguyên liệu hảo hạng.",
+          "Thực đơn nếm thử đầy bất ngờ, từ cá tuyết đen béo như bơ đến vịt chín hồng vừa độ.",
+          "'Cheeseburger 2050' được tách thành bộ ba: súp kem phô mai mimolette, tartare bò wagyu và hành thắng mỡ bò."
+        ],
+        "id": [
+          "Masakan beraksen global ini memadukan teknik presisi dengan bahan kelas atas.",
+          "Menu degustasinya penuh kejutan, dari sablefish selembut mentega hingga bebek yang matang merah muda sempurna.",
+          "'Cheeseburger 2050' diurai menjadi tiga: velouté keju mimolette, tartare wagyu, dan bawang karamel lemak sapi."
+        ],
+        "es": [
+          "Su cocina de acentos globales une técnica precisa e ingredientes de primera.",
+          "Los menús degustación están llenos de sorpresas, del bacalao negro mantecoso al pato en su punto rosado.",
+          "El 'Cheeseburger 2050' es un trío deconstruido de velouté de mimolette, tartar de wagyu y cebolla caramelizada en sebo."
+        ],
+        "fr": [
+          "Cette cuisine aux accents du monde marie technique précise et produits de premier ordre.",
+          "Les menus dégustation regorgent de surprises, de la morue charbonnière fondante au canard parfaitement rosé.",
+          "Le « Cheeseburger 2050 » est un trio déconstruit : velouté de mimolette, tartare de wagyu et oignon caramélisé au suif."
+        ],
+        "it": [
+          "La cucina dagli accenti globali unisce tecnica precisa e ingredienti di prim'ordine.",
+          "I menù degustazione sono pieni di sorprese, dal merluzzo nero burroso all'anatra cotta perfettamente rosa.",
+          "Il 'Cheeseburger 2050' è un trio decostruito di vellutata di mimolette, tartare di wagyu e cipolla caramellata nel sego."
+        ],
+        "pt-BR": [
+          "A cozinha de sotaque global une técnica precisa e ingredientes de primeira.",
+          "Os menus degustação são cheios de surpresas, do peixe-carvão amanteigado ao pato perfeitamente rosado.",
+          "O 'Cheeseburger 2050' é um trio desconstruído de velouté de mimolette, tartare de wagyu e cebola caramelizada no sebo."
+        ],
+        "de": [
+          "Die global gewürzte Küche verbindet präzise Technik mit erstklassigen Zutaten.",
+          "Die Degustationsmenüs stecken voller Überraschungen, von buttrigem Kohlenfisch bis zur perfekt rosa Ente.",
+          "Der 'Cheeseburger 2050' ist ein dekonstruiertes Trio aus Mimolette-Velouté, Wagyu-Tatar und in Talg karamellisierter Zwiebel."
+        ],
+        "ru": [
+          "Кухня с мировыми акцентами соединяет точную технику и первоклассные продукты.",
+          "Дегустационные меню полны сюрпризов — от маслянистой угольной рыбы до утки идеальной розовой прожарки.",
+          "«Чизбургер 2050» разобран на трио: велюте из мимолета, тартар из вагю и лук, карамелизованный на говяжьем жире."
+        ],
+        "cs": [
+          "Kuchyně se světovými akcenty spojuje přesnou techniku s prvotřídními surovinami.",
+          "Degustační menu jsou plná překvapení, od máslové tresky uhlířky po dokonale růžovou kachnu.",
+          "„Cheeseburger 2050“ je rozložené trio: krém z mimolette, tatarák z wagyu a cibule karamelizovaná na loji."
+        ],
+        "pl": [
+          "Kuchnia o światowych akcentach łączy precyzyjną technikę z najlepszymi składnikami.",
+          "Menu degustacyjne pełne są niespodzianek, od maślanego czarniaka po idealnie różową kaczkę.",
+          "„Cheeseburger 2050” to rozłożone trio: velouté z mimolette, tatar z wagyu i cebula karmelizowana na łoju."
+        ],
+        "el": [
+          "Η κουζίνα με παγκόσμιες πινελιές παντρεύει ακριβή τεχνική με κορυφαίες πρώτες ύλες.",
+          "Τα μενού γευσιγνωσίας είναι γεμάτα εκπλήξεις, από βουτυράτο μαύρο μπακαλιάρο ως πάπια τέλεια ροζέ.",
+          "Το «Cheeseburger 2050» είναι αποδομημένη τριάδα: βελουτέ μιμολέτ, ταρτάρ wagyu και κρεμμύδι καραμελωμένο σε λίπος."
+        ],
+        "tr": [
+          "Dünya esintili mutfak, kusursuz tekniği birinci sınıf malzemelerle buluşturuyor.",
+          "Tadım menüleri sürprizlerle dolu; tereyağı gibi kömür balığından tam kıvamında pembe ördeğe.",
+          "'Cheeseburger 2050' üçe ayrılmış bir yorum: mimolette velute, wagyu tartar ve iç yağında karamelize soğan."
+        ],
+        "nl": [
+          "De wereldwijd getinte keuken combineert precieze techniek met topingrediënten.",
+          "De proeverijmenu's zitten vol verrassingen, van boterzachte zwarte kabeljauw tot perfect rosé eend.",
+          "De 'Cheeseburger 2050' is een gedeconstrueerd trio van mimolette-velouté, wagyutartaar en in talg gekaramelliseerde ui."
+        ],
+        "da": [
+          "Det globalt prægede køkken forener præcis teknik med førsteklasses råvarer.",
+          "Smagsmenuerne er fulde af overraskelser, fra smørblød sortfisk til perfekt rosa and.",
+          "'Cheeseburger 2050' er en dekonstrueret trio af mimolette-velouté, wagyutatar og løg karamelliseret i talg."
+        ],
+        "nb": [
+          "Det globalt pregede kjøkkenet forener presis teknikk med førsteklasses råvarer.",
+          "Smaksmenyene er fulle av overraskelser, fra smørmyk sablefisk til perfekt rosa and.",
+          "'Cheeseburger 2050' er en dekonstruert trio av mimolette-velouté, wagyutartar og løk karamellisert i talg."
+        ],
+        "sv": [
+          "Det globalt präglade köket förenar precis teknik med förstklassiga råvaror.",
+          "Avsmakningsmenyerna är fulla av överraskningar, från smörig sabelfisk till perfekt rosa anka.",
+          "'Cheeseburger 2050' är en dekonstruerad trio av mimolettevelouté, wagyutartar och lök karamelliserad i talg."
+        ],
+        "fi": [
+          "Maailmanlaajuisin vivahtein maustettu ruoka yhdistää tarkan tekniikan huippuraaka-aineisiin.",
+          "Maistelumenut ovat täynnä yllätyksiä voisesta sysikalasta täydellisen roseeseen ankkaan.",
+          "'Cheeseburger 2050' on purettu kolmikko: mimolette-veloutéta, wagyutartaria ja talissa karamellisoitua sipulia."
+        ]
+      },
+      "signature": {
+        "ko": "테이스팅 메뉴",
+        "en": "Tasting menu",
+        "ja": "おまかせコース",
+        "zh-Hans": "品鉴菜单",
+        "zh-Hant": "品嚐菜單",
+        "th": "เมนูชิม",
+        "vi": "Thực đơn nếm thử",
+        "id": "Menu degustasi",
+        "es": "Menú degustación",
+        "fr": "Menu dégustation",
+        "it": "Menù degustazione",
+        "pt-BR": "Menu degustação",
+        "de": "Degustationsmenü",
+        "ru": "Дегустационное меню",
+        "cs": "Degustační menu",
+        "pl": "Menu degustacyjne",
+        "el": "Μενού γευσιγνωσίας",
+        "tr": "Tadım menüsü",
+        "nl": "Proeverijmenu",
+        "da": "Smagsmenu",
+        "nb": "Smaksmeny",
+        "sv": "Avsmakningsmeny",
+        "fi": "Maistelumenu"
+      },
+      "sources": [
+        "https://guide.michelin.com/ca/en/british-columbia/vancouver/restaurant/annalena",
+        "https://www.timeout.com/vancouver/restaurants/best-restaurants-in-vancouver",
+        "https://www.theinfatuation.com/vancouver/reviews/annalena"
+      ]
+    },
+    {
+      "id": "vancouver-st-lawrence",
+      "language": "en",
+      "name": {
+        "en": "St. Lawrence",
+        "fr": "St. Lawrence",
+        "ko": "세인트 로렌스"
+      },
+      "city": {
+        "ko": "밴쿠버",
+        "en": "Vancouver",
+        "ja": "バンクーバー",
+        "zh-Hans": "温哥华",
+        "zh-Hant": "溫哥華",
+        "th": "แวนคูเวอร์",
+        "vi": "Vancouver",
+        "id": "Vancouver",
+        "es": "Vancouver",
+        "fr": "Vancouver",
+        "it": "Vancouver",
+        "pt-BR": "Vancouver",
+        "de": "Vancouver",
+        "ru": "Ванкувер",
+        "cs": "Vancouver",
+        "pl": "Vancouver",
+        "el": "Βανκούβερ",
+        "tr": "Vancouver",
+        "nl": "Vancouver",
+        "da": "Vancouver",
+        "nb": "Vancouver",
+        "sv": "Vancouver",
+        "fi": "Vancouver"
+      },
+      "cuisine": {
+        "ko": "퀘벡 요리",
+        "en": "Québécois",
+        "ja": "ケベック料理",
+        "zh-Hans": "魁北克菜",
+        "zh-Hant": "魁北克菜",
+        "th": "อาหารควิเบก",
+        "vi": "Ẩm thực Québec",
+        "id": "Masakan Quebec",
+        "es": "Cocina quebequense",
+        "fr": "Cuisine québécoise",
+        "it": "Cucina del Québec",
+        "pt-BR": "Culinária quebequense",
+        "de": "Québecer Küche",
+        "ru": "Квебекская кухня",
+        "cs": "Quebecká kuchyně",
+        "pl": "Kuchnia quebecka",
+        "el": "Κουζίνα του Κεμπέκ",
+        "tr": "Quebec mutfağı",
+        "nl": "Québecse keuken",
+        "da": "Québecsk køkken",
+        "nb": "Québecsk mat",
+        "sv": "Québecskt kök",
+        "fi": "Quebeciläinen keittiö"
+      },
+      "symbol": "fork.knife",
+      "address": "269 Powell St, Vancouver, BC V6A 1G3",
+      "latitude": 49.2832655,
+      "longitude": -123.0978958,
+      "family": "meat",
+      "depth": 5.0,
+      "kick": 2.0,
+      "axes": {
+        "fat": 4
+      },
+      "confidence": "medium",
+      "eye": null,
+      "notes": {
+        "ko": [
+          "투르티에르, 오리, 푸아그라 같은 퀘벡 전통 요리를 진하게 낸다.",
+          "대표 요리 오레유 드 크리스는 바삭한 돼지귀를 메이플 시럽에 버무린 것이다.",
+          "디저트로는 샹티이와 캐러멜을 곁들인 메이플 생토노레가 나오기도 한다."
+        ],
+        "en": [
+          "It celebrates Quebec traditions with rich tourtières, duck and foie gras.",
+          "The signature oreilles de crisse are crispy pig ears tossed in maple syrup.",
+          "Dessert might be a maple St-Honoré with Chantilly and caramel."
+        ],
+        "ja": [
+          "トゥルティエール、鴨、フォアグラなど、ケベックの伝統料理を濃厚に仕立てる。",
+          "名物のオレイユ・ド・クリスは、カリッと揚げた豚耳をメープルシロップで和えたものだ。",
+          "デザートには、シャンティイとキャラメルを添えたメープルのサントノーレが出ることもある。"
+        ],
+        "zh-Hans": [
+          "以浓郁的肉派、鸭肉和鹅肝致敬魁北克传统。",
+          "招牌 oreilles de crisse 是裹上枫糖浆的脆炸猪耳。",
+          "甜点可能是配香缇奶油和焦糖的枫糖圣多诺黑。"
+        ],
+        "zh-Hant": [
+          "以濃郁的肉派、鴨肉和鵝肝致敬魁北克傳統。",
+          "招牌 oreilles de crisse 是裹上楓糖漿的脆炸豬耳。",
+          "甜點可能是配香緹鮮奶油和焦糖的楓糖聖多諾黑。"
+        ],
+        "th": [
+          "นำเสนอขนบอาหารควิเบกด้วยพายเนื้อทูร์ติแยร์ เป็ด และฟัวกราสุดเข้มข้น",
+          "จานเด่นโอเรย์ เดอ คริสคือหูหมูทอดกรอบคลุกเมเปิลไซรัป",
+          "ของหวานอาจเป็นแซงโตโนเรเมเปิลกับครีมชองติยีและคาราเมล"
+        ],
+        "vi": [
+          "Quán tôn vinh truyền thống Québec bằng bánh tourtière, vịt và gan ngỗng đậm đà.",
+          "Món đặc trưng oreilles de crisse là tai heo chiên giòn trộn siro phong.",
+          "Món tráng miệng có thể là bánh St-Honoré vị phong với kem Chantilly và caramel."
+        ],
+        "id": [
+          "Merayakan tradisi Quebec lewat tourtière, bebek, dan foie gras yang kaya rasa.",
+          "Andalan oreilles de crisse adalah kuping babi goreng renyah yang dibalur sirup maple.",
+          "Hidangan penutupnya bisa berupa St-Honoré maple dengan krim Chantilly dan karamel."
+        ],
+        "es": [
+          "Celebra las tradiciones de Quebec con tourtières, pato y foie gras contundentes.",
+          "Las emblemáticas oreilles de crisse son orejas de cerdo crujientes bañadas en sirope de arce.",
+          "El postre puede ser un St-Honoré de arce con chantilly y caramelo."
+        ],
+        "fr": [
+          "On y célèbre les traditions québécoises avec tourtières, canard et foie gras bien riches.",
+          "Les fameuses oreilles de crisse sont des oreilles de porc croustillantes enrobées de sirop d'érable.",
+          "Le dessert peut être un Saint-Honoré à l'érable avec chantilly et caramel."
+        ],
+        "it": [
+          "Celebra le tradizioni del Québec con tourtière, anatra e foie gras ricchi.",
+          "Le celebri oreilles de crisse sono orecchie di maiale croccanti saltate nello sciroppo d'acero.",
+          "Il dolce può essere un Saint-Honoré all'acero con chantilly e caramello."
+        ],
+        "pt-BR": [
+          "Celebra as tradições de Quebec com tourtières, pato e foie gras encorpados.",
+          "As famosas oreilles de crisse são orelhas de porco crocantes envoltas em xarope de bordo.",
+          "A sobremesa pode ser um St-Honoré de bordo com chantilly e caramelo."
+        ],
+        "de": [
+          "Hier werden Québecer Traditionen mit üppigen Tourtières, Ente und Foie gras gefeiert.",
+          "Die Spezialität Oreilles de crisse sind knusprige Schweineohren, in Ahornsirup geschwenkt.",
+          "Zum Dessert gibt es vielleicht einen Ahorn-St-Honoré mit Chantilly und Karamell."
+        ],
+        "ru": [
+          "Здесь чтят традиции Квебека — сытные турьеры, утка и фуа-гра.",
+          "Фирменные «орей-де-крисс» — хрустящие свиные уши в кленовом сиропе.",
+          "На десерт может быть кленовый сент-оноре с шантильи и карамелью."
+        ],
+        "cs": [
+          "Oslavuje quebecké tradice sytými tourtières, kachnou a foie gras.",
+          "Typická oreilles de crisse jsou křupavá vepřová ouška obalená v javorovém sirupu.",
+          "Jako dezert může přijít javorový St-Honoré se šlehačkou chantilly a karamelem."
+        ],
+        "pl": [
+          "Celebruje tradycje Quebecu sutymi tourtières, kaczką i foie gras.",
+          "Popisowe oreilles de crisse to chrupiące uszy wieprzowe w syropie klonowym.",
+          "Na deser może być klonowy St-Honoré z chantilly i karmelem."
+        ],
+        "el": [
+          "Τιμά τις παραδόσεις του Κεμπέκ με πλούσιες τουρτιέρ, πάπια και φουά γκρα.",
+          "Τα χαρακτηριστικά oreilles de crisse είναι τραγανά χοιρινά αυτιά ανακατεμένα με σιρόπι σφενδάμου.",
+          "Για επιδόρπιο μπορεί να έρθει ένα σεν-ονορέ σφενδάμου με σαντιγί και καραμέλα."
+        ],
+        "tr": [
+          "Quebec geleneklerini zengin tourtière'ler, ördek ve kaz ciğeriyle kutluyor.",
+          "İmza tabak oreilles de crisse, akçaağaç şurubuna bulanmış çıtır domuz kulaklarıdır.",
+          "Tatlı olarak Chantilly ve karamelli akçaağaçlı bir St-Honoré gelebilir."
+        ],
+        "nl": [
+          "Het viert Québecse tradities met rijke tourtières, eend en foie gras.",
+          "De signature oreilles de crisse zijn krokante varkensoren in ahornsiroop.",
+          "Als dessert kan er een ahorn-St-Honoré met chantilly en karamel komen."
+        ],
+        "da": [
+          "Her hyldes québecske traditioner med fyldige tourtières, and og foie gras.",
+          "Husets oreilles de crisse er sprøde griseører vendt i ahornsirup.",
+          "Til dessert kan der komme en ahorn-St-Honoré med chantilly og karamel."
+        ],
+        "nb": [
+          "Her hylles québecske tradisjoner med fyldige tourtières, and og foie gras.",
+          "Husets oreilles de crisse er sprø griseører vendt i lønnesirup.",
+          "Til dessert kan det komme en lønne-St-Honoré med chantilly og karamell."
+        ],
+        "sv": [
+          "Här hyllas québecska traditioner med mäktiga tourtières, anka och foie gras.",
+          "Husets oreilles de crisse är krispiga grisöron vända i lönnsirap.",
+          "Till efterrätt kan det bli en lönn-St-Honoré med chantilly och kola."
+        ],
+        "fi": [
+          "Täällä juhlitaan Quebecin perinteitä täyteläisillä tourtière-piirakoilla, ankalla ja hanhenmaksalla.",
+          "Talon oreilles de crisse ovat rapeita possunkorvia vaahterasiirappiin pyöriteltyinä.",
+          "Jälkiruoaksi voi tulla vaahtera-St-Honoré chantillyn ja kinuskin kera."
+        ]
+      },
+      "signature": {
+        "ko": "오레유 드 크리스(메이플 돼지귀 튀김)",
+        "en": "Oreilles de crisse (crispy maple pig ears)",
+        "ja": "オレイユ・ド・クリス（豚耳のメープル揚げ）",
+        "zh-Hans": "枫糖脆炸猪耳",
+        "zh-Hant": "楓糖脆炸豬耳",
+        "th": "หูหมูทอดกรอบเคลือบเมเปิล",
+        "vi": "Tai heo chiên giòn sốt phong",
+        "id": "Kuping babi goreng renyah saus maple",
+        "es": "Oreilles de crisse (orejas de cerdo crujientes con arce)",
+        "fr": "Oreilles de crisse",
+        "it": "Oreilles de crisse (orecchie di maiale croccanti all'acero)",
+        "pt-BR": "Oreilles de crisse (orelhas de porco crocantes com bordo)",
+        "de": "Oreilles de crisse (knusprige Schweineohren mit Ahorn)",
+        "ru": "Орей-де-крисс (хрустящие свиные уши в кленовом сиропе)",
+        "cs": "Oreilles de crisse (křupavá vepřová ouška s javorem)",
+        "pl": "Oreilles de crisse (chrupiące uszy wieprzowe z syropem klonowym)",
+        "el": "Oreilles de crisse (τραγανά χοιρινά αυτιά με σφένδαμο)",
+        "tr": "Oreilles de crisse (akçaağaçlı çıtır domuz kulağı)",
+        "nl": "Oreilles de crisse (krokante varkensoren met ahorn)",
+        "da": "Oreilles de crisse (sprøde griseører med ahorn)",
+        "nb": "Oreilles de crisse (sprø griseører med lønn)",
+        "sv": "Oreilles de crisse (krispiga grisöron med lönn)",
+        "fi": "Oreilles de crisse (rapeat vaahterasianpossunkorvat)"
+      },
+      "sources": [
+        "https://guide.michelin.com/ca/en/british-columbia/vancouver/restaurant/st-lawrence",
+        "https://www.timeout.com/vancouver/restaurants/best-restaurants-in-vancouver",
+        "https://www.theinfatuation.com/vancouver/reviews/st-lawrence-restaurant"
+      ]
+    }
+  ]
+}
