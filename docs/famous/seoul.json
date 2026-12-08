@@ -2424,125 +2424,125 @@
    "kick": 1.5,
    "axes": {
     "broth": 2.0,
-    "noodleBite": 3.0
+    "noodleBite": 2.5
    },
-   "confidence": "medium",
-   "eye": null,
+   "confidence": "low",
+   "eye": "personality",
    "notes": {
     "ko": [
-     "국물이 맑고 깔끔하며 고기 향이 은은하게 받쳐 준다.",
-     "평양냉면치고는 간이 분명한 편이라 처음 먹어도 밍밍하지 않다.",
-     "면은 메밀 향이 나면서도 쫄깃한 쪽이다."
+     "의정부와 장충동 두 평양냉면 계보의 장점을 모아, 처음 먹어도 바로 맛있다고 느끼는 한 그릇을 낸다.",
+     "촉촉하고 담백한 만두도 인기가 많다.",
+     "제육과 편육 같은 다른 메뉴도 고르게 잘 만든다."
     ],
     "en": [
-     "The broth is clear and clean, with a gentle beef aroma underneath.",
-     "Seasoning is a little more defined than many Pyongyang-style bowls, so it does not taste flat to newcomers.",
-     "The noodles carry buckwheat aroma but lean chewy."
-    ],
-    "ru": [
-     "Бульон прозрачный и чистый, с мягким говяжьим ароматом в основе.",
-     "Вкус чуть выразительнее, чем у многих пхеньянских нэнмёнов, поэтому новичкам он не покажется пресным.",
-     "Лапша пахнет гречкой, но скорее упругая."
-    ],
-    "cs": [
-     "Vývar je čirý a čistý, pod ním leží jemná hovězí vůně.",
-     "Dochucení je o něco výraznější než u mnoha pchjongjangských misek, takže nováčkům nepřipadá ploché.",
-     "Nudle nesou vůni pohanky, ale jsou spíš pružné."
-    ],
-    "pl": [
-     "Bulion jest klarowny i czysty, a pod spodem czuć łagodny aromat wołowiny.",
-     "Przyprawy są nieco wyraźniejsze niż w wielu miskach w stylu pjongjańskim, więc dla początkujących smak nie wydaje się płaski.",
-     "Makaron ma gryczany aromat, ale jest raczej sprężysty."
-    ],
-    "el": [
-     "Ο ζωμός είναι διαυγής και καθαρός, με ένα ήπιο άρωμα βοδινού από κάτω.",
-     "Το καρύκευμα είναι λίγο πιο σαφές από πολλά μπολ τύπου Πιονγκγιάνγκ, ώστε να μη φαίνεται άγευστο σε όσους το δοκιμάζουν πρώτη φορά.",
-     "Τα νουντλς έχουν άρωμα φαγόπυρου, αλλά γέρνουν προς το μαστιχωτό."
-    ],
-    "tr": [
-     "Et suyu berrak ve temiz, altında yumuşak bir dana aroması var.",
-     "Tadı pek çok Pyongyang usulü kaseden biraz daha belirgin, bu yüzden ilk kez deneyenlere yavan gelmiyor.",
-     "Erişteler karabuğday kokusu taşıyor ama daha çok çiğnemelik."
-    ],
-    "es": [
-     "El caldo es claro y limpio, con un suave aroma a ternera de fondo.",
-     "El sazonado es algo más marcado que en muchos tazones al estilo de Pyongyang, así que no resulta soso para quien lo prueba por primera vez.",
-     "Los fideos tienen aroma a trigo sarraceno, pero tiran a elásticos."
-    ],
-    "fr": [
-     "Le bouillon est clair et net, avec un léger arôme de bœuf en dessous.",
-     "L'assaisonnement est un peu plus affirmé que dans beaucoup de bols de style Pyongyang, il ne paraît donc pas fade aux novices.",
-     "Les nouilles ont le parfum du sarrasin mais restent plutôt élastiques."
-    ],
-    "it": [
-     "Il brodo è limpido e pulito, con un leggero sentore di manzo sotto.",
-     "La sapidità è un po' più marcata rispetto a molti naengmyeon di Pyongyang, quindi non risulta piatto a chi lo assaggia per la prima volta.",
-     "I noodles hanno profumo di grano saraceno ma tendono al gommoso."
-    ],
-    "pt-BR": [
-     "O caldo é claro e limpo, com um aroma suave de carne bovina ao fundo.",
-     "O tempero é um pouco mais definido do que em muitos naengmyeon de Pyongyang, então não parece insosso para quem prova pela primeira vez.",
-     "O macarrão tem aroma de trigo-sarraceno, mas puxa para o elástico."
-    ],
-    "de": [
-     "Die Brühe ist klar und sauber, darunter liegt ein sanftes Rindfleischaroma.",
-     "Die Würze ist etwas deutlicher als bei vielen Schalen nach Pjöngjang-Art, sodass sie für Einsteiger nicht flach schmeckt.",
-     "Die Nudeln haben Buchweizenaroma, sind aber eher bissfest."
-    ],
-    "nl": [
-     "De bouillon is helder en zuiver, met een zacht rundvleesaroma eronder.",
-     "De kruiding is wat uitgesprokener dan bij veel kommen in Pyongyang-stijl, dus voor nieuwkomers smaakt het niet vlak.",
-     "De noedels hebben boekweitaroma maar zijn eerder stevig van beet."
-    ],
-    "da": [
-     "Bouillonen er klar og ren med en blid oksearoma nedenunder.",
-     "Krydringen er lidt tydeligere end i mange skåle i Pyongyang-stil, så den smager ikke fladt for nybegyndere.",
-     "Nudlerne har boghvedearoma, men er mest seje."
-    ],
-    "nb": [
-     "Kraften er klar og ren, med en mild aroma av storfe under.",
-     "Krydringen er litt tydeligere enn i mange boller i Pyongyang-stil, så den smaker ikke flatt for nybegynnere.",
-     "Nudlene har bokhvetearoma, men er mest seige."
-    ],
-    "sv": [
-     "Buljongen är klar och ren, med en mild nötköttsarom under.",
-     "Kryddningen är lite tydligare än i många skålar i Pyongyang-stil, så den smakar inte platt för nybörjare.",
-     "Nudlarna har bovetearom men är mest sega."
-    ],
-    "fi": [
-     "Liemi on kirkas ja puhdas, ja sen alla tuntuu lempeä naudanlihan aromi.",
-     "Maustus on hieman selkeämpi kuin monessa pjongjangilaisessa kulhossa, joten se ei maistu ensikertalaisesta lattealta.",
-     "Nuudeleissa on tattarin aromia, mutta ne ovat enemmän sitkeitä."
+     "It blends the strengths of two Pyongyang naengmyeon lineages, Uijeongbu and Jangchung-dong, into a bowl that tastes good from the first sip.",
+     "The moist, clean-tasting dumplings are popular too.",
+     "Side dishes such as boiled pork and sliced beef are made with equal care."
     ],
     "ja": [
-     "スープは澄んですっきりしており、奥にやさしい牛の香りがある。",
-     "多くの平壌冷麺より味付けが少しはっきりしていて、初めてでも物足りなく感じにくい。",
-     "麺はそばの香りがありつつ、コシの強いほうに寄っている。"
+     "議政府系と奨忠洞系、二つの平壌冷麺の系譜の良さを取り入れ、初めてでもすぐおいしいと感じる一杯を出す。",
+     "しっとりとあっさりした餃子(マンドゥ)も人気だ。",
+     "ゆで豚や牛肉の薄切りなど、ほかの料理も同じように出来がいい。"
     ],
     "zh-Hans": [
-     "汤底清澈干净，底下有温和的牛肉香。",
-     "调味比许多平壤冷面更分明，初次吃的人不会觉得寡淡。",
-     "面条带着荞麦香，但偏筋道。"
+     "融合议政府与奖忠洞两大平壤冷面流派的长处，端出第一口就让人觉得好吃的一碗。",
+     "湿润清淡的饺子也很受欢迎。",
+     "白切猪肉、白切牛肉等其他菜品也同样做得用心。"
     ],
     "zh-Hant": [
-     "湯頭清澈乾淨，底下帶著溫和的牛肉香。",
-     "調味比許多平壤冷麵稍明確一些，初次嘗試的人也不覺得寡淡。",
-     "麵條有蕎麥香，但口感偏Q彈。"
+     "融合議政府與獎忠洞兩大平壤冷麵流派的長處，端出第一口就讓人覺得好吃的一碗。",
+     "濕潤清淡的水餃也很受歡迎。",
+     "白切豬肉、白切牛肉等其他菜色也同樣做得用心。"
     ],
     "th": [
-     "น้ำซุปใสสะอาด มีกลิ่นเนื้ออ่อนๆ อยู่ข้างใต้",
-     "ปรุงรสชัดกว่าบะหมี่เย็นเปียงยางหลายร้านเล็กน้อย คนที่ลองครั้งแรกจึงไม่รู้สึกว่าจืด",
-     "เส้นมีกลิ่นบักวีต แต่ค่อนไปทางเหนียวนุ่ม"
+     "ร้านนี้รวมจุดเด่นของสายนังมยอนเปียงยางสองสาย คืออึยจองบูและจังชุงดง จนได้ชามที่อร่อยตั้งแต่คำแรก",
+     "เกี๊ยวมันดูที่ชุ่มฉ่ำและรสละมุนก็เป็นที่นิยม",
+     "เมนูอื่นอย่างหมูต้มและเนื้อต้มสไลซ์ก็ทำได้ดีพอ ๆ กัน"
     ],
     "vi": [
-     "Nước dùng trong và thanh, phảng phất mùi thịt bò dịu bên dưới.",
-     "Nêm đậm hơn đôi chút so với nhiều bát mì kiểu Bình Nhưỡng, nên người mới ăn không thấy nhạt.",
-     "Sợi mì thơm mùi kiều mạch nhưng thiên về dai."
+     "Quán gom điểm mạnh của hai dòng naengmyeon Bình Nhưỡng là Uijeongbu và Jangchung-dong, cho ra một tô ngon ngay từ miếng đầu.",
+     "Bánh mandu mọng và thanh vị cũng rất được ưa chuộng.",
+     "Các món khác như thịt heo luộc, thịt bò luộc thái lát cũng làm đều tay."
     ],
     "id": [
-     "Kaldunya bening dan bersih, dengan aroma sapi yang lembut di bawahnya.",
-     "Bumbunya sedikit lebih tegas dibanding banyak naengmyeon gaya Pyongyang, jadi tidak terasa hambar bagi yang baru mencoba.",
-     "Minya beraroma soba tetapi cenderung kenyal."
+     "Kedai ini memadukan keunggulan dua aliran naengmyeon Pyongyang, Uijeongbu dan Jangchung-dong, menjadi semangkuk mi yang langsung terasa enak.",
+     "Mandu-nya yang lembap dan bersih rasanya juga digemari.",
+     "Menu lain seperti daging babi rebus dan irisan sapi rebus sama baiknya."
+    ],
+    "es": [
+     "Reúne lo mejor de dos escuelas del naengmyeon de Pyongyang, la de Uijeongbu y la de Jangchung-dong, en un cuenco que convence desde el primer sorbo.",
+     "Sus empanadillas mandu, jugosas y de sabor limpio, también son muy populares.",
+     "Los demás platos, como el cerdo y la ternera cocidos en lonchas, están igual de cuidados."
+    ],
+    "fr": [
+     "La maison réunit le meilleur de deux lignées du naengmyeon de Pyongyang, celles d'Uijeongbu et de Jangchung-dong, dans un bol qui plaît dès la première gorgée.",
+     "Les raviolis mandu, moelleux et au goût net, ont aussi beaucoup de succès.",
+     "Les autres plats, comme le porc et le bœuf bouillis en tranches, sont tout aussi soignés."
+    ],
+    "it": [
+     "Unisce i punti di forza di due scuole del naengmyeon di Pyongyang, Uijeongbu e Jangchung-dong, in una ciotola che convince dal primo sorso.",
+     "Anche i ravioli mandu, morbidi e dal gusto pulito, sono molto richiesti.",
+     "Gli altri piatti, come il maiale e il manzo bolliti a fette, sono curati allo stesso modo."
+    ],
+    "pt-BR": [
+     "A casa junta o melhor de duas escolas do naengmyeon de Pyongyang, a de Uijeongbu e a de Jangchung-dong, numa tigela que agrada logo no primeiro gole.",
+     "Os bolinhos mandu, úmidos e de sabor limpo, também fazem sucesso.",
+     "Os outros pratos, como porco e carne bovina cozidos em fatias, são feitos com o mesmo cuidado."
+    ],
+    "de": [
+     "Das Lokal vereint die Stärken zweier Pjöngjang-Naengmyeon-Schulen, Uijeongbu und Jangchung-dong, zu einer Schüssel, die schon beim ersten Schluck überzeugt.",
+     "Beliebt sind auch die saftigen, klar schmeckenden Mandu-Teigtaschen.",
+     "Andere Gerichte wie gekochtes Schweine- und Rindfleisch in Scheiben sind ebenso sorgfältig gemacht."
+    ],
+    "ru": [
+     "Здесь соединили лучшее из двух школ пхеньянского нэнмёна — Ыйджонбу и Чанчхундона, — и миска нравится с первого глотка.",
+     "Популярны и сочные пельмени манду с чистым вкусом.",
+     "Другие блюда, например отварная свинина и говядина ломтиками, сделаны так же тщательно."
+    ],
+    "cs": [
+     "Podnik spojuje přednosti dvou škol pchjongjangských naengmyeonů, z Uidžongbu a Džangčhung-dongu, do misky, která chutná od prvního doušku.",
+     "Oblíbené jsou i šťavnaté taštičky mandu s čistou chutí.",
+     "Ostatní jídla, třeba vařené vepřové a hovězí na plátky, jsou připravená stejně pečlivě."
+    ],
+    "pl": [
+     "Lokal łączy zalety dwóch szkół pjongjańskiego naengmyeonu, z Uijeongbu i Jangchung-dong, w misce, która smakuje od pierwszego łyku.",
+     "Popularne są też soczyste pierożki mandu o czystym smaku.",
+     "Inne dania, jak gotowana wieprzowina i wołowina w plastrach, są równie staranne."
+    ],
+    "el": [
+     "Το μαγαζί ενώνει τα δυνατά σημεία δύο σχολών του naengmyeon της Πιονγκγιάνγκ, του Uijeongbu και του Jangchung-dong, σε ένα μπολ που αρέσει από την πρώτη γουλιά.",
+     "Δημοφιλή είναι και τα ζουμερά, καθαρά σε γεύση πιροσκί mandu.",
+     "Τα άλλα πιάτα, όπως το βραστό χοιρινό και μοσχάρι σε φέτες, είναι εξίσου προσεγμένα."
+    ],
+    "tr": [
+     "Pyongyang naengmyeonunun iki ekolü olan Uijeongbu ve Jangchung-dong'un güçlü yanlarını birleştirip ilk yudumdan lezzetli bir kâse sunar.",
+     "Sulu ve sade lezzetli mandu mantıları da çok sevilir.",
+     "Haşlanmış domuz ve dilim dana gibi diğer yemekler de aynı özenle yapılır."
+    ],
+    "nl": [
+     "Het restaurant combineert de sterke punten van twee Pyongyang-naengmyeonscholen, Uijeongbu en Jangchung-dong, tot een kom die vanaf de eerste slok smaakt.",
+     "Ook de sappige, zuiver smakende mandu-dumplings zijn populair.",
+     "Andere gerechten, zoals gekookt varkens- en rundvlees in plakjes, zijn net zo zorgvuldig."
+    ],
+    "da": [
+     "Stedet samler styrkerne fra to Pyongyang-naengmyeon-skoler, Uijeongbu og Jangchung-dong, i en skål, der smager godt fra første slurk.",
+     "De saftige mandu-dumplings med ren smag er også populære.",
+     "Andre retter som kogt svinekød og oksekød i skiver er lavet med samme omhu."
+    ],
+    "nb": [
+     "Stedet samler styrkene fra to Pyongyang-naengmyeon-skoler, Uijeongbu og Jangchung-dong, i en bolle som smaker godt fra første slurk.",
+     "De saftige mandu-dumplingene med ren smak er også populære.",
+     "Andre retter, som kokt svinekjøtt og storfekjøtt i skiver, er laget med samme omhu."
+    ],
+    "sv": [
+     "Stället förenar styrkorna hos två skolor av Pyongyang-naengmyeon, Uijeongbu och Jangchung-dong, i en skål som smakar gott från första klunken.",
+     "De saftiga mandu-dumplingsen med ren smak är också populära.",
+     "Andra rätter som kokt fläsk och nötkött i skivor görs med samma omsorg."
+    ],
+    "fi": [
+     "Paikka yhdistää kahden Pjongjangin naengmyeon-koulukunnan, Uijeongbun ja Jangchung-dongin, vahvuudet kulhoksi, joka maistuu heti ensimmäisestä siemauksesta.",
+     "Myös mehevät, puhtaan makuiset mandu-nyytit ovat suosittuja.",
+     "Muutkin ruoat, kuten keitetty sian- ja naudanliha viipaleina, on tehty yhtä huolella."
     ]
    },
    "signature": {
@@ -2572,7 +2572,6 @@
    },
    "sources": [
     "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jinmi-pyungyang-naengmyeon",
-    "https://ktriptips.com/eng/food/3104336",
     "https://v.daum.net/v/4Mka8LNd0z"
    ],
    "language": "ko",
@@ -6756,126 +6755,126 @@
    "depth": 2.5,
    "kick": 1.0,
    "axes": {
-    "sweetness": 2.5,
-    "heaviness": 2.5
+    "sweetness": 2.0,
+    "heaviness": 2.0
    },
    "confidence": "medium",
-   "eye": null,
+   "eye": "personality",
    "notes": {
     "ko": [
-     "모나카는 바삭한 과자 사이에 우유 맛 아이스크림이 들어 있고, 단맛보다 고소함이 앞선다.",
-     "단팥빵은 팥소가 속까지 꽉 차 있고, 버터빵·크림빵 같은 옛날식 빵 맛이 그대로다.",
-     "전체적으로 자극 없이 담백하고 익숙한 단맛을 낸다."
+     "모나카 아이스크림은 단맛을 덜어 내고 고소한 맛을 앞세운다.",
+     "우유 맛 아이스크림이 바삭한 과자 두 장 사이에 들어 있다.",
+     "기계로 만들면 옛 맛이 나지 않아, 손이 더 가더라도 전통의 맛을 지킨다."
     ],
     "en": [
-     "The monaka sandwiches milky ice cream between crisp wafers, more nutty than sweet.",
-     "The red bean bun is filled to the edges, and classics like butter and cream buns keep their old-style taste.",
-     "Overall the flavors are plain and familiar, with gentle sweetness."
-    ],
-    "ru": [
-     "В монаке молочное мороженое зажато между хрустящими вафлями, вкус скорее ореховый, чем сладкий.",
-     "Булочка с красной фасолью начинена до краёв, а классика вроде масляных и кремовых булочек сохраняет прежний вкус.",
-     "В целом вкусы простые и знакомые, сладость мягкая."
-    ],
-    "cs": [
-     "Monaka svírá mléčnou zmrzlinu mezi křupavými oplatkami a je víc oříšková než sladká.",
-     "Bulka s červenými fazolemi je naplněná až po okraj a klasiky jako máslové a krémové bulky si drží starou chuť.",
-     "Celkově jsou chutě prosté a známé, s jemnou sladkostí."
-    ],
-    "pl": [
-     "Monaka to mleczne lody między chrupiącymi waflami, bardziej orzechowe niż słodkie.",
-     "Bułka z czerwoną fasolą jest wypełniona po brzegi, a klasyki, jak bułki z masłem i kremem, zachowują dawny smak.",
-     "Ogólnie smaki są proste i znajome, o łagodnej słodyczy."
-    ],
-    "el": [
-     "Το μονάκα κλείνει γαλακτερό παγωτό ανάμεσα σε τραγανές γκοφρέτες, με περισσότερη γεύση ξηρών καρπών παρά γλύκα.",
-     "Το ψωμάκι με κόκκινα φασόλια είναι γεμάτο ως τις άκρες, και κλασικά όπως τα ψωμάκια με βούτυρο και κρέμα κρατούν την παλιά τους γεύση.",
-     "Συνολικά οι γεύσεις είναι απλές και γνώριμες, με ήπια γλύκα."
-    ],
-    "tr": [
-     "Monaka, çıtır gofretlerin arasına sütlü dondurma koyuyor; tatlıdan çok fındıksı.",
-     "Kırmızı fasulyeli çörek kenarına kadar dolu; tereyağlı ve kremalı çörekler gibi klasikler eski usul tadını koruyor.",
-     "Genel olarak tatlar sade ve tanıdık, tatlılık yumuşak."
-    ],
-    "es": [
-     "El monaka encierra un helado lácteo entre dos obleas crujientes, más a fruto seco que dulce.",
-     "El bollo de judía roja va relleno hasta los bordes, y clásicos como los bollos de mantequilla y de crema mantienen el sabor de siempre.",
-     "En general, los sabores son sencillos y conocidos, con un dulzor suave."
-    ],
-    "fr": [
-     "Le monaka enserre une glace au lait entre deux gaufrettes croustillantes, plus noisette que sucré.",
-     "Le pain aux haricots rouges est garni jusqu'aux bords, et les classiques comme les pains au beurre ou à la crème gardent leur goût d'antan.",
-     "Dans l'ensemble, les saveurs sont simples et familières, avec une douceur discrète."
-    ],
-    "it": [
-     "Il monaka racchiude un gelato al latte tra cialde croccanti, con più note tostate che dolci.",
-     "Il panino ai fagioli rossi è farcito fino ai bordi, e i classici come i panini al burro e alla crema conservano il gusto di una volta.",
-     "Nel complesso i sapori sono semplici e familiari, con una dolcezza garbata."
-    ],
-    "pt-BR": [
-     "O monaka recheia biscoitos crocantes com sorvete de leite, mais tostado do que doce.",
-     "O pão de feijão vermelho vem recheado até as bordas, e clássicos como o pão de manteiga e o de creme mantêm o sabor de antigamente.",
-     "No geral, os sabores são simples e familiares, com doçura suave."
-    ],
-    "de": [
-     "Das Monaka füllt milchiges Eis zwischen knusprige Waffeln und ist eher nussig als süß.",
-     "Das Rote-Bohnen-Brötchen ist bis zum Rand gefüllt, und Klassiker wie Butter- und Cremebrötchen schmecken noch wie früher.",
-     "Insgesamt sind die Aromen schlicht und vertraut, mit sanfter Süße."
-    ],
-    "nl": [
-     "De monaka klemt melkig ijs tussen krokante wafels, eerder nootachtig dan zoet.",
-     "Het broodje met rode bonen is tot de rand gevuld, en klassiekers zoals boter- en roombroodjes houden hun ouderwetse smaak.",
-     "Al met al zijn de smaken eenvoudig en vertrouwd, met een zachte zoetheid."
-    ],
-    "da": [
-     "Monakaen lægger mælket is mellem sprøde vafler og er mere nøddeagtig end sød.",
-     "Bollen med røde bønner er fyldt helt ud til kanten, og klassikere som smør- og flødeboller holder deres gammeldags smag.",
-     "Samlet set er smagene enkle og velkendte med en blid sødme."
-    ],
-    "nb": [
-     "Monakaen legger melkeaktig is mellom sprø kjeks og er mer nøtteaktig enn søt.",
-     "Bollen med røde bønner er fylt helt ut i kanten, og klassikere som smør- og kremboller beholder den gammeldagse smaken.",
-     "Alt i alt er smakene enkle og kjente, med en mild sødme."
-    ],
-    "sv": [
-     "Monakan lägger mjölkig glass mellan krispiga rån och är mer nötig än söt.",
-     "Bullen med röda bönor är fylld ända ut i kanten, och klassiker som smör- och gräddbullar behåller sin gammaldags smak.",
-     "Överlag är smakerna enkla och välbekanta, med en mild sötma."
-    ],
-    "fi": [
-     "Monakassa maitoinen jäätelö on rapeiden vohvelien välissä, ja se on enemmän pähkinäinen kuin makea.",
-     "Punapapupulla on täytetty reunoja myöten, ja klassikot, kuten voi- ja kermapullat, säilyttävät vanhanaikaisen makunsa.",
-     "Kaiken kaikkiaan maut ovat yksinkertaisia ja tuttuja, ja makeus on lempeää."
+     "The monaka ice cream holds back on sweetness and leads with a nutty, toasty flavor.",
+     "Milky ice cream sits between two crisp wafers.",
+     "Machine-made versions lost the old taste, so the bakery sticks to the extra handwork to keep it."
     ],
     "ja": [
-     "最中はパリッとした皮でミルキーなアイスを挟み、甘さより香ばしさが立つ。",
-     "あんパンは端まであんがぎっしりで、バターパンやクリームパンなどの定番も昔ながらの味を保つ。",
-     "全体に素朴で馴染みのある味で、甘さはやさしい。"
+     "モナカアイスは甘さを控え、香ばしさを前に出している。",
+     "ミルク味のアイスがパリッとした皮二枚の間に挟まっている。",
+     "機械で作ると昔の味が出なかったため、手間をかけてでも伝統の味を守っている。"
     ],
     "zh-Hans": [
-     "最中夹着奶味冰淇淋和酥脆的威化皮，香大于甜。",
-     "红豆包馅料填到边，黄油面包、奶油面包等老款保留着旧时的味道。",
-     "整体味道朴素熟悉，甜度温和。"
+     "最中冰淇淋减去了甜味，突出的是香醇的坚果般风味。",
+     "奶香冰淇淋夹在两片酥脆的饼皮之间。",
+     "用机器做出来不是原来的味道，所以宁可多费功夫也守住传统口味。"
     ],
     "zh-Hant": [
-     "最中在酥脆餅皮間夾著奶香冰淇淋，香比甜更多。",
-     "紅豆麵包餡料塞到邊緣，奶油麵包、鮮奶油麵包等老口味維持古早味。",
-     "整體味道樸實熟悉，甜度溫和。"
+     "最中冰淇淋減去了甜味，突出的是香醇的堅果般風味。",
+     "奶香冰淇淋夾在兩片酥脆的餅皮之間。",
+     "用機器做出來不是原本的味道，所以寧可多費功夫也守住傳統口味。"
     ],
     "th": [
-     "โมนากะประกบไอศกรีมรสนมไว้ในแผ่นเวเฟอร์กรอบ หอมมันมากกว่าหวาน",
-     "ขนมปังไส้ถั่วแดงอัดไส้เต็มถึงขอบ และขนมปังคลาสสิกอย่างขนมปังเนยและขนมปังครีมยังคงรสแบบดั้งเดิม",
-     "โดยรวมรสเรียบง่ายและคุ้นเคย หวานอ่อนๆ"
+     "ไอศกรีมโมนากะลดความหวานลง และเน้นรสหอมมันเป็นหลัก",
+     "ไอศกรีมรสนมสอดอยู่ระหว่างแผ่นขนมกรอบสองแผ่น",
+     "ทำด้วยเครื่องแล้วรสชาติไม่เหมือนเดิม ร้านจึงยอมใช้แรงมือมากขึ้นเพื่อรักษารสแบบดั้งเดิม"
     ],
     "vi": [
-     "Monaka kẹp kem sữa giữa hai lớp vỏ giòn, bùi nhiều hơn ngọt.",
-     "Bánh nhân đậu đỏ đầy tới mép, các loại kinh điển như bánh bơ, bánh kem vẫn giữ vị xưa.",
-     "Nhìn chung hương vị mộc mạc, quen thuộc, ngọt dịu."
+     "Kem monaka bớt ngọt, để vị bùi thơm dẫn đầu.",
+     "Kem vị sữa được kẹp giữa hai lớp vỏ bánh giòn.",
+     "Làm bằng máy thì không còn vị cũ, nên tiệm chịu tốn công làm tay để giữ hương vị truyền thống."
     ],
     "id": [
-     "Monaka mengapit es krim susu di antara wafer renyah, lebih gurih daripada manis.",
-     "Roti kacang merahnya terisi penuh sampai ke tepi, dan roti klasik seperti roti mentega dan roti krim tetap berasa gaya lama.",
-     "Secara keseluruhan rasanya sederhana dan akrab, dengan manis yang lembut."
+     "Es krim monaka dibuat tidak terlalu manis dan menonjolkan rasa gurih.",
+     "Es krim rasa susu diapit dua keping wafer renyah.",
+     "Buatan mesin tidak menghasilkan rasa lama, jadi toko ini tetap memakai kerja tangan demi rasa tradisionalnya."
+    ],
+    "es": [
+     "El helado monaka rebaja el dulzor y deja delante un sabor tostado, a fruto seco.",
+     "Un helado lechoso va entre dos obleas crujientes.",
+     "Hecho a máquina perdía el sabor de siempre, así que mantienen el trabajo a mano para conservarlo."
+    ],
+    "fr": [
+     "La glace monaka modère le sucre et met en avant une saveur grillée, de noisette.",
+     "Une glace au lait est prise entre deux gaufrettes croustillantes.",
+     "À la machine, elle perdait son goût d’antan ; la maison garde donc le travail à la main pour le préserver."
+    ],
+    "it": [
+     "Il gelato monaka è poco dolce e punta su un gusto tostato, di frutta secca.",
+     "Un gelato al latte è racchiuso tra due cialde croccanti.",
+     "Fatto a macchina perdeva il sapore di una volta, così si continua a lavorare a mano per conservarlo."
+    ],
+    "pt-BR": [
+     "O sorvete monaka pega leve no açúcar e destaca um sabor tostado, de castanha.",
+     "Um sorvete de leite vai entre duas casquinhas crocantes.",
+     "Feito à máquina, perdia o sabor de antes; por isso a casa mantém o trabalho manual para preservá-lo."
+    ],
+    "de": [
+     "Das Monaka-Eis ist wenig süß und setzt auf einen nussig-gerösteten Geschmack.",
+     "Milchiges Eis steckt zwischen zwei knusprigen Waffeln.",
+     "Maschinell hergestellt schmeckte es nicht mehr wie früher, also bleibt man bei der Handarbeit, um den alten Geschmack zu bewahren."
+    ],
+    "ru": [
+     "Мороженое монака не приторное, на первом плане у него ореховый, поджаристый вкус.",
+     "Молочное мороженое зажато между двумя хрустящими вафлями.",
+     "На машине прежний вкус не получался, поэтому здесь сохраняют ручную работу, чтобы его сберечь."
+    ],
+    "cs": [
+     "Zmrzlina monaka šetří cukrem a vpředu má oříškovou, opraženou chuť.",
+     "Mléčná zmrzlina je mezi dvěma křupavými oplatkami.",
+     "Strojově vyrobená ztrácela starou chuť, a tak se tu dál dělá ručně, aby se zachovala."
+    ],
+    "pl": [
+     "Lody monaka są mało słodkie, na pierwszy plan wychodzi orzechowy, prażony smak.",
+     "Mleczne lody tkwią między dwoma chrupkimi waflami.",
+     "Z maszyny traciły dawny smak, więc piekarnia zostaje przy pracy ręcznej, by go zachować."
+    ],
+    "el": [
+     "Το παγωτό monaka είναι λίγο γλυκό και αναδεικνύει μια καβουρδισμένη, ξηροκαρπένια γεύση.",
+     "Γαλακτερό παγωτό μπαίνει ανάμεσα σε δύο τραγανές γκοφρέτες.",
+     "Φτιαγμένο με μηχανή έχανε την παλιά γεύση, γι’ αυτό το κατάστημα κρατά τη χειρωνακτική δουλειά για να τη διατηρήσει."
+    ],
+    "tr": [
+     "Monaka dondurması şekeri az tutar, öne kavrulmuş, fındıksı bir tat çıkar.",
+     "Sütlü dondurma iki çıtır gofret arasına konur.",
+     "Makineyle yapılınca eski tadı vermediği için fırın, tadı korumak adına el emeğinden vazgeçmiyor."
+    ],
+    "nl": [
+     "Het monaka-ijs is weinig zoet en laat een nootachtige, geroosterde smaak voorgaan.",
+     "Romig melkijs zit tussen twee knapperige wafeltjes.",
+     "Machinaal gemaakt verloor het de oude smaak, dus houdt men het handwerk aan om die te bewaren."
+    ],
+    "da": [
+     "Monaka-isen er ikke ret sød og lader en nøddeagtig, ristet smag føre an.",
+     "Mælkeis ligger mellem to sprøde vafler.",
+     "Maskinfremstillet mistede den den gamle smag, så bageriet holder fast i håndarbejdet for at bevare den."
+    ],
+    "nb": [
+     "Monaka-isen er lite søt og lar en nøtteaktig, ristet smak gå foran.",
+     "Melkeis ligger mellom to sprø kjeks.",
+     "Maskinlaget mistet den den gamle smaken, så bakeriet holder fast ved håndarbeidet for å bevare den."
+    ],
+    "sv": [
+     "Monakaglassen är inte särskilt söt och låter en nötig, rostad smak gå först.",
+     "Mjölkig glass ligger mellan två krispiga rån.",
+     "Maskintillverkad tappade den den gamla smaken, så bageriet håller fast vid handarbetet för att bevara den."
+    ],
+    "fi": [
+     "Monaka-jäätelö on niukasti makea, ja etualalla on pähkinäinen, paahteinen maku.",
+     "Maitoinen jäätelö on kahden rapean vohvelin välissä.",
+     "Koneella tehtynä vanha maku katosi, joten leipomo pitää kiinni käsityöstä sen säilyttämiseksi."
     ]
    },
    "signature": {
@@ -6905,7 +6904,6 @@
    },
    "sources": [
     "https://mediahub.seoul.go.kr/archives/1289300",
-    "https://info.koreacharts.com/tour/2721659/contents.html",
     "https://www.timeout.com/seoul/restaurants/taegeukdang"
    ],
    "language": "ko",
@@ -8059,125 +8057,125 @@
    "longitude": 126.95577,
    "family": "seafood",
    "depth": 3.5,
-   "kick": 2.5,
+   "kick": 3.0,
    "axes": {},
    "confidence": "medium",
    "eye": "ingredient",
    "notes": {
     "ko": [
-     "간장이 짜거나 튀지 않고 깔끔해 꽃게 단맛이 앞에 선다.",
-     "숙성 간장과 청양고추로 비린 맛을 눌렀다.",
-     "살과 알이 꽉 차 밥에 비벼 감태에 싸 먹기 좋다."
+     "최상급 서해안 꽃게만 골라 쓴다.",
+     "간장게장에 청양고추를 더해 이 집만의 맛을 낸다.",
+     "간장게장이 흰쌀밥을 한 끼의 주인공으로 만든다."
     ],
     "en": [
-     "The soy marinade is clean and not salty, letting the crab's sweetness lead.",
-     "Aged soy and a touch of Cheongyang chili keep fishiness down.",
-     "Firm meat and full roe mix well into rice wrapped in gamtae seaweed."
-    ],
-    "ru": [
-     "Соевый маринад чистый и не солёный, на первом плане сладость краба.",
-     "Выдержанный соевый соус и капля перца чхоньян приглушают рыбный запах.",
-     "Плотное мясо и полная икра хорошо смешиваются с рисом, который заворачивают в водоросль камтхэ."
-    ],
-    "cs": [
-     "Sójová marináda je čistá a ne slaná, takže vede sladkost kraba.",
-     "Zrající sója a špetka chilli Cheongyang tlumí rybí pach.",
-     "Pevné maso a plné jikry se dobře mísí s rýží zabalenou v řase gamtae."
-    ],
-    "pl": [
-     "Marynata sojowa jest czysta i niesłona, dzięki czemu prowadzi słodycz kraba.",
-     "Dojrzały sos sojowy i odrobina papryczki cheongyang tłumią rybi zapach.",
-     "Jędrne mięso i pełna ikra dobrze mieszają się z ryżem zawijanym w algi gamtae."
-    ],
-    "el": [
-     "Η μαρινάδα σόγιας είναι καθαρή και όχι αλμυρή, αφήνοντας μπροστά τη γλύκα του καβουριού.",
-     "Η ωριμασμένη σόγια και λίγη πιπεριά τσονγκιάνγκ κρατούν μακριά τη μυρωδιά ψαρίλας.",
-     "Το σφιχτό κρέας και το γεμάτο αυγοτάραχο ανακατεύονται ωραία με ρύζι τυλιγμένο σε φύκι γκαμτέ."
-    ],
-    "tr": [
-     "Soya marinesi temiz ve tuzlu değil, bu yüzden yengecin tatlılığı öne çıkıyor.",
-     "Dinlendirilmiş soya ve bir parça Cheongyang biberi balık kokusunu bastırıyor.",
-     "Sıkı eti ve dolgun yumurtası, gamtae yosununa sarılan pilavla iyi karışıyor."
-    ],
-    "es": [
-     "El adobo de soja es limpio y no salado, y deja que mande el dulzor del cangrejo.",
-     "Una soja envejecida y un toque de guindilla cheongyang mantienen a raya el olor a pescado.",
-     "La carne firme y las huevas abundantes se mezclan bien con arroz envuelto en alga gamtae."
-    ],
-    "fr": [
-     "La marinade de soja est nette et pas salée, laissant la douceur du crabe passer en premier.",
-     "Une sauce soja vieillie et une pointe de piment Cheongyang atténuent le goût iodé.",
-     "La chair ferme et les œufs abondants se mélangent bien au riz enveloppé dans l'algue gamtae."
-    ],
-    "it": [
-     "La marinata di soia è pulita e non salata, e lascia in primo piano la dolcezza del granchio.",
-     "Soia invecchiata e un tocco di peperoncino Cheongyang tengono a bada il sapore di pesce.",
-     "La polpa soda e le uova abbondanti si mescolano bene al riso, da avvolgere nell'alga gamtae."
-    ],
-    "pt-BR": [
-     "A marinada de shoyu é limpa e não salgada, deixando o dulçor do caranguejo à frente.",
-     "O shoyu maturado e um toque de pimenta cheongyang disfarçam o cheiro de peixe.",
-     "A carne firme e as ovas abundantes se misturam bem ao arroz enrolado em alga gamtae."
-    ],
-    "de": [
-     "Die Sojamarinade ist klar und nicht salzig, sodass die Süße der Krabbe im Vordergrund steht.",
-     "Gereifte Sojasauce und etwas Cheongyang-Chili halten den Fischgeschmack zurück.",
-     "Festes Fleisch und reichlich Rogen lassen sich gut mit Reis vermengen und in Gamtae-Algen wickeln."
-    ],
-    "nl": [
-     "De sojamarinade is zuiver en niet zout, zodat de zoetheid van de krab voorop staat.",
-     "Gerijpte soja en een vleugje Cheongyang-peper houden de vissige smaak in toom.",
-     "Stevig vlees en volle kuit mengen goed met rijst, gerold in gamtae-zeewier."
-    ],
-    "da": [
-     "Sojamarinaden er ren og ikke salt, så krabbens sødme fører an.",
-     "Lagret soja og en anelse Cheongyang-chili holder fiskesmagen nede.",
-     "Fast kød og fyldig rogn blandes godt med ris, pakket ind i gamtae-tang."
-    ],
-    "nb": [
-     "Soyamarinaden er ren og ikke salt, så krabbens sødme leder an.",
-     "Lagret soya og et snev av Cheongyang-chili holder fiskesmaken nede.",
-     "Fast kjøtt og fyldig rogn blandes godt med ris, rullet inn i gamtae-tang."
-    ],
-    "sv": [
-     "Sojamarinaden är ren och inte salt, så krabbans sötma leder.",
-     "Lagrad soja och en skvätt Cheongyang-chili håller fiskigheten nere.",
-     "Fast kött och fyllig rom blandas väl med ris, inlindat i gamtae-sjögräs."
-    ],
-    "fi": [
-     "Soijamarinadi on puhdas eikä suolainen, joten ravun makeus on etualalla.",
-     "Kypsytetty soija ja ripaus Cheongyang-chiliä pitävät kalaisuuden kurissa.",
-     "Kiinteä liha ja täyteläinen mäti sekoittuvat hyvin riisiin, joka kääritään gamtae-levään."
+     "Only top-grade blue crabs from Korea's west coast are used.",
+     "Cheongyang chili in the soy marinade gives the crab a taste of its own.",
+     "The soy crab turns a bowl of white rice into the main event."
     ],
     "ja": [
-     "醤油漬けのタレはすっきりして塩辛くなく、カニの甘みが主役。",
-     "熟成醤油と少しの青陽唐辛子が生臭さを抑える。",
-     "締まった身とたっぷりの内子を、ご飯と混ぜて甘苔（カムテ）海苔で包むとよく合う。"
+     "使うのは西海岸産の上質なワタリガニだけ。",
+     "カンジャンケジャンに青陽唐辛子を加え、この店ならではの味に仕上げる。",
+     "カンジャンケジャンが白いご飯を食事の主役にしてしまう。"
     ],
     "zh-Hans": [
-     "酱油腌汁清爽不咸，让蟹的甜味在前。",
-     "陈酱油加一点青阳辣椒压住了腥味。",
-     "蟹肉紧实、蟹黄饱满，拌进米饭用海苔包着吃正合适。"
+     "只用韩国西海岸的上等梭子蟹。",
+     "酱油蟹里加了青阳辣椒，做出这家独有的味道。",
+     "酱油蟹让一碗白米饭成了这顿饭的主角。"
     ],
     "zh-Hant": [
-     "醬油醃汁乾淨不鹹，讓蟹肉的鮮甜當主角。",
-     "陳年醬油加一點青陽辣椒，壓住了腥味。",
-     "紮實的蟹肉和飽滿的蟹黃拌飯，用海苔包著吃很對味。"
+     "只用韓國西海岸的上等梭子蟹。",
+     "醬油蟹裡加了青陽辣椒，做出這家獨有的味道。",
+     "醬油蟹讓一碗白飯成了這頓飯的主角。"
     ],
     "th": [
-     "น้ำซีอิ๊วดองสะอาดและไม่เค็ม ความหวานของปูจึงนำ",
-     "ซีอิ๊วบ่มและพริกชองยังเล็กน้อยช่วยกดความคาว",
-     "เนื้อแน่นและไข่ปูเต็มคลุกข้าวห่อสาหร่ายคัมแทได้เข้ากัน"
+     "ใช้แต่ปูม้าเกรดดีจากชายฝั่งตะวันตกของเกาหลีเท่านั้น",
+     "ใส่พริกชองยังลงในปูดองซีอิ๊ว ได้รสชาติเฉพาะของร้านนี้",
+     "ปูดองซีอิ๊วทำให้ข้าวสวยร้อน ๆ กลายเป็นพระเอกของมื้อ"
     ],
     "vi": [
-     "Nước tương ngâm thanh, không mặn, để vị ngọt của cua dẫn dắt.",
-     "Nước tương lâu năm và chút ớt Cheongyang giúp giảm mùi tanh.",
-     "Thịt chắc và gạch đầy, trộn cơm cuốn rong biển gamtae rất hợp."
+     "Quán chỉ dùng ghẹ loại ngon nhất từ bờ biển phía tây Hàn Quốc.",
+     "Ớt Cheongyang cho vào cua ngâm tương tạo nên vị riêng của quán.",
+     "Cua ngâm tương biến bát cơm trắng thành nhân vật chính của bữa ăn."
     ],
     "id": [
-     "Rendaman kecapnya bersih dan tidak asin, sehingga manisnya kepiting yang memimpin.",
-     "Kecap yang sudah lama diperam dan sedikit cabai Cheongyang menekan bau amis.",
-     "Daging yang padat dan telur yang penuh cocok dicampur nasi lalu dibungkus rumput laut gamtae."
+     "Hanya rajungan kelas terbaik dari pantai barat Korea yang dipakai.",
+     "Cabai cheongyang dalam rendaman kecap memberi rasa khas rumah makan ini.",
+     "Kepiting rendam kecapnya membuat nasi putih jadi bintang utama hidangan."
+    ],
+    "es": [
+     "Solo usan cangrejo azul de primera de la costa oeste de Corea.",
+     "El chile cheongyang en la marinada de soja le da un sabor propio.",
+     "El cangrejo en soja convierte un cuenco de arroz blanco en el protagonista."
+    ],
+    "fr": [
+     "Seuls des crabes bleus de premier choix de la côte ouest coréenne sont utilisés.",
+     "Le piment cheongyang ajouté à la marinade de soja lui donne un goût bien à lui.",
+     "Le crabe au soja fait du bol de riz blanc la vedette du repas."
+    ],
+    "it": [
+     "Si usano solo granchi blu di prima scelta della costa occidentale coreana.",
+     "Il peperoncino cheongyang nella marinata di soia dà un sapore tutto suo.",
+     "Il granchio alla soia trasforma una ciotola di riso bianco nella protagonista del pasto."
+    ],
+    "pt-BR": [
+     "Só usam siri de primeira da costa oeste da Coreia.",
+     "A pimenta cheongyang no molho de soja dá um sabor só da casa.",
+     "O caranguejo no shoyu faz do arroz branco a estrela da refeição."
+    ],
+    "de": [
+     "Verwendet werden nur erstklassige Schwimmkrabben von Koreas Westküste.",
+     "Cheongyang-Chili in der Sojamarinade gibt der Krabbe einen ganz eigenen Geschmack.",
+     "Die Sojakrabbe macht eine Schale weißen Reis zur Hauptsache."
+    ],
+    "ru": [
+     "Здесь берут только отборных синих крабов с западного побережья Кореи.",
+     "Перец чхонъян в соевом маринаде даёт крабу особый, свой вкус.",
+     "Краб в соевом соусе превращает миску белого риса в главное блюдо."
+    ],
+    "cs": [
+     "Používají jen prvotřídní kraby z korejského západního pobřeží.",
+     "Paprička čchongjang v sójové marinádě dává krabům vlastní chuť.",
+     "Krab v sójové omáčce udělá z misky bílé rýže hlavní věc jídla."
+    ],
+    "pl": [
+     "Używa się tu tylko najlepszych krabów z zachodniego wybrzeża Korei.",
+     "Papryczka cheongyang w marynacie sojowej daje krabom własny smak.",
+     "Krab w sosie sojowym zamienia miskę białego ryżu w gwiazdę posiłku."
+    ],
+    "el": [
+     "Χρησιμοποιούν μόνο εκλεκτά μπλε καβούρια από τη δυτική ακτή της Κορέας.",
+     "Η πιπεριά τσονγκιάνγκ στη μαρινάδα σόγιας δίνει μια δική της γεύση.",
+     "Το καβούρι στη σόγια κάνει το λευκό ρύζι πρωταγωνιστή του γεύματος."
+    ],
+    "tr": [
+     "Yalnızca Kore'nin batı kıyısından gelen birinci sınıf mavi yengeç kullanılıyor.",
+     "Soya marinesine katılan cheongyang biberi yengece kendine has bir tat veriyor.",
+     "Soyalı yengeç bir kâse beyaz pirinci yemeğin baş tacı yapıyor."
+    ],
+    "nl": [
+     "Er worden alleen eersteklas zwemkrabben van de Koreaanse westkust gebruikt.",
+     "Cheongyang-peper in de sojamarinade geeft de krab een eigen smaak.",
+     "De sojakrab maakt van een kom witte rijst de hoofdzaak van de maaltijd."
+    ],
+    "da": [
+     "Der bruges kun førsteklasses svømmekrabber fra Koreas vestkyst.",
+     "Cheongyang-chili i sojamarinaden giver krabben sin helt egen smag.",
+     "Sojakrabben gør en skål hvide ris til måltidets hovedperson."
+    ],
+    "nb": [
+     "Her brukes bare førsteklasses svømmekrabber fra Koreas vestkyst.",
+     "Cheongyang-chili i soyamarinaden gir krabben en helt egen smak.",
+     "Soyakrabben gjør en bolle hvit ris til måltidets hovedperson."
+    ],
+    "sv": [
+     "Här används bara förstklassiga simkrabbor från Koreas västkust.",
+     "Cheongyang-chili i sojamarinaden ger krabban en alldeles egen smak.",
+     "Sojakrabban gör en skål vitt ris till måltidens huvudperson."
+    ],
+    "fi": [
+     "Käytössä on vain Korean länsirannikon parhaita uimataskurapuja.",
+     "Cheongyang-chili soijamarinadissa antaa ravulle oman makunsa.",
+     "Soijarapu tekee kulhollisesta valkoista riisiä aterian pääosan esittäjän."
     ]
    },
    "signature": {
@@ -8206,228 +8204,10 @@
     "id": "Set makan kepiting rendam kecap"
    },
    "sources": [
-    "https://guide.michelin.com/kr/en/seoul-capital-area/kr-seoul/restaurant/jinmi-sikdang",
     "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jinmi-sikdang",
-    "http://www.ppss.kr/news/articleView.html?idxno=173611",
-    "https://guide.michelin.com/sg/en/article/travel/gejang-raw-crab-michelin-seoul"
-   ],
-   "language": "ko",
-   "city": {
-    "ko": "서울",
-    "en": "Seoul",
-    "ru": "Сеул",
-    "cs": "Soul",
-    "pl": "Seul",
-    "el": "Σεούλ",
-    "tr": "Seul",
-    "es": "Seúl",
-    "fr": "Séoul",
-    "it": "Seul",
-    "pt-BR": "Seul",
-    "de": "Seoul",
-    "nl": "Seoel",
-    "da": "Seoul",
-    "nb": "Seoul",
-    "sv": "Seoul",
-    "fi": "Soul",
-    "ja": "ソウル",
-    "zh-Hans": "首尔",
-    "zh-Hant": "首爾",
-    "th": "โซล",
-    "vi": "Seoul",
-    "id": "Seoul"
-   }
-  },
-  {
-   "id": "seoul-obok-susan-yeouido",
-   "name": {
-    "ko": "오복수산 여의도점",
-    "en": "Obok Susan Yeouido"
-   },
-   "cuisine": {
-    "ko": "카이센동",
-    "en": "Kaisendon",
-    "ru": "Кайсэндон",
-    "cs": "Kaisendon",
-    "pl": "Kaisendon",
-    "el": "Καϊσεντόν",
-    "tr": "Kaisendon",
-    "es": "Kaisendon",
-    "fr": "Kaisendon",
-    "it": "Kaisendon",
-    "pt-BR": "Kaisendon",
-    "de": "Kaisendon",
-    "nl": "Kaisendon",
-    "da": "Kaisendon",
-    "nb": "Kaisendon",
-    "sv": "Kaisendon",
-    "fi": "Kaisendon",
-    "ja": "海鮮丼",
-    "zh-Hans": "海鲜盖饭",
-    "zh-Hant": "海鮮丼",
-    "th": "ไคเซ็นด้ง",
-    "vi": "Kaisendon (cơm hải sản sống)",
-    "id": "Kaisendon"
-   },
-   "symbol": "fish.fill",
-   "address": "서울 영등포구 국제금융로2길 17 3층",
-   "latitude": null,
-   "longitude": null,
-   "family": "seafood",
-   "depth": 2.5,
-   "kick": 2.0,
-   "axes": {
-    "aging": 1.5,
-    "riceSeasoning": 1.5
-   },
-   "confidence": "medium",
-   "eye": "ingredient",
-   "notes": {
-    "ko": [
-     "회가 두툼하고 깔끔해 재료 맛이 담백하게 난다.",
-     "밥에 따로 간이 거의 없어 와사비 간장으로 맞춘다.",
-     "보리로 숙성한 간장이 해산물 감칠맛을 받쳐 준다."
-    ],
-    "en": [
-     "Thick, clean-tasting fish keeps the flavor plain and fresh.",
-     "The rice is barely seasoned, so you adjust it with wasabi soy.",
-     "A barley-aged soy sauce adds savory depth to the seafood."
-    ],
-    "ru": [
-     "Толстые куски рыбы с чистым вкусом делают блюдо простым и свежим.",
-     "Рис почти не заправлен, вкус доводят соевым соусом с васаби.",
-     "Соевый соус, выдержанный на ячмене, добавляет морепродуктам глубины."
-    ],
-    "cs": [
-     "Silné kusy ryby s čistou chutí drží chuť prostou a svěží.",
-     "Rýže je sotva dochucená, takže si ji upravíte sójou s wasabi.",
-     "Sójová omáčka zrající s ječmenem dodává mořským plodům plnou hloubku."
-    ],
-    "pl": [
-     "Grube kawałki ryby o czystym smaku sprawiają, że całość jest prosta i świeża.",
-     "Ryż jest ledwie doprawiony, więc smak ustawia się sosem sojowym z wasabi.",
-     "Sos sojowy dojrzewający z jęczmieniem dodaje owocom morza głębi umami."
-    ],
-    "el": [
-     "Χοντρά κομμάτια ψαριού με καθαρή γεύση κρατούν το πιάτο απλό και φρέσκο.",
-     "Το ρύζι είναι ελάχιστα καρυκευμένο, έτσι η γεύση ρυθμίζεται με σόγια και γουασάμπι.",
-     "Μια σάλτσα σόγιας ωριμασμένη με κριθάρι προσθέτει βάθος στα θαλασσινά."
-    ],
-    "tr": [
-     "Kalın ve temiz tatlı balık, lezzeti sade ve taze tutuyor.",
-     "Pilav neredeyse hiç tatlandırılmamış, bu yüzden wasabili soyayla ayarlanıyor.",
-     "Arpayla olgunlaştırılmış soya sosu deniz ürünlerine derin bir lezzet katıyor."
-    ],
-    "es": [
-     "El pescado, cortado grueso y de sabor limpio, deja un gusto sencillo y fresco.",
-     "El arroz apenas está sazonado, así que se ajusta con soja y wasabi.",
-     "Una salsa de soja madurada con cebada aporta profundidad sabrosa al marisco."
-    ],
-    "fr": [
-     "Un poisson épais et net garde des saveurs simples et fraîches.",
-     "Le riz est à peine assaisonné, on l'ajuste donc avec la sauce soja au wasabi.",
-     "Une sauce soja maturée à l'orge ajoute de la profondeur umami aux produits de la mer."
-    ],
-    "it": [
-     "Il pesce crudo, tagliato spesso e dal gusto pulito, mantiene un sapore semplice e fresco.",
-     "Il riso è condito appena, quindi si aggiusta con soia e wasabi.",
-     "Una salsa di soia maturata con orzo dà profondità sapida ai frutti di mare."
-    ],
-    "pt-BR": [
-     "O peixe em fatias grossas e de sabor limpo deixa tudo simples e fresco.",
-     "O arroz quase não tem tempero, então se ajusta com shoyu e wasabi.",
-     "Um shoyu maturado com cevada reforça o umami dos frutos do mar."
-    ],
-    "de": [
-     "Dick geschnittener, sauber schmeckender Fisch hält den Geschmack schlicht und frisch.",
-     "Der Reis ist kaum gewürzt, man schmeckt mit Wasabi-Soja ab.",
-     "Eine mit Gerste gereifte Sojasauce gibt den Meeresfrüchten würzige Tiefe."
-    ],
-    "nl": [
-     "Dik gesneden vis met een zuivere smaak houdt het puur en fris.",
-     "De rijst is nauwelijks gekruid, dus je stelt bij met wasabi en soja.",
-     "Een op gerst gerijpte sojasaus geeft de zeevruchten hartige diepte."
-    ],
-    "da": [
-     "Tykt skåret fisk med ren smag holder det enkelt og friskt.",
-     "Risen er næsten ukrydret, så du justerer med wasabi og soja.",
-     "En sojasovs modnet på byg giver fisk og skaldyr krydret dybde."
-    ],
-    "nb": [
-     "Tykt skåret fisk med ren smak holder det enkelt og friskt.",
-     "Risen er knapt krydret, så du justerer med wasabi og soya.",
-     "En soyasaus modnet på bygg gir sjømaten smaksrik dybde."
-    ],
-    "sv": [
-     "Tjockt skuren fisk med ren smak håller det enkelt och fräscht.",
-     "Riset är knappt kryddat, så du justerar med wasabi och soja.",
-     "En sojasås lagrad på korn ger skaldjuren och fisken smakrikt djup."
-    ],
-    "fi": [
-     "Paksut, puhtaan makuiset kalaviipaleet pitävät maun yksinkertaisena ja raikkaana.",
-     "Riisi on tuskin maustettu, joten makua säädetään wasabilla ja soijalla.",
-     "Ohran kanssa kypsytetty soijakastike antaa mereneläville syvyyttä."
-    ],
-    "ja": [
-     "厚切りでクセのない魚で、味は素直でみずみずしい。",
-     "ご飯はほとんど味が付いていないので、わさび醤油で調える。",
-     "麦で熟成させた醤油が魚介に旨みの奥行きを加える。"
-    ],
-    "zh-Hans": [
-     "鱼生切得厚，味道干净，朴素而新鲜。",
-     "米饭几乎不调味，用芥末酱油自己调。",
-     "大麦酿的酱油为海鲜添了鲜味的深度。"
-    ],
-    "zh-Hant": [
-     "魚料切得厚、味道乾淨，吃來單純新鮮。",
-     "醋飯幾乎沒調味，用山葵醬油自己調整。",
-     "大麥熟成醬油替海鮮增添鮮味深度。"
-    ],
-    "th": [
-     "ปลาหั่นหนา รสสะอาด ทำให้รสชาติเรียบและสด",
-     "ข้าวแทบไม่ปรุง จึงปรุงเองด้วยโชยุวาซาบิ",
-     "ซีอิ๊วบ่มข้าวบาร์เลย์เพิ่มความกลมกล่อมลึกให้อาหารทะเล"
-    ],
-    "vi": [
-     "Cá cắt dày, vị sạch nên hương vị mộc và tươi.",
-     "Cơm gần như không nêm, bạn tự điều chỉnh bằng nước tương wasabi.",
-     "Nước tương ủ lúa mạch thêm chiều sâu đậm đà cho hải sản."
-    ],
-    "id": [
-     "Ikan yang tebal dan bersih rasanya membuat cita rasanya polos dan segar.",
-     "Nasinya nyaris tidak dibumbui, jadi Anda menyesuaikannya dengan kecap asin dan wasabi.",
-     "Kecap asin yang diperam dengan jelai menambah kedalaman gurih pada hidangan lautnya."
-    ]
-   },
-   "signature": {
-    "ko": "카이센동",
-    "en": "Kaisendon",
-    "ru": "Кайсэндон",
-    "cs": "Kaisendon",
-    "pl": "Kaisendon",
-    "el": "Καϊσεντόν",
-    "tr": "Kaisendon",
-    "es": "Kaisendon",
-    "fr": "Kaisendon",
-    "it": "Kaisendon",
-    "pt-BR": "Kaisendon",
-    "de": "Kaisendon",
-    "nl": "Kaisendon",
-    "da": "Kaisendon",
-    "nb": "Kaisendon",
-    "sv": "Kaisendon",
-    "fi": "Kaisendon",
-    "ja": "海鮮丼",
-    "zh-Hans": "海鲜盖饭",
-    "zh-Hant": "海鮮丼",
-    "th": "ไคเซ็นด้ง",
-    "vi": "Kaisendon",
-    "id": "Kaisendon"
-   },
-   "sources": [
-    "https://nowgnoy.tistory.com/9427",
-    "https://polle.com/place/486Mgm/%EC%98%A4%EB%B3%B5%EC%88%98%EC%82%B0",
-    "https://www.esquirekorea.co.kr/article/60811"
+    "https://guide.michelin.com/kr/ko/best-of/best-gejang-restaurant-in-seoul-kor",
+    "https://guide.michelin.com/sg/en/article/travel/gejang-raw-crab-michelin-seoul",
+    "https://culinarybackstreets.com/stories/seoul/jinmi-sikdang-seouls-master-of-soymarinated-raw-crab"
    ],
    "language": "ko",
    "city": {
