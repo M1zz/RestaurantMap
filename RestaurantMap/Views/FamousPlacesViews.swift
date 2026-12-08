@@ -2,7 +2,7 @@
 //  FamousPlacesViews.swift
 //  인생 맛집
 //
-//  입맛이 비슷한 유명 식당 — 취향 탭에서 내 입맛 점과 가까운 집부터 (→ Models/FamousPlace.swift).
+//  입맛이 비슷한 검증된 식당 — 취향 탭에서 내 입맛 점과 가까운 집부터 (→ Models/FamousPlace.swift).
 //  눌러서 맛의 특징 · 출처를 보고, 마음에 들면 '가볼 곳'에 담는다.
 //
 
@@ -21,7 +21,7 @@ struct FamousPlacesSection: View {
         Section {
             if let me {
                 if store.places.isEmpty {
-                    Text("지도를 옮기거나 도시를 고르면 그곳의 유명 식당을 불러와요.", comment: "Famous restaurants: nothing loaded yet")
+                    Text("지도를 옮기거나 도시를 고르면 그곳의 검증된 식당을 불러와요.", comment: "Famous restaurants: nothing loaded yet")
                         .foregroundStyle(.secondary)
                 } else {
                     ForEach(store.nearest(to: me).prefix(5)) { place in
@@ -31,7 +31,7 @@ struct FamousPlacesSection: View {
                     NavigationLink("모두 보기") { FamousPlacesList(me: me) }
                 }
             } else {
-                Text("방문할 때 진하기와 자극을 적거나 '내가 생각하는 나'를 찍으면, 입맛이 비슷한 유명 식당을 보여 줘요.")
+                Text("방문할 때 진하기와 자극을 적거나 '내가 생각하는 나'를 찍으면, 입맛이 비슷한 검증된 식당을 보여 줘요.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
             }
@@ -39,9 +39,9 @@ struct FamousPlacesSection: View {
                 Text("도시 고르기", comment: "Famous restaurants: choose which cities to load")
             }
         } header: {
-            Text("입맛이 비슷한 유명 식당", comment: "Section: famous restaurants whose taste is close to mine")
+            Text("입맛이 비슷한 검증된 식당", comment: "Section: famous restaurants whose taste is close to mine")
         } footer: {
-            Text("공개된 평을 여러 곳 읽고 맛의 특징만 새로 정리했어요.", comment: "Footer: how famous restaurant notes were made")
+            Text("오래 인정받고, 광고가 아닌 평이 두 곳 넘게 있고, 지금 문을 연 집만 골랐어요. 맛 설명은 그 평에 나온 말로만 새로 썼어요.", comment: "Footer: how famous restaurant notes were made")
         }
         .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
         .task { await store.refreshIndex() }
@@ -156,7 +156,7 @@ struct FamousPlacesList: View {
             Button { opened = place } label: { FamousPlaceRow(place: place) }
                 .buttonStyle(.plain)
         }
-        .navigationTitle(Text("입맛이 비슷한 유명 식당"))
+        .navigationTitle(Text("입맛이 비슷한 검증된 식당"))
         .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
     }
 }
@@ -196,7 +196,7 @@ struct FamousCitiesList: View {
                     .buttonStyle(.plain)
                 }
             } footer: {
-                Text("불러온 도시의 유명 식당만 지도와 목록에 보여요. 지도를 그 도시로 옮기거나 그 도시에 저장한 식당이 있으면 저절로 불러와요.",
+                Text("불러온 도시의 검증된 식당만 지도와 목록에 보여요. 지도를 그 도시로 옮기거나 그 도시에 저장한 식당이 있으면 저절로 불러와요.",
                      comment: "Footer: how famous restaurants are loaded per city")
             }
         }
@@ -226,7 +226,7 @@ struct FamousCitiesList: View {
     }
 }
 
-/// 지도 위의 유명 식당 핀 — 저장한 식당(도장)과 구별되는 작은 리본.
+/// 지도 위의 검증된 식당 핀 — 저장한 식당(도장)과 구별되는 작은 리본.
 struct FamousPinView: View {
     let place: FamousPlace
     let onTap: () -> Void
@@ -317,7 +317,7 @@ struct FamousPlaceSheet: View {
                 } header: {
                     Text("출처")
                 } footer: {
-                    Text("공개된 평을 여러 곳 읽고 맛의 특징만 새로 정리했어요.", comment: "Footer: how famous restaurant notes were made")
+                    Text("오래 인정받고, 광고가 아닌 평이 두 곳 넘게 있고, 지금 문을 연 집만 골랐어요. 맛 설명은 그 평에 나온 말로만 새로 썼어요.", comment: "Footer: how famous restaurant notes were made")
                 }
             }
             .navigationTitle(Text(verbatim: place.displayName))

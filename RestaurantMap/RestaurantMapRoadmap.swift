@@ -48,7 +48,7 @@ extension RestaurantMapSpec {
 
         .init(id: "famous.country", status: .building,
               title: NSLocalizedString("나라별로 가볼 만한 곳", comment: "Roadmap item: famous restaurants per country that fit my gourmet profile"),
-              detail: NSLocalizedString("맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 유명 식당을 나라마다 골라 드려요.", comment: "Roadmap item detail: famous restaurants per country")),
+              detail: NSLocalizedString("맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 검증된 식당을 나라마다 골라 드려요.", comment: "Roadmap item detail: famous restaurants per country")),
 
         // MARK: 다음에 만들어요
         .init(id: "reviews.nearby", status: .planned,

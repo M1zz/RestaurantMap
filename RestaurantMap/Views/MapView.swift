@@ -140,7 +140,7 @@ struct MapView: View {
     /// 지도에서 고른 것: 애플 지도가 그려 둔 식당 · 카페 표시(MapFeature)를 누르면 여기로 온다.
     @State private var mapSelection: MapSelection<MKMapItem>?
     @State private var showSavedOnly = false
-    /// 불러온 도시의 유명 식당 (→ FamousStore). 지도가 도시 가까이 가면 그 도시를 내려받는다.
+    /// 불러온 도시의 검증된 식당 (→ FamousStore). 지도가 도시 가까이 가면 그 도시를 내려받는다.
     @State private var famous = FamousStore.shared
     @State private var openedFamous: FamousPlace?
     @AppStorage("map.showFamous") private var showFamous = true
@@ -161,7 +161,7 @@ struct MapView: View {
         let searched = Set(kakaoSearchResults.map(\.id))
         return kakaoPlaces.filter { $0.coordinate.isMappable && !searched.contains($0.id) }
     }
-    /// 지도에 세울 유명 식당 — 지금 보는 영역 안, 좌표가 있고 아직 저장하지 않은 집을 가운데에서 가까운 순으로.
+    /// 지도에 세울 검증된 식당 — 지금 보는 영역 안, 좌표가 있고 아직 저장하지 않은 집을 가운데에서 가까운 순으로.
     /// 나라가 다 보이게 줄였을 때는 세우지 않는다.
     private var famousPins: [FamousPlace] {
         guard showFamous, !showSavedOnly, let region = mapRegion, region.span.latitudeDelta < 1.2 else { return [] }
@@ -346,12 +346,12 @@ struct MapView: View {
                             )
                         }
 
-                        // 유명 식당 핀 보기 토글
+                        // 검증된 식당 핀 보기 토글
                         Button {
                             showFamous.toggle()
                         } label: {
                             Label(
-                                showFamous ? "유명 식당 숨기기" : "유명 식당 보기",
+                                showFamous ? "검증된 식당 숨기기" : "검증된 식당 보기",
                                 systemImage: showFamous ? "rosette" : "rosette"
                             )
                         }
@@ -469,7 +469,7 @@ struct MapView: View {
             }
             .sheet(item: $openedFamous) { FamousPlaceSheet(place: $0) }
             .task {
-                // 내가 저장한 식당이 있는 도시의 유명 식당을 불러온다
+                // 내가 저장한 식당이 있는 도시의 검증된 식당을 불러온다
                 await famous.refreshIndex()
                 await famous.loadNear(restaurants.filter { !$0.isGone }.map(\.coordinate))
             }
@@ -612,7 +612,7 @@ struct MapView: View {
             // 지구가 다 보이게 줄였을 때의 영역은 검색에 넘길 수 없다 — 다듬어서 쓰고, 안 되면 이번은 건너뛴다
             guard let region = context.region.mappable else { return }
             mapRegion = region
-            // 도시가 보일 만큼 다가갔으면 그 도시의 유명 식당을 불러온다
+            // 도시가 보일 만큼 다가갔으면 그 도시의 검증된 식당을 불러온다
             if showFamous, region.span.latitudeDelta < 1.2 {
                 Task { await famous.loadNear([region.center]) }
             }

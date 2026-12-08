@@ -8,7 +8,7 @@
 //  적을수록 나의 미식 스타일이 보인다 → 나와 입맛이 비슷한 사람들의 식당을 만난다.
 //
 //   1. 보기    하얀 화면에서 가게 카드에 도장이 찍히고, 옆 맛 지도에 점이 모여 '나'가 서고, 그 곁에 다른 식당이 떠오른다.
-//   2. 해 보기  맛 지도에서 내 입맛 자리를 누르면 그 근처의 **실제** 유명 식당 세 곳이 바로 뜬다(`FamousPlaces`).
+//   2. 해 보기  맛 지도에서 내 입맛 자리를 누르면 그 근처의 **실제** 검증된 식당 세 곳이 바로 뜬다(`FamousPlaces`).
 //
 //  ⚠️ 보기는 장난감이다. 식당도 방문도 만들지 않는다.
 //  ⚠️ 해 보기에서 누른 자리는 진짜로 남긴다 — 취향 탭의 '내가 생각하는 나'(`TasteProfile.selfDepth · selfKick`).
@@ -178,7 +178,7 @@ private struct WelcomeWatch: View {
 
 // MARK: - 2. 해 보기
 
-/// 맛 지도에서 내 입맛 자리를 누르면 근처의 실제 유명 식당이 뜬다. 누른 자리는 '내가 생각하는 나'로 남긴다.
+/// 맛 지도에서 내 입맛 자리를 누르면 근처의 실제 검증된 식당이 뜬다. 누른 자리는 '내가 생각하는 나'로 남긴다.
 private struct WelcomePractice: View {
     let onFinish: () -> Void
 
@@ -195,7 +195,7 @@ private struct WelcomePractice: View {
         VStack(spacing: 20) {
             Spacer(minLength: 0)
             Text(revealed == 0 ? LocalizedStringKey("내 입맛은 어디쯤인가요? 지도에서 눌러 보세요")
-                               : LocalizedStringKey("입맛이 비슷한 유명 식당이에요"))
+                               : LocalizedStringKey("입맛이 비슷한 검증된 식당이에요"))
                 .font(.title2.bold())
                 .multilineTextAlignment(.center)
                 .frame(minHeight: 64)

@@ -116,7 +116,7 @@ struct PaywallView: View {
              String(localized: "저장한 식당에서 먹고 나오면 40분 뒤에 기록을 남기라고 알려 드려요."))
         case .countryPicks:
             (String(localized: "나라별로 가볼 만한 곳은 Pro에서 열려요"),
-             String(localized: "맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 유명 식당을 나라마다 골라 드려요."))
+             String(localized: "맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 검증된 식당을 나라마다 골라 드려요."))
         case .backup:
             (String(localized: "iCloud 백업은 Pro에서 열려요"),
              String(localized: "휴대폰을 바꿔도 방문 기록과 사진을 내 iCloud에서 되살려요."))
