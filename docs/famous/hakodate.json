@@ -879,6 +879,1041 @@
     "https://www.mapple.net/article/52287/",
     "https://rurubu.jp/andmore/spot/80000547"
    ]
+  },
+  {
+   "id": "hakodate-asari",
+   "language": "ja",
+   "name": {
+    "ja": "すき焼 阿さ利本店",
+    "en": "Sukiyaki Asari (main shop)",
+    "ko": "스키야키 아사리 본점"
+   },
+   "city": {
+    "ko": "하코다테",
+    "en": "Hakodate",
+    "ja": "函館",
+    "zh-Hans": "函馆",
+    "zh-Hant": "函館",
+    "th": "ฮาโกดาเตะ",
+    "vi": "Hakodate",
+    "id": "Hakodate",
+    "es": "Hakodate",
+    "fr": "Hakodate",
+    "it": "Hakodate",
+    "pt-BR": "Hakodate",
+    "de": "Hakodate",
+    "ru": "Хакодатэ",
+    "cs": "Hakodate",
+    "pl": "Hakodate",
+    "el": "Χακοντάτε",
+    "tr": "Hakodate",
+    "nl": "Hakodate",
+    "da": "Hakodate",
+    "nb": "Hakodate",
+    "sv": "Hakodate",
+    "fi": "Hakodate"
+   },
+   "cuisine": {
+    "ko": "스키야키",
+    "en": "Sukiyaki",
+    "ja": "すき焼き",
+    "zh-Hans": "寿喜烧",
+    "zh-Hant": "壽喜燒",
+    "th": "สุกียากี้",
+    "vi": "Sukiyaki",
+    "id": "Sukiyaki",
+    "es": "Sukiyaki",
+    "fr": "Sukiyaki",
+    "it": "Sukiyaki",
+    "pt-BR": "Sukiyaki",
+    "de": "Sukiyaki",
+    "ru": "Сукияки",
+    "cs": "Sukiyaki",
+    "pl": "Sukiyaki",
+    "el": "Σουκιγιάκι",
+    "tr": "Sukiyaki",
+    "nl": "Sukiyaki",
+    "da": "Sukiyaki",
+    "nb": "Sukiyaki",
+    "sv": "Sukiyaki",
+    "fi": "Sukiyaki"
+   },
+   "signature": {
+    "ko": "소 등심 스키야키 코스",
+    "en": "Beef loin sukiyaki course",
+    "ja": "すき焼牛ロースコース",
+    "zh-Hans": "牛里脊寿喜烧套餐",
+    "zh-Hant": "牛里肌壽喜燒套餐",
+    "th": "คอร์สสุกียากี้เนื้อสันนอก",
+    "vi": "Set sukiyaki thăn bò",
+    "id": "Paket sukiyaki has sapi",
+    "es": "Menú de sukiyaki de lomo de ternera",
+    "fr": "Menu sukiyaki au faux-filet de bœuf",
+    "it": "Menu sukiyaki di lombata di manzo",
+    "pt-BR": "Menu de sukiyaki de lombo bovino",
+    "de": "Sukiyaki-Menü mit Rinderlende",
+    "ru": "Сет сукияки из говяжьей вырезки",
+    "cs": "Menu sukiyaki z hovězí roštěné",
+    "pl": "Zestaw sukiyaki z polędwicy wołowej",
+    "el": "Μενού σουκιγιάκι με μοσχαρίσιο φιλέτο",
+    "tr": "Dana bonfile sukiyaki menüsü",
+    "nl": "Sukiyaki-menu met runderlende",
+    "da": "Sukiyaki-menu med oksemørbrad",
+    "nb": "Sukiyaki-meny med indrefilet av storfe",
+    "sv": "Sukiyakimeny med oxfilé",
+    "fi": "Naudan sisäfileestä tehty sukiyaki-menu"
+   },
+   "symbol": "flame.fill",
+   "address": "函館市宝来町10-11",
+   "family": "meat",
+   "depth": 3.5,
+   "kick": 3.0,
+   "axes": {
+    "doneness": 3,
+    "fat": 3,
+    "meatiness": 4
+   },
+   "confidence": "low",
+   "eye": "harmony",
+   "notes": {
+    "ko": [
+     "와리시타(간장 양념 국물)를 쓰는 간토식 소고기 전골이다.",
+     "연하게 간한 와리시타가 고기의 풍미를 한껏 살린다.",
+     "국산 흑모와규의 질 좋은 마블링 고기를 쓴다."
+    ],
+    "en": [
+     "It is Kanto-style beef hot pot, cooked in warishita, a soy-based simmering sauce.",
+     "The light-colored warishita brings out the flavor of the beef as fully as it can.",
+     "It uses fine, well-marbled Japanese Black wagyu from Japan."
+    ],
+    "ja": [
+     "割下を使う関東風の牛鍋。",
+     "薄口の割下が、肉の風味を最大限に引き出す。",
+     "国産黒毛和牛の上質な霜降り肉を使う。"
+    ],
+    "zh-Hans": [
+     "是使用割下（酱油调味汁）的关东风牛肉锅。",
+     "淡口的割下把牛肉的风味发挥到极致。",
+     "使用日本国产黑毛和牛的优质雪花肉。"
+    ],
+    "zh-Hant": [
+     "是使用割下（醬油調味汁）的關東風牛肉鍋。",
+     "淡口的割下把牛肉的風味發揮到極致。",
+     "使用日本國產黑毛和牛的優質霜降肉。"
+    ],
+    "th": [
+     "เป็นหม้อไฟเนื้อแบบคันโตที่ใช้วาริชิตะ (น้ำซอสโชยุ)",
+     "วาริชิตะแบบรสอ่อนดึงรสชาติของเนื้อออกมาได้เต็มที่",
+     "ใช้เนื้อลายหินอ่อนชั้นดีจากวากิวขนดำของญี่ปุ่น"
+    ],
+    "vi": [
+     "Đây là lẩu bò kiểu Kanto, nấu với warishita (nước sốt xì dầu).",
+     "Warishita vị nhạt làm nổi bật tối đa hương vị của thịt bò.",
+     "Quán dùng thịt vân mỡ hảo hạng từ bò wagyu đen Nhật Bản."
+    ],
+    "id": [
+     "Ini hotpot sapi gaya Kanto yang dimasak dengan warishita (saus kecap).",
+     "Warishita yang ringan menonjolkan rasa daging sepenuhnya.",
+     "Memakai daging marmer berkualitas dari wagyu hitam Jepang."
+    ],
+    "es": [
+     "Es olla de ternera al estilo de Kanto, cocida en warishita, una salsa a base de soja.",
+     "El warishita suave saca al máximo el sabor de la carne.",
+     "Usa carne veteada de calidad de wagyu negro japonés."
+    ],
+    "fr": [
+     "C'est une marmite de bœuf à la mode du Kantō, cuite dans le warishita, un fond à la sauce soja.",
+     "Le warishita léger fait ressortir au mieux le goût de la viande.",
+     "On y utilise un bœuf persillé de qualité, du wagyu noir japonais."
+    ],
+    "it": [
+     "È uno stufato di manzo in stile Kanto, cotto nel warishita, un fondo a base di soia.",
+     "Il warishita leggero esalta al massimo il sapore della carne.",
+     "Usa carne marezzata di qualità di wagyu nero giapponese."
+    ],
+    "pt-BR": [
+     "É um cozido de carne bovina ao estilo de Kanto, feito no warishita, um molho à base de shoyu.",
+     "O warishita suave realça ao máximo o sabor da carne.",
+     "Usa carne marmorizada de qualidade de wagyu preto japonês."
+    ],
+    "de": [
+     "Es ist Rindfleisch-Eintopf nach Kanto-Art, gegart in Warishita, einem Sud auf Sojabasis.",
+     "Der helle Warishita holt das Aroma des Fleisches voll heraus.",
+     "Verwendet wird fein marmoriertes Fleisch vom japanischen Schwarzen Wagyu."
+    ],
+    "ru": [
+     "Это говядина в котелке по-кантоски, тушённая в варисита — соусе на основе сои.",
+     "Светлый варисита максимально раскрывает вкус мяса.",
+     "Используют качественную мраморную говядину японского чёрного вагю."
+    ],
+    "cs": [
+     "Je to hovězí hrnec po kantósku, vařený ve warišitě, omáčce na bázi sóji.",
+     "Světlá warišita naplno vytáhne chuť masa.",
+     "Používá kvalitní mramorované maso z japonského černého wagyu."
+    ],
+    "pl": [
+     "To wołowina w kociołku po kantosku, duszona w warishita, sosie na bazie soi.",
+     "Jasny warishita w pełni wydobywa smak mięsa.",
+     "Używa się dobrej, marmurkowej wołowiny z japońskiego czarnego wagyu."
+    ],
+    "el": [
+     "Είναι μοσχάρι σε κατσαρόλα αλά Κάντο, μαγειρεμένο σε γουαρισίτα, σάλτσα με βάση τη σόγια.",
+     "Η ανοιχτόχρωμη γουαρισίτα αναδεικνύει στο έπακρο τη γεύση του κρέατος.",
+     "Χρησιμοποιεί εκλεκτό μαρμαρυγές κρέας από ιαπωνικό μαύρο γουάγκιου."
+    ],
+    "tr": [
+     "Soya bazlı warishita sosunda pişen Kanto usulü dana güveç.",
+     "Hafif warishita etin lezzetini sonuna kadar ortaya çıkarıyor.",
+     "Japon kara wagyu'sunun kaliteli mermer desenli eti kullanılıyor."
+    ],
+    "nl": [
+     "Het is rundvleespot op Kanto-wijze, gegaard in warishita, een saus op basis van soja.",
+     "De lichte warishita haalt de smaak van het vlees volledig naar boven.",
+     "Er wordt fijn gemarmerd vlees van Japanse zwarte wagyu gebruikt."
+    ],
+    "da": [
+     "Det er oksekødsgryde på Kanto-vis, kogt i warishita, en sojabaseret sauce.",
+     "Den lyse warishita trækker kødets smag helt frem.",
+     "Der bruges fint marmoreret kød fra japansk sort wagyu."
+    ],
+    "nb": [
+     "Det er oksekjøttgryte på Kanto-vis, kokt i warishita, en soyabasert saus.",
+     "Den lyse warishitaen får frem kjøttets smak fullt ut.",
+     "Det brukes fint marmorert kjøtt fra japansk svart wagyu."
+    ],
+    "sv": [
+     "Det är oxköttsgryta på Kanto-vis, kokt i warishita, en sojabaserad sås.",
+     "Den ljusa warishitan lyfter fram köttets smak fullt ut.",
+     "Här används fint marmorerat kött från japansk svart wagyu."
+    ],
+    "fi": [
+     "Se on Kanto-tyylinen naudanlihapata, joka kypsennetään soijapohjaisessa warishita-kastikkeessa.",
+     "Vaalea warishita tuo lihan maun täysin esiin.",
+     "Käytössä on laadukasta, marmoroitua japanilaisen mustan wagyun lihaa."
+    ]
+   },
+   "sources": [
+    "https://www.hakobura.jp/db/db-food/2010/07/post-68.html",
+    "https://www.mapple.net/article/51876/",
+    "https://rurubu.jp/andmore/spot/80000499"
+   ]
+  },
+  {
+   "id": "hakodate-gingetsu",
+   "language": "ja",
+   "name": {
+    "ja": "やきだんご 銀月",
+    "en": "Yakidango Gingetsu",
+    "ko": "야키당고 긴게쓰"
+   },
+   "city": {
+    "ko": "하코다테",
+    "en": "Hakodate",
+    "ja": "函館",
+    "zh-Hans": "函馆",
+    "zh-Hant": "函館",
+    "th": "ฮาโกดาเตะ",
+    "vi": "Hakodate",
+    "id": "Hakodate",
+    "es": "Hakodate",
+    "fr": "Hakodate",
+    "it": "Hakodate",
+    "pt-BR": "Hakodate",
+    "de": "Hakodate",
+    "ru": "Хакодатэ",
+    "cs": "Hakodate",
+    "pl": "Hakodate",
+    "el": "Χακοντάτε",
+    "tr": "Hakodate",
+    "nl": "Hakodate",
+    "da": "Hakodate",
+    "nb": "Hakodate",
+    "sv": "Hakodate",
+    "fi": "Hakodate"
+   },
+   "cuisine": {
+    "ko": "화과자 · 꼬치 경단",
+    "en": "Wagashi and skewered dango",
+    "ja": "和菓子・串だんご",
+    "zh-Hans": "和果子 · 串团子",
+    "zh-Hant": "和菓子 · 串糰子",
+    "th": "ขนมญี่ปุ่นและดังโงะเสียบไม้",
+    "vi": "Bánh ngọt Nhật và dango xiên",
+    "id": "Wagashi dan dango tusuk",
+    "es": "Dulces japoneses y dango en brocheta",
+    "fr": "Pâtisseries japonaises et dango en brochette",
+    "it": "Dolci giapponesi e dango allo spiedo",
+    "pt-BR": "Doces japoneses e dango no espeto",
+    "de": "Japanische Süßwaren und Dango am Spieß",
+    "ru": "Японские сладости и данго на шпажке",
+    "cs": "Japonské cukrovinky a dango na špejli",
+    "pl": "Japońskie słodycze i dango na patyczku",
+    "el": "Ιαπωνικά γλυκά και ντάνγκο σε καλαμάκι",
+    "tr": "Japon tatlıları ve şişte dango",
+    "nl": "Japanse zoetigheden en dango aan een spies",
+    "da": "Japanske søde sager og dango på spyd",
+    "nb": "Japanske søtsaker og dango på spyd",
+    "sv": "Japanskt godis och dango på spett",
+    "fi": "Japanilaisia makeisia ja vartaassa tarjottavia dangoja"
+   },
+   "signature": {
+    "ko": "꼬치 경단(깨 · 간장 · 팥)",
+    "en": "Skewered dango (sesame, soy, red bean)",
+    "ja": "串団子（ごま・しょうゆ・あん）",
+    "zh-Hans": "串团子（芝麻 · 酱油 · 红豆）",
+    "zh-Hant": "串糰子（芝麻 · 醬油 · 紅豆）",
+    "th": "ดังโงะเสียบไม้ (งา โชยุ ถั่วแดง)",
+    "vi": "Dango xiên (mè, xì dầu, đậu đỏ)",
+    "id": "Dango tusuk (wijen, kecap, kacang merah)",
+    "es": "Dango en brocheta (sésamo, soja, judía roja)",
+    "fr": "Dango en brochette (sésame, soja, haricot rouge)",
+    "it": "Dango allo spiedo (sesamo, soia, fagioli rossi)",
+    "pt-BR": "Dango no espeto (gergelim, shoyu, feijão azuki)",
+    "de": "Dango am Spieß (Sesam, Soja, rote Bohnen)",
+    "ru": "Данго на шпажке (кунжут, соевый соус, красная фасоль)",
+    "cs": "Dango na špejli (sezam, sója, červené fazole)",
+    "pl": "Dango na patyczku (sezam, soja, czerwona fasola)",
+    "el": "Ντάνγκο σε καλαμάκι (σουσάμι, σόγια, κόκκινα φασόλια)",
+    "tr": "Şişte dango (susam, soya, kırmızı fasulye)",
+    "nl": "Dango aan een spies (sesam, soja, rode bonen)",
+    "da": "Dango på spyd (sesam, soja, røde bønner)",
+    "nb": "Dango på spyd (sesam, soya, røde bønner)",
+    "sv": "Dango på spett (sesam, soja, röda bönor)",
+    "fi": "Vartaassa dango (seesami, soija, punapapu)"
+   },
+   "symbol": "birthday.cake",
+   "address": "函館市湯川町2丁目22-5",
+   "family": "sweet",
+   "depth": 2.5,
+   "kick": 1.5,
+   "axes": {
+    "sweetness": 3,
+    "heaviness": 2,
+    "acidity": 1
+   },
+   "confidence": "medium",
+   "eye": "technique",
+   "notes": {
+    "ko": [
+     "꼬치 경단은 막 찧은 떡처럼 탄력 있고 쫀득하다.",
+     "팥 · 간장 · 깨 세 가지 모두 부드럽다."
+    ],
+    "en": [
+     "The skewered dango are springy and chewy, like freshly pounded mochi.",
+     "All three kinds, red bean, soy and sesame, are soft."
+    ],
+    "ja": [
+     "串団子は、つきたてのお餅のように弾力があってもちもち。",
+     "あん、しょうゆ、ごまの3種とも、やわらかい。"
+    ],
+    "zh-Hans": [
+     "串团子像刚捣好的年糕一样有弹性、软糯。",
+     "红豆、酱油、芝麻三种都很柔软。"
+    ],
+    "zh-Hant": [
+     "串糰子像剛搗好的麻糬一樣有彈性、軟糯。",
+     "紅豆、醬油、芝麻三種都很柔軟。"
+    ],
+    "th": [
+     "ดังโงะเสียบไม้หนึบและเด้งเหมือนโมจิที่เพิ่งตำเสร็จ",
+     "ทั้งสามรส ถั่วแดง โชยุ และงา ล้วนนุ่ม"
+    ],
+    "vi": [
+     "Dango xiên dai và đàn hồi như bánh mochi vừa giã.",
+     "Cả ba loại đậu đỏ, xì dầu và mè đều mềm."
+    ],
+    "id": [
+     "Dango tusuknya kenyal seperti mochi yang baru ditumbuk.",
+     "Ketiga rasa, kacang merah, kecap, dan wijen, semuanya lembut."
+    ],
+    "es": [
+     "Los dango son elásticos y correosos, como mochi recién machacado.",
+     "Los tres tipos, judía roja, soja y sésamo, son tiernos."
+    ],
+    "fr": [
+     "Les dango sont élastiques et moelleux, comme du mochi fraîchement pilé.",
+     "Les trois sortes, haricot rouge, soja et sésame, sont tendres."
+    ],
+    "it": [
+     "I dango sono elastici e gommosi, come mochi appena pestato.",
+     "Tutti e tre i gusti, fagioli rossi, soia e sesamo, sono morbidi."
+    ],
+    "pt-BR": [
+     "Os dango são elásticos e puxa-puxa, como mochi recém-socado.",
+     "Os três sabores, feijão azuki, shoyu e gergelim, são macios."
+    ],
+    "de": [
+     "Die Dango sind elastisch und zäh-weich wie frisch gestampfter Mochi.",
+     "Alle drei Sorten, rote Bohnen, Soja und Sesam, sind weich."
+    ],
+    "ru": [
+     "Данго упругие и тягучие, как только что истолчённое моти.",
+     "Все три вида — с бобовой пастой, соевым соусом и кунжутом — мягкие."
+    ],
+    "cs": [
+     "Dango jsou pružná a vláčná jako čerstvě roztlučené moči.",
+     "Všechny tři druhy, s fazolovou pastou, sójou a sezamem, jsou měkké."
+    ],
+    "pl": [
+     "Dango są sprężyste i ciągnące jak świeżo ubite mochi.",
+     "Wszystkie trzy rodzaje, z fasolą, sosem sojowym i sezamem, są miękkie."
+    ],
+    "el": [
+     "Τα ντάνγκο είναι ελαστικά και μαστιχωτά, σαν φρεσκοχτυπημένο μότσι.",
+     "Και τα τρία είδη, με κόκκινα φασόλια, σόγια και σουσάμι, είναι μαλακά."
+    ],
+    "tr": [
+     "Dangolar yeni dövülmüş mochi gibi esnek ve çiğnemesi keyifli.",
+     "Üç çeşidi de, kırmızı fasulye, soya ve susam, yumuşak."
+    ],
+    "nl": [
+     "De dango zijn veerkrachtig en taai, als vers gestampte mochi.",
+     "Alle drie de soorten, rode bonen, soja en sesam, zijn zacht."
+    ],
+    "da": [
+     "Dangoerne er spændstige og seje som nystampet mochi.",
+     "Alle tre slags, røde bønner, soja og sesam, er bløde."
+    ],
+    "nb": [
+     "Dangoene er spenstige og seige som nystampet mochi.",
+     "Alle tre sortene, røde bønner, soya og sesam, er myke."
+    ],
+    "sv": [
+     "Dangon är spänstiga och sega som nystampad mochi.",
+     "Alla tre sorterna, röda bönor, soja och sesam, är mjuka."
+    ],
+    "fi": [
+     "Dangot ovat joustavia ja sitkeitä kuin vastajauhettu mochi.",
+     "Kaikki kolme lajia, punapapu, soija ja seesami, ovat pehmeitä."
+    ]
+   },
+   "sources": [
+    "https://www.hakobura.jp/db/db-shopping/2015/02/post-77.html",
+    "https://rurubu.jp/andmore/spot/80000510",
+    "https://award.tabelog.com/hyakumeiten/wagashi_east/2026"
+   ]
+  },
+  {
+   "id": "hakodate-fumoto",
+   "language": "ja",
+   "name": {
+    "ja": "料亭 冨茂登",
+    "en": "Ryotei Fumoto",
+    "ko": "료테이 후모토"
+   },
+   "city": {
+    "ko": "하코다테",
+    "en": "Hakodate",
+    "ja": "函館",
+    "zh-Hans": "函馆",
+    "zh-Hant": "函館",
+    "th": "ฮาโกดาเตะ",
+    "vi": "Hakodate",
+    "id": "Hakodate",
+    "es": "Hakodate",
+    "fr": "Hakodate",
+    "it": "Hakodate",
+    "pt-BR": "Hakodate",
+    "de": "Hakodate",
+    "ru": "Хакодатэ",
+    "cs": "Hakodate",
+    "pl": "Hakodate",
+    "el": "Χακοντάτε",
+    "tr": "Hakodate",
+    "nl": "Hakodate",
+    "da": "Hakodate",
+    "nb": "Hakodate",
+    "sv": "Hakodate",
+    "fi": "Hakodate"
+   },
+   "cuisine": {
+    "ko": "가이세키 · 향토 요리",
+    "en": "Kaiseki and local cuisine",
+    "ja": "会席料理・郷土料理",
+    "zh-Hans": "会席料理 · 乡土料理",
+    "zh-Hant": "會席料理 · 鄉土料理",
+    "th": "ไคเซกิและอาหารท้องถิ่น",
+    "vi": "Kaiseki và món địa phương",
+    "id": "Kaiseki dan masakan lokal",
+    "es": "Kaiseki y cocina local",
+    "fr": "Kaiseki et cuisine régionale",
+    "it": "Kaiseki e cucina locale",
+    "pt-BR": "Kaiseki e culinária local",
+    "de": "Kaiseki und Regionalküche",
+    "ru": "Кайсэки и местная кухня",
+    "cs": "Kaiseki a místní kuchyně",
+    "pl": "Kaiseki i kuchnia regionalna",
+    "el": "Καϊσέκι και τοπική κουζίνα",
+    "tr": "Kaiseki ve yöresel mutfak",
+    "nl": "Kaiseki en streekkeuken",
+    "da": "Kaiseki og lokal mad",
+    "nb": "Kaiseki og lokal mat",
+    "sv": "Kaiseki och lokal mat",
+    "fi": "Kaiseki ja paikallinen keittiö"
+   },
+   "signature": {
+    "ko": "이사리비(어화) 가이세키",
+    "en": "Isaribi kaiseki (fishing-fire course)",
+    "ja": "漁火会席",
+    "zh-Hans": "渔火会席",
+    "zh-Hant": "漁火會席",
+    "th": "อิซาริบิไคเซกิ",
+    "vi": "Kaiseki Isaribi",
+    "id": "Kaiseki Isaribi",
+    "es": "Kaiseki Isaribi",
+    "fr": "Kaiseki Isaribi",
+    "it": "Kaiseki Isaribi",
+    "pt-BR": "Kaiseki Isaribi",
+    "de": "Isaribi-Kaiseki",
+    "ru": "Кайсэки «Исарибэ»",
+    "cs": "Kaiseki Isaribi",
+    "pl": "Kaiseki Isaribi",
+    "el": "Καϊσέκι Ισαρίμπι",
+    "tr": "Isaribi kaiseki",
+    "nl": "Isaribi-kaiseki",
+    "da": "Isaribi-kaiseki",
+    "nb": "Isaribi-kaiseki",
+    "sv": "Isaribi-kaiseki",
+    "fi": "Isaribi-kaiseki"
+   },
+   "symbol": "fork.knife",
+   "address": "函館市宝来町9-7",
+   "family": "basic",
+   "depth": 2.5,
+   "kick": 2.0,
+   "axes": {},
+   "confidence": "low",
+   "eye": "personality",
+   "notes": {
+    "ko": [
+     "제철을 느끼게 하는, 향토색 짙은 가이세키를 낸다.",
+     "회, 오징어 소면, 연어알밥처럼 하코다테다운 해산물 요리가 나온다.",
+     "맛은 세련되면서도 어딘가 그립고 마음이 놓인다."
+    ],
+    "en": [
+     "It serves kaiseki that tastes of the season and of the region.",
+     "Hakodate seafood dishes appear, such as sashimi, squid noodles and salmon-roe rice.",
+     "The food is refined, yet somehow nostalgic and comforting."
+    ],
+    "ja": [
+     "旬を感じさせる郷土色豊かな会席料理を出す。",
+     "刺身、イカソーメン、イクラ飯など、函館らしい魚介の料理が並ぶ。",
+     "洗練されていながら、どこか懐かしくほっとする味。"
+    ],
+    "zh-Hans": [
+     "供应能感受时令、乡土特色浓厚的会席料理。",
+     "有生鱼片、乌贼面、鲑鱼子饭等具函馆特色的海鲜料理。",
+     "味道精致，却又让人怀念、安心。"
+    ],
+    "zh-Hant": [
+     "供應能感受時令、鄉土特色濃厚的會席料理。",
+     "有生魚片、烏賊麵、鮭魚卵飯等具函館特色的海鮮料理。",
+     "味道精緻，卻又讓人懷念、安心。"
+    ],
+    "th": [
+     "เสิร์ฟไคเซกิที่ให้ความรู้สึกถึงฤดูกาลและกลิ่นอายท้องถิ่น",
+     "มีอาหารทะเลแบบฮาโกดาเตะ เช่น ซาชิมิ เส้นปลาหมึก และข้าวไข่แซลมอน",
+     "รสชาติประณีต แต่ก็ชวนคิดถึงและอุ่นใจ"
+    ],
+    "vi": [
+     "Quán phục vụ kaiseki mang hơi thở mùa vụ và đậm chất địa phương.",
+     "Có các món hải sản đặc trưng Hakodate như sashimi, mực thái sợi và cơm trứng cá hồi.",
+     "Hương vị tinh tế mà vẫn gợi nhớ và dễ chịu."
+    ],
+    "id": [
+     "Menyajikan kaiseki yang terasa musimnya dan kental nuansa daerah.",
+     "Ada hidangan laut khas Hakodate seperti sashimi, mi cumi, dan nasi telur salmon.",
+     "Rasanya halus, namun entah kenapa terasa nostalgis dan menenangkan."
+    ],
+    "es": [
+     "Sirve kaiseki que sabe a temporada y a la región.",
+     "Aparecen platos de marisco de Hakodate, como sashimi, fideos de calamar y arroz con huevas de salmón.",
+     "El sabor es refinado y, a la vez, nostálgico y reconfortante."
+    ],
+    "fr": [
+     "On y sert un kaiseki qui a le goût de la saison et du terroir.",
+     "On y trouve des plats de la mer de Hakodate : sashimi, nouilles de calmar, riz aux œufs de saumon.",
+     "Le goût est raffiné, et pourtant nostalgique et réconfortant."
+    ],
+    "it": [
+     "Serve un kaiseki che sa di stagione e di territorio.",
+     "Ci sono piatti di mare di Hakodate come sashimi, noodles di calamaro e riso con uova di salmone.",
+     "Il gusto è raffinato, eppure nostalgico e rassicurante."
+    ],
+    "pt-BR": [
+     "Serve kaiseki com gosto da estação e da região.",
+     "Há pratos de frutos do mar de Hakodate, como sashimi, lula em fios e arroz com ovas de salmão.",
+     "O sabor é refinado e, ainda assim, nostálgico e reconfortante."
+    ],
+    "de": [
+     "Serviert wird Kaiseki, das nach Saison und Region schmeckt.",
+     "Es gibt Fischgerichte aus Hakodate wie Sashimi, Tintenfisch-Nudeln und Reis mit Lachsrogen.",
+     "Der Geschmack ist raffiniert und doch irgendwie vertraut und tröstlich."
+    ],
+    "ru": [
+     "Здесь подают кайсэки со вкусом сезона и местного колорита.",
+     "Подают хакодатские блюда из даров моря: сасими, «лапшу» из кальмара, рис с икрой лосося.",
+     "Вкус изысканный, но при этом ностальгический и успокаивающий."
+    ],
+    "cs": [
+     "Podává kaiseki, které chutná po sezóně a po kraji.",
+     "Objevují se hakodatské pokrmy z mořských plodů: sašimi, kalamárové nudle a rýže s lososími jikrami.",
+     "Chuť je vytříbená, a přesto nostalgická a konejšivá."
+    ],
+    "pl": [
+     "Podaje kaiseki o smaku pory roku i regionu.",
+     "Pojawiają się dania z owoców morza w stylu Hakodate: sashimi, makaron z kałamarnicy, ryż z ikrą łososia.",
+     "Smak jest wyrafinowany, a zarazem nostalgiczny i kojący."
+    ],
+    "el": [
+     "Σερβίρει καϊσέκι με γεύση εποχής και τόπου.",
+     "Υπάρχουν θαλασσινά του Χακοντάτε, όπως σασίμι, «νουντλς» καλαμαριού και ρύζι με αυγά σολομού.",
+     "Η γεύση είναι εκλεπτυσμένη, κι όμως νοσταλγική και παρηγορητική."
+    ],
+    "tr": [
+     "Mevsimi ve yöreyi hissettiren kaiseki sunuyor.",
+     "Saşimi, kalamar eriştesi ve somon yumurtalı pilav gibi Hakodate'ye özgü deniz ürünü yemekleri çıkıyor.",
+     "Tadı zarif, ama bir o kadar da tanıdık ve içi rahatlatan."
+    ],
+    "nl": [
+     "Er wordt kaiseki geserveerd die naar het seizoen en de streek smaakt.",
+     "Er komen visgerechten uit Hakodate op tafel, zoals sashimi, inktvisnoedels en rijst met zalmkuit.",
+     "De smaak is verfijnd en toch nostalgisch en geruststellend."
+    ],
+    "da": [
+     "Her serveres kaiseki, der smager af årstiden og egnen.",
+     "Der serveres fiskeretter fra Hakodate som sashimi, blæksprutte-nudler og ris med lakserogn.",
+     "Smagen er raffineret, men alligevel nostalgisk og trøstende."
+    ],
+    "nb": [
+     "Her serveres kaiseki som smaker av årstiden og distriktet.",
+     "Det serveres sjømatretter fra Hakodate som sashimi, blekksprut-nudler og ris med lakserogn.",
+     "Smaken er raffinert, men likevel nostalgisk og trøstende."
+    ],
+    "sv": [
+     "Här serveras kaiseki som smakar av säsongen och trakten.",
+     "Det serveras skaldjursrätter från Hakodate som sashimi, bläckfisknudlar och ris med laxrom.",
+     "Smaken är förfinad men ändå nostalgisk och tröstande."
+    ],
+    "fi": [
+     "Tarjolla on kaisekia, joka maistuu vuodenajalta ja seudulta.",
+     "Tarjolla on Hakodaten meriruokia, kuten sashimia, kalmarinuudeleita ja lohenmätiriisiä.",
+     "Maku on hienostunut mutta silti nostalginen ja lohdullinen."
+    ]
+   },
+   "sources": [
+    "https://www.hakobura.jp/db/db-food/2009/02/post-67.html",
+    "https://www.mapple.net/article/51876/"
+   ]
+  },
+  {
+   "id": "hakodate-koike",
+   "language": "ja",
+   "name": {
+    "ja": "印度カレー 小いけ本店",
+    "en": "Indo Curry Koike (main shop)",
+    "ko": "인도 카레 고이케 본점"
+   },
+   "city": {
+    "ko": "하코다테",
+    "en": "Hakodate",
+    "ja": "函館",
+    "zh-Hans": "函馆",
+    "zh-Hant": "函館",
+    "th": "ฮาโกดาเตะ",
+    "vi": "Hakodate",
+    "id": "Hakodate",
+    "es": "Hakodate",
+    "fr": "Hakodate",
+    "it": "Hakodate",
+    "pt-BR": "Hakodate",
+    "de": "Hakodate",
+    "ru": "Хакодатэ",
+    "cs": "Hakodate",
+    "pl": "Hakodate",
+    "el": "Χακοντάτε",
+    "tr": "Hakodate",
+    "nl": "Hakodate",
+    "da": "Hakodate",
+    "nb": "Hakodate",
+    "sv": "Hakodate",
+    "fi": "Hakodate"
+   },
+   "cuisine": {
+    "ko": "일본식 카레라이스",
+    "en": "Japanese curry rice",
+    "ja": "カレーライス",
+    "zh-Hans": "日式咖喱饭",
+    "zh-Hant": "日式咖哩飯",
+    "th": "ข้าวแกงกะหรี่ญี่ปุ่น",
+    "vi": "Cơm cà ri Nhật",
+    "id": "Nasi kari Jepang",
+    "es": "Arroz con curry japonés",
+    "fr": "Riz au curry japonais",
+    "it": "Riso al curry giapponese",
+    "pt-BR": "Arroz com curry japonês",
+    "de": "Japanischer Curryreis",
+    "ru": "Японский карри с рисом",
+    "cs": "Japonské kari s rýží",
+    "pl": "Japońskie curry z ryżem",
+    "el": "Ιαπωνικό κάρι με ρύζι",
+    "tr": "Japon usulü köri pilav",
+    "nl": "Japanse curryrijst",
+    "da": "Japansk karry med ris",
+    "nb": "Japansk karri med ris",
+    "sv": "Japansk curry med ris",
+    "fi": "Japanilainen curryriisi"
+   },
+   "signature": {
+    "ko": "치킨 카레",
+    "en": "Chicken curry",
+    "ja": "チキンカレー",
+    "zh-Hans": "鸡肉咖喱",
+    "zh-Hant": "雞肉咖哩",
+    "th": "แกงกะหรี่ไก่",
+    "vi": "Cà ri gà",
+    "id": "Kari ayam",
+    "es": "Curry de pollo",
+    "fr": "Curry de poulet",
+    "it": "Curry di pollo",
+    "pt-BR": "Curry de frango",
+    "de": "Hähnchen-Curry",
+    "ru": "Куриное карри",
+    "cs": "Kuřecí kari",
+    "pl": "Curry z kurczakiem",
+    "el": "Κάρι κοτόπουλο",
+    "tr": "Tavuk köri",
+    "nl": "Kipcurry",
+    "da": "Kyllingekarry",
+    "nb": "Kyllingkarri",
+    "sv": "Kycklingcurry",
+    "fi": "Kanacurry"
+   },
+   "symbol": "fork.knife",
+   "address": "北海道函館市宝来町22-5",
+   "latitude": 41.7621527,
+   "longitude": 140.7195499,
+   "family": "basic",
+   "depth": 4.0,
+   "kick": 3.5,
+   "axes": {},
+   "confidence": "medium",
+   "eye": "harmony",
+   "notes": {
+    "ko": [
+     "카레 루는 알싸하게 맵지만 그 속에 기분 좋은 단맛이 퍼진다.",
+     "어딘가 옛날 맛이 나면서도 향신료 향이 또렷하다.",
+     "맛이 깊고 진해서 자꾸 생각난다."
+    ],
+    "en": [
+     "The curry roux is sharply spicy, with a pleasant sweetness spreading underneath.",
+     "It tastes somehow old-fashioned, yet the spice aroma comes through clearly.",
+     "Its deep, rich flavor keeps drawing you back."
+    ],
+    "ja": [
+     "カレールーはピリッと辛いなかに、心地よい甘みが広がる。",
+     "どこか昔懐かしい風味でありながら、スパイスの香りがしっかり効いている。",
+     "深みとコクのある味で、やみつきになる。"
+    ],
+    "zh-Hans": [
+     "咖喱酱带着微辣，其中又散开舒服的甜味。",
+     "带着几分怀旧风味，香料的香气却很鲜明。",
+     "味道深厚醇浓，让人吃了还想再吃。"
+    ],
+    "zh-Hant": [
+     "咖哩醬帶著微辣，其中又散開舒服的甜味。",
+     "帶著幾分懷舊風味，香料的香氣卻很鮮明。",
+     "味道深厚醇濃，讓人吃了還想再吃。"
+    ],
+    "th": [
+     "รูแกงกะหรี่เผ็ดซ่า แต่มีความหวานกลมกล่อมแผ่ออกมา",
+     "รสชาติชวนคิดถึงแบบเก่า ๆ แต่กลิ่นเครื่องเทศชัดเจน",
+     "รสลึกและเข้มข้นจนติดใจ"
+    ],
+    "vi": [
+     "Sốt cà ri cay the nhưng có vị ngọt dễ chịu lan tỏa bên trong.",
+     "Vị có phần hoài cổ, nhưng hương gia vị vẫn rõ rệt.",
+     "Vị sâu và đậm khiến người ta nhớ mãi."
+    ],
+    "id": [
+     "Roux karinya pedas menggigit, dengan rasa manis yang menyenangkan di baliknya.",
+     "Rasanya terasa jadul, namun aroma rempahnya tegas.",
+     "Rasanya dalam dan kaya, bikin ketagihan."
+    ],
+    "es": [
+     "El roux de curry pica con viveza, y por debajo se extiende un dulzor agradable.",
+     "Tiene un sabor algo antiguo, pero el aroma de las especias se nota bien.",
+     "Su sabor profundo e intenso engancha."
+    ],
+    "fr": [
+     "Le roux de curry est piquant, avec une agréable douceur qui se diffuse en dessous.",
+     "Le goût a quelque chose de nostalgique, mais l'arôme des épices ressort nettement.",
+     "Sa saveur profonde et riche rend vite accro."
+    ],
+    "it": [
+     "Il roux di curry è piccante, con una piacevole dolcezza che si diffonde sotto.",
+     "Ha un sapore un po' d'altri tempi, ma il profumo delle spezie si sente bene.",
+     "Il sapore profondo e ricco crea dipendenza."
+    ],
+    "pt-BR": [
+     "O roux de curry é picante, com uma doçura agradável que se espalha por baixo.",
+     "Tem um sabor meio antigo, mas o aroma das especiarias aparece com clareza.",
+     "O sabor profundo e encorpado vicia."
+    ],
+    "de": [
+     "Die Curry-Mehlschwitze ist pikant scharf, darunter breitet sich eine angenehme Süße aus.",
+     "Er schmeckt irgendwie nostalgisch, doch das Gewürzaroma ist deutlich.",
+     "Der tiefe, kräftige Geschmack macht süchtig."
+    ],
+    "ru": [
+     "Карри-ру остро пощипывает, а под остротой раскрывается приятная сладость.",
+     "Вкус чем-то старомодный, но аромат специй ощущается отчётливо.",
+     "Глубокий, насыщенный вкус затягивает."
+    ],
+    "cs": [
+     "Kari základ je ostře pálivý a pod tím se rozlévá příjemná sladkost.",
+     "Chuť je tak trochu staromódní, ale vůně koření je výrazná.",
+     "Hluboká, plná chuť je návyková."
+    ],
+    "pl": [
+     "Zasmażka curry jest wyraźnie pikantna, a pod spodem rozchodzi się przyjemna słodycz.",
+     "Smak jest nieco staroświecki, ale aromat przypraw wyraźnie czuć.",
+     "Głęboki, pełny smak uzależnia."
+    ],
+    "el": [
+     "Η σάλτσα κάρι τσιμπάει, με μια ευχάριστη γλύκα να απλώνεται από κάτω.",
+     "Η γεύση είναι κάπως παλιομοδίτικη, όμως το άρωμα των μπαχαρικών ξεχωρίζει.",
+     "Η βαθιά, πλούσια γεύση σε κάνει να θέλεις κι άλλο."
+    ],
+    "tr": [
+     "Köri sosu keskin acı, altında hoş bir tatlılık yayılıyor.",
+     "Tadı biraz eski usul ama baharat kokusu belirgin.",
+     "Derin ve yoğun tadı insanı bağımlı yapıyor."
+    ],
+    "nl": [
+     "De curryroux is pittig scherp, met daaronder een aangename zoetheid.",
+     "Het smaakt een beetje ouderwets, maar het kruidenaroma is duidelijk.",
+     "De diepe, volle smaak maakt verslaafd."
+    ],
+    "da": [
+     "Karryroux'en er skarpt stærk, med en behagelig sødme nedenunder.",
+     "Smagen er lidt gammeldags, men krydderiernes duft står tydeligt frem.",
+     "Den dybe, fyldige smag er vanedannende."
+    ],
+    "nb": [
+     "Karriruxen er skarpt sterk, med en behagelig sødme under.",
+     "Smaken er litt gammeldags, men krydderduften kommer tydelig fram.",
+     "Den dype, fyldige smaken er vanedannende."
+    ],
+    "sv": [
+     "Curryredningen är skarpt het, med en behaglig sötma under.",
+     "Smaken är lite gammaldags, men kryddornas doft märks tydligt.",
+     "Den djupa, fylliga smaken är beroendeframkallande."
+    ],
+    "fi": [
+     "Curryjauhoke on terävän tulinen, ja sen alla leviää miellyttävä makeus.",
+     "Maku on jotenkin vanhanaikainen, mutta mausteiden tuoksu erottuu selvästi.",
+     "Syvä ja täyteläinen maku koukuttaa."
+    ]
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/spot/80000496",
+    "https://www.mapple.net/article/51876/"
+   ]
+  },
+  {
+   "id": "hakodate-michishita",
+   "language": "ja",
+   "name": {
+    "ja": "朝市お食事処 山三 道下食堂",
+    "en": "Yamasan Michishita Shokudo",
+    "ko": "야마산 미치시타 식당"
+   },
+   "city": {
+    "ko": "하코다테",
+    "en": "Hakodate",
+    "ja": "函館",
+    "zh-Hans": "函馆",
+    "zh-Hant": "函館",
+    "th": "ฮาโกดาเตะ",
+    "vi": "Hakodate",
+    "id": "Hakodate",
+    "es": "Hakodate",
+    "fr": "Hakodate",
+    "it": "Hakodate",
+    "pt-BR": "Hakodate",
+    "de": "Hakodate",
+    "ru": "Хакодатэ",
+    "cs": "Hakodate",
+    "pl": "Hakodate",
+    "el": "Χακοντάτε",
+    "tr": "Hakodate",
+    "nl": "Hakodate",
+    "da": "Hakodate",
+    "nb": "Hakodate",
+    "sv": "Hakodate",
+    "fi": "Hakodate"
+   },
+   "cuisine": {
+    "ko": "활오징어 · 해산물 덮밥",
+    "en": "Live squid and seafood rice bowls",
+    "ja": "活イカ・海鮮丼",
+    "zh-Hans": "活乌贼 · 海鲜盖饭",
+    "zh-Hant": "活烏賊 · 海鮮丼",
+    "th": "ปลาหมึกสดและข้าวหน้าซีฟู้ด",
+    "vi": "Mực sống và cơm hải sản",
+    "id": "Cumi hidup dan nasi mangkuk makanan laut",
+    "es": "Calamar vivo y cuencos de arroz con marisco",
+    "fr": "Calmar vivant et bols de riz aux fruits de mer",
+    "it": "Calamaro vivo e ciotole di riso con frutti di mare",
+    "pt-BR": "Lula viva e tigelas de arroz com frutos do mar",
+    "de": "Lebender Tintenfisch und Reisschalen mit Meeresfrüchten",
+    "ru": "Живой кальмар и кайсэндон",
+    "cs": "Živá oliheň a rýže s mořskými plody",
+    "pl": "Żywa kałamarnica i ryż z owocami morza",
+    "el": "Ζωντανό καλαμάρι και ρύζι με θαλασσινά",
+    "tr": "Canlı kalamar ve deniz ürünlü pilav kaseleri",
+    "nl": "Levende inktvis en rijstkommen met zeevruchten",
+    "da": "Levende blæksprutte og risskåle med skaldyr",
+    "nb": "Levende blekksprut og risboller med sjømat",
+    "sv": "Levande bläckfisk och risskålar med skaldjur",
+    "fi": "Elävä kalmari ja merenelävä-riisikulhot"
+   },
+   "signature": {
+    "ko": "활오징어 회",
+    "en": "Live squid sashimi",
+    "ja": "活イカ",
+    "zh-Hans": "活乌贼刺身",
+    "zh-Hant": "活烏賊刺身",
+    "th": "ซาชิมิปลาหมึกเป็น",
+    "vi": "Gỏi mực sống",
+    "id": "Sashimi cumi hidup",
+    "es": "Sashimi de calamar vivo",
+    "fr": "Sashimi de calmar vivant",
+    "it": "Sashimi di calamaro vivo",
+    "pt-BR": "Sashimi de lula viva",
+    "de": "Sashimi vom lebenden Tintenfisch",
+    "ru": "Сасими из живого кальмара",
+    "cs": "Sašimi z živé olihně",
+    "pl": "Sashimi z żywej kałamarnicy",
+    "el": "Σασίμι από ζωντανό καλαμάρι",
+    "tr": "Canlı kalamar saşimi",
+    "nl": "Sashimi van levende inktvis",
+    "da": "Sashimi af levende blæksprutte",
+    "nb": "Sashimi av levende blekksprut",
+    "sv": "Sashimi på levande bläckfisk",
+    "fi": "Elävän kalmarin sashimi"
+   },
+   "symbol": "fish.fill",
+   "address": "函館市若松町9-15（函館朝市どんぶり横丁市場内）",
+   "family": "seafood",
+   "depth": 3.0,
+   "kick": 2.5,
+   "axes": {
+    "aging": 1,
+    "wasabi": 2,
+    "riceSeasoning": 1
+   },
+   "confidence": "medium",
+   "eye": "ingredient",
+   "notes": {
+    "ko": [
+     "수조에서 막 건진 활오징어는 눈알까지 먹을 수 있을 만큼 싱싱하다.",
+     "전복의 오독한 식감과 은은한 단맛에 진한 성게, 톡톡 터지는 연어알이 잘 어우러진다."
+    ],
+    "en": [
+     "The live squid, just lifted from the tank, is fresh enough to eat down to the eyes.",
+     "The abalone's crunch and gentle sweetness blend well with rich sea urchin and popping salmon roe."
+    ],
+    "ja": [
+     "水槽から揚げたばかりの活イカは、目の玉まで食べられるほど新鮮。",
+     "あわびのコリコリした歯ごたえと上品な甘みに、濃厚なウニとプチプチのイクラがよく絡む。"
+    ],
+    "zh-Hans": [
+     "刚从水槽捞起的活乌贼新鲜到连眼珠都能吃。",
+     "鲍鱼的脆韧口感与清雅甜味，配上浓郁海胆和颗颗爆开的鲑鱼子，融合得很好。"
+    ],
+    "zh-Hant": [
+     "剛從水槽撈起的活烏賊新鮮到連眼珠都能吃。",
+     "鮑魚的脆韌口感與清雅甜味，配上濃郁海膽和顆顆爆開的鮭魚卵，融合得很好。"
+    ],
+    "th": [
+     "ปลาหมึกเป็นที่เพิ่งตักจากตู้สดจนกินได้ถึงลูกตา",
+     "ความกรุบและหวานละมุนของหอยเป๋าฮื้อเข้ากันดีกับหอยเม่นรสเข้มและไข่แซลมอนที่แตกในปาก"
+    ],
+    "vi": [
+     "Mực sống vừa vớt từ bể tươi đến mức ăn được cả mắt.",
+     "Độ giòn và vị ngọt thanh của bào ngư hòa quyện với nhím biển béo và trứng cá hồi lách tách."
+    ],
+    "id": [
+     "Cumi hidup yang baru diangkat dari akuarium begitu segar sampai matanya pun bisa dimakan.",
+     "Kerenyahan dan manis lembut abalon berpadu dengan bulu babi yang kaya dan telur salmon yang meletup."
+    ],
+    "es": [
+     "El calamar vivo, recién sacado del tanque, es tan fresco que se come hasta los ojos.",
+     "El crujido y el dulzor suave del abulón se funden con el erizo intenso y las huevas de salmón que estallan."
+    ],
+    "fr": [
+     "Le calmar vivant, tout juste sorti du vivier, est si frais qu'on en mange jusqu'aux yeux.",
+     "Le croquant et la douceur délicate de l'ormeau se marient à l'oursin riche et aux œufs de saumon qui éclatent."
+    ],
+    "it": [
+     "Il calamaro vivo, appena tolto dalla vasca, è così fresco che si mangiano anche gli occhi.",
+     "La croccantezza e la dolcezza delicata dell'abalone si legano al riccio intenso e alle uova di salmone che scoppiano."
+    ],
+    "pt-BR": [
+     "A lula viva, recém-tirada do tanque, é tão fresca que se come até os olhos.",
+     "A crocância e a doçura delicada do abalone se unem ao ouriço intenso e às ovas de salmão que estouram."
+    ],
+    "de": [
+     "Der lebende Tintenfisch, frisch aus dem Becken, ist so frisch, dass man sogar die Augen isst.",
+     "Der Biss und die feine Süße der Abalone verbinden sich mit kräftigem Seeigel und platzendem Lachsrogen."
+    ],
+    "ru": [
+     "Живой кальмар, только что из аквариума, настолько свеж, что съедают даже глаза.",
+     "Хрусткость и деликатная сладость морского ушка сочетаются с насыщенным морским ежом и лопающейся икрой лосося."
+    ],
+    "cs": [
+     "Živá oliheň čerstvě vylovená z nádrže je tak čerstvá, že se jí i oči.",
+     "Křupavost a jemná sladkost mušle ušně se snoubí s plnou ježovkou a praskajícími lososími jikrami."
+    ],
+    "pl": [
+     "Żywa kałamarnica prosto z akwarium jest tak świeża, że je się nawet oczy.",
+     "Chrupkość i delikatna słodycz słuchotka łączą się z intensywnym jeżowcem i pękającą ikrą łososia."
+    ],
+    "el": [
+     "Το ζωντανό καλαμάρι, μόλις βγαλμένο από τη δεξαμενή, είναι τόσο φρέσκο που τρώγονται και τα μάτια.",
+     "Η τραγανότητα και η διακριτική γλύκα του χαλιώτη δένουν με τον πλούσιο αχινό και τα αυγά σολομού που σκάνε."
+    ],
+    "tr": [
+     "Tanktan yeni çıkarılan canlı kalamar o kadar taze ki gözleri bile yenebiliyor.",
+     "Abalonun çıtırlığı ve zarif tatlılığı, yoğun deniz kestanesi ve patlayan somon yumurtasıyla iyi kaynaşıyor."
+    ],
+    "nl": [
+     "De levende inktvis, net uit de tank, is zo vers dat je zelfs de ogen kunt eten.",
+     "De beet en zachte zoetheid van de zeeoor gaan goed samen met romige zee-egel en knappende zalmkuit."
+    ],
+    "da": [
+     "Den levende blæksprutte, lige taget op af bassinet, er så frisk, at man kan spise selv øjnene.",
+     "Abalonens sprødhed og fine sødme går godt sammen med fyldigt søpindsvin og knasende lakserogn."
+    ],
+    "nb": [
+     "Den levende blekkspruten, rett fra tanken, er så fersk at man kan spise selv øynene.",
+     "Abalonens sprøhet og fine sødme går godt sammen med fyldig kråkebolle og knasende lakserogn."
+    ],
+    "sv": [
+     "Den levande bläckfisken, nyss upptagen ur tanken, är så färsk att man kan äta även ögonen.",
+     "Abalonens krispighet och fina sötma går fint ihop med fyllig sjöborre och poppande laxrom."
+    ],
+    "fi": [
+     "Altaasta juuri nostettu elävä kalmari on niin tuoretta, että silmätkin voi syödä.",
+     "Merikorvan rapeus ja hienovarainen makeus sopivat täyteläisen merisiilin ja poksahtelevan lohenmädin kanssa."
+    ]
+   },
+   "sources": [
+    "https://www.hakobura.jp/db/db-food/2009/09/post-18.html",
+    "https://rurubu.jp/andmore/spot/80000488"
+   ]
   }
  ]
 }
