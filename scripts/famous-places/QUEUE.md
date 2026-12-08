@@ -124,7 +124,7 @@
 - [ ] 가오슝 (kaohsiung)
 - [ ] 타이중 (taichung)
 - [x] 싱가포르 (singapore) — 2026-12-08 · 7곳
-
+- [x] 쿠알라룸푸르 (kuala-lumpur) — 2026-12-08 · 5곳
 - [ ] 페낭 (penang)
 - [ ] 우한 (wuhan)
 - [ ] 창사 (changsha)
