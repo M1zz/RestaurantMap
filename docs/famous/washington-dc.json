@@ -1,0 +1,825 @@
+{
+  "city": "washington-dc",
+  "country": "US",
+  "researchedAt": "2026-12-08",
+  "center": {
+    "latitude": 38.8951,
+    "longitude": -77.0364
+  },
+  "places": [
+    {
+      "id": "washington-dc-bens-chili-bowl",
+      "language": "en",
+      "name": {
+        "en": "Ben's Chili Bowl",
+        "ko": "벤스 칠리 볼"
+      },
+      "city": {
+        "ko": "워싱턴 D.C.",
+        "en": "Washington, D.C.",
+        "ja": "ワシントンD.C.",
+        "zh-Hans": "华盛顿特区",
+        "zh-Hant": "華盛頓特區",
+        "th": "วอชิงตัน ดี.ซี.",
+        "vi": "Washington, D.C.",
+        "id": "Washington, D.C.",
+        "es": "Washington D. C.",
+        "fr": "Washington",
+        "it": "Washington",
+        "pt-BR": "Washington, D.C.",
+        "de": "Washington, D.C.",
+        "ru": "Вашингтон",
+        "cs": "Washington, D.C.",
+        "pl": "Waszyngton",
+        "el": "Ουάσινγκτον",
+        "tr": "Washington, D.C.",
+        "nl": "Washington D.C.",
+        "da": "Washington, D.C.",
+        "nb": "Washington, D.C.",
+        "sv": "Washington, D.C.",
+        "fi": "Washington, D.C."
+      },
+      "cuisine": {
+        "ko": "미국 요리",
+        "en": "American",
+        "ja": "アメリカ料理",
+        "zh-Hans": "美式料理",
+        "zh-Hant": "美式料理",
+        "th": "อาหารอเมริกัน",
+        "vi": "Món Mỹ",
+        "id": "Masakan Amerika",
+        "es": "Cocina estadounidense",
+        "fr": "Cuisine américaine",
+        "it": "Cucina americana",
+        "pt-BR": "Culinária americana",
+        "de": "Amerikanische Küche",
+        "ru": "Американская кухня",
+        "cs": "Americká kuchyně",
+        "pl": "Kuchnia amerykańska",
+        "el": "Αμερικανική κουζίνα",
+        "tr": "Amerikan mutfağı",
+        "nl": "Amerikaanse keuken",
+        "da": "Amerikansk køkken",
+        "nb": "Amerikansk mat",
+        "sv": "Amerikanskt kök",
+        "fi": "Amerikkalainen keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "1213 U St NW, Washington, DC 20009",
+      "latitude": 38.9171584,
+      "longitude": -77.0287742,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "low",
+      "eye": null,
+      "notes": {
+        "ko": [
+          "하프스모크는 소고기 반, 돼지고기 반으로 만든 소시지를 구운 것이다.",
+          "하프스모크는 탁 터지듯 씹히고, 버거와 감자튀김은 이 집 칠리를 듬뿍 얹어 낸다."
+        ],
+        "en": [
+          "The half-smoke is a half-beef, half-pork sausage, grilled.",
+          "The half-smokes have a snap, and burgers and fries come slathered in the house chili."
+        ],
+        "ja": [
+          "ハーフスモークは牛肉と豚肉を半々にしたソーセージを焼いたものだ。",
+          "ハーフスモークはぷつっと弾け、バーガーやポテトには店自慢のチリがたっぷりかかる。"
+        ],
+        "zh-Hans": [
+          "半熏肠是牛肉、猪肉各半的烤香肠。",
+          "半熏肠咬下去脆口弹牙，汉堡和薯条则淋满招牌辣肉酱。"
+        ],
+        "zh-Hant": [
+          "半燻腸是牛肉、豬肉各半的烤香腸。",
+          "半燻腸咬下去脆口彈牙，漢堡和薯條則淋滿招牌辣肉醬。"
+        ],
+        "th": [
+          "ฮาล์ฟสโมกคือไส้กรอกเนื้อวัวครึ่งหมูครึ่งนำไปย่าง",
+          "ฮาล์ฟสโมกกัดแล้วกรอบเด้ง ส่วนเบอร์เกอร์และเฟรนช์ฟรายราดชิลลีสูตรร้านจนชุ่ม"
+        ],
+        "vi": [
+          "Half-smoke là xúc xích nửa bò nửa heo đem nướng.",
+          "Half-smoke cắn giòn sựt, còn burger và khoai chiên rưới đẫm sốt chili của quán."
+        ],
+        "id": [
+          "Half-smoke adalah sosis setengah sapi setengah babi yang dipanggang.",
+          "Half-smoke-nya renyah saat digigit, sedangkan burger dan kentang goreng dilumuri chili khas kedai."
+        ],
+        "es": [
+          "El half-smoke es una salchicha mitad ternera, mitad cerdo, a la plancha.",
+          "Los half-smokes crujen al morder, y las hamburguesas y patatas llegan bañadas en el chili de la casa."
+        ],
+        "fr": [
+          "Le half-smoke est une saucisse moitié bœuf, moitié porc, grillée.",
+          "Les half-smokes croquent sous la dent, et burgers et frites sont nappés du chili maison."
+        ],
+        "it": [
+          "L'half-smoke è una salsiccia metà manzo e metà maiale, grigliata.",
+          "Gli half-smoke scrocchiano al morso, e hamburger e patatine arrivano ricoperti del chili della casa."
+        ],
+        "pt-BR": [
+          "O half-smoke é uma linguiça metade boi, metade porco, grelhada.",
+          "Os half-smokes estalam na mordida, e hambúrgueres e fritas vêm cobertos com o chili da casa."
+        ],
+        "de": [
+          "Der Half-Smoke ist eine gegrillte Wurst aus halb Rind, halb Schwein.",
+          "Die Half-Smokes knacken beim Reinbeißen, Burger und Pommes kommen mit reichlich Haus-Chili."
+        ],
+        "ru": [
+          "Хаф-смоук — жареная колбаска наполовину из говядины, наполовину из свинины.",
+          "Хаф-смоуки хрустят при укусе, а бургеры и картошка щедро политы фирменным чили."
+        ],
+        "cs": [
+          "Half-smoke je grilovaná klobása napůl z hovězího a napůl z vepřového.",
+          "Half-smoky při kousnutí křupnou a burgery i hranolky jsou zalité domácím chili."
+        ],
+        "pl": [
+          "Half-smoke to grillowana kiełbasa pół na pół z wołowiny i wieprzowiny.",
+          "Half-smoke chrupią przy gryzieniu, a burgery i frytki są obficie polane firmowym chili."
+        ],
+        "el": [
+          "Το χαφ-σμόουκ είναι ψητό λουκάνικο μισό μοσχάρι, μισό χοιρινό.",
+          "Τα χαφ-σμόουκ σπάνε τραγανά στη μπουκιά, ενώ μπέργκερ και πατάτες έρχονται περιχυμένα με το τσίλι του μαγαζιού."
+        ],
+        "tr": [
+          "Half-smoke yarı dana yarı domuz etinden yapılmış ızgara sosistir.",
+          "Half-smoke'lar ısırınca çıtırdar; burger ve patates kızartması evin chilisine bulanmış gelir."
+        ],
+        "nl": [
+          "De half-smoke is een gegrilde worst van half rund, half varken.",
+          "De half-smokes knappen bij het bijten, en burgers en friet komen overgoten met de huischili."
+        ],
+        "da": [
+          "Half-smoke er en grillet pølse af halvt okse- og halvt svinekød.",
+          "Half-smokes knaser, når man bider i dem, og burgere og pommes frites kommer dækket af husets chili."
+        ],
+        "nb": [
+          "Half-smoke er en grillet pølse av halvt storfe- og halvt svinekjøtt.",
+          "Half-smokes knaser når du biter i dem, og burgere og pommes frites kommer dekket av husets chili."
+        ],
+        "sv": [
+          "Half-smoke är en grillad korv av hälften nöt och hälften fläsk.",
+          "Half-smokes knastrar i tuggan, och burgare och pommes kommer täckta av husets chili."
+        ],
+        "fi": [
+          "Half-smoke on grillattu makkara, puoliksi naudasta ja puoliksi porsaasta.",
+          "Half-smoket rouskahtavat purressa, ja burgerit ja ranskalaiset tulevat talon chilin peittäminä."
+        ]
+      },
+      "signature": {
+        "ko": "하프스모크(칠리 소시지)",
+        "en": "Half-smoke",
+        "ja": "ハーフスモーク（チリソーセージ）",
+        "zh-Hans": "半熏肠（辣肉酱香肠）",
+        "zh-Hant": "半燻腸（辣肉醬香腸）",
+        "th": "ฮาล์ฟสโมก (ไส้กรอกราดชิลลี)",
+        "vi": "Half-smoke (xúc xích sốt chili)",
+        "id": "Half-smoke (sosis dengan chili)",
+        "es": "Half-smoke (salchicha con chili)",
+        "fr": "Half-smoke (saucisse au chili)",
+        "it": "Half-smoke (salsiccia con chili)",
+        "pt-BR": "Half-smoke (linguiça com chili)",
+        "de": "Half-Smoke (Wurst mit Chili)",
+        "ru": "Хаф-смоук (колбаска с чили)",
+        "cs": "Half-smoke (klobása s chili)",
+        "pl": "Half-smoke (kiełbasa z chili)",
+        "el": "Χαφ-σμόουκ (λουκάνικο με τσίλι)",
+        "tr": "Half-smoke (chili soslu sosis)",
+        "nl": "Half-smoke (worst met chili)",
+        "da": "Half-smoke (pølse med chili)",
+        "nb": "Half-smoke (pølse med chili)",
+        "sv": "Half-smoke (korv med chili)",
+        "fi": "Half-smoke (makkara chilillä)"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/washington-dc/reviews/bens-chili-bowl",
+        "https://www.timeout.com/washington-dc/restaurants/bens-chili-bowl"
+      ]
+    },
+    {
+      "id": "washington-dc-florida-avenue-grill",
+      "language": "en",
+      "name": {
+        "en": "Florida Avenue Grill",
+        "ko": "플로리다 애비뉴 그릴"
+      },
+      "city": {
+        "ko": "워싱턴 D.C.",
+        "en": "Washington, D.C.",
+        "ja": "ワシントンD.C.",
+        "zh-Hans": "华盛顿特区",
+        "zh-Hant": "華盛頓特區",
+        "th": "วอชิงตัน ดี.ซี.",
+        "vi": "Washington, D.C.",
+        "id": "Washington, D.C.",
+        "es": "Washington D. C.",
+        "fr": "Washington",
+        "it": "Washington",
+        "pt-BR": "Washington, D.C.",
+        "de": "Washington, D.C.",
+        "ru": "Вашингтон",
+        "cs": "Washington, D.C.",
+        "pl": "Waszyngton",
+        "el": "Ουάσινγκτον",
+        "tr": "Washington, D.C.",
+        "nl": "Washington D.C.",
+        "da": "Washington, D.C.",
+        "nb": "Washington, D.C.",
+        "sv": "Washington, D.C.",
+        "fi": "Washington, D.C."
+      },
+      "cuisine": {
+        "ko": "소울 푸드",
+        "en": "Soul food",
+        "ja": "ソウルフード",
+        "zh-Hans": "灵魂料理（美国南方黑人菜）",
+        "zh-Hant": "靈魂料理（美國南方黑人菜）",
+        "th": "โซลฟู้ด (อาหารใต้สหรัฐฯ)",
+        "vi": "Soul food (món miền Nam Mỹ)",
+        "id": "Soul food (masakan selatan AS)",
+        "es": "Soul food",
+        "fr": "Soul food",
+        "it": "Soul food",
+        "pt-BR": "Soul food",
+        "de": "Soul Food",
+        "ru": "Соул-фуд",
+        "cs": "Soul food",
+        "pl": "Soul food",
+        "el": "Σόουλ φουντ",
+        "tr": "Soul food",
+        "nl": "Soulfood",
+        "da": "Soul food",
+        "nb": "Soul food",
+        "sv": "Soul food",
+        "fi": "Soul food"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "1100 Florida Ave NW, Washington, DC 20009",
+      "latitude": 38.9206307,
+      "longitude": -77.0272831,
+      "family": "sweet",
+      "depth": 3.0,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 3,
+        "heaviness": 3
+      },
+      "confidence": "low",
+      "eye": null,
+      "notes": {
+        "ko": [
+          "아침에는 버터 · 계피 · 슈거파우더를 곁들인 핫케이크를 낸다.",
+          "가볍고 폭신하며, 버터 맛이 나고 달다."
+        ],
+        "en": [
+          "Breakfast brings hot cakes served with butter, cinnamon and powdered sugar.",
+          "They are light and fluffy, buttery and sweet."
+        ],
+        "ja": [
+          "朝はバター、シナモン、粉砂糖を添えたホットケーキが出る。",
+          "軽くふんわりとして、バターの風味があり甘い。"
+        ],
+        "zh-Hans": [
+          "早餐有配黄油、肉桂和糖粉的热香饼。",
+          "口感轻盈蓬松，带黄油香，甜甜的。"
+        ],
+        "zh-Hant": [
+          "早餐有配奶油、肉桂和糖粉的熱香餅。",
+          "口感輕盈蓬鬆，帶奶油香，甜甜的。"
+        ],
+        "th": [
+          "มื้อเช้ามีฮอตเค้กเสิร์ฟพร้อมเนย อบเชย และน้ำตาลไอซิ่ง",
+          "เบาและฟู หอมเนยและหวาน"
+        ],
+        "vi": [
+          "Bữa sáng có hot cake ăn kèm bơ, quế và đường bột.",
+          "Bánh nhẹ và xốp, thơm bơ và ngọt."
+        ],
+        "id": [
+          "Saat sarapan ada hot cake dengan mentega, kayu manis, dan gula halus.",
+          "Ringan dan mengembang, gurih mentega dan manis."
+        ],
+        "es": [
+          "En el desayuno hay hot cakes con mantequilla, canela y azúcar glas.",
+          "Son ligeros y esponjosos, mantecosos y dulces."
+        ],
+        "fr": [
+          "Au petit-déjeuner, les hot cakes arrivent avec beurre, cannelle et sucre glace.",
+          "Ils sont légers et moelleux, beurrés et sucrés."
+        ],
+        "it": [
+          "A colazione ci sono gli hot cakes con burro, cannella e zucchero a velo.",
+          "Sono leggeri e soffici, burrosi e dolci."
+        ],
+        "pt-BR": [
+          "No café da manhã há hot cakes com manteiga, canela e açúcar de confeiteiro.",
+          "São leves e fofos, amanteigados e doces."
+        ],
+        "de": [
+          "Zum Frühstück gibt es Hot Cakes mit Butter, Zimt und Puderzucker.",
+          "Sie sind leicht und fluffig, buttrig und süß."
+        ],
+        "ru": [
+          "На завтрак подают хот-кейки с маслом, корицей и сахарной пудрой.",
+          "Они лёгкие и пышные, сливочные и сладкие."
+        ],
+        "cs": [
+          "K snídani jsou hot cakes s máslem, skořicí a moučkovým cukrem.",
+          "Jsou lehké a nadýchané, máslové a sladké."
+        ],
+        "pl": [
+          "Na śniadanie podaje się hot cakes z masłem, cynamonem i cukrem pudrem.",
+          "Są lekkie i puszyste, maślane i słodkie."
+        ],
+        "el": [
+          "Για πρωινό σερβίρονται χοτ κέικ με βούτυρο, κανέλα και ζάχαρη άχνη.",
+          "Είναι ελαφριά και αφράτα, βουτυράτα και γλυκά."
+        ],
+        "tr": [
+          "Kahvaltıda tereyağı, tarçın ve pudra şekeriyle hot cake gelir.",
+          "Hafif ve kabarık, tereyağlı ve tatlıdır."
+        ],
+        "nl": [
+          "Bij het ontbijt komen hot cakes met boter, kaneel en poedersuiker.",
+          "Ze zijn licht en luchtig, boterig en zoet."
+        ],
+        "da": [
+          "Til morgenmad er der hot cakes med smør, kanel og flormelis.",
+          "De er lette og luftige, smørede og søde."
+        ],
+        "nb": [
+          "Til frokost er det hot cakes med smør, kanel og melis.",
+          "De er lette og luftige, smørrike og søte."
+        ],
+        "sv": [
+          "Till frukost serveras hot cakes med smör, kanel och florsocker.",
+          "De är lätta och luftiga, smöriga och söta."
+        ],
+        "fi": [
+          "Aamiaisella tarjotaan hot cakeja voin, kanelin ja tomusokerin kanssa.",
+          "Ne ovat kevyitä ja kuohkeita, voisia ja makeita."
+        ]
+      },
+      "signature": {
+        "ko": "핫케이크",
+        "en": "Hot cakes",
+        "ja": "ホットケーキ",
+        "zh-Hans": "热香饼",
+        "zh-Hant": "熱香餅",
+        "th": "ฮอตเค้ก",
+        "vi": "Bánh hot cake",
+        "id": "Hot cake",
+        "es": "Hot cakes (tortitas)",
+        "fr": "Hot cakes (pancakes)",
+        "it": "Hot cakes (pancake)",
+        "pt-BR": "Hot cakes (panquecas)",
+        "de": "Hot Cakes (Pfannkuchen)",
+        "ru": "Хот-кейки (оладьи)",
+        "cs": "Hot cakes (lívance)",
+        "pl": "Hot cakes (placki)",
+        "el": "Χοτ κέικ (τηγανίτες)",
+        "tr": "Hot cake (pankek)",
+        "nl": "Hot cakes (pannenkoeken)",
+        "da": "Hot cakes (pandekager)",
+        "nb": "Hot cakes (pannekaker)",
+        "sv": "Hot cakes (pannkakor)",
+        "fi": "Hot cakes (pannukakut)"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/washington-dc/reviews/florida-avenue-grill",
+        "https://www.timeout.com/washington-dc/restaurants/florida-avenue-grill"
+      ]
+    },
+    {
+      "id": "washington-dc-rasika",
+      "language": "en",
+      "name": {
+        "en": "Rasika",
+        "ko": "라시카"
+      },
+      "city": {
+        "ko": "워싱턴 D.C.",
+        "en": "Washington, D.C.",
+        "ja": "ワシントンD.C.",
+        "zh-Hans": "华盛顿特区",
+        "zh-Hant": "華盛頓特區",
+        "th": "วอชิงตัน ดี.ซี.",
+        "vi": "Washington, D.C.",
+        "id": "Washington, D.C.",
+        "es": "Washington D. C.",
+        "fr": "Washington",
+        "it": "Washington",
+        "pt-BR": "Washington, D.C.",
+        "de": "Washington, D.C.",
+        "ru": "Вашингтон",
+        "cs": "Washington, D.C.",
+        "pl": "Waszyngton",
+        "el": "Ουάσινγκτον",
+        "tr": "Washington, D.C.",
+        "nl": "Washington D.C.",
+        "da": "Washington, D.C.",
+        "nb": "Washington, D.C.",
+        "sv": "Washington, D.C.",
+        "fi": "Washington, D.C."
+      },
+      "cuisine": {
+        "ko": "인도 요리",
+        "en": "Indian",
+        "ja": "インド料理",
+        "zh-Hans": "印度菜",
+        "zh-Hant": "印度菜",
+        "th": "อาหารอินเดีย",
+        "vi": "Món Ấn Độ",
+        "id": "Masakan India",
+        "es": "Cocina india",
+        "fr": "Cuisine indienne",
+        "it": "Cucina indiana",
+        "pt-BR": "Culinária indiana",
+        "de": "Indische Küche",
+        "ru": "Индийская кухня",
+        "cs": "Indická kuchyně",
+        "pl": "Kuchnia indyjska",
+        "el": "Ινδική κουζίνα",
+        "tr": "Hint mutfağı",
+        "nl": "Indiase keuken",
+        "da": "Indisk køkken",
+        "nb": "Indisk mat",
+        "sv": "Indiskt kök",
+        "fi": "Intialainen keittiö"
+      },
+      "symbol": "leaf.fill",
+      "address": "633 D St NW, Washington, DC 20004",
+      "latitude": 38.894978,
+      "longitude": -77.0213706,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "high",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "팔락 차트는 바삭하게 튀긴 어린 시금치에 요거트를 얹어, 혀에서 녹아내린다.",
+          "요거트 · 토마토 · 적양파를 얹어 가볍고 싱그러우며 톡 쏜다.",
+          "빵, 특히 난이 뛰어나다."
+        ],
+        "en": [
+          "The palak chaat is crisp baby spinach dressed with yogurt that melts on the tongue.",
+          "With yogurt, tomato and red onion on top, it is airy, garden-fresh and zippy.",
+          "The breads, especially the naan, are outstanding."
+        ],
+        "ja": [
+          "パラクチャートはカリッと揚げたベビーほうれん草にヨーグルトをかけたもので、舌の上でとろける。",
+          "ヨーグルト、トマト、赤玉ねぎをのせて、軽やかで瑞々しく、ぴりっと冴える。",
+          "パン類、特にナンが抜きん出ている。"
+        ],
+        "zh-Hans": [
+          "脆菠菜恰特是炸得酥脆的嫩菠菜淋上酸奶，入口即化。",
+          "上面铺着酸奶、番茄和红洋葱，轻盈、清新又爽口。",
+          "饼类尤其是馕饼十分出色。"
+        ],
+        "zh-Hant": [
+          "脆菠菜恰特是炸得酥脆的嫩菠菜淋上優格，入口即化。",
+          "上面鋪著優格、番茄和紅洋蔥，輕盈、清新又爽口。",
+          "餅類尤其是烤餅十分出色。"
+        ],
+        "th": [
+          "ปาลักชาทคือผักโขมอ่อนทอดกรอบราดโยเกิร์ต ละลายบนลิ้น",
+          "ราดโยเกิร์ต มะเขือเทศ และหอมแดง ทำให้เบา สดชื่น และจี๊ดจ๊าด",
+          "ขนมปังโดยเฉพาะนานโดดเด่นมาก"
+        ],
+        "vi": [
+          "Palak chaat là rau bina non chiên giòn rưới sữa chua, tan trên đầu lưỡi.",
+          "Phủ sữa chua, cà chua và hành tím, món này nhẹ, tươi mát và đậm vị.",
+          "Các loại bánh mì, nhất là naan, rất xuất sắc."
+        ],
+        "id": [
+          "Palak chaat berupa bayam muda renyah bersiram yogurt yang lumer di lidah.",
+          "Dengan yogurt, tomat, dan bawang merah di atasnya, rasanya ringan, segar, dan menggigit.",
+          "Rotinya, terutama naan, luar biasa."
+        ],
+        "es": [
+          "El palak chaat son hojas tiernas de espinaca crujientes aliñadas con yogur que se deshacen en la lengua.",
+          "Con yogur, tomate y cebolla roja por encima, resulta aéreo, fresco de huerta y chispeante.",
+          "Los panes, sobre todo el naan, son sobresalientes."
+        ],
+        "fr": [
+          "Le palak chaat, ce sont de jeunes pousses d'épinard croustillantes nappées de yaourt, qui fondent sur la langue.",
+          "Avec yaourt, tomate et oignon rouge par-dessus, il est aérien, frais comme le potager et vif.",
+          "Les pains, surtout le naan, sont remarquables."
+        ],
+        "it": [
+          "Il palak chaat è spinacino croccante condito con yogurt che si scioglie sulla lingua.",
+          "Con yogurt, pomodoro e cipolla rossa sopra, è arioso, fresco d'orto e vivace.",
+          "I pani, soprattutto il naan, sono eccellenti."
+        ],
+        "pt-BR": [
+          "O palak chaat é espinafre baby crocante com iogurte, que derrete na língua.",
+          "Com iogurte, tomate e cebola roxa por cima, fica leve, fresco e vibrante.",
+          "Os pães, especialmente o naan, são excelentes."
+        ],
+        "de": [
+          "Palak Chaat ist knuspriger Babyspinat mit Joghurt, der auf der Zunge zergeht.",
+          "Mit Joghurt, Tomate und roten Zwiebeln obenauf ist er luftig, gartenfrisch und spritzig.",
+          "Die Brote, besonders das Naan, sind hervorragend."
+        ],
+        "ru": [
+          "Палак-чаат — хрустящий молодой шпинат под йогуртом, тающий на языке.",
+          "С йогуртом, томатом и красным луком сверху он воздушный, свежий и бодрящий.",
+          "Лепёшки, особенно наан, превосходны."
+        ],
+        "cs": [
+          "Palak chaat je křupavý baby špenát s jogurtem, který se rozplývá na jazyku.",
+          "S jogurtem, rajčaty a červenou cibulí navrchu je vzdušný, svěží a říznutý.",
+          "Chleby, hlavně naan, jsou vynikající."
+        ],
+        "pl": [
+          "Palak chaat to chrupiący młody szpinak z jogurtem, który rozpływa się na języku.",
+          "Z jogurtem, pomidorem i czerwoną cebulą na wierzchu jest lekki, świeży i pikantny.",
+          "Pieczywo, zwłaszcza naan, jest znakomite."
+        ],
+        "el": [
+          "Το παλάκ τσαάτ είναι τραγανό σπανάκι με γιαούρτι που λιώνει στη γλώσσα.",
+          "Με γιαούρτι, ντομάτα και κόκκινο κρεμμύδι από πάνω είναι αέρινο, φρέσκο και ζωηρό.",
+          "Τα ψωμιά, ειδικά το νάαν, είναι εξαιρετικά."
+        ],
+        "tr": [
+          "Palak chaat, yoğurtlu çıtır taze ıspanaktır ve dilde erir.",
+          "Üstündeki yoğurt, domates ve kırmızı soğanla hafif, taze ve canlıdır.",
+          "Ekmekler, özellikle naan, olağanüstü."
+        ],
+        "nl": [
+          "Palak chaat is krokante jonge spinazie met yoghurt die op de tong smelt.",
+          "Met yoghurt, tomaat en rode ui erop is het luchtig, tuinvers en pittig.",
+          "De broden, vooral de naan, zijn uitstekend."
+        ],
+        "da": [
+          "Palak chaat er sprød babyspinat med yoghurt, der smelter på tungen.",
+          "Med yoghurt, tomat og rødløg på toppen er den luftig, havefrisk og frisk i smagen.",
+          "Brødene, især naan, er fremragende."
+        ],
+        "nb": [
+          "Palak chaat er sprø babyspinat med yoghurt som smelter på tungen.",
+          "Med yoghurt, tomat og rødløk på toppen er den luftig, hagefrisk og frisk i smaken.",
+          "Brødene, særlig naan, er fremragende."
+        ],
+        "sv": [
+          "Palak chaat är krispig babyspenat med yoghurt som smälter på tungan.",
+          "Med yoghurt, tomat och rödlök ovanpå är den luftig, trädgårdsfräsch och pigg.",
+          "Bröden, särskilt naan, är enastående."
+        ],
+        "fi": [
+          "Palak chaat on rapeaa pinaatinlehteä jogurtilla, ja se sulaa kielelle.",
+          "Jogurtin, tomaatin ja punasipulin kanssa se on ilmava, puutarhatuore ja raikas.",
+          "Leivät, etenkin naan, ovat erinomaisia."
+        ]
+      },
+      "signature": {
+        "ko": "팔락 차트(바삭한 시금치)",
+        "en": "Palak chaat",
+        "ja": "パラクチャート（揚げほうれん草）",
+        "zh-Hans": "脆菠菜恰特（palak chaat）",
+        "zh-Hant": "脆菠菜恰特（palak chaat）",
+        "th": "ปาลักชาท (ผักโขมทอดกรอบ)",
+        "vi": "Palak chaat (rau bina giòn)",
+        "id": "Palak chaat (bayam renyah)",
+        "es": "Palak chaat (espinacas crujientes)",
+        "fr": "Palak chaat (épinards croustillants)",
+        "it": "Palak chaat (spinaci croccanti)",
+        "pt-BR": "Palak chaat (espinafre crocante)",
+        "de": "Palak Chaat (knuspriger Spinat)",
+        "ru": "Палак-чаат (хрустящий шпинат)",
+        "cs": "Palak chaat (křupavý špenát)",
+        "pl": "Palak chaat (chrupiący szpinak)",
+        "el": "Παλάκ τσαάτ (τραγανό σπανάκι)",
+        "tr": "Palak chaat (çıtır ıspanak)",
+        "nl": "Palak chaat (krokante spinazie)",
+        "da": "Palak chaat (sprød spinat)",
+        "nb": "Palak chaat (sprø spinat)",
+        "sv": "Palak chaat (krispig spenat)",
+        "fi": "Palak chaat (rapea pinaatti)"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/washington-dc/reviews/rasika",
+        "https://www.timeout.com/washington-dc/restaurants/rasika",
+        "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/rasika"
+      ]
+    },
+    {
+      "id": "washington-dc-thip-khao",
+      "language": "en",
+      "name": {
+        "en": "Thip Khao",
+        "ko": "팁카오"
+      },
+      "city": {
+        "ko": "워싱턴 D.C.",
+        "en": "Washington, D.C.",
+        "ja": "ワシントンD.C.",
+        "zh-Hans": "华盛顿特区",
+        "zh-Hant": "華盛頓特區",
+        "th": "วอชิงตัน ดี.ซี.",
+        "vi": "Washington, D.C.",
+        "id": "Washington, D.C.",
+        "es": "Washington D. C.",
+        "fr": "Washington",
+        "it": "Washington",
+        "pt-BR": "Washington, D.C.",
+        "de": "Washington, D.C.",
+        "ru": "Вашингтон",
+        "cs": "Washington, D.C.",
+        "pl": "Waszyngton",
+        "el": "Ουάσινγκτον",
+        "tr": "Washington, D.C.",
+        "nl": "Washington D.C.",
+        "da": "Washington, D.C.",
+        "nb": "Washington, D.C.",
+        "sv": "Washington, D.C.",
+        "fi": "Washington, D.C."
+      },
+      "cuisine": {
+        "ko": "라오스 요리",
+        "en": "Lao",
+        "ja": "ラオス料理",
+        "zh-Hans": "老挝菜",
+        "zh-Hant": "寮國菜",
+        "th": "อาหารลาว",
+        "vi": "Món Lào",
+        "id": "Masakan Laos",
+        "es": "Cocina laosiana",
+        "fr": "Cuisine laotienne",
+        "it": "Cucina laotiana",
+        "pt-BR": "Culinária laosiana",
+        "de": "Laotische Küche",
+        "ru": "Лаосская кухня",
+        "cs": "Laoská kuchyně",
+        "pl": "Kuchnia laotańska",
+        "el": "Λαοτινή κουζίνα",
+        "tr": "Laos mutfağı",
+        "nl": "Laotiaanse keuken",
+        "da": "Laotisk køkken",
+        "nb": "Laotisk mat",
+        "sv": "Laotiskt kök",
+        "fi": "Laosilainen keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "3462 14th St NW, Washington, DC 20010",
+      "latitude": 38.9329066,
+      "longitude": -77.0330142,
+      "family": "basic",
+      "depth": 4.0,
+      "kick": 5.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "personality",
+      "notes": {
+        "ko": [
+          "냄카오는 바삭한 코코넛 밥에 고수 · 라임 · 땅콩 · 쪽파를 듬뿍 얹은 샐러드다.",
+          "탐묵홍(파파야 샐러드)은 삭힌 생선 냄새가 네 테이블 떨어진 곳에서도 날 만큼 강렬하다.",
+          "레몬그라스와 바질을 넣은 붉은 코코넛 커리는 맵고 고소하며, 소스가 크리미하고 진하다."
+        ],
+        "en": [
+          "The naem khao is a pile of crispy coconut rice covered in cilantro, lime, peanuts and scallions.",
+          "The tam muk houng papaya salad has a fermented fishy aroma you can smell from four tables away.",
+          "The red coconut curry with lemongrass and basil tastes spicy and nutty, with a creamy, rich sauce."
+        ],
+        "ja": [
+          "ネームカオは、カリカリのココナッツライスにパクチー、ライム、ピーナッツ、青ねぎをたっぷりのせたサラダだ。",
+          "タムムックフン（パパイヤサラダ）は、4つ先のテーブルまで届くほど発酵した魚の香りが強い。",
+          "レモングラスとバジルの赤いココナッツカレーは、辛くて香ばしく、ソースはクリーミーで濃厚だ。"
+        ],
+        "zh-Hans": [
+          "炸米沙拉是一堆酥脆的椰香米饭，铺满香菜、青柠、花生和葱。",
+          "老挝青木瓜沙拉的发酵鱼香浓烈，隔着四张桌子都闻得到。",
+          "加了香茅和罗勒的红椰子咖喱又辣又带坚果香，酱汁浓郁顺滑。"
+        ],
+        "zh-Hant": [
+          "炸米沙拉是一堆酥脆的椰香米飯，鋪滿香菜、青檸、花生和蔥。",
+          "寮國青木瓜沙拉的發酵魚香濃烈，隔著四張桌子都聞得到。",
+          "加了香茅和羅勒的紅椰子咖哩又辣又帶堅果香，醬汁濃郁滑順。"
+        ],
+        "th": [
+          "แหนมข้าวทอดคือข้าวมะพร้าวทอดกรอบโรยผักชี มะนาว ถั่วลิสง และต้นหอม",
+          "ตำหมากหุ่งมีกลิ่นปลาร้าแรงจนได้กลิ่นจากโต๊ะที่ห่างไปสี่ตัว",
+          "แกงแดงกะทิใส่ตะไคร้และโหระพาเผ็ดและหอมมัน น้ำแกงข้นครีมมี่"
+        ],
+        "vi": [
+          "Naem khao là đĩa cơm dừa chiên giòn phủ ngò, chanh, đậu phộng và hành lá.",
+          "Gỏi đu đủ tam muk houng có mùi cá lên men nồng tới mức cách bốn bàn vẫn ngửi thấy.",
+          "Cà ri dừa đỏ với sả và húng quế cay, bùi, nước sốt béo ngậy sánh mịn."
+        ],
+        "id": [
+          "Naem khao berupa tumpukan nasi kelapa renyah bertabur ketumbar, jeruk nipis, kacang, dan daun bawang.",
+          "Salad pepaya tam muk houng beraroma ikan fermentasi yang tercium dari empat meja jauhnya.",
+          "Kari santan merah dengan serai dan kemangi terasa pedas dan gurih kacang, dengan kuah creamy yang kental."
+        ],
+        "es": [
+          "El naem khao es un montón de arroz de coco crujiente cubierto de cilantro, lima, cacahuetes y cebolleta.",
+          "La ensalada de papaya tam muk houng tiene un aroma de pescado fermentado que se huele a cuatro mesas.",
+          "El curry rojo de coco con hierba limón y albahaca es picante y con notas a fruto seco, de salsa cremosa y rica."
+        ],
+        "fr": [
+          "Le naem khao est un tas de riz croustillant à la noix de coco couvert de coriandre, citron vert, cacahuètes et oignons verts.",
+          "La salade de papaye tam muk houng dégage une odeur de poisson fermenté qu'on sent à quatre tables de distance.",
+          "Le curry rouge à la noix de coco, citronnelle et basilic, est épicé et noisetté, avec une sauce crémeuse et riche."
+        ],
+        "it": [
+          "Il naem khao è un mucchio di riso al cocco croccante coperto di coriandolo, lime, arachidi e cipollotto.",
+          "L'insalata di papaya tam muk houng ha un aroma di pesce fermentato che si sente a quattro tavoli di distanza.",
+          "Il curry rosso al cocco con citronella e basilico è piccante e nocciolato, con una salsa cremosa e ricca."
+        ],
+        "pt-BR": [
+          "O naem khao é um monte de arroz de coco crocante coberto de coentro, limão, amendoim e cebolinha.",
+          "A salada de mamão tam muk houng tem um aroma de peixe fermentado que se sente a quatro mesas de distância.",
+          "O curry vermelho de coco com capim-limão e manjericão é picante e amendoado, com molho cremoso e encorpado."
+        ],
+        "de": [
+          "Naem Khao ist ein Berg knusprigen Kokosreises mit Koriander, Limette, Erdnüssen und Frühlingszwiebeln.",
+          "Der Papayasalat Tam Muk Houng riecht so stark nach fermentiertem Fisch, dass man es vier Tische weiter merkt.",
+          "Das rote Kokoscurry mit Zitronengras und Basilikum ist scharf und nussig, mit cremiger, reichhaltiger Soße."
+        ],
+        "ru": [
+          "Нэм-кхао — горка хрустящего кокосового риса с кинзой, лаймом, арахисом и зелёным луком.",
+          "Салат из папайи там-мук-хунг пахнет ферментированной рыбой так, что слышно за четыре стола.",
+          "Красное кокосовое карри с лемонграссом и базиликом острое, с ореховыми нотами и густым сливочным соусом."
+        ],
+        "cs": [
+          "Naem khao je hromada křupavé kokosové rýže s koriandrem, limetkou, arašídy a jarní cibulkou.",
+          "Papájový salát tam muk houng voní fermentovanou rybou tak, že ji ucítíte i o čtyři stoly dál.",
+          "Červené kokosové kari s citronovou trávou a bazalkou je pálivé a oříškové, s krémovou, bohatou omáčkou."
+        ],
+        "pl": [
+          "Naem khao to góra chrupiącego ryżu kokosowego z kolendrą, limonką, orzeszkami i dymką.",
+          "Sałatka z papai tam muk houng pachnie sfermentowaną rybą tak, że czuć to cztery stoliki dalej.",
+          "Czerwone curry kokosowe z trawą cytrynową i bazylią jest pikantne i orzechowe, z kremowym, bogatym sosem."
+        ],
+        "el": [
+          "Το ναεμ κάο είναι σωρός τραγανό ρύζι καρύδας με κόλιανδρο, λάιμ, φιστίκια και φρέσκο κρεμμυδάκι.",
+          "Η σαλάτα παπάγιας ταμ μουκ χουνγκ έχει άρωμα ζυμωμένου ψαριού που μυρίζει από τέσσερα τραπέζια μακριά.",
+          "Το κόκκινο κάρι καρύδας με λεμονόχορτο και βασιλικό είναι καυτερό με γεύση ξηρών καρπών και κρεμώδη, πλούσια σάλτσα."
+        ],
+        "tr": [
+          "Naem khao; kişniş, misket limonu, yer fıstığı ve taze soğanla kaplı bir yığın çıtır hindistancevizli pirinçtir.",
+          "Tam muk houng papaya salatasının fermente balık kokusu dört masa öteden duyulur.",
+          "Limon otu ve fesleğenli kırmızı hindistancevizi körisi acı ve fındıksı; sosu kremamsı ve zengin."
+        ],
+        "nl": [
+          "Naem khao is een berg krokante kokosrijst met koriander, limoen, pinda's en lente-ui.",
+          "De papajasalade tam muk houng ruikt zo naar gefermenteerde vis dat je het vier tafels verderop merkt.",
+          "De rode kokoscurry met citroengras en basilicum is pittig en nootachtig, met een romige, rijke saus."
+        ],
+        "da": [
+          "Naem khao er en bunke sprøde kokosris med koriander, lime, peanuts og forårsløg.",
+          "Papayasalaten tam muk houng dufter af fermenteret fisk, så man kan lugte den fire borde væk.",
+          "Den røde kokoskarry med citrongræs og basilikum er stærk og nøddeagtig med en cremet, fyldig sovs."
+        ],
+        "nb": [
+          "Naem khao er en haug sprø kokosris med koriander, lime, peanøtter og vårløk.",
+          "Papayasalaten tam muk houng lukter fermentert fisk så kraftig at du kjenner det fire bord unna.",
+          "Den røde kokoskarrien med sitrongress og basilikum er sterk og nøtteaktig med en kremet, fyldig saus."
+        ],
+        "sv": [
+          "Naem khao är en hög krispigt kokosris med koriander, lime, jordnötter och salladslök.",
+          "Papayasalladen tam muk houng doftar fermenterad fisk så att det känns fyra bord bort.",
+          "Den röda kokoscurryn med citrongräs och basilika är het och nötig, med en krämig, fyllig sås."
+        ],
+        "fi": [
+          "Naem khao on kasa rapeaa kookosriisiä korianterin, limetin, maapähkinöiden ja kevätsipulin kera.",
+          "Tam muk houng -papaijasalaatti tuoksuu fermentoidulta kalalta niin, että sen haistaa neljän pöydän päähän.",
+          "Punainen kookoscurry sitruunaruohon ja basilikan kera on tulinen ja pähkinäinen, ja kastike on kermainen ja täyteläinen."
+        ]
+      },
+      "signature": {
+        "ko": "냄카오(바삭한 쌀 샐러드)",
+        "en": "Naem khao (crispy rice salad)",
+        "ja": "ネームカオ（揚げ米のサラダ）",
+        "zh-Hans": "炸米沙拉（naem khao）",
+        "zh-Hant": "炸米沙拉（naem khao）",
+        "th": "แหนมข้าวทอด",
+        "vi": "Naem khao (gỏi cơm chiên giòn)",
+        "id": "Naem khao (salad nasi renyah)",
+        "es": "Naem khao (ensalada de arroz crujiente)",
+        "fr": "Naem khao (salade de riz croustillant)",
+        "it": "Naem khao (insalata di riso croccante)",
+        "pt-BR": "Naem khao (salada de arroz crocante)",
+        "de": "Naem Khao (knuspriger Reissalat)",
+        "ru": "Нэм-кхао (салат из хрустящего риса)",
+        "cs": "Naem khao (salát z křupavé rýže)",
+        "pl": "Naem khao (sałatka z chrupiącego ryżu)",
+        "el": "Ναεμ κάο (σαλάτα τραγανού ρυζιού)",
+        "tr": "Naem khao (çıtır pirinç salatası)",
+        "nl": "Naem khao (salade van krokante rijst)",
+        "da": "Naem khao (salat af sprøde ris)",
+        "nb": "Naem khao (salat av sprø ris)",
+        "sv": "Naem khao (sallad på krispigt ris)",
+        "fi": "Naem khao (rapea riisisalaatti)"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/washington-dc/reviews/thip-khao",
+        "https://guide.michelin.com/us/en/district-of-columbia/washington-dc/restaurant/thip-khao"
+      ]
+    }
+  ]
+}

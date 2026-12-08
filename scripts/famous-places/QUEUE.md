@@ -151,7 +151,7 @@
 - [x] 더블린 (dublin) — 2026-12-05 · 7곳
 - [x] 보스턴 (boston) — 2026-12-05 · 6곳
 - [x] 시애틀 (seattle) — 2026-12-05 · 9곳
-- [ ] 워싱턴 (washington-dc)
+- [ ] 워싱턴 (washington-dc) — 진행 중 2026-12-08 · 4곳
 - [ ] 마이애미 (miami)
 - [ ] 오스틴 (austin)
 - [ ] 휴스턴 (houston)
