@@ -9,12 +9,14 @@
 import SwiftUI
 import SwiftData
 import MapKit
+import LeeoKit
 
 /// 취향 탭의 한 칸: 불러온 도시에서 가까운 다섯 곳 · '모두 보기' · '도시 고르기'.
 struct FamousPlacesSection: View {
     /// 나의 입맛. 모르면 맛을 적는 법을 한 줄로 말한다.
     let me: TastePoint?
     @State private var opened: FamousPlace?
+    @State private var tipping = false
     @State private var store = FamousStore.shared
 
     var body: some View {
@@ -38,12 +40,14 @@ struct FamousPlacesSection: View {
             NavigationLink { FamousCitiesList() } label: {
                 Text("도시 고르기", comment: "Famous restaurants: choose which cities to load")
             }
+            Button("식당 제보하기") { tipping = true }
         } header: {
             Text("입맛이 비슷한 검증된 식당", comment: "Section: famous restaurants whose taste is close to mine")
         } footer: {
             Text("오래 인정받고, 광고가 아닌 평이 두 곳 넘게 있고, 지금 문을 연 집만 골랐어요. 맛 설명은 그 평에 나온 말로만 새로 썼어요.", comment: "Footer: how famous restaurant notes were made")
         }
         .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
+        .sheet(isPresented: $tipping) { FamousTipView() }
         .task { await store.refreshIndex() }
     }
 }
@@ -165,6 +169,7 @@ struct FamousPlacesList: View {
 struct FamousCitiesList: View {
     @State private var store = FamousStore.shared
     @State private var failed = false
+    @State private var tipping = false
 
     private var cities: [FamousCity] {
         store.cities.sorted { $0.displayName.localizedStandardCompare($1.displayName) == .orderedAscending }
@@ -196,10 +201,14 @@ struct FamousCitiesList: View {
                     .buttonStyle(.plain)
                 }
             } footer: {
-                Text("불러온 도시의 검증된 식당만 지도와 목록에 보여요. 지도를 그 도시로 옮기거나 그 도시에 저장한 식당이 있으면 저절로 불러와요.",
-                     comment: "Footer: how famous restaurants are loaded per city")
+                Text("모든 도시의 검증된 식당이 앱에 들어 있어요. 눌러서 도시를 끄고 켤 수 있어요.",
+                     comment: "Footer: every city is in the app; tap to turn a city off or on")
+            }
+            Section {
+                Button("식당 제보하기") { tipping = true }
             }
         }
+        .sheet(isPresented: $tipping) { FamousTipView() }
         .overlay {
             if store.cities.isEmpty {
                 ContentUnavailableView {
@@ -279,6 +288,7 @@ struct FamousPlaceSheet: View {
     @State private var paywallFeature: RestaurantFeature?
     @State private var notice: String?
     @State private var isSaving = false
+    @State private var reporting = false
 
     var body: some View {
         NavigationStack {
@@ -319,7 +329,12 @@ struct FamousPlaceSheet: View {
                 } footer: {
                     Text("오래 인정받고, 광고가 아닌 평이 두 곳 넘게 있고, 지금 문을 연 집만 골랐어요. 맛 설명은 그 평에 나온 말로만 새로 썼어요.", comment: "Footer: how famous restaurant notes were made")
                 }
+
+                Section {
+                    Button("정보가 틀렸어요") { reporting = true }
+                }
             }
+            .sheet(isPresented: $reporting) { FamousTipView(about: place) }
             .navigationTitle(Text(verbatim: place.displayName))
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -377,5 +392,94 @@ struct FamousPlaceSheet: View {
         request.naturalLanguageQuery = "\(place.name.values[place.language ?? "en"] ?? place.displayName) \(place.address)"
         let item = try? await MKLocalSearch(request: request).start().mapItems.first
         return item?.placemark.coordinate
+    }
+}
+
+/// 식당 제보 — 실리지 않은 집을 알려 주거나, 실린 집의 틀린 정보를 알려 준다.
+/// 개발자의 피드백 창구(LeeoKit 허브)로 간다. 받은 제보도 같은 검증 기준(GUIDE.md)을 거쳐야 실린다.
+/// 요금제로 막지 않는다 — 쓰는 사람이 자료를 함께 채우는 길이라 누구나 보낼 수 있어야 한다.
+struct FamousTipView: View {
+    /// 고칠 집. 없으면 새 집 제보.
+    var about: FamousPlace? = nil
+    @Environment(\.dismiss) private var dismiss
+    @State private var name = ""
+    @State private var city = ""
+    @State private var reason = ""
+    @State private var link = ""
+    @State private var isSending = false
+    @State private var notice: String?
+    @State private var sent = false
+
+    private func clean(_ text: String) -> String { text.trimmingCharacters(in: .whitespacesAndNewlines) }
+
+    private var canSend: Bool {
+        guard !isSending else { return false }
+        return about == nil ? !clean(name).isEmpty && !clean(city).isEmpty : !clean(reason).isEmpty
+    }
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                if let about {
+                    Section { Text(verbatim: about.displayName).font(.headline) }
+                    Section("무엇이 틀렸나요?") {
+                        TextField("예) 문을 닫았어요, 주소가 바뀌었어요", text: $reason, axis: .vertical)
+                            .lineLimit(3...6)
+                    }
+                } else {
+                    Section {
+                        TextField("식당 이름", text: $name)
+                        TextField("도시", text: $city)
+                    }
+                    Section("왜 믿을 만한 집인가요?") {
+                        TextField("예) 1970년부터 한자리, 백년가게", text: $reason, axis: .vertical)
+                            .lineLimit(2...5)
+                    }
+                }
+                Section {
+                    TextField("기사 · 미쉐린 · 관광청 페이지 주소", text: $link)
+                        .textContentType(.URL)
+                        .autocorrectionDisabled()
+                        #if os(iOS)
+                        .keyboardType(.URL)
+                        .textInputAutocapitalization(.never)
+                        #endif
+                } header: {
+                    Text("근거 링크")
+                } footer: {
+                    Text("제보는 개발자에게 바로 가요. 오래 인정받았는지, 광고가 아닌 평이 있는지, 지금 문을 열었는지 확인한 뒤에 실어요.")
+                }
+            }
+            .navigationTitle(about == nil ? Text("식당 제보하기") : Text("정보가 틀렸어요"))
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("취소") { dismiss() }
+                }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("보내기") { Task { await send() } }
+                        .disabled(!canSend)
+                }
+            }
+            .alert(Text(verbatim: notice ?? ""), isPresented: Binding(get: { notice != nil }, set: { if !$0 { notice = nil } })) {
+                Button("확인", role: .cancel) { if sent { dismiss() } }
+            }
+        }
+    }
+
+    /// 받는 쪽(개발자)이 한눈에 알아보게 첫 줄에 무엇인지 적는다. 이 글은 개발자만 읽는다.
+    private func send() async {
+        isSending = true
+        defer { isSending = false }
+        let head = about.map { "[식당 정보 고침] \($0.id) · \($0.displayName)" } ?? "[식당 제보] \(clean(name)) · \(clean(city))"
+        let message = [head, clean(reason), clean(link)].filter { !$0.isEmpty }.joined(separator: "\n")
+        do {
+            try await LeeoFeedbackService(spec: RestaurantMapSpec.self)
+                .submit(type: LeeoFeedbackType.other.rawValue, message: message,
+                        deviceInfo: LeeoFeedbackService.baseDeviceInfo())
+            sent = true
+            notice = String(localized: "고마워요! 확인한 뒤에 실을게요.")
+        } catch {
+            notice = String(localized: "보내지 못했어요. iCloud에 로그인했는지 확인해 주세요.")
+        }
     }
 }

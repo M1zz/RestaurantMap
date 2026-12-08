@@ -7,9 +7,9 @@
 //
 //  맛 지도의 같은 두 축(진하기 · 자극, 1~5)으로 매겨 두어, 내 입맛 점(`TastePoint.mine`)과 가까운 집부터 보여 준다.
 //
-//  자료는 앱에 싣지 않는다 — 도시마다 JSON 하나가 GitHub Pages 에 있고(`docs/famous/<도시>.json`, 목록은 index.json),
-//  지도가 그 도시에 가거나 내 식당이 있는 도시만 내려받아 둔다(`FamousStore`). 한국 사람이 상하이 맛집까지 들고 있을 까닭이 없다.
-//  앱에 실린 것은 첫 실행 때 보여 줄 맛보기뿐(`Resources/FamousPlaces/famous-starter.json`, 도시마다 한 곳).
+//  모든 도시가 앱에 실려 있다(`Resources/FamousPlaces/famous-<도시>.json`, 목록은 famous-index.json) — 처음부터,
+//  연결이 없어도 다 보인다. 원본은 GitHub Pages(`docs/famous/`)이고 build_index.py 가 앱에 실을 사본을 함께 만든다.
+//  앱은 원본 목록을 여섯 시간마다 보고 바뀐 도시 · 새 도시만 받아 덮는다(`FamousStore`).
 //  자료를 만드는 법: scripts/famous-places/GUIDE.md
 //
 
@@ -96,22 +96,12 @@ extension FamousPlace {
     }
 }
 
-/// 앱에 실린 맛보기 — 첫 실행(온보딩)에서 네트워크 없이도 보여 줄 것.
+/// 첫 실행(온보딩)에서 보여 줄 몇 곳 — 앱에 실린 자료에서 고르므로 연결이 없어도 된다.
+@MainActor
 enum FamousPlaces {
-    private struct File: Decodable { let places: [FamousPlace] }
-
-    static let starter: [FamousPlace] = {
-        let urls = Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: nil)?
-            .filter { $0.lastPathComponent.hasPrefix("famous-") } ?? []
-        return urls.flatMap { url -> [FamousPlace] in
-            guard let data = try? Data(contentsOf: url), let file = try? JSONDecoder().decode(File.self, from: data) else { return [] }
-            return file.places
-        }
-    }()
-
-    /// 맛보기에서 가까운 집부터, 한 도시에서 하나씩. 내 언어권 도시를 먼저 세운다.
+    /// 가까운 집부터, 한 도시에서 하나씩. 내 언어권 도시를 먼저 세운다.
     static func nearest(to me: TastePoint, distinctCities count: Int) -> [FamousPlace] {
-        let sorted = starter.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
+        let sorted = FamousStore.shared.nearest(to: me)
         let mine = sorted.filter { $0.language == FamousPlace.appLanguage }
         var seen = Set<String>()
         return (mine + sorted).filter { seen.insert($0.cityKey).inserted }.prefix(count).map { $0 }
@@ -171,8 +161,8 @@ struct CountryPicks: Identifiable {
     }
 }
 
-/// 도시별 유명 식당을 필요할 때 내려받아 기기에 둔다.
-/// 불러오는 때: 지도가 그 도시 가까이 갔을 때, 내가 저장한 식당이 그 도시에 있을 때, 도시 목록에서 직접 골랐을 때.
+/// 도시별 검증된 식당. 앱에 실린 자료로 시작하고, 원본이 바뀐 도시 · 새로 생긴 도시만 받아 기기에 둔다.
+/// 도시 목록에서 끈 도시는 보이지 않는다(다시 켜면 돌아온다).
 @MainActor
 @Observable
 final class FamousStore {
@@ -213,18 +203,34 @@ final class FamousStore {
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         stamps = UserDefaults.standard.dictionary(forKey: Self.stampsKey) as? [String: String] ?? [:]
         hidden = Set(UserDefaults.standard.stringArray(forKey: Self.hiddenKey) ?? [])
+        let shipped = Self.shipped("index").flatMap { try? JSONDecoder().decode(Index.self, from: $0) }?.cities ?? []
         if let data = try? Data(contentsOf: file("index")), let index = try? JSONDecoder().decode(Index.self, from: data) {
             cities = index.cities
+        } else {
+            cities = shipped
         }
+        // 받아 둔 것이 먼저, 없으면 앱에 실린 것
         for slug in stamps.keys {
             if let data = try? Data(contentsOf: file(slug)), let decoded = try? JSONDecoder().decode(File.self, from: data) {
                 loaded[slug] = decoded.places
             }
         }
+        for city in shipped where loaded[city.slug] == nil && !hidden.contains(city.slug) {
+            if let data = Self.shipped(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) {
+                loaded[city.slug] = decoded.places
+                stamps[city.slug] = city.updated
+            }
+        }
         places = loaded.values.flatMap { $0 }
-        if let data = try? Data(contentsOf: file("picks")), let decoded = try? JSONDecoder().decode(Picks.self, from: data) {
+        if let data = (try? Data(contentsOf: file("picks"))) ?? Self.shipped("picks"),
+           let decoded = try? JSONDecoder().decode(Picks.self, from: data) {
             picks = decoded.places
         }
+    }
+
+    /// 앱에 실린 자료 (`Resources/FamousPlaces/famous-<이름>.json`).
+    private static func shipped(_ name: String) -> Data? {
+        Bundle.main.url(forResource: "famous-\(name)", withExtension: "json").flatMap { try? Data(contentsOf: $0) }
     }
 
     private func file(_ name: String) -> URL { folder.appendingPathComponent("\(name).json") }
@@ -273,7 +279,10 @@ final class FamousStore {
             try? data.write(to: file("picks"), options: .atomic)
             picks = decoded.places
         }
-        for city in index.cities where loaded[city.slug] != nil && stamps[city.slug] != city.updated {
+        let slugs = Set(index.cities.map(\.slug))
+        loaded = loaded.filter { slugs.contains($0.key) }
+        places = loaded.values.flatMap { $0 }
+        for city in index.cities where !hidden.contains(city.slug) && stamps[city.slug] != city.updated {
             await load(city)
         }
     }
@@ -298,13 +307,18 @@ final class FamousStore {
         guard !loading.contains(city.slug) else { return false }
         loading.insert(city.slug)
         defer { loading.remove(city.slug) }
-        guard let data = await fetch(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) else {
+        if let data = await fetch(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) {
+            try? data.write(to: file(city.slug), options: .atomic)
+            loaded[city.slug] = decoded.places
+            stamps[city.slug] = city.updated
+        } else if let data = Self.shipped(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) {
+            // 연결이 없으면 앱에 실린 것으로 — 날짜를 비워 두어 다음에 새것을 받게 한다
+            loaded[city.slug] = decoded.places
+            stamps[city.slug] = ""
+        } else {
             failed.insert(city.slug)
             return false
         }
-        try? data.write(to: file(city.slug), options: .atomic)
-        loaded[city.slug] = decoded.places
-        stamps[city.slug] = city.updated
         hidden.remove(city.slug)
         save()
         return true

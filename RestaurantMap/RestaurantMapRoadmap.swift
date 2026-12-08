@@ -46,6 +46,9 @@ extension RestaurantMapSpec {
               title: NSLocalizedString("아이패드에서 지도와 목록을 함께", comment: "Roadmap item: iPad layout"),
               detail: NSLocalizedString("큰 지도 옆에 다녀온 식당을 두고, 목록에서 고르면 지도가 그 집으로 가요. 여행이나 약속 장소를 고를 때 좋아요.", comment: "Roadmap item detail: iPad layout")),
 
+        .init(id: "famous.tips", status: .building,
+              title: NSLocalizedString("검증된 식당 제보", comment: "Roadmap item: users can suggest restaurants or report wrong info"),
+              detail: NSLocalizedString("아는 노포나 틀린 정보를 알려 주시면 확인한 뒤 실어요.", comment: "Roadmap item detail: restaurant tips")),
         .init(id: "famous.country", status: .building,
               title: NSLocalizedString("나라별로 가볼 만한 곳", comment: "Roadmap item: famous restaurants per country that fit my gourmet profile"),
               detail: NSLocalizedString("맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 검증된 식당을 나라마다 골라 드려요.", comment: "Roadmap item detail: famous restaurants per country")),
