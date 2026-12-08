@@ -157,7 +157,7 @@
 - [ ] 휴스턴 (houston)
 - [ ] 포틀랜드 (portland)
 - [ ] 필라델피아 (philadelphia)
-- [ ] 호놀룰루 (honolulu)
+- [x] 호놀룰루 (honolulu) — 2026-12-08 · 3곳
 - [ ] 라스베이거스 (las-vegas)
 - [ ] 내슈빌 (nashville)
 - [ ] 찰스턴 (charleston)
