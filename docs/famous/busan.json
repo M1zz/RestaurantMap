@@ -1,7 +1,11 @@
 {
   "city": "busan",
   "country": "KR",
-  "researchedAt": "2026-12-02",
+  "researchedAt": "2026-12-08",
+  "center": {
+    "latitude": 35.1798,
+    "longitude": 129.075
+  },
   "places": [
     {
       "id": "busan-naeho-naengmyeon",
@@ -1035,6 +1039,819 @@
         "sv": "Busan",
         "fi": "Busan"
       }
+    },
+    {
+      "id": "busan-dongnae-halmae-pajeon",
+      "language": "ko",
+      "name": {
+        "ko": "동래할매파전",
+        "en": "Dongnae Halmae Pajeon"
+      },
+      "city": {
+        "ko": "부산",
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
+      },
+      "cuisine": {
+        "ko": "동래파전 (백년가게)",
+        "en": "Dongnae pajeon (Baeknyeon Gage heritage shop)",
+        "ja": "東莱パジョン（百年店舗認定）",
+        "zh-Hans": "东莱葱饼（百年老店认证）",
+        "zh-Hant": "東萊蔥餅（百年老店認證）",
+        "th": "พาจอนทงแน (ร้านเก่าแก่ร้อยปีที่รัฐรับรอง)",
+        "vi": "Bánh hành Dongnae (quán trăm năm được công nhận)",
+        "id": "Pajeon Dongnae (toko warisan Baeknyeon Gage)",
+        "es": "Pajeon de Dongnae (comercio centenario certificado)",
+        "fr": "Pajeon de Dongnae (commerce centenaire labellisé)",
+        "it": "Pajeon di Dongnae (bottega storica certificata)",
+        "pt-BR": "Pajeon de Dongnae (casa centenária certificada)",
+        "de": "Dongnae-Pajeon (staatlich anerkannter Traditionsbetrieb)",
+        "ru": "Пхаджон по-тоннэски (признанное «столетнее заведение»)",
+        "cs": "Pajeon z Dongnae (certifikovaný tradiční podnik)",
+        "pl": "Pajeon z Dongnae (certyfikowany lokal z tradycją)",
+        "el": "Πατζόν του Ντόνγκνε (πιστοποιημένο ιστορικό μαγαζί)",
+        "tr": "Dongnae pajeonu (devlet onaylı köklü dükkân)",
+        "nl": "Dongnae-pajeon (erkende traditiezaak)",
+        "da": "Dongnae-pajeon (statsanerkendt traditionsforretning)",
+        "nb": "Dongnae-pajeon (statlig godkjent tradisjonssted)",
+        "sv": "Dongnae-pajeon (statligt erkänd traditionskrog)",
+        "fi": "Dongnae-pajeon (valtion tunnustama perinneliike)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "부산 동래구 명륜로94번길 43-10",
+      "latitude": 35.2046451,
+      "longitude": 129.0838396,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "찹쌀 · 멥쌀가루로 만든 반죽을 쪽파 사이사이에 부어 가며 부친다.",
+          "바삭하지 않고 촉촉한 식감이 특징이다.",
+          "대합 · 새우 · 굴 · 홍합 같은 해물이 어우러져 깊은 맛을 낸다."
+        ],
+        "en": [
+          "A batter of glutinous and regular rice flour is poured between the scallions as the pancake cooks.",
+          "It is moist rather than crisp.",
+          "Clams, shrimp, oysters and mussels come together for a deep flavour."
+        ],
+        "ja": [
+          "もち米とうるち米の粉で作った生地を、ワケギの間に流し込みながら焼く。",
+          "カリッとではなく、しっとりした食感が特徴だ。",
+          "ハマグリ、エビ、カキ、ムール貝などの海鮮が合わさり、深い味わいになる。"
+        ],
+        "zh-Hans": [
+          "用糯米粉和粳米粉调成的面糊，一边浇进细葱之间一边煎。",
+          "口感不脆，而是湿润柔软。",
+          "文蛤、虾、牡蛎、贻贝等海鲜交融，味道醇厚。"
+        ],
+        "zh-Hant": [
+          "用糯米粉和粳米粉調成的麵糊，一邊澆進細蔥之間一邊煎。",
+          "口感不脆，而是濕潤柔軟。",
+          "文蛤、蝦、牡蠣、貽貝等海鮮交融，味道醇厚。"
+        ],
+        "th": [
+          "แป้งที่ทำจากแป้งข้าวเหนียวและแป้งข้าวเจ้าถูกราดลงระหว่างต้นหอมขณะทอด",
+          "เนื้อสัมผัสชุ่มนุ่ม ไม่กรอบ",
+          "หอยลาย กุ้ง หอยนางรม และหอยแมลงภู่ผสานกันให้รสชาติลึกซึ้ง"
+        ],
+        "vi": [
+          "Bột làm từ gạo nếp và gạo tẻ được rót vào giữa các cọng hành khi áp chảo.",
+          "Bánh không giòn mà ẩm mềm.",
+          "Nghêu, tôm, hàu và vẹm hòa quyện tạo vị đậm sâu."
+        ],
+        "id": [
+          "Adonan tepung ketan dan tepung beras dituang di sela-sela daun bawang sambil dimasak.",
+          "Teksturnya lembap, bukan renyah.",
+          "Kerang, udang, tiram, dan remis berpadu memberi rasa yang dalam."
+        ],
+        "es": [
+          "Una masa de harina de arroz glutinoso y arroz común se vierte entre las cebolletas mientras se cuaja.",
+          "Su textura es jugosa, no crujiente.",
+          "Almejas, gambas, ostras y mejillones se combinan en un sabor profundo."
+        ],
+        "fr": [
+          "Une pâte de farine de riz gluant et de riz ordinaire est versée entre les ciboules pendant la cuisson.",
+          "Sa texture est moelleuse plutôt que croustillante.",
+          "Palourdes, crevettes, huîtres et moules s'unissent en une saveur profonde."
+        ],
+        "it": [
+          "Una pastella di farina di riso glutinoso e riso comune viene versata tra i cipollotti durante la cottura.",
+          "La consistenza è morbida e umida, non croccante.",
+          "Vongole, gamberi, ostriche e cozze si fondono in un sapore profondo."
+        ],
+        "pt-BR": [
+          "Uma massa de farinha de arroz glutinoso e arroz comum é despejada entre as cebolinhas enquanto frita.",
+          "A textura é úmida, não crocante.",
+          "Mariscos, camarões, ostras e mexilhões se unem num sabor profundo."
+        ],
+        "de": [
+          "Ein Teig aus Klebreis- und normalem Reismehl wird beim Braten zwischen die Frühlingszwiebeln gegossen.",
+          "Er ist eher saftig als knusprig.",
+          "Venusmuscheln, Garnelen, Austern und Miesmuscheln ergeben einen tiefen Geschmack."
+        ],
+        "ru": [
+          "Тесто из клейкой и обычной рисовой муки подливают между стеблями лука прямо во время жарки.",
+          "Он не хрустящий, а влажный и мягкий.",
+          "Моллюски, креветки, устрицы и мидии вместе дают глубокий вкус."
+        ],
+        "cs": [
+          "Těsto z lepkavé a běžné rýžové mouky se při smažení lije mezi stonky jarní cibulky.",
+          "Není křupavá, ale vláčná.",
+          "Škeble, krevety, ústřice a slávky dohromady dávají hlubokou chuť."
+        ],
+        "pl": [
+          "Ciasto z mąki z ryżu kleistego i zwykłego wlewa się między dymkę w trakcie smażenia.",
+          "Jest raczej wilgotny niż chrupiący.",
+          "Małże, krewetki, ostrygi i omułki razem dają głęboki smak."
+        ],
+        "el": [
+          "Κουρκούτι από αλεύρι κολλώδους και κοινού ρυζιού χύνεται ανάμεσα στα κρεμμυδάκια καθώς ψήνεται.",
+          "Η υφή του είναι υγρή, όχι τραγανή.",
+          "Αχιβάδες, γαρίδες, στρείδια και μύδια δένουν σε βαθιά γεύση."
+        ],
+        "tr": [
+          "Yapışkan pirinç ve normal pirinç unundan hamur, pişerken taze soğanların arasına dökülür.",
+          "Çıtır değil, nemli bir dokusu vardır.",
+          "Midye, karides, istiridye ve deniz tarağı bir araya gelerek derin bir lezzet verir."
+        ],
+        "nl": [
+          "Beslag van kleefrijst- en gewoon rijstmeel wordt tijdens het bakken tussen de bosuitjes gegoten.",
+          "Hij is eerder smeuïg dan krokant.",
+          "Venusschelpen, garnalen, oesters en mosselen geven samen een diepe smaak."
+        ],
+        "da": [
+          "En dej af klæbrisris- og almindeligt rismel hældes ind mellem forårsløgene under stegningen.",
+          "Den er saftig snarere end sprød.",
+          "Muslinger, rejer, østers og blåmuslinger giver tilsammen en dyb smag."
+        ],
+        "nb": [
+          "En røre av klebris- og vanlig rismel helles mellom vårløkene mens den stekes.",
+          "Den er saftig heller enn sprø.",
+          "Skjell, reker, østers og blåskjell gir sammen en dyp smak."
+        ],
+        "sv": [
+          "En smet av klibbigt och vanligt rismjöl hälls mellan salladslökarna medan den steks.",
+          "Den är saftig snarare än krispig.",
+          "Musslor, räkor, ostron och blåmusslor ger tillsammans en djup smak."
+        ],
+        "fi": [
+          "Tahmeasta riisijauhoista ja tavallisesta riisijauhosta tehty taikina kaadetaan kevätsipulien väliin paistettaessa.",
+          "Se on pikemmin mehevä kuin rapea.",
+          "Simpukat, katkaravut, osterit ja sinisimpukat yhdessä antavat syvän maun."
+        ]
+      },
+      "signature": {
+        "ko": "동래파전",
+        "en": "Dongnae pajeon",
+        "ja": "東莱パジョン",
+        "zh-Hans": "东莱葱饼",
+        "zh-Hant": "東萊蔥餅",
+        "th": "พาจอนทงแน",
+        "vi": "Bánh hành Dongnae",
+        "id": "Pajeon Dongnae",
+        "es": "Pajeon de Dongnae",
+        "fr": "Pajeon de Dongnae",
+        "it": "Pajeon di Dongnae",
+        "pt-BR": "Pajeon de Dongnae",
+        "de": "Dongnae-Pajeon",
+        "ru": "Пхаджон по-тоннэски",
+        "cs": "Pajeon z Dongnae",
+        "pl": "Pajeon z Dongnae",
+        "el": "Πατζόν του Ντόνγκνε",
+        "tr": "Dongnae pajeonu",
+        "nl": "Dongnae-pajeon",
+        "da": "Dongnae-pajeon",
+        "nb": "Dongnae-pajeon",
+        "sv": "Dongnae-pajeon",
+        "fi": "Dongnae-pajeon"
+      },
+      "sources": [
+        "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20190228.22021008261",
+        "https://www.visitbusan.net/board/download.do?boardId=BBS_0000007&dataSid=4508&fileSid=8516",
+        "https://www.visitbusan.net/board/download.do?boardId=BBS_0000007&dataSid=5445&fileSid=10322",
+        "https://www.data.go.kr/data/15132695/fileData.do"
+      ]
+    },
+    {
+      "id": "busan-wonjo-kkorigomjip",
+      "language": "ko",
+      "name": {
+        "ko": "원조꼬리곰집",
+        "en": "Wonjo Kkorigomjip"
+      },
+      "city": {
+        "ko": "부산",
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
+      },
+      "cuisine": {
+        "ko": "소꼬리곰탕 · 꼬리수육 (백년가게)",
+        "en": "Oxtail soup and boiled oxtail (Baeknyeon Gage heritage shop)",
+        "ja": "牛テールスープ・テール茹で肉（百年店舗認定）",
+        "zh-Hans": "牛尾汤 · 白切牛尾（百年老店认证）",
+        "zh-Hant": "牛尾湯 · 白切牛尾（百年老店認證）",
+        "th": "ซุปหางวัวและหางวัวต้ม (ร้านเก่าแก่ร้อยปีที่รัฐรับรอง)",
+        "vi": "Canh đuôi bò và đuôi bò luộc (quán trăm năm được công nhận)",
+        "id": "Sup buntut dan buntut rebus (toko warisan Baeknyeon Gage)",
+        "es": "Sopa de rabo de buey y rabo hervido (comercio centenario certificado)",
+        "fr": "Soupe de queue de bœuf et queue bouillie (commerce centenaire labellisé)",
+        "it": "Zuppa di coda di manzo e coda bollita (bottega storica certificata)",
+        "pt-BR": "Sopa de rabada e rabada cozida (casa centenária certificada)",
+        "de": "Ochsenschwanzsuppe und gekochter Ochsenschwanz (staatlich anerkannter Traditionsbetrieb)",
+        "ru": "Суп из бычьих хвостов и варёный хвост (признанное «столетнее заведение»)",
+        "cs": "Polévka z volského oháňky a vařený oháňka (certifikovaný tradiční podnik)",
+        "pl": "Zupa z ogona wołowego i gotowany ogon (certyfikowany lokal z tradycją)",
+        "el": "Σούπα με ουρά βοδιού και βραστή ουρά (πιστοποιημένο ιστορικό μαγαζί)",
+        "tr": "Öküz kuyruğu çorbası ve haşlanmış kuyruk (devlet onaylı köklü dükkân)",
+        "nl": "Ossenstaartsoep en gekookte ossenstaart (erkende traditiezaak)",
+        "da": "Oksehalesuppe og kogt oksehale (statsanerkendt traditionsforretning)",
+        "nb": "Oksehalesuppe og kokt oksehale (statlig godkjent tradisjonssted)",
+        "sv": "Oxsvanssoppa och kokt oxsvans (statligt erkänd traditionskrog)",
+        "fi": "Häränhäntäkeitto ja keitetty häntä (valtion tunnustama perinneliike)"
+      },
+      "symbol": "mug.fill",
+      "address": "부산 동래구 온천장로 52",
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 1.5,
+      "axes": {
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "껍데기를 살려 조리하는 이 집만의 방식으로 고기가 더 부드럽다.",
+          "많은 양의 고기를 오래 삶는 기본기를 비법으로 꼽는다."
+        ],
+        "en": [
+          "The house cooks the meat with its skin kept on, which makes it more tender.",
+          "Its stated secret is the basics: boiling a large amount of meat for a long time."
+        ],
+        "ja": [
+          "皮を残して調理する独自の方法で、肉がよりやわらかい。",
+          "たっぷりの肉を長時間煮込むという基本を秘訣に挙げる。"
+        ],
+        "zh-Hans": [
+          "独特的保留外皮烹调法，让肉质更加软嫩。",
+          "店家说秘诀就是基本功：把大量的肉长时间炖煮。"
+        ],
+        "zh-Hant": [
+          "獨特的保留外皮烹調法，讓肉質更加軟嫩。",
+          "店家說秘訣就是基本功：把大量的肉長時間燉煮。"
+        ],
+        "th": [
+          "ปรุงแบบคงหนังไว้ตามวิธีเฉพาะของร้าน เนื้อจึงนุ่มกว่า",
+          "เคล็ดลับคือพื้นฐาน ต้มเนื้อปริมาณมากเป็นเวลานาน"
+        ],
+        "vi": [
+          "Cách nấu giữ nguyên lớp da riêng của quán khiến thịt mềm hơn.",
+          "Bí quyết được nói là điều cơ bản: hầm thật nhiều thịt trong thời gian dài."
+        ],
+        "id": [
+          "Cara khas memasak dengan kulit tetap utuh membuat dagingnya lebih empuk.",
+          "Rahasianya disebut hal dasar: merebus banyak daging dalam waktu lama."
+        ],
+        "es": [
+          "Cocinan la carne conservando la piel, un método propio que la deja más tierna.",
+          "Su secreto, dicen, es lo básico: cocer mucha carne durante mucho tiempo."
+        ],
+        "fr": [
+          "La viande est cuite en gardant la peau, une méthode maison qui la rend plus tendre.",
+          "Le secret, dit-on, tient aux bases : faire bouillir beaucoup de viande longtemps."
+        ],
+        "it": [
+          "La carne viene cotta conservando la pelle, un metodo della casa che la rende più tenera.",
+          "Il segreto, dicono, è la base: bollire molta carne a lungo."
+        ],
+        "pt-BR": [
+          "A carne é cozida com a pele preservada, um método da casa que a deixa mais macia.",
+          "O segredo, dizem, é o básico: cozinhar bastante carne por muito tempo."
+        ],
+        "de": [
+          "Das Fleisch wird nach Hausart mit der Haut gegart und dadurch zarter.",
+          "Als Geheimnis gilt das Grundlegende: viel Fleisch lange zu kochen."
+        ],
+        "ru": [
+          "Мясо готовят, сохраняя шкуру, — собственный приём заведения делает его нежнее.",
+          "Секретом называют основу: много мяса и долгая варка."
+        ],
+        "cs": [
+          "Maso se vaří i s kůží, vlastním postupem podniku, a je proto jemnější.",
+          "Tajemstvím je prý základ: dlouho vařit velké množství masa."
+        ],
+        "pl": [
+          "Mięso gotuje się razem ze skórą — to własna metoda lokalu, dzięki której jest delikatniejsze.",
+          "Za sekret uchodzą podstawy: długie gotowanie dużej ilości mięsa."
+        ],
+        "el": [
+          "Το κρέας μαγειρεύεται με την πέτσα του, μια μέθοδος του μαγαζιού που το κάνει πιο τρυφερό.",
+          "Το μυστικό, λένε, είναι τα βασικά: πολύ κρέας που βράζει για πολλή ώρα."
+        ],
+        "tr": [
+          "Et, dükkâna özgü bir yöntemle derisi korunarak pişirilir ve daha yumuşak olur.",
+          "Sırrı temel bir kuralda: bol miktarda eti uzun süre haşlamak."
+        ],
+        "nl": [
+          "Het vlees wordt met het vel eraan gegaard, een eigen werkwijze die het malser maakt.",
+          "Het geheim is naar eigen zeggen de basis: veel vlees lang laten koken."
+        ],
+        "da": [
+          "Kødet tilberedes med skindet på efter husets egen metode og bliver mere mørt.",
+          "Hemmeligheden er ifølge stedet det basale: at koge meget kød længe."
+        ],
+        "nb": [
+          "Kjøttet tilberedes med skinnet på etter husets egen metode og blir mørere.",
+          "Hemmeligheten er ifølge stedet det grunnleggende: å koke mye kjøtt lenge."
+        ],
+        "sv": [
+          "Köttet tillagas med skinnet kvar enligt husets egen metod och blir mörare.",
+          "Hemligheten sägs vara grunderna: att koka mycket kött länge."
+        ],
+        "fi": [
+          "Liha kypsennetään nahka tallella talon omalla tavalla, mikä tekee siitä mureampaa.",
+          "Salaisuudeksi kerrotaan perusasia: paljon lihaa keitetään pitkään."
+        ]
+      },
+      "signature": {
+        "ko": "꼬리탕",
+        "en": "Oxtail soup (kkori-tang)",
+        "ja": "テールスープ（コリタン）",
+        "zh-Hans": "牛尾汤",
+        "zh-Hant": "牛尾湯",
+        "th": "ซุปหางวัว (โกรีทัง)",
+        "vi": "Canh đuôi bò (kkori-tang)",
+        "id": "Sup buntut (kkori-tang)",
+        "es": "Sopa de rabo de buey (kkori-tang)",
+        "fr": "Soupe de queue de bœuf (kkori-tang)",
+        "it": "Zuppa di coda (kkori-tang)",
+        "pt-BR": "Sopa de rabada (kkori-tang)",
+        "de": "Ochsenschwanzsuppe (Kkori-tang)",
+        "ru": "Суп из бычьих хвостов (ккоритан)",
+        "cs": "Polévka z oháňky (kkori-tang)",
+        "pl": "Zupa z ogona (kkori-tang)",
+        "el": "Σούπα με ουρά βοδιού (κοριτάνγκ)",
+        "tr": "Kuyruk çorbası (kkori-tang)",
+        "nl": "Ossenstaartsoep (kkori-tang)",
+        "da": "Oksehalesuppe (kkori-tang)",
+        "nb": "Oksehalesuppe (kkori-tang)",
+        "sv": "Oxsvanssoppa (kkori-tang)",
+        "fi": "Häränhäntäkeitto (kkori-tang)"
+      },
+      "sources": [
+        "https://www.visitbusan.net/board/download.do?boardId=BBS_0000007&dataSid=5445&fileSid=10322",
+        "https://www.data.go.kr/data/15132695/fileData.do"
+      ]
+    },
+    {
+      "id": "busan-gombo-sikdang",
+      "language": "ko",
+      "name": {
+        "ko": "곰보식당",
+        "en": "Gombo Sikdang"
+      },
+      "city": {
+        "ko": "부산",
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
+      },
+      "cuisine": {
+        "ko": "한우 구이 (백년가게)",
+        "en": "Hanwoo beef barbecue (Baeknyeon Gage heritage shop)",
+        "ja": "韓牛焼肉（百年店舗認定）",
+        "zh-Hans": "韩牛烤肉（百年老店认证）",
+        "zh-Hant": "韓牛烤肉（百年老店認證）",
+        "th": "ปิ้งย่างเนื้อฮันอู (ร้านเก่าแก่ร้อยปีที่รัฐรับรอง)",
+        "vi": "Thịt bò Hanwoo nướng (quán trăm năm được công nhận)",
+        "id": "Barbeku sapi Hanwoo (toko warisan Baeknyeon Gage)",
+        "es": "Parrilla de ternera hanwoo (comercio centenario certificado)",
+        "fr": "Grillades de bœuf hanwoo (commerce centenaire labellisé)",
+        "it": "Grigliata di manzo hanwoo (bottega storica certificata)",
+        "pt-BR": "Churrasco de carne hanwoo (casa centenária certificada)",
+        "de": "Hanwoo-Rindergrill (staatlich anerkannter Traditionsbetrieb)",
+        "ru": "Гриль из говядины ханву (признанное «столетнее заведение»)",
+        "cs": "Grilované hovězí hanwoo (certifikovaný tradiční podnik)",
+        "pl": "Grillowana wołowina hanwoo (certyfikowany lokal z tradycją)",
+        "el": "Ψητό μοσχάρι χανγκού (πιστοποιημένο ιστορικό μαγαζί)",
+        "tr": "Hanwoo dana ızgara (devlet onaylı köklü dükkân)",
+        "nl": "Hanwoo-rundvlees van de grill (erkende traditiezaak)",
+        "da": "Grillet hanwoo-oksekød (statsanerkendt traditionsforretning)",
+        "nb": "Grillet hanwoo-storfe (statlig godkjent tradisjonssted)",
+        "sv": "Grillat hanwoo-nötkött (statligt erkänd traditionskrog)",
+        "fi": "Grillattu hanwoo-naudanliha (valtion tunnustama perinneliike)"
+      },
+      "symbol": "flame.fill",
+      "address": "부산 사상구 낙동대로 1564",
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "eye": "ingredient",
+      "notes": {
+        "ko": [
+          "골라 들인 한우 암소만 쓴다.",
+          "부드러운 맛보다 한우 본연의 고소한 맛을 살리는 데 힘쓴다."
+        ],
+        "en": [
+          "Only selected Hanwoo cows are used.",
+          "The aim is less tenderness than the natural nutty savouriness of Hanwoo beef."
+        ],
+        "ja": [
+          "選び抜いた韓牛の雌牛だけを使う。",
+          "やわらかさよりも、韓牛本来の香ばしいうま味を生かすことに力を注ぐ。"
+        ],
+        "zh-Hans": [
+          "只用精选的韩牛母牛。",
+          "比起软嫩，更注重带出韩牛本身的香醇。"
+        ],
+        "zh-Hant": [
+          "只用精選的韓牛母牛。",
+          "比起軟嫩，更注重帶出韓牛本身的香醇。"
+        ],
+        "th": [
+          "ใช้เฉพาะเนื้อวัวฮันอูตัวเมียที่คัดสรรแล้ว",
+          "เน้นดึงรสหอมมันตามธรรมชาติของเนื้อฮันอู มากกว่าความนุ่ม"
+        ],
+        "vi": [
+          "Quán chỉ dùng bò cái Hanwoo được tuyển chọn.",
+          "Quán chú trọng giữ vị béo bùi tự nhiên của bò Hanwoo hơn là độ mềm."
+        ],
+        "id": [
+          "Hanya memakai sapi betina Hanwoo pilihan.",
+          "Fokusnya bukan kelembutan, melainkan rasa gurih alami daging Hanwoo."
+        ],
+        "es": [
+          "Solo usan vacas hanwoo seleccionadas.",
+          "Buscan más el sabor tostado y natural de la ternera hanwoo que la terneza."
+        ],
+        "fr": [
+          "On n'y sert que des vaches hanwoo sélectionnées.",
+          "On y cherche moins le fondant que la saveur naturelle et noisettée du hanwoo."
+        ],
+        "it": [
+          "Si usano solo vacche hanwoo selezionate.",
+          "Più che la tenerezza, si punta al sapore naturale e tostato del manzo hanwoo."
+        ],
+        "pt-BR": [
+          "Só usam vacas hanwoo selecionadas.",
+          "O foco não é a maciez, e sim o sabor natural e tostado da carne hanwoo."
+        ],
+        "de": [
+          "Verwendet werden nur ausgewählte Hanwoo-Kühe.",
+          "Im Vordergrund steht weniger Zartheit als der natürliche, nussige Geschmack des Hanwoo."
+        ],
+        "ru": [
+          "Здесь используют только отборных коров ханву.",
+          "Упор делают не на мягкость, а на естественный ореховый вкус говядины ханву."
+        ],
+        "cs": [
+          "Používají jen vybrané krávy hanwoo.",
+          "Důraz není na jemnost, ale na přirozenou oříškovou chuť hovězího hanwoo."
+        ],
+        "pl": [
+          "Używa się tylko wybranych krów hanwoo.",
+          "Chodzi mniej o kruchość, bardziej o naturalny, orzechowy smak wołowiny hanwoo."
+        ],
+        "el": [
+          "Χρησιμοποιούνται μόνο επιλεγμένες αγελάδες χανγκού.",
+          "Ο στόχος δεν είναι τόσο η τρυφερότητα όσο η φυσική, καρυδένια γεύση του χανγκού."
+        ],
+        "tr": [
+          "Yalnızca seçilmiş Hanwoo inekleri kullanılır.",
+          "Amaç yumuşaklıktan çok Hanwoo etinin doğal, fındıksı lezzetini öne çıkarmak."
+        ],
+        "nl": [
+          "Er wordt alleen geselecteerd vlees van Hanwoo-koeien gebruikt.",
+          "Het draait minder om malsheid dan om de natuurlijke, nootachtige smaak van Hanwoo."
+        ],
+        "da": [
+          "Der bruges kun udvalgte hanwoo-køer.",
+          "Fokus er mindre på mørhed end på hanwoo-kødets naturlige, nøddeagtige smag."
+        ],
+        "nb": [
+          "Det brukes bare utvalgte hanwoo-kyr.",
+          "Målet er mindre mørhet enn hanwoo-kjøttets naturlige, nøtteaktige smak."
+        ],
+        "sv": [
+          "Här används bara utvalda hanwoo-kor.",
+          "Fokus ligger mindre på mörhet än på hanwoo-köttets naturliga, nötiga smak."
+        ],
+        "fi": [
+          "Käytössä on vain valikoitua hanwoo-lehmää.",
+          "Tavoitteena on mureuden sijaan hanwoon luontainen, pähkinäinen maku."
+        ]
+      },
+      "signature": {
+        "ko": "짝갈비살",
+        "en": "Jjak-galbi-sal (rib meat)",
+        "ja": "チャッカルビサル（あばら肉）",
+        "zh-Hans": "整排牛肋肉",
+        "zh-Hant": "整排牛肋肉",
+        "th": "จักกัลบีซัล (เนื้อซี่โครง)",
+        "vi": "Thịt sườn bò jjak-galbi-sal",
+        "id": "Daging iga jjak-galbi-sal",
+        "es": "Carne de costilla (jjak-galbi-sal)",
+        "fr": "Viande de côte (jjak-galbi-sal)",
+        "it": "Carne di costata (jjak-galbi-sal)",
+        "pt-BR": "Carne de costela (jjak-galbi-sal)",
+        "de": "Rippenfleisch (Jjak-galbi-sal)",
+        "ru": "Мясо с рёбер (чжак-кальби-саль)",
+        "cs": "Maso z žeber (jjak-galbi-sal)",
+        "pl": "Mięso z żeber (jjak-galbi-sal)",
+        "el": "Κρέας από πλευρά (τζακ-γκαλμπί-σαλ)",
+        "tr": "Kaburga eti (jjak-galbi-sal)",
+        "nl": "Ribvlees (jjak-galbi-sal)",
+        "da": "Ribbenskød (jjak-galbi-sal)",
+        "nb": "Ribbekjøtt (jjak-galbi-sal)",
+        "sv": "Revbenskött (jjak-galbi-sal)",
+        "fi": "Kylkiliha (jjak-galbi-sal)"
+      },
+      "sources": [
+        "https://www.visitbusan.net/board/download.do?boardId=BBS_0000007&dataSid=5445&fileSid=10322",
+        "https://www.data.go.kr/data/15132695/fileData.do"
+      ]
+    },
+    {
+      "id": "busan-chaaejeon-halmae-kalguksu",
+      "language": "ko",
+      "name": {
+        "ko": "차애전할매칼국수",
+        "en": "Cha Ae Jeon Halmae Kalguksu"
+      },
+      "city": {
+        "ko": "부산",
+        "en": "Busan",
+        "ja": "釜山",
+        "zh-Hans": "釜山",
+        "zh-Hant": "釜山",
+        "th": "ปูซาน",
+        "vi": "Busan",
+        "id": "Busan",
+        "es": "Busan",
+        "fr": "Busan",
+        "it": "Busan",
+        "pt-BR": "Busan",
+        "de": "Busan",
+        "ru": "Пусан",
+        "cs": "Pusan",
+        "pl": "Pusan",
+        "el": "Πουσάν",
+        "tr": "Busan",
+        "nl": "Busan",
+        "da": "Busan",
+        "nb": "Busan",
+        "sv": "Busan",
+        "fi": "Busan"
+      },
+      "cuisine": {
+        "ko": "칼국수 (백년가게 · 미쉐린 셀렉티드)",
+        "en": "Kalguksu noodle soup (Baeknyeon Gage, Michelin Selected)",
+        "ja": "カルグクス（百年店舗認定・ミシュラン セレクテッド）",
+        "zh-Hans": "刀切面（百年老店认证 · 米其林入选）",
+        "zh-Hant": "刀切麵（百年老店認證 · 米其林入選）",
+        "th": "คัลกุกซู (ร้านร้อยปีที่รัฐรับรอง · มิชลินซีเล็กเต็ด)",
+        "vi": "Mì kalguksu (quán trăm năm, Michelin Selected)",
+        "id": "Mi kalguksu (Baeknyeon Gage, Michelin Selected)",
+        "es": "Sopa de fideos kalguksu (comercio centenario, Michelin Selected)",
+        "fr": "Soupe de nouilles kalguksu (commerce centenaire, Michelin Selected)",
+        "it": "Zuppa di noodle kalguksu (bottega storica, Michelin Selected)",
+        "pt-BR": "Sopa de macarrão kalguksu (casa centenária, Michelin Selected)",
+        "de": "Kalguksu-Nudelsuppe (Traditionsbetrieb, Michelin Selected)",
+        "ru": "Суп с лапшой калькуксу («столетнее заведение», Michelin Selected)",
+        "cs": "Nudlová polévka kalguksu (tradiční podnik, Michelin Selected)",
+        "pl": "Zupa z makaronem kalguksu (lokal z tradycją, Michelin Selected)",
+        "el": "Σούπα με νούντλς καλγκούκσου (ιστορικό μαγαζί, Michelin Selected)",
+        "tr": "Kalguksu erişte çorbası (köklü dükkân, Michelin Selected)",
+        "nl": "Kalguksu-noedelsoep (traditiezaak, Michelin Selected)",
+        "da": "Kalguksu-nudelsuppe (traditionsforretning, Michelin Selected)",
+        "nb": "Kalguksu-nudelsuppe (tradisjonssted, Michelin Selected)",
+        "sv": "Kalguksu-nudelsoppa (traditionskrog, Michelin Selected)",
+        "fi": "Kalguksu-nuudelikeitto (perinneliike, Michelin Selected)"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "부산 연제구 과정로191번가길 70",
+      "family": "noodle",
+      "depth": 2.0,
+      "kick": 2.0,
+      "axes": {
+        "broth": 2.0
+      },
+      "confidence": "medium",
+      "eye": "harmony",
+      "notes": {
+        "ko": [
+          "걸쭉한 국물이 아니라 순하고 가벼운 맛의 국물이다.",
+          "김치 대신 매콤한 김치양파 다대기가 나온다.",
+          "처음엔 슴슴한 국물과 면을 즐기다 다대기를 풀면 얼큰함이 잔잔하게 올라온다."
+        ],
+        "en": [
+          "The broth is mild and light rather than thick.",
+          "Instead of kimchi, a spicy kimchi-and-onion paste (dadaegi) is served.",
+          "Eat the plain broth and noodles first; stirring in the paste brings a gentle, building heat."
+        ],
+        "ja": [
+          "とろみのあるスープではなく、まろやかで軽い味わいのスープだ。",
+          "キムチの代わりに、ピリ辛のキムチ玉ねぎダデギが出る。",
+          "まずは淡いスープと麺を味わい、ダデギを溶くと辛さがじんわり立ち上がる。"
+        ],
+        "zh-Hans": [
+          "汤头不浓稠，而是温和清淡。",
+          "不配泡菜，而是附上辣味的泡菜洋葱调味酱（dadaegi）。",
+          "先品尝清淡的汤和面，再把调味酱拌进去，辣味便缓缓升起。"
+        ],
+        "zh-Hant": [
+          "湯頭不濃稠，而是溫和清淡。",
+          "不配泡菜，而是附上辣味的泡菜洋蔥調味醬（dadaegi）。",
+          "先品嘗清淡的湯和麵，再把調味醬拌進去，辣味便緩緩升起。"
+        ],
+        "th": [
+          "น้ำซุปไม่ข้น แต่รสอ่อนและเบา",
+          "แทนกิมจิ จะได้ดาแดกีกิมจิผสมหัวหอมรสเผ็ด",
+          "กินน้ำซุปรสอ่อนกับเส้นก่อน แล้วค่อยละลายดาแดกี ความเผ็ดร้อนจะค่อยๆ ขึ้นมา"
+        ],
+        "vi": [
+          "Nước dùng không sệt mà dịu nhẹ, thanh.",
+          "Thay cho kim chi là dadaegi kim chi trộn hành tây cay.",
+          "Hãy ăn nước dùng nhạt và mì trước, rồi khuấy dadaegi vào để vị cay dâng lên từ từ."
+        ],
+        "id": [
+          "Kuahnya tidak kental, melainkan lembut dan ringan.",
+          "Sebagai ganti kimchi, disajikan dadaegi pedas dari kimchi dan bawang bombai.",
+          "Nikmati dulu kuah tawar dan mi, lalu aduk dadaegi agar pedasnya naik perlahan."
+        ],
+        "es": [
+          "El caldo no es espeso, sino suave y ligero.",
+          "En lugar de kimchi se sirve un aliño picante de kimchi y cebolla (dadaegi).",
+          "Primero se toman el caldo suave y los fideos; al disolver el aliño, el picor sube poco a poco."
+        ],
+        "fr": [
+          "Le bouillon n'est pas épais mais doux et léger.",
+          "À la place du kimchi, on sert un condiment pimenté au kimchi et à l'oignon (dadaegi).",
+          "On savoure d'abord le bouillon doux et les nouilles ; une fois le condiment délayé, le piquant monte doucement."
+        ],
+        "it": [
+          "Il brodo non è denso, ma delicato e leggero.",
+          "Al posto del kimchi arriva un condimento piccante di kimchi e cipolla (dadaegi).",
+          "Prima si gustano brodo delicato e noodle; sciolto il condimento, il piccante sale piano piano."
+        ],
+        "pt-BR": [
+          "O caldo não é espesso, e sim suave e leve.",
+          "Em vez de kimchi, vem um tempero picante de kimchi com cebola (dadaegi).",
+          "Primeiro se toma o caldo suave com o macarrão; ao misturar o tempero, a ardência sobe aos poucos."
+        ],
+        "de": [
+          "Die Brühe ist nicht sämig, sondern mild und leicht.",
+          "Statt Kimchi gibt es eine scharfe Würzpaste aus Kimchi und Zwiebeln (Dadaegi).",
+          "Zuerst Brühe und Nudeln pur genießen; rührt man die Paste ein, steigt die Schärfe sanft an."
+        ],
+        "ru": [
+          "Бульон не густой, а мягкий и лёгкий.",
+          "Вместо кимчхи подают острую приправу из кимчхи с луком (тадэги).",
+          "Сначала едят пресный бульон с лапшой, а с размешанной приправой острота нарастает постепенно."
+        ],
+        "cs": [
+          "Vývar není hustý, ale jemný a lehký.",
+          "Místo kimči se podává pálivá směs z kimči a cibule (dadegi).",
+          "Nejdřív se jí jemný vývar s nudlemi; po rozmíchání směsi pálivost pozvolna stoupá."
+        ],
+        "pl": [
+          "Bulion nie jest gęsty, tylko łagodny i lekki.",
+          "Zamiast kimchi podaje się ostrą pastę z kimchi i cebuli (dadaegi).",
+          "Najpierw je się łagodny bulion z makaronem; po wmieszaniu pasty ostrość narasta powoli."
+        ],
+        "el": [
+          "Ο ζωμός δεν είναι πηχτός αλλά ήπιος και ελαφρύς.",
+          "Αντί για κίμτσι σερβίρεται πικάντικη πάστα από κίμτσι και κρεμμύδι (νταντέγκι).",
+          "Πρώτα τρώγεται ο ήπιος ζωμός με τα νούντλς· όταν ανακατευτεί η πάστα, η καυτερή γεύση ανεβαίνει σιγά σιγά."
+        ],
+        "tr": [
+          "Et suyu koyu değil, yumuşak ve hafiftir.",
+          "Kimçi yerine kimçi ve soğandan acı bir sos (dadaegi) gelir.",
+          "Önce sade et suyu ve erişte yenir; sos karıştırılınca acılık yavaş yavaş yükselir."
+        ],
+        "nl": [
+          "De bouillon is niet dik maar mild en licht.",
+          "In plaats van kimchi krijg je een pittige pasta van kimchi en ui (dadaegi).",
+          "Eerst eet je de milde bouillon en noedels puur; roer je de pasta erdoor, dan bouwt de pit zich rustig op."
+        ],
+        "da": [
+          "Bouillonen er ikke tyk, men mild og let.",
+          "I stedet for kimchi får man en stærk pasta af kimchi og løg (dadaegi).",
+          "Først spiser man den milde bouillon og nudlerne; når pastaen røres i, stiger varmen roligt."
+        ],
+        "nb": [
+          "Kraften er ikke tykk, men mild og lett.",
+          "I stedet for kimchi kommer en sterk røre av kimchi og løk (dadaegi).",
+          "Først spiser man den milde kraften og nudlene; når røren røres inn, stiger varmen rolig."
+        ],
+        "sv": [
+          "Buljongen är inte tjock utan mild och lätt.",
+          "I stället för kimchi serveras en het röra av kimchi och lök (dadaegi).",
+          "Först äter man den milda buljongen och nudlarna; när röran rörs ner stiger hettan sakta."
+        ],
+        "fi": [
+          "Liemi ei ole paksua vaan mietoa ja kevyttä.",
+          "Kimchin sijaan tarjotaan tulista kimchi-sipulitahnaa (dadaegi).",
+          "Ensin syödään mieto liemi ja nuudelit; kun tahna sekoitetaan joukkoon, tulisuus nousee hiljalleen."
+        ]
+      },
+      "signature": {
+        "ko": "할매칼국수",
+        "en": "Halmae kalguksu (house noodle soup)",
+        "ja": "ハルメカルグクス",
+        "zh-Hans": "奶奶刀切面",
+        "zh-Hant": "奶奶刀切麵",
+        "th": "ฮัลแมคัลกุกซู",
+        "vi": "Mì kalguksu halmae",
+        "id": "Kalguksu halmae",
+        "es": "Kalguksu halmae (de la casa)",
+        "fr": "Kalguksu halmae (maison)",
+        "it": "Kalguksu halmae (della casa)",
+        "pt-BR": "Kalguksu halmae (da casa)",
+        "de": "Halmae-Kalguksu (Hausnudelsuppe)",
+        "ru": "Калькуксу «Хальмэ»",
+        "cs": "Kalguksu halmae (domácí)",
+        "pl": "Kalguksu halmae (firmowe)",
+        "el": "Καλγκούκσου χαλμέ",
+        "tr": "Halmae kalguksu (ev usulü)",
+        "nl": "Halmae-kalguksu (huisnoedelsoep)",
+        "da": "Halmae-kalguksu (husets nudelsuppe)",
+        "nb": "Halmae-kalguksu (husets nudelsuppe)",
+        "sv": "Halmae-kalguksu (husets nudelsoppa)",
+        "fi": "Halmae-kalguksu (talon nuudelikeitto)"
+      },
+      "sources": [
+        "https://guide.michelin.com/kr/ko/busan-region/busan_1025838/restaurant/cha-ae-jeon-halmae-kalguksu",
+        "https://www.visitbusan.net/board/download.do?boardId=BBS_0000007&dataSid=6324&fileSid=10658",
+        "https://www.data.go.kr/data/15132695/fileData.do"
+      ]
     }
   ]
 }
