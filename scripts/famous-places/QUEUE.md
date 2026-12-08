@@ -187,7 +187,7 @@
 - [x] 리우데자네이루 (rio-de-janeiro) — 2026-12-05 · 7곳
 - [x] 세비야 (seville) — 2026-12-05 · 5곳
 - [ ] 보르도 (bordeaux)
-- [ ] 피렌체 (florence)
+- [x] 피렌체 (florence) — 2026-12-08 · 6곳
 - [ ] 포르투 (porto)
 - [ ] 발렌시아 (valencia)
 - [ ] 니스 (nice)
