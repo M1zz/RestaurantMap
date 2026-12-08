@@ -1090,6 +1090,415 @@
     "https://rurubu.jp/andmore/spot/80014758",
     "https://niigata-kankou.or.jp/blog/detail_386.html"
    ]
+  },
+  {
+   "id": "niigata-sushi-yasu",
+   "language": "ja",
+   "name": {
+    "ja": "寿司安",
+    "en": "Sushi Yasu",
+    "ko": "스시야스"
+   },
+   "city": {
+    "ko": "니가타",
+    "en": "Niigata",
+    "ja": "新潟",
+    "zh-Hans": "新潟",
+    "zh-Hant": "新潟",
+    "th": "นีงาตะ",
+    "vi": "Niigata",
+    "id": "Niigata",
+    "es": "Niigata",
+    "fr": "Niigata",
+    "it": "Niigata",
+    "pt-BR": "Niigata",
+    "de": "Niigata",
+    "ru": "Ниигата",
+    "cs": "Niigata",
+    "pl": "Niigata",
+    "el": "Νιιγκάτα",
+    "tr": "Niigata",
+    "nl": "Niigata",
+    "da": "Niigata",
+    "nb": "Niigata",
+    "sv": "Niigata",
+    "fi": "Niigata"
+   },
+   "cuisine": {
+    "ko": "에도마에 스시",
+    "en": "Edomae sushi",
+    "ja": "江戸前寿司",
+    "zh-Hans": "江户前寿司",
+    "zh-Hant": "江戶前壽司",
+    "th": "ซูชิเอโดะมาเอะ",
+    "vi": "Sushi Edomae",
+    "id": "Sushi Edomae",
+    "es": "Sushi edomae",
+    "fr": "Sushi edomae",
+    "it": "Sushi edomae",
+    "pt-BR": "Sushi edomae",
+    "de": "Edomae-Sushi",
+    "ru": "Суси эдомаэ",
+    "cs": "Suši edomae",
+    "pl": "Sushi edomae",
+    "el": "Σούσι εντομάε",
+    "tr": "Edomae suşi",
+    "nl": "Edomae-sushi",
+    "da": "Edomae-sushi",
+    "nb": "Edomae-sushi",
+    "sv": "Edomae-sushi",
+    "fi": "Edomae-sushi"
+   },
+   "signature": {
+    "ko": "니기리 스시(간장 대신 소스나 소금으로)",
+    "en": "Nigiri sushi (seasoned with sauce or salt instead of soy sauce)",
+    "ja": "握り（醤油ではなくタレや塩で）",
+    "zh-Hans": "握寿司（以酱汁或盐代替酱油）",
+    "zh-Hant": "握壽司（以醬汁或鹽代替醬油）",
+    "th": "นิกิริซูชิ (ทานกับซอสหรือเกลือแทนโชยุ)",
+    "vi": "Sushi nigiri (chấm sốt hoặc muối thay cho nước tương)",
+    "id": "Sushi nigiri (dengan saus atau garam, bukan kecap asin)",
+    "es": "Nigiri (con salsa o sal en lugar de soja)",
+    "fr": "Nigiri (à la sauce ou au sel plutôt qu'au soja)",
+    "it": "Nigiri (con salsa o sale al posto della soia)",
+    "pt-BR": "Nigiri (com molho ou sal em vez de shoyu)",
+    "de": "Nigiri (mit Soße oder Salz statt Sojasoße)",
+    "ru": "Нигири (с соусом или солью вместо соевого соуса)",
+    "cs": "Nigiri (s omáčkou nebo solí místo sójové omáčky)",
+    "pl": "Nigiri (z sosem lub solą zamiast sosu sojowego)",
+    "el": "Νιγκίρι (με σάλτσα ή αλάτι αντί για σόγια)",
+    "tr": "Nigiri (soya sosu yerine sos ya da tuzla)",
+    "nl": "Nigiri (met saus of zout in plaats van sojasaus)",
+    "da": "Nigiri (med sauce eller salt i stedet for sojasauce)",
+    "nb": "Nigiri (med saus eller salt i stedet for soyasaus)",
+    "sv": "Nigiri (med sås eller salt i stället för sojasås)",
+    "fi": "Nigiri (kastikkeella tai suolalla soijakastikkeen sijaan)"
+   },
+   "symbol": "fish.fill",
+   "address": "新潟県新潟市中央区本町通4番町273",
+   "latitude": null,
+   "longitude": null,
+   "family": "seafood",
+   "depth": 3.0,
+   "kick": 2.0,
+   "axes": {
+    "aging": 2
+   },
+   "confidence": "medium",
+   "eye": "technique",
+   "notes": {
+    "ko": [
+     "니가타 제철 생선을 식초에 절이는 등 손을 더해 생선의 감칠맛을 끌어낸다.",
+     "니기리는 생선 맛을 돋보이게 하려고 간장 대신 소스나 소금으로 먹는다.",
+     "자연산을 고집하고, 재료마다 공들인 밑손질로 이름났다."
+    ],
+    "en": [
+     "Niigata's seasonal local fish get an extra step, such as curing in vinegar, to bring out their flavor.",
+     "To let the fish stand out, the nigiri is eaten with sauce or salt rather than soy sauce.",
+     "The shop insists on wild-caught fish and is known for the careful preparation of each ingredient."
+    ],
+    "ja": [
+     "新潟の旬の地魚を酢でしめるなどひと手間加え、魚のうまさを引き出す。",
+     "握りは魚のうまさを際立たせるため、醤油ではなくタレや塩で味わう。",
+     "天然ものにこだわり、素材ごとに手間ひまかけた仕込みにも定評がある。"
+    ],
+    "zh-Hans": [
+     "新潟当季的本地鱼经醋腌等额外处理，引出鱼的鲜美。",
+     "为了突出鱼的鲜美，握寿司不蘸酱油，而是配酱汁或盐。",
+     "坚持使用野生鱼，每种食材的精心预处理也广受好评。"
+    ],
+    "zh-Hant": [
+     "新潟當季的在地魚經醋漬等額外處理，引出魚的鮮美。",
+     "為了突顯魚的鮮美，握壽司不沾醬油，而是配醬汁或鹽。",
+     "堅持使用野生魚，每種食材的用心前置處理也廣受好評。"
+    ],
+    "th": [
+     "ปลาท้องถิ่นตามฤดูของนีงาตะผ่านการเพิ่มขั้นตอน เช่น หมักน้ำส้มสายชู เพื่อดึงรสอร่อยของปลาออกมา",
+     "เพื่อให้รสปลาเด่นขึ้น นิกิริจึงทานกับซอสหรือเกลือแทนโชยุ",
+     "ยึดมั่นในปลาธรรมชาติ และขึ้นชื่อเรื่องการเตรียมวัตถุดิบแต่ละอย่างอย่างพิถีพิถัน"
+    ],
+    "vi": [
+     "Cá địa phương theo mùa của Niigata được xử lý thêm, như ướp giấm, để làm nổi vị ngon của cá.",
+     "Để vị cá nổi bật, nigiri được ăn với sốt hoặc muối thay vì nước tương.",
+     "Quán chuộng cá tự nhiên và nổi tiếng với khâu sơ chế công phu cho từng nguyên liệu."
+    ],
+    "id": [
+     "Ikan lokal musiman Niigata diberi sentuhan tambahan, seperti diasamkan dengan cuka, untuk menonjolkan kelezatannya.",
+     "Agar rasa ikannya menonjol, nigiri disantap dengan saus atau garam, bukan kecap asin.",
+     "Restoran ini setia pada ikan tangkapan alam dan dikenal karena persiapan tiap bahan yang teliti."
+    ],
+    "es": [
+     "El pescado local de temporada de Niigata recibe un paso extra, como el curado en vinagre, para realzar su sabor.",
+     "Para que destaque el pescado, el nigiri se toma con salsa o sal en lugar de soja.",
+     "Apuesta por el pescado salvaje y es conocido por la cuidadosa preparación de cada ingrediente."
+    ],
+    "fr": [
+     "Les poissons locaux de saison de Niigata reçoivent une étape de plus, comme un passage au vinaigre, pour faire ressortir leur goût.",
+     "Pour mettre le poisson en valeur, les nigiri se dégustent avec une sauce ou du sel plutôt qu'avec du soja.",
+     "La maison tient au poisson sauvage et est réputée pour la préparation soignée de chaque ingrédient."
+    ],
+    "it": [
+     "Il pesce locale di stagione di Niigata riceve un passaggio in più, come la marinatura nell'aceto, per esaltarne il sapore.",
+     "Per far risaltare il pesce, i nigiri si gustano con salsa o sale anziché con la soia.",
+     "Punta sul pesce selvatico ed è nota per l'accurata preparazione di ogni ingrediente."
+    ],
+    "pt-BR": [
+     "O peixe local da estação de Niigata recebe um cuidado a mais, como a cura no vinagre, para realçar o sabor.",
+     "Para destacar o peixe, o nigiri é comido com molho ou sal, e não com shoyu.",
+     "A casa faz questão de peixe selvagem e é conhecida pelo preparo cuidadoso de cada ingrediente."
+    ],
+    "de": [
+     "Saisonaler Fisch aus Niigata bekommt einen zusätzlichen Arbeitsschritt, etwa das Einlegen in Essig, der seinen Geschmack hervorhebt.",
+     "Damit der Fisch zur Geltung kommt, isst man die Nigiri mit Soße oder Salz statt mit Sojasoße.",
+     "Das Haus setzt auf Wildfang und ist für die sorgfältige Vorbereitung jeder Zutat bekannt."
+    ],
+    "ru": [
+     "Сезонную местную рыбу Ниигаты дополнительно обрабатывают, например маринуют в уксусе, чтобы раскрыть её вкус.",
+     "Чтобы подчеркнуть вкус рыбы, нигири едят с соусом или солью, а не с соевым соусом.",
+     "Здесь используют только дикую рыбу и славятся тщательной подготовкой каждого продукта."
+    ],
+    "cs": [
+     "Sezónní místní ryby z Niigaty projdou krokem navíc, třeba naložením v octě, který vytáhne jejich chuť.",
+     "Aby ryba vynikla, nigiri se jí s omáčkou nebo solí místo sójové omáčky.",
+     "Podnik trvá na rybách z volné přírody a je známý pečlivou přípravou každé suroviny."
+    ],
+    "pl": [
+     "Sezonowe lokalne ryby z Niigaty przechodzą dodatkowy etap, np. marynowanie w occie, który wydobywa ich smak.",
+     "By wydobyć smak ryby, nigiri je się z sosem lub solą, a nie z sosem sojowym.",
+     "Lokal stawia na dzikie ryby i słynie ze starannego przygotowania każdego składnika."
+    ],
+    "el": [
+     "Τα εποχικά τοπικά ψάρια της Νιιγκάτα περνούν ένα επιπλέον στάδιο, όπως το μαρινάρισμα σε ξίδι, που αναδεικνύει τη γεύση τους.",
+     "Για να ξεχωρίζει το ψάρι, τα νιγκίρι τρώγονται με σάλτσα ή αλάτι αντί για σόγια.",
+     "Το μαγαζί επιμένει σε άγρια ψάρια και φημίζεται για την προσεγμένη προετοιμασία κάθε υλικού."
+    ],
+    "tr": [
+     "Niigata'nın mevsimlik yerel balıkları, sirkeyle kürleme gibi ek bir işlemle lezzetleri ortaya çıkarılır.",
+     "Balığın tadını öne çıkarmak için nigiri soya sosu yerine sos ya da tuzla yenir.",
+     "Dükkân yabani balıkta ısrar ediyor ve her malzemenin özenli hazırlığıyla tanınıyor."
+    ],
+    "nl": [
+     "Lokale seizoensvis uit Niigata krijgt een extra bewerking, zoals marineren in azijn, die de smaak naar voren haalt.",
+     "Om de vis te laten uitkomen, eet je de nigiri met saus of zout in plaats van sojasaus.",
+     "De zaak houdt vast aan wilde vis en staat bekend om de zorgvuldige voorbereiding van elk ingrediënt."
+    ],
+    "da": [
+     "Sæsonens lokale fisk fra Niigata får et ekstra trin, fx marinering i eddike, der fremhæver smagen.",
+     "For at lade fisken træde frem spises nigiri med sauce eller salt i stedet for sojasauce.",
+     "Stedet holder fast i vildfanget fisk og er kendt for den omhyggelige forberedelse af hver råvare."
+    ],
+    "nb": [
+     "Sesongens lokale fisk fra Niigata får et ekstra trinn, som marinering i eddik, som får frem smaken.",
+     "For å la fisken komme frem spises nigiri med saus eller salt i stedet for soyasaus.",
+     "Stedet holder fast ved villfanget fisk og er kjent for den nøye forberedelsen av hver råvare."
+    ],
+    "sv": [
+     "Säsongens lokala fisk från Niigata får ett extra steg, som marinering i vinäger, som lyfter fram smaken.",
+     "För att låta fisken framträda äts nigiri med sås eller salt i stället för sojasås.",
+     "Stället håller fast vid vildfångad fisk och är känt för den noggranna förberedelsen av varje råvara."
+    ],
+    "fi": [
+     "Niigatan sesongin paikallinen kala saa lisäkäsittelyn, kuten etikkamarinoinnin, joka tuo esiin sen maun.",
+     "Jotta kala pääsee esiin, nigirit syödään kastikkeen tai suolan kanssa soijakastikkeen sijaan.",
+     "Paikka pitää kiinni luonnonkalasta ja tunnetaan jokaisen raaka-aineen huolellisesta esikäsittelystä."
+    ]
+   },
+   "sources": [
+    "https://rurubu.jp/andmore/spot/80014789",
+    "https://www.mapple.net/spot/15011118/"
+   ]
+  },
+  {
+   "id": "niigata-ikinariya",
+   "language": "ja",
+   "name": {
+    "ja": "行形亭",
+    "en": "Ikinariya",
+    "ko": "이키나리야"
+   },
+   "city": {
+    "ko": "니가타",
+    "en": "Niigata",
+    "ja": "新潟",
+    "zh-Hans": "新潟",
+    "zh-Hant": "新潟",
+    "th": "นีงาตะ",
+    "vi": "Niigata",
+    "id": "Niigata",
+    "es": "Niigata",
+    "fr": "Niigata",
+    "it": "Niigata",
+    "pt-BR": "Niigata",
+    "de": "Niigata",
+    "ru": "Ниигата",
+    "cs": "Niigata",
+    "pl": "Niigata",
+    "el": "Νιιγκάτα",
+    "tr": "Niigata",
+    "nl": "Niigata",
+    "da": "Niigata",
+    "nb": "Niigata",
+    "sv": "Niigata",
+    "fi": "Niigata"
+   },
+   "cuisine": {
+    "ko": "요정 가이세키(일본 전통 코스 요리)",
+    "en": "Ryotei kaiseki (traditional Japanese course cuisine)",
+    "ja": "料亭・会席料理",
+    "zh-Hans": "料亭会席料理（日本传统套餐）",
+    "zh-Hant": "料亭會席料理（日本傳統套餐）",
+    "th": "ไคเซกิแบบเรียวเท (อาหารญี่ปุ่นแบบคอร์สดั้งเดิม)",
+    "vi": "Kaiseki kiểu ryotei (ẩm thực Nhật truyền thống theo set)",
+    "id": "Kaiseki ryotei (hidangan Jepang tradisional berurutan)",
+    "es": "Kaiseki de ryotei (menú tradicional japonés por pasos)",
+    "fr": "Kaiseki de ryotei (menu traditionnel japonais en plusieurs services)",
+    "it": "Kaiseki di ryotei (menu tradizionale giapponese a portate)",
+    "pt-BR": "Kaiseki de ryotei (menu tradicional japonês em etapas)",
+    "de": "Ryotei-Kaiseki (traditionelles japanisches Menü)",
+    "ru": "Кайсэки в рётэй (традиционный японский сет из многих блюд)",
+    "cs": "Kaiseki v rjótei (tradiční japonské menu o více chodech)",
+    "pl": "Kaiseki w ryotei (tradycyjne japońskie menu degustacyjne)",
+    "el": "Καϊσέκι σε ριοτέι (παραδοσιακό ιαπωνικό μενού πολλών πιάτων)",
+    "tr": "Ryotei kaiseki (geleneksel Japon tadım menüsü)",
+    "nl": "Ryotei-kaiseki (traditioneel Japans menu in gangen)",
+    "da": "Ryotei-kaiseki (traditionel japansk flerretters menu)",
+    "nb": "Ryotei-kaiseki (tradisjonell japansk flerretters meny)",
+    "sv": "Ryotei-kaiseki (traditionell japansk flerrättersmeny)",
+    "fi": "Ryotei-kaiseki (perinteinen japanilainen monen ruokalajin menu)"
+   },
+   "signature": {
+    "ko": "가시와 미소즈케(닭고기 된장절임)",
+    "en": "Kashiwa no misozuke (miso-marinated chicken)",
+    "ja": "かしわの味噌漬け",
+    "zh-Hans": "味噌腌鸡肉",
+    "zh-Hant": "味噌醃雞肉",
+    "th": "ไก่หมักมิโซะ (คาชิวะ โนะ มิโซะซึเกะ)",
+    "vi": "Gà ướp miso (kashiwa no misozuke)",
+    "id": "Ayam marinasi miso (kashiwa no misozuke)",
+    "es": "Pollo marinado en miso (kashiwa no misozuke)",
+    "fr": "Poulet mariné au miso (kashiwa no misozuke)",
+    "it": "Pollo marinato nel miso (kashiwa no misozuke)",
+    "pt-BR": "Frango marinado no missô (kashiwa no misozuke)",
+    "de": "In Miso marinierte Hähnchen (Kashiwa no Misozuke)",
+    "ru": "Курица, маринованная в мисо (касива-но мисодзукэ)",
+    "cs": "Kuře naložené v miso (kašiwa no misozuke)",
+    "pl": "Kurczak marynowany w miso (kashiwa no misozuke)",
+    "el": "Κοτόπουλο μαριναρισμένο σε μίσο (κασίουα νο μισοζούκε)",
+    "tr": "Misoda marine tavuk (kashiwa no misozuke)",
+    "nl": "In miso gemarineerde kip (kashiwa no misozuke)",
+    "da": "Misomarineret kylling (kashiwa no misozuke)",
+    "nb": "Misomarinert kylling (kashiwa no misozuke)",
+    "sv": "Misomarinerad kyckling (kashiwa no misozuke)",
+    "fi": "Misossa marinoitu kana (kashiwa no misozuke)"
+   },
+   "symbol": "fork.knife",
+   "address": "新潟県新潟市中央区西大畑町573",
+   "latitude": null,
+   "longitude": null,
+   "family": "basic",
+   "depth": 3.0,
+   "kick": 2.0,
+   "axes": {},
+   "confidence": "low",
+   "eye": "technique",
+   "notes": {
+    "ko": [
+     "제철 식재료를 전통 솜씨로 마무리하는 일본 요리를 낸다.",
+     "명물 닭고기 된장절임은 맛이 잘 배어 부드럽다."
+    ],
+    "en": [
+     "It serves Japanese cuisine that finishes seasonal ingredients with traditional technique.",
+     "The signature miso-marinated chicken is well seasoned through and tender."
+    ],
+    "ja": [
+     "旬の味覚を伝統の技で仕上げる日本料理。",
+     "名物のかしわの味噌漬けは味が染みてやわらかい。"
+    ],
+    "zh-Hans": [
+     "以传统技艺烹制当季食材的日本料理。",
+     "招牌味噌腌鸡肉入味且柔软。"
+    ],
+    "zh-Hant": [
+     "以傳統技藝烹製當季食材的日本料理。",
+     "招牌味噌醃雞肉入味又柔軟。"
+    ],
+    "th": [
+     "เสิร์ฟอาหารญี่ปุ่นที่ปรุงวัตถุดิบตามฤดูกาลด้วยฝีมือดั้งเดิม",
+     "ไก่หมักมิโซะซึ่งเป็นเมนูขึ้นชื่อซึมซับรสได้ดีและนุ่ม"
+    ],
+    "vi": [
+     "Nhà hàng phục vụ món Nhật hoàn thiện nguyên liệu theo mùa bằng kỹ thuật truyền thống.",
+     "Món gà ướp miso nổi tiếng thấm vị và mềm."
+    ],
+    "id": [
+     "Menyajikan masakan Jepang yang mengolah bahan musiman dengan teknik tradisional.",
+     "Ayam marinasi miso andalannya meresap bumbunya dan empuk."
+    ],
+    "es": [
+     "Sirve cocina japonesa que remata los ingredientes de temporada con técnica tradicional.",
+     "El pollo marinado en miso, plato emblema, está bien impregnado de sabor y es tierno."
+    ],
+    "fr": [
+     "On y sert une cuisine japonaise qui sublime les produits de saison par un savoir-faire traditionnel.",
+     "Le poulet mariné au miso, spécialité maison, est bien imprégné et tendre."
+    ],
+    "it": [
+     "Propone cucina giapponese che rifinisce gli ingredienti di stagione con tecnica tradizionale.",
+     "Il pollo marinato nel miso, piatto simbolo, è ben insaporito e tenero."
+    ],
+    "pt-BR": [
+     "Serve cozinha japonesa que finaliza os ingredientes da estação com técnica tradicional.",
+     "O frango marinado no missô, prato emblemático, é bem temperado e macio."
+    ],
+    "de": [
+     "Serviert wird japanische Küche, die saisonale Zutaten mit traditionellem Handwerk vollendet.",
+     "Das berühmte Miso-Hähnchen ist gut durchgezogen und zart."
+    ],
+    "ru": [
+     "Здесь подают японскую кухню, где сезонные продукты доводят до совершенства традиционной техникой.",
+     "Фирменная курица в мисо хорошо пропитана и нежная."
+    ],
+    "cs": [
+     "Podává japonskou kuchyni, která sezónní suroviny dotahuje tradiční technikou.",
+     "Proslulé kuře v miso je dobře prochucené a měkké."
+    ],
+    "pl": [
+     "Serwuje kuchnię japońską, w której sezonowe składniki wykańcza się tradycyjną techniką.",
+     "Słynny kurczak w miso jest dobrze przesiąknięty smakiem i delikatny."
+    ],
+    "el": [
+     "Σερβίρει ιαπωνική κουζίνα που ολοκληρώνει τα εποχικά υλικά με παραδοσιακή τεχνική.",
+     "Το φημισμένο κοτόπουλο σε μίσο είναι καλά ποτισμένο με γεύση και τρυφερό."
+    ],
+    "tr": [
+     "Mevsim malzemelerini geleneksel teknikle tamamlayan Japon mutfağı sunuyor.",
+     "Meşhur misolu tavuk lezzeti iyice çekmiş ve yumuşak."
+    ],
+    "nl": [
+     "Er wordt Japanse keuken geserveerd die seizoensingrediënten met traditioneel vakmanschap afwerkt.",
+     "De befaamde misokip is goed doortrokken van smaak en mals."
+    ],
+    "da": [
+     "Her serveres japansk mad, hvor sæsonens råvarer gøres færdige med traditionelt håndværk.",
+     "Den berømte misokylling er gennemtrukket af smag og mør."
+    ],
+    "nb": [
+     "Her serveres japansk mat der sesongens råvarer fullføres med tradisjonelt håndverk.",
+     "Den kjente misokyllingen er godt gjennomtrukket av smak og mør."
+    ],
+    "sv": [
+     "Här serveras japansk mat där säsongens råvaror fulländas med traditionellt hantverk.",
+     "Den berömda misokycklingen är väl genomdragen av smak och mör."
+    ],
+    "fi": [
+     "Tarjolla on japanilaista ruokaa, jossa sesongin raaka-aineet viimeistellään perinteisellä taidolla.",
+     "Kuuluisa misokana on maustunut läpikotaisin ja on mureaa."
+    ]
+   },
+   "sources": [
+    "https://niigata-kankou.or.jp/blog/detail_283.html",
+    "https://www.mapple.net/spot/15000129/"
+   ]
   }
  ]
 }
