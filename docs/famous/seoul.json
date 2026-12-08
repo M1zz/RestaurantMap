@@ -4062,122 +4062,145 @@
    "kick": 2.0,
    "axes": {},
    "confidence": "medium",
-   "eye": null,
+   "eye": "technique",
    "notes": {
     "ko": [
-     "사골 국물에 된장으로 간해 구수하고 자극이 적으며, 단맛이 돈다는 평도 있다.",
-     "선지는 부드럽고 잡내가 없으며 양은 쫄깃하게 씹힌다.",
-     "기본은 맵지 않고 다대기와 고춧가루로 매운맛을 더한다."
+     "양선지해장국은 사골 국물에 선지와 소 내장, 우거지, 콩나물을 넣고 푹 끓여 부드럽고 구수하다.",
+     "막걸리로 발효시킨 찰선지는 식감이 좋고 고소하다.",
+     "선지와 내장을 중심으로 한 진한 국물이 이 집의 얼굴이다.",
+     "양념 없이도 담백하고, 양념을 조금 넣어 얼큰하게 먹어도 좋다."
     ],
     "en": [
-     "Beef-bone broth seasoned with doenjang is earthy and gentle; some find it slightly sweet.",
-     "The ox-blood curd is soft with no off-odor, and the tripe has a pleasant chew.",
-     "It is mild by default; you add heat with the house chili paste and pepper flakes."
-    ],
-    "ru": [
-     "Говяжий костный бульон с твенджаном землистый и мягкий, некоторым он кажется сладковатым.",
-     "Свернувшаяся говяжья кровь нежная и без постороннего запаха, а рубец приятно упругий.",
-     "По умолчанию суп не острый, остроту добавляют фирменной перцовой пастой и хлопьями."
-    ],
-    "cs": [
-     "Vývar z hovězích kostí ochucený doenjangem je zemitý a jemný, někomu připadá lehce nasládlý.",
-     "Sražená hovězí krev je měkká a bez pachuti, dršťky jsou příjemně pružné.",
-     "Základ je mírný, pálivost si přidáte domácí chilli pastou a chilli vločkami."
-    ],
-    "pl": [
-     "Bulion z kości wołowych doprawiony doenjangiem jest ziemisty i łagodny, niektórym wydaje się lekko słodki.",
-     "Ścięta krew wołowa jest miękka i bez nieprzyjemnego zapachu, a flaki przyjemnie sprężyste.",
-     "Domyślnie zupa jest łagodna, ostrość dodaje się domową pastą chili i płatkami papryki."
-    ],
-    "el": [
-     "Ο ζωμός από κόκαλα βοδινού με ντουένγιανγκ είναι γήινος και ήπιος· σε κάποιους φαίνεται ελαφρώς γλυκός.",
-     "Το πηγμένο αίμα βοδιού είναι μαλακό χωρίς δυσάρεστη μυρωδιά, και ο πατσάς έχει ευχάριστη μάσηση.",
-     "Είναι ήπιο από μόνο του· η καυτερή γεύση προστίθεται με τη σπιτική πάστα τσίλι και τις νιφάδες πιπεριάς."
-    ],
-    "tr": [
-     "Doenjang ile tatlandırılan dana kemik suyu topraksı ve yumuşak; bazılarına hafif tatlı geliyor.",
-     "Pıhtılaşmış dana kanı yumuşak ve kokusuz, işkembe ise hoş bir çiğnemelik dokuda.",
-     "Varsayılan hâli acısız; acıyı evin biber ezmesi ve pul biberle siz ekliyorsunuz."
-    ],
-    "es": [
-     "El caldo de hueso de ternera sazonado con doenjang es terroso y amable; a algunos les parece algo dulce.",
-     "La morcilla de sangre de buey es tierna y sin olores raros, y los callos tienen un mordisco agradable.",
-     "Por defecto no pica; el picante se añade con la pasta de guindilla de la casa y el chile en escamas."
-    ],
-    "fr": [
-     "Le bouillon d'os de bœuf relevé au doenjang est terrien et doux ; certains le trouvent légèrement sucré.",
-     "Le boudin de sang de bœuf est tendre, sans odeur forte, et les tripes ont une mâche agréable.",
-     "La soupe est douce de base ; on ajoute du piquant avec la pâte pimentée maison et les flocons de piment."
-    ],
-    "it": [
-     "Il brodo di ossa di manzo condito con doenjang è terroso e delicato; qualcuno lo trova appena dolce.",
-     "Il sanguinaccio di manzo è morbido e senza odori sgradevoli, e la trippa ha una piacevole masticabilità.",
-     "Di base non è piccante; il piccante si aggiunge con la pasta di peperoncino della casa e il peperoncino in fiocchi."
-    ],
-    "pt-BR": [
-     "O caldo de ossos de boi temperado com doenjang é terroso e suave; há quem o ache levemente adocicado.",
-     "O sangue coalhado de boi é macio e sem cheiro forte, e o bucho tem uma mastigação agradável.",
-     "De início não é picante; a picância vem da pasta de pimenta da casa e da pimenta em flocos."
-    ],
-    "de": [
-     "Die mit Doenjang gewürzte Rinderknochenbrühe ist erdig und sanft, manche finden sie leicht süß.",
-     "Der Rinderblutpudding ist weich und ohne Fehlgeruch, die Kutteln haben einen angenehmen Biss.",
-     "Grundsätzlich ist sie mild, Schärfe gibt man mit der hauseigenen Chilipaste und Chiliflocken dazu."
-    ],
-    "nl": [
-     "Runderbottenbouillon met doenjang is aards en zacht; sommigen vinden hem licht zoet.",
-     "De gestolde runderbloed is zacht zonder bijsmaak, en de pens heeft een prettige beet.",
-     "Standaard is hij mild; met de chilipasta en chilivlokken van het huis voeg je pit toe."
-    ],
-    "da": [
-     "Bouillon på oksekødsben krydret med doenjang er jordet og blid, og nogle synes, den er let sød.",
-     "Det størknede okseblod er blødt uden bismag, og vommen har en behagelig bid.",
-     "Som udgangspunkt er den mild, og du tilføjer varme med husets chilipasta og chiliflager."
-    ],
-    "nb": [
-     "Kraft på storfebein krydret med doenjang er jordaktig og mild, og noen synes den er litt søt.",
-     "Det størknede storfeblodet er mykt uten bismak, og vommen har en behagelig tyggemotstand.",
-     "Den er mild som utgangspunkt, og du legger til styrke med husets chilipasta og chiliflak."
-    ],
-    "sv": [
-     "Buljong på nötben kryddad med doenjang är jordig och mild, och vissa tycker att den är lite söt.",
-     "Det stelnade nötblodet är mjukt utan bismak, och våmmen har ett behagligt tuggmotstånd.",
-     "Som standard är den mild, och du lägger till hetta med husets chilipasta och chiliflakes."
-    ],
-    "fi": [
-     "Doenjangilla maustettu naudanluuliemi on maanläheinen ja lempeä, ja joidenkin mielestä hieman makea.",
-     "Hyytynyt naudanveri on pehmeää ilman sivumakuja, ja pötsissä on miellyttävää purutuntumaa.",
-     "Perusversio on mieto, ja tulisuutta lisätään talon chilitahnalla ja chilihiutaleilla."
+     "The yang-seonji haejangguk simmers ox blood, beef offal, dried cabbage leaves and bean sprouts in bone broth until soft and savoury.",
+     "The chewy blood curd, fermented with makgeolli, has a pleasing texture and a nutty taste.",
+     "A rich broth built on blood curd and offal is the house's identity.",
+     "It is clean-tasting without any added seasoning, and a little spice paste makes it pleasantly fiery."
     ],
     "ja": [
-     "味噌で味付けした牛骨スープは土っぽく穏やかで、少し甘いと感じる人もいる。",
-     "牛の血のソンジは柔らかく臭みがなく、ハチノスは心地よい歯ごたえ。",
-     "基本は辛くなく、店の唐辛子だれと粉唐辛子で辛さを足す。"
+     "ヤンソンジヘジャングクは、牛骨スープに牛の血の塊(ソンジ)、牛の内臓、干し菜、豆もやしを入れてじっくり煮込み、やわらかく香ばしい。",
+     "マッコリで発酵させたもちもちのソンジは食感がよく香ばしい。",
+     "ソンジと内臓を軸にした濃いスープがこの店の顔だ。",
+     "薬味なしでもあっさりおいしく、少し加えてピリ辛にしてもいい。"
     ],
     "zh-Hans": [
-     "以大酱调味的牛骨汤土香温和，有人觉得略甜。",
-     "牛血块软嫩无异味，牛肚有嚼劲。",
-     "默认不辣，用店里的辣酱和辣椒粉自己加辣。"
+     "牛肚血肠醒酒汤是把牛血块、牛内脏、干白菜叶和豆芽放进牛骨汤里久炖，口感柔和、香醇。",
+     "用马格利酒发酵的牛血块口感好，带有香气。",
+     "以牛血块和内脏为主的浓汤是这家店的招牌。",
+     "不加调料也清淡可口，加一点辣酱吃得更过瘾也不错。"
     ],
     "zh-Hant": [
-     "以大醬調味的牛骨湯樸實溫和，有人覺得略帶甜味。",
-     "牛血塊柔軟沒有腥味，牛肚咬起來有嚼勁。",
-     "預設不辣，用店家的辣椒醬和辣椒粉自己加辣。"
+     "牛肚牛血醒酒湯是把牛血塊、牛內臟、乾白菜葉和黃豆芽放進牛骨湯裡久燉，口感柔和、香醇。",
+     "用馬格利酒發酵的牛血塊口感好，帶有香氣。",
+     "以牛血塊和內臟為主的濃湯是這家店的招牌。",
+     "不加調味也清爽可口，加一點辣醬吃得更夠味也不錯。"
     ],
     "th": [
-     "น้ำซุปกระดูกวัวปรุงด้วยเต้าเจี้ยวเกาหลี รสกลมกล่อมนุ่มนวล บางคนว่าหวานนิดๆ",
-     "เลือดวัวนุ่ม ไม่มีกลิ่นคาว และผ้าขี้ริ้วเคี้ยวเพลิน",
-     "รสอ่อนเป็นพื้น เพิ่มความเผ็ดเองได้ด้วยพริกแกงและพริกป่นของร้าน"
+     "ซุปแก้แฮงก์ยังซอนจีใส่เลือดวัวก้อน เครื่องในวัว ใบผักกาดแห้ง และถั่วงอกในน้ำซุปกระดูก เคี่ยวจนนุ่มและหอมกลมกล่อม",
+     "เลือดวัวก้อนที่หมักด้วยมักกอลลีมีเนื้อสัมผัสดีและหอมมัน",
+     "น้ำซุปเข้มข้นที่เน้นเลือดวัวและเครื่องในคือเอกลักษณ์ของร้าน",
+     "ไม่ใส่เครื่องปรุงก็รสอ่อนอร่อย หรือเติมเครื่องปรุงเผ็ดนิดหน่อยให้จัดจ้านก็ดี"
     ],
     "vi": [
-     "Nước dùng xương bò nêm doenjang mộc và dịu; có người thấy hơi ngọt.",
-     "Huyết bò mềm, không tanh, còn dạ dày bò dai vừa phải.",
-     "Mặc định không cay; bạn tự thêm cay bằng tương ớt và ớt bột của quán."
+     "Canh giải rượu yang-seonji hầm tiết bò, lòng bò, lá cải khô và giá đỗ trong nước xương bò cho đến khi mềm và thơm bùi.",
+     "Tiết bò ủ bằng rượu makgeolli có độ dai ngon và vị bùi.",
+     "Nước dùng đậm xoay quanh tiết và lòng bò là bản sắc của quán.",
+     "Không thêm gia vị vẫn thanh, cho thêm chút tương ớt để cay nồng cũng ngon."
     ],
     "id": [
-     "Kaldu tulang sapi berbumbu doenjang terasa membumi dan lembut; sebagian orang merasakannya agak manis.",
-     "Marus sapinya lembut tanpa bau amis, dan babatnya kenyal menyenangkan.",
-     "Pada dasarnya tidak pedas; Anda menambah pedas dengan pasta cabai dan bubuk cabai yang tersedia."
+     "Haejangguk yang-seonji merebus darah sapi beku, jeroan sapi, daun sawi kering, dan tauge dalam kaldu tulang hingga lembut dan gurih.",
+     "Darah sapi yang difermentasi dengan makgeolli teksturnya enak dan rasanya gurih.",
+     "Kuah pekat yang berpusat pada darah sapi dan jeroan adalah ciri khas kedai ini.",
+     "Tanpa bumbu tambahan pun rasanya bersih, dan sedikit sambal membuatnya pedas segar."
+    ],
+    "es": [
+     "El yang-seonji haejangguk cuece sangre de ternera cuajada, casquería, hojas secas de col y brotes de soja en caldo de hueso hasta quedar suave y sabroso.",
+     "La sangre cuajada, fermentada con makgeolli, tiene buena textura y un sabor tostado.",
+     "Un caldo intenso a base de sangre y casquería es la seña de identidad de la casa.",
+     "Sin añadir nada ya resulta limpio, y un poco de pasta picante lo vuelve más vivo."
+    ],
+    "fr": [
+     "Le yang-seonji haejangguk fait mijoter du sang de bœuf caillé, des abats, des feuilles de chou séchées et des pousses de soja dans un bouillon d'os, jusqu'à un goût doux et savoureux.",
+     "Le sang caillé, fermenté au makgeolli, a une belle mâche et un goût de noisette.",
+     "Un bouillon corsé centré sur le sang et les abats fait l'identité de la maison.",
+     "Sans assaisonnement, il est déjà net, et un peu de pâte pimentée le relève agréablement."
+    ],
+    "it": [
+     "Lo yang-seonji haejangguk cuoce sangue di manzo rappreso, frattaglie, foglie di cavolo secche e germogli di soia in brodo d'ossa fino a renderlo morbido e saporito.",
+     "Il sangue rappreso, fermentato con makgeolli, ha una bella consistenza e un gusto tostato.",
+     "Un brodo intenso a base di sangue e frattaglie è l'identità della casa.",
+     "Senza condimenti è già pulito, e un po' di pasta piccante lo rende più vivace."
+    ],
+    "pt-BR": [
+     "O yang-seonji haejangguk cozinha sangue bovino coalhado, miúdos, folhas secas de acelga e broto de feijão em caldo de osso até ficar macio e saboroso.",
+     "O sangue coalhado, fermentado com makgeolli, tem boa textura e sabor tostado.",
+     "Um caldo encorpado à base de sangue e miúdos é a identidade da casa.",
+     "Sem tempero extra já é limpo, e um pouco de pasta picante o deixa mais animado."
+    ],
+    "de": [
+     "Der Yang-Seonji-Haejangguk gart geronnenes Rinderblut, Innereien, getrocknete Kohlblätter und Sojasprossen in Knochenbrühe, bis er weich und würzig ist.",
+     "Das mit Makgeolli fermentierte Blut hat einen angenehmen Biss und einen nussigen Geschmack.",
+     "Eine kräftige Brühe rund um Blut und Innereien ist die Identität des Hauses.",
+     "Ohne Würze schmeckt er klar, mit etwas Chilipaste wird er angenehm feurig."
+    ],
+    "ru": [
+     "Хэджангук ян-сонджи — это свернувшаяся говяжья кровь, потроха, сушёная капустная ботва и соевые ростки, долго томлённые в костном бульоне до мягкого, насыщенного вкуса.",
+     "Кровяной сгусток, сброженный на макколи, приятно упругий и с ореховым вкусом.",
+     "Насыщенный бульон на крови и потрохах — визитная карточка заведения.",
+     "Без приправ он чистый на вкус, а немного острой пасты делает его пикантнее."
+    ],
+    "cs": [
+     "Jang-sondži hedžangguk se vaří ze sražené hovězí krve, vnitřností, sušených zelných listů a sójových klíčků v kostním vývaru, dokud není jemný a výrazný.",
+     "Sražená krev fermentovaná v makgeolli má příjemnou texturu a oříškovou chuť.",
+     "Sytý vývar postavený na krvi a vnitřnostech je poznávacím znamením podniku.",
+     "I bez dochucení chutná čistě a s trochou pálivé pasty je pikantnější."
+    ],
+    "pl": [
+     "Yang-seonji haejangguk to ścięta krew wołowa, podroby, suszone liście kapusty i kiełki sojowe gotowane długo w bulionie z kości, aż zupa jest łagodna i aromatyczna.",
+     "Ścięta krew fermentowana w makgeolli ma przyjemną konsystencję i orzechowy smak.",
+     "Esencjonalny bulion na krwi i podrobach to wizytówka lokalu.",
+     "Bez przypraw smakuje czysto, a odrobina ostrej pasty dodaje mu pazura."
+    ],
+    "el": [
+     "Το yang-seonji haejangguk βράζει πηγμένο αίμα μοσχαριού, εντόσθια, αποξηραμένα φύλλα λάχανου και φύτρες σόγιας σε ζωμό κόκαλων ώσπου να γίνει απαλό και γευστικό.",
+     "Το πηγμένο αίμα, ζυμωμένο με makgeolli, έχει ευχάριστη υφή και γεύση ξηρών καρπών.",
+     "Ένας πλούσιος ζωμός με βάση το αίμα και τα εντόσθια είναι η ταυτότητα του μαγαζιού.",
+     "Χωρίς καρυκεύματα είναι καθαρός, και λίγη καυτερή πάστα τον κάνει πιο πικάντικο."
+    ],
+    "tr": [
+     "Yang-seonji haejangguk, pıhtılaşmış dana kanı, sakatat, kurutulmuş lahana yaprağı ve soya filizinin kemik suyunda yumuşak ve lezzetli olana dek kaynatılmasıyla yapılır.",
+     "Makgeolliyle fermente edilen kan pıhtısının dokusu hoş, tadı fındıksıdır.",
+     "Kan ve sakatat üzerine kurulu yoğun et suyu evin kimliğidir.",
+     "Baharatsız da temiz bir tadı vardır; biraz acı sos eklemek onu daha canlı yapar."
+    ],
+    "nl": [
+     "De yang-seonji haejangguk laat gestold runderbloed, orgaanvlees, gedroogde koolbladeren en taugé in bottenbouillon garen tot hij zacht en hartig is.",
+     "Het met makgeolli gefermenteerde bloed heeft een fijne beet en een nootachtige smaak.",
+     "Een krachtige bouillon rond bloed en orgaanvlees is de identiteit van het huis.",
+     "Zonder kruiden smaakt hij zuiver, met wat pittige pasta wordt hij lekker vurig."
+    ],
+    "da": [
+     "Yang-seonji haejangguk koger størknet oksekødsblod, indmad, tørrede kålblade og bønnespirer i benbouillon, til den er blød og fyldig.",
+     "Blodet, gæret med makgeolli, har en god konsistens og en nøddeagtig smag.",
+     "En kraftig bouillon bygget på blod og indmad er husets identitet.",
+     "Uden krydderier smager den rent, og lidt chilipasta giver den mere bid."
+    ],
+    "nb": [
+     "Yang-seonji haejangguk koker størknet storfeblod, innmat, tørkede kålblader og bønnespirer i beinbuljong til den er myk og smaksrik.",
+     "Blodet, gjæret med makgeolli, har god konsistens og en nøtteaktig smak.",
+     "En kraftig buljong bygget på blod og innmat er husets identitet.",
+     "Uten krydder smaker den rent, og litt chilipasta gir den mer trøkk."
+    ],
+    "sv": [
+     "Yang-seonji haejangguk kokar stelnat nötblod, inälvor, torkade kålblad och böngroddar i benbuljong tills den är mjuk och fyllig.",
+     "Blodet, fermenterat med makgeolli, har en fin konsistens och en nötig smak.",
+     "En kraftig buljong byggd på blod och inälvor är husets identitet.",
+     "Utan kryddor smakar den rent, och lite chilipasta ger den mer hetta."
+    ],
+    "fi": [
+     "Yang-seonji haejangguk haudutetaan hyytyneestä naudanverestä, sisäelimistä, kuivatuista kaalinlehdistä ja papujen ituista luuliemessä pehmeäksi ja täyteläiseksi.",
+     "Makgeollilla fermentoitu veri on mukavan sitkeää ja pähkinäisen makuista.",
+     "Vereen ja sisäelimiin perustuva täyteläinen liemi on talon tunnusmerkki.",
+     "Ilman mausteita se maistuu puhtaalta, ja vähän tulista tahnaa tekee siitä potkakkaamman."
     ]
    },
    "signature": {
@@ -4206,9 +4229,9 @@
     "id": "Yang-seonji haejangguk (sup babat dan marus sapi)"
    },
    "sources": [
-    "https://polle.com/adk777/posts/2358",
     "https://www.gqkorea.co.kr/?p=307941",
-    "https://www.ktriptips.com/kor/food/2778428"
+    "https://www.esquirekorea.co.kr/article/1895450",
+    "https://mediahub.seoul.go.kr/archives/2002958"
    ],
    "language": "ko",
    "city": {
@@ -5793,119 +5816,119 @@
    "eye": null,
    "notes": {
     "ko": [
-     "얇게 썬 등심을 둥근 불판에서 익혀 국물에 적셔 먹는 전골식이다.",
-     "불판 아래 고인 국물이 달큰하고 진해 밥에 비벼 먹기 좋다.",
-     "간은 순한 편이고 매운맛은 곁들이는 어리굴젓 쪽에서 난다."
+     "불고기에는 지금도 등심만 쓴다.",
+     "둥근 불판에서 고기가 갈색으로 익으며 흘러나온 육즙이 비스듬한 불판 아래에 고인다.",
+     "다 익으면 그 국물에 살짝 적셔 어리굴젓이나 깍두기와 함께 먹는다."
     ],
     "en": [
-     "Thin-sliced sirloin cooks on a domed grill and is dipped in its own juices, hot-pot style.",
-     "The broth pooling under the grill is sweetish and rich, good mixed into rice.",
-     "Seasoning is mild; any heat comes from the spicy fermented oyster side dish."
-    ],
-    "ru": [
-     "Тонко нарезанный филей жарят на куполообразной решётке и макают в собственный сок, как в горячем котелке.",
-     "Бульон, который собирается под решёткой, сладковатый и насыщенный, его хорошо смешивать с рисом.",
-     "Приправы мягкие, остроту даёт только острая закуска из ферментированных устриц."
-    ],
-    "cs": [
-     "Tence krájená svíčková se peče na klenutém grilu a namáčí ve vlastní šťávě jako v hot potu.",
-     "Vývar, který se sbírá pod grilem, je nasládlý a plný, dobrý k vmíchání do rýže.",
-     "Dochucení je mírné, pálivost obstará jen pikantní příloha z fermentovaných ústřic."
-    ],
-    "pl": [
-     "Cienko krojona polędwica smaży się na kopulastym grillu i macza we własnym sosie, trochę jak w hot pocie.",
-     "Bulion zbierający się pod grillem jest słodkawy i treściwy, dobrze go wymieszać z ryżem.",
-     "Przyprawy są łagodne, a ostrość daje tylko pikantny dodatek ze sfermentowanych ostryg."
-    ],
-    "el": [
-     "Λεπτές φέτες κόντρα φιλέτο ψήνονται σε θολωτή σχάρα και βουτιούνται στους δικούς τους χυμούς, σαν σε χοτ πότ.",
-     "Ο ζωμός που μαζεύεται κάτω από τη σχάρα είναι γλυκούτσικος και πλούσιος, ωραίος ανακατεμένος με ρύζι.",
-     "Το καρύκευμα είναι ήπιο· όποια καυτερή νότα υπάρχει έρχεται από το πικάντικο συνοδευτικό με ζυμωμένα στρείδια."
-    ],
-    "tr": [
-     "İnce dilimlenmiş bonfile kubbe biçimli bir ızgarada pişiyor ve güveç gibi kendi suyuna batırılıyor.",
-     "Izgaranın altında biriken su tatlımsı ve zengin; pilavla karıştırmaya çok uygun.",
-     "Baharat hafif; acı yalnızca yanındaki acılı fermente istiridye mezesinden geliyor."
-    ],
-    "es": [
-     "El lomo cortado fino se hace en una plancha abombada y se moja en su propio jugo, como en un guiso a la mesa.",
-     "El caldo que se acumula bajo la plancha es dulzón e intenso, ideal para mezclar con el arroz.",
-     "El sazonado es suave; el picante viene del acompañamiento de ostras fermentadas picantes."
-    ],
-    "fr": [
-     "Le faux-filet finement tranché cuit sur un gril bombé et se trempe dans son propre jus, façon fondue.",
-     "Le bouillon qui s'accumule sous le gril est sucré et riche, parfait mélangé au riz.",
-     "L'assaisonnement est doux ; le piquant vient des huîtres fermentées pimentées servies à côté."
-    ],
-    "it": [
-     "Il controfiletto a fette sottili cuoce su una piastra a cupola e si intinge nel suo stesso sugo, come in un hot pot.",
-     "Il brodo che si raccoglie sotto la piastra è dolciastro e ricco, ottimo mescolato al riso.",
-     "Il condimento è delicato; il piccante arriva dal contorno di ostriche fermentate piccanti."
-    ],
-    "pt-BR": [
-     "O contrafilé em fatias finas é cozido numa chapa abaulada e mergulhado no próprio caldo, como num hot pot.",
-     "O caldo que se acumula sob a chapa é adocicado e encorpado, ótimo misturado ao arroz.",
-     "O tempero é suave; a picância vem do acompanhamento de ostras fermentadas apimentadas."
-    ],
-    "de": [
-     "Dünn geschnittenes Rinderlende gart auf einer gewölbten Grillplatte und wird in ihrem eigenen Saft getunkt, fast wie ein Eintopf.",
-     "Die Brühe, die sich unter der Platte sammelt, ist süßlich und gehaltvoll und passt gut zum Reis.",
-     "Gewürzt wird mild, Schärfe kommt nur von der scharfen fermentierten Austernbeilage."
-    ],
-    "nl": [
-     "Dun gesneden entrecote gaart op een bolle grill en wordt als bij een hotpot in het eigen vocht gedoopt.",
-     "De bouillon die zich onder de grill verzamelt is zoetig en vol, lekker door de rijst.",
-     "De kruiding is mild; pit komt van de pittige gefermenteerde oesters ernaast."
-    ],
-    "da": [
-     "Tyndt skåret oksekød koger på en kuplet grill og dyppes i sin egen saft som i en hotpot.",
-     "Bouillonen, der samler sig under grillen, er sødlig og fyldig og god at blande i risen.",
-     "Krydringen er mild, og styrken kommer fra den stærke fermenterede østersret ved siden af."
-    ],
-    "nb": [
-     "Tynt skåret ytrefilet tilberedes på en kuppelformet grill og dyppes i sin egen kraft, som i en hotpot.",
-     "Kraften som samler seg under grillen er søtlig og fyldig, god å blande inn i risen.",
-     "Krydringen er mild, og styrken kommer fra den sterke fermenterte østersretten ved siden av."
-    ],
-    "sv": [
-     "Tunt skivad ryggbiff tillagas på en kupolformad grill och doppas i sin egen spad, som i en hotpot.",
-     "Spadet som samlas under grillen är sötaktigt och fylligt, gott att blanda i riset.",
-     "Kryddningen är mild, och hettan kommer från den starka fermenterade ostronrätten vid sidan."
-    ],
-    "fi": [
-     "Ohuiksi leikattu ulkofile kypsyy kupolimaisella grillillä, ja se kastetaan omiin liemiinsä kuin padassa.",
-     "Grillin alle kertyvä liemi on makeahko ja täyteläinen, ja se sopii sekoitettavaksi riisiin.",
-     "Maustus on mieto; tulisuus tulee lisukkeena tarjottavasta tulisesta fermentoidusta osterista."
+     "Only sirloin is used for the bulgogi, as it always has been.",
+     "As the meat browns on the round grill, its juices run down and pool at the bottom of the slanted plate.",
+     "Once cooked, it is dipped lightly in that broth and eaten with spicy fermented oysters or radish kimchi."
     ],
     "ja": [
-     "薄切りのサーロインを山形の鍋で焼き、鍋のように自分の肉汁にくぐらせて食べる。",
-     "鍋の下にたまる汁は甘めで濃く、ご飯に混ぜるとよく合う。",
-     "味付けは穏やかで、辛さは辛い牡蠣の塩辛から来る。"
+     "プルコギには今もロースだけを使う。",
+     "丸い鉄板で肉がこんがり焼けるにつれ、流れ出た肉汁が傾いた鉄板の下にたまる。",
+     "焼けたらその汁に軽くくぐらせ、牡蠣の塩辛やカクテキと一緒に食べる。"
     ],
     "zh-Hans": [
-     "薄切牛里脊在拱形烤盘上烤熟，像火锅一样蘸着自己的汤汁吃。",
-     "积在烤盘下的汤汁甜而浓，拌饭很好吃。",
-     "调味温和，辣味来自辣拌生蚝这道小菜。"
+     "烤肉至今只用牛里脊。",
+     "肉在圆形烤盘上烤成褐色，流出的肉汁汇集在倾斜烤盘的底部。",
+     "烤好后在汤汁里轻轻一蘸，配辣腌生蚝或萝卜泡菜吃。"
     ],
     "zh-Hant": [
-     "薄切沙朗在圓頂烤盤上烤，像吃鍋一樣沾著自己的肉汁。",
-     "烤盤下聚積的湯汁偏甜而濃郁，拌飯很適合。",
-     "調味溫和，辣味來自辣醃生蠔小菜。"
+     "烤肉至今只用牛里肌。",
+     "肉在圓形烤盤上烤成褐色，流出的肉汁匯集在傾斜烤盤的底部。",
+     "烤好後在湯汁裡輕輕一沾，配辣醃生蠔或蘿蔔泡菜吃。"
     ],
     "th": [
-     "เนื้อสันนอกสไลซ์บางย่างบนกระทะโดม แล้วจุ่มน้ำของมันเองแบบหม้อไฟ",
-     "น้ำซุปที่ขังอยู่ใต้กระทะหวานนิดๆ และเข้มข้น คลุกข้าวอร่อย",
-     "ปรุงรสอ่อน ความเผ็ดมาจากเครื่องเคียงหอยนางรมหมักเผ็ด"
+     "บุลโกกีที่นี่ยังใช้แต่เนื้อสันนอกเท่านั้น",
+     "เมื่อเนื้อสุกเป็นสีน้ำตาลบนกระทะทรงโดม น้ำเนื้อจะไหลลงไปรวมที่ก้นกระทะที่ลาดเอียง",
+     "พอสุกแล้วจุ่มน้ำซุปนั้นเบา ๆ แล้วกินกับหอยนางรมดองพริกหรือกิมจิหัวไชเท้า"
     ],
     "vi": [
-     "Thăn bò thái mỏng chín trên vỉ nướng hình vòm và nhúng vào chính nước thịt của nó như lẩu.",
-     "Nước dùng đọng dưới vỉ ngọt nhẹ và đậm, chan cơm rất hợp.",
-     "Nêm nhạt; vị cay chỉ đến từ món hàu muối cay ăn kèm."
+     "Bulgogi ở đây đến nay vẫn chỉ dùng thăn ngoại bò.",
+     "Khi thịt chín vàng nâu trên vỉ tròn, nước thịt chảy xuống đọng ở đáy vỉ nghiêng.",
+     "Chín rồi thì nhúng nhẹ vào nước ấy, ăn kèm hàu muối ớt hoặc kimchi củ cải."
     ],
     "id": [
-     "Has luar sapi iris tipis dimasak di panggangan berbentuk kubah dan dicelup ke kuahnya sendiri, seperti hot pot.",
-     "Kuah yang terkumpul di bawah panggangan agak manis dan gurih, enak dicampur dengan nasi.",
-     "Bumbunya lembut; pedasnya hanya datang dari lauk tiram fermentasi pedas."
+     "Bulgogi di sini sampai sekarang hanya memakai has luar sapi.",
+     "Saat daging matang kecokelatan di atas pemanggang bundar, sarinya mengalir dan menggenang di dasar pelat yang miring.",
+     "Setelah matang, daging dicelup sebentar ke kuah itu dan dimakan dengan tiram fermentasi pedas atau kimchi lobak."
+    ],
+    "es": [
+     "Para el bulgogi solo se usa solomillo bajo, como siempre.",
+     "Mientras la carne se dora en la plancha redonda, sus jugos bajan y se acumulan al fondo de la plancha inclinada.",
+     "Una vez hecha, se moja un poco en ese caldo y se come con ostras fermentadas picantes o kimchi de rábano."
+    ],
+    "fr": [
+     "Pour le bulgogi, la maison n’utilise toujours que du faux-filet.",
+     "En dorant sur le gril bombé, la viande libère son jus, qui s’accumule au bas de la plaque inclinée.",
+     "Une fois cuite, on la trempe légèrement dans ce jus et on la mange avec des huîtres fermentées pimentées ou du kimchi de radis."
+    ],
+    "it": [
+     "Per il bulgogi si usa ancora solo controfiletto.",
+     "Mentre la carne si colora sulla piastra tonda, i succhi scendono e si raccolgono in fondo alla piastra inclinata.",
+     "Una volta cotta, si intinge appena in quel brodo e si mangia con ostriche fermentate piccanti o kimchi di ravanello."
+    ],
+    "pt-BR": [
+     "O bulgogi ainda é feito só com contrafilé.",
+     "Enquanto a carne doura na chapa redonda, o suco escorre e se acumula no fundo da chapa inclinada.",
+     "Pronta, ela é molhada de leve nesse caldo e comida com ostras fermentadas apimentadas ou kimchi de rabanete."
+    ],
+    "de": [
+     "Für das Bulgogi wird bis heute nur Roastbeef vom Rind verwendet.",
+     "Während das Fleisch auf der runden Grillplatte bräunt, läuft sein Saft hinab und sammelt sich am Rand der schrägen Platte.",
+     "Ist es gar, tunkt man es kurz in diese Brühe und isst es mit scharf fermentierten Austern oder Rettich-Kimchi."
+    ],
+    "ru": [
+     "Для пулькоги здесь до сих пор берут только толстый край говядины.",
+     "Пока мясо румянится на круглой жаровне, сок стекает и собирается внизу наклонной плиты.",
+     "Готовое мясо слегка обмакивают в этот бульон и едят с острыми ферментированными устрицами или редисовым кимчхи."
+    ],
+    "cs": [
+     "Na bulgogi se dodnes používá jen hovězí roštěnec.",
+     "Jak maso na kulaté plotně hnědne, pouští šťávu, která se slévá na dně šikmé plotny.",
+     "Hotové se lehce namočí do té šťávy a jí se s pálivými fermentovanými ústřicemi nebo ředkvovým kimči."
+    ],
+    "pl": [
+     "Do bulgogi wciąż używa się wyłącznie rostbefu.",
+     "Gdy mięso brązowieje na okrągłej płycie, jego soki spływają i zbierają się na dnie pochyłej płyty.",
+     "Gotowe macza się lekko w tym wywarze i je z pikantnymi fermentowanymi ostrygami lub kimchi z rzodkwi."
+    ],
+    "el": [
+     "Για το μπουλγκόγκι χρησιμοποιούν ακόμα μόνο κόντρα φιλέτο.",
+     "Καθώς το κρέας ροδίζει στη στρογγυλή πλάκα, οι χυμοί του κυλούν και μαζεύονται στον πάτο της κεκλιμένης πλάκας.",
+     "Όταν ψηθεί, το βουτάς ελαφρά σε αυτό τον ζωμό και το τρως με πικάντικα ζυμωμένα στρείδια ή κίμτσι από ραπανάκι."
+    ],
+    "tr": [
+     "Bulgogi için hâlâ yalnızca antrikot kullanılıyor.",
+     "Et yuvarlak ızgarada kızardıkça suyunu salıyor ve bu su eğimli plakanın dibinde toplanıyor.",
+     "Pişince bu suya hafifçe batırılıp acı fermente istiridye ya da turp kimchisiyle yeniyor."
+    ],
+    "nl": [
+     "Voor de bulgogi wordt nog altijd alleen entrecote gebruikt.",
+     "Terwijl het vlees op de ronde grillplaat bruin kleurt, loopt het sap naar beneden en verzamelt zich onderaan de schuine plaat.",
+     "Gaar gedoopt in dat sap eet je het met pittige gefermenteerde oesters of radijskimchi."
+    ],
+    "da": [
+     "Til bulgogien bruges stadig kun tyndsteg.",
+     "Mens kødet bruner på den runde grillplade, løber saften ned og samler sig i bunden af den skrå plade.",
+     "Når det er færdigt, dyppes det let i saften og spises med stærke fermenterede østers eller radisekimchi."
+    ],
+    "nb": [
+     "Til bulgogien brukes fortsatt bare ytrefilet.",
+     "Mens kjøttet brunes på den runde grillplaten, renner saften ned og samler seg nederst på den skrå platen.",
+     "Når det er ferdig, dyppes det lett i kraften og spises med sterke fermenterte østers eller reddikkimchi."
+    ],
+    "sv": [
+     "Till bulgogin används fortfarande bara ryggbiff.",
+     "När köttet får färg på den runda grillplattan rinner saften ner och samlas längst ner på den sluttande plattan.",
+     "När det är klart doppas det lätt i spadet och äts med starka fermenterade ostron eller rättikskimchi."
+    ],
+    "fi": [
+     "Bulgogiin käytetään yhä vain naudan ulkofilettä.",
+     "Kun liha ruskistuu pyöreällä paistolevyllä, sen mehut valuvat kaltevan levyn pohjalle.",
+     "Kypsä liha kastetaan kevyesti tähän liemeen ja syödään tulisten hapatettujen osterien tai retiisikimchin kanssa."
     ]
    },
    "signature": {
@@ -5934,441 +5957,8 @@
     "id": "Bulgogi has luar"
    },
    "sources": [
-    "https://www.timeout.com/seoul/restaurants/hanilkwan",
-    "http://bizhankook.com/articles/11550.html",
-    "https://myannoyingopinions.com/2026/07/25/hanilkwan-seoul-may-2026/"
-   ],
-   "language": "ko",
-   "city": {
-    "ko": "서울",
-    "en": "Seoul",
-    "ru": "Сеул",
-    "cs": "Soul",
-    "pl": "Seul",
-    "el": "Σεούλ",
-    "tr": "Seul",
-    "es": "Seúl",
-    "fr": "Séoul",
-    "it": "Seul",
-    "pt-BR": "Seul",
-    "de": "Seoul",
-    "nl": "Seoel",
-    "da": "Seoul",
-    "nb": "Seoul",
-    "sv": "Seoul",
-    "fi": "Soul",
-    "ja": "ソウル",
-    "zh-Hans": "首尔",
-    "zh-Hant": "首爾",
-    "th": "โซล",
-    "vi": "Seoul",
-    "id": "Seoul"
-   }
-  },
-  {
-   "id": "seoul-gyeyeolsa",
-   "name": {
-    "ko": "계열사",
-    "en": "Gyeyeolsa"
-   },
-   "cuisine": {
-    "ko": "후라이드 치킨",
-    "en": "Korean fried chicken",
-    "ru": "Корейская жареная курица",
-    "cs": "Korejské smažené kuře",
-    "pl": "Koreański smażony kurczak",
-    "el": "Κορεατικό τηγανητό κοτόπουλο",
-    "tr": "Kore usulü kızarmış tavuk",
-    "es": "Pollo frito coreano",
-    "fr": "Poulet frit coréen",
-    "it": "Pollo fritto coreano",
-    "pt-BR": "Frango frito coreano",
-    "de": "Koreanisches Brathähnchen",
-    "nl": "Koreaanse gefrituurde kip",
-    "da": "Koreansk friturestegt kylling",
-    "nb": "Koreansk frityrstekt kylling",
-    "sv": "Koreansk friterad kyckling",
-    "fi": "Korealainen friteerattu kana",
-    "ja": "韓国式フライドチキン",
-    "zh-Hans": "韩式炸鸡",
-    "zh-Hant": "韓式炸雞",
-    "th": "ไก่ทอดเกาหลี",
-    "vi": "Gà rán Hàn Quốc",
-    "id": "Ayam goreng Korea"
-   },
-   "symbol": "frying.pan.fill",
-   "address": "서울 종로구 백석동길 7",
-   "latitude": 37.5928846,
-   "longitude": 126.9656073,
-   "family": "meat",
-   "depth": 2.0,
-   "kick": 1.5,
-   "axes": {},
-   "confidence": "medium",
-   "eye": "technique",
-   "notes": {
-    "ko": [
-     "찹쌀가루 튀김옷이 얇고 바삭하며 살짝 고소하다.",
-     "튀긴 뒤 따로 양념하지 않아 간이 슴슴한 옛날식이다.",
-     "속살은 촉촉하고 같은 옷을 입힌 감자튀김이 함께 나온다."
-    ],
-    "en": [
-     "The glutinous-rice batter is thin, crisp and faintly nutty.",
-     "Nothing is added after frying, so it is lightly seasoned in the old-school way.",
-     "The meat stays moist, and potato wedges in the same batter come alongside."
-    ],
-    "ru": [
-     "Кляр из клейкой рисовой муки тонкий, хрустящий и слегка ореховый.",
-     "После жарки ничего не добавляют, поэтому вкус по-старому лёгкий.",
-     "Мясо остаётся сочным, а рядом подают картофельные дольки в том же кляре."
-    ],
-    "cs": [
-     "Těstíčko z lepkavé rýže je tenké, křupavé a jemně oříškové.",
-     "Po smažení se nic nepřidává, takže je lehce dochucené po staru.",
-     "Maso zůstává šťavnaté a k tomu se podávají bramborové měsíčky ve stejném těstíčku."
-    ],
-    "pl": [
-     "Panierka z kleistego ryżu jest cienka, chrupiąca i lekko orzechowa.",
-     "Po smażeniu nic się nie dodaje, więc kurczak jest lekko doprawiony, po staremu.",
-     "Mięso pozostaje soczyste, a obok podaje się ćwiartki ziemniaków w tej samej panierce."
-    ],
-    "el": [
-     "Το κουρκούτι από κολλώδες ρύζι είναι λεπτό, τραγανό και με αχνή γεύση ξηρών καρπών.",
-     "Δεν προστίθεται τίποτα μετά το τηγάνισμα, έτσι είναι ελαφρά καρυκευμένο με τον παλιό τρόπο.",
-     "Το κρέας μένει ζουμερό, και το συνοδεύουν πατάτες φέτες στο ίδιο κουρκούτι."
-    ],
-    "tr": [
-     "Yapışkan pirinç unundan hamur ince, çıtır ve hafif fındıksı.",
-     "Kızartıldıktan sonra üzerine hiçbir şey eklenmiyor, bu yüzden eski usul hafif tuzlu.",
-     "Et sulu kalıyor; yanında aynı hamura bulanmış elma dilim patates geliyor."
-    ],
-    "es": [
-     "El rebozado de harina de arroz glutinoso es fino, crujiente y con un leve toque a fruto seco.",
-     "No se añade nada tras freírlo, así que va poco sazonado, a la antigua.",
-     "La carne queda jugosa y llega con gajos de patata hechos con el mismo rebozado."
-    ],
-    "fr": [
-     "La panure à la farine de riz gluant est fine, croustillante et légèrement noisette.",
-     "Rien n'est ajouté après la friture, l'assaisonnement reste donc léger, à l'ancienne.",
-     "La chair reste moelleuse, et des quartiers de pomme de terre dans la même panure l'accompagnent."
-    ],
-    "it": [
-     "La pastella di farina di riso glutinoso è sottile, croccante e sa leggermente di frutta secca.",
-     "Dopo la frittura non si aggiunge nulla, quindi è poco salato, alla vecchia maniera.",
-     "La carne resta succosa e accanto arrivano spicchi di patate nella stessa pastella."
-    ],
-    "pt-BR": [
-     "A massa de farinha de arroz glutinoso é fina, crocante e com leve sabor tostado.",
-     "Nada é acrescentado depois da fritura, então o tempero é leve, à moda antiga.",
-     "A carne continua suculenta, e batatas em gomos fritas na mesma massa vêm junto."
-    ],
-    "de": [
-     "Der Teig aus Klebreismehl ist dünn, knusprig und leicht nussig.",
-     "Nach dem Frittieren kommt nichts mehr dazu, gewürzt wird also dezent wie früher.",
-     "Das Fleisch bleibt saftig, dazu gibt es Kartoffelspalten im selben Teig."
-    ],
-    "nl": [
-     "Het beslag van kleefrijst is dun, krokant en licht nootachtig.",
-     "Na het frituren wordt er niets toegevoegd, dus het is licht gekruid zoals vroeger.",
-     "Het vlees blijft sappig, en er komen aardappelpartjes in hetzelfde beslag bij."
-    ],
-    "da": [
-     "Dejen af klæbrige ris er tynd, sprød og let nøddeagtig.",
-     "Intet tilsættes efter friteringen, så den er let krydret på den gammeldags måde.",
-     "Kødet forbliver saftigt, og kartoffelbåde i samme dej følger med."
-    ],
-    "nb": [
-     "Røren av klebris er tynn, sprø og svakt nøtteaktig.",
-     "Ingenting tilsettes etter frityrstekingen, så den er lett krydret på gamlemåten.",
-     "Kjøttet holder seg saftig, og potetbåter i samme røre følger med."
-    ],
-    "sv": [
-     "Smeten av klibbris är tunn, krispig och svagt nötig.",
-     "Inget tillsätts efter friteringen, så den är lätt kryddad på gammaldags vis.",
-     "Köttet håller sig saftigt, och potatisklyftor i samma smet följer med."
-    ],
-    "fi": [
-     "Tahmeasta riisistä tehty taikina on ohut, rapea ja hennon pähkinäinen.",
-     "Friteerauksen jälkeen ei lisätä mitään, joten maustus on kevyt vanhaan tapaan.",
-     "Liha pysyy mehukkaana, ja seuraksi tulee samassa taikinassa paistettuja perunalohkoja."
-    ],
-    "ja": [
-     "もち米の衣は薄くカリッとして、ほのかに香ばしい。",
-     "揚げた後に何も足さないので、昔ながらの薄めの味付け。",
-     "肉はしっとりしたままで、同じ衣のくし切りポテトが添えられる。"
-    ],
-    "zh-Hans": [
-     "糯米面衣薄而脆，带淡淡的谷物香。",
-     "炸好后不再加料，是老派的清淡调味。",
-     "鸡肉保持湿润，旁边配同样面衣的土豆角。"
-    ],
-    "zh-Hant": [
-     "糯米麵衣薄而酥脆，帶淡淡堅果香。",
-     "炸好後不再加任何東西，是古早做法的清淡調味。",
-     "雞肉保持濕潤，旁邊附上同樣麵衣的炸薯角。"
-    ],
-    "th": [
-     "แป้งทอดผสมข้าวเหนียวบาง กรอบ และหอมมันอ่อนๆ",
-     "ไม่เติมอะไรหลังทอด จึงปรุงอ่อนแบบดั้งเดิม",
-     "เนื้อยังชุ่ม และมีมันฝรั่งชุบแป้งเดียวกันมาด้วย"
-    ],
-    "vi": [
-     "Lớp bột gạo nếp mỏng, giòn và thoảng vị bùi.",
-     "Không thêm gì sau khi chiên nên vị nhẹ theo lối xưa.",
-     "Thịt vẫn mọng, ăn kèm khoai tây múi cau tẩm cùng loại bột."
-    ],
-    "id": [
-     "Tepung balutan dari beras ketan tipis, renyah, dan sedikit gurih.",
-     "Tidak ditambah apa pun setelah digoreng, jadi bumbunya ringan ala gaya lama.",
-     "Dagingnya tetap lembap, dan potongan kentang dengan balutan yang sama ikut disajikan."
-    ]
-   },
-   "signature": {
-    "ko": "후라이드 치킨",
-    "en": "Fried chicken",
-    "ru": "Жареная курица",
-    "cs": "Smažené kuře",
-    "pl": "Smażony kurczak",
-    "el": "Τηγανητό κοτόπουλο",
-    "tr": "Kızarmış tavuk",
-    "es": "Pollo frito",
-    "fr": "Poulet frit",
-    "it": "Pollo fritto",
-    "pt-BR": "Frango frito",
-    "de": "Frittiertes Hähnchen",
-    "nl": "Gefrituurde kip",
-    "da": "Friturestegt kylling",
-    "nb": "Frityrstekt kylling",
-    "sv": "Friterad kyckling",
-    "fi": "Friteerattu kana",
-    "ja": "フライドチキン",
-    "zh-Hans": "原味炸鸡",
-    "zh-Hant": "原味炸雞",
-    "th": "ไก่ทอด",
-    "vi": "Gà rán",
-    "id": "Ayam goreng"
-   },
-   "sources": [
-    "https://www.timeout.com/seoul/restaurants/gyeyeolsa",
-    "https://www.tastekoreanfood.com/eatout/top-3-fried-chicken-in-seoul-gyeyeolsa-in-buam-dong",
-    "https://mom-mom.net/en/travel/places/64ebf613f5430f46bdae6356"
-   ],
-   "language": "ko",
-   "city": {
-    "ko": "서울",
-    "en": "Seoul",
-    "ru": "Сеул",
-    "cs": "Soul",
-    "pl": "Seul",
-    "el": "Σεούλ",
-    "tr": "Seul",
-    "es": "Seúl",
-    "fr": "Séoul",
-    "it": "Seul",
-    "pt-BR": "Seul",
-    "de": "Seoul",
-    "nl": "Seoel",
-    "da": "Seoul",
-    "nb": "Seoul",
-    "sv": "Seoul",
-    "fi": "Soul",
-    "ja": "ソウル",
-    "zh-Hans": "首尔",
-    "zh-Hant": "首爾",
-    "th": "โซล",
-    "vi": "Seoul",
-    "id": "Seoul"
-   }
-  },
-  {
-   "id": "seoul-bongpiyang-bangi",
-   "name": {
-    "ko": "봉피양 방이점",
-    "en": "Bongpiyang Bangi"
-   },
-   "cuisine": {
-    "ko": "돼지갈비 · 평양냉면",
-    "en": "Pork galbi and Pyongyang naengmyeon",
-    "ru": "Свиные кальби и пхеньянский нэнмён",
-    "cs": "Vepřové galbi a pchjongjangské naengmyeon",
-    "pl": "Żeberka wieprzowe i naengmyeon pjongjański",
-    "el": "Χοιρινό γκάλμπι και νάενγκμιον Πιονγκγιάνγκ",
-    "tr": "Domuz galbi ve Pyongyang naengmyeon",
-    "es": "Costillas de cerdo y naengmyeon de Pyongyang",
-    "fr": "Côtes de porc et naengmyeon de Pyongyang",
-    "it": "Galbi di maiale e naengmyeon di Pyongyang",
-    "pt-BR": "Costela de porco e naengmyeon de Pyongyang",
-    "de": "Schweine-Galbi und Pjöngjang-Naengmyeon",
-    "nl": "Varkens-galbi en Pyongyang-naengmyeon",
-    "da": "Svine-galbi og Pyongyang-naengmyeon",
-    "nb": "Svine-galbi og Pyongyang-naengmyeon",
-    "sv": "Fläsk-galbi och Pyongyang-naengmyeon",
-    "fi": "Porsaan galbi ja pjongjang-naengmyeon",
-    "ja": "豚カルビと平壌冷麺",
-    "zh-Hans": "猪排骨与平壤冷面",
-    "zh-Hant": "豬排骨與平壤冷麵",
-    "th": "ซี่โครงหมูย่างและบะหมี่เย็นเปียงยาง",
-    "vi": "Sườn heo và mì lạnh Bình Nhưỡng",
-    "id": "Galbi babi dan naengmyeon Pyongyang"
-   },
-   "symbol": "flame.fill",
-   "address": "서울 송파구 양재대로71길 5",
-   "latitude": 37.51022,
-   "longitude": 127.126026,
-   "family": "meat",
-   "depth": 3.0,
-   "kick": 2.0,
-   "axes": {
-    "meatiness": 3.5
-   },
-   "confidence": "low",
-   "eye": "technique",
-   "notes": {
-    "ko": [
-     "두툼한 돼지갈비에 칼집을 내 양념이 배고 숯불 향이 난다.",
-     "양념은 순한 편이라 고기 맛이 더 또렷하게 느껴진다.",
-     "평양냉면 국물은 맑고 시원하며 육향이 은은하게 받친다."
-    ],
-    "en": [
-     "Thick, scored pork ribs take the marinade well and pick up charcoal aroma.",
-     "The marinade is on the mild side, so the pork flavor stands out.",
-     "The Pyongyang noodle broth is clean and cool with a faint beefy backbone."
-    ],
-    "ru": [
-     "Толстые надрезанные свиные рёбрышки хорошо впитывают маринад и аромат углей.",
-     "Маринад довольно мягкий, поэтому вкус свинины выходит вперёд.",
-     "Бульон пхеньянского нэнмёна чистый и прохладный, с лёгкой говяжьей основой."
-    ],
-    "cs": [
-     "Silná, nařezávaná vepřová žebra dobře nasají marinádu a chytnou vůni dřevěného uhlí.",
-     "Marináda je spíš mírná, takže vynikne chuť vepřového.",
-     "Vývar pchjongjangských nudlí je čistý a chladivý se slabým hovězím základem."
-    ],
-    "pl": [
-     "Grube, nacinane żeberka wieprzowe dobrze chłoną marynatę i nabierają aromatu węgla drzewnego.",
-     "Marynata jest raczej łagodna, więc smak wieprzowiny wyraźnie się wybija.",
-     "Bulion do pjongjańskiego makaronu jest czysty i chłodny, z delikatną wołową podstawą."
-    ],
-    "el": [
-     "Τα χοντρά χοιρινά παϊδάκια με χαρακιές απορροφούν καλά τη μαρινάδα και παίρνουν άρωμα κάρβουνου.",
-     "Η μαρινάδα γέρνει προς το ήπιο, έτσι ξεχωρίζει η γεύση του χοιρινού.",
-     "Ο ζωμός των νουντλς Πιονγκγιάνγκ είναι καθαρός και δροσερός, με μια αχνή βάση βοδινού."
-    ],
-    "tr": [
-     "Kalın, çentikli domuz kaburgası marineyi iyi çekiyor ve kömür aroması alıyor.",
-     "Marine hafif tarafta olduğu için domuz etinin tadı öne çıkıyor.",
-     "Pyongyang eriştesinin suyu temiz ve serin, arkasında hafif bir dana tadı var."
-    ],
-    "es": [
-     "Las costillas de cerdo, gruesas y con cortes, absorben bien el adobo y toman aroma de brasa.",
-     "El adobo es más bien suave, así que el sabor del cerdo destaca.",
-     "El caldo de los fideos al estilo de Pyongyang es limpio y fresco, con un leve fondo de carne."
-    ],
-    "fr": [
-     "Les côtes de porc épaisses et incisées prennent bien la marinade et le parfum de la braise.",
-     "La marinade est plutôt douce, si bien que le goût du porc ressort.",
-     "Le bouillon des nouilles de Pyongyang est clair et frais, avec un léger fond de bœuf."
-    ],
-    "it": [
-     "Le costine di maiale spesse e incise assorbono bene la marinata e prendono il profumo della brace.",
-     "La marinata è piuttosto delicata, quindi il sapore del maiale risalta.",
-     "Il brodo dei noodles di Pyongyang è pulito e fresco, con un leggero fondo di manzo."
-    ],
-    "pt-BR": [
-     "As costelas de porco grossas e com cortes absorvem bem a marinada e ganham aroma de carvão.",
-     "A marinada é suave, então o sabor do porco se destaca.",
-     "O caldo do naengmyeon de Pyongyang é limpo e refrescante, com um leve fundo de carne bovina."
-    ],
-    "de": [
-     "Dicke, eingeschnittene Schweinerippchen nehmen die Marinade gut auf und bekommen Holzkohlearoma.",
-     "Die Marinade ist eher mild, sodass der Geschmack des Schweinefleischs heraussticht.",
-     "Die Brühe der Pjöngjang-Nudeln ist klar und kühl, mit einem dezenten Rindfleischfundament."
-    ],
-    "nl": [
-     "Dikke, ingekerfde varkensribben nemen de marinade goed op en krijgen houtskoolaroma.",
-     "De marinade is aan de milde kant, dus de smaak van het varkensvlees valt op.",
-     "De bouillon van de Pyongyang-noedels is zuiver en koel, met een lichte basis van rundvlees."
-    ],
-    "da": [
-     "Tykke, ridsede svineribben tager godt imod marinaden og får trækulsaroma.",
-     "Marinaden er til den milde side, så smagen af svinekødet står frem.",
-     "Bouillonen til Pyongyang-nudlerne er ren og kølig med en svag okserygrad."
-    ],
-    "nb": [
-     "Tykke, innskårne svineribbe tar godt imot marinaden og får trekullaroma.",
-     "Marinaden er på den milde siden, så smaken av svinekjøttet trer fram.",
-     "Kraften til Pyongyang-nudlene er ren og kjølig med en svak ryggrad av storfe."
-    ],
-    "sv": [
-     "Tjocka, skårade fläskrevben tar upp marinaden väl och får kolarom.",
-     "Marinaden är åt det milda hållet, så fläskets smak träder fram.",
-     "Buljongen till Pyongyang-nudlarna är ren och sval med en svag ryggrad av nötkött."
-    ],
-    "fi": [
-     "Paksut, viillellyt porsaan kylkiluut imevät marinadin hyvin ja saavat hiilen aromia.",
-     "Marinadi on miedolla puolella, joten porsaan oma maku erottuu.",
-     "Pjongjang-nuudelien liemi on puhdas ja viileä, ja taustalla on hento naudanlihan runko."
-    ],
-    "ja": [
-     "切り込みを入れた厚い豚カルビはタレがよく染み、炭火の香りをまとう。",
-     "タレは穏やかなほうで、豚肉の味が際立つ。",
-     "平壌冷麺のスープはすっきり冷たく、奥にかすかな牛の味がある。"
-    ],
-    "zh-Hans": [
-     "厚切划刀的猪排骨很入味，带上了炭火香。",
-     "腌汁偏温和，猪肉的味道很突出。",
-     "平壤冷面汤底干净清凉，底下隐约有牛肉味。"
-    ],
-    "zh-Hant": [
-     "厚切劃刀的豬排骨很能吸醃料，又帶上炭火香。",
-     "醃料偏淡，豬肉本身的味道很突出。",
-     "平壤冷麵湯頭乾淨冰涼，底下有淡淡的牛肉味。"
-    ],
-    "th": [
-     "ซี่โครงหมูหั่นหนาบั้งไว้ ซอสหมักซึมเข้าดีและได้กลิ่นถ่าน",
-     "ซอสหมักค่อนไปทางอ่อน รสหมูจึงเด่น",
-     "น้ำซุปบะหมี่เย็นเปียงยางสะอาดและเย็นชื่นใจ มีรสเนื้ออ่อนๆ เป็นพื้น"
-    ],
-    "vi": [
-     "Sườn heo dày được khứa nên thấm nước ướp và bắt mùi than.",
-     "Nước ướp thiên về nhẹ nên vị thịt heo nổi bật.",
-     "Nước dùng mì lạnh Bình Nhưỡng thanh và mát, phảng phất nền vị bò."
-    ],
-    "id": [
-     "Iga babi tebal yang disayat menyerap bumbu dengan baik dan mendapat aroma arang.",
-     "Bumbunya cenderung ringan, jadi rasa dagingnya menonjol.",
-     "Kuah naengmyeon Pyongyang-nya bersih dan sejuk dengan dasar rasa sapi yang samar."
-    ]
-   },
-   "signature": {
-    "ko": "돼지갈비",
-    "en": "Pork galbi",
-    "ru": "Свиные кальби",
-    "cs": "Vepřové galbi",
-    "pl": "Wieprzowe galbi",
-    "el": "Χοιρινό γκάλμπι",
-    "tr": "Domuz galbi",
-    "es": "Costillas de cerdo adobadas",
-    "fr": "Côtes de porc marinées",
-    "it": "Galbi di maiale",
-    "pt-BR": "Costela de porco marinada",
-    "de": "Schweine-Galbi",
-    "nl": "Varkens-galbi",
-    "da": "Svine-galbi",
-    "nb": "Svine-galbi",
-    "sv": "Fläsk-galbi",
-    "fi": "Porsaan galbi",
-    "ja": "豚カルビ",
-    "zh-Hans": "烤猪排骨",
-    "zh-Hant": "醬烤豬排骨",
-    "th": "ซี่โครงหมูย่าง",
-    "vi": "Sườn heo nướng",
-    "id": "Galbi babi"
-   },
-   "sources": [
-    "https://polle.com/place/4NrUVe/%EB%B4%89%ED%94%BC%EC%96%91",
-    "https://polle.com/kimbk7912/posts/121",
-    "https://guide.michelin.com/kr/ko/article/dining-out/%EC%B4%88%EA%B0%80%EC%9D%84-%EB%8A%A6%EB%8D%94%EC%9C%84-%EB%AF%B8%EC%89%90%EB%A6%B0-%EA%B0%80%EC%9D%B4%EB%93%9C%EA%B0%80-%EC%B6%94%EC%B2%9C%ED%95%98%EB%8A%94-%EB%83%89%EB%A9%B4-%EB%A7%9B%EC%A7%91"
+    "https://bizhankook.com/articles/11550.html",
+    "https://www.timeout.com/seoul/restaurants/hanilkwan"
    ],
    "language": "ko",
    "city": {
