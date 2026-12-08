@@ -66,158 +66,157 @@
       "latitude": 59.908921,
       "longitude": 10.742097,
       "family": "basic",
-      "depth": 3.5,
+      "depth": 3.0,
       "kick": 2.5,
       "axes": {},
       "confidence": "low",
-      "eye": null,
+      "eye": "technique",
       "notes": {
         "ko": [
-          "순록 요리는 야생 고기 특유의 진하고 쇠맛 도는 향이 또렷하다.",
-          "가을·겨울엔 잿물에 절인 대구 루테피스크가 나와 부드럽고 슴슴한 맛을 낸다.",
-          "꾸밈없는 옛날식 조리라 간이 다소 짜게 느껴진다는 평도 있다."
+          "겨울철에는 대구로 만든 루테피스크를 낸다.",
+          "양 머리 요리 스말라호베는 생김새가 거칠지만 살은 아주 부드럽다.",
+          "크리스마스 전에는 순록 등심 구이도 메뉴에 오른다."
         ],
         "en": [
-          "Reindeer dishes carry a deep, gamey, slightly iron-tinged flavor.",
-          "In autumn and winter, lye-cured lutefisk arrives soft and mild.",
-          "Cooking is plain and old-fashioned, and some find it on the salty side."
-        ],
-        "ru": [
-          "Блюда из оленины глубокие, с дичинкой и лёгким железистым оттенком.",
-          "Осенью и зимой подают лютефиск, вымоченный в щёлоке, мягкий и нежный.",
-          "Кухня простая и старомодная, некоторым она кажется солоноватой."
-        ],
-        "cs": [
-          "Sobí jídla nesou hlubokou zvěřinovou chuť s lehkým nádechem železa.",
-          "Na podzim a v zimě přichází louhem naložený lutefisk, měkký a mírný.",
-          "Vaření je prosté a staromódní a někomu připadá spíš slané."
-        ],
-        "pl": [
-          "Dania z renifera mają głęboki, dziczyznowy smak z lekko żelazistą nutą.",
-          "Jesienią i zimą lutefisk moczony w ługu przychodzi miękki i łagodny.",
-          "Kuchnia jest prosta i staroświecka, a niektórym wydaje się raczej słona."
-        ],
-        "el": [
-          "Τα πιάτα με τάρανδο έχουν βαθιά γεύση κυνηγιού με μια ελαφριά νότα σιδήρου.",
-          "Το φθινόπωρο και τον χειμώνα, το λούτεφισκ ωριμασμένο σε αλισίβα έρχεται μαλακό και ήπιο.",
-          "Η μαγειρική είναι απλή και παλιομοδίτικη, και σε κάποιους φαίνεται κάπως αλμυρή."
-        ],
-        "tr": [
-          "Ren geyiği yemekleri derin, av eti kokulu ve hafif demir tadı taşıyor.",
-          "Sonbahar ve kışın kül suyunda kürlenmiş lutefisk yumuşak ve hafif geliyor.",
-          "Mutfak sade ve eski usul; bazılarına tuzlu tarafta geliyor."
-        ],
-        "es": [
-          "Los platos de reno tienen un sabor intenso a caza, con un ligero toque ferroso.",
-          "En otoño e invierno llega el lutefisk, curado en lejía, tierno y suave.",
-          "La cocina es sencilla y a la antigua, y a algunos les parece algo salada."
-        ],
-        "fr": [
-          "Les plats de renne ont un goût profond de gibier, légèrement ferreux.",
-          "En automne et en hiver, le lutefisk traité à la soude arrive tendre et doux.",
-          "La cuisine est simple et à l'ancienne, et certains la trouvent plutôt salée."
-        ],
-        "it": [
-          "I piatti di renna hanno un sapore profondo, selvatico, con una leggera nota ferrosa.",
-          "In autunno e in inverno arriva il lutefisk, trattato con la soda, morbido e delicato.",
-          "La cucina è semplice e all'antica, e qualcuno la trova tendente al salato."
-        ],
-        "pt-BR": [
-          "Os pratos de rena têm um sabor profundo de caça, levemente metálico.",
-          "No outono e no inverno, o lutefisk curado na soda chega macio e suave.",
-          "A cozinha é simples e antiquada, e há quem a ache um pouco salgada."
-        ],
-        "de": [
-          "Rentiergerichte haben einen tiefen, wildigen, leicht eisenhaltigen Geschmack.",
-          "Im Herbst und Winter kommt in Lauge eingelegter Lutefisk, weich und mild.",
-          "Gekocht wird schlicht und altmodisch, manche finden es eher salzig."
-        ],
-        "nl": [
-          "Rendiergerechten hebben een diepe wildsmaak met een licht ijzerachtige toon.",
-          "In herfst en winter komt in loog gelegde lutefisk zacht en mild op tafel.",
-          "Er wordt eenvoudig en ouderwets gekookt, en sommigen vinden het aan de zoute kant."
-        ],
-        "da": [
-          "Retter med rensdyr har en dyb vildtsmag med en let jernagtig tone.",
-          "Om efteråret og vinteren kommer ludbehandlet lutefisk på bordet, blød og mild.",
-          "Madlavningen er enkel og gammeldags, og nogle synes, den er til den salte side."
-        ],
-        "nb": [
-          "Retter med reinsdyr har en dyp viltsmak med et lett snev av jern.",
-          "Om høsten og vinteren kommer lutet lutefisk myk og mild på bordet.",
-          "Maten er enkel og gammeldags, og noen synes den er på den salte siden."
-        ],
-        "sv": [
-          "Rätter med ren har en djup, viltig smak med en lätt ton av järn.",
-          "Under hösten och vintern kommer lutad lutfisk mjuk och mild till bordet.",
-          "Matlagningen är enkel och gammaldags, och vissa tycker att den är åt det salta hållet."
-        ],
-        "fi": [
-          "Pororuoissa on syvä riistan maku ja hento rautainen sävy.",
-          "Syksyllä ja talvella lipeäkala tulee pöytään pehmeänä ja miedon makuisena.",
-          "Ruoanlaitto on yksinkertaista ja vanhanaikaista, ja joidenkin mielestä se on suolaisella puolella."
+          "In winter the kitchen serves lutefisk, made from cod.",
+          "The sheep's head dish smalahove looks rough, but the meat is very tender.",
+          "Before Christmas, roast saddle of reindeer joins the menu."
         ],
         "ja": [
-          "トナカイの料理は深く野性的で、少し鉄分を感じる味。",
-          "秋冬には灰汁で戻したルートフィスクが、柔らかく穏やかな味で出てくる。",
-          "料理は素朴で昔ながら、塩辛めだと感じる人もいる。"
+          "冬にはタラで作るルートフィスクを出す。",
+          "羊の頭の料理スマラホーヴェは見た目こそ荒々しいが、肉はとても柔らかい。",
+          "クリスマス前にはトナカイの背肉のローストもメニューに加わる。"
         ],
         "zh-Hans": [
-          "驯鹿菜带着深沉的野味，略有铁质感。",
-          "秋冬时节，碱水处理的碱渍鱼上桌软而温和。",
-          "做法朴素老派，有人觉得偏咸。"
+          "冬季供应用鳕鱼做的碱渍鱼（lutefisk）。",
+          "羊头料理 smalahove 外观粗犷，肉却非常嫩。",
+          "圣诞节前，菜单上还会有烤驯鹿脊肉。"
         ],
         "zh-Hant": [
-          "馴鹿料理帶著深沉的野味，略有鐵質味。",
-          "秋冬時節，鹼水處理的鹼漬鱈魚上桌時柔軟溫和。",
-          "做法樸素傳統，有人覺得偏鹹。"
+          "冬季供應用鱈魚做的鹼漬魚（lutefisk）。",
+          "羊頭料理 smalahove 外觀粗獷，肉卻非常嫩。",
+          "聖誕節前，菜單上還會有烤馴鹿背脊肉。"
         ],
         "th": [
-          "จานกวางเรนเดียร์มีรสลึก กลิ่นเนื้อสัตว์ป่า และติดรสเหล็กเล็กน้อย",
-          "ช่วงฤดูใบไม้ร่วงและฤดูหนาว ลูเตฟิสก์ที่หมักด้วยน้ำด่างมาแบบนุ่มและรสอ่อน",
-          "การปรุงเรียบง่ายแบบดั้งเดิม และบางคนว่าค่อนไปทางเค็ม"
+          "ในฤดูหนาวมีลูเตฟิสก์ที่ทำจากปลาค็อด",
+          "สมาลาโฮเว อาหารหัวแกะ หน้าตาดุดัน แต่เนื้อนุ่มมาก",
+          "ก่อนคริสต์มาสจะมีสันหลังกวางเรนเดียร์อบเพิ่มในเมนู"
         ],
         "vi": [
-          "Các món tuần lộc mang vị đậm, mùi thịt thú rừng và hơi tanh vị sắt.",
-          "Vào thu đông, cá lutefisk ngâm kiềm được dọn ra mềm và dịu.",
-          "Cách nấu giản dị, kiểu xưa, có người thấy hơi mặn."
+          "Mùa đông quán có món lutefisk làm từ cá tuyết.",
+          "Món đầu cừu smalahove trông thô ráp nhưng thịt rất mềm.",
+          "Trước Giáng sinh, thực đơn có thêm thăn lưng tuần lộc nướng."
         ],
         "id": [
-          "Hidangan rusa kutub membawa rasa yang dalam, khas daging buruan, dengan sedikit nuansa zat besi.",
-          "Pada musim gugur dan dingin, lutefisk yang diawetkan dengan larutan alkali hadir lembut dan ringan.",
-          "Masakannya sederhana dan bergaya lama, dan sebagian orang merasa cenderung asin."
+          "Di musim dingin tersedia lutefisk yang dibuat dari ikan kod.",
+          "Hidangan kepala domba smalahove tampak kasar, tetapi dagingnya sangat empuk.",
+          "Menjelang Natal, panggang has punggung rusa kutub masuk menu."
+        ],
+        "es": [
+          "En invierno se sirve lutefisk, hecho con bacalao.",
+          "El smalahove, cabeza de cordero, tiene un aspecto rudo, pero la carne es muy tierna.",
+          "Antes de Navidad entra en la carta el lomo de reno asado."
+        ],
+        "fr": [
+          "En hiver, on y sert le lutefisk, préparé à partir de cabillaud.",
+          "Le smalahove, une tête de mouton, a un aspect rude, mais la viande est très tendre.",
+          "Avant Noël, la selle de renne rôtie rejoint la carte."
+        ],
+        "it": [
+          "D'inverno si serve il lutefisk, preparato con il merluzzo.",
+          "Lo smalahove, testa di pecora, ha un aspetto rude, ma la carne è molto tenera.",
+          "Prima di Natale entra in menu la sella di renna arrosto."
+        ],
+        "pt-BR": [
+          "No inverno é servido o lutefisk, feito de bacalhau.",
+          "O smalahove, cabeça de carneiro, tem aparência rústica, mas a carne é muito macia.",
+          "Antes do Natal, o lombo de rena assado entra no cardápio."
+        ],
+        "de": [
+          "Im Winter gibt es Lutefisk aus Kabeljau.",
+          "Der Schafskopf Smalahove sieht derb aus, das Fleisch ist aber sehr zart.",
+          "Vor Weihnachten kommt gebratener Rentierrücken auf die Karte."
+        ],
+        "ru": [
+          "Зимой подают лютефиск из трески.",
+          "Смалахове — баранья голова — выглядит грубо, но мясо очень нежное.",
+          "Перед Рождеством в меню появляется запечённая спинка оленя."
+        ],
+        "cs": [
+          "V zimě se podává lutefisk z tresky.",
+          "Ovčí hlava smalahove vypadá drsně, maso je ale velmi měkké.",
+          "Před Vánoci přibude na lístek pečený sobí hřbet."
+        ],
+        "pl": [
+          "Zimą podaje się lutefisk z dorsza.",
+          "Smalahove, czyli owcza głowa, wygląda surowo, ale mięso jest bardzo delikatne.",
+          "Przed świętami w karcie pojawia się pieczony comber z renifera."
+        ],
+        "el": [
+          "Τον χειμώνα σερβίρεται λούτεφισκ από μπακαλιάρο.",
+          "Το σμαλαχόβε, κεφάλι προβάτου, φαίνεται άγριο, αλλά το κρέας είναι πολύ τρυφερό.",
+          "Πριν από τα Χριστούγεννα μπαίνει στο μενού ψητή ράχη ταράνδου."
+        ],
+        "tr": [
+          "Kışın morinadan yapılan lutefisk servis ediliyor.",
+          "Koyun başı yemeği smalahove sert görünse de eti çok yumuşak.",
+          "Noel'den önce menüye fırınlanmış ren geyiği sırtı ekleniyor."
+        ],
+        "nl": [
+          "In de winter staat lutefisk van kabeljauw op de kaart.",
+          "Het schapenkopgerecht smalahove ziet er ruw uit, maar het vlees is heel mals.",
+          "Voor Kerst komt geroosterde rendierrug op de kaart."
+        ],
+        "da": [
+          "Om vinteren serveres lutefisk lavet af torsk.",
+          "Fårehovedretten smalahove ser barsk ud, men kødet er meget mørt.",
+          "Før jul kommer stegt rensdyrryg på menuen."
+        ],
+        "nb": [
+          "Om vinteren serveres lutefisk av torsk.",
+          "Smalahove ser røft ut, men kjøttet er svært mørt.",
+          "Før jul kommer stekt reinsdyrsadel på menyen."
+        ],
+        "sv": [
+          "På vintern serveras lutfisk gjord på torsk.",
+          "Fårhuvudsrätten smalahove ser rå ut, men köttet är mycket mört.",
+          "Före jul kommer stekt renrygg på menyn."
+        ],
+        "fi": [
+          "Talvella tarjolla on turskasta tehtyä lipeäkalaa.",
+          "Lampaanpääruoka smalahove näyttää karulta, mutta liha on hyvin mureaa.",
+          "Ennen joulua listalle tulee paahdettua poron selkää."
         ]
       },
       "signature": {
-        "nb": "Reinsdyr og lutefisk (sesong)",
-        "en": "Reindeer, and lutefisk in season",
-        "ko": "순록 요리·제철 루테피스크",
-        "ru": "Оленина, а в сезон лютефиск",
-        "cs": "Sobí maso, v sezoně lutefisk",
-        "pl": "Renifer, a w sezonie lutefisk",
-        "el": "Τάρανδος, και λούτεφισκ στην εποχή του",
-        "tr": "Ren geyiği ve mevsiminde lutefisk",
-        "es": "Reno y, en temporada, lutefisk",
-        "fr": "Renne, et lutefisk en saison",
-        "it": "Renna e, in stagione, lutefisk",
-        "pt-BR": "Rena e, na temporada, lutefisk",
-        "de": "Rentier und Lutefisk in der Saison",
-        "nl": "Rendier, en lutefisk in het seizoen",
-        "da": "Rensdyr, og lutefisk i sæsonen",
-        "sv": "Ren, och lutfisk under säsong",
-        "fi": "Poro ja kauden lipeäkala",
-        "ja": "トナカイ、季節のルートフィスク",
-        "zh-Hans": "驯鹿料理·时令碱渍鱼",
-        "zh-Hant": "馴鹿料理、當季鹼漬鱈魚",
-        "th": "เนื้อกวางเรนเดียร์ และลูเตฟิสก์ตามฤดูกาล",
-        "vi": "Tuần lộc, và lutefisk theo mùa",
-        "id": "Rusa kutub, dan lutefisk pada musimnya"
+        "ko": "겨울철 루테피스크",
+        "en": "Lutefisk (winter)",
+        "ja": "冬のルートフィスク",
+        "zh-Hans": "冬季碱渍鱼",
+        "zh-Hant": "冬季鹼漬魚",
+        "th": "ลูเตฟิสก์ (ฤดูหนาว)",
+        "vi": "Lutefisk (mùa đông)",
+        "id": "Lutefisk (musim dingin)",
+        "es": "Lutefisk (invierno)",
+        "fr": "Lutefisk (hiver)",
+        "it": "Lutefisk (inverno)",
+        "pt-BR": "Lutefisk (inverno)",
+        "de": "Lutefisk (Winter)",
+        "ru": "Лютефиск (зимой)",
+        "cs": "Lutefisk (v zimě)",
+        "pl": "Lutefisk (zimą)",
+        "el": "Λούτεφισκ (χειμώνας)",
+        "tr": "Lutefisk (kış)",
+        "nl": "Lutefisk (winter)",
+        "da": "Lutefisk (vinter)",
+        "nb": "Lutefisk (vinter)",
+        "sv": "Lutfisk (vinter)",
+        "fi": "Lipeäkala (talvi)"
       },
       "sources": [
-        "https://www.engebret-cafe.no/",
-        "https://engebret-cafe.no/seasons-at-engebret",
-        "https://en.wikipedia.org/wiki/Engebret_Caf%C3%A9",
-        "https://trustburn.com/reviews/engebret-caf"
+        "https://www.finedininglovers.com/explore/articles/ulrik-jepsens-guide-oslo",
+        "https://www.indagare.com/restaurant/engebret-cafe",
+        "https://engebret-cafe.no/seasons-at-engebret"
       ]
     },
     {
@@ -283,157 +282,157 @@
       "latitude": 59.9075293,
       "longitude": 10.7586363,
       "family": "basic",
-      "depth": 3.5,
-      "kick": 3.0,
+      "depth": 3.0,
+      "kick": 2.0,
       "axes": {},
       "confidence": "medium",
-      "eye": "technique",
+      "eye": "harmony",
       "notes": {
         "ko": [
-          "발효 소스와 훈연 향을 노르웨이 재료에 입혀 감칠맛이 깊다.",
-          "시큼한 사워크림 죽에 자두 식초를 더하는 식으로 산미를 또렷하게 쓴다.",
-          "랑구스틴 같은 해산물은 불 향을 살짝 입혀 단맛을 끌어낸다."
+          "노르웨이산 유기농·채집 재료만으로 만든 제철 요리가 가볍고 섬세하다.",
+          "깜짝 코스는 공들인 요리가 이어지며 맛과 식감을 빼어나게 짜 맞춘다.",
+          "이를테면 꿀을 발라 숯불에 구운 랑구스틴에 헤이즐넛과 구운 마늘을, 숙성 순록에는 블랙커런트와 버베나를 곁들인다."
         ],
         "en": [
-          "Fermented sauces and smoke layered on Norwegian produce give deep savoriness.",
-          "Acidity is used boldly, as in sour-cream porridge with plum vinegar.",
-          "Shellfish such as langoustine gets a touch of fire to draw out its sweetness."
-        ],
-        "ru": [
-          "Ферментированные соусы и дым поверх норвежских продуктов дают глубокий умами.",
-          "Кислоту используют смело, например в сметанной каше со сливовым уксусом.",
-          "Моллюскам и ракообразным вроде лангустина дают немного огня, чтобы раскрыть их сладость."
-        ],
-        "cs": [
-          "Fermentované omáčky a kouř vrstvené na norských surovinách dávají hlubokou umami.",
-          "Kyselost se používá odvážně, třeba v kaši ze zakysané smetany se švestkovým octem.",
-          "Korýši jako humrík dostanou dotek ohně, který vytáhne jejich sladkost."
-        ],
-        "pl": [
-          "Fermentowane sosy i dym nałożone na norweskie produkty dają głębokie umami.",
-          "Kwasowość jest używana odważnie, jak w kaszy na kwaśnej śmietanie z octem śliwkowym.",
-          "Skorupiaki, takie jak langustynki, dostają muśnięcie ognia, które wydobywa ich słodycz."
-        ],
-        "el": [
-          "Ζυμωμένες σάλτσες και καπνός πάνω σε νορβηγικά προϊόντα δίνουν βαθιά γευστικότητα.",
-          "Η οξύτητα χρησιμοποιείται τολμηρά, όπως στον χυλό με ξινή κρέμα και ξίδι δαμάσκηνου.",
-          "Τα οστρακοειδή, όπως η καραβίδα, περνούν λίγο από φωτιά για να βγει η γλύκα τους."
-        ],
-        "tr": [
-          "Norveç ürünleri üzerine katmanlanan fermente soslar ve duman derin bir lezzet veriyor.",
-          "Erik sirkeli ekşi krema lapasında olduğu gibi ekşilik cesurca kullanılıyor.",
-          "Langustin gibi kabuklulara tatlılığını ortaya çıkarmak için hafifçe ateş değdiriliyor."
-        ],
-        "es": [
-          "Salsas fermentadas y humo sobre producto noruego dan una profundidad muy sabrosa.",
-          "La acidez se usa con decisión, como en las gachas de nata agria con vinagre de ciruela.",
-          "El marisco, como la cigala, recibe un toque de fuego que resalta su dulzor."
-        ],
-        "fr": [
-          "Sauces fermentées et fumée posées sur les produits norvégiens donnent une saveur profonde.",
-          "L'acidité est utilisée avec audace, comme dans la bouillie à la crème aigre au vinaigre de prune.",
-          "Les crustacés comme la langoustine reçoivent une touche de feu pour faire ressortir leur douceur."
-        ],
-        "it": [
-          "Salse fermentate e fumo stratificati sui prodotti norvegesi danno una sapidità profonda.",
-          "L'acidità è usata con decisione, come nel porridge alla panna acida con aceto di prugne.",
-          "I crostacei come gli scampi ricevono un tocco di fuoco che ne fa emergere la dolcezza."
-        ],
-        "pt-BR": [
-          "Molhos fermentados e fumaça sobre produtos noruegueses dão um umami profundo.",
-          "A acidez é usada com ousadia, como no mingau de creme azedo com vinagre de ameixa.",
-          "Frutos do mar como o lagostim recebem um toque de fogo para realçar o dulçor."
-        ],
-        "de": [
-          "Fermentierte Saucen und Rauch auf norwegischen Produkten sorgen für tiefe Würze.",
-          "Säure wird mutig eingesetzt, etwa beim Sauerrahmbrei mit Pflaumenessig.",
-          "Schalentiere wie Kaisergranat bekommen einen Hauch Feuer, der ihre Süße hervorholt."
-        ],
-        "nl": [
-          "Gefermenteerde sauzen en rook op Noorse producten geven diepe hartigheid.",
-          "Zuur wordt gedurfd ingezet, zoals in pap van zure room met pruimenazijn.",
-          "Schaaldieren zoals langoustine krijgen een vleugje vuur om hun zoetheid naar boven te halen."
-        ],
-        "da": [
-          "Fermenterede saucer og røg lagt over norske råvarer giver dyb krydrethed.",
-          "Syre bruges modigt, som i rømmegrød med blommeeddike.",
-          "Skaldyr som jomfruhummer får et strejf af ild for at trække sødmen frem."
-        ],
-        "nb": [
-          "Fermenterte sauser og røyk lagt over norske råvarer gir dyp smaksrikdom.",
-          "Syre brukes dristig, som i rømmegrøt med plommeeddik.",
-          "Skalldyr som sjøkreps får et snev av ild for å hente fram sødmen."
-        ],
-        "sv": [
-          "Fermenterade såser och rök över norska råvaror ger en djup, smakrik ton.",
-          "Syra används djärvt, som i gröt på gräddfil med plommonvinäger.",
-          "Skaldjur som havskräfta får en touch av eld för att locka fram sötman."
-        ],
-        "fi": [
-          "Fermentoidut kastikkeet ja savu norjalaisten raaka-aineiden päällä antavat syvää umamia.",
-          "Happamuutta käytetään rohkeasti, kuten kermaviilipuurossa luumuetikan kanssa.",
-          "Äyriäiset, kuten keisarihummeri, saavat ripauksen tulta, joka tuo niiden makeuden esiin."
+          "Seasonal dishes made only from organic and foraged Norwegian ingredients come out light and delicate.",
+          "The surprise tasting menu runs through carefully crafted dishes that combine flavors and textures superbly.",
+          "For example, honey-glazed langoustine grilled over embers comes with hazelnuts and roasted garlic, and dry-aged reindeer with blackcurrant and verbena."
         ],
         "ja": [
-          "ノルウェーの素材に発酵ソースと燻香を重ね、深い旨みを出す。",
-          "梅酢を合わせたサワークリームの粥のように、酸味を大胆に使う。",
-          "ラングスティーヌなどの甲殻類は、軽く火に当てて甘みを引き出す。"
+          "ノルウェー産の有機食材と採集した食材だけで作る季節の料理は、軽やかで繊細。",
+          "おまかせのコースは手の込んだ皿が続き、味と食感を見事に組み合わせる。",
+          "たとえば炭火で焼いたハチミツがけのラングスティーヌにはヘーゼルナッツとローストガーリック、熟成トナカイにはカシスとバーベナを合わせる。"
         ],
         "zh-Hans": [
-          "挪威食材上叠加发酵酱汁和烟熏，咸鲜深沉。",
-          "大胆用酸，比如配李子醋的酸奶油粥。",
-          "海螯虾等贝壳类稍过火，带出它的甜。"
+          "只用挪威有机食材和野采食材做的时令菜，轻盈细腻。",
+          "惊喜套餐一道道精心制作，味道与口感搭配绝妙。",
+          "例如炭火烤的蜂蜜挪威海螯虾配榛子和烤蒜，干式熟成驯鹿配黑醋栗和马鞭草。"
         ],
         "zh-Hant": [
-          "發酵醬汁和煙燻疊加在挪威食材上，帶出深厚鮮味。",
-          "大膽運用酸味，例如酸奶油粥配李子醋。",
-          "海螯蝦這類甲殼類稍微上火，引出甜味。"
+          "只用挪威有機食材與野採食材做的時令菜，輕盈細膩。",
+          "驚喜套餐一道道精心製作，味道與口感搭配絕妙。",
+          "例如炭火烤的蜂蜜挪威海螯蝦配榛果與烤蒜，乾式熟成馴鹿配黑醋栗與馬鞭草。"
         ],
         "th": [
-          "ซอสหมักและควันที่ซ้อนบนวัตถุดิบนอร์เวย์ ให้ความกลมกล่อมลึก",
-          "ใช้ความเปรี้ยวอย่างกล้า เช่น โจ๊กซาวร์ครีมกับน้ำส้มพลัม",
-          "สัตว์มีเปลือกอย่างแลงกูสทีนโดนไฟเพียงเล็กน้อยเพื่อดึงความหวานออกมา"
+          "อาหารตามฤดูกาลที่ใช้เฉพาะวัตถุดิบออร์แกนิกและของป่าจากนอร์เวย์ ออกมาเบาและประณีต",
+          "คอร์สเซอร์ไพรส์เสิร์ฟจานที่ประณีตต่อเนื่อง จับคู่รสชาติและเนื้อสัมผัสได้ยอดเยี่ยม",
+          "เช่น กุ้งแลงกูสทีนเคลือบน้ำผึ้งย่างบนถ่าน เสิร์ฟกับเฮเซลนัทและกระเทียมอบ ส่วนเนื้อกวางเรนเดียร์บ่มแห้งคู่กับแบล็กเคอร์แรนต์และเวอร์บีนา"
         ],
         "vi": [
-          "Sốt lên men và khói phủ lớp lên nông sản Na Uy cho vị đậm sâu.",
-          "Vị chua được dùng mạnh tay, như cháo kem chua với giấm mận.",
-          "Hải sản có vỏ như tôm hùm Na Uy được qua lửa nhẹ để làm nổi vị ngọt."
+          "Các món theo mùa chỉ dùng nguyên liệu hữu cơ và hái lượm của Na Uy, nhẹ nhàng và tinh tế.",
+          "Thực đơn bất ngờ nối tiếp những món làm công phu, kết hợp hương vị và kết cấu rất xuất sắc.",
+          "Chẳng hạn tôm hùm Na Uy phết mật ong nướng than ăn cùng hạt phỉ và tỏi nướng, còn tuần lộc ủ khô đi với lý chua đen và cỏ roi ngựa."
         ],
         "id": [
-          "Saus fermentasi dan asap yang ditumpuk pada hasil bumi Norwegia memberi gurih yang dalam.",
-          "Rasa asam dipakai dengan berani, seperti bubur krim asam dengan cuka plum.",
-          "Kerang-kerangan seperti langoustine diberi sentuhan api untuk memunculkan manisnya."
+          "Hidangan musiman yang hanya memakai bahan organik dan hasil petikan alam Norwegia terasa ringan dan halus.",
+          "Menu kejutan menghadirkan hidangan yang dibuat cermat, memadukan rasa dan tekstur dengan sangat baik.",
+          "Misalnya, langoustine berlapis madu yang dipanggang di atas bara disajikan dengan hazelnut dan bawang putih panggang, dan rusa kutub dry-aged dengan blackcurrant dan verbena."
+        ],
+        "es": [
+          "Los platos de temporada, hechos solo con ingredientes noruegos ecológicos y silvestres, resultan ligeros y delicados.",
+          "El menú sorpresa encadena platos muy trabajados que combinan sabores y texturas de forma soberbia.",
+          "Por ejemplo, cigala glaseada con miel y asada sobre brasas con avellanas y ajo asado, o reno madurado con grosella negra y verbena."
+        ],
+        "fr": [
+          "Les plats de saison, faits uniquement de produits norvégiens bio et cueillis, sont légers et délicats.",
+          "Le menu surprise enchaîne des assiettes soignées qui marient superbement saveurs et textures.",
+          "Par exemple, langoustine glacée au miel grillée sur la braise avec noisettes et ail rôti, ou renne maturé avec cassis et verveine."
+        ],
+        "it": [
+          "I piatti di stagione, fatti solo con ingredienti norvegesi biologici e raccolti in natura, risultano leggeri e delicati.",
+          "Il menu a sorpresa propone piatti curati che combinano in modo superbo sapori e consistenze.",
+          "Per esempio, scampo glassato al miele cotto sulla brace con nocciole e aglio arrosto, o renna frollata con ribes nero e verbena."
+        ],
+        "pt-BR": [
+          "Os pratos da estação, feitos só com ingredientes noruegueses orgânicos e coletados na natureza, são leves e delicados.",
+          "O menu surpresa traz pratos bem trabalhados que combinam sabores e texturas de forma excelente.",
+          "Por exemplo, lagostim glaceado com mel e grelhado na brasa com avelãs e alho assado, ou rena maturada com cassis e verbena."
+        ],
+        "de": [
+          "Saisonale Gerichte nur aus biologischen und wild gesammelten norwegischen Zutaten wirken leicht und fein.",
+          "Das Überraschungsmenü reiht sorgfältig gearbeitete Gerichte aneinander, die Aromen und Texturen hervorragend verbinden.",
+          "Etwa honigglasierter Kaisergranat über Glut gegrillt mit Haselnüssen und geröstetem Knoblauch, oder trocken gereiftes Rentier mit Johannisbeere und Verbene."
+        ],
+        "ru": [
+          "Сезонные блюда только из норвежских органических и собранных в дикой природе продуктов получаются лёгкими и тонкими.",
+          "Сюрприз-сет — череда тщательно сделанных блюд, где вкусы и текстуры сочетаются превосходно.",
+          "Например, лангустин в медовой глазури на углях с фундуком и печёным чесноком или выдержанная оленина с чёрной смородиной и вербеной."
+        ],
+        "cs": [
+          "Sezonní jídla jen z norských bio a sbíraných surovin jsou lehká a jemná.",
+          "Překvapivé degustační menu řadí pečlivě připravená jídla, která skvěle spojují chutě a textury.",
+          "Třeba humrík glazovaný medem a grilovaný na uhlíkách s lískovými ořechy a pečeným česnekem, nebo zrálý sob s černým rybízem a verbenou."
+        ],
+        "pl": [
+          "Sezonowe dania wyłącznie z norweskich produktów ekologicznych i zbieranych w naturze są lekkie i subtelne.",
+          "Menu niespodzianka to ciąg starannie przygotowanych dań, które znakomicie łączą smaki i tekstury.",
+          "Na przykład langustynka w miodowej glazurze z grilla na żarze z orzechami laskowymi i pieczonym czosnkiem albo sezonowany renifer z czarną porzeczką i werbeną."
+        ],
+        "el": [
+          "Τα εποχικά πιάτα, μόνο με βιολογικά και άγρια νορβηγικά υλικά, βγαίνουν ελαφριά και λεπτά.",
+          "Το μενού έκπληξη φέρνει προσεγμένα πιάτα που συνδυάζουν εξαιρετικά γεύσεις και υφές.",
+          "Για παράδειγμα, καραβίδα γλασαρισμένη με μέλι στα κάρβουνα με φουντούκια και ψητό σκόρδο, ή ωριμασμένος τάρανδος με φραγκοστάφυλο και λουίζα."
+        ],
+        "tr": [
+          "Yalnızca organik ve doğadan toplanmış Norveç malzemeleriyle yapılan mevsim yemekleri hafif ve zarif.",
+          "Sürpriz tadım menüsü, tatları ve dokuları ustaca birleştiren özenli tabaklarla ilerliyor.",
+          "Örneğin közde ızgara bal sırlı langustin fındık ve közlenmiş sarımsakla, kuru dinlendirilmiş ren geyiği ise frenk üzümü ve mineçiçeğiyle geliyor."
+        ],
+        "nl": [
+          "Seizoensgerechten van uitsluitend biologische en wild geplukte Noorse ingrediënten zijn licht en verfijnd.",
+          "Het verrassingsmenu brengt zorgvuldig gemaakte gerechten die smaken en texturen uitstekend combineren.",
+          "Bijvoorbeeld met honing geglazuurde langoustine van de sintels met hazelnoten en geroosterde knoflook, of gerijpt rendier met zwarte bes en verbena."
+        ],
+        "da": [
+          "Sæsonretter lavet udelukkende af økologiske og vildtsankede norske råvarer er lette og fine.",
+          "Overraskelsesmenuen byder på omhyggeligt lavede retter, der forener smage og teksturer fremragende.",
+          "For eksempel honningglaseret jomfruhummer grillet over gløder med hasselnødder og ristet hvidløg, eller tørmodnet rensdyr med solbær og verbena."
+        ],
+        "nb": [
+          "Sesongretter laget bare av økologiske og sankede norske råvarer er lette og fine.",
+          "Overraskelsesmenyen byr på nøye laget retter som setter sammen smaker og teksturer på fremragende vis.",
+          "For eksempel honningglasert sjøkreps grillet over glør med hasselnøtter og ristet hvitløk, eller tørrmodnet reinsdyr med solbær og verbena."
+        ],
+        "sv": [
+          "Säsongsrätter gjorda enbart på ekologiska och vildplockade norska råvaror är lätta och fina.",
+          "Överraskningsmenyn bjuder på omsorgsfullt lagade rätter som förenar smaker och texturer utmärkt.",
+          "Till exempel honungsglaserad havskräfta grillad över glöd med hasselnötter och rostad vitlök, eller torrhängd ren med svarta vinbär och verbena."
+        ],
+        "fi": [
+          "Vain luomu- ja luonnosta kerätyistä norjalaisista raaka-aineista tehdyt sesonkiruoat ovat keveitä ja hienostuneita.",
+          "Yllätysmaistelumenu tuo huolella tehtyjä annoksia, joissa maut ja rakenteet yhdistyvät erinomaisesti.",
+          "Esimerkiksi hunajalla kuorrutettu, hiilloksella grillattu keisarihummeri tulee hasselpähkinöiden ja paahdetun valkosipulin kanssa ja kuivakypsytetty poro mustaherukan ja rautayrtin kanssa."
         ]
       },
       "signature": {
-        "nb": "Rømmegrøt med røkt reinsdyrhjerte",
-        "en": "Sour-cream porridge with smoked reindeer heart",
-        "ko": "훈제 순록 심장을 올린 사워크림 죽",
-        "ru": "Сметанная каша с копчёным оленьим сердцем",
-        "cs": "Kaše ze zakysané smetany s uzeným sobím srdcem",
-        "pl": "Kasza na kwaśnej śmietanie z wędzonym sercem renifera",
-        "el": "Χυλός με ξινή κρέμα και καπνιστή καρδιά ταράνδου",
-        "tr": "Tütsülenmiş ren geyiği yürekli ekşi krema lapası",
-        "es": "Gachas de nata agria con corazón de reno ahumado",
-        "fr": "Bouillie à la crème aigre et cœur de renne fumé",
-        "it": "Porridge alla panna acida con cuore di renna affumicato",
-        "pt-BR": "Mingau de creme azedo com coração de rena defumado",
-        "de": "Sauerrahmbrei mit geräuchertem Rentierherz",
-        "nl": "Pap van zure room met gerookt rendierhart",
-        "da": "Rømmegrød med røget rensdyrhjerte",
-        "sv": "Gräddfilsgröt med rökt renhjärta",
-        "fi": "Kermaviilipuuro ja savustettu poronsydän",
-        "ja": "サワークリームの粥と燻製トナカイの心臓",
-        "zh-Hans": "烟熏驯鹿心酸奶油粥",
-        "zh-Hant": "酸奶油粥佐煙燻馴鹿心",
-        "th": "โจ๊กซาวร์ครีมกับหัวใจกวางเรนเดียร์รมควัน",
-        "vi": "Cháo kem chua với tim tuần lộc hun khói",
-        "id": "Bubur krim asam dengan jantung rusa kutub asap"
+        "ko": "꿀 바른 숯불 구이 랑구스틴",
+        "en": "Honey-glazed langoustine grilled over embers",
+        "ja": "炭火焼きのハチミツがけラングスティーヌ",
+        "zh-Hans": "炭烤蜂蜜挪威海螯虾",
+        "zh-Hant": "炭烤蜂蜜挪威海螯蝦",
+        "th": "กุ้งแลงกูสทีนเคลือบน้ำผึ้งย่างถ่าน",
+        "vi": "Tôm hùm Na Uy phết mật ong nướng than",
+        "id": "Langoustine berlapis madu panggang bara",
+        "es": "Cigala glaseada con miel a la brasa",
+        "fr": "Langoustine glacée au miel grillée sur la braise",
+        "it": "Scampo glassato al miele alla brace",
+        "pt-BR": "Lagostim glaceado com mel na brasa",
+        "de": "Honigglasierter Kaisergranat von der Glut",
+        "ru": "Лангустин в медовой глазури на углях",
+        "cs": "Humrík glazovaný medem z uhlíků",
+        "pl": "Langustynka w miodowej glazurze z żaru",
+        "el": "Καραβίδα με μέλι στα κάρβουνα",
+        "tr": "Közde bal sırlı langustin",
+        "nl": "Met honing geglazuurde langoustine van de sintels",
+        "da": "Honningglaseret jomfruhummer fra gløderne",
+        "nb": "Honningglasert sjøkreps fra glørne",
+        "sv": "Honungsglaserad havskräfta från glöden",
+        "fi": "Hunajakuorrutettu keisarihummeri hiilloksella"
       },
       "sources": [
-        "https://guide.michelin.com/tr/en/oslo-region/oslo/restaurant/maaemo-1194933",
-        "https://foodle.pro/neilachef/meals/oslo/maaemo-1/8481",
-        "https://foodle.pro/neilachef/meals/oslo/maaemo-1/68187"
+        "https://guide.michelin.com/en/oslo-region/oslo/restaurant/maaemo-1194933",
+        "https://www.visitnorway.com/things-to-do/food-and-drink/restaurants/here-are-the-norwegian-michelin-restaurants/",
+        "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-nordic-denmark-finland-iceland-norway-sweden-2026-new-stars-bib-gourmands-special-awards"
       ]
     }
   ]
