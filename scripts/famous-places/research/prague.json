@@ -96,21 +96,6 @@
       }
     ]
   },
-  "_skipped": {
-    "Eska": "맛 묘사가 실린 광고 아닌 평을 찾지 못함(2014 개업 예고 글뿐)",
-    "Cukrárna Myšák": "1948년 국유화 뒤 끊겼다가 2017년 다시 열어 같은 자리 10년이 안 됨",
-    "Sisters": "맛 평이 실린 Expats.cz 2014 글에 'PARTNER ARTICLE' 표시가 있어 광고 여부가 애매",
-    "Jan Paukert": "나로드니 본점이 문 닫고 2015년 카를린으로 옮김 · 새 자리 평이 맛 묘사 없음",
-    "Café Louvre": "맛 묘사가 이용자 리뷰뿐, 언론 · 평론가 평을 못 찾음",
-    "La Degustation Bohême Bourgeoise": "찾은 맛 평(jidlonacestach 2025)에 'invitation' 꼬리표 — 초대 글",
-    "Café Imperial": "언론 평이 2007 · 2009년 글뿐이고 평이 엇갈림",
-    "Café Savoy": "맛을 직접 묘사한 광고 아닌 평을 못 찾음(크기 · 메뉴 소개뿐)",
-    "U Medvídků": "광고 아닌 평의 맛 묘사가 얇음(관광청 · Frommers 모두 '좋다' 수준)",
-    "Na Kopci": "빕 구르망 2015년부터지만 맛을 묘사한 최근 평을 못 찾음 · 메뉴가 철마다 바뀌어 대표 메뉴 없음",
-    "U Kalendů": "같은 자리 10년 · 여러 해 평가 근거를 못 찾음(빕 구르망 2025~2026)",
-    "Pivovarský dům": "창업 연도 · 최근 12달 영업을 광고 아닌 출처로 확인 못 함",
-    "Vinohradský pivovar": "지금도 그 자리에서 양조하는지 출처가 엇갈림"
-  },
   "prague-u-zlateho-tygra": {
     "longevity": {
       "url": "https://www.kudyznudy.cz/aktivity/pivnice-u-zlateho-tygra-na-starem-meste-prazskem",
@@ -141,5 +126,94 @@
         "quote": "Indulge in a selection of local bar snacks, including fragrant, marinated beer cheese"
       }
     ]
+  },
+  "prague-lokal-dlouhaaa": {
+    "longevity": {
+      "url": "https://prague.eu/en/objevujte/lokal-dlouhaaa",
+      "quote": "Lokál Dlouhá opened in 2009 in extensive premises",
+      "note": "2009년 개업, Lokál 의 첫 집(본점)"
+    },
+    "open": {
+      "url": "https://kalendarakci.ambi.cz/en/traditional-pig-slaughter-feast-at-lokal-dlouhaaa-february-2026",
+      "quote": "Saturday 7. 2. 2026 11:00 – till closing",
+      "date": "2026-02-07",
+      "note": "운영사(Ambiente) 행사 안내: 'Traditional pig-slaughter feast at Lokál Dlouhááá', 2026-02-07"
+    },
+    "address": {
+      "url": "https://prague.eu/en/objevujte/lokal-dlouhaaa",
+      "quote": "Dlouhá 33, 110 00, Staré Město, Praha 1"
+    },
+    "signature": {
+      "url": "https://www.expats.cz/czech-news/article/lokal",
+      "quote": "I got the beef tartare, tatarský biftek, I'd been dreaming of since my first visit (178 CZK)."
+    },
+    "notes": [
+      {
+        "url": "https://prague.eu/en/objevujte/lokal-dlouhaaa",
+        "quote": "Honest Czech cuisine, based on traditional recipes, is made with Czech ingredients from local suppliers."
+      },
+      {
+        "url": "https://www.expats.cz/czech-news/article/lokal",
+        "quote": "The quality, tasty meat was pounded flat and not overcooked."
+      },
+      {
+        "url": "https://www.expats.cz/czech-news/article/lokal",
+        "quote": "The top-quality minced meat was mixed in the kitchen with salt, onion, garlic, lots of chopped pickle"
+      },
+      {
+        "url": "https://www.expats.cz/czech-news/article/lokal",
+        "quote": "The beer is unpasteurized and stored in a large tank."
+      }
+    ]
+  },
+  "prague-field": {
+    "longevity": {
+      "url": "https://www.e15.cz/byznys/obchod-a-sluzby/michelinskou-hvezdu-ziskala-treti-ceska-restaurace-ma-ji-prazska-field-1278135",
+      "quote": "Field získal ocenění po zhruba roce a čtvrt od otevření.",
+      "note": "e15 2016-03-09: 첫 미쉐린 별(2016), 2026년 체코 가이드까지 별 유지(10년)"
+    },
+    "open": {
+      "url": "https://www.expats.cz/czech-news/article/prague-adds-four-michelin-stars-the-restaurants-to-know-in-czechia-s-2026-guide",
+      "quote": "Casa De Carli, Field, La Degustation Bohême Bourgeoise, LEVITATE and Štangl.",
+      "date": "2026-11-21",
+      "note": "Expats.cz 2026-11-21 미쉐린 체코 2026 기사, 별을 지킨 프라하 식당 다섯 곳 목록에 Field"
+    },
+    "address": {
+      "url": "https://guide.michelin.com/en/prague/prague/restaurant/field",
+      "quote": "U Milosrdných 12, Prague, 110 00, Czechia"
+    },
+    "signature": {
+      "url": "https://guide.michelin.com/en/prague/prague/restaurant/field",
+      "quote": "Worth mentioning are dishes such as ‘Crayfish, caviar, cream, Noilly Prat’"
+    },
+    "notes": [
+      {
+        "url": "https://guide.michelin.com/en/prague/prague/restaurant/field",
+        "quote": "their tasting menu comprises creative, well-balanced dishes"
+      },
+      {
+        "url": "https://www.timeout.com/prague/restaurants/field",
+        "quote": "Inventive twists on Czech cuisine might incorporate lamb or rabbit, mushrooms and root vegetables"
+      },
+      {
+        "url": "https://guide.michelin.com/en/prague/prague/restaurant/field",
+        "quote": "Don't be surprised to see a sauce being flambéed tableside or smoke rising from a box!"
+      }
+    ]
+  },
+  "_skipped": {
+    "Eska": "맛 묘사가 실린 광고 아닌 평을 찾지 못함(2014 개업 예고 글뿐)",
+    "Cukrárna Myšák": "1948년 국유화 뒤 끊겼다가 2017년 다시 열어 같은 자리 10년이 안 됨",
+    "Sisters": "맛 평이 실린 Expats.cz 2014 글에 'PARTNER ARTICLE' 표시가 있어 광고 여부가 애매",
+    "Jan Paukert": "나로드니 본점이 문 닫고 2015년 카를린으로 옮김 · 새 자리 평이 맛 묘사 없음",
+    "Café Louvre": "맛 묘사가 이용자 리뷰뿐, 언론 · 평론가 평을 못 찾음",
+    "La Degustation Bohême Bourgeoise": "찾은 맛 평(jidlonacestach 2025)에 'invitation' 꼬리표 — 초대 글",
+    "Café Imperial": "언론 평이 2007 · 2009년 글뿐이고 평이 엇갈림",
+    "Café Savoy": "맛을 직접 묘사한 광고 아닌 평을 못 찾음(크기 · 메뉴 소개뿐)",
+    "U Medvídků": "광고 아닌 평의 맛 묘사가 얇음(관광청 · Frommers 모두 '좋다' 수준)",
+    "Na Kopci": "빕 구르망 2015년부터지만 맛을 묘사한 최근 평을 못 찾음 · 메뉴가 철마다 바뀌어 대표 메뉴 없음",
+    "U Kalendů": "같은 자리 10년 · 여러 해 평가 근거를 못 찾음(빕 구르망 2025~2026)",
+    "Pivovarský dům": "창업 연도 · 최근 12달 영업을 광고 아닌 출처로 확인 못 함",
+    "Vinohradský pivovar": "지금도 그 자리에서 양조하는지 출처가 엇갈림"
   }
 }

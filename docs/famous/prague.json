@@ -66,160 +66,182 @@
         "id": "Masakan pub Ceko"
       },
       "symbol": "mug.fill",
-      "address": "Dlouhá 33, 110 00 Praha 1 – Staré Město",
+      "address": "Dlouhá 33, 110 00, Staré Město, Praha 1",
       "latitude": 50.0906955,
       "longitude": 14.4257576,
       "family": "basic",
       "depth": 3.5,
-      "kick": 2.5,
+      "kick": 3.0,
       "axes": {},
       "confidence": "medium",
       "eye": "technique",
       "notes": {
         "ko": [
-          "체코 가정식 그대로의 든든한 맛이고, 슈니첼은 버터에 튀겨 돼지기름 버전보다 가볍고 빵가루가 산뜻하다.",
-          "타르타르는 피클 때문에 새콤달콤하고 양념이 세서 고기 맛을 덮을 만큼 톡 쏜다.",
-          "탱크에서 바로 따르는 비살균 필스너는 탄산이 순하고 거품을 두껍게 올려 부드럽다."
+          "전통 레시피로 지역 공급처의 체코 재료를 써서 정직한 체코 음식을 낸다.",
+          "슈니첼은 질 좋고 맛있는 고기를 얇게 두드려 너무 익히지 않는다.",
+          "소고기 타르타르는 주방에서 소금, 양파, 마늘, 다진 피클을 듬뿍 넣어 버무려 나온다.",
+          "맥주는 살균하지 않고 큰 탱크에 담아 둔다."
         ],
         "en": [
-          "Hearty home-style Czech cooking; the schnitzel is fried in butter, lighter than lard versions, with fresh crumbs.",
-          "The tartare is tart-sweet from pickles and seasoned hard enough to overshadow the meat.",
-          "Unpasteurized Pilsner poured straight from the tank has soft carbonation and a thick, creamy head."
-        ],
-        "ru": [
-          "Сытная домашняя чешская кухня; шницель жарят на сливочном масле, он легче, чем на смальце, и в свежей панировке.",
-          "Тартар кисло-сладкий от маринованных огурцов и приправлен так сильно, что заглушает мясо.",
-          "Непастеризованный «Пльзень» прямо из танка мягко газирован, с густой сливочной пеной."
-        ],
-        "cs": [
-          "Poctivá česká domácí kuchyně, řízek se smaží na másle, je lehčí než na sádle a má čerstvou strouhanku.",
-          "Tatarák je kyselosladký od okurek a dochucený tak výrazně, že přebije maso.",
-          "Nepasterovaný Pilsner čepovaný přímo z tanku má jemné perlení a hustou, krémovou pěnu."
-        ],
-        "pl": [
-          "Treściwa czeska kuchnia domowa; sznycel smaży się na maśle, jest lżejszy niż wersje na smalcu i ma świeżą panierkę.",
-          "Tatar jest kwaśno-słodki od pikli i doprawiony tak mocno, że przyćmiewa mięso.",
-          "Niepasteryzowany pilzner nalewany prosto z tanku ma łagodne nasycenie i gęstą, kremową pianę."
-        ],
-        "el": [
-          "Χορταστική τσέχικη σπιτική κουζίνα· το σνίτσελ τηγανίζεται σε βούτυρο, πιο ελαφρύ από τις εκδοχές με λαρδί, με φρέσκια γαλέτα.",
-          "Το ταρτάρ είναι γλυκόξινο από τα τουρσιά και τόσο έντονα καρυκευμένο που επισκιάζει το κρέας.",
-          "Η απαστερίωτη Pilsner, που σερβίρεται κατευθείαν από τη δεξαμενή, έχει απαλό ανθρακικό και πηχτό, κρεμώδη αφρό."
-        ],
-        "tr": [
-          "Doyurucu Çek ev yemekleri; şnitzel domuz yağı yerine tereyağında kızartıldığı için daha hafif, galetası taze.",
-          "Tartar turşudan gelen ekşi-tatlı bir tatta ve eti gölgede bırakacak kadar sert baharatlı.",
-          "Doğrudan tanktan dökülen pastörize edilmemiş Pilsner'in gazı yumuşak, köpüğü kalın ve kremamsı."
-        ],
-        "es": [
-          "Cocina checa casera y contundente; el escalope se fríe en mantequilla, más ligero que con manteca, con un pan rallado fresco.",
-          "El tartar es agridulce por los pepinillos y va tan sazonado que eclipsa a la carne.",
-          "La pilsner sin pasteurizar, servida directamente del tanque, tiene un carbónico suave y una espuma espesa y cremosa."
-        ],
-        "fr": [
-          "Une cuisine tchèque familiale et copieuse ; le schnitzel est frit au beurre, plus léger que les versions au saindoux, avec une chapelure fraîche.",
-          "Le tartare est aigre-doux grâce aux pickles et assaisonné assez fort pour éclipser la viande.",
-          "La Pilsner non pasteurisée servie directement depuis la cuve a une effervescence douce et une mousse épaisse et crémeuse."
-        ],
-        "it": [
-          "Cucina ceca casalinga e sostanziosa; la cotoletta è fritta nel burro, più leggera delle versioni allo strutto, con una panatura fresca.",
-          "La tartare è agrodolce per i sottaceti e condita così forte da coprire la carne.",
-          "La Pilsner non pastorizzata spillata direttamente dal tank ha una carbonazione morbida e una schiuma spessa e cremosa."
-        ],
-        "pt-BR": [
-          "Comida caseira tcheca farta; o schnitzel é frito na manteiga, mais leve que as versões na banha, com farinha de rosca fresca.",
-          "O tartare é agridoce por causa dos picles e tão temperado que encobre a carne.",
-          "A Pilsner não pasteurizada, tirada direto do tanque, tem gás suave e um colarinho espesso e cremoso."
-        ],
-        "de": [
-          "Deftige tschechische Hausmannskost, das Schnitzel wird in Butter gebraten, leichter als in Schmalz, mit frischer Panade.",
-          "Das Tatar ist durch Gewürzgurken säuerlich-süß und so kräftig gewürzt, dass es das Fleisch überdeckt.",
-          "Unpasteurisiertes Pilsner direkt aus dem Tank hat sanfte Kohlensäure und eine dicke, cremige Schaumkrone."
-        ],
-        "nl": [
-          "Stevige Tsjechische huiskeuken; de schnitzel wordt in boter gebakken, lichter dan versies in reuzel, met vers paneermeel.",
-          "De tartaar is zuurzoet door augurk en zo stevig gekruid dat het vlees erachter verdwijnt.",
-          "Ongepasteuriseerde pilsner, rechtstreeks uit de tank getapt, heeft een zachte koolzuur en een dikke, romige schuimkraag."
-        ],
-        "da": [
-          "Solid tjekkisk hjemmemad; schnitzlen steges i smør, lettere end udgaver i svinefedt, med frisk rasp.",
-          "Tataren er sursød fra pickles og så kraftigt krydret, at den overdøver kødet.",
-          "Upasteuriseret pilsner tappet direkte fra tanken har blød kulsyre og et tykt, cremet skum."
-        ],
-        "nb": [
-          "Solid tsjekkisk husmannskost; schnitzelen stekes i smør, lettere enn varianter i smult, med fersk griljermel.",
-          "Tartaren er syrlig-søt fra sylteagurk og så kraftig krydret at den overdøver kjøttet.",
-          "Upasteurisert pilsner tappet rett fra tanken har myk kullsyre og et tykt, kremet skum."
-        ],
-        "sv": [
-          "Rejäl tjeckisk husmanskost; schnitzeln steks i smör, lättare än varianter i ister, med färskt ströbröd.",
-          "Råbiffen är sötsyrlig av pickles och så hårt kryddad att den överröstar köttet.",
-          "Opastöriserad pilsner tappad direkt från tanken har mjuk kolsyra och ett tjockt, krämigt skum."
-        ],
-        "fi": [
-          "Tuhtia tšekkiläistä kotiruokaa; leike paistetaan voissa, mikä on laardiversioita kevyempää, ja korppujauho on tuoretta.",
-          "Tartar on suolakurkun ansiosta hapanimelä ja niin voimakkaasti maustettu, että se peittää lihan.",
-          "Suoraan tankista laskettu pastöroimaton pilsner on pehmeästi hiilihappoinen, ja siinä on paksu, kermainen vaahto."
+          "Honest Czech cooking from traditional recipes, made with Czech ingredients from local suppliers.",
+          "The schnitzel uses good, tasty meat pounded thin and not overcooked.",
+          "The beef tartare comes mixed in the kitchen with salt, onion, garlic and plenty of chopped pickle.",
+          "The beer is unpasteurized and kept in a large tank."
         ],
         "ja": [
-          "しっかりしたチェコの家庭料理で、シュニッツェルはラードではなくバターで揚げ、パン粉も新しく軽い。",
-          "タルタルはピクルスで甘酸っぱく、肉の味が隠れるほど味付けが強い。",
-          "タンクから直接注ぐ非加熱のピルスナーは、炭酸がやわらかく、泡が厚くクリーミー。"
+          "伝統的なレシピで、地元の仕入れ先のチェコ産食材を使った実直なチェコ料理。",
+          "シュニッツェルは質の良いおいしい肉を薄く叩き、火を入れすぎない。",
+          "牛肉のタルタルは厨房で塩、玉ねぎ、にんにく、刻んだピクルスをたっぷり混ぜて出てくる。",
+          "ビールは非加熱で、大きなタンクに貯蔵している。"
         ],
         "zh-Hans": [
-          "扎实的捷克家常菜；炸肉排用黄油炸，比猪油版轻盈，面包糠新鲜。",
-          "鞑靼牛肉因腌黄瓜而酸甜，调味重到压过了肉味。",
-          "直接从罐里打出的未巴氏杀菌皮尔森啤酒气泡柔和，泡沫厚实绵密。"
+          "按传统菜谱、用本地供应商的捷克食材做的实在捷克菜。",
+          "炸肉排用的是好吃的优质肉，拍得很薄，也不会炸过头。",
+          "鞑靼牛肉在厨房里拌好，加了盐、洋葱、大蒜和大量切碎的酸黄瓜。",
+          "啤酒未经巴氏杀菌，储存在大罐里。"
         ],
         "zh-Hant": [
-          "飽足的捷克家常菜；炸豬排用奶油炸，比豬油版本清爽，麵包粉也新鮮。",
-          "韃靼牛肉帶醃黃瓜的酸甜，調味重到蓋過肉味。",
-          "從酒槽直接打出的未殺菌皮爾森啤酒，氣泡柔和，泡沫厚實綿密。"
+          "依傳統食譜、用在地供應商的捷克食材做的實在捷克菜。",
+          "炸肉排用的是好吃的優質肉，拍得很薄，也不會炸過頭。",
+          "韃靼牛肉在廚房拌好，加了鹽、洋蔥、大蒜和大量切碎的醃黃瓜。",
+          "啤酒未經巴氏殺菌，儲存在大槽裡。"
         ],
         "th": [
-          "อาหารบ้านเช็กที่อิ่มท้อง ชนิตเซลทอดด้วยเนย เบากว่าแบบทอดน้ำมันหมู และใช้เกล็ดขนมปังสด",
-          "ทาร์ทาร์เปรี้ยวหวานจากผักดอง และปรุงรสจัดจนกลบรสเนื้อ",
-          "พิลส์เนอร์ไม่พาสเจอไรซ์รินตรงจากถัง ฟองแก๊สนุ่มและฟองหน้าหนาครีมมี่"
+          "อาหารเช็กแบบตรงไปตรงมาตามสูตรดั้งเดิม ใช้วัตถุดิบเช็กจากผู้ส่งในท้องถิ่น",
+          "ชนิตเซลใช้เนื้อคุณภาพดีรสอร่อย ทุบให้แบนและไม่สุกเกินไป",
+          "ทาร์ทาร์เนื้อวัวคลุกในครัวกับเกลือ หอมใหญ่ กระเทียม และผักดองสับจำนวนมาก",
+          "เบียร์ไม่ผ่านการพาสเจอไรซ์และเก็บในถังขนาดใหญ่"
         ],
         "vi": [
-          "Món nhà nấu kiểu Séc đầy đặn; schnitzel chiên bằng bơ nên nhẹ hơn loại chiên mỡ heo, vụn bánh mì tươi.",
-          "Món thịt bò sống chua ngọt nhờ dưa muối, nêm đậm đến mức lấn át vị thịt.",
-          "Bia Pilsner không tiệt trùng rót thẳng từ bồn có ga dịu và lớp bọt dày như kem."
+          "Món Séc chân chất theo công thức truyền thống, dùng nguyên liệu Séc từ nhà cung cấp địa phương.",
+          "Schnitzel dùng thịt ngon, chất lượng, được dần mỏng và không chiên quá chín.",
+          "Bò tartare được trộn sẵn trong bếp với muối, hành tây, tỏi và nhiều dưa chuột muối băm.",
+          "Bia không tiệt trùng và được chứa trong bồn lớn."
         ],
         "id": [
-          "Masakan rumahan Ceko yang mengenyangkan; schnitzel-nya digoreng dengan mentega, lebih ringan daripada versi lemak babi, dengan remah roti segar.",
-          "Tartarnya asam manis dari acar dan bumbunya cukup kuat hingga menutupi rasa daging.",
-          "Pilsner tanpa pasteurisasi yang dituang langsung dari tangki punya soda yang lembut dan busa yang tebal dan creamy."
+          "Masakan Ceko yang jujur dari resep tradisional, dengan bahan Ceko dari pemasok lokal.",
+          "Schnitzel-nya memakai daging berkualitas yang enak, dipipihkan dan tidak dimasak berlebihan.",
+          "Tartar daging sapinya diaduk di dapur dengan garam, bawang bombai, bawang putih, dan banyak acar cincang.",
+          "Birnya tidak dipasteurisasi dan disimpan dalam tangki besar."
+        ],
+        "es": [
+          "Cocina checa honesta de recetas tradicionales, con ingredientes checos de proveedores locales.",
+          "El escalope lleva carne buena y sabrosa, aplanada y sin pasarse de cocción.",
+          "El tartar de ternera llega mezclado en cocina con sal, cebolla, ajo y mucho pepinillo picado.",
+          "La cerveza no está pasteurizada y se guarda en un gran tanque."
+        ],
+        "fr": [
+          "Une cuisine tchèque honnête, de recettes traditionnelles, avec des produits tchèques de fournisseurs locaux.",
+          "Le schnitzel est fait d'une bonne viande savoureuse, aplatie et pas trop cuite.",
+          "Le tartare de bœuf est mélangé en cuisine avec sel, oignon, ail et beaucoup de cornichons hachés.",
+          "La bière est non pasteurisée et conservée dans une grande cuve."
+        ],
+        "it": [
+          "Cucina ceca onesta da ricette tradizionali, con ingredienti cechi di fornitori locali.",
+          "La cotoletta è fatta con carne buona e saporita, battuta sottile e non troppo cotta.",
+          "La tartare di manzo arriva condita in cucina con sale, cipolla, aglio e tanti cetriolini tritati.",
+          "La birra non è pastorizzata ed è conservata in un grande tank."
+        ],
+        "pt-BR": [
+          "Comida tcheca honesta de receitas tradicionais, com ingredientes tchecos de fornecedores locais.",
+          "O schnitzel leva carne boa e saborosa, batida fina e sem passar do ponto.",
+          "O tartare de carne vem misturado na cozinha com sal, cebola, alho e bastante picles picado.",
+          "A cerveja não é pasteurizada e fica guardada em um grande tanque."
+        ],
+        "de": [
+          "Ehrliche tschechische Küche nach traditionellen Rezepten, mit tschechischen Zutaten von regionalen Lieferanten.",
+          "Das Schnitzel ist aus gutem, schmackhaftem Fleisch, dünn geklopft und nicht zu lange gebraten.",
+          "Das Rindertatar wird in der Küche mit Salz, Zwiebel, Knoblauch und reichlich gehackter Gewürzgurke angemacht.",
+          "Das Bier ist unpasteurisiert und lagert in einem großen Tank."
+        ],
+        "ru": [
+          "Честная чешская кухня по традиционным рецептам, из чешских продуктов от местных поставщиков.",
+          "Шницель из хорошего, вкусного мяса, тонко отбитого и не пережаренного.",
+          "Тартар из говядины смешивают на кухне с солью, луком, чесноком и большим количеством рубленых огурчиков.",
+          "Пиво не пастеризовано и хранится в большом танке."
+        ],
+        "cs": [
+          "Poctivá česká kuchyně podle tradičních receptů, z českých surovin od místních dodavatelů.",
+          "Řízek je z kvalitního, chutného masa, naklepaný natenko a ne převařený.",
+          "Tatarák se míchá v kuchyni se solí, cibulí, česnekem a spoustou nasekané okurky.",
+          "Pivo je nepasterované a skladuje se ve velkém tanku."
+        ],
+        "pl": [
+          "Uczciwa kuchnia czeska według tradycyjnych przepisów, z czeskich produktów od lokalnych dostawców.",
+          "Sznycel jest z dobrego, smacznego mięsa, cienko rozbitego i nie przesmażonego.",
+          "Tatar wołowy przychodzi wymieszany w kuchni z solą, cebulą, czosnkiem i dużą ilością siekanych ogórków.",
+          "Piwo jest niepasteryzowane i trzymane w dużym tanku."
+        ],
+        "el": [
+          "Τίμια τσέχικη κουζίνα από παραδοσιακές συνταγές, με τσέχικα υλικά από τοπικούς προμηθευτές.",
+          "Το σνίτσελ γίνεται από καλό, νόστιμο κρέας, χτυπημένο λεπτό και όχι παραψημένο.",
+          "Το ταρτάρ μοσχαριού ανακατεύεται στην κουζίνα με αλάτι, κρεμμύδι, σκόρδο και άφθονο ψιλοκομμένο τουρσί.",
+          "Η μπίρα είναι απαστερίωτη και φυλάσσεται σε μεγάλη δεξαμενή."
+        ],
+        "tr": [
+          "Geleneksel tariflerle, yerel tedarikçilerden Çek malzemeleriyle yapılan dürüst Çek yemekleri.",
+          "Şnitzel kaliteli, lezzetli etten, ince dövülmüş ve fazla pişirilmemiş.",
+          "Dana tartar mutfakta tuz, soğan, sarımsak ve bolca doğranmış turşuyla karıştırılıp geliyor.",
+          "Bira pastörize edilmemiş ve büyük bir tankta saklanıyor."
+        ],
+        "nl": [
+          "Eerlijke Tsjechische keuken volgens traditionele recepten, met Tsjechische producten van lokale leveranciers.",
+          "De schnitzel is van goed, smaakvol vlees, dun geslagen en niet te lang gebakken.",
+          "De rundertartaar wordt in de keuken aangemaakt met zout, ui, knoflook en flink wat gehakte augurk.",
+          "Het bier is ongepasteuriseerd en ligt in een grote tank."
+        ],
+        "da": [
+          "Ærlig tjekkisk mad efter traditionelle opskrifter, med tjekkiske råvarer fra lokale leverandører.",
+          "Schnitzlen er af godt, velsmagende kød, banket tyndt og ikke stegt for længe.",
+          "Oksetataren blandes i køkkenet med salt, løg, hvidløg og masser af hakket syltet agurk.",
+          "Øllet er upasteuriseret og opbevares i en stor tank."
+        ],
+        "nb": [
+          "Ærlig tsjekkisk mat etter tradisjonelle oppskrifter, med tsjekkiske råvarer fra lokale leverandører.",
+          "Schnitzelen er av godt, smakfullt kjøtt, banket tynt og ikke stekt for lenge.",
+          "Biff tartaren blandes på kjøkkenet med salt, løk, hvitløk og mye hakket sylteagurk.",
+          "Ølet er upasteurisert og lagres i en stor tank."
+        ],
+        "sv": [
+          "Ärlig tjeckisk mat efter traditionella recept, med tjeckiska råvaror från lokala leverantörer.",
+          "Schnitzeln är av bra, smakrikt kött, bankat tunt och inte för länge stekt.",
+          "Råbiffen blandas i köket med salt, lök, vitlök och rikligt med hackad inlagd gurka.",
+          "Ölet är opastöriserat och lagras i en stor tank."
+        ],
+        "fi": [
+          "Rehellistä tšekkiläistä ruokaa perinteisillä resepteillä, paikallisten toimittajien tšekkiläisistä raaka-aineista.",
+          "Leike on hyvää, maukasta lihaa, ohueksi nuijittua eikä liian kypsää.",
+          "Naudan tartar sekoitetaan keittiössä suolan, sipulin, valkosipulin ja runsaan hienonnetun suolakurkun kanssa.",
+          "Olut on pastöroimatonta ja sitä säilytetään suuressa tankissa."
         ]
       },
       "signature": {
-        "cs": "Svíčková na smetaně",
-        "en": "Svíčková (beef in cream sauce)",
-        "ko": "스비치코바 (크림 소스 소고기)",
-        "ru": "Свичкова (говядина в сливочном соусе)",
-        "pl": "Svíčková (wołowina w sosie śmietanowym)",
-        "el": "Σβίτσκοβα (βοδινό σε σάλτσα κρέμας)",
-        "tr": "Svíčková (kremalı soslu dana)",
-        "es": "Svíčková (ternera en salsa de nata)",
-        "fr": "Svíčková (bœuf à la sauce crème)",
-        "it": "Svíčková (manzo in salsa di panna)",
-        "pt-BR": "Svíčková (carne ao molho de creme)",
-        "de": "Svíčková (Rindfleisch in Rahmsauce)",
-        "nl": "Svíčková (rundvlees in roomsaus)",
-        "da": "Svíčková (oksekød i flødesauce)",
-        "nb": "Svíčková (storfekjøtt i fløtesaus)",
-        "sv": "Svíčková (nötkött i gräddsås)",
-        "fi": "Svíčková (naudanliha kermakastikkeessa)",
-        "ja": "スヴィチコヴァー（牛肉のクリームソース）",
-        "zh-Hans": "奶油酱牛肉",
-        "zh-Hant": "奶油醬燉牛肉",
-        "th": "สวีชโควา (เนื้อในซอสครีม)",
-        "vi": "Svíčková (bò sốt kem)",
-        "id": "Svíčková (sapi dalam saus krim)"
+        "cs": "Tatarský biftek",
+        "en": "Beef tartare (tatarský biftek)",
+        "ko": "타타르스키 비프텍 (소고기 타르타르)",
+        "ru": "Тартар из говядины (tatarský biftek)",
+        "pl": "Tatar wołowy (tatarský biftek)",
+        "el": "Ταρτάρ μοσχαριού (tatarský biftek)",
+        "tr": "Dana tartar (tatarský biftek)",
+        "es": "Tartar de ternera (tatarský biftek)",
+        "fr": "Tartare de bœuf (tatarský biftek)",
+        "it": "Tartare di manzo (tatarský biftek)",
+        "pt-BR": "Tartare de carne (tatarský biftek)",
+        "de": "Rindertatar (tatarský biftek)",
+        "nl": "Rundertartaar (tatarský biftek)",
+        "da": "Oksetatar (tatarský biftek)",
+        "nb": "Biff tartar (tatarský biftek)",
+        "sv": "Råbiff (tatarský biftek)",
+        "fi": "Naudan tartar (tatarský biftek)",
+        "ja": "牛肉のタルタル（タタルスキー・ビフテク）",
+        "zh-Hans": "鞑靼牛肉",
+        "zh-Hant": "韃靼牛肉",
+        "th": "ทาร์ทาร์เนื้อวัว (tatarský biftek)",
+        "vi": "Bò tartare (tatarský biftek)",
+        "id": "Tartar daging sapi (tatarský biftek)"
       },
       "sources": [
         "https://www.expats.cz/czech-news/article/lokal",
-        "https://english.radio.cz/node/8577004",
         "https://prague.eu/en/objevujte/lokal-dlouhaaa"
       ]
     },
@@ -286,126 +308,126 @@
       "latitude": 50.0918645,
       "longitude": 14.4220871,
       "family": "basic",
-      "depth": 3.5,
+      "depth": 3.0,
       "kick": 2.5,
       "axes": {},
       "confidence": "medium",
       "eye": "harmony",
       "notes": {
         "ko": [
-          "제철 체코 식재료를 쓰는 창의적인 코스로, 맛의 균형이 잘 잡혀 있다.",
-          "골수·와규 기름을 얹은 송아지나 타마리 글레이즈를 바른 불에 구운 오리 심장처럼 진하고 감칠맛 나는 접시가 중심이다.",
-          "테이블에서 플람베하거나 연기를 피워 향을 입히고, 디저트는 숲 열매로 가볍게 마무리한다."
+          "창의적이고 균형이 잘 잡힌 요리로 테이스팅 코스를 짠다.",
+          "체코 요리를 새롭게 비틀어 양고기나 토끼, 버섯, 뿌리채소를 쓰기도 한다.",
+          "테이블 옆에서 소스에 불을 붙이거나 상자에서 연기가 피어오르기도 한다."
         ],
         "en": [
-          "A creative tasting menu built on seasonal Czech produce, with well-balanced flavors.",
-          "Rich, savory plates lead, such as veal with bone marrow and Wagyu tallow or fire-grilled duck hearts in tamari glaze.",
-          "Tableside flambéing and smoke add aroma, and desserts finish light with forest berries."
-        ],
-        "ru": [
-          "Креативное дегустационное меню на сезонных чешских продуктах, со сбалансированными вкусами.",
-          "Ведут насыщенные пикантные блюда, например телятина с костным мозгом и жиром вагю или утиные сердечки на огне в глазури тамари.",
-          "Фламбирование у стола и дым добавляют аромата, а десерты с лесными ягодами завершают ужин легко."
-        ],
-        "cs": [
-          "Kreativní degustační menu postavené na sezonních českých surovinách, s dobře vyváženými chutěmi.",
-          "Vedou plné, chutné talíře, třeba telecí s kostní dření a lojem z wagyu nebo kachní srdíčka grilovaná na ohni v glazuře z tamari.",
-          "Flambování u stolu a kouř přidávají vůni a dezerty končí lehce lesními plody."
-        ],
-        "pl": [
-          "Kreatywne menu degustacyjne oparte na sezonowych czeskich produktach, o dobrze zrównoważonych smakach.",
-          "Prowadzą bogate, wytrawne talerze, jak cielęcina ze szpikiem i łojem wagyu czy grillowane nad ogniem serca kacze w glazurze tamari.",
-          "Flambirowanie przy stole i dym dodają aromatu, a desery kończą lekko owocami leśnymi."
-        ],
-        "el": [
-          "Ένα δημιουργικό μενού γευσιγνωσίας με εποχικά τσέχικα προϊόντα και καλά ισορροπημένες γεύσεις.",
-          "Πρωταγωνιστούν πλούσια, γευστικά πιάτα, όπως μοσχάρι με μεδούλι και λίπος Wagyu ή καρδιές πάπιας στη φωτιά με γλάσο ταμάρι.",
-          "Το φλαμπέ στο τραπέζι και ο καπνός προσθέτουν άρωμα, και τα επιδόρπια κλείνουν ελαφριά με μούρα του δάσους."
-        ],
-        "tr": [
-          "Mevsimlik Çek ürünleri üzerine kurulu, tatları iyi dengelenmiş yaratıcı bir tadım menüsü.",
-          "Kemik iliği ve Wagyu iç yağlı dana ya da tamari sırlı, ateşte ızgara ördek yüreği gibi zengin, lezzetli tabaklar öne çıkıyor.",
-          "Masada flambe ve duman aroma katıyor; tatlılar orman meyveleriyle hafif bitiyor."
-        ],
-        "es": [
-          "Un menú degustación creativo basado en producto checo de temporada, con sabores bien equilibrados.",
-          "Mandan los platos intensos y sabrosos, como la ternera con tuétano y sebo de wagyu o los corazones de pato a la brasa con glaseado de tamari.",
-          "El flambeado y el humo en la mesa aportan aroma, y los postres terminan ligeros con frutos del bosque."
-        ],
-        "fr": [
-          "Un menu dégustation créatif construit sur les produits tchèques de saison, aux saveurs bien équilibrées.",
-          "Les assiettes riches et savoureuses dominent, comme le veau à la moelle et au suif de wagyu ou les cœurs de canard grillés au feu, laqués au tamari.",
-          "Le flambage et la fumée en salle ajoutent de l'arôme, et les desserts finissent légers avec des fruits des bois."
-        ],
-        "it": [
-          "Un menu degustazione creativo costruito su prodotti cechi di stagione, con sapori ben bilanciati.",
-          "Dominano piatti ricchi e sapidi, come il vitello con midollo e grasso di Wagyu o i cuori d'anatra alla fiamma con glassa di tamari.",
-          "Flambé e fumo al tavolo aggiungono profumo, e i dessert chiudono leggeri con frutti di bosco."
-        ],
-        "pt-BR": [
-          "Um menu degustação criativo baseado em produtos tchecos da estação, com sabores bem equilibrados.",
-          "Predominam pratos ricos e saborosos, como vitela com tutano e gordura de wagyu ou corações de pato grelhados no fogo com glaceado de tamari.",
-          "Flambados e fumaça feitos à mesa acrescentam aroma, e as sobremesas terminam leves com frutas silvestres."
-        ],
-        "de": [
-          "Ein kreatives Degustationsmenü mit saisonalen tschechischen Produkten und ausgewogenen Aromen.",
-          "Gehaltvolle, würzige Teller stehen im Vordergrund, etwa Kalb mit Knochenmark und Wagyu-Talg oder über Feuer gegrillte Entenherzen in Tamari-Glasur.",
-          "Flambieren und Rauch am Tisch bringen Aroma, die Desserts enden leicht mit Waldbeeren."
-        ],
-        "nl": [
-          "Een creatief proeverijmenu op basis van Tsjechische seizoensproducten, met goed uitgebalanceerde smaken.",
-          "Rijke, hartige borden voeren de boventoon, zoals kalf met merg en wagyuvet of op vuur gegrilde eendenhartjes in tamariglazuur.",
-          "Flamberen aan tafel en rook voegen aroma toe, en de desserts eindigen licht met bosvruchten."
-        ],
-        "da": [
-          "En kreativ smagsmenu bygget på tjekkiske sæsonråvarer med velafbalancerede smage.",
-          "Fyldige, krydrede tallerkener fører an, som kalv med benmarv og wagyutalg eller flammegrillede andehjerter i tamariglasering.",
-          "Flambering ved bordet og røg giver aroma, og desserterne slutter let af med skovbær."
-        ],
-        "nb": [
-          "En kreativ smaksmeny bygget på tsjekkiske sesongråvarer, med velbalanserte smaker.",
-          "Fyldige, smaksrike tallerkener leder an, som kalv med benmarg og wagyutalg eller flammegrillede andehjerter i tamariglasur.",
-          "Flambering ved bordet og røyk gir aroma, og dessertene avslutter lett med skogsbær."
-        ],
-        "sv": [
-          "En kreativ avsmakningsmeny byggd på tjeckiska säsongsråvaror, med välbalanserade smaker.",
-          "Fylliga, smakrika tallrikar leder, som kalv med benmärg och wagyutalg eller eldgrillade ankhjärtan i tamariglaze.",
-          "Flambering vid bordet och rök ger arom, och desserterna avslutar lätt med skogsbär."
-        ],
-        "fi": [
-          "Luova maistelumenu, joka rakentuu tšekkiläisille kauden raaka-aineille ja jonka maut ovat hyvin tasapainossa.",
-          "Täyteläiset, suolaiset annokset ovat etualalla, kuten vasikka luuytimen ja wagyutalin kera tai tulella grillatut ankansydämet tamarilasituksessa.",
-          "Pöydässä liekittäminen ja savu tuovat aromia, ja jälkiruoat päättyvät kevyesti metsämarjoihin."
+          "The tasting menu is made of creative, well-balanced dishes.",
+          "Inventive twists on Czech cooking may bring in lamb or rabbit, mushrooms and root vegetables.",
+          "A sauce may be flambéed at the table, or smoke may rise from a box."
         ],
         "ja": [
-          "チェコの旬の素材を土台にした創作コースで、味の釣り合いがよい。",
-          "骨髄と和牛の脂を合わせた仔牛や、たまり醤油のグレーズで炙った鴨のハツなど、濃厚で旨みの強い皿が中心。",
-          "目の前でのフランベや燻煙が香りを添え、デザートは森のベリーで軽く終わる。"
+          "テイスティングコースは、創造的でバランスのよい料理で組まれる。",
+          "チェコ料理を工夫してひねり、ラムやウサギ、きのこ、根菜を使うこともある。",
+          "テーブル脇でソースをフランベしたり、箱から煙が立ち上ったりする。"
         ],
         "zh-Hans": [
-          "以捷克时令食材为本的创意套餐，味道平衡得很好。",
-          "主打浓郁咸香的菜，如配骨髓和和牛脂的小牛肉、溜酱油釉汁炭烤鸭心。",
-          "桌边火焰和烟熏增添香气，甜点以森林莓果轻盈收尾。"
+          "品尝套餐由富有创意、平衡得当的菜组成。",
+          "对捷克菜做出新颖的变化，可能用到羊肉或兔肉、蘑菇和根茎类蔬菜。",
+          "有时在桌边为酱汁点火炙烧，或有烟从盒子里升起。"
         ],
         "zh-Hant": [
-          "以捷克當季食材做的創意套餐，味道平衡得好。",
-          "以濃郁鹹香的菜色為主，像小牛肉配骨髓和和牛油脂，或刷上溜醬油的炭烤鴨心。",
-          "桌邊火燒和煙燻增添香氣，甜點以森林莓果清爽收尾。"
+          "品嚐套餐由富有創意、平衡得宜的菜色組成。",
+          "為捷克菜做出新穎的變化，可能用上羊肉或兔肉、菇類和根莖蔬菜。",
+          "有時在桌邊為醬汁點火炙燒，或有煙從盒子裡冒出。"
         ],
         "th": [
-          "คอร์สสร้างสรรค์ที่ใช้วัตถุดิบเช็กตามฤดูกาล รสชาติสมดุลดี",
-          "จานเข้มข้นกลมกล่อมเป็นตัวนำ อย่างเนื้อลูกวัวกับไขกระดูกและไขมันวากิว หรือหัวใจเป็ดย่างไฟเคลือบทามาริ",
-          "การจุดไฟและรมควันข้างโต๊ะเพิ่มกลิ่นหอม และของหวานจบเบาๆ ด้วยเบอร์รีป่า"
+          "คอร์สชิมอาหารประกอบด้วยจานที่สร้างสรรค์และสมดุลดี",
+          "ตีความอาหารเช็กใหม่อย่างแปลกใหม่ อาจใช้เนื้อแกะหรือกระต่าย เห็ด และผักราก",
+          "บางครั้งจุดไฟซอสข้างโต๊ะ หรือมีควันลอยขึ้นจากกล่อง"
         ],
         "vi": [
-          "Thực đơn nếm thử sáng tạo dựa trên nông sản Séc theo mùa, hương vị cân bằng tốt.",
-          "Dẫn đầu là các đĩa béo đậm như bê với tủy xương và mỡ bò Wagyu hay tim vịt nướng lửa phủ sốt tamari.",
-          "Món flambé tại bàn và khói thêm hương thơm, tráng miệng kết thúc nhẹ nhàng với quả mọng rừng."
+          "Thực đơn nếm thử gồm những món sáng tạo, cân bằng tốt.",
+          "Những biến tấu mới mẻ trên món Séc có thể dùng thịt cừu hoặc thỏ, nấm và rau củ.",
+          "Có khi nước sốt được đốt lửa ngay cạnh bàn, hoặc khói bốc lên từ một chiếc hộp."
         ],
         "id": [
-          "Menu degustasi kreatif berbasis hasil bumi musiman Ceko, dengan rasa yang seimbang.",
-          "Hidangan yang kaya dan gurih memimpin, seperti daging anak sapi dengan sumsum tulang dan lemak Wagyu atau jantung bebek bakar berglasir tamari.",
-          "Flambé di meja dan asap menambah aroma, dan hidangan penutup berakhir ringan dengan buah beri hutan."
+          "Menu degustasinya terdiri dari hidangan kreatif yang seimbang.",
+          "Olahan Ceko dengan sentuhan inventif bisa memakai daging domba atau kelinci, jamur, dan umbi-umbian.",
+          "Saus kadang di-flambé di samping meja, atau asap mengepul dari sebuah kotak."
+        ],
+        "es": [
+          "El menú degustación se compone de platos creativos y bien equilibrados.",
+          "Los giros ingeniosos a la cocina checa pueden incluir cordero o conejo, setas y tubérculos.",
+          "Puede que flambeen una salsa junto a la mesa o que salga humo de una caja."
+        ],
+        "fr": [
+          "Le menu dégustation aligne des assiettes créatives et bien équilibrées.",
+          "Des variations inventives sur la cuisine tchèque peuvent faire appel à l'agneau ou au lapin, aux champignons et aux légumes racines.",
+          "Une sauce peut être flambée à table, ou de la fumée s'échapper d'une boîte."
+        ],
+        "it": [
+          "Il menu degustazione è fatto di piatti creativi e ben bilanciati.",
+          "Rivisitazioni inventive della cucina ceca possono includere agnello o coniglio, funghi e ortaggi a radice.",
+          "Una salsa può essere flambata al tavolo, o del fumo uscire da una scatola."
+        ],
+        "pt-BR": [
+          "O menu degustação é feito de pratos criativos e bem equilibrados.",
+          "Releituras inventivas da cozinha tcheca podem trazer cordeiro ou coelho, cogumelos e raízes.",
+          "Um molho pode ser flambado à mesa, ou fumaça pode subir de uma caixa."
+        ],
+        "de": [
+          "Das Degustationsmenü besteht aus kreativen, gut ausbalancierten Gerichten.",
+          "Einfallsreiche Abwandlungen der tschechischen Küche bringen mitunter Lamm oder Kaninchen, Pilze und Wurzelgemüse ins Spiel.",
+          "Mal wird eine Sauce am Tisch flambiert, mal steigt Rauch aus einer Box."
+        ],
+        "ru": [
+          "Дегустационное меню состоит из творческих, хорошо сбалансированных блюд.",
+          "Изобретательные вариации чешской кухни могут включать ягнёнка или кролика, грибы и корнеплоды.",
+          "Соус могут фламбировать прямо у стола, а из коробки может подниматься дым."
+        ],
+        "cs": [
+          "Degustační menu tvoří kreativní, dobře vyvážená jídla.",
+          "Nápadité variace na českou kuchyni mohou zahrnout jehněčí nebo králíka, houby a kořenovou zeleninu.",
+          "Omáčku mohou flambovat přímo u stolu nebo z krabice stoupá kouř."
+        ],
+        "pl": [
+          "Menu degustacyjne składa się z kreatywnych, dobrze zbalansowanych dań.",
+          "Pomysłowe wariacje na temat kuchni czeskiej mogą sięgać po jagnięcinę lub królika, grzyby i warzywa korzeniowe.",
+          "Sos bywa flambirowany przy stole, a z pudełka może unosić się dym."
+        ],
+        "el": [
+          "Το μενού γευσιγνωσίας αποτελείται από δημιουργικά, καλά ισορροπημένα πιάτα.",
+          "Ευφάνταστες παραλλαγές της τσέχικης κουζίνας μπορεί να περιλαμβάνουν αρνί ή κουνέλι, μανιτάρια και ριζώδη λαχανικά.",
+          "Μια σάλτσα μπορεί να φλαμπαριστεί δίπλα στο τραπέζι ή να βγει καπνός από ένα κουτί."
+        ],
+        "tr": [
+          "Tadım menüsü yaratıcı ve dengeli tabaklardan oluşuyor.",
+          "Çek mutfağına yaratıcı yorumlar kuzu ya da tavşan, mantar ve kök sebzeleri işin içine katabiliyor.",
+          "Bir sos masa başında flambe edilebiliyor ya da bir kutudan duman yükselebiliyor."
+        ],
+        "nl": [
+          "Het proeverijmenu bestaat uit creatieve, goed uitgebalanceerde gerechten.",
+          "Inventieve twists op de Tsjechische keuken kunnen lam of konijn, paddenstoelen en knolgroenten bevatten.",
+          "Een saus wordt soms aan tafel geflambeerd, of er stijgt rook op uit een doos."
+        ],
+        "da": [
+          "Smagsmenuen består af kreative, velafbalancerede retter.",
+          "Opfindsomme bud på det tjekkiske køkken kan byde på lam eller kanin, svampe og rodfrugter.",
+          "En sauce kan blive flamberet ved bordet, eller der kan stige røg op af en kasse."
+        ],
+        "nb": [
+          "Smaksmenyen består av kreative, velbalanserte retter.",
+          "Oppfinnsomme vrier på tsjekkisk mat kan by på lam eller kanin, sopp og rotgrønnsaker.",
+          "En saus kan bli flambert ved bordet, eller det kan stige røyk opp fra en boks."
+        ],
+        "sv": [
+          "Avsmakningsmenyn består av kreativa, välbalanserade rätter.",
+          "Uppfinningsrika varianter av tjeckisk mat kan bjuda på lamm eller kanin, svamp och rotfrukter.",
+          "En sås kan flamberas vid bordet, eller rök stiga ur en låda."
+        ],
+        "fi": [
+          "Maistelumenu koostuu luovista, hyvin tasapainoisista annoksista.",
+          "Kekseliäät muunnelmat tšekkiläisestä ruoasta voivat tuoda mukaan lammasta tai kania, sieniä ja juureksia.",
+          "Kastike voidaan liekittää pöydän vieressä, tai laatikosta voi nousta savua."
         ]
       },
       "signature": {
@@ -435,8 +457,9 @@
       },
       "sources": [
         "https://guide.michelin.com/en/prague/prague/restaurant/field",
-        "https://www.jidlonacestach.cz/en/field-restaurant-prague-2/",
-        "https://www.timeout.com/prague/restaurants/field"
+        "https://www.timeout.com/prague/restaurants/field",
+        "https://www.expats.cz/czech-news/article/prague-adds-four-michelin-stars-the-restaurants-to-know-in-czechia-s-2026-guide",
+        "https://www.e15.cz/byznys/obchod-a-sluzby/michelinskou-hvezdu-ziskala-treti-ceska-restaurace-ma-ji-prazska-field-1278135"
       ]
     },
     {

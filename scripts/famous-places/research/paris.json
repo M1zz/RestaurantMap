@@ -135,17 +135,6 @@
       }
     ]
   },
-  "_skipped": {
-    "Au Pied de Cochon": "Time Out FR 평이 대표 메뉴에 미지근(스펀지 같은 힘줄), 맛 근거가 한 출처뿐",
-    "Le Train Bleu": "맛보다 실내 장식으로 이름난 집",
-    "Allard": "2025-12 이후 영업 확인 기사 못 찾음(디렉터리 · 댓글뿐)",
-    "Polidor": "쓸 만한 맛 묘사 하나뿐, '기억에 남지 않는 음식' 평",
-    "L'Ami Louis": "2025-12 이후 영업 확인 기사 없음, 2024 LVMH 인수, 관광객 함정 평",
-    "Berthillon": "2025-12 이후 영업 확인이 디렉터리뿐, 기사 없음",
-    "Stohrer": "맛 근거가 한 출처(AI 보조 표기 페이지)뿐",
-    "L'As du Fallafel": "맛 묘사 얇음(쓸 만한 구절 둘, 하나는 재료 나열)",
-    "Breizh Café": "체인 · 2026 최대 주주 바뀜, 영업 확인이 디렉터리뿐"
-  },
   "paris-benoit": {
     "longevity": {
       "url": "https://www.timeout.com/paris/en/restaurants/benoit",
@@ -207,5 +196,86 @@
         "quote": "masterfully crusted on the outside and airy and fluffy on the inside"
       }
     ]
+  },
+  "paris-bouillon-chartier": {
+    "longevity": {
+      "url": "https://www.timeout.fr/paris/restaurant/bouillon-chartier",
+      "quote": "les deux frères fondateurs, en 1896",
+      "note": "1896년 창업, 같은 자리(7 rue du Faubourg Montmartre)"
+    },
+    "open": {
+      "url": "https://www.yonder.fr/les-tops/restaurants/meilleurs-bouillons-paris",
+      "quote": "C'est le patriarche, l'original, celui par qui tout a commencé en 1896.",
+      "date": "2026-10-29",
+      "note": "Yonder 2026-10-29 파리 부이용 추천 기사에 영업 중인 집으로 실림"
+    },
+    "address": {
+      "url": "https://www.lesrestos.com/critiques/tous-les-gouts/passionnement/article/bouillon-chartier-75009",
+      "quote": "7, rue du Faubourg Montmartre - 75009 Paris"
+    },
+    "signature": {
+      "url": "https://www.lesrestos.com/critiques/tous-les-gouts/passionnement/article/bouillon-chartier-75009",
+      "quote": "Les amateurs de plats de tradition apprécient l'oeuf dur mayonnaise tout à fait conforme,"
+    },
+    "notes": [
+      {
+        "url": "https://www.yonder.fr/les-tops/restaurants/meilleurs-bouillons-paris",
+        "quote": "L'assiette ne cherche jamais à jouer dans la catégorie gastronomique, elle vise juste la tradition brute."
+      },
+      {
+        "url": "https://www.lesrestos.com/critiques/tous-les-gouts/passionnement/article/bouillon-chartier-75009",
+        "quote": "Les amateurs de plats de tradition apprécient l'oeuf dur mayonnaise tout à fait conforme,"
+      },
+      {
+        "url": "https://www.lesrestos.com/critiques/tous-les-gouts/passionnement/article/bouillon-chartier-75009",
+        "quote": "le paleron aux carottes absolument fondant et délicieux"
+      }
+    ]
+  },
+  "paris-septime": {
+    "longevity": {
+      "url": "https://www.timeout.com/paris/en/restaurants/septime",
+      "quote": "since its opening in 2011",
+      "note": "2011년 같은 자리 개업, 미쉐린 별 2014년부터(int.fnl-guide.com 2026-07-22: \"Septime received its Michelin star in 2014.\"), 지금 미쉐린 페이지에도 별"
+    },
+    "open": {
+      "url": "https://www.septime-charonne.fr/",
+      "quote": "Le restaurant SEPTIME sera fermé le jeudi 24 et le vendredi 25 décembre inclus.",
+      "date": "2026-12-08",
+      "note": "공식 사이트의 2026년 성탄 휴무 공지(24일 목요일 = 2026년), 매일 10시 예약 받음. 공동 창업 셰프 Bertrand Grébaut 는 2026-07 별세, 식당은 계속 영업"
+    },
+    "address": {
+      "url": "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
+      "quote": "80 rue de Charonne, Paris, 75011, France"
+    },
+    "signature": {
+      "url": "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
+      "quote": "Le menu surprise révèle une cuisine moderne, un brin créative, à dominante végétale, axée sur le produit."
+    },
+    "notes": [
+      {
+        "url": "https://www.the50.com/the-list/septime.html",
+        "quote": "The food is dictated by the seasons and served without pretention."
+      },
+      {
+        "url": "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
+        "quote": "Le menu surprise révèle une cuisine moderne, un brin créative, à dominante végétale, axée sur le produit."
+      },
+      {
+        "url": "https://guide.michelin.com/fr/fr/ile-de-france/paris/restaurant/septime",
+        "quote": "De bonnes idées en pagaille, beaucoup de fraîcheur et d'aisance, de la passion et un soupçon de malice."
+      }
+    ]
+  },
+  "_skipped": {
+    "Au Pied de Cochon": "Time Out FR 평이 대표 메뉴에 미지근(스펀지 같은 힘줄), 맛 근거가 한 출처뿐",
+    "Le Train Bleu": "맛보다 실내 장식으로 이름난 집",
+    "Allard": "2025-12 이후 영업 확인 기사 못 찾음(디렉터리 · 댓글뿐)",
+    "Polidor": "쓸 만한 맛 묘사 하나뿐, '기억에 남지 않는 음식' 평",
+    "L'Ami Louis": "2025-12 이후 영업 확인 기사 없음, 2024 LVMH 인수, 관광객 함정 평",
+    "Berthillon": "2025-12 이후 영업 확인이 디렉터리뿐, 기사 없음",
+    "Stohrer": "맛 근거가 한 출처(AI 보조 표기 페이지)뿐",
+    "L'As du Fallafel": "맛 묘사 얇음(쓸 만한 구절 둘, 하나는 재료 나열)",
+    "Breizh Café": "체인 · 2026 최대 주주 바뀜, 영업 확인이 디렉터리뿐"
   }
 }
