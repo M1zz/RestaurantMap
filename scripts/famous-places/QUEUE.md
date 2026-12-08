@@ -192,7 +192,7 @@
 - [ ] 발렌시아 (valencia)
 - [ ] 니스 (nice)
 - [ ] 볼로냐 (bologna)
-- [ ] 멕시코시티 (mexico-city)
+- [ ] 멕시코시티 (mexico-city) — 진행 중 2026-12-08 · 4곳
 - [ ] 베네치아 (venice)
 - [ ] 빌바오 (bilbao)
 - [ ] 그라나다 (granada)
