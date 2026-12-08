@@ -1793,125 +1793,148 @@
    "kick": 2.5,
    "axes": {
     "body": 2.5,
-    "dryness": 3.5
+    "dryness": 2.5
    },
-   "confidence": "low",
-   "eye": null,
+   "confidence": "medium",
+   "eye": "personality",
    "notes": {
     "ko": [
-     "과일·꽃 향을 살린 가볍고 달콤한 쪽의 칵테일이 많다.",
-     "망고·유칼립투스를 쓴 잔처럼 허브 향이 산뜻하게 돈다.",
-     "딸기 고추장을 넣은 디저트 칵테일처럼 단맛에 약한 매운맛을 섞기도 한다."
+     "분자 기법을 끌어온 독특하고 연극적인 칵테일을 낸다.",
+     "페이스 투 베이스는 진·유칼립투스·사케·망고로 만들어 꽃병에 담겨 나오고, 한 모금마다 가벼운 허브와 꽃 향이 난다.",
+     "디저트 칵테일 오키 독은 소주·딸기 고추장·쌀 아이스크림·호두를 섞는다.",
+     "짭짤함과 단맛, 매운맛이 어우러지고, 고추장의 은근한 매운맛 위로 딸기 맛이 산뜻하다."
     ],
     "en": [
-     "Many cocktails lean light and sweet, built on fruit and floral notes.",
-     "Herbal freshness runs through drinks like the mango and eucalyptus one.",
-     "Some dessert cocktails mix sweetness with a faint heat, such as strawberry gochujang."
-    ],
-    "ru": [
-     "Многие коктейли лёгкие и сладковатые, на фруктовых и цветочных нотах.",
-     "Травяная свежесть проходит через напитки вроде коктейля с манго и эвкалиптом.",
-     "В некоторых десертных коктейлях сладость сочетается с лёгкой остротой, как в клубничном с кочхуджаном."
-    ],
-    "cs": [
-     "Mnoho koktejlů je lehkých a sladkých, postavených na ovocných a květinových tónech.",
-     "Bylinná svěžest se táhne drinky jako ten s mangem a eukalyptem.",
-     "Některé dezertní koktejly mísí sladkost s jemnou pálivostí, například jahody s gočudžangem."
-    ],
-    "pl": [
-     "Wiele koktajli jest lekkich i słodkich, zbudowanych na nutach owocowych i kwiatowych.",
-     "Ziołowa świeżość przewija się w drinkach takich jak ten z mango i eukaliptusem.",
-     "Niektóre koktajle deserowe łączą słodycz z delikatną ostrością, jak truskawka z gochujang."
-    ],
-    "el": [
-     "Πολλά κοκτέιλ γέρνουν προς το ελαφρύ και γλυκό, με βάση νότες φρούτων και λουλουδιών.",
-     "Μια φρεσκάδα βοτάνων διατρέχει ποτά όπως αυτό με μάνγκο και ευκάλυπτο.",
-     "Ορισμένα κοκτέιλ-επιδόρπια συνδυάζουν τη γλύκα με μια αχνή καυτερή νότα, όπως φράουλα με γκοτσουγιάνγκ."
-    ],
-    "tr": [
-     "Kokteyllerin çoğu meyve ve çiçek notalarıyla hafif ve tatlı tarafta.",
-     "Mango ve okaliptüslü kokteyl gibi içkilerde bitkisel bir tazelik var.",
-     "Çilekli gochujang gibi bazı tatlı kokteyller tatlılığı hafif bir acıyla buluşturuyor."
-    ],
-    "es": [
-     "Muchos cócteles tiran a ligeros y dulces, construidos sobre notas de fruta y flores.",
-     "Un frescor herbal recorre tragos como el de mango y eucalipto.",
-     "Algunos cócteles de postre mezclan dulzor con un leve picor, como el de fresa y gochujang."
-    ],
-    "fr": [
-     "Beaucoup de cocktails penchent vers le léger et le sucré, construits sur des notes fruitées et florales.",
-     "Une fraîcheur herbacée traverse des verres comme celui à la mangue et à l'eucalyptus.",
-     "Certains cocktails de dessert mêlent douceur et léger piquant, comme celui à la fraise et au gochujang."
-    ],
-    "it": [
-     "Molti cocktail tendono al leggero e al dolce, costruiti su note di frutta e fiori.",
-     "Una freschezza erbacea attraversa drink come quello a mango ed eucalipto.",
-     "Alcuni cocktail da dessert uniscono dolcezza e un leggero piccante, come quello a fragola e gochujang."
-    ],
-    "pt-BR": [
-     "Muitos coquetéis são leves e adocicados, com notas de frutas e flores.",
-     "Um frescor herbal percorre drinques como o de manga com eucalipto.",
-     "Alguns coquetéis de sobremesa misturam doçura e uma leve picância, como o de morango com gochujang."
-    ],
-    "de": [
-     "Viele Cocktails sind leicht und süß, mit fruchtigen und blumigen Noten.",
-     "Kräuterfrische zieht sich durch Drinks wie den mit Mango und Eukalyptus.",
-     "Manche Dessert-Cocktails verbinden Süße mit leichter Schärfe, etwa mit Erdbeere und Gochujang."
-    ],
-    "nl": [
-     "Veel cocktails zijn licht en zoet, opgebouwd rond fruit en bloemige tonen.",
-     "Kruidige frisheid loopt door drankjes zoals die met mango en eucalyptus.",
-     "Sommige dessertcocktails combineren zoet met een vleugje pit, zoals aardbei met gochujang."
-    ],
-    "da": [
-     "Mange cocktails er lette og søde, bygget på frugt og blomstrede toner.",
-     "Urteagtig friskhed går igen i drinks som den med mango og eukalyptus.",
-     "Nogle dessertcocktails blander sødme med en svag varme, som jordbær med gochujang."
-    ],
-    "nb": [
-     "Mange cocktailer er lette og søte, bygget på frukt og blomstrete toner.",
-     "Urteaktig friskhet går igjen i drinker som den med mango og eukalyptus.",
-     "Noen dessertcocktailer blander sødme med en svak varme, som jordbær med gochujang."
-    ],
-    "sv": [
-     "Många cocktails är lätta och söta, byggda på frukt och blommiga toner.",
-     "Örtig friskhet går igen i drinkar som den med mango och eukalyptus.",
-     "Vissa dessertcocktails blandar sötma med en svag hetta, som jordgubbe med gochujang."
-    ],
-    "fi": [
-     "Monet cocktailit ovat kevyitä ja makeita, hedelmien ja kukkaisten sävyjen varaan rakennettuja.",
-     "Yrttinen raikkaus kulkee juomissa, kuten mangoa ja eukalyptusta yhdistävässä.",
-     "Jotkin jälkiruokacocktailit yhdistävät makeuteen hennon tulisuuden, kuten mansikka ja gochujang."
+     "Eclectic, theatrical cocktails draw on molecular techniques.",
+     "The Face to Vase, made with gin, eucalyptus, sake and mango and served in a vase, has light herbal and floral notes in every sip.",
+     "The Okie Dok dessert cocktail combines soju, strawberry gochujang, rice ice cream and walnut.",
+     "It blends savory, sweet and spicy, with a subtle heat from the gochujang and a refreshing strawberry flavor."
     ],
     "ja": [
-     "果実や花の香りを軸にした、軽く甘めのカクテルが多い。",
-     "マンゴーとユーカリの一杯のように、ハーブの爽やかさが通っている。",
-     "イチゴとコチュジャンのように、甘さにほのかな辛さを合わせたデザートカクテルもある。"
+     "分子ガストロノミーの技法を取り入れた、個性的で演劇的なカクテルを出す。",
+     "フェイス・トゥ・ベースはジン、ユーカリ、日本酒、マンゴーで作り花瓶で供され、ひと口ごとに軽やかなハーブと花の香りがする。",
+     "デザートカクテルのオキー・ドクは、焼酎、イチゴのコチュジャン、米のアイス、クルミを合わせる。",
+     "塩気と甘さと辛さが溶け合い、コチュジャンのほのかな辛さに爽やかなイチゴの味が重なる。"
     ],
     "zh-Hans": [
-     "许多鸡尾酒以水果和花香为底，偏轻盈偏甜。",
-     "芒果尤加利那款等饮品贯穿着草本的清新。",
-     "部分甜点鸡尾酒甜中带一丝辣，比如草莓辣椒酱。"
+     "借用分子技法，调出风格多变、富有戏剧感的鸡尾酒。",
+     "Face to Vase 以金酒、桉树、清酒和芒果调成，盛在花瓶里，每一口都有轻盈的草本和花香。",
+     "甜品鸡尾酒 Okie Dok 用烧酒、草莓辣酱、米冰淇淋和核桃调成。",
+     "咸、甜、辣交融，辣酱的微辣之上是清爽的草莓味。"
     ],
     "zh-Hant": [
-     "許多調酒以水果與花香為基底，口感輕盈偏甜。",
-     "像芒果尤加利那杯一樣，草本的清爽貫穿其中。",
-     "也有甜中帶點微辣的甜點調酒，例如草莓韓式辣椒醬。"
+     "借用分子技法，調出風格多變、富有戲劇感的調酒。",
+     "Face to Vase 以琴酒、尤加利、清酒和芒果調成，盛在花瓶裡，每一口都有輕盈的草本與花香。",
+     "甜點調酒 Okie Dok 用燒酒、草莓辣椒醬、米冰淇淋和核桃調成。",
+     "鹹、甜、辣交融，辣椒醬的微辣之上是清爽的草莓味。"
     ],
     "th": [
-     "ค็อกเทลส่วนใหญ่ค่อนไปทางเบาและหวาน ใช้ผลไม้และดอกไม้เป็นหลัก",
-     "มีความสดของสมุนไพรอยู่ในเครื่องดื่มอย่างแก้วมะม่วงกับยูคาลิปตัส",
-     "ค็อกเทลของหวานบางแก้วผสมความหวานกับความเผ็ดเบาๆ อย่างสตรอว์เบอร์รีโคชูจัง"
+     "ค็อกเทลแปลกใหม่และมีลูกเล่นแบบละครเวที ใช้เทคนิคโมเลกุลาร์",
+     "เฟซทูเวสทำจากจิน ยูคาลิปตัส สาเก และมะม่วง เสิร์ฟในแจกัน ทุกจิบมีกลิ่นสมุนไพรและดอกไม้เบาๆ",
+     "ค็อกเทลของหวานโอคีด็อกผสมโซจู โคชูจังสตรอว์เบอร์รี ไอศกรีมข้าว และวอลนัต",
+     "รสเค็ม หวาน และเผ็ดผสานกัน ความเผ็ดอ่อนๆ ของโคชูจังมาพร้อมรสสตรอว์เบอร์รีสดชื่น"
     ],
     "vi": [
-     "Nhiều ly cocktail thiên về nhẹ và ngọt, dựa trên hương trái cây và hoa.",
-     "Vị thảo mộc tươi mát xuyên suốt các ly như ly xoài và khuynh diệp.",
-     "Vài cocktail tráng miệng pha vị ngọt với chút cay nhẹ, như dâu tây gochujang."
+     "Cocktail phá cách, đậm chất sân khấu, dùng kỹ thuật phân tử.",
+     "Face to Vase pha từ gin, khuynh diệp, sake và xoài, đựng trong bình hoa, mỗi ngụm thoảng hương thảo mộc và hoa nhẹ nhàng.",
+     "Cocktail tráng miệng Okie Dok gồm soju, tương ớt dâu, kem gạo và óc chó.",
+     "Vị mặn, ngọt và cay hòa quyện, cay nhẹ từ gochujang đi cùng vị dâu tươi mát."
     ],
     "id": [
-     "Banyak koktailnya cenderung ringan dan manis, dengan nuansa buah dan bunga.",
-     "Kesegaran herbal terasa pada minuman seperti racikan mangga dan kayu putih.",
-     "Beberapa koktail penutup memadukan manis dengan sedikit pedas, seperti stroberi gochujang."
+     "Koktailnya eklektik dan teatrikal, memakai teknik molekuler.",
+     "Face to Vase dibuat dari gin, kayu putih, sake, dan mangga, disajikan dalam vas, dengan aroma herbal dan bunga yang ringan di tiap tegukan.",
+     "Koktail pencuci mulut Okie Dok memadukan soju, gochujang stroberi, es krim beras, dan kenari.",
+     "Gurih, manis, dan pedas berpadu, dengan pedas halus gochujang dan rasa stroberi yang segar."
+    ],
+    "es": [
+     "Cócteles eclécticos y teatrales que recurren a técnicas moleculares.",
+     "El Face to Vase, con ginebra, eucalipto, sake y mango y servido en un jarrón, deja notas herbales y florales ligeras en cada sorbo.",
+     "El cóctel de postre Okie Dok combina soju, gochujang de fresa, helado de arroz y nuez.",
+     "Mezcla salado, dulce y picante, con un picor sutil del gochujang y un sabor fresco a fresa."
+    ],
+    "fr": [
+     "Des cocktails éclectiques et théâtraux, nourris de techniques moléculaires.",
+     "Le Face to Vase, à base de gin, d'eucalyptus, de saké et de mangue, servi dans un vase, offre à chaque gorgée de légères notes herbacées et florales.",
+     "Le cocktail-dessert Okie Dok associe soju, gochujang à la fraise, glace au riz et noix.",
+     "Il mêle salé, sucré et piquant, avec une chaleur discrète du gochujang et une fraise rafraîchissante."
+    ],
+    "it": [
+     "Cocktail eclettici e teatrali che attingono a tecniche molecolari.",
+     "Il Face to Vase, con gin, eucalipto, sake e mango e servito in un vaso, ha a ogni sorso leggere note erbacee e floreali.",
+     "Il cocktail-dessert Okie Dok unisce soju, gochujang alla fragola, gelato di riso e noce.",
+     "Mescola sapido, dolce e piccante, con un piccante sottile del gochujang e una fragola rinfrescante."
+    ],
+    "pt-BR": [
+     "Coquetéis ecléticos e teatrais que usam técnicas moleculares.",
+     "O Face to Vase, com gim, eucalipto, saquê e manga e servido num vaso, tem notas leves de ervas e flores a cada gole.",
+     "O coquetel-sobremesa Okie Dok junta soju, gochujang de morango, sorvete de arroz e nozes.",
+     "Mistura salgado, doce e picante, com uma ardência sutil do gochujang e um sabor fresco de morango."
+    ],
+    "de": [
+     "Eklektische, theatralische Cocktails, die auf Molekulartechniken zurückgreifen.",
+     "Der Face to Vase aus Gin, Eukalyptus, Sake und Mango wird in einer Vase serviert und zeigt bei jedem Schluck leichte Kräuter- und Blütennoten.",
+     "Der Dessertcocktail Okie Dok verbindet Soju, Erdbeer-Gochujang, Reiseis und Walnuss.",
+     "Er mischt herzhaft, süß und scharf, mit dezenter Schärfe vom Gochujang und frischem Erdbeergeschmack."
+    ],
+    "ru": [
+     "Эклектичные, театральные коктейли с молекулярными техниками.",
+     "Face to Vase из джина, эвкалипта, саке и манго подают в вазе; в каждом глотке лёгкие травяные и цветочные ноты.",
+     "Десертный коктейль Okie Dok соединяет соджу, клубничный кочхуджан, рисовое мороженое и грецкий орех.",
+     "В нём сочетаются солоноватое, сладкое и острое: лёгкая острота кочхуджана и свежий вкус клубники."
+    ],
+    "cs": [
+     "Eklektické, divadelní koktejly využívající molekulární techniky.",
+     "Face to Vase z ginu, eukalyptu, saké a manga se podává ve váze a každý doušek nese lehké bylinné a květinové tóny.",
+     "Dezertní koktejl Okie Dok spojuje soju, jahodový gočudžang, rýžovou zmrzlinu a vlašský ořech.",
+     "Mísí slané, sladké i pálivé, s jemnou pálivostí gočudžangu a svěží jahodou."
+    ],
+    "pl": [
+     "Eklektyczne, teatralne koktajle sięgające po techniki molekularne.",
+     "Face to Vase z ginu, eukaliptusa, sake i mango podawany jest w wazonie, a każdy łyk niesie lekkie nuty ziół i kwiatów.",
+     "Deserowy koktajl Okie Dok łączy soju, truskawkowy gochujang, lody ryżowe i orzech włoski.",
+     "Miesza smak słony, słodki i pikantny, z subtelną ostrością gochujangu i orzeźwiającą truskawką."
+    ],
+    "el": [
+     "Εκλεκτικά, θεατρικά κοκτέιλ που αξιοποιούν μοριακές τεχνικές.",
+     "Το Face to Vase, με τζιν, ευκάλυπτο, σάκε και μάνγκο, σερβίρεται σε βάζο, με ελαφριές νότες βοτάνων και λουλουδιών σε κάθε γουλιά.",
+     "Το επιδόρπιο κοκτέιλ Okie Dok ενώνει σότζου, γκοτσουτζάνγκ φράουλας, παγωτό ρυζιού και καρύδι.",
+     "Συνδυάζει αλμυρό, γλυκό και καυτερό, με διακριτική κάψα από το γκοτσουτζάνγκ και δροσερή φράουλα."
+    ],
+    "tr": [
+     "Moleküler tekniklerden yararlanan eklektik, teatral kokteyller.",
+     "Cin, okaliptüs, sake ve mangoyla yapılan Face to Vase vazoda gelir; her yudumda hafif bitkisel ve çiçeksi notalar vardır.",
+     "Tatlı kokteyli Okie Dok; soju, çilekli gochujang, pirinç dondurması ve cevizi bir araya getirir.",
+     "Tuzlu, tatlı ve acıyı harmanlar; gochujang'ın hafif acılığı ferahlatıcı çilek tadıyla buluşur."
+    ],
+    "nl": [
+     "Eclectische, theatrale cocktails die putten uit moleculaire technieken.",
+     "De Face to Vase met gin, eucalyptus, sake en mango komt in een vaas, met bij elke slok lichte kruidige en bloemige tonen.",
+     "De dessertcocktail Okie Dok combineert soju, aardbeien-gochujang, rijstijs en walnoot.",
+     "Hij mengt hartig, zoet en pittig, met een subtiele hitte van de gochujang en frisse aardbei."
+    ],
+    "da": [
+     "Eklektiske, teatralske cocktails, der trækker på molekylære teknikker.",
+     "Face to Vase med gin, eukalyptus, sake og mango serveres i en vase og har lette urte- og blomstertoner i hver slurk.",
+     "Dessertcocktailen Okie Dok kombinerer soju, jordbær-gochujang, risis og valnød.",
+     "Den blander salt, sødt og stærkt med en diskret varme fra gochujangen og frisk jordbær."
+    ],
+    "nb": [
+     "Eklektiske, teatralske cocktailer som henter fra molekylære teknikker.",
+     "Face to Vase med gin, eukalyptus, sake og mango serveres i en vase og har lette urte- og blomstertoner i hver slurk.",
+     "Dessertcocktailen Okie Dok kombinerer soju, jordbær-gochujang, risis og valnøtt.",
+     "Den blander salt, søtt og sterkt med en diskret varme fra gochujangen og frisk jordbær."
+    ],
+    "sv": [
+     "Eklektiska, teatrala cocktails som hämtar från molekylära tekniker.",
+     "Face to Vase med gin, eukalyptus, sake och mango serveras i en vas och har lätta örtiga och blommiga toner i varje klunk.",
+     "Dessertcocktailen Okie Dok kombinerar soju, jordgubbs-gochujang, risglass och valnöt.",
+     "Den blandar salt, sött och starkt med en diskret hetta från gochujangen och frisk jordgubbe."
+    ],
+    "fi": [
+     "Eklektisiä, teatraalisia cocktaileja, joissa käytetään molekyylitekniikoita.",
+     "Ginistä, eukalyptuksesta, sakesta ja mangosta tehty Face to Vase tarjoillaan maljakossa, ja joka kulauksessa on kevyitä yrtti- ja kukkasävyjä.",
+     "Jälkiruokacocktail Okie Dok yhdistää sojun, mansikka-gochujangin, riisijäätelön ja saksanpähkinän.",
+     "Siinä sekoittuvat suolainen, makea ja tulinen: gochujangin hienovarainen tulisuus ja raikas mansikka."
     ]
    },
    "signature": {
@@ -1940,227 +1963,9 @@
     "id": "Face to Vase"
    },
    "sources": [
-    "https://v.daum.net/v/20250807115012074",
     "https://www.the50.com/discovery/Establishments/South-Korea/Seoul/Alice-Cheongdam.html",
-    "https://polle.com/place/4D2kZC/%EC%95%A8%EB%A6%AC%EC%8A%A4"
-   ],
-   "language": "ko",
-   "city": {
-    "ko": "서울",
-    "en": "Seoul",
-    "ru": "Сеул",
-    "cs": "Soul",
-    "pl": "Seul",
-    "el": "Σεούλ",
-    "tr": "Seul",
-    "es": "Seúl",
-    "fr": "Séoul",
-    "it": "Seul",
-    "pt-BR": "Seul",
-    "de": "Seoul",
-    "nl": "Seoel",
-    "da": "Seoul",
-    "nb": "Seoul",
-    "sv": "Seoul",
-    "fi": "Soul",
-    "ja": "ソウル",
-    "zh-Hans": "首尔",
-    "zh-Hant": "首爾",
-    "th": "โซล",
-    "vi": "Seoul",
-    "id": "Seoul"
-   }
-  },
-  {
-   "id": "seoul-le-chamber",
-   "name": {
-    "ko": "르챔버",
-    "en": "Le Chamber"
-   },
-   "cuisine": {
-    "ko": "칵테일 바",
-    "en": "Cocktail bar",
-    "ru": "Коктейльный бар",
-    "cs": "Koktejlový bar",
-    "pl": "Bar koktajlowy",
-    "el": "Κοκτέιλ μπαρ",
-    "tr": "Kokteyl barı",
-    "es": "Coctelería",
-    "fr": "Bar à cocktails",
-    "it": "Cocktail bar",
-    "pt-BR": "Bar de coquetéis",
-    "de": "Cocktailbar",
-    "nl": "Cocktailbar",
-    "da": "Cocktailbar",
-    "nb": "Cocktailbar",
-    "sv": "Cocktailbar",
-    "fi": "Cocktailbaari",
-    "ja": "カクテルバー",
-    "zh-Hans": "鸡尾酒吧",
-    "zh-Hant": "調酒吧",
-    "th": "ค็อกเทลบาร์",
-    "vi": "Quầy cocktail",
-    "id": "Bar koktail"
-   },
-   "symbol": "wineglass.fill",
-   "address": "서울 강남구 도산대로55길 42 지하1층",
-   "latitude": 37.526246,
-   "longitude": 127.041117,
-   "family": "drink",
-   "depth": 3.5,
-   "kick": 3.5,
-   "axes": {
-    "body": 3.5,
-    "dryness": 2.0
-   },
-   "confidence": "low",
-   "eye": null,
-   "notes": {
-    "ko": [
-     "위스키를 중심에 둔 바라 술맛이 분명한 잔이 많다.",
-     "클래식을 다시 짠 칵테일이 기본이고 드라이한 쪽으로 기운다.",
-     "아일라 위스키처럼 향이 센 술을 쓴 잔은 호불호가 갈린다."
-    ],
-    "en": [
-     "A whisky-centered bar, so many drinks taste clearly of the spirit.",
-     "Reworked classics are the core, leaning toward the dry side.",
-     "Drinks built on assertive spirits like Islay whisky split opinions."
-    ],
-    "ru": [
-     "Бар сосредоточен на виски, поэтому во многих напитках отчётливо чувствуется основа.",
-     "Ядро карты составляет переосмысленная классика, скорее сухая.",
-     "Напитки на ярких спиртах вроде айлейского виски нравятся не всем."
-    ],
-    "cs": [
-     "Bar se točí kolem whisky, takže mnoho drinků zřetelně chutná po destilátu.",
-     "Jádrem jsou přepracované klasiky se sklonem k sušší chuti.",
-     "Drinky na výrazných destilátech, jako je whisky z Islay, rozdělují hosty."
-    ],
-    "pl": [
-     "To bar skupiony na whisky, więc w wielu drinkach alkohol jest wyraźnie wyczuwalny.",
-     "Trzon karty to przerobione klasyki, raczej po wytrawnej stronie.",
-     "Drinki na wyrazistych alkoholach, jak whisky z Islay, dzielą gości."
-    ],
-    "el": [
-     "Είναι μπαρ με επίκεντρο το ουίσκι, έτσι πολλά ποτά έχουν καθαρή γεύση αποστάγματος.",
-     "Ο πυρήνας είναι ανανεωμένα κλασικά, με κλίση προς το ξηρό.",
-     "Τα ποτά με έντονα αποστάγματα, όπως το ουίσκι της Άιλα, διχάζουν."
-    ],
-    "tr": [
-     "Viski odaklı bir bar olduğundan içkilerin çoğunda alkolün tadı belirgin.",
-     "Yeniden yorumlanmış klasikler menünün merkezinde ve kuru tarafa yakın.",
-     "Islay viskisi gibi baskın içkilerle yapılan kokteyller herkesin damak zevkine uymayabiliyor."
-    ],
-    "es": [
-     "Es un bar centrado en el whisky, así que en muchos tragos el destilado se nota con claridad.",
-     "La base son clásicos reinterpretados, que se inclinan hacia lo seco.",
-     "Los cócteles con destilados de carácter fuerte, como el whisky de Islay, dividen opiniones."
-    ],
-    "fr": [
-     "Un bar centré sur le whisky, où beaucoup de verres ont un goût d'alcool bien présent.",
-     "Les classiques revisités forment le cœur de la carte, plutôt du côté sec.",
-     "Les verres à base d'alcools très typés, comme le whisky d'Islay, divisent."
-    ],
-    "it": [
-     "È un bar incentrato sul whisky, quindi in molti drink il distillato si sente chiaramente.",
-     "Il cuore sono classici rivisitati, che tendono al secco.",
-     "I drink a base di distillati molto marcati, come il whisky di Islay, dividono."
-    ],
-    "pt-BR": [
-     "É um bar centrado em uísque, então muitos drinques têm o destilado bem presente.",
-     "O carro-chefe são clássicos repaginados, que tendem para o seco.",
-     "Drinques feitos com destilados marcantes, como uísque de Islay, dividem opiniões."
-    ],
-    "de": [
-     "Eine Bar mit Whisky im Mittelpunkt, deshalb schmecken viele Drinks deutlich nach der Spirituose.",
-     "Neu interpretierte Klassiker bilden den Kern und tendieren ins Trockene.",
-     "Drinks mit kräftigen Spirituosen wie Islay-Whisky spalten die Meinungen."
-    ],
-    "nl": [
-     "Een bar rond whisky, dus veel drankjes proeven duidelijk naar de spirit.",
-     "Herwerkte klassiekers vormen de kern, eerder aan de droge kant.",
-     "Drankjes op uitgesproken spirits zoals Islay-whisky verdelen de meningen."
-    ],
-    "da": [
-     "En bar centreret om whisky, så mange drinks smager tydeligt af spiritussen.",
-     "Fortolkede klassikere er kernen, og de hælder mod det tørre.",
-     "Drinks med markante spiritusser som Islay-whisky deler vandene."
-    ],
-    "nb": [
-     "En bar sentrert om whisky, så mange drinker smaker tydelig av brennevinet.",
-     "Nytolkede klassikere er kjernen, og de heller mot det tørre.",
-     "Drinker med markante brennevin som Islay-whisky deler meningene."
-    ],
-    "sv": [
-     "En bar med whisky i centrum, så många drinkar smakar tydligt av spriten.",
-     "Omtolkade klassiker är kärnan och lutar åt det torra hållet.",
-     "Drinkar med kraftfull sprit som Islaywhisky delar meningarna."
-    ],
-    "fi": [
-     "Viskiin keskittyvä baari, joten monessa juomassa viinan maku tuntuu selvästi.",
-     "Uudelleen tulkitut klassikot ovat ytimessä ja kallistuvat kuivan puolelle.",
-     "Voimakkaiden väkevien, kuten Islay-viskin, juomat jakavat mielipiteitä."
-    ],
-    "ja": [
-     "ウイスキー中心のバーなので、酒そのものの味がはっきりした一杯が多い。",
-     "アレンジしたクラシックが中心で、ドライ寄り。",
-     "アイラ・ウイスキーのような個性の強い酒を使った一杯は好みが分かれる。"
-    ],
-    "zh-Hans": [
-     "以威士忌为中心的酒吧，许多款能清楚喝出基酒的味道。",
-     "核心是改良经典款，整体偏干。",
-     "以艾雷岛威士忌这类个性鲜明的烈酒为底的酒款，评价两极。"
-    ],
-    "zh-Hant": [
-     "以威士忌為主的酒吧，許多酒款都能清楚喝到基酒的味道。",
-     "核心是改編經典，整體偏不甜。",
-     "以艾雷島威士忌等個性強烈的烈酒調成的酒，評價兩極。"
-    ],
-    "th": [
-     "เป็นบาร์ที่เน้นวิสกี้ หลายแก้วจึงได้รสเหล้าชัดเจน",
-     "หัวใจคือค็อกเทลคลาสสิกที่ปรับใหม่ ค่อนไปทางดราย",
-     "แก้วที่ใช้เหล้ารสจัดอย่างวิสกี้ไอส์เลย์มีทั้งคนชอบและไม่ชอบ"
-    ],
-    "vi": [
-     "Quầy bar lấy whisky làm trọng tâm nên nhiều ly rõ vị rượu nền.",
-     "Cốt lõi là các món kinh điển được biến tấu, thiên về vị khô.",
-     "Những ly dựa trên rượu cá tính như whisky Islay thì người thích người không."
-    ],
-    "id": [
-     "Bar yang berpusat pada wiski, jadi banyak minumannya jelas terasa minuman kerasnya.",
-     "Intinya koktail klasik yang diolah ulang, cenderung ke arah kering.",
-     "Minuman berbasis minuman keras yang tegas seperti wiski Islay bisa memecah selera."
-    ]
-   },
-   "signature": {
-    "ko": "위스키 베이스 클래식 칵테일",
-    "en": "Whisky-based classic cocktails",
-    "ru": "Классические коктейли на виски",
-    "cs": "Klasické koktejly na bázi whisky",
-    "pl": "Klasyczne koktajle na bazie whisky",
-    "el": "Κλασικά κοκτέιλ με βάση το ουίσκι",
-    "tr": "Viski bazlı klasik kokteyller",
-    "es": "Cócteles clásicos a base de whisky",
-    "fr": "Cocktails classiques à base de whisky",
-    "it": "Cocktail classici a base di whisky",
-    "pt-BR": "Coquetéis clássicos à base de uísque",
-    "de": "Klassische Cocktails auf Whiskybasis",
-    "nl": "Klassieke cocktails op whiskybasis",
-    "da": "Klassiske cocktails med whisky",
-    "nb": "Klassiske cocktailer med whisky",
-    "sv": "Klassiska cocktails med whisky",
-    "fi": "Viskipohjaiset klassikkococktailit",
-    "ja": "ウイスキーベースのクラシックカクテル",
-    "zh-Hans": "威士忌基底经典鸡尾酒",
-    "zh-Hant": "威士忌基底經典調酒",
-    "th": "ค็อกเทลคลาสสิกจากวิสกี้",
-    "vi": "Cocktail kinh điển nền whisky",
-    "id": "Koktail klasik berbasis wiski"
-   },
-   "sources": [
-    "https://www.the50.com/discovery/Establishments/South-Korea/Seoul/Le-Chamber.html",
-    "https://www.timeout.com/seoul/bars/le-chamber",
-    "https://polle.com/p/3ny20x"
+    "https://v.daum.net/v/20250807115012074",
+    "https://www.koreatimes.co.kr/lifestyle/travel-food/20150816/ways-to-enjoy-a-cocktail-bar"
    ],
    "language": "ko",
    "city": {
@@ -4297,128 +4102,151 @@
    "longitude": 126.94332,
    "family": "meat",
    "depth": 3.0,
-   "kick": 1.5,
+   "kick": 2.0,
    "axes": {
-    "fat": 3.0,
+    "fat": 2.5,
     "meatiness": 4.0
    },
-   "confidence": "medium",
+   "confidence": "high",
    "eye": "ingredient",
    "notes": {
     "ko": [
-     "양지와 사골로만 끓여 국물이 무겁거나 끈적이지 않고 깔끔하게 끝난다.",
-     "두툼하게 썬 양지가 넉넉히 올라가고 결이 살아 있어 촉촉하다.",
-     "차돌이나 우삼겹을 고르면 기름진 맛이 더해지고, 파김치는 맵고 짭짤하다."
+     "양지와 차돌, 사골 말고는 다른 뼈나 내장을 넣지 않아 국물이 맑다.",
+     "국물은 끈적이지 않고 산뜻하며 깔끔하게 끝난다.",
+     "두툼하게 썬 고기는 질기거나 퍽퍽하지 않고, 결이 살아 육즙을 머금은 듯 부드러우며 잡내가 없다.",
+     "곁들이는 파김치는 알싸한 파 맛에 맵고 짭짤한 양념, 아삭한 식감이 어우러진다."
     ],
     "en": [
-     "Made only from brisket and ox bones, the broth is neither heavy nor sticky and finishes clean.",
-     "Thick slices of brisket come in generous amounts, grainy and moist.",
-     "Choosing chadol or beef belly adds richness; the scallion kimchi on the side is hot and salty."
-    ],
-    "ru": [
-     "Бульон варят только из грудинки и говяжьих костей, он не тяжёлый, не липкий и заканчивается чисто.",
-     "Толстые ломти грудинки кладут щедро, мясо волокнистое и сочное.",
-     "Если выбрать чадоль или говяжью пашину, станет жирнее, а кимчи из зелёного лука на гарнир острое и солёное."
-    ],
-    "cs": [
-     "Vývar jen z hovězího hrudí a kostí není těžký ani lepivý a končí čistě.",
-     "Silné plátky hrudí přicházejí v hojném množství, vláknité a šťavnaté.",
-     "Volba chadol nebo hovězího bůčku přidá plnost, kimči z jarní cibulky je pálivé a slané."
-    ],
-    "pl": [
-     "Bulion gotowany tylko z mostka i kości wołowych nie jest ciężki ani lepki i kończy się czysto.",
-     "Grube plastry mostka podaje się hojnie, są włókniste i soczyste.",
-     "Wybór chadol albo boczku wołowego dodaje pełni, a kimchi z dymki podawane obok jest ostre i słone."
-    ],
-    "el": [
-     "Φτιαγμένος μόνο από ψαρονέφρι στήθους και κόκαλα βοδινού, ο ζωμός δεν είναι ούτε βαρύς ούτε κολλώδης και τελειώνει καθαρός.",
-     "Οι χοντρές φέτες στήθους έρχονται σε γενναιόδωρη ποσότητα, με ίνες και ζουμερές.",
-     "Η επιλογή τσαντόλ ή βοδινής πανσέτας προσθέτει πλούτο· το κίμτσι με φρέσκο κρεμμυδάκι στο πλάι είναι καυτερό και αλμυρό."
-    ],
-    "tr": [
-     "Yalnızca döş eti ve dana kemiğiyle yapılan çorba ne ağır ne yapışkan, temiz bitiyor.",
-     "Kalın dilimlenmiş döş eti bol miktarda geliyor; lifli ve sulu.",
-     "Chadol ya da dana göğüs eklemek zenginlik katıyor; yanındaki yeşil soğan kimchisi acı ve tuzlu."
-    ],
-    "es": [
-     "Hecho solo con falda y huesos de buey, el caldo no es pesado ni pegajoso y termina limpio.",
-     "Las lonchas gruesas de falda llegan en abundancia, con la fibra marcada y jugosas.",
-     "Elegir chadol o panceta de ternera aporta untuosidad; el kimchi de cebolleta que lo acompaña es picante y salado."
-    ],
-    "fr": [
-     "Préparé uniquement avec de la poitrine et des os de bœuf, le bouillon n'est ni lourd ni collant et finit net.",
-     "D'épaisses tranches de poitrine sont servies en quantité, fibreuses et moelleuses.",
-     "Choisir le chadol ou la poitrine de bœuf ajoute du gras ; le kimchi de ciboule servi à côté est piquant et salé."
-    ],
-    "it": [
-     "Fatto solo con punta di petto e ossa di manzo, il brodo non è né pesante né colloso e chiude pulito.",
-     "Spesse fette di punta di petto arrivano in abbondanza, fibrose e succose.",
-     "Scegliendo chadol o pancia di manzo si aggiunge ricchezza; il kimchi di cipollotto di accompagnamento è piccante e salato."
-    ],
-    "pt-BR": [
-     "Feito só com peito e ossos de boi, o caldo não é pesado nem pegajoso e termina limpo.",
-     "Fatias grossas de peito vêm em boa quantidade, com as fibras aparentes e suculentas.",
-     "Escolher chadol ou barriga bovina acrescenta untuosidade; o kimchi de cebolinha que acompanha é picante e salgado."
-    ],
-    "de": [
-     "Nur aus Rinderbrust und Rinderknochen gekocht, ist die Brühe weder schwer noch klebrig und endet klar.",
-     "Dicke Scheiben Rinderbrust kommen reichlich, faserig und saftig.",
-     "Wer Chadol oder Rinderbauch wählt, bekommt mehr Fülle, das Frühlingszwiebel-Kimchi dazu ist scharf und salzig."
-    ],
-    "nl": [
-     "Alleen gemaakt van borst en runderbotten is de bouillon niet zwaar of plakkerig en eindigt hij zuiver.",
-     "Dikke plakken borst komen royaal, draderig en sappig.",
-     "Kies je chadol of buikvlees, dan wordt het voller; de lente-uikimchi ernaast is heet en zout."
-    ],
-    "da": [
-     "Lavet kun på bryst og oksekødsben er bouillonen hverken tung eller klistret og slutter rent.",
-     "Tykke skiver bryst kommer i rigelige mængder, trådede og saftige.",
-     "Vælger du chadol eller okseslag, bliver det fyldigere, og forårsløgskimchien ved siden af er stærk og salt."
-    ],
-    "nb": [
-     "Laget bare på bryst og storfebein er kraften verken tung eller klissete og ender rent.",
-     "Tykke skiver bryst kommer i rikelige mengder, trådete og saftige.",
-     "Velger du chadol eller storfeside, blir det fyldigere, og vårløkkimchien ved siden av er sterk og salt."
-    ],
-    "sv": [
-     "Gjord bara på bringa och nötben är buljongen varken tung eller kladdig och slutar rent.",
-     "Tjocka skivor bringa kommer i generösa mängder, trådiga och saftiga.",
-     "Väljer du chadol eller nötbuk blir det fylligare, och salladslökskimchin vid sidan är het och salt."
-    ],
-    "fi": [
-     "Pelkästä naudanrinnasta ja luista tehty liemi ei ole raskas eikä tahmea, ja jälkimaku on puhdas.",
-     "Paksuja rintaviipaleita on runsaasti, ja ne ovat syisiä ja meheviä.",
-     "Chadol tai naudan kylki tekee siitä täyteläisemmän; lisukkeena tuleva kevätsipulikimchi on tulinen ja suolainen."
+     "Apart from brisket, chadolbagi and beef bones, no other bones or offal go in, so the broth stays clear.",
+     "The broth is not sticky but refreshing and clean, with a crisp finish.",
+     "The thickly sliced meat is neither tough nor dry; it is tender, with the grain intact as if the juices were sealed in, and has no off odour.",
+     "The green onion kimchi on the side combines sharp scallion flavour, spicy-salty seasoning and a crunchy texture."
     ],
     "ja": [
-     "ブリスケットと牛骨だけで取ったスープは重くも粘りもせず、すっきり終わる。",
-     "厚切りのブリスケットがたっぷり入り、繊維感があってしっとりしている。",
-     "チャドルや牛バラを選ぶとコクが増し、添えのねぎキムチは辛くて塩気が強い。"
+     "ブリスケットとチャドル(牛バラ薄切り)、牛骨以外の骨や内臓を入れないため、スープは澄んでいる。",
+     "スープはべたつかず、さわやかですっきりと切れる。",
+     "厚切りの肉は硬くもパサつきもせず、繊維が残り肉汁を閉じ込めたようにやわらかで、臭みがない。",
+     "添えられるネギキムチは、ネギのぴりっとした風味に辛くしょっぱい味付け、シャキシャキした食感が合わさる。"
     ],
     "zh-Hans": [
-     "只用牛胸肉和牛骨熬，汤不腻不黏，收尾干净。",
-     "厚切牛胸肉给得很多，纹理分明又湿润。",
-     "选牛胸腩或牛五花会更香浓，配的葱泡菜又辣又咸。"
+     "除了牛胸肉、雪花牛胸和牛骨，不放其他骨头或内脏，所以汤是清的。",
+     "汤不黏稠，清爽干净，收尾利落。",
+     "厚切的肉不柴不硬，纹理完整，像锁住了肉汁一样嫩，没有异味。",
+     "配的葱泡菜葱味冲，调味又辣又咸，口感爽脆。"
     ],
     "zh-Hant": [
-     "只用牛胸肉和牛骨熬，湯頭不膩也不黏口，收尾乾淨。",
-     "厚切牛胸肉份量十足，肉絲分明又濕潤。",
-     "改選牛胸腹肉或牛五花會更濃郁；附上的蔥泡菜又辣又鹹。"
+     "除了牛胸肉、雪花牛胸和牛骨，不放其他骨頭或內臟，所以湯是清的。",
+     "湯不黏稠，清爽乾淨，收尾俐落。",
+     "厚切的肉不柴不硬，紋理完整，像鎖住了肉汁一樣嫩，沒有腥味。",
+     "搭配的蔥泡菜蔥味嗆，調味又辣又鹹，口感爽脆。"
     ],
     "th": [
-     "ทำจากเนื้อหน้าอกและกระดูกวัวเท่านั้น น้ำซุปไม่หนักไม่เหนียว จบรสสะอาด",
-     "เนื้อหน้าอกหั่นหนาให้มาเยอะ เห็นเสี้ยนเนื้อและชุ่มฉ่ำ",
-     "ถ้าเลือกชาดล หรือเนื้อสามชั้นวัว จะได้ความมันเพิ่ม ส่วนกิมจิต้นหอมที่มาข้างกันเผ็ดและเค็ม"
+     "นอกจากเนื้อสันอก ชาดลบากี และกระดูกวัว ไม่ใส่กระดูกหรือเครื่องในอื่น น้ำซุปจึงใส",
+     "น้ำซุปไม่เหนียว สดชื่น และจบสะอาด",
+     "เนื้อหั่นหนาไม่เหนียวไม่แห้ง ยังเห็นลายเนื้อ นุ่มเหมือนเก็บน้ำเนื้อไว้ข้างใน และไม่มีกลิ่นคาว",
+     "กิมจิต้นหอมที่เสิร์ฟคู่มีรสฉุนของต้นหอม เครื่องปรุงเผ็ดเค็ม และความกรอบ"
     ],
     "vi": [
-     "Chỉ nấu từ ức bò và xương bò nên nước dùng không nặng, không sánh dính và hậu vị thanh.",
-     "Ức bò thái dày cho nhiều, thớ rõ và mọng.",
-     "Chọn thêm nạm bò hay ba chỉ bò sẽ béo hơn; kim chi hành ăn kèm cay và mặn."
+     "Ngoài gầu, ba chỉ bò chadolbagi và xương bò, quán không cho thêm xương hay nội tạng nào khác nên nước dùng trong.",
+     "Nước dùng không sánh dính mà tươi mát, sạch vị, hậu gọn.",
+     "Thịt thái dày không dai cũng không khô, còn nguyên thớ, mềm như giữ trọn nước thịt bên trong và không có mùi hôi.",
+     "Kim chi hành ăn kèm có vị hăng của hành, gia vị cay mặn và độ giòn."
     ],
     "id": [
-     "Dibuat hanya dari sandung lamur dan tulang sapi, kuahnya tidak berat atau lengket dan berakhir bersih.",
-     "Irisan tebal sandung lamur disajikan berlimpah, berserat dan lembap.",
-     "Memilih chadol atau samcan sapi menambah kekayaan rasa; kimchi daun bawang pendampingnya pedas dan asin."
+     "Selain sandung lamur, chadolbagi, dan tulang sapi, tidak ada tulang atau jeroan lain, sehingga kaldunya bening.",
+     "Kaldunya tidak lengket, segar, dan bersih di akhir.",
+     "Daging yang diiris tebal tidak alot atau kering, seratnya utuh dan empuk seolah sarinya terkunci, tanpa bau amis.",
+     "Kimci daun bawang di sampingnya memadukan rasa tajam daun bawang, bumbu pedas asin, dan tekstur renyah."
+    ],
+    "es": [
+     "Aparte del pecho, el chadolbagi y los huesos de ternera, no lleva otros huesos ni casquería, así que el caldo queda claro.",
+     "El caldo no es pegajoso, sino fresco y limpio, con un final nítido.",
+     "La carne, cortada gruesa, no está dura ni seca: es tierna, con la fibra intacta como si guardara todo su jugo, y sin olores extraños.",
+     "El kimchi de cebolleta que la acompaña une el picor de la cebolleta, un aliño picante y salado y una textura crujiente."
+    ],
+    "fr": [
+     "En dehors de la poitrine, du chadolbagi et des os de bœuf, aucun autre os ni abat n'y entre, si bien que le bouillon reste clair.",
+     "Le bouillon n'est pas collant mais frais et net, avec une fin franche.",
+     "La viande, coupée épais, n'est ni dure ni sèche : elle est tendre, les fibres intactes comme si le jus y était enfermé, sans odeur parasite.",
+     "Le kimchi de ciboule servi à côté marie le piquant de la ciboule, un assaisonnement pimenté et salé et une texture croquante."
+    ],
+    "it": [
+     "Oltre a petto, chadolbagi e ossa di manzo non si aggiungono altre ossa né frattaglie, per cui il brodo resta limpido.",
+     "Il brodo non è appiccicoso ma fresco e pulito, con un finale netto.",
+     "La carne tagliata spessa non è dura né asciutta: è tenera, con le fibre intatte come se i succhi fossero sigillati dentro, e senza odori sgradevoli.",
+     "Il kimchi di cipollotto servito a parte unisce il pungente del cipollotto, un condimento piccante e salato e una consistenza croccante."
+    ],
+    "pt-BR": [
+     "Além do peito, do chadolbagi e dos ossos de boi, não entram outros ossos nem miúdos, por isso o caldo fica claro.",
+     "O caldo não é grudento, e sim fresco e limpo, com final seco.",
+     "A carne em fatias grossas não é dura nem seca: é macia, com as fibras intactas como se o suco estivesse selado, e sem cheiro ruim.",
+     "O kimchi de cebolinha ao lado junta o ardor da cebolinha, um tempero picante e salgado e textura crocante."
+    ],
+    "de": [
+     "Außer Brust, Chadolbagi und Rinderknochen kommen keine anderen Knochen oder Innereien hinein, deshalb bleibt die Brühe klar.",
+     "Die Brühe ist nicht klebrig, sondern frisch und sauber, mit klarem Abgang.",
+     "Das dick geschnittene Fleisch ist weder zäh noch trocken; es ist zart, die Fasern sind intakt, als wäre der Saft eingeschlossen, und es riecht nicht unangenehm.",
+     "Das Frühlingszwiebel-Kimchi dazu verbindet die Schärfe der Zwiebel mit scharf-salziger Würze und knackigem Biss."
+    ],
+    "ru": [
+     "Кроме грудинки, чадольбаги и говяжьих костей, никаких других костей и потрохов не кладут, поэтому бульон прозрачный.",
+     "Бульон не тягучий, а свежий и чистый, с чётким послевкусием.",
+     "Толсто нарезанное мясо не жёсткое и не сухое: оно нежное, с целыми волокнами, будто сок запечатан внутри, и без постороннего запаха.",
+     "Кимчхи из зелёного лука к нему сочетает остроту лука, пряно-солёную заправку и хрустящую текстуру."
+    ],
+    "cs": [
+     "Kromě hrudí, čhadolbagi a hovězích kostí se nepřidávají žádné jiné kosti ani vnitřnosti, a vývar proto zůstává čirý.",
+     "Vývar není lepkavý, ale svěží a čistý s jasným doznívaním.",
+     "Silně krájené maso není tuhé ani suché; je měkké, vlákna má celistvá, jako by v nich zůstala šťáva, a nemá cizí pach.",
+     "Kimči z jarní cibulky k tomu spojuje ostrost cibulky, pálivě slané koření a křupavou texturu."
+    ],
+    "pl": [
+     "Poza mostkiem, chadolbagi i kośćmi wołowymi nie dodaje się innych kości ani podrobów, więc bulion pozostaje klarowny.",
+     "Bulion nie jest kleisty, tylko świeży i czysty, z wyraźnym finiszem.",
+     "Grubo krojone mięso nie jest twarde ani suche; jest miękkie, z nienaruszonymi włóknami, jakby soki zostały zamknięte w środku, i bez obcego zapachu.",
+     "Kimchi z dymki podawane obok łączy ostrość szczypioru, pikantno-słone doprawienie i chrupkość."
+    ],
+    "el": [
+     "Εκτός από στήθος, chadolbagi και κόκαλα μοσχαριού, δεν μπαίνουν άλλα κόκαλα ή εντόσθια, γι' αυτό ο ζωμός μένει διαυγής.",
+     "Ο ζωμός δεν είναι κολλώδης αλλά δροσερός και καθαρός, με καθαρό τελείωμα.",
+     "Το χοντροκομμένο κρέας δεν είναι σκληρό ούτε στεγνό· είναι τρυφερό, με τις ίνες ανέπαφες σαν να έχουν κλειδώσει τους χυμούς, και χωρίς δυσάρεστη μυρωδιά.",
+     "Το κίμτσι φρέσκου κρεμμυδιού δίπλα συνδυάζει την καυτερή γεύση του κρεμμυδιού, πικάντικο-αλμυρό καρύκευμα και τραγανή υφή."
+    ],
+    "tr": [
+     "Döş, chadolbagi ve dana kemiği dışında başka kemik ya da sakatat konmaz, bu yüzden et suyu berrak kalır.",
+     "Et suyu yapışkan değil, ferah ve temizdir; net bir bitişi vardır.",
+     "Kalın dilimlenmiş et ne sert ne kurudur; lifleri bozulmamış, suyu içine hapsolmuş gibi yumuşaktır ve kötü koku yoktur.",
+     "Yanındaki taze soğan kimçisi soğanın keskinliğini, acı-tuzlu sosu ve çıtır dokuyu bir araya getirir."
+    ],
+    "nl": [
+     "Behalve borst, chadolbagi en runderbotten gaan er geen andere botten of orgaanvlees in, waardoor de bouillon helder blijft.",
+     "De bouillon is niet plakkerig maar fris en zuiver, met een strakke afdronk.",
+     "Het dik gesneden vlees is niet taai of droog; het is mals, met de vezels intact alsof het sap erin is opgesloten, en zonder vreemde geur.",
+     "De lente-uikimchi ernaast combineert de scherpte van lente-ui met pittig-zoute kruiding en een knapperige beet."
+    ],
+    "da": [
+     "Ud over bryst, chadolbagi og oksekødsben kommer der ingen andre ben eller indmad i, så bouillonen forbliver klar.",
+     "Bouillonen er ikke klæbrig, men frisk og ren med en skarp eftersmag.",
+     "Det tykt skårne kød er hverken sejt eller tørt; det er mørt, med fibrene intakte, som om saften er lukket inde, og uden bismag.",
+     "Forårsløgskimchien ved siden af forener løgets skarphed, en stærk og salt marinade og en sprød tekstur."
+    ],
+    "nb": [
+     "Utenom bryst, chadolbagi og storfebein kommer det ingen andre bein eller innmat i, så buljongen holder seg klar.",
+     "Buljongen er ikke klissete, men frisk og ren med en skarp avslutning.",
+     "Det tykt skårne kjøttet er verken seigt eller tørt; det er mørt, med fibrene intakte som om saften er låst inne, og uten bismak.",
+     "Vårløkkimchien ved siden av forener løkens skarphet, sterk og salt krydring og sprø tekstur."
+    ],
+    "sv": [
+     "Utöver bringa, chadolbagi och nötben läggs inga andra ben eller inälvor i, så buljongen förblir klar.",
+     "Buljongen är inte kladdig utan frisk och ren med en tydlig avslutning.",
+     "Det tjockt skurna köttet är varken segt eller torrt; det är mört, med fibrerna intakta som om saften stängts inne, och utan bismak.",
+     "Salladslökskimchin vid sidan av förenar lökens skärpa, stark och salt kryddning och en krispig textur."
+    ],
+    "fi": [
+     "Rinnan, chadolbagin ja naudanluiden lisäksi joukkoon ei laiteta muita luita eikä sisäelimiä, joten liemi pysyy kirkkaana.",
+     "Liemi ei ole tahmeaa vaan raikasta ja puhdasta, ja jälkimaku on selkeä.",
+     "Paksuiksi viipaloitu liha ei ole sitkeää eikä kuivaa; se on mureaa, syyt ehjinä kuin mehut olisi suljettu sisään, eikä siinä ole sivuhajua.",
+     "Kyytipoikana tarjottava kevätsipulikimchi yhdistää sipulin pistävyyden, tulisen suolaisen maustuksen ja rapean suutuntuman."
     ]
    },
    "signature": {
@@ -4448,7 +4276,8 @@
    },
    "sources": [
     "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/mapo-ok",
-    "https://www.asiae.co.kr/en/article/2022061616025448039"
+    "https://www.asiae.co.kr/en/article/2022061616025448039",
+    "https://mediahub.seoul.go.kr/archives/2002958"
    ],
    "language": "ko",
    "city": {
