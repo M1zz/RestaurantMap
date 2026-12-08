@@ -6,6 +6,7 @@
 
     python3 scripts/validate_famous.py
 """
+import datetime
 import glob
 import json
 import math
@@ -36,6 +37,7 @@ NOT_SOURCES = {
 SAME_PUBLISHER = {
     "foodrepublic.com": "staticmedia", "tastingtable.com": "staticmedia", "mashed.com": "staticmedia",
     "thedailymeal.com": "staticmedia", "chowhound.com": "staticmedia",
+    "berliner-zeitung.de": "berlinerverlag", "berliner-kurier.de": "berlinerverlag",
 }
 
 
@@ -207,6 +209,19 @@ for path in files:
         proof(where, "지금 영업(open)", e.get("open"), None, need_date=True)
         proof(where, "대표 메뉴(signature)", e.get("signature"), srcs)
         proof(where, "주소(address)", e.get("address"), None)
+        # 엄격 기준 (2026-12-08) — busan.json 은 다른 조사원이 고치는 중이라 경고로만
+        strict = (lambda m: warnings.append(f"{where}: {m}")) if slug == "busan" else (lambda m: err(where, m))
+        note_hosts = {host(i["url"]) for i in (e.get("notes") or []) if isinstance(i, dict) and str(i.get("url", "")).startswith("http")}
+        baeknyeon = data.get("country") == "KR" and "백년가게" in json.dumps(e.get("longevity") or {}, ensure_ascii=False)
+        if p.get("confidence") == "low" and len(note_hosts) < 2 and not baeknyeon:
+            strict(f"신뢰도 low 인데 맛 근거 매체가 {len(note_hosts)}곳뿐 — 서로 다른 매체 2곳 또는 (한국) 백년가게 근거가 필요")
+        try:
+            opened = datetime.date.fromisoformat(str((e.get("open") or {}).get("date", "")))
+            researched = datetime.date.fromisoformat(str(data.get("researchedAt", "")))
+            if (researched - opened).days > 365:
+                strict(f"영업 근거 날짜 {opened} 가 조사한 날 {researched} 보다 12달 넘게 앞섬")
+        except ValueError:
+            strict(f"영업 근거 날짜 또는 researchedAt 을 YYYY-MM-DD 로 읽지 못함: {(e.get('open') or {}).get('date')!r} · {data.get('researchedAt')!r}")
         n = len((p.get("notes") or {}).get("en") or [])
         en = e.get("notes") or []
         if len(en) != n:
