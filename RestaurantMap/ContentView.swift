@@ -31,10 +31,7 @@ struct ContentView: View {
             // 아이폰 듀오를 펴면 왼쪽(세로면 아래)에 이 탭, 오른쪽(위)에 고른 식당 또는 취향이 선다.
             // 접혀 있거나 보통 아이폰이면 `FoldTab` 은 이 탭만 그린다. 지금 화면 그대로.
             FoldTab {
-                JourneyView(restaurants: restaurants) {
-                    RestaurantRouter.shared.wantsSearch = true
-                    selectedTab = 0
-                }
+                JourneyView(restaurants: restaurants) { router.wantsSearch = true }
             }
             .tabItem {
                 Label("여정", systemImage: "book.pages")
@@ -120,6 +117,10 @@ struct ContentView: View {
             if unfolded, selectedTab == 3 { selectedTab = 1 }
         }
         .environment(foldPick)
+        // 여정의 '기록하기' · 첫 실행 안내의 마지막 단추 — 지도로 가서 다녀온 곳을 찾는 칸을 연다 (→ MapView)
+        .onChange(of: router.wantsSearch) { _, wants in
+            if wants { selectedTab = 0 }
+        }
         // 다녀온 뒤 알림을 누르면 그 식당을 연다
         .onChange(of: router.pendingName, initial: true) { _, name in
             guard let name else { return }

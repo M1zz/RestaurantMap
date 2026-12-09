@@ -17,6 +17,8 @@
 //  ⚠️ 장면이 끝나면 버튼을 내고 기다린다. 저절로 다음 장면으로 넘어가지 않는다.
 //  ⚠️ 동작 줄이기를 켠 사람에게는 움직임 없이 마지막 장면과 문장을 바로 보여 준다.
 //  ⚠️ 끝내면 onboarding_completed, 건너뛰면 onboarding_skipped — 허브 품질 탭의 온보딩이 이 둘을 센다.
+//  ⚠️ 끝내면 바로 첫 기록으로 — 지도에서 다녀온 곳을 찾는 칸이 열린다(여정의 '다녀온 곳 기록하기' 와 같은 길).
+//  ⚠️ 이미 기록이 있는 사람(업데이트 · iCloud 로 받은 새 기기)에게는 띄우지 않는다.
 //
 
 import SwiftUI
@@ -25,9 +27,19 @@ import LeeoKit
 
 struct WelcomeView: View {
     @Environment(\.dismiss) private var dismiss
-    @State private var stage = Stage.watch
+    @State private var stage = Self.firstStage
 
     private enum Stage { case watch, practice }
+
+    /// 확인 · 스크린샷용: 실행 인자 `-debug.welcomePractice YES` 면 해 보기 장에서 한 자리를 눌러 둔 채로 연다.
+    private static var debugPractice: Bool {
+        #if DEBUG
+        UserDefaults.standard.bool(forKey: "debug.welcomePractice")
+        #else
+        false
+        #endif
+    }
+    private static var firstStage: Stage { debugPractice ? .practice : .watch }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -44,7 +56,7 @@ struct WelcomeView: View {
                 WelcomeWatch { withAnimation(.easeInOut(duration: 0.4)) { stage = .practice } }
                     .transition(.opacity)
             case .practice:
-                WelcomePractice { finish(skipped: false) }
+                WelcomePractice(presetPick: Self.debugPractice) { finish(skipped: false) }
                     .transition(.opacity)
             }
         }
@@ -56,6 +68,7 @@ struct WelcomeView: View {
 
     private func finish(skipped: Bool) {
         LeeoAnalyticsCenter.track(.custom(name: skipped ? "onboarding_skipped" : "onboarding_completed", parameters: [:]))
+        if !skipped { RestaurantRouter.shared.wantsSearch = true }
         dismiss()
     }
 }
@@ -180,6 +193,7 @@ private struct WelcomeWatch: View {
 
 /// 맛 지도에서 내 입맛 자리를 누르면 근처의 실제 검증된 식당이 뜬다. 누른 자리는 '내가 생각하는 나'로 남긴다.
 private struct WelcomePractice: View {
+    var presetPick = false
     let onFinish: () -> Void
 
     @Environment(\.modelContext) private var modelContext
@@ -224,7 +238,7 @@ private struct WelcomePractice: View {
             Spacer(minLength: 0)
 
             Button(action: onFinish) {
-                Text("시작하기").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 6)
+                Text("다녀온 곳 기록하기").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 6)
             }
             .buttonStyle(.stamp)
             .padding(.horizontal, 24)
@@ -232,6 +246,7 @@ private struct WelcomePractice: View {
             .opacity(me == nil ? 0 : 1)
             .disabled(me == nil)
         }
+        .task { if presetPick { pick(TastePoint(depth: 4, kick: 4)) } }
         #if !os(visionOS)   // Vision Pro 에는 촉각이 없다 — visionOS 2 에서는 이 API 가 없어 빌드가 깨진다
         .sensoryFeedback(.selection, trigger: me)
         .sensoryFeedback(.impact(weight: .light), trigger: revealed)
@@ -473,6 +488,7 @@ extension View {
 private struct WelcomeOnce: ViewModifier {
     @AppStorage("welcome.regulars.seen") private var seen = false
     @State private var shows = false
+    @Environment(\.modelContext) private var modelContext
 
     func body(content: Content) -> some View {
         content
@@ -480,7 +496,11 @@ private struct WelcomeOnce: ViewModifier {
                 #if DEBUG
                 if ScreenshotScene.current != nil { return }
                 #endif
-                if !seen { shows = true }
+                guard !seen else { return }
+                // 이미 기록이 있으면 처음 온 사람이 아니다 — 띄우지 않고 본 것으로 적는다.
+                var anyRestaurant = FetchDescriptor<Restaurant>()
+                anyRestaurant.fetchLimit = 1
+                if (try? modelContext.fetchCount(anyRestaurant)) ?? 0 > 0 { seen = true } else { shows = true }
             }
             #if os(iOS)
             // 아이폰 · 아이패드는 하얀 화면 전체로 — 뒤의 지도가 비치지 않게.
