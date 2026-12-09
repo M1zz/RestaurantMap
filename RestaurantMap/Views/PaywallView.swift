@@ -17,6 +17,8 @@ import LeeoKit
 struct PaywallView: View {
     /// 어디서 들어왔는가. 그 칸을 맨 위에 세우고 막힌 까닭을 먼저 말한다.
     var highlight: RestaurantFeature?
+    /// 식당을 몇 곳 담은 직후 한 번 뜨는 페이월이면 그 수. 막힌 까닭 대신 지금까지 담은 것을 먼저 말한다.
+    var savedCount: Int? = nil
 
     @State private var purchases = Purchases.shared
     @Environment(\.dismiss) private var dismiss
@@ -34,7 +36,12 @@ struct PaywallView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
                     header
-                    if let highlight { reason(highlight) }
+                    if let savedCount {
+                        reasonCard(String(localized: "식당 \(savedCount)곳을 모았어요"),
+                                   String(localized: "Plus에서는 기록이 말하는 취향과 미식 총평을 볼 수 있어요. 식당도 마음껏 담아요."))
+                    } else if let highlight {
+                        reason(highlight)
+                    }
                     plansStatus
                     ForEach(paidOrder, id: \.self) { tierCard($0) }
                     freeCard
@@ -72,7 +79,7 @@ struct PaywallView: View {
                 }
             }
             .task {
-                LeeoAnalyticsCenter.track(.paywallShown(reason: highlight?.rawValue ?? "settings"))
+                LeeoAnalyticsCenter.track(.paywallShown(reason: savedCount != nil ? "firstValue" : highlight?.rawValue ?? "settings"))
                 await loadPlans()
             }
         }
@@ -121,7 +128,11 @@ struct PaywallView: View {
             (String(localized: "iCloud 백업은 Pro에서 열려요"),
              String(localized: "휴대폰을 바꿔도 방문 기록과 사진을 내 iCloud에서 되살려요."))
         }
-        return VStack(alignment: .leading, spacing: 4) {
+        return reasonCard(title, note)
+    }
+
+    private func reasonCard(_ title: String, _ note: String) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
             Text(title).font(.headline)
             Text(note)
                 .font(.body)

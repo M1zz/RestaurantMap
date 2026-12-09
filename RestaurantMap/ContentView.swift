@@ -2,6 +2,9 @@ import SwiftUI
 import SwiftData
 import LeeoKit
 
+/// 첫 가치 페이월에 실을 식당 수.
+private struct SavedCount: Identifiable { let id: Int }
+
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Query private var restaurants: [Restaurant]
@@ -17,12 +20,33 @@ struct ContentView: View {
     @State private var showsGraduation = false
     /// 할인 배너에서 연 페이월
     @State private var showsSalePaywall = false
+    /// 식당을 몇 곳 담은 직후 한 번 뜨는 페이월에 실을 수. 무료 칸 사람에게 평생 한 번뿐이다.
+    @State private var firstValueCount: SavedCount?
+    @AppStorage("firstValuePaywallShown") private var firstValuePaywallShown = false
     /// 지금 시트가 식당을 한 번이라도 열었는가 — 연 뒤에 사라졌으면 지운 것이라 오류 화면을 띄우지 않는다.
     @State private var openedRestaurant = false
     /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 탭 넷(지도 · 목록 · 단골 후기 · 취향).
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     /// 나만 쓰기를 켜면 남의 후기를 보는 탭을 숨긴다 (→ 설정). 새 디자인에서는 도장첩이 그 줄을 숨긴다.
     @AppStorage(RegularReviews.privateKey) private var isPrivate = false
+
+    /// 식당을 `firstValueAt` 곳 이상 담은 무료 칸 사람에게 평생 한 번, 지금까지 담은 것으로 Plus 를 보여 준다.
+    /// 지도가 채워지기 시작한 때라 쓸모를 가장 크게 느끼는 자리다. 저장 화면이 내려간 뒤에 뜨고, 닫으면 다시 뜨지 않는다.
+    /// 사진 · 구글로 한꺼번에 가져온 것도 센다.
+    private static let firstValueAt = 3
+
+    private func offerAfterSaving(old: Int, new: Int) {
+        guard new > old, new >= Self.firstValueAt, !firstValuePaywallShown,
+              purchases.isKnown, purchases.gatesActive, purchases.tier == .free else { return }
+        Task {
+            // 저장 화면 · 가져오기 화면이 내려갈 때까지.
+            try? await Task.sleep(for: .seconds(2))
+            guard !firstValuePaywallShown, router.restaurantID == nil, router.visitDraft == nil,
+                  !showsSalePaywall, !showsGraduation else { return }
+            firstValuePaywallShown = true
+            firstValueCount = SavedCount(id: restaurants.filter { !$0.isGone }.count)
+        }
+    }
 
     var body: some View {
         // 방금 지운 식당이 질의가 새로 고쳐지기 전 한 박자 남아 있을 수 있다. 지워진 모델을 읽으면 죽으므로 여기서 한 번 거른다.
@@ -148,6 +172,8 @@ struct ContentView: View {
         // 할인 기간이면 앱을 연 뒤 한 번 할인 배너를 띄운다. 단추는 요금제를 연다 (LeeoKit).
         .leeoSaleBanner { showsSalePaywall = true }
         .sheet(isPresented: $showsSalePaywall) { PaywallView() }
+        .sheet(item: $firstValueCount) { PaywallView(savedCount: $0.id) }
+        .onChange(of: restaurants.count) { old, new in offerAfterSaving(old: old, new: new) }
         .sheet(isPresented: $showsGraduation) {
             LeeoGraduationOfferView(graduate: purchases.product(RestaurantPlan.graduateID)) {
                 await purchases.refresh()
