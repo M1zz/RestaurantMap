@@ -77,10 +77,12 @@
 		ABE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift */; };
 		ABF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift */; };
 		ABFDA4457021684BED378416 /* RegularCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFDA4457021684BED378416 /* RegularCardView.swift */; };
+		A0C70A5643404B2B9F05E8AA /* RouteViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E7F89D67F0346D98E44DCAA /* RouteViews.swift */; };
 		AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC01CA8B07C7FC0BBDD5907F /* ScoreViews.swift */; };
 		AD4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift */; };
 		AD5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift */; };
 		AD5DD7478A564E4BCEFD6FFC /* PlaceHours.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */; };
+		3336BD53930C467CA748977B /* RoutePlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE32945D7EBD40BC914B5F12 /* RoutePlanner.swift */; };
 		ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD344414C33E6D2075E459E /* VisitScore.swift */; };
 		B50D07424B3FECD2425F4D43 /* PlaceGuess.swift in Sources */ = {isa = PBXBuildFile; fileRef = E59E1A4DF328326666452DFE /* PlaceGuess.swift */; };
 		B60294BB536A0E5F624240AC /* AddCustomCategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 130C9D405E83F0E949E172F4 /* AddCustomCategoryView.swift */; };
@@ -198,10 +200,12 @@
 		AAE1F35ECB7FBE80C4C0DB71 /* RegularReviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularReviews.swift; sourceTree = "<group>"; };
 		AAF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoursquareSearchService.swift; sourceTree = "<group>"; };
 		AAFDA4457021684BED378416 /* RegularCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularCardView.swift; sourceTree = "<group>"; };
+		2E7F89D67F0346D98E44DCAA /* RouteViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteViews.swift; sourceTree = "<group>"; };
 		AC01CA8B07C7FC0BBDD5907F /* ScoreViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreViews.swift; sourceTree = "<group>"; };
 		AC4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyRestaurants.swift; sourceTree = "<group>"; };
 		AC5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoImportView.swift; sourceTree = "<group>"; };
 		AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHours.swift; sourceTree = "<group>"; };
+		DE32945D7EBD40BC914B5F12 /* RoutePlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePlanner.swift; sourceTree = "<group>"; };
 		ACD344414C33E6D2075E459E /* VisitScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitScore.swift; sourceTree = "<group>"; };
 		BAA38B4F848311E044C1489D /* HeroImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMap/Views/Components/HeroImageView.swift; sourceTree = "<group>"; };
 		C8ABC7E8763FC9F4985C2D7E /* PlatformModifiers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlatformModifiers.swift; sourceTree = "<group>"; };
@@ -267,6 +271,7 @@
 			children = (
 				AC4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift */,
 				AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */,
+				DE32945D7EBD40BC914B5F12 /* RoutePlanner.swift */,
 				68A098629C0D400DBFE7ADB4 /* RestaurantExport.swift */,
 				6A1C0E2F9B4D4E7A8C3F5D01 /* GoogleMapsImport.swift */,
 				0A219B8DCC8D437793BA34E6 /* Purchases.swift */,
@@ -363,6 +368,7 @@
 				AA3EF6105BF7FA5C0E88B619 /* WelcomeView.swift */,
 				AA44F927DBD74666AD4DCF3C /* ReviewFeedView.swift */,
 				AAFDA4457021684BED378416 /* RegularCardView.swift */,
+				2E7F89D67F0346D98E44DCAA /* RouteViews.swift */,
 				1A000022 /* VisitDetailView.swift */,
 				1A00002C /* SettingsView.swift */,
 				1A000032 /* MenuListView.swift */,
@@ -633,6 +639,7 @@
 				AD5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift in Sources */,
 				AD4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift in Sources */,
 				AD5DD7478A564E4BCEFD6FFC /* PlaceHours.swift in Sources */,
+				3336BD53930C467CA748977B /* RoutePlanner.swift in Sources */,
 				AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */,
 				ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */,
 				1A000007 /* MapView.swift in Sources */,
@@ -650,6 +657,7 @@
 				AB3EF6105BF7FA5C0E88B619 /* WelcomeView.swift in Sources */,
 				AB44F927DBD74666AD4DCF3C /* ReviewFeedView.swift in Sources */,
 				ABFDA4457021684BED378416 /* RegularCardView.swift in Sources */,
+				A0C70A5643404B2B9F05E8AA /* RouteViews.swift in Sources */,
 				1A000023 /* VisitDetailView.swift in Sources */,
 				1A000025 /* FoodCategory.swift in Sources */,
 				1A000027 /* VisitReminderManager.swift in Sources */,

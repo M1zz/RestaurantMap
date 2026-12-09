@@ -121,6 +121,9 @@ struct MapView: View {
     @State private var picked: Restaurant?
     /// 도장을 찍을(방문을 적을) 식당.
     @State private var stamping: Restaurant?
+    /// 순서대로 돌기 — 담은 식당을 가장 짧게 도는 순서로 (→ RoutePlanner). nil 이면 꺼져 있다.
+    /// 켜져 있는 동안 핀을 누르면 자세히 대신 담고 뺀다. 가본 곳 · 가볼 곳을 가리지 않는다.
+    @State private var route: [Restaurant]?
     /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 핀을 누르면 바로 자세히, 주변 식당 단추가 떠 있다.
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     @State private var temporaryPin: CLLocationCoordinate2D?
@@ -224,6 +227,7 @@ struct MapView: View {
     /// 목록과 함께 서 있으면(아이패드) 목록도 그 식당으로 간다.
     private func pick(_ restaurant: Restaurant) {
         guard !restaurant.isGone else { return }
+        if route != nil { return toggleStop(restaurant) }
         if foldPick?.show(restaurant, in: fold) == true { return }
         guard newDesign else {
             // 지금 화면: 목록과 함께 서 있으면 처음 누른 핀은 고르기만 한다 (목록이 그 식당으로 간다). 한 번 더 누르면 자세히.
@@ -236,6 +240,19 @@ struct MapView: View {
         }
         focus?.wrappedValue = restaurant.persistentModelID
         withAnimation(reduceMotion ? nil : .snappy) { picked = restaurant }
+    }
+
+    /// 순서대로 돌기에 담거나 뺀 뒤, 내 위치에서 출발하는 가장 짧은 순서로 다시 세운다.
+    private func toggleStop(_ restaurant: Restaurant) {
+        var stops = (route ?? []).filter { !$0.isGone }
+        if let index = stops.firstIndex(where: { $0 === restaurant }) {
+            stops.remove(at: index)
+        } else if stops.count < RoutePlanner.maxStops, restaurant.coordinate.isMappable {
+            stops.append(restaurant)
+        }
+        let start = locationDelegate.userLocation.flatMap { $0.isMappable ? $0 : nil }
+        let order = RoutePlanner.order(from: start, stops: stops.map(\.coordinate))
+        withAnimation(reduceMotion ? nil : .snappy) { route = order.map { stops[$0] } }
     }
 
     /// 식당 자세히를 시트로.
@@ -294,7 +311,20 @@ struct MapView: View {
         NavigationStack {
             ZStack(alignment: newDesign ? .bottom : .bottomTrailing) {
                 mapView
-                if !newDesign {
+                if let route {
+                    RouteCard(
+                        stops: route,
+                        start: locationDelegate.userLocation.flatMap { $0.isMappable ? $0 : nil },
+                        onOpen: openDetail,
+                        onRemove: toggleStop,
+                        onClose: { withAnimation(reduceMotion ? nil : .snappy) { self.route = nil } }
+                    )
+                    .padding(.horizontal, 12)
+                    .padding(.bottom, 12)
+                    .frame(maxWidth: 520)
+                    .frame(maxWidth: .infinity)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+                } else if !newDesign {
                     legacyFloatingButton
                 } else if let picked, !picked.isGone {
                     PickedRestaurantCard(
@@ -334,6 +364,17 @@ struct MapView: View {
                             } label: {
                                 Label("주변 식당 보기", systemImage: "fork.knife")
                             }
+                        }
+
+                        // 순서대로 돌기 — 지도에서 식당을 눌러 담는다
+                        Button {
+                            withAnimation(reduceMotion ? nil : .snappy) {
+                                picked = nil
+                                route = route == nil ? [] : nil
+                            }
+                        } label: {
+                            Label(route == nil ? "순서대로 돌기" : "순서대로 돌기 끝내기",
+                                  systemImage: "point.topleft.down.to.point.bottomright.curvepath")
                         }
 
                         // 저장된 식당만 보기 토글
@@ -582,12 +623,23 @@ struct MapView: View {
                 }
             }
 
+            // 순서대로 돌기 — 내 위치(알면)에서 담은 순서대로 잇는다
+            if let route, !route.isEmpty {
+                let start = locationDelegate.userLocation.flatMap { $0.isMappable ? [$0] : nil } ?? []
+                MapPolyline(coordinates: start + route.map(\.coordinate))
+                    .stroke(.soy, style: StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round, dash: [8, 6]))
+            }
+
             ForEach(savedPins) { restaurant in
                 Annotation(restaurant.name, coordinate: restaurant.coordinate) {
-                    RestaurantPinView(restaurant: restaurant, rank: ranks[restaurant.persistentModelID],
-                                      isFocused: (newDesign && picked === restaurant)
-                                        || focus?.wrappedValue == restaurant.persistentModelID) {
-                        pick(restaurant)
+                    if let number = route?.firstIndex(where: { $0 === restaurant }) {
+                        RouteStopPin(number: number + 1, name: restaurant.name) { pick(restaurant) }
+                    } else {
+                        RestaurantPinView(restaurant: restaurant, rank: ranks[restaurant.persistentModelID],
+                                          isFocused: (newDesign && picked === restaurant)
+                                            || focus?.wrappedValue == restaurant.persistentModelID) {
+                            pick(restaurant)
+                        }
                     }
                 }
             }
