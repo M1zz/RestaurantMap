@@ -18,5 +18,7 @@ enum RestaurantEvents {
 
     static func saved(from source: Source) {
         LeeoAnalyticsCenter.track(.custom(name: "restaurant_saved:\(source.rawValue)", parameters: [:]))
+        // 핵심 행동 — 허브 '새로 온 사람이 남나' 가 첫날 핵심 기능까지 간 사람을 이것으로 센다. 하루 한 번만 나간다.
+        LeeoAnalyticsCenter.track(.coreAction("save"))
     }
 }
