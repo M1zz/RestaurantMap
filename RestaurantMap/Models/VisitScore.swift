@@ -74,7 +74,7 @@ extension Sequence where Element == Restaurant {
     /// 내 이름을 건 맛집 — 평균 점수 → 매긴 방문 수 → 최근 방문 순. 가본 곳에서만, 여섯 자리.
     func signaturePicks(seats: Int = Regular.rankedSeats) -> [Restaurant] {
         let entries: [(Restaurant, Double)] = compactMap { restaurant in
-            guard !restaurant.isGone, !restaurant.isWishlist, let average = restaurant.averageScore else { return nil }
+            guard !restaurant.isGone, !restaurant.isWishlist, !restaurant.isAvoided, let average = restaurant.averageScore else { return nil }
             return (restaurant, average)
         }
         return entries.sorted { a, b in

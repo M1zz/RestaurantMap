@@ -33,7 +33,7 @@ struct ReviewFeedView: View {
 
     /// 후기를 올릴 수 있는 내 단골집.
     private var myRegulars: [Restaurant] {
-        restaurants.filter { !$0.isGone && $0.regular.isRanked }
+        restaurants.filter { !$0.isGone && !$0.isAvoided && $0.regular.isRanked }
             .sorted { $0.regular.days > $1.regular.days }
     }
 

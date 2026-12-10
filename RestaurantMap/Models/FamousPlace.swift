@@ -238,14 +238,15 @@ final class FamousStore {
     func isLoaded(_ city: FamousCity) -> Bool { loaded[city.slug] != nil }
 
     /// 내 입맛과 가까운 집부터 — 불러온 도시 안에서.
-    func nearest(to me: TastePoint) -> [FamousPlace] {
-        places.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
+    /// `skipping` — 안 갈 곳으로 표시한 집의 이름.
+    func nearest(to me: TastePoint, skipping avoided: Set<String> = []) -> [FamousPlace] {
+        places.filter { !avoided.contains($0.displayName) }.sorted { $0.taste.distance(to: me) < $1.taste.distance(to: me) }
     }
 
     /// 나라마다 나와 가장 맞는 집 몇 곳. 내 나라를 먼저, 그다음은 가장 잘 맞는 집이 있는 나라부터.
-    func countryPicks(for me: Gourmand, perCountry: Int = 3) -> [CountryPicks] {
+    func countryPicks(for me: Gourmand, perCountry: Int = 3, skipping avoided: Set<String> = []) -> [CountryPicks] {
         let home = Locale.current.region?.identifier
-        return Dictionary(grouping: picks, by: \.country)
+        return Dictionary(grouping: picks.filter { !avoided.contains($0.displayName) }, by: \.country)
             .map { country, picks in
                 CountryPicks(country: country,
                              picks: Array(picks.sorted { me.distance(to: $0.gourmand) < me.distance(to: $1.gourmand) }.prefix(perCountry)))

@@ -47,6 +47,9 @@ final class Restaurant {
     var regularWord: String = ""
     /// 보고 저장한 글 · 영상의 주소 (인스타 · 블로그에서 공유로 담았을 때). 없으면 빈 글 (→ ShareInboxReceiver).
     var sourceLink: String = ""
+    /// 다시 안 갈 곳 (사용자 의견 "white list và black list", 2026-12-10). 가본 곳 · 가볼 곳과 따로 —
+    /// 가 보고 실망한 집도, 추천에서 보고 거른 집도 된다. 추천 · 순위에서 빠지고 지도에는 흐린 ✕ 로 남는다.
+    var isAvoided: Bool = false
 
     // 방문 기록들
     @Relationship(deleteRule: .cascade, inverse: \Visit.restaurant)
@@ -121,4 +124,9 @@ final class Restaurant {
     var hasVisits: Bool {
         !(visits?.isEmpty ?? true)
     }
+}
+
+extension Sequence where Element == Restaurant {
+    /// 안 갈 곳으로 표시한 집의 이름 — 검증된 식당 추천에서 거를 때 쓴다 (추천 자료와는 이름으로만 이어진다).
+    var avoidedNames: Set<String> { Set(filter { !$0.isGone && $0.isAvoided }.map(\.name)) }
 }

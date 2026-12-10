@@ -132,7 +132,7 @@ extension Sequence where Element == Restaurant {
     func rankedRegulars(seats: Int = Regular.rankedSeats) -> [Restaurant] {
         let entries: [(Restaurant, Regular)] = compactMap { restaurant in
             let regular = restaurant.regular
-            return regular.isRanked ? (restaurant, regular) : nil
+            return regular.isRanked && !restaurant.isAvoided ? (restaurant, regular) : nil
         }
         let sorted = entries.sorted { a, b in
             if a.1.level != b.1.level { return a.1.level > b.1.level }

@@ -118,6 +118,9 @@ struct PaywallView: View {
         case .regularCard:
             (String(localized: "단골 카드는 Plus에서 열려요"),
              String(localized: "단골집을 한 장의 카드로 만들어 친구에게 보내요."))
+        case .avoid:
+            (String(localized: "안 갈 곳은 Plus에서 열려요"),
+             String(localized: "다시 가지 않을 집을 표시하면 추천과 순위에서 빠지고, 지도에는 흐리게 남아 지나칠 때 알아봐요."))
         case .visitReminder:
             (String(localized: "다녀온 뒤 기록 알림은 Pro에서 열려요"),
              String(localized: "저장한 식당에서 먹고 나오면 40분 뒤에 기록을 남기라고 알려 드려요."))
@@ -162,6 +165,7 @@ struct PaywallView: View {
                 row("sparkles", "기록이 말하는 취향")
                 row("leaf", "미식 총평")
                 row("heart.circle", "단골 카드")
+                row("hand.thumbsdown", "안 갈 곳 표시")
             } else {
                 tagline(String(localized: "다녀온 뒤 잊지 않게 알려 주고, 쌓인 기록은 지켜요."))
                 row("square.stack.3d.up", "Plus의 모든 것")

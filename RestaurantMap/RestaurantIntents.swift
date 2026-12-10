@@ -209,7 +209,7 @@ struct NearbyRestaurantsIntent: AppIntent {
 
     func perform() async throws -> some IntentResult & ReturnsValue<[RestaurantEntity]> & ProvidesDialog {
         // 모델은 읽는 동안만 쓰고, 밖으로는 값(RestaurantEntity)만 들고 나온다 (→ RestaurantLibrary.read)
-        let visited = try RestaurantLibrary.read(in: store.container()) { $0.filter { !$0.isWishlist }.map(RestaurantEntity.init) }
+        let visited = try RestaurantLibrary.read(in: store.container()) { $0.filter { !$0.isWishlist && !$0.isAvoided }.map(RestaurantEntity.init) }
         guard !visited.isEmpty else {
             return .result(value: [], dialog: IntentDialog(LocalizedStringResource("아직 저장한 맛집이 없어요.", comment: "Siri: no restaurants yet")))
         }
@@ -242,7 +242,7 @@ struct WishlistIntent: AppIntent {
     @Dependency private var store: RestaurantStore
 
     func perform() async throws -> some IntentResult & ReturnsValue<[RestaurantEntity]> & ProvidesDialog {
-        let wish = try RestaurantLibrary.read(in: store.container()) { $0.filter(\.isWishlist).map(RestaurantEntity.init) }
+        let wish = try RestaurantLibrary.read(in: store.container()) { $0.filter { $0.isWishlist && !$0.isAvoided }.map(RestaurantEntity.init) }
         let dialog = wish.isEmpty
             ? IntentDialog(LocalizedStringResource("가볼 곳이 비어 있어요.", comment: "Siri: wishlist empty"))
             : IntentDialog(LocalizedStringResource("가볼 곳이 \(wish.count)곳 있어요.", comment: "Siri: wishlist count"))

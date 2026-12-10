@@ -390,6 +390,7 @@ final class CloudKitBackupService {
                 sharedReviewID: restaurant.sharedReviewID,
                 regularWord: restaurant.regularWord,
                 sourceLink: restaurant.sourceLink,
+                isAvoided: restaurant.isAvoided,
                 categoryIcon: restaurant.categoryIcon,
                 foodCategoryId: restaurant.foodCategoryId,
                 isWishlist: restaurant.isWishlist,
@@ -665,6 +666,7 @@ final class CloudKitBackupService {
             restaurant.sharedReviewID = backupRestaurant.sharedReviewID
             restaurant.regularWord = backupRestaurant.regularWord ?? ""
             restaurant.sourceLink = backupRestaurant.sourceLink ?? ""
+            restaurant.isAvoided = backupRestaurant.isAvoided ?? false
             restaurant.top6Rank = backupRestaurant.top6Rank
 
             context.insert(restaurant)
@@ -919,6 +921,8 @@ struct BackupRestaurant: Codable {
     var regularWord: String?
     /// 보고 저장한 글의 주소 — 1.0.6 전 백업에는 없다
     var sourceLink: String?
+    /// 안 갈 곳 — 2026.50 전 백업에는 없다
+    var isAvoided: Bool?
     let categoryIcon: String
     let foodCategoryId: String
     let isWishlist: Bool

@@ -20,13 +20,21 @@ struct VisitStamp: View {
     var level: RegularLevel
     var isLapsed = false
     var isWishlist = false
+    /// 안 갈 곳 — 다른 무엇보다 먼저, 흐린 ✕ 로.
+    var isAvoided = false
     var size: CGFloat = 40
 
     private var isLifetime: Bool { level == .lifetime && !isLapsed && !isWishlist }
 
     var body: some View {
         ZStack {
-            if isWishlist {
+            if isAvoided {
+                Circle().fill(.card)
+                Circle().strokeBorder(.subInk, lineWidth: max(size * 0.06, 1.5))
+                Image(systemName: "xmark")
+                    .font(.system(size: size * 0.38, weight: .bold))
+                    .foregroundStyle(.subInk)
+            } else if isWishlist {
                 Circle().fill(.card)
                 Circle().strokeBorder(.stampRing, lineWidth: max(size * 0.08, 1.5))
                 Image(systemName: "bookmark.fill")
@@ -53,12 +61,14 @@ struct VisitStamp: View {
             }
         }
         .frame(width: size, height: size)
+        .opacity(isAvoided ? 0.55 : 1)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(verbatim: label))
     }
 
     /// VoiceOver 가 읽는 말: "인생 맛집" · "3회" · "가본 곳"(한 번) · "가볼 곳".
     private var label: String {
+        if isAvoided { return String(localized: "안 갈 곳", comment: "A place the user marked to never go again") }
         if isWishlist { return RestaurantListType.wishlist.displayName }
         if isLifetime { return RegularLevel.lifetime.title }
         if days <= 1 { return RegularLevel.none.title }
@@ -70,7 +80,7 @@ extension VisitStamp {
     init(restaurant: Restaurant, size: CGFloat = 40) {
         let regular = restaurant.regular
         self.init(days: regular.days, level: regular.level, isLapsed: regular.isLapsed,
-                  isWishlist: restaurant.isWishlist, size: size)
+                  isWishlist: restaurant.isWishlist, isAvoided: restaurant.isAvoided, size: size)
     }
 }
 

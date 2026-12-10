@@ -156,6 +156,9 @@ struct RestaurantDetailView: View {
                 foldedSection
             }
 
+            avoidSection
+                .listRowBackground(Color.card)
+
             Section {
                 Button(role: .destructive) {
                     showingDeleteAlert = true
@@ -239,6 +242,8 @@ struct RestaurantDetailView: View {
             notesSection
             legacyLocationSection
 
+            avoidSection
+
             Section {
                 Button(role: .destructive) {
                     showingDeleteAlert = true
@@ -253,6 +258,30 @@ struct RestaurantDetailView: View {
         }
         .paperBackground()
         .navigationTitle(restaurant.name)
+    }
+
+    /// 안 갈 곳 — 표시하면 추천 · 순위에서 빠지고, 지도에는 흐린 ✕ 로 남는다. 기록은 그대로다.
+    private var avoidSection: some View {
+        Section {
+            Button {
+                guard purchases.allows(.avoid) else { paywallFeature = .avoid; return }
+                restaurant.isAvoided.toggle()
+                modelContext.saveNow()
+            } label: {
+                if restaurant.isAvoided {
+                    Label("안 갈 곳에서 빼기", systemImage: "arrow.uturn.backward")
+                } else if purchases.allows(.avoid) {
+                    Label("안 갈 곳으로", systemImage: "hand.thumbsdown")
+                } else {
+                    LockedLabel(title: "안 갈 곳으로", systemImage: "hand.thumbsdown", feature: .avoid)
+                }
+            }
+            .foregroundStyle(.ink)
+        } footer: {
+            if !restaurant.isAvoided {
+                Text("추천과 순위에서 빠져요. 지도에는 흐린 ✕ 로 남아 지나칠 때 알아봐요.")
+            }
+        }
     }
 
     /// 지도 · 영업시간 · 지도 앱마다 한 줄씩.

@@ -167,7 +167,10 @@ struct RestaurantListView: View {
 
     var body: some View {
         let ranks = ranks
-        let shown = shown
+        // 안 갈 곳은 다녀온 곳 · 가볼 곳에 섞지 않고 맨 아래 칸에 따로 둔다
+        let all = shown
+        let shown = all.filter { !$0.isAvoided }
+        let avoided = sort.sorted(all.filter(\.isAvoided))
         // 다녀온 곳: 나의 미슐랭에 오른 집이 순위대로 먼저, 나머지는 고른 정렬대로
         let visitedAll = shown.filter { !$0.isWishlist }
         let ranked = visitedAll.filter { ranks[$0.persistentModelID] != nil }
@@ -218,6 +221,10 @@ struct RestaurantListView: View {
                         }
                     }
                     .listRowBackground(Color.card)
+                }
+
+                if !avoided.isEmpty {
+                    avoidedSection(avoided, ranks: ranks)
                 }
             }
             .compactSections(newDesign)
@@ -442,6 +449,19 @@ struct RestaurantListView: View {
         }
     }
 
+    /// 안 갈 곳 — 표시한 집이 있을 때만.
+    @ViewBuilder
+    private func avoidedSection(_ avoided: [Restaurant], ranks: [PersistentIdentifier: Int]) -> some View {
+        let section = Section {
+            rows(avoided, ranks: ranks)
+        } header: {
+            legacySectionHeader("안 갈 곳", symbol: "hand.thumbsdown", tint: .subInk, count: avoided.count)
+        } footer: {
+            Text("추천과 순위에서 빠져요. 지도에는 흐린 ✕ 로 남아 지나칠 때 알아봐요.")
+        }
+        if newDesign { section.listRowBackground(Color.card) } else { section }
+    }
+
     private func emptyRow(_ text: LocalizedStringKey) -> some View {
         Text(text)
             .font(.subheadline)
@@ -540,7 +560,7 @@ struct RestaurantListView: View {
 
     /// 단골까지 가장 가까운 집 — 나의 미슐랭이 비어 있을 때 길을 보여 준다.
     private var legacyClosestCandidate: Restaurant? {
-        restaurants.filter { !$0.isWishlist && !$0.regular.isRanked }
+        restaurants.filter { !$0.isWishlist && !$0.isAvoided && !$0.regular.isRanked }
             .max { $0.regular.days < $1.regular.days }
     }
 

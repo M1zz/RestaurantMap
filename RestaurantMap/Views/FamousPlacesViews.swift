@@ -15,6 +15,7 @@ import LeeoKit
 struct FamousPlacesSection: View {
     /// 나의 입맛. 모르면 맛을 적는 법을 한 줄로 말한다.
     let me: TastePoint?
+    @Query private var restaurants: [Restaurant]
     @State private var opened: FamousPlace?
     @State private var tipping = false
     @State private var store = FamousStore.shared
@@ -26,7 +27,7 @@ struct FamousPlacesSection: View {
                     Text("지도를 옮기거나 도시를 고르면 그곳의 검증된 식당을 불러와요.", comment: "Famous restaurants: nothing loaded yet")
                         .foregroundStyle(.secondary)
                 } else {
-                    ForEach(store.nearest(to: me).prefix(5)) { place in
+                    ForEach(store.nearest(to: me, skipping: restaurants.avoidedNames).prefix(5)) { place in
                         Button { opened = place } label: { FamousPlaceRow(place: place) }
                             .buttonStyle(.plain)
                     }
@@ -90,6 +91,7 @@ struct CountryPicksSection: View {
 /// 나라마다 나와 가장 맞는 세 곳. 누르면 그 도시를 받아 자세히 연다.
 struct CountryPicksList: View {
     let me: Gourmand
+    @Query private var restaurants: [Restaurant]
     @State private var store = FamousStore.shared
     @State private var opened: FamousPlace?
     @State private var opening: FamousPick?
@@ -97,7 +99,7 @@ struct CountryPicksList: View {
 
     var body: some View {
         List {
-            ForEach(store.countryPicks(for: me)) { country in
+            ForEach(store.countryPicks(for: me, skipping: restaurants.avoidedNames)) { country in
                 Section(country.title) {
                     ForEach(country.picks) { pick in
                         Button { open(pick) } label: { row(pick) }
@@ -152,11 +154,12 @@ struct CountryPicksList: View {
 /// 가까운 순서의 전체 목록 — 불러온 도시 안에서.
 struct FamousPlacesList: View {
     let me: TastePoint
+    @Query private var restaurants: [Restaurant]
     @State private var opened: FamousPlace?
     @State private var store = FamousStore.shared
 
     var body: some View {
-        List(store.nearest(to: me)) { place in
+        List(store.nearest(to: me, skipping: restaurants.avoidedNames)) { place in
             Button { opened = place } label: { FamousPlaceRow(place: place) }
                 .buttonStyle(.plain)
         }
@@ -331,6 +334,17 @@ struct FamousPlaceSheet: View {
                 }
 
                 Section {
+                    // 가지 않을 집 — 담아 두면 지도 · 추천에 다시 나오지 않는다
+                    Button {
+                        Task { await save(avoid: true) }
+                    } label: {
+                        if purchases.allows(.avoid) {
+                            Label("안 갈 곳으로", systemImage: "hand.thumbsdown")
+                        } else {
+                            LockedLabel(title: "안 갈 곳으로", systemImage: "hand.thumbsdown", feature: .avoid)
+                        }
+                    }
+                    .disabled(isSaving)
                     Button("정보가 틀렸어요") { reporting = true }
                 }
             }
@@ -341,7 +355,7 @@ struct FamousPlaceSheet: View {
                     Button("닫기") { dismiss() }
                 }
                 ToolbarItem(placement: .confirmationAction) {
-                    Button("가볼 곳에 담기") { Task { await addToWishlist() } }
+                    Button("가볼 곳에 담기") { Task { await save(avoid: false) } }
                         .disabled(isSaving)
                 }
             }
@@ -352,11 +366,23 @@ struct FamousPlaceSheet: View {
         }
     }
 
+    /// 가볼 곳(또는 안 갈 곳)으로 담는다.
     /// 자료에 좌표가 없으면 이름과 주소로 지도에서 찾아 담는다. 못 찾으면 담지 않는다(0,0 에 찍히면 안 된다).
-    private func addToWishlist() async {
+    private func save(avoid: Bool) async {
         let name = place.displayName
-        guard !restaurants.contains(where: { !$0.isGone && $0.name == name }) else {
-            notice = String(localized: "이미 내 목록에 있는 가게예요.")
+        if avoid, !purchases.allows(.avoid) {
+            paywallFeature = .avoid
+            return
+        }
+        // 이미 있으면 안 갈 곳 표시만 바꾼다
+        if let saved = restaurants.first(where: { !$0.isGone && $0.name == name }) {
+            if avoid, !saved.isAvoided {
+                saved.isAvoided = true
+                modelContext.saveNow()
+                notice = String(localized: "안 갈 곳에 넣었어요. 다시 추천하지 않아요.")
+            } else {
+                notice = String(localized: "이미 내 목록에 있는 가게예요.")
+            }
             return
         }
         guard purchases.canAddRestaurant(having: restaurants.filter { !$0.isGone }.count) else {
@@ -372,11 +398,16 @@ struct FamousPlaceSheet: View {
         let restaurant = Restaurant(name: name, address: place.address,
                                     latitude: coordinate.latitude, longitude: coordinate.longitude,
                                     categoryIcon: place.symbol, listType: .wishlist)
+        restaurant.isAvoided = avoid
         modelContext.insert(restaurant)
         do {
             try modelContext.save()
-            RestaurantEvents.saved(from: .famous)
-            notice = String(localized: "가볼 곳에 담았어요.")
+            if avoid {
+                notice = String(localized: "안 갈 곳에 넣었어요. 다시 추천하지 않아요.")
+            } else {
+                RestaurantEvents.saved(from: .famous)
+                notice = String(localized: "가볼 곳에 담았어요.")
+            }
         } catch {
             modelContext.delete(restaurant)
             notice = String(localized: "저장하지 못했어요")

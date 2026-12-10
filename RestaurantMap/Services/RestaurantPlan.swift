@@ -48,13 +48,14 @@ enum RestaurantFeature: String, Identifiable, CaseIterable {
     case visitReminder
     case backup
     case countryPicks
+    case avoid
 
     var id: String { rawValue }
 
     /// 이 기능을 여는 가장 낮은 칸.
     var tier: RestaurantTier {
         switch self {
-        case .restaurants, .customCategory, .tasteProfile, .gourmetSummary, .regularCard: .plus
+        case .restaurants, .customCategory, .tasteProfile, .gourmetSummary, .regularCard, .avoid: .plus
         case .visitReminder, .backup, .countryPicks: .pro
         }
     }

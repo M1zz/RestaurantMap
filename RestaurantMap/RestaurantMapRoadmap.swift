@@ -50,6 +50,10 @@ extension RestaurantMapSpec {
               title: NSLocalizedString("가장 짧은 순서로 여러 곳 돌기", comment: "Roadmap item: plan the shortest route through several restaurants"),
               detail: NSLocalizedString("지도에서 들를 식당을 고르면 내 위치에서 가장 짧게 도는 순서를 정해 줘요. 가본 곳도 가볼 곳도 담을 수 있어요.", comment: "Roadmap item detail: shortest route")),
 
+        .init(id: "places.avoid", status: .building,
+              title: NSLocalizedString("안 갈 곳 표시", comment: "Roadmap item: mark places you never want to go again"),
+              detail: NSLocalizedString("실망한 집이나 관심 없는 추천을 안 갈 곳으로 두면 추천과 순위에서 빠지고, 지도에는 흐리게 남아요.", comment: "Roadmap item detail: places to avoid")),
+
         .init(id: "famous.tips", status: .building,
               title: NSLocalizedString("검증된 식당 제보", comment: "Roadmap item: users can suggest restaurants or report wrong info"),
               detail: NSLocalizedString("아는 노포나 틀린 정보를 알려 주시면 확인한 뒤 실어요.", comment: "Roadmap item detail: restaurant tips")),
