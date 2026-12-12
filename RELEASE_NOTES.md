@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.2
+
+### 앱스토어 (한국어)
+
+오래 쓰신 분께 짧은 설문을 한 번 여쭤요
+15분 인터뷰에 응하시면 평생 이용권을 드려요
+이미 구매하신 분께는 다른 앱 하나를 드려요
+
+### 앱스토어 (English)
+
+A short survey for longtime users
+Join a 15-min chat, get lifetime access
+Already own it? Pick another of our apps
+
+### 앱스토어 (en-GB)
+
+A short survey for longtime users
+Join a 15-min chat, get lifetime access
+Already own it? Pick another of our apps
+
+### 앱스토어 (日本語)
+
+長くお使いの方に短いアンケートを一度だけお願いします
+15分のインタビューで買い切りプランを進呈します
+購入済みの方には別のアプリをひとつ差し上げます
+
+### 앱스토어 (简体中文)
+
+向老用户发出一次简短问卷
+参加15分钟访谈，可获赠终身使用权
+已购买的用户可任选一款我们的其他应用
+
+### 앱스토어 (繁體中文)
+
+向老用戶發出一次簡短問卷
+參加15分鐘訪談，即可獲贈終身使用權
+已購買的用戶可任選一款我們的其他 App
+
+### 앱스토어 (Русский)
+
+Короткий опрос для давних пользователей
+15 минут беседы — и доступ навсегда
+Уже купили? Подарим другое приложение
+
+### 앱스토어 (Español)
+
+Encuesta breve para usuarios veteranos
+Charla 15 min y gana acceso de por vida
+¿Ya lo tienes? Elige otra app nuestra
+
+### 앱스토어 (Deutsch)
+
+Kurze Umfrage für langjährige Nutzer
+15 Minuten Gespräch, lebenslanger Zugang
+Schon gekauft? Wähle eine andere App
+
+### 앱스토어 (Français)
+
+Un court sondage pour nos fidèles
+15 min d'échange contre l'accès à vie
+Déjà acheté ? Choisissez une autre app
+
+### 앱스토어 (Italiano)
+
+Breve sondaggio per chi ci usa da tempo
+15 minuti di chiacchiere, accesso a vita
+L'hai già? Scegli un'altra nostra app
+
+### 앱스토어 (pt-BR)
+
+Pesquisa rápida para quem usa há tempos
+Converse 15 min e ganhe acesso vitalício
+Já comprou? Escolha outro app nosso
+
+### 앱스토어 (ไทย)
+
+แบบสอบถามสั้น ๆ สำหรับผู้ใช้ประจำ
+คุยกับเรา 15 นาที รับสิทธิ์ใช้งานตลอดชีพ
+ซื้อแล้วใช่ไหม เลือกรับแอปอื่นของเราได้
+
+### 앱스토어 (Tiếng Việt)
+
+Khảo sát ngắn cho người dùng lâu năm
+Trò chuyện 15 phút, nhận gói trọn đời
+Đã mua rồi? Chọn một ứng dụng khác
+
+### 앱스토어 (Čeština)
+
+Krátký dotazník pro dlouholeté uživatele
+Za 15 minut rozhovoru doživotní přístup
+Už máte koupeno? Vyberte si jinou appku
+
+### 앱스토어 (Dansk)
+
+Kort spørgeskema til trofaste brugere
+15 minutters snak giver livstidsadgang
+Har du købt? Vælg en anden af vores apps
+
+### 앱스토어 (Ελληνικά)
+
+Σύντομη έρευνα για τους πιστούς χρήστες
+15 λεπτά κουβέντα, πρόσβαση για πάντα
+Την έχετε ήδη; Διαλέξτε άλλη εφαρμογή
+
+### 앱스토어 (Suomi)
+
+Lyhyt kysely pitkäaikaisille käyttäjille
+15 minuutin juttelusta ikuinen käyttö
+Ostitko jo? Valitse toinen sovelluksemme
+
+### 앱스토어 (Indonesia)
+
+Survei singkat untuk pengguna setia
+Ngobrol 15 menit, dapat akses selamanya
+Sudah beli? Pilih aplikasi kami lainnya
+
+### 앱스토어 (Norsk bokmål)
+
+Kort undersøkelse til trofaste brukere
+15 minutters prat gir livstidstilgang
+Har du kjøpt? Velg en annen app fra oss
+
+### 앱스토어 (Nederlands)
+
+Korte enquête voor trouwe gebruikers
+Praat 15 min mee, krijg altijd toegang
+Al gekocht? Kies een andere app van ons
+
+### 앱스토어 (Polski)
+
+Krótka ankieta dla stałych użytkowników
+15 minut rozmowy i dostęp na zawsze
+Masz już zakup? Wybierz inną aplikację
+
+### 앱스토어 (Svenska)
+
+Kort enkät till trogna användare
+Prata i 15 min och få livstidstillgång
+Redan köpt? Välj en annan av våra appar
+
+### 앱스토어 (Türkçe)
+
+Eski kullanıcılarımıza kısa bir anket
+15 dakikalık sohbete ömür boyu erişim
+Zaten aldınız mı? Başka uygulama seçin
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어)
