@@ -205,6 +205,8 @@ struct RestaurantMapApp: App {
             // 유료가 된 날 콘페티, 모든 사용자에게 한 번의 감사 (LeeoKit)
             .leeoCelebrations(appName: RestaurantMapSpec.appName)
             .leeoSatisfactionCheck(RestaurantMapSpec.self)
+            // 오래 쓴 사람(7일 · 저장 3번)에게 저장 직후 한 번 — 알게 된 곳 · 쓰는 일 · 15분 인터뷰 청하기 (LeeoKit)
+            .leeoInterviewSurvey(RestaurantMapSpec.self)
             // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
             .leeoFeedbackReplyNotice(RestaurantMapSpec.self)
             // 인스타 · 블로그 · 지도 앱에서 공유로 담은 식당을 '가볼 곳' 에 넣는다 (→ ShareInboxReceiver)
