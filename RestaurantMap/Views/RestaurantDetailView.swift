@@ -650,7 +650,7 @@ struct RestaurantDetailView: View {
                 // 편집 모드
                 TextField("식당 이름", text: $restaurant.name)
                 TextField("주소", text: $restaurant.address)
-                TextField("카테고리", text: $restaurant.category)
+                TextField("카테고리", text: POICategoryMapper.editable($restaurant.category))
                 TextField("전화번호", text: $restaurant.phoneNumber)
                     .keyboard(.phonePad)
                 TextField("보고 저장한 글 링크", text: $restaurant.sourceLink)

@@ -52,6 +52,12 @@ enum POICategoryMapper {
         }
     }
 
+    /// 카테고리 입력 칸용 — 저장값은 그대로 두고 칸에는 현재 언어 이름을 보인다.
+    /// 손대지 않으면 저장값(한국어 기본 이름)이 남아 아이콘 · 다른 언어 표시가 그대로 맞는다.
+    static func editable(_ stored: Binding<String>) -> Binding<String> {
+        Binding(get: { displayName(stored.wrappedValue) }, set: { stored.wrappedValue = $0 })
+    }
+
     static func toIcon(_ rawValue: String) -> String {
         switch rawValue {
         case "MKPOICategoryCafe", "카페":

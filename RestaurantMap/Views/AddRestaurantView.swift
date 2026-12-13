@@ -132,7 +132,7 @@ struct AddRestaurantView: View {
 
                     TextField("식당 이름", text: $name)
                     TextField("주소", text: $address)
-                    TextField("카테고리 (예: 한식, 중식)", text: $category)
+                    TextField("카테고리 (예: 한식, 중식)", text: POICategoryMapper.editable($category))
                     TextField("전화번호", text: $phoneNumber)
                         .keyboard(.phonePad)
                 }
