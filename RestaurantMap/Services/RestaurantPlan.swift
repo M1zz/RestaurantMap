@@ -9,7 +9,8 @@
 //           음식별 맛 평가, 길찾기 · 전화, 식당 · 방문 기록 CSV 내보내기
 //   · Plus: 식당 무제한, 음식 종류 직접 추가, 취향 프로필 수정, 미식 총평(식당별 기준 평균 · 한결같음), 단골 카드 공유
 //           — 적는 것은 무료, 모아 보는 것과 꾸며 내보내는 것은 Plus 다.
-//   · Pro:  Plus 전부 + 다녀온 뒤 기록 알림, iCloud 백업, 나라별로 가볼 만한 곳(나의 미식과 맞는 유명 식당)
+//   · Pro:  Plus 전부 + 다녀온 뒤 기록 알림, iCloud 백업, 나라별로 가볼 만한 곳(나의 미식과 맞는 유명 식당),
+//           맛집 카드(식당 한 곳 · 내가 꼽은 맛집 리스트를 그림으로 공유)
 //
 //  ⚠️ 절대 잠그지 않는 것: 이미 저장한 식당 · 방문 기록 보기 · 고치기 · 지우기(30곳이 넘어도),
 //     방문마다 적은 미식 기준 보기 · 고치기, 단골 인정 · 나의 미슐랭, 단골 후기 보기 · 올리기 · 내리기, 취향 프로필 보기, iCloud 에서 되살리기, CSV 내보내기, 접근성.
@@ -49,6 +50,7 @@ enum RestaurantFeature: String, Identifiable, CaseIterable {
     case backup
     case countryPicks
     case avoid
+    case placeCard
 
     var id: String { rawValue }
 
@@ -56,7 +58,7 @@ enum RestaurantFeature: String, Identifiable, CaseIterable {
     var tier: RestaurantTier {
         switch self {
         case .restaurants, .customCategory, .tasteProfile, .gourmetSummary, .regularCard, .avoid: .plus
-        case .visitReminder, .backup, .countryPicks: .pro
+        case .visitReminder, .backup, .countryPicks, .placeCard: .pro
         }
     }
 }

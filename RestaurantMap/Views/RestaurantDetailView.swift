@@ -21,6 +21,7 @@ struct RestaurantDetailView: View {
     @State private var isEditing = false
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
+    @State private var showingPlaceCard = false
     @State private var composingReview = false
     /// "길찾기" 를 누르면 지도 앱을 고른다.
     @State private var showingDirections = false
@@ -79,6 +80,13 @@ struct RestaurantDetailView: View {
                     }
                 }
                 ToolbarItem(placement: .primaryAction) {
+                    Button {
+                        if purchases.allows(.placeCard) { showingPlaceCard = true } else { paywallFeature = .placeCard }
+                    } label: {
+                        Label("맛집 카드", systemImage: "square.and.arrow.up")
+                    }
+                }
+                ToolbarItem(placement: .primaryAction) {
                     Button(isEditing ? LocalizedStringKey("완료") : LocalizedStringKey("편집"), systemImage: isEditing ? "checkmark" : "pencil") {
                         isEditing.toggle()
                         // 고친 것을 '완료' 에서 바로 내린다 (자동 저장만 믿으면 직후에 꺼질 때 사라진다)
@@ -116,6 +124,9 @@ struct RestaurantDetailView: View {
                 Button("취소", role: .cancel) {}
             }
             .paywall(for: $paywallFeature)
+            .sheet(isPresented: $showingPlaceCard) {
+                ShareCardSheet(subject: .place(restaurant, rank: rank))
+            }
             .sheet(isPresented: $composingReview) { ReviewComposeView(restaurant: restaurant) }
             .mapItemDetailSheet(item: $shownPlace)
             // 이름 · 자리가 바뀌면(편집) 다시 찾는다.

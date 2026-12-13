@@ -12,6 +12,8 @@ enum ScreenshotScene: String {
     case mapcard, settings, paywall
     /// 스토어 그림 4번: 방문 기록에 맛을 적는 모습 (→ scripts/capture_iphone_screenshots.sh)
     case visit
+    /// 맛집 카드 확인용: 도장첩에서 리스트 카드를 연다
+    case listcard
     /// 미리보기 영상: 앱이 정해진 시각에 스스로 한 바퀴 돈다 (→ ScreenshotDemo, scripts/take_demo_video.sh)
     case demo
 
@@ -25,7 +27,7 @@ enum ScreenshotScene: String {
         // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
         // 새 디자인을 켜지 않았으면 단골 후기는 제 탭에 있다
         case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
-        case .list, .detail: 1
+        case .list, .detail, .listcard: 1
         case .taste: 3
         }
     }

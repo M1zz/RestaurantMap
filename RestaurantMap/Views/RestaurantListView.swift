@@ -110,6 +110,9 @@ struct RestaurantListView: View {
     let restaurants: [Restaurant]
     @State private var showingAddSheet = false
     @State private var showingPhotoImport = false
+    @State private var showingListCard = false
+    @State private var paywallFeature: RestaurantFeature?
+    @State private var purchases = Purchases.shared
     @State private var showingReviews = false
     @State private var selectedRestaurant: Restaurant?
     @Environment(\.foldLayout) private var fold
@@ -268,7 +271,19 @@ struct RestaurantListView: View {
                     }
                     .accessibilityLabel(Text("정렬과 거르기"))
                 }
+
+                ToolbarItem(placement: .primaryAction) {
+                    Button {
+                        if purchases.allows(.placeCard) { showingListCard = true } else { paywallFeature = .placeCard }
+                    } label: {
+                        Label("맛집 리스트 카드", systemImage: "square.and.arrow.up")
+                    }
+                }
             }
+            .sheet(isPresented: $showingListCard) {
+                ShareCardSheet(subject: .lists(restaurants))
+            }
+            .paywall(for: $paywallFeature)
             .sheet(isPresented: $showingAddSheet) {
                 AddRestaurantView(coordinate: nil)
             }
@@ -336,7 +351,10 @@ struct RestaurantListView: View {
                 }
             }
             #if DEBUG
-            .onAppear { if newDesign, ScreenshotScene.current == .reviews { showingReviews = true } }
+            .onAppear {
+                if newDesign, ScreenshotScene.current == .reviews { showingReviews = true }
+                if ScreenshotScene.current == .listcard { showingListCard = true }
+            }
             #endif
         }
     }
