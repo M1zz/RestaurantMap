@@ -56,6 +56,10 @@ class FoodCategoryRepository: ObservableObject {
 
     private let customCategoriesKey = "customFoodCategories"
 
+    /// 고르는 목록에서 뺀 기본 종류. 이미 그 종류로 저장한 식당은 그대로 둔다 — 목록에서만 빠진다.
+    @Published private(set) var hiddenBuiltInIDs: Set<UUID> =
+        Set((UserDefaults.standard.stringArray(forKey: "hiddenBuiltInFoodCategories") ?? []).compactMap(UUID.init))
+
     // 기본 제공 카테고리 28개 (고정 UUID 사용)
     static let builtInCategories: [FoodCategory] = [
         FoodCategory(
@@ -321,13 +325,30 @@ class FoodCategoryRepository: ObservableObject {
             ("양식", ["양식", "이탈리", "西餐", "意大利", "italian", "western"]),
         ]
         for (name, keywords) in rules where keywords.contains(where: { text.contains($0) }) {
-            if let category = builtInCategories.first(where: { $0.name == name }) { return category }
+            if let category = builtInCategories.first(where: { $0.name == name }),
+               !shared.hiddenBuiltInIDs.contains(category.id) { return category }
         }
         return builtInCategories[0]
     }
 
     var allCategories: [FoodCategory] {
         Self.builtInCategories + customCategories
+    }
+
+    /// 식당에 고를 수 있는 종류 — 숨긴 기본 종류를 뺀다.
+    var pickableCategories: [FoodCategory] {
+        allCategories.filter { !hiddenBuiltInIDs.contains($0.id) }
+    }
+
+    /// '일반' 은 다른 걸 다 숨겨도 고를 게 남도록 숨기지 않는다.
+    static func canHide(_ category: FoodCategory) -> Bool {
+        category.isBuiltIn && category.id != builtInCategories[0].id
+    }
+
+    func setHidden(_ hidden: Bool, for category: FoodCategory) {
+        guard Self.canHide(category) else { return }
+        if hidden { hiddenBuiltInIDs.insert(category.id) } else { hiddenBuiltInIDs.remove(category.id) }
+        UserDefaults.standard.set(hiddenBuiltInIDs.map(\.uuidString), forKey: "hiddenBuiltInFoodCategories")
     }
 
     private init() {

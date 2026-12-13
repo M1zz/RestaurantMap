@@ -40,7 +40,7 @@ enum POICategoryMapper {
     static func displayName(_ rawValue: String) -> String {
         switch toKorean(rawValue) {
         case "카페": return String(localized: "카페")
-        case "레스토랑": return String(localized: "레스토랑")
+        case "레스토랑", "음식점": return String(localized: "레스토랑")
         case "베이커리": return String(localized: "베이커리")
         case "브루어리": return String(localized: "브루어리")
         case "나이트라이프": return String(localized: "나이트라이프")
@@ -529,6 +529,12 @@ struct MapView: View {
                 case .mapcard where newDesign: picked = restaurants.rankedRegulars().first
                 case .settings: showSettings = true
                 case .visit: stamping = restaurants.rankedRegulars().first
+                case .addform, .tidy:
+                    let item = MKMapItem(placemark: MKPlacemark(coordinate: CLLocationCoordinate2D(latitude: 37.5446, longitude: 127.0557)))
+                    item.name = "Sample Bistro"
+                    item.pointOfInterestCategory = .restaurant
+                    selectedMapItem = item
+                    showingAddSheet = true
                 default: break
                 }
             }

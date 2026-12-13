@@ -10,10 +10,20 @@ struct CustomCategorySettingsView: View {
 
     var body: some View {
         List {
-            Section("기본 제공") {
+            Section {
                 ForEach(FoodCategoryRepository.builtInCategories) { category in
-                    Text(category.displayName)
+                    Toggle(isOn: Binding(
+                        get: { !repository.hiddenBuiltInIDs.contains(category.id) },
+                        set: { repository.setHidden(!$0, for: category) }
+                    )) {
+                        Text(verbatim: category.displayName)
+                    }
+                    .disabled(!FoodCategoryRepository.canHide(category))
                 }
+            } header: {
+                Text("기본 제공")
+            } footer: {
+                Text("끈 종류는 식당을 추가할 때 고르는 목록에서 빠져요. 이미 저장한 식당은 그대로예요.")
             }
 
             Section {

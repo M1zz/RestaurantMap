@@ -82,19 +82,44 @@ struct FoodCategoryPicker: View {
     @Binding var selection: FoodCategory
     @ObservedObject private var repository = FoodCategoryRepository.shared
     @State private var creating = false
+    @State private var tidying = false
+
+    /// 숨긴 종류라도 이 식당이 이미 그 종류면 목록에 남겨 둔다 — 안 그러면 고른 값이 비어 보인다.
+    private var choices: [FoodCategory] {
+        let pickable = repository.pickableCategories
+        return pickable.contains(selection) ? pickable : pickable + [selection]
+    }
 
     var body: some View {
         Picker("음식 종류", selection: $selection) {
-            ForEach(repository.allCategories) { category in
+            ForEach(choices) { category in
                 Text(category.displayName).tag(category)
             }
         }
         .pickerStyle(.menu)
+        #if DEBUG
+        .onAppear { if ScreenshotScene.current == .tidy { tidying = true } }
+        #endif
 
         Button("새 음식 종류 만들기", systemImage: "plus") { creating = true }
             .sheet(isPresented: $creating) {
                 AddCustomCategoryView { selection = $0 }
             }
+
+        // 목록이 길면 안 쓰는 종류를 숨기러 바로 간다
+        if repository.pickableCategories.count > 10 {
+            Button("음식 종류 정리", systemImage: "eye.slash") { tidying = true }
+                .sheet(isPresented: $tidying) {
+                    NavigationStack {
+                        CustomCategorySettingsView()
+                            .toolbar {
+                                ToolbarItem(placement: .confirmationAction) {
+                                    Button("완료") { tidying = false }
+                                }
+                            }
+                    }
+                }
+        }
     }
 }
 
