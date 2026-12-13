@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.50.3
+
+### 앱스토어 (한국어)
+
+맛집 한 곳이나 내 맛집 리스트를 카드로 공유해요
+안 쓰는 음식 종류는 숨길 수 있어요
+식당 추가 화면이 모든 언어로 제대로 보여요
+
+### 앱스토어 (English)
+
+Share a place or your top list as a card
+Hide cuisines you never use
+Add Restaurant is now fully translated
+
+### 앱스토어 (en-GB)
+
+Share a place or your top list as a card
+Hide cuisines you never use
+Add Restaurant is now fully translated
+
+### 앱스토어 (日本語)
+
+お店や自分のリストをカードで共有できます
+使わない料理ジャンルを隠せます
+お店の追加画面がすべて日本語で表示されます
+
+### 앱스토어 (简体中文)
+
+可将单家餐厅或我的美食榜做成卡片分享
+不常用的菜系可以隐藏
+添加餐厅页面已全部显示为中文
+
+### 앱스토어 (繁體中文)
+
+可將單家餐廳或我的美食榜做成卡片分享
+不常用的菜系可以隱藏
+新增餐廳頁面已全部顯示為中文
+
+### 앱스토어 (Русский)
+
+Делитесь местом или списком в карточке
+Скрывайте кухни, которыми не пользуетесь
+Экран добавления теперь на русском
+
+### 앱스토어 (Español)
+
+Comparte un sitio o tu lista en tarjeta
+Oculta las cocinas que no usas
+Añadir restaurante ya sale en tu idioma
+
+### 앱스토어 (Deutsch)
+
+Teile Lokale oder Listen als Karte
+Blende Küchen aus, die du nie nutzt
+Hinzufügen jetzt komplett auf Deutsch
+
+### 앱스토어 (Français)
+
+Partagez un lieu ou une liste en carte
+Masquez les cuisines inutilisées
+L’ajout de restaurant est en français
+
+### 앱스토어 (Italiano)
+
+Condividi un locale o una lista in card
+Nascondi le cucine che non usi
+Aggiungi ristorante ora in italiano
+
+### 앱스토어 (pt-BR)
+
+Compartilhe um lugar ou lista em cartão
+Oculte as cozinhas que você não usa
+Adicionar restaurante agora em português
+
+### 앱스토어 (ไทย)
+
+แชร์ร้านเดียวหรือลิสต์ร้านโปรดเป็นการ์ด
+ซ่อนประเภทอาหารที่ไม่ได้ใช้ได้
+หน้าเพิ่มร้านแสดงเป็นภาษาไทยครบแล้ว
+
+### 앱스토어 (Tiếng Việt)
+
+Chia sẻ một quán hoặc danh sách dạng thẻ
+Ẩn những loại món bạn không dùng
+Màn hình thêm quán đã hiện đúng ngôn ngữ
+
+### 앱스토어 (Čeština)
+
+Sdílejte podnik nebo seznam jako kartu
+Skryjte kuchyně, které nepoužíváte
+Přidání restaurace je celé v češtině
+
+### 앱스토어 (Dansk)
+
+Del et sted eller din liste som et kort
+Skjul køkkener, du aldrig bruger
+Tilføj restaurant vises nu helt på dansk
+
+### 앱스토어 (Ελληνικά)
+
+Μοιραστείτε ένα μέρος ή λίστα σε κάρτα
+Κρύψτε κουζίνες που δεν χρειάζεστε
+Η οθόνη προσθήκης είναι στα ελληνικά
+
+### 앱스토어 (Suomi)
+
+Jaa paikka tai listasi korttina
+Piilota keittiöt, joita et käytä
+Ravintolan lisäys näkyy nyt suomeksi
+
+### 앱스토어 (Indonesia)
+
+Bagikan tempat atau daftarmu jadi kartu
+Sembunyikan masakan yang tak dipakai
+Kini tampil penuh dalam bahasa Indonesia
+
+### 앱스토어 (Norsk bokmål)
+
+Del et sted eller listen din som et kort
+Skjul kjøkken du aldri bruker
+Legg til restaurant er nå på norsk
+
+### 앱스토어 (Nederlands)
+
+Deel een zaak of je lijst als kaart
+Verberg keukens die je nooit gebruikt
+Restaurant toevoegen is nu Nederlands
+
+### 앱스토어 (Polski)
+
+Udostępnij lokal lub listę jako kartę
+Ukryj kuchnie, których nie używasz
+Dodawanie restauracji jest już po polsku
+
+### 앱스토어 (Svenska)
+
+Dela ett ställe eller din lista som kort
+Dölj kök som du aldrig använder
+Lägg till restaurang är nu på svenska
+
+### 앱스토어 (Türkçe)
+
+Mekânı ya da listeni kart olarak paylaş
+Kullanmadığın mutfakları gizle
+Restoran ekleme ekranı artık Türkçe
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
