@@ -4,7 +4,11 @@ import LeeoKit
 enum RestaurantMapSpec: LeeoAppSpec {
     static let appName = "인생맛집"
     static let developerEmail = "leeo@kakao.com"
-    static let feedback = LeeoFeedbackConfig(containerIdentifier: "iCloud.com.Ysoup.FeedbackHub", appIdentifier: "com.Ysoup.restaurantmap")
+    /// 피드백에 사진을 붙여 받는다 — 글로 설명하기 어려운 것은 화면 한 장이 빠르다 (사용자 요청).
+    /// 사진 필드(screenshot1~3)가 허브 Production 에 없으면 LeeoKit 이 사진만 빼고 다시 보내므로 글은 늘 간다.
+    static let feedback = LeeoFeedbackConfig(containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                                             appIdentifier: "com.Ysoup.restaurantmap",
+                                             acceptsScreenshots: true)
 
     /// 정책 링크 — GitHub Pages(main:/docs)의 개인정보 처리방침 · 지원 · 소개 페이지.
     static let legal = LeeoLegalConfig(

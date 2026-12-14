@@ -49,6 +49,11 @@ struct SettingsView: View {
                     } label: {
                         Label("음식 종류 관리", systemImage: "list.bullet")
                     }
+                    NavigationLink {
+                        CustomTasteSettingsView()
+                    } label: {
+                        Label("맛 항목 관리", systemImage: "slider.horizontal.3")
+                    }
                     Button { showsPhotoImport = true } label: {
                         Label("사진으로 지난 맛집 불러오기", systemImage: "photo.on.rectangle.angled")
                     }

@@ -26,6 +26,8 @@ struct AddVisitView: View {
 
     /// 맛 (→ Taste.swift). 적지 않은 축은 들어 있지 않다.
     @State private var tastes: [TasteAxis: Int] = [:]
+    /// 내가 만든 맛 항목 (항목 id → 1~5).
+    @State private var customTastes: [UUID: Int] = [:]
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "AddVisit")
 
@@ -76,7 +78,7 @@ struct AddVisitView: View {
 
                 VisitScoreSection(score: $score, stars: rating)
                 GourmetInputSection(values: $gourmet)
-                TasteInputSection(family: restaurant.tasteFamily, values: $tastes)
+                TasteInputSection(category: restaurant.foodCategory, values: $tastes, customValues: $customTastes)
                     .id("taste")
 
                 // 메뉴 입력 섹션 (필수)
@@ -129,35 +131,7 @@ struct AddVisitView: View {
 
                 // 사진 섹션
                 Section("사진") {
-                    PhotoPickerView(selectedImages: $selectedPhotos)
-
-                    if !selectedPhotos.isEmpty {
-                        ScrollView(.horizontal, showsIndicators: false) {
-                            HStack(spacing: 12) {
-                                ForEach(Array(selectedPhotos.enumerated()), id: \.offset) { index, image in
-                                    Image(platformImage: image)
-                                        .resizable()
-                                        .aspectRatio(contentMode: .fill)
-                                        .frame(width: 100, height: 100)
-                                        .clipped()
-                                        .cornerRadius(8)
-                                        .overlay(alignment: .topTrailing) {
-                                            Button {
-                                                selectedPhotos.remove(at: index)
-                                            } label: {
-                                                Image(systemName: "xmark.circle.fill")
-                                                    .font(.system(size: 20))
-                                                    .foregroundStyle(.white, .red)
-                                                    .shadow(radius: 2)
-                                            }
-                                            .accessibilityLabel(Text("사진 삭제"))
-                                            .padding(4)
-                                        }
-                                }
-                            }
-                            .padding(.vertical, 4)
-                        }
-                    }
+                    VisitPhotosField(selectedImages: $selectedPhotos)
                 }
 
                 Section("메모") {
@@ -238,6 +212,7 @@ struct AddVisitView: View {
         }
 
         visit.tastes = tastes
+        visit.customTastes = customTastes
         visit.score = score
 
         logger.info("  - Visit 생성됨")

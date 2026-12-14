@@ -277,7 +277,7 @@ final class CloudKitBackupService {
                     gourmetHarmony: visit.gourmetHarmony,
                     gourmetPersonality: visit.gourmetPersonality,
                     score: visit.score,
-                    tastes: Dictionary(uniqueKeysWithValues: visit.tastes.map { ($0.key.rawValue, $0.value) }),
+                    tastes: visit.allTasteEntries,
                     spicy: visit.spicy,
                     boldness: visit.boldness,
                     sweetness: visit.sweetness,
@@ -424,6 +424,7 @@ final class CloudKitBackupService {
             restaurants: backupRestaurants,
             tasteProfiles: backupProfiles,
             customCategories: FoodCategoryRepository.shared.customCategories,
+            customTasteAxes: CustomTasteRepository.shared.axes,
             backupDate: Date()
         )
     }
@@ -634,6 +635,7 @@ final class CloudKitBackupService {
 
         // 직접 추가한 음식 종류를 먼저 되살린다 — 식당이 그 종류를 가리키므로
         FoodCategoryRepository.shared.mergeCustomCategories(data.customCategories ?? [])
+        CustomTasteRepository.shared.merge(data.customTasteAxes ?? [])
 
         // Restaurant 및 Visit 복구
         for backupRestaurant in data.restaurants {
@@ -707,10 +709,11 @@ final class CloudKitBackupService {
                 visit.gourmetPersonality = backupVisit.gourmetPersonality
                 visit.score = backupVisit.score.map { min(max($0, VisitScore.range.lowerBound), VisitScore.range.upperBound) }
                 if let tastes = backupVisit.tastes {
-                    // 백업 파일은 밖에서 온 데이터다 — 키가 겹쳐도 죽지 않게 받는다
-                    visit.tastes = Dictionary(tastes.compactMap { key, value in
-                        TasteAxis(rawValue: key).map { ($0, value) }
-                    }, uniquingKeysWith: { first, _ in first })
+                    // 백업 파일은 밖에서 온 데이터다 — 아는 키(앱 축 · 내가 만든 항목)만, 1~5 안의 값만 받는다
+                    visit.allTasteEntries = tastes.filter { key, value in
+                        (1...5).contains(value)
+                            && (TasteAxis(rawValue: key) != nil || key.hasPrefix(CustomTasteAxis.keyPrefix))
+                    }
                 }
                 visit.spicy = backupVisit.spicy
                 visit.boldness = backupVisit.boldness
@@ -874,6 +877,8 @@ struct BackupData: Codable {
     let tasteProfiles: [BackupTasteProfile]
     /// 직접 추가한 음식 종류 (없던 시절의 백업은 nil)
     var customCategories: [FoodCategory]? = nil
+    /// 직접 만든 맛 항목 (없던 시절의 백업은 nil)
+    var customTasteAxes: [CustomTasteAxis]? = nil
     let backupDate: Date
 
     var allVisits: [BackupVisit] { restaurants.flatMap(\.visits) }

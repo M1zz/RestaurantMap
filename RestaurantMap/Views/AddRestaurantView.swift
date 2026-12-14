@@ -24,6 +24,8 @@ struct AddRestaurantView: View {
     @State private var phoneNumber = ""
     @State private var visitDate = Date()
     @State private var menuItem = "" // 첫 방문 시 먹은 메뉴
+    /// 첫 방문 사진 — 먹은 것을 글 대신 사진으로 남긴다. 고르면 첫 방문 기록이 생긴다.
+    @State private var selectedPhotos: [PlatformImage] = []
     @State private var saveFailed = false
     @State private var foodCategory: FoodCategory = FoodCategoryRepository.builtInCategories[0]
     @State private var listType: RestaurantListType = .visited // 가본곳/가볼곳 구분
@@ -170,6 +172,15 @@ struct AddRestaurantView: View {
                 }
 
                 if listType == .visited {
+                    // 먹은 것이 많으면 글보다 사진이 빠르다 — 방문을 따로 열지 않고 여기서 바로 붙인다
+                    Section {
+                        VisitPhotosField(selectedImages: $selectedPhotos)
+                    } header: {
+                        Text("사진")
+                    } footer: {
+                        Text("먹은 것을 사진으로 남겨요. 첫 방문 기록에 들어가요.")
+                    }
+
                     VisitScoreSection(score: $score, stars: rating)
                 }
 
@@ -388,7 +399,7 @@ struct AddRestaurantView: View {
         var inserted: [any PersistentModel] = [restaurant]
 
         // 가본곳일 때만 첫 방문 기록 생성 (별점이 있거나 메뉴가 입력된 경우)
-        if listType == .visited && (rating > 0 || !menuItem.isEmpty || score != nil) {
+        if listType == .visited && (rating > 0 || !menuItem.isEmpty || score != nil || !selectedPhotos.isEmpty) {
             let firstVisit = Visit(
                 restaurant: restaurant,
                 visitDate: visitDate,
@@ -399,7 +410,10 @@ struct AddRestaurantView: View {
             firstVisit.score = score
             modelContext.insert(firstVisit)
             inserted.append(firstVisit)
-            logger.info("첫 방문 기록 생성: 메뉴=\(menuItem), 별점=\(rating)")
+            for image in selectedPhotos {
+                if let photo = firstVisit.addPhoto(image) { inserted.append(photo) }
+            }
+            logger.info("첫 방문 기록 생성: 메뉴=\(menuItem), 별점=\(rating), 사진=\(selectedPhotos.count)장")
         }
 
         // 자동 저장에 맡기지 않는다 — 실패하면 알리고 화면을 닫지 않는다

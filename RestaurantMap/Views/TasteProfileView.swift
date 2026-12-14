@@ -102,8 +102,8 @@ struct TasteProfileView: View {
 
     private var selfSection: some View {
         Section {
-            TasteAxisInput(axis: .depth, value: selfBinding(\.selfDepth))
-            TasteAxisInput(axis: .kick, value: selfBinding(\.selfKick))
+            TasteAxisInput(axis: TasteAxis.depth, value: selfBinding(\.selfDepth))
+            TasteAxisInput(axis: TasteAxis.kick, value: selfBinding(\.selfKick))
         } header: {
             Text("내가 생각하는 나")
         } footer: {

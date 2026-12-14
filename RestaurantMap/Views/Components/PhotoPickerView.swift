@@ -113,3 +113,40 @@ enum PickedPhoto {
         return small
     }
 }
+
+/// 방문 사진 칸 — '사진 추가' 단추와 고른 사진 줄(눌러서 빼기). 방문 기록과 식당 추가 첫 화면이 함께 쓴다.
+struct VisitPhotosField: View {
+    @Binding var selectedImages: [PlatformImage]
+
+    var body: some View {
+        PhotoPickerView(selectedImages: $selectedImages)
+
+        if !selectedImages.isEmpty {
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 12) {
+                    ForEach(Array(selectedImages.enumerated()), id: \.offset) { index, image in
+                        Image(platformImage: image)
+                            .resizable()
+                            .aspectRatio(contentMode: .fill)
+                            .frame(width: 100, height: 100)
+                            .clipped()
+                            .cornerRadius(8)
+                            .overlay(alignment: .topTrailing) {
+                                Button {
+                                    selectedImages.remove(at: index)
+                                } label: {
+                                    Image(systemName: "xmark.circle.fill")
+                                        .font(.system(size: 20))
+                                        .foregroundStyle(.white, .red)
+                                        .shadow(radius: 2)
+                                }
+                                .accessibilityLabel(Text("사진 삭제"))
+                                .padding(4)
+                            }
+                    }
+                }
+                .padding(.vertical, 4)
+            }
+        }
+    }
+}

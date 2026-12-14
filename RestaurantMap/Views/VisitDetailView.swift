@@ -169,12 +169,16 @@ struct VisitDetailView: View {
 
                 // 맛 (→ Taste.swift)
                 if isEditing {
-                    TasteInputSection(family: visit.restaurant?.tasteFamily ?? .basic,
-                                      values: Binding(get: { visit.tastes }, set: { visit.tastes = $0 }))
+                    TasteInputSection(category: visit.restaurant?.foodCategory ?? FoodCategoryRepository.builtInCategories[0],
+                                      values: Binding(get: { visit.tastes }, set: { visit.tastes = $0 }),
+                                      customValues: Binding(get: { visit.customTastes }, set: { visit.customTastes = $0 }))
                 } else if visit.hasTasteNote {
                     Section("맛") {
                         ForEach(TasteAxis.allCases.filter { visit[$0] != nil }) { axis in
                             TasteAxisBar(axis: axis, value: Double(visit[axis] ?? 3))
+                        }
+                        ForEach(visit.notedCustomTasteAxes) { axis in
+                            TasteAxisBar(axis: axis, value: Double(visit.customTastes[axis.id] ?? 3))
                         }
                     }
                 }

@@ -51,7 +51,9 @@ struct RestaurantExport: Transferable {
     /// 적은 맛을 한 칸에 — "굽기 2/5 · 육향 4/5". 축이 많아 칸을 나누지 않는다.
     @MainActor
     private static func tasteLine(_ visit: Visit) -> String {
-        TasteAxis.allCases.compactMap { axis in visit[axis].map { "\(axis.title) \($0)/5" } }.joined(separator: " · ")
+        let builtIn = TasteAxis.allCases.compactMap { axis in visit[axis].map { "\(axis.title) \($0)/5" } }
+        let custom = visit.notedCustomTasteAxes.compactMap { axis in visit.customTastes[axis.id].map { "\(axis.title) \($0)/5" } }
+        return (builtIn + custom).joined(separator: " · ")
     }
 
     /// 엑셀 · 넘버스가 한글을 바로 읽도록 BOM 을 붙인다.

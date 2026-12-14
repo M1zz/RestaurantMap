@@ -488,6 +488,7 @@ struct RestaurantDetailView: View {
     private var hasTasteNotes: Bool {
         restaurant.averageScore != nil || !restaurant.tasteShifts.isEmpty || restaurant.hasGourmetNotes
             || restaurant.consistency != nil || !restaurant.notedTasteAxes.isEmpty
+            || !restaurant.notedCustomTasteAxes.isEmpty
     }
 
     private var foldedSection: some View {
@@ -1038,10 +1039,16 @@ extension RestaurantDetailView {
     @ViewBuilder
     var tasteSection: some View {
         let axes = restaurant.notedTasteAxes
-        if !axes.isEmpty {
+        let customAxes = restaurant.notedCustomTasteAxes
+        if !axes.isEmpty || !customAxes.isEmpty {
             Section {
                 ForEach(axes) { axis in
                     if let average = restaurant.tasteAverage(axis) {
+                        TasteAxisBar(axis: axis, value: average)
+                    }
+                }
+                ForEach(customAxes) { axis in
+                    if let average = restaurant.customTasteAverage(axis.id) {
                         TasteAxisBar(axis: axis, value: average)
                     }
                 }
