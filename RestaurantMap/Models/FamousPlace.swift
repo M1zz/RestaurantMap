@@ -75,6 +75,19 @@ struct FamousPlace: Codable, Identifiable, Hashable {
     }
     var sourceURLs: [URL] { sources.compactMap(URL.init(string:)) }
 
+    /// 대표 메뉴를 메뉴판에 넣을 꼴로 — "안동찜닭 (간장에 조린 닭과 당면)" 이면 괄호 앞이 이름, 괄호 안이 설명.
+    var signatureMenu: (name: String, description: String)? {
+        let text = (signature?.localized ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { return nil }
+        for (open, close) in [("(", ")"), ("（", "）")] where text.hasSuffix(close) {
+            guard let start = text.range(of: open, options: .backwards) else { continue }
+            let name = text[..<start.lowerBound].trimmingCharacters(in: .whitespacesAndNewlines)
+            let description = text[start.upperBound..<text.index(before: text.endIndex)].trimmingCharacters(in: .whitespacesAndNewlines)
+            if !name.isEmpty { return (name, description) }
+        }
+        return (text, "")
+    }
+
     /// 앱이 지금 보이는 언어(zh-Hans · pt-BR 처럼 앱 로케일 코드). 영국 영어는 영어로 친다.
     static let appLanguage: String = {
         let code = Bundle.main.preferredLocalizations.first ?? "en"

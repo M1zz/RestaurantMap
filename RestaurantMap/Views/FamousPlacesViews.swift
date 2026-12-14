@@ -400,6 +400,12 @@ struct FamousPlaceSheet: View {
                                     categoryIcon: place.symbol, listType: .wishlist)
         restaurant.isAvoided = avoid
         modelContext.insert(restaurant)
+        // 가볼 곳이면 자료의 대표 메뉴를 메뉴판에 먼저 하나 — 가서 무엇을 시킬지 바로 보이게
+        if !avoid, let signature = place.signatureMenu {
+            let menu = MenuItem(name: signature.name, menuDescription: signature.description,
+                                isSignature: true, restaurant: restaurant)
+            modelContext.insert(menu)
+        }
         do {
             try modelContext.save()
             if avoid {
