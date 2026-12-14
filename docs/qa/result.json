@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-14",
+  "commit": "9cb161c",
+  "verdict": "needs-human",
+  "passed": 23,
+  "failed": 2,
+  "device": "iPhone 16 Plus (실기기, POS-KJ29XWKT6H)",
+  "locales": ["ko", "en-US"],
+  "bugs": [
+    {
+      "id": "QA-1",
+      "title": "취향의 검증된 식당 줄 가운데를 누르면 열리지 않고, 이름 자리를 눌러야 열린다",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAButtonTests/testTaste_verifiedRow"
+    },
+    {
+      "id": "QA-2",
+      "title": "취향의 '식당 제보하기' 를 눌러도 아무 일도 일어나지 않는다",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAButtonTests/testTaste_suggestRestaurant"
+    },
+    {
+      "id": "QA-3",
+      "title": "영어 여정 화면의 단위 단·복수가 틀린다 (2 Restaurant, 1 Days Visited)",
+      "severity": "low",
+      "locale": "en-US",
+      "test": ""
+    }
+  ],
+  "failures": [
+    {
+      "feature": "입맛이 비슷한 검증된 식당 보기",
+      "what": "취향 탭에서 검증된 식당 줄의 가운데를 눌렀는데 4초 뒤에도 식당 화면이 열리지 않는다.",
+      "test": "RestaurantMapUITests/QAButtonTests/testTaste_verifiedRow",
+      "locale": "ko"
+    },
+    {
+      "feature": "식당 제보하기",
+      "what": "취향 탭에서 '식당 제보하기' 를 눌렀는데 4초 뒤에도 아무것도 열리지 않는다.",
+      "test": "RestaurantMapUITests/QAButtonTests/testTaste_suggestRestaurant",
+      "locale": "ko"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "QA-S1",
+      "title": "앱을 지우고 다시 깔아도 예전 식당과 방문 기록이 그대로 나타난다 (스토어는 '기록은 기기에 저장', iCloud 백업은 Pro)",
+      "severity": "medium",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "QA-S2",
+      "title": "식당 추가에서 이름만 적으면 저장이 꺼져 있고, 주소가 필요하다는 안내가 없다",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "QA-S3",
+      "title": "가본 곳으로 추가하면 '다녀온 날 1회' 인데 방문 기록 칸은 비어 있다",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "QA-S4",
+      "title": "요금제 화면을 내리면 위쪽 단추 사이로 본문 글이 겹쳐 보인다",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": ""
+    },
+    {
+      "id": "QA-S5",
+      "title": "'새 음식 종류 만들기' 양식이 무료 상태에서 열린다 (스토어는 Plus 기능, 저장은 눌러 보지 않음)",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "QA-S6",
+      "title": "릴리즈노트의 '카드로 공유' 가 Pro 잠금인데 릴리즈노트에는 그 말이 없다",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": ""
+    },
+    {
+      "id": "QA-S7",
+      "title": "먹은 메뉴 칸의 안내 글이 잘린다",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": ""
+    },
+    {
+      "id": "QA-S8",
+      "title": "메뉴를 가격과 함께 등록해도 상세에는 '메뉴 관리 1개' 만 보이고 대표 메뉴와 가격은 한눈에 보이지 않는다",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "QA-S9",
+      "title": "한국어 화면의 검증된 식당 이름 일부가 영어 표기다",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    }
+  ],
+  "notChecked": [
+    "나머지 22개 언어 (en-GB, ja, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr)",
+    "결제: Plus · Pro 구매, 구매 복원, 코드 사용, 개발자 응원하기",
+    "Plus · Pro 안의 기능: 식당 무제한, 미식 기준 총평, 기록이 말하는 취향, 단골 카드, 안 갈 곳, 맛집 카드 공유, 나라별로 가볼 만한 곳, 다녀온 뒤 기록 알림, iCloud 백업 · 복구",
+    "무료 30곳 한도",
+    "단골 인정(다른 날 네 번) · 인생 맛집(반년)",
+    "사진 추가, 사진으로 지난 맛집 불러오기, 구글 지도에서 가져오기",
+    "바깥 링크: 지도 앱 열기, 전화, 개인정보 처리방침, 지원 페이지, 리뷰 남기기, 공유로 실제 보내기, CSV 파일 내용",
+    "Siri와 단축어, 다른 앱에서 공유로 담기, 단골 후기 올리기",
+    "모든 데이터 삭제, iCloud에서 복구, 백업 파일 내보내기 · 가져오기, 앱 안 언어 바꾸기",
+    "100점 점수와 내 이름을 건 맛집",
+    "방문 기록 고치기 · 지우기, 가볼 곳을 가본 곳으로 바꾸기",
+    "지도에서 위치를 골라 저장하기, 음식 종류 숨기기 반영, 내가 생각하는 나 저장",
+    "미식 기준(조리 · 조화 · 개성)과 맛(진하기 · 자극) 값이 저장 뒤 보이는지",
+    "한국어 온보딩 전체, 영어에서의 단추 훑기, 다크 모드, 큰 글씨, iPad · Mac · visionOS"
+  ]
+}
