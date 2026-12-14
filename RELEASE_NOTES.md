@@ -7,147 +7,171 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 ### 앱스토어 (한국어)
 
-맛집 한 곳이나 내 맛집 리스트를 카드로 공유해요
-안 쓰는 음식 종류는 숨길 수 있어요
-식당 추가 화면이 모든 언어로 제대로 보여요
+맛 항목을 템플릿에서 고르거나 직접 만들어요
+식당을 추가할 때 사진부터 넣을 수 있어요
+메뉴를 저장하고 바로 하나 더 추가해요
+유명 식당을 담으면 대표 메뉴도 함께 와요
 
 ### 앱스토어 (English)
 
-Share a place or your top list as a card
-Hide cuisines you never use
-Add Restaurant is now fully translated
+Taste items: use templates or your own
+Add photos as you add a restaurant
+Save a dish and add another in one go
+Famous places come with a signature dish
 
 ### 앱스토어 (en-GB)
 
-Share a place or your top list as a card
-Hide cuisines you never use
-Add Restaurant is now fully translated
+Taste items: use templates or your own
+Add photos as you add a restaurant
+Save a dish and add another in one go
+Famous places come with a signature dish
 
 ### 앱스토어 (日本語)
 
-お店や自分のリストをカードで共有できます
-使わない料理ジャンルを隠せます
-お店の追加画面がすべて日本語で表示されます
+味の項目をテンプレートから選ぶか自分で作れます
+お店を追加するときに写真も入れられます
+メニューを保存して続けてもう1つ追加できます
+有名店を保存すると看板メニューも入ります
 
 ### 앱스토어 (简体中文)
 
-可将单家餐厅或我的美食榜做成卡片分享
-不常用的菜系可以隐藏
-添加餐厅页面已全部显示为中文
+口味项目可从模板挑选，也可自己创建
+添加餐厅时就能放入照片
+保存菜品后可接着再添加一道
+收藏名店时会一并带上招牌菜
 
 ### 앱스토어 (繁體中文)
 
-可將單家餐廳或我的美食榜做成卡片分享
-不常用的菜系可以隱藏
-新增餐廳頁面已全部顯示為中文
+口味項目可從範本挑選，也可自行建立
+新增餐廳時就能放入照片
+儲存菜色後可接著再新增一道
+收藏名店時會一併帶上招牌菜
 
 ### 앱스토어 (Русский)
 
-Делитесь местом или списком в карточке
-Скрывайте кухни, которыми не пользуетесь
-Экран добавления теперь на русском
+Пункты вкуса: из шаблонов или свои
+Фото можно добавить сразу с рестораном
+Сохраните блюдо и сразу добавьте ещё
+У известных мест есть фирменное блюдо
 
 ### 앱스토어 (Español)
 
-Comparte un sitio o tu lista en tarjeta
-Oculta las cocinas que no usas
-Añadir restaurante ya sale en tu idioma
+Elige aspectos de sabor o crea los tuyos
+Añade fotos al crear el restaurante
+Guarda un plato y añade otro seguido
+Los famosos traen su plato estrella
 
 ### 앱스토어 (Deutsch)
 
-Teile Lokale oder Listen als Karte
-Blende Küchen aus, die du nie nutzt
-Hinzufügen jetzt komplett auf Deutsch
+Geschmackspunkte: Vorlagen oder eigene
+Fotos gleich beim Hinzufügen des Lokals
+Gericht sichern und direkt das nächste
+Bekannte Lokale mit Signature-Gericht
 
 ### 앱스토어 (Français)
 
-Partagez un lieu ou une liste en carte
-Masquez les cuisines inutilisées
-L’ajout de restaurant est en français
+Critères de goût : modèles ou les vôtres
+Ajoutez des photos dès l’ajout du resto
+Enregistrez un plat, ajoutez-en un autre
+Adresses connues : plat signature inclus
 
 ### 앱스토어 (Italiano)
 
-Condividi un locale o una lista in card
-Nascondi le cucine che non usi
-Aggiungi ristorante ora in italiano
+Voci di gusto dai modelli o create da te
+Aggiungi foto già quando crei il locale
+Salva un piatto e aggiungine un altro
+Locali famosi già con il piatto forte
 
 ### 앱스토어 (pt-BR)
 
-Compartilhe um lugar ou lista em cartão
-Oculte as cozinhas que você não usa
-Adicionar restaurante agora em português
+Itens de sabor: modelos ou os seus
+Adicione fotos já ao criar o restaurante
+Salve um prato e já adicione outro
+Famosos já vêm com o prato da casa
 
 ### 앱스토어 (ไทย)
 
-แชร์ร้านเดียวหรือลิสต์ร้านโปรดเป็นการ์ด
-ซ่อนประเภทอาหารที่ไม่ได้ใช้ได้
-หน้าเพิ่มร้านแสดงเป็นภาษาไทยครบแล้ว
+เลือกหัวข้อรสชาติจากเทมเพลตหรือสร้างเอง
+ใส่รูปได้ตั้งแต่ตอนเพิ่มร้าน
+บันทึกเมนูแล้วเพิ่มอีกเมนูได้ทันที
+ร้านดังมาพร้อมเมนูเด็ดให้เลย
 
 ### 앱스토어 (Tiếng Việt)
 
-Chia sẻ một quán hoặc danh sách dạng thẻ
-Ẩn những loại món bạn không dùng
-Màn hình thêm quán đã hiện đúng ngôn ngữ
+Chọn mục vị từ mẫu có sẵn hoặc tự tạo
+Thêm ảnh ngay khi thêm quán
+Lưu món rồi thêm món khác liền tay
+Quán nổi tiếng có sẵn món đặc trưng
 
 ### 앱스토어 (Čeština)
 
-Sdílejte podnik nebo seznam jako kartu
-Skryjte kuchyně, které nepoužíváte
-Přidání restaurace je celé v češtině
+Položky chuti ze šablon nebo vlastní
+Fotky přidáte hned při přidání podniku
+Uložte jídlo a rovnou přidejte další
+Známé podniky mají hned svou specialitu
 
 ### 앱스토어 (Dansk)
 
-Del et sted eller din liste som et kort
-Skjul køkkener, du aldrig bruger
-Tilføj restaurant vises nu helt på dansk
+Smagspunkter: skabeloner eller dine egne
+Tilføj billeder, når du tilføjer et sted
+Gem en ret, og tilføj straks en til
+Kendte steder får husets specialitet med
 
 ### 앱스토어 (Ελληνικά)
 
-Μοιραστείτε ένα μέρος ή λίστα σε κάρτα
-Κρύψτε κουζίνες που δεν χρειάζεστε
-Η οθόνη προσθήκης είναι στα ελληνικά
+Στοιχεία γεύσης από πρότυπα ή δικά σας
+Φωτογραφίες από την προσθήκη εστιατορίου
+Αποθηκεύστε πιάτο και προσθέστε κι άλλο
+Τα γνωστά μαγαζιά με τη σπεσιαλιτέ τους
 
 ### 앱스토어 (Suomi)
 
-Jaa paikka tai listasi korttina
-Piilota keittiöt, joita et käytä
-Ravintolan lisäys näkyy nyt suomeksi
+Makukohdat valmiista pohjista tai omat
+Lisää kuvat jo ravintolaa lisätessä
+Tallenna annos ja lisää heti toinen
+Tunnetuissa paikoissa talon erikoisuus
 
 ### 앱스토어 (Indonesia)
 
-Bagikan tempat atau daftarmu jadi kartu
-Sembunyikan masakan yang tak dipakai
-Kini tampil penuh dalam bahasa Indonesia
+Item rasa dari template atau buatanmu
+Tambah foto saat menambahkan restoran
+Simpan menu lalu langsung tambah lagi
+Tempat terkenal dilengkapi menu andalan
 
 ### 앱스토어 (Norsk bokmål)
 
-Del et sted eller listen din som et kort
-Skjul kjøkken du aldri bruker
-Legg til restaurant er nå på norsk
+Smakspunkter fra maler eller dine egne
+Legg til bilder når du lagrer et sted
+Lagre en rett og legg til en til straks
+Kjente steder får med husets spesialitet
 
 ### 앱스토어 (Nederlands)
 
-Deel een zaak of je lijst als kaart
-Verberg keukens die je nooit gebruikt
-Restaurant toevoegen is nu Nederlands
+Smaakpunten uit sjablonen of zelfgemaakt
+Voeg foto’s toe bij het toevoegen
+Bewaar een gerecht, voeg er nog een toe
+Bekende zaken met hun specialiteit erbij
 
 ### 앱스토어 (Polski)
 
-Udostępnij lokal lub listę jako kartę
-Ukryj kuchnie, których nie używasz
-Dodawanie restauracji jest już po polsku
+Pozycje smaku z szablonów lub własne
+Dodaj zdjęcia już przy dodawaniu lokalu
+Zapisz danie i od razu dodaj kolejne
+Znane lokale mają już danie firmowe
 
 ### 앱스토어 (Svenska)
 
-Dela ett ställe eller din lista som kort
-Dölj kök som du aldrig använder
-Lägg till restaurang är nu på svenska
+Smakpunkter från mallar eller dina egna
+Lägg till bilder när du sparar ställen
+Spara en rätt och lägg till nästa direkt
+Kända ställen får med husets specialitet
 
 ### 앱스토어 (Türkçe)
 
-Mekânı ya da listeni kart olarak paylaş
-Kullanmadığın mutfakları gizle
-Restoran ekleme ekranı artık Türkçe
+Tat öğeleri: şablondan seç ya da oluştur
+Restoran eklerken fotoğraf da ekle
+Yemeği kaydet, hemen bir tane daha ekle
+Ünlü mekânlar spesiyaliyle gelir
 
 ## 2026.50.3
 
