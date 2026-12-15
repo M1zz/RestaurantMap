@@ -315,6 +315,100 @@ struct PlaceListCardView: View {
     }
 }
 
+/// 방문 한 번의 카드 — 그날의 사진, 먹은 것, 함께한 사람.
+struct VisitCardView: View {
+    let visit: Visit
+    var showsPhoto = true
+    var showsCompanions = true
+    var showsNotes = false
+
+    /// 카드에 싣는 사진. 그림으로 내보낼 때는 바로 그려져야 해서 미리 풀어 둔다.
+    private var photo: PlatformImage? {
+        guard showsPhoto, let data = visit.heroPhoto?.data else { return nil }
+        return PhotoDownsampler.image(from: data, maxPixel: 1200)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            if let photo {
+                Color.clear
+                    .frame(height: 260)
+                    .overlay {
+                        Image(platformImage: photo)
+                            .resizable()
+                            .scaledToFill()
+                    }
+                    .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+            }
+
+            VStack(alignment: .leading, spacing: 4) {
+                Text(visit.visitDate, format: .dateTime.year().month().day().weekday())
+                    .font(.body.weight(.bold))
+                    .foregroundStyle(.stampText)
+                Text(verbatim: visit.restaurant?.name ?? "")
+                    .font(.title2.weight(.bold))
+                    .fixedSize(horizontal: false, vertical: true)
+                if let category = visit.restaurant?.foodCategory {
+                    Label {
+                        Text(verbatim: category.localizedName)
+                    } icon: {
+                        Image(systemName: category.icon)
+                    }
+                    .font(.body)
+                    .foregroundStyle(.secondary)
+                }
+            }
+
+            if visit.rating > 0 || visit.score != nil {
+                HStack(spacing: 12) {
+                    if visit.rating > 0 {
+                        HStack(spacing: 2) {
+                            ForEach(0..<5, id: \.self) { index in
+                                Image(systemName: index < visit.rating ? "star.fill" : "star")
+                                    .foregroundStyle(index < visit.rating ? .starText : .stampRing)
+                            }
+                        }
+                    }
+                    if let score = visit.score {
+                        Text("\(score)점")
+                    }
+                }
+                .font(.body.weight(.semibold))
+            }
+
+            if !visit.displayMenuName.isEmpty {
+                Label {
+                    Text(verbatim: visit.displayMenuName).fixedSize(horizontal: false, vertical: true)
+                } icon: {
+                    Image(systemName: "fork.knife")
+                }
+                .font(.body.weight(.medium))
+            }
+
+            if showsCompanions, !visit.companions.isEmpty {
+                Label {
+                    Text(verbatim: visit.companions.formatted(.list(type: .and)))
+                        .fixedSize(horizontal: false, vertical: true)
+                } icon: {
+                    Image(systemName: visit.companions.count > 1 ? "person.3.fill" : "person.2.fill")
+                }
+                .font(.body.weight(.medium))
+                .foregroundStyle(.stampText)
+            }
+
+            if showsNotes, !visit.notes.isEmpty {
+                Text(verbatim: visit.notes)
+                    .font(.body)
+                    .lineLimit(6)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+
+            CardFooter()
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+    }
+}
+
 /// 카드 발치 — 내 이름(적었으면)과 앱 이름.
 private struct CardFooter: View {
     var body: some View {
@@ -381,6 +475,7 @@ struct ShareCardSheet: View {
     enum Subject {
         case place(Restaurant, rank: Int?)
         case lists([Restaurant])
+        case visit(Visit)
     }
 
     let subject: Subject
@@ -388,6 +483,10 @@ struct ShareCardSheet: View {
     @Environment(\.displayScale) private var displayScale
     @State private var list: PlaceList = .signature
     @State private var image: Image?
+    // 방문 카드에 무엇을 실을지
+    @State private var showsPhoto = true
+    @State private var showsCompanions = true
+    @State private var showsNotes = false
 
     private var lists: [PlaceList] {
         guard case .lists(let all) = subject else { return [] }
@@ -398,6 +497,7 @@ struct ShareCardSheet: View {
         switch subject {
         case .place(let restaurant, _): restaurant.name
         case .lists: list.title
+        case .visit(let visit): visit.restaurant?.name ?? String(localized: "방문 카드")
         }
     }
 
@@ -410,6 +510,9 @@ struct ShareCardSheet: View {
                             ForEach(lists) { Text(verbatim: $0.title).tag($0) }
                         }
                         .pickerStyle(.segmented)
+                    }
+                    if case .visit(let visit) = subject {
+                        visitOptions(visit)
                     }
                     if let image {
                         image
@@ -429,7 +532,7 @@ struct ShareCardSheet: View {
                 .padding()
             }
             .paperBackground()
-            .navigationTitle(Text("맛집 카드"))
+            .navigationTitle(isVisit ? Text("방문 카드") : Text("맛집 카드"))
             .inlineNavigationTitle()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -444,7 +547,7 @@ struct ShareCardSheet: View {
                 }
             }
             .onAppear { if let first = lists.first, !lists.contains(list) { list = first } }
-            .task(id: list) { image = render() }
+            .task(id: renderKey) { image = render() }
         }
     }
 
@@ -457,6 +560,46 @@ struct ShareCardSheet: View {
             let picked = list.restaurants(from: all)
             guard !picked.isEmpty else { return nil }
             return renderCard(PlaceListCardView(title: list.title, restaurants: picked), scale: displayScale)
+        case .visit(let visit):
+            guard !visit.isGone else { return nil }
+            return renderCard(VisitCardView(visit: visit, showsPhoto: showsPhoto,
+                                            showsCompanions: showsCompanions, showsNotes: showsNotes),
+                              scale: displayScale)
+        }
+    }
+
+    private var isVisit: Bool {
+        if case .visit = subject { true } else { false }
+    }
+
+    /// 바뀌면 카드를 다시 그린다.
+    private var renderKey: String {
+        "\(list.rawValue)|\(showsPhoto)|\(showsCompanions)|\(showsNotes)"
+    }
+
+    /// 방문 카드에 실을 것 고르기. 그 방문에 있는 것만 보인다.
+    @ViewBuilder
+    private func visitOptions(_ visit: Visit) -> some View {
+        let hasPhoto = visit.heroPhoto != nil
+        let hasCompanions = !visit.companions.isEmpty
+        let hasNotes = !visit.notes.isEmpty
+        if hasPhoto || hasCompanions || hasNotes {
+            VStack(spacing: 0) {
+                if hasPhoto {
+                    Toggle("사진 넣기", isOn: $showsPhoto).padding(.vertical, 8)
+                }
+                if hasCompanions {
+                    Toggle("함께한 사람 넣기", isOn: $showsCompanions).padding(.vertical, 8)
+                }
+                if hasNotes {
+                    Toggle("메모 넣기", isOn: $showsNotes).padding(.vertical, 8)
+                }
+            }
+            .font(.body)
+            .padding(.horizontal, 16)
+            .padding(.vertical, 4)
+            .background(.background.secondary, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .frame(maxWidth: 400)
         }
     }
 }

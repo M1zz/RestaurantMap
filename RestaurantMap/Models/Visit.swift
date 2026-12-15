@@ -31,6 +31,9 @@ final class Visit {
     /// 맛 기록 — 축 이름 → 1~5 를 JSON 으로 담은 한 칸 (→ Taste.swift `tastes`).
     var tasteData: Data?
 
+    /// 같이 먹은 사람 이름. 적은 순서대로 (→ CompanionsField).
+    var companions: [String] = []
+
     // ── 옛 맛 평가 칸 (0~10 강도 · 1~5 적절함). 더 쓰지 않는다 ──
     // 뜻이 같은 것은 TasteMigration 이 새 축으로 옮겼다. iCloud 틀과 옛 백업을 읽으려고 칸만 남긴다.
 
@@ -163,6 +166,16 @@ final class Visit {
             return menu.name
         }
         return menuItem
+    }
+
+    /// 이름 목록을 다듬는다 — 앞뒤 빈칸을 자르고, 빈 이름 · 겹치는 이름(대소문자 무시)은 뺀다.
+    static func cleanedCompanions(_ names: [String]) -> [String] {
+        var seen = Set<String>()
+        return names.compactMap { raw in
+            let name = String(raw.trimmingCharacters(in: .whitespacesAndNewlines).prefix(40))
+            guard !name.isEmpty, seen.insert(name.lowercased()).inserted else { return nil }
+            return name
+        }
     }
 
     // 사진 관련 computed properties

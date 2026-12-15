@@ -32,6 +32,9 @@ struct VisitDetailView: View {
     @State private var saveFailed = false
     @State private var editingPhotos: [PlatformImage] = [] // 편집 중 추가할 새 사진들
     @State private var photosToDelete: Set<UUID> = [] // 편집 중 삭제 표시된 사진들
+    @State private var purchases = Purchases.shared
+    @State private var paywallFeature: RestaurantFeature?
+    @State private var showingCard = false
 
     private let logger = Logger(subsystem: "com.restaurantmap", category: "VisitDetail")
 
@@ -121,6 +124,13 @@ struct VisitDetailView: View {
                             }
                         }
 
+                        if !visit.companions.isEmpty {
+                            LabeledContent("함께한 사람") {
+                                Text(verbatim: visit.companions.formatted(.list(type: .and)))
+                                    .multilineTextAlignment(.trailing)
+                            }
+                        }
+
                         LabeledContent("별점") {
                             HStack(spacing: 2) {
                                 ForEach(0..<5) { index in
@@ -138,6 +148,12 @@ struct VisitDetailView: View {
                                     .fontWeight(.semibold)
                             }
                         }
+                    }
+                }
+
+                if isEditing {
+                    Section("함께한 사람") {
+                        CompanionsField(names: $visit.companions)
                     }
                 }
 
@@ -281,6 +297,15 @@ struct VisitDetailView: View {
                     }
                 }
 
+                if !isEditing {
+                    ToolbarItem(placement: .primaryAction) {
+                        Button {
+                            if purchases.allows(.placeCard) { showingCard = true } else { paywallFeature = .placeCard }
+                        } label: {
+                            Label("방문 카드", systemImage: "square.and.arrow.up")
+                        }
+                    }
+                }
                 ToolbarItem(placement: .primaryAction) {
                     Button(isEditing ? LocalizedStringKey("완료") : LocalizedStringKey("편집"), systemImage: isEditing ? "checkmark" : "pencil") {
                         logger.info("🔵 편집 버튼 클릭 - isEditing: \(isEditing) -> \(!isEditing)")
@@ -316,6 +341,10 @@ struct VisitDetailView: View {
                         isEditing.toggle()
                     }
                 }
+            }
+            .paywall(for: $paywallFeature)
+            .sheet(isPresented: $showingCard) {
+                ShareCardSheet(subject: .visit(visit))
             }
             // 편집 중에 닫아도 고친 것(날짜 · 별점 · 메모)이 남게
             .onDisappear { modelContext.saveNow() }

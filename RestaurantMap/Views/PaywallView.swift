@@ -129,7 +129,7 @@ struct PaywallView: View {
              String(localized: "맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 검증된 식당을 나라마다 골라 드려요."))
         case .placeCard:
             (String(localized: "맛집 카드는 Pro에서 열려요"),
-             String(localized: "식당 한 곳이나 내가 꼽은 맛집 리스트를 한 장의 그림으로 만들어 친구에게 보내요."))
+             String(localized: "식당 한 곳, 함께한 방문 한 번, 내가 꼽은 맛집 리스트를 한 장의 그림으로 만들어 친구에게 보내요."))
         case .backup:
             (String(localized: "iCloud 백업은 Pro에서 열려요"),
              String(localized: "휴대폰을 바꿔도 방문 기록과 사진을 내 iCloud에서 되살려요."))

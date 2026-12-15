@@ -23,6 +23,8 @@ struct AddVisitView: View {
     @State private var selectedPhotos: [PlatformImage] = [] // 선택한 사진들
     /// 먹은 메뉴를 다음에 또 시킬지 (메뉴에 남긴다). nil 은 안 정함.
     @State private var wouldOrderAgain: Bool?
+    /// 같이 먹은 사람 (→ CompanionsField)
+    @State private var companions: [String] = []
 
     /// 맛 (→ Taste.swift). 적지 않은 축은 들어 있지 않다.
     @State private var tastes: [TasteAxis: Int] = [:]
@@ -74,6 +76,14 @@ struct AddVisitView: View {
                             }
                         }
                     }
+                }
+
+                Section {
+                    CompanionsField(names: $companions)
+                } header: {
+                    Text("함께한 사람")
+                } footer: {
+                    Text("적어 둔 이름은 다음 기록에서 눌러서 다시 넣을 수 있어요.")
                 }
 
                 VisitScoreSection(score: $score, stars: rating)
@@ -214,6 +224,7 @@ struct AddVisitView: View {
         visit.tastes = tastes
         visit.customTastes = customTastes
         visit.score = score
+        visit.companions = Visit.cleanedCompanions(companions)
 
         logger.info("  - Visit 생성됨")
         logger.info("  - Visit.restaurant: \(visit.restaurant?.name ?? "nil")")
@@ -330,5 +341,103 @@ struct GourmetInputSection: View {
 
     private func set(_ criterion: GourmetCriterion, _ score: Int) {
         values[criterion] = values[criterion] == score ? nil : score
+    }
+}
+
+
+// MARK: - 함께한 사람
+
+/// 같이 먹은 사람을 이름표로 적는 칸. 전에 적은 이름은 눌러서 다시 넣는다.
+/// Form 의 Section 안에 둔다.
+struct CompanionsField: View {
+    @Binding var names: [String]
+    @Environment(\.modelContext) private var modelContext
+    @State private var draft = ""
+    /// 다른 방문에 적었던 이름, 최근 것부터.
+    @State private var recent: [String] = []
+    @FocusState private var focused: Bool
+
+    /// 아직 넣지 않은 최근 이름.
+    private var suggestions: [String] {
+        let picked = Set(names.map { $0.lowercased() })
+        return Array(recent.filter { !picked.contains($0.lowercased()) }.prefix(12))
+    }
+
+    var body: some View {
+        if !names.isEmpty {
+            FlowLayout(spacing: 8) {
+                ForEach(names, id: \.self) { name in
+                    Button {
+                        withAnimation(.snappy) { names.removeAll { $0 == name } }
+                    } label: {
+                        HStack(spacing: 4) {
+                            Text(verbatim: name)
+                            Image(systemName: "xmark")
+                                .imageScale(.small)
+                                .foregroundStyle(.secondary)
+                        }
+                        .font(.body)
+                        .padding(.horizontal, 12).padding(.vertical, 6)
+                        .background(Color.stampText.opacity(0.12), in: Capsule())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(Text("\(name) 빼기"))
+                }
+            }
+            .padding(.vertical, 4)
+        }
+
+        HStack {
+            TextField("같이 먹은 사람 이름", text: $draft)
+                .focused($focused)
+                .submitLabel(.done)
+                .onSubmit(add)
+            if !draft.trimmingCharacters(in: .whitespaces).isEmpty {
+                Button("넣기", systemImage: "plus.circle.fill", action: add)
+                    .labelStyle(.iconOnly)
+                    .font(.title3)
+                    .foregroundStyle(.stampText)
+                    .buttonStyle(.plain)
+            }
+        }
+        .task { loadRecent() }
+
+        if !suggestions.isEmpty {
+            FlowLayout(spacing: 8) {
+                ForEach(suggestions, id: \.self) { name in
+                    Button {
+                        withAnimation(.snappy) { names = Visit.cleanedCompanions(names + [name]) }
+                    } label: {
+                        Label {
+                            Text(verbatim: name)
+                        } icon: {
+                            Image(systemName: "plus")
+                        }
+                        .font(.body)
+                        .padding(.horizontal, 12).padding(.vertical, 6)
+                        .overlay(Capsule().strokeBorder(Color.secondary.opacity(0.4)))
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityHint(Text("함께한 사람에 넣어요"))
+                }
+            }
+            .padding(.vertical, 4)
+        }
+    }
+
+    /// 최근 방문에 적은 이름을 모은다.
+    private func loadRecent() {
+        var descriptor = FetchDescriptor<Visit>(sortBy: [SortDescriptor(\.visitDate, order: .reverse)])
+        descriptor.fetchLimit = 300
+        let visits = (try? modelContext.fetch(descriptor)) ?? []
+        recent = Visit.cleanedCompanions(visits.filter { !$0.isGone }.flatMap(\.companions))
+    }
+
+    private func add() {
+        // 쉼표로 여럿을 한꺼번에 적어도 나눈다
+        let typed = draft.split(whereSeparator: { $0 == "," || $0 == "，" || $0 == "、" }).map(String.init)
+        withAnimation(.snappy) { names = Visit.cleanedCompanions(names + typed) }
+        draft = ""
+        focused = true
     }
 }

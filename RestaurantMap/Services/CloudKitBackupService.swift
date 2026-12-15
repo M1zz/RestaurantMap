@@ -278,6 +278,7 @@ final class CloudKitBackupService {
                     gourmetPersonality: visit.gourmetPersonality,
                     score: visit.score,
                     tastes: visit.allTasteEntries,
+                    companions: visit.companions.isEmpty ? nil : visit.companions,
                     spicy: visit.spicy,
                     boldness: visit.boldness,
                     sweetness: visit.sweetness,
@@ -707,6 +708,8 @@ final class CloudKitBackupService {
                 visit.gourmetTechnique = backupVisit.gourmetTechnique
                 visit.gourmetHarmony = backupVisit.gourmetHarmony
                 visit.gourmetPersonality = backupVisit.gourmetPersonality
+                // 백업 JSON 은 밖에서 온 데이터 — 다듬고 스무 명까지만
+                visit.companions = Array(Visit.cleanedCompanions(backupVisit.companions ?? []).prefix(20))
                 visit.score = backupVisit.score.map { min(max($0, VisitScore.range.lowerBound), VisitScore.range.upperBound) }
                 if let tastes = backupVisit.tastes {
                     // 백업 파일은 밖에서 온 데이터다 — 아는 키(앱 축 · 내가 만든 항목)만, 1~5 안의 값만 받는다
@@ -955,6 +958,8 @@ struct BackupVisit: Codable {
     var score: Int?
     /// 맛 기록 (축 이름 → 1~5) — 예전 백업에는 없다. 없으면 아래 옛 칸에서 옮긴다.
     var tastes: [String: Int]?
+    /// 함께한 사람 — 예전 백업에는 없다
+    var companions: [String]? = nil
     let spicy: Double?
     let boldness: Double?
     let sweetness: Double?
