@@ -12,12 +12,15 @@ import MapKit
 import LeeoKit
 
 /// 취향 탭의 한 칸: 불러온 도시에서 가까운 다섯 곳 · '모두 보기' · '도시 고르기'.
+///
+/// 시트는 이 칸이 아니라 바깥 `List` 에 단다(`opened` · `tipping` 을 넘겨받는 까닭).
+/// `List` 안의 `Section` 에 붙인 `.sheet` 는 줄마다 나뉘어 붙어, 눌러도 열리지 않는 때가 있다.
 struct FamousPlacesSection: View {
     /// 나의 입맛. 모르면 맛을 적는 법을 한 줄로 말한다.
     let me: TastePoint?
+    @Binding var opened: FamousPlace?
+    @Binding var tipping: Bool
     @Query private var restaurants: [Restaurant]
-    @State private var opened: FamousPlace?
-    @State private var tipping = false
     @State private var store = FamousStore.shared
 
     var body: some View {
@@ -47,8 +50,6 @@ struct FamousPlacesSection: View {
         } footer: {
             Text("오래 인정받고, 광고가 아닌 평이 두 곳 넘게 있고, 지금 문을 연 집만 골랐어요. 맛 설명은 그 평에 나온 말로만 새로 썼어요.", comment: "Footer: how famous restaurant notes were made")
         }
-        .sheet(item: $opened) { FamousPlaceSheet(place: $0) }
-        .sheet(isPresented: $tipping) { FamousTipView() }
         .task { await store.refreshIndex() }
     }
 }

@@ -24,6 +24,8 @@ struct TasteProfileView: View {
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
     @State private var opened: Restaurant?
+    @State private var famousOpened: FamousPlace?
+    @State private var tipping = false
 
     private var report: TasteReport { TasteReport(restaurants: restaurants) }
     private var profile: TasteProfile? { profiles.first }
@@ -33,7 +35,7 @@ struct TasteProfileView: View {
         NavigationStack {
             List {
                 mapSection(report)
-                FamousPlacesSection(me: myTaste(report))
+                FamousPlacesSection(me: myTaste(report), opened: $famousOpened, tipping: $tipping)
                 CountryPicksSection(me: Gourmand(report: report, selfPoint: selfPoint), paywallFeature: $paywallFeature)
                 selfSection
                 if !report.favorites.isEmpty { favoritesSection(report) }
@@ -42,6 +44,8 @@ struct TasteProfileView: View {
             .paperBackground()
             .navigationTitle("취향")
             .sheet(item: $opened) { RestaurantDetailView(restaurant: $0) }
+            .sheet(item: $famousOpened) { FamousPlaceSheet(place: $0) }
+            .sheet(isPresented: $tipping) { FamousTipView() }
             .paywall(for: $paywallFeature)
         }
     }
