@@ -209,6 +209,11 @@ final class FamousStore {
     /// 일부러 지운 도시 — 직접 다시 고르기 전에는 저절로 받지 않는다.
     private var hidden: Set<String>
 
+    /// 기기의 자료를 읽어 들이는 일. 받기 · 고르기는 이것이 끝난 뒤에 한다(`ready()`).
+    private var restoring: Task<Void, Never>?
+
+    /// 가볍게만 연다. 도시 자료(앱에 실린 것만 5MB)는 `restore()` 가 메인 밖에서 읽는다 —
+    /// 여기서 읽으면 지도 화면이 처음 뜰 때 메인이 1초 넘게 멈췄다(2026.50.2 멈춤 진단, `MapView.body` → `FamousStore.init`).
     private init() {
         let support = (try? FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true))
             ?? FileManager.default.temporaryDirectory
@@ -216,33 +221,64 @@ final class FamousStore {
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         stamps = UserDefaults.standard.dictionary(forKey: Self.stampsKey) as? [String: String] ?? [:]
         hidden = Set(UserDefaults.standard.stringArray(forKey: Self.hiddenKey) ?? [])
-        let shipped = Self.shipped("index").flatMap { try? JSONDecoder().decode(Index.self, from: $0) }?.cities ?? []
-        if let data = try? Data(contentsOf: file("index")), let index = try? JSONDecoder().decode(Index.self, from: data) {
-            cities = index.cities
-        } else {
-            cities = shipped
-        }
-        // 받아 둔 것이 먼저, 없으면 앱에 실린 것
-        for slug in stamps.keys {
-            if let data = try? Data(contentsOf: file(slug)), let decoded = try? JSONDecoder().decode(File.self, from: data) {
-                loaded[slug] = decoded.places
-            }
-        }
-        for city in shipped where loaded[city.slug] == nil && !hidden.contains(city.slug) {
-            if let data = Self.shipped(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) {
-                loaded[city.slug] = decoded.places
-                stamps[city.slug] = city.updated
-            }
+        restoring = Task { await self.restore() }
+    }
+
+    /// 기기에 있는 자료를 다 읽을 때까지 기다린다. 목록 받기 · 도시 받기가 그 위에서 돈다.
+    func ready() async { await restoring?.value }
+
+    private func restore() async {
+        let disk = await Task.detached(priority: .userInitiated) { [folder, stamps, hidden] in
+            Self.readDisk(folder: folder, stamps: stamps, hidden: hidden)
+        }.value
+        if cities.isEmpty { cities = disk.cities }
+        if picks.isEmpty { picks = disk.picks }
+        // 읽는 사이에 지운 도시(`unload`)는 되살리지 않는다.
+        for (slug, cityPlaces) in disk.loaded where loaded[slug] == nil && !hidden.contains(slug) {
+            loaded[slug] = cityPlaces
+            if stamps[slug] == nil { stamps[slug] = disk.stamps[slug] }
         }
         places = loaded.values.flatMap { $0 }
+    }
+
+    /// 기기에서 읽은 자료.
+    struct Disk {
+        var cities: [FamousCity] = []
+        var loaded: [String: [FamousPlace]] = [:]
+        var stamps: [String: String] = [:]
+        var picks: [FamousPick] = []
+    }
+
+    /// 받아 둔 것이 먼저, 없으면 앱에 실린 것. 메인 밖에서 부른다 — 그래서 `nonisolated`.
+    nonisolated static func readDisk(folder: URL, stamps: [String: String], hidden: Set<String>) -> Disk {
+        func file(_ name: String) -> URL { folder.appendingPathComponent("\(name).json") }
+        var disk = Disk(stamps: stamps)
+        let shipped = Self.shipped("index").flatMap { try? JSONDecoder().decode(Index.self, from: $0) }?.cities ?? []
+        if let data = try? Data(contentsOf: file("index")), let index = try? JSONDecoder().decode(Index.self, from: data) {
+            disk.cities = index.cities
+        } else {
+            disk.cities = shipped
+        }
+        for slug in stamps.keys {
+            if let data = try? Data(contentsOf: file(slug)), let decoded = try? JSONDecoder().decode(File.self, from: data) {
+                disk.loaded[slug] = decoded.places
+            }
+        }
+        for city in shipped where disk.loaded[city.slug] == nil && !hidden.contains(city.slug) {
+            if let data = Self.shipped(city.slug), let decoded = try? JSONDecoder().decode(File.self, from: data) {
+                disk.loaded[city.slug] = decoded.places
+                disk.stamps[city.slug] = city.updated
+            }
+        }
         if let data = (try? Data(contentsOf: file("picks"))) ?? Self.shipped("picks"),
            let decoded = try? JSONDecoder().decode(Picks.self, from: data) {
-            picks = decoded.places
+            disk.picks = decoded.places
         }
+        return disk
     }
 
     /// 앱에 실린 자료 (`Resources/FamousPlaces/famous-<이름>.json`).
-    private static func shipped(_ name: String) -> Data? {
+    private nonisolated static func shipped(_ name: String) -> Data? {
         Bundle.main.url(forResource: "famous-\(name)", withExtension: "json").flatMap { try? Data(contentsOf: $0) }
     }
 
@@ -274,6 +310,7 @@ final class FamousStore {
 
     /// 추천에서 고른 집을 자세히 — 그 도시가 아직 없으면 받아 온다.
     func place(for pick: FamousPick) async -> FamousPlace? {
+        await ready()
         if loaded[pick.city] == nil, let city = cities.first(where: { $0.slug == pick.city }) {
             await load(city)
         }
@@ -282,6 +319,7 @@ final class FamousStore {
 
     /// 도시 목록을 새로 받는다(여섯 시간에 한 번). 이미 불러온 도시의 자료가 바뀌었으면 다시 받는다.
     func refreshIndex(force: Bool = false) async {
+        await ready()
         let checked = UserDefaults.standard.double(forKey: Self.indexCheckedKey)
         if !force, !cities.isEmpty, Date().timeIntervalSince1970 - checked < 6 * 3600 { return }
         guard let data = await fetch("index"), let index = try? JSONDecoder().decode(Index.self, from: data) else { return }
@@ -305,6 +343,7 @@ final class FamousStore {
     func loadNear(_ coordinates: [CLLocationCoordinate2D]) async {
         let spots = coordinates.filter(\.isMappable).map { CLLocation(latitude: $0.latitude, longitude: $0.longitude) }
         guard !spots.isEmpty else { return }
+        await ready()
         if cities.isEmpty { await refreshIndex() }
         for city in cities where loaded[city.slug] == nil && !loading.contains(city.slug)
             && !failed.contains(city.slug) && !hidden.contains(city.slug) {
@@ -318,6 +357,7 @@ final class FamousStore {
     /// 한 도시를 내려받아 기기에 둔다. 됐으면 true.
     @discardableResult
     func load(_ city: FamousCity) async -> Bool {
+        await ready()
         guard !loading.contains(city.slug) else { return false }
         loading.insert(city.slug)
         defer { loading.remove(city.slug) }
