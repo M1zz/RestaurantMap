@@ -3,6 +3,200 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+함께 밥 먹은 사람을 방문 기록에 남겨요
+내 사진으로 만든 맛집 카드가 생겼어요
+최근 발자취에 그날 사진과 별점이 보여요
+Plus나 Pro를 친구에게 선물할 수 있어요
+식당 제보하기가 안 열리던 문제를 고쳤어요
+
+### 앱스토어 (English)
+
+Note who you ate with on each visit
+New cards made from your food photos
+Recent visits show photos and ratings
+Gift Plus or Pro to a friend
+Fixed restaurant reports not opening
+
+### 앱스토어 (en-GB)
+
+Note who you ate with on each visit
+New cards made from your food photos
+Recent visits show photos and ratings
+Gift Plus or Pro to a friend
+Fixed restaurant reports not opening
+
+### 앱스토어 (日本語)
+
+一緒に食べた人を訪問記録に残せます
+自分の写真でできたお店カードが登場
+最近の足あとにその日の写真と評価を表示
+PlusやProを友だちに贈れます
+お店の情報提供が開かない問題を直しました
+
+### 앱스토어 (简体中文)
+
+可以记录和谁一起吃的饭
+新增用你的照片做成的餐厅卡片
+最近足迹显示当天的照片和评分
+可以把 Plus 或 Pro 送给朋友
+修复了提交餐厅无法打开的问题
+
+### 앱스토어 (繁體中文)
+
+可以記錄和誰一起吃的飯
+新增用你的照片做成的餐廳卡片
+最近足跡顯示當天的照片和評分
+可以把 Plus 或 Pro 送給朋友
+修正了提交餐廳無法開啟的問題
+
+### 앱스토어 (Русский)
+
+Отмечайте, с кем вы ели
+Новые карточки с вашими фото ресторанов
+В недавних визитах видны фото и оценки
+Дарите Plus или Pro друзьям
+Снова открывается форма отправки места
+
+### 앱스토어 (Español)
+
+Anota con quién comiste en cada visita
+Nuevas tarjetas con tus fotos de comida
+Visitas recientes con foto y puntuación
+Regala Plus o Pro a un amigo
+Ya funciona sugerir un restaurante
+
+### 앱스토어 (Deutsch)
+
+Notiere, mit wem du gegessen hast
+Neue Karten mit deinen Restaurantfotos
+Letzte Besuche zeigen Foto und Bewertung
+Verschenke Plus oder Pro an Freunde
+Restaurant vorschlagen öffnet wieder
+
+### 앱스토어 (Français)
+
+Notez avec qui vous avez mangé
+Nouvelles cartes avec vos photos
+Visites récentes avec photo et note
+Offrez Plus ou Pro à un ami
+Proposer un resto fonctionne de nouveau
+
+### 앱스토어 (Italiano)
+
+Annota con chi hai mangiato
+Nuove schede con le tue foto dei locali
+Visite recenti con foto e voto
+Regala Plus o Pro a un amico
+Segnalare un ristorante ora funziona
+
+### 앱스토어 (pt-BR)
+
+Anote com quem você comeu em cada visita
+Novos cartões com as suas fotos
+Visitas recentes com foto e nota
+Dê Plus ou Pro de presente a um amigo
+Sugerir restaurante voltou a funcionar
+
+### 앱스토어 (ไทย)
+
+บันทึกได้ว่ากินกับใคร
+การ์ดใหม่จากรูปร้านอาหารของคุณ
+การไปครั้งล่าสุดแสดงรูปและคะแนน
+มอบ Plus หรือ Pro ให้เพื่อนได้
+แก้ปัญหาแนะนำร้านอาหารเปิดไม่ได้
+
+### 앱스토어 (Tiếng Việt)
+
+Ghi lại bạn đã ăn cùng ai
+Thẻ mới từ ảnh quán ăn của bạn
+Lần ghé gần đây hiện ảnh và điểm
+Tặng Plus hoặc Pro cho bạn bè
+Đã sửa lỗi không mở được mục gợi ý quán
+
+### 앱스토어 (Čeština)
+
+Zapište si, s kým jste jedli
+Nové karty s vašimi fotkami
+Nedávné návštěvy s fotkou a hodnocením
+Darujte Plus nebo Pro příteli
+Návrh restaurace se opět otevírá
+
+### 앱스토어 (Dansk)
+
+Notér, hvem du spiste med
+Nye kort med dine egne madbilleder
+Seneste besøg viser foto og bedømmelse
+Giv Plus eller Pro i gave til en ven
+Foreslå en restaurant virker igen
+
+### 앱스토어 (Ελληνικά)
+
+Σημειώστε με ποιον φάγατε
+Νέες κάρτες με τις φωτογραφίες σας
+Πρόσφατες επισκέψεις με φωτό και βαθμό
+Χαρίστε Plus ή Pro σε έναν φίλο
+Η πρόταση εστιατορίου ανοίγει ξανά
+
+### 앱스토어 (Suomi)
+
+Merkitse, kenen kanssa söit
+Uusia kortteja omista ruokakuvistasi
+Viimeisimmät käynnit kuvalla ja arviolla
+Anna Plus tai Pro lahjaksi ystävälle
+Ravintolan ehdottaminen toimii taas
+
+### 앱스토어 (Indonesia)
+
+Catat dengan siapa kamu makan
+Kartu baru dari foto restoranmu
+Kunjungan terbaru dengan foto dan nilai
+Hadiahkan Plus atau Pro ke teman
+Usulkan restoran kini bisa dibuka lagi
+
+### 앱스토어 (Norsk bokmål)
+
+Noter hvem du spiste med
+Nye kort med dine egne matbilder
+Siste besøk viser bilde og vurdering
+Gi Plus eller Pro i gave til en venn
+Foreslå en restaurant virker igjen
+
+### 앱스토어 (Nederlands)
+
+Noteer met wie je hebt gegeten
+Nieuwe kaarten met je eigen etensfoto's
+Recente bezoeken met foto en score
+Geef Plus of Pro cadeau aan een vriend
+Restaurant voorstellen werkt weer
+
+### 앱스토어 (Polski)
+
+Zapisuj, z kim jesz posiłki
+Nowe karty z Twoimi zdjęciami jedzenia
+Ostatnie wizyty ze zdjęciem i oceną
+Podaruj Plus lub Pro znajomemu
+Zgłaszanie restauracji znów działa
+
+### 앱스토어 (Svenska)
+
+Anteckna vem du åt med
+Nya kort med dina egna matbilder
+Senaste besök visar bild och betyg
+Ge bort Plus eller Pro till en vän
+Föreslå en restaurang fungerar igen
+
+### 앱스토어 (Türkçe)
+
+Kiminle yemek yediğini not et
+Kendi yemek fotoğraflarınla yeni kartlar
+Son ziyaretlerde fotoğraf ve puan
+Plus veya Pro'yu arkadaşına hediye et
+Restoran önerme yeniden çalışıyor
+
 ## 2026.50.5
 
 ### 앱스토어 (한국어)
