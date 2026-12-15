@@ -77,13 +77,15 @@ struct TasteProfileView: View {
                 .frame(maxWidth: .infinity)
                 #endif
                 .listRowInsets(EdgeInsets(top: 12, leading: 12, bottom: 12, trailing: 12))
-            HStack(spacing: 16) {
-                legend { VisitStamp(days: 4, level: .regular, size: 16) } text: { Text("다녀온 집") }
-                legend { TasteMapMarker(kind: .record, size: 16) } text: { Text("기록의 나") }
-                legend { TasteMapMarker(kind: .guess, size: 16) } text: { Text("내가 생각하는 나") }
+            // 한 줄에 다 안 들어가면(큰 글자 · 긴 언어) 다음 줄로 — 한 줄에 묶으면 끝의 '내가 생각하는 나'가 잘린다
+            FlowLayout(spacing: 12) {
+                legend { VisitStamp(days: 4, level: .regular, size: 18) } text: { Text("다녀온 집") }
+                legend { TasteMapMarker(kind: .record, size: 18) } text: { Text("기록의 나") }
+                legend { TasteMapMarker(kind: .guess, size: 18) } text: { Text("내가 생각하는 나") }
             }
-            .font(.caption)
+            .font(.body)
             .foregroundStyle(.secondary)
+            .padding(.vertical, 2)
         } header: {
             Text("맛 지도")
         } footer: {
@@ -98,7 +100,7 @@ struct TasteProfileView: View {
     private func legend(@ViewBuilder _ mark: () -> some View, @ViewBuilder text: () -> Text) -> some View {
         HStack(spacing: 6) {
             mark().accessibilityHidden(true)
-            text()
+            text().fixedSize()
         }
     }
 

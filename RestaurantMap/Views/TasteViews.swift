@@ -79,24 +79,27 @@ struct TasteAxisInput: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(verbatim: axis.title)
-                .font(.subheadline.weight(.semibold))
-            HStack(spacing: 8) {
+                .font(.body.weight(.semibold))
+            // 양 끝 말은 동그라미 위에 — 옆에 고정 폭으로 두면 긴 말(직접 만든 항목 · 다른 언어)이 잘린다
+            HStack(alignment: .firstTextBaseline) {
                 Text(verbatim: axis.low)
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                    .frame(width: 64, alignment: .leading)
+                    .multilineTextAlignment(.leading)
+                Spacer(minLength: 12)
+                Text(verbatim: axis.high)
+                    .multilineTextAlignment(.trailing)
+            }
+            .font(.body)
+            .foregroundStyle(.secondary)
+            .accessibilityHidden(true)
+            HStack(spacing: 8) {
                 ForEach(1...5, id: \.self) { step in
                     Circle()
                         .fill(value == step ? Color.stamp : Color.gray.opacity(0.2))
-                        .frame(width: 26, height: 26)
+                        .frame(width: 28, height: 28)
                         .frame(maxWidth: .infinity)
                         .contentShape(Rectangle())
                         .onTapGesture { value = value == step ? nil : step }
                 }
-                Text(verbatim: axis.high)
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-                    .frame(width: 64, alignment: .trailing)
             }
             .accessibilityHidden(true)
         }

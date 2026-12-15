@@ -74,9 +74,7 @@ struct JourneyView: View {
                 if !steps.isEmpty {
                     Section("최근 발자취") {
                         ForEach(steps) { step in
-                            row(step.restaurant,
-                                detail: [step.visit.visitDate.formatted(.dateTime.month().day()), menu(step.visit)]
-                                    .filter { !$0.isEmpty }.joined(separator: " · "))
+                            stepRow(step)
                         }
                     }
                     .listRowBackground(Color.card)
@@ -132,6 +130,75 @@ struct JourneyView: View {
 
     private func menu(_ visit: Visit) -> String {
         visit.menu?.name ?? visit.menuItem
+    }
+
+    /// 발자취 한 줄 — 식당이 아니라 그날 한 번. 그날 사진(없으면 음식 종류), 먹은 것, 함께한 사람, 그날 별점.
+    @ViewBuilder
+    private func stepRow(_ step: Step) -> some View {
+        let restaurant = step.restaurant, visit = step.visit
+        if !restaurant.isGone && !visit.isGone {
+            HStack(spacing: 12) {
+                stepThumbnail(visit, category: restaurant.foodCategory)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(verbatim: restaurant.name)
+                        .font(.headline)
+                    Text(verbatim: [visit.visitDate.formatted(.dateTime.month().day()), menu(visit)]
+                        .filter { !$0.isEmpty }.joined(separator: " · "))
+                        .font(.body)
+                        .foregroundStyle(.subInk)
+                    if !visit.companions.isEmpty {
+                        Label {
+                            Text(verbatim: visit.companions.formatted(.list(type: .and)))
+                        } icon: {
+                            Image(systemName: "person.2.fill")
+                        }
+                        .font(.body)
+                        .foregroundStyle(.stampText)
+                        .lineLimit(1)
+                    }
+                }
+                Spacer(minLength: 0)
+                if visit.rating > 0 {
+                    HStack(spacing: 2) {
+                        Image(systemName: "star.fill").foregroundStyle(.starText)
+                        Text(verbatim: "\(visit.rating)")
+                    }
+                    .font(.body.weight(.semibold))
+                    .starRatingLabel(Double(visit.rating))
+                }
+            }
+            .contentShape(Rectangle())
+            .accessibilityElement(children: .combine)
+            .accessibleTap { opened = restaurant }
+        }
+    }
+
+    /// 그날 첫 사진. 없으면 음식 종류 아이콘.
+    @ViewBuilder
+    private func stepThumbnail(_ visit: Visit, category: FoodCategory) -> some View {
+        let shape = RoundedRectangle(cornerRadius: 10, style: .continuous)
+        let fallback = ZStack {
+            shape.fill(.chip)
+            Image(systemName: category.icon)
+                .font(.title3)
+                .foregroundStyle(.stampText)
+        }
+        Group {
+            if let photo = visit.heroPhoto {
+                PhotoDataImage(data: photo.data, maxPixel: 160, cacheKey: photo.id.uuidString) { image in
+                    image.resizable().aspectRatio(contentMode: .fill)
+                } loading: {
+                    shape.fill(.chip)
+                } failure: {
+                    fallback
+                }
+            } else {
+                fallback
+            }
+        }
+        .frame(width: 48, height: 48)
+        .clipShape(shape)
+        .accessibilityHidden(true)
     }
 
     @ViewBuilder
