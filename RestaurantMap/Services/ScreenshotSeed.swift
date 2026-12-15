@@ -20,6 +20,8 @@ enum ScreenshotScene: String {
     case tidy
     /// 미리보기 영상: 앱이 정해진 시각에 스스로 한 바퀴 돈다 (→ ScreenshotDemo, scripts/take_demo_video.sh)
     case demo
+    /// 여정 탭의 맛집 카드첩 확인용: 최근 방문 몇 곳에 사진을 붙이고 여정 탭을 연다
+    case journey
 
     static var current: ScreenshotScene? {
         UserDefaults.standard.string(forKey: "screenshotScene").flatMap(Self.init(rawValue:))
@@ -33,6 +35,7 @@ enum ScreenshotScene: String {
         case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
         case .list, .detail, .listcard: 1
         case .taste: 3
+        case .journey: 4
         }
     }
 }
@@ -91,6 +94,13 @@ enum ScreenshotSeed {
                 case .seafood: visit[.aging] = 4; visit[.wasabi] = 2; visit[.riceSeasoning] = 3
                 case .noodle: visit[.noodleBite] = 4; visit[.broth] = 5
                 default: break
+                }
+                // 카드첩 장면: 집마다 최근 방문 하나에 사진 — 단골 · 점수에 따라 테두리가 달리 빛나는지 본다
+                if ScreenshotScene.current == .journey, v == 0,
+                   let asset = ["InviteSteak", "InviteSushi", "InviteNoodles", nil, nil, "InviteDessert", "InviteDessert"][i],
+                   let image = PlatformImage(named: asset) {
+                    visit.addPhoto(image)
+                    if i == 6 { visit.score = 72; visit.rating = 3 }
                 }
                 context.insert(visit)
             }
