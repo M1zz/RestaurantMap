@@ -57,6 +57,7 @@
 		7A1C0DE12A7ACEE6 /* PhotoMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE0ACDD4F2D /* PhotoMigration.swift */; };
 		7A1C0DE1E27C116D /* VisitPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE0457FA610 /* VisitPhoto.swift */; };
 		7A1C0DE3AB000001 /* CloudKitSchemaWarmup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE2AB000001 /* CloudKitSchemaWarmup.swift */; };
+		C5A1C0DE77000002 /* CloudSyncMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5A1C0DE77000001 /* CloudSyncMonitor.swift */; };
 		7A1C0DE5AB000001 /* ScreenshotSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A1C0DE4AB000001 /* ScreenshotSeed.swift */; };
 		9116707246D0E27643584103 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EE07F23E562E5D88247FEC52 /* PrivacyInfo.xcprivacy */; };
 		9279D5F34378EBD5393A2591 /* RestaurantEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5E2C28DCE7B060F4EF60EB8 /* RestaurantEvents.swift */; };
@@ -190,6 +191,7 @@
 		7A1C0DE0457FA610 /* VisitPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitPhoto.swift; sourceTree = "<group>"; };
 		7A1C0DE0ACDD4F2D /* PhotoMigration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoMigration.swift; sourceTree = "<group>"; };
 		7A1C0DE2AB000001 /* CloudKitSchemaWarmup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudKitSchemaWarmup.swift; sourceTree = "<group>"; };
+		C5A1C0DE77000001 /* CloudSyncMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSyncMonitor.swift; sourceTree = "<group>"; };
 		7A1C0DE4AB000001 /* ScreenshotSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotSeed.swift; sourceTree = "<group>"; };
 		7CF2174ED862F910142397B0 /* ShareInboxReceiver.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareInboxReceiver.swift; sourceTree = "<group>"; };
 		7FC06B65DEB158AAF23CE272 /* PlaceFinder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlaceFinder.swift; sourceTree = "<group>"; };
@@ -307,6 +309,7 @@
 				AAD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift */,
 				AAF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift */,
 				7A1C0DE2AB000001 /* CloudKitSchemaWarmup.swift */,
+				C5A1C0DE77000001 /* CloudSyncMonitor.swift */,
 				7A1C0DE4AB000001 /* ScreenshotSeed.swift */,
 				1A000026 /* VisitReminderManager.swift */,
 				1A00002A /* CloudKitBackupService.swift */,
@@ -747,6 +750,7 @@
 				ABD0A7243F2C862AB61229D2 /* KakaoLocalSearchService.swift in Sources */,
 				ABF05C0A3F2C862AB6120001 /* FoursquareSearchService.swift in Sources */,
 				7A1C0DE3AB000001 /* CloudKitSchemaWarmup.swift in Sources */,
+				C5A1C0DE77000002 /* CloudSyncMonitor.swift in Sources */,
 				7A1C0DE5AB000001 /* ScreenshotSeed.swift in Sources */,
 				16F26C12F5687998036CE66B /* HeroImageView.swift in Sources */,
 				02D2DB7D53AEABF344566792 /* PhotoDetailView.swift in Sources */,

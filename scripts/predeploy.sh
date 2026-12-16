@@ -23,6 +23,10 @@ if ! grep -Eq '^KAKAO_REST_API_KEY *= *[^ ]+' Config/Secrets.xcconfig 2>/dev/nul
   exit 1
 fi
 
+# 모델에 새 칸을 더하고 CloudKit 운영 스키마에 배포하지 않으면, 스토어 빌드에서 그 칸을 쓴 기기만
+# iCloud 올리기가 조용히 멈춘다(2026.51 피드백). 운영에 배포한 칸 목록과 대조한다.
+python3 scripts/check_cloud_schema.py
+
 # 시뮬레이터는 **가장 최신 iOS 런타임의 iPhone** 으로 고른다.
 # `grep iPhone | head -1` 로 고르면 구버전 런타임 기기가 먼저 잡혀
 # "Unable to find a destination matching..." (exit 70) 로 죽는다.

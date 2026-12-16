@@ -50,6 +50,7 @@ struct RestaurantMapApp: App {
             restaurant.sharedReviewID = "warmup"
             restaurant.regularWord = "warmup"
             restaurant.sourceLink = "https://example.com/warmup"
+            restaurant.isAvoided = true
             menu.myRating = 5
             menu.wouldOrderAgain = true
             menu.photoData = Data(repeating: 3, count: 1_500_000)
@@ -58,6 +59,7 @@ struct RestaurantMapApp: App {
             smallMenu.photoData = Data(repeating: 4, count: 2_048)
             for criterion in GourmetCriterion.allCases { visit[criterion] = 5 }
             visit.score = 90
+            visit.companions = ["warmup"]
             // 작은 사진과 큰 사진(CKAsset 으로 나가는 크기)을 하나씩 — 두 저장 꼴의 필드가 다 생기게
             let small = VisitPhoto(data: Data(repeating: 1, count: 2_048), sortOrder: 0)
             let large = VisitPhoto(data: Data(repeating: 2, count: 1_500_000), sortOrder: 1)
@@ -123,6 +125,7 @@ struct RestaurantMapApp: App {
                                                     cloudKitDatabase: .private(cloudContainer))]
             ) {
                 usesCloud = true
+                CloudSyncMonitor.shared.start()
                 container = synced
                 logger.info("ModelContainer 초기화 성공 (iCloud)")
             } else {

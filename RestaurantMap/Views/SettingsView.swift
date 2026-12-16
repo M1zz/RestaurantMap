@@ -144,6 +144,7 @@ struct SettingsView: View {
                             Text(error)
                                 .foregroundColor(.red)
                         }
+                        syncFailureNote
                         Text("방문 기록과 사진을 내 iCloud에 백업해요. iCloud에 로그인되어 있어야 백업/복구가 가능합니다.")
                     }
                 }
@@ -343,6 +344,15 @@ struct SettingsView: View {
     }
 
     // MARK: - Actions
+
+    /// 자동 맞추기가 이 기기의 기록을 올리지 못하는 중 — 조용히 멈추지 않게 알린다 (→ CloudSyncMonitor)
+    @ViewBuilder private var syncFailureNote: some View {
+        if let syncError = CloudSyncMonitor.shared.exportError {
+            let code = CloudSyncMonitor.describe(syncError)
+            Text("이 기기의 기록을 iCloud에 올리지 못하고 있어요. 앱을 최신으로 업데이트해 주시고, 계속되면 피드백으로 알려 주세요. (\(code))")
+                .foregroundColor(.red)
+        }
+    }
 
     private func performBackup(allowShrinking: Bool = false) {
         let container = modelContext.container
