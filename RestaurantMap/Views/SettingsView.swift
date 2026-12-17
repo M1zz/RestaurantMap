@@ -164,10 +164,6 @@ struct SettingsView: View {
                     // 앞으로 만들 기능 — 원본은 RestaurantMapRoadmap.swift
                     NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
                     LeeoShareAppLink<RestaurantMapSpec>()
-                    LeeoTipJarLink<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar)
-                    if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
-                        GiftLink(first: first, last: last, gifts: purchases.store.gifts)
-                    }
                     LeeoSupportSection<RestaurantMapSpec>()
                 } header: {
                     Text("지원")
@@ -271,6 +267,7 @@ struct SettingsView: View {
 
     // MARK: - 인생 맛집 Plus · Pro
 
+    /// 요금제와 응원 - 설정 맨 위 한 칸. 요금제 · 응원 · 선물, 복원은 칸 끝에 둔다.
     private var plansSection: some View {
         Section {
             if purchases.tier == .pro {
@@ -298,10 +295,16 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            LeeoTipJarLink<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar)
+            if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
+                GiftLink(first: first, last: last, gifts: purchases.store.gifts)
+            }
             Button("구매 복원") {
                 Task { await purchases.restore() }
             }
             .disabled(purchases.isWorking)
+        } header: {
+            Text(LeeoTipText.planSection)
         } footer: {
             if let message = purchases.failureMessage {
                 Text(message)
