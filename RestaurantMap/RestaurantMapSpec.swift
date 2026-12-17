@@ -17,6 +17,11 @@ enum RestaurantMapSpec: LeeoAppSpec {
         marketingURL: URL(string: "https://m1zz.github.io/RestaurantMap/")!
     )
 
+    /// 베타 테스터 모집 — 의견을 보냈거나 10번 넘게 연 사람에게만 제안 창(한 번)과 설정의 줄이 보인다.
+    /// 링크는 App Store Connect > TestFlight > 외부 그룹 "테스터" 의 공개 링크(최대 20명)다.
+    static let beta: LeeoBetaConfig? = LeeoBetaConfig(
+        testFlightURL: URL(string: "https://testflight.apple.com/join/zW9HnbVf")!)
+
     /// 수익모델 — 무료 다운로드 + 무료 · Plus · Pro. 칸마다 주 · 월 · 연 구독과 평생.
     /// (1.0.2 빌드 5 까지는 유료 다운로드였다. 그때 산 사람은 Pro 평생 → RestaurantPlan.boughtTheApp)
     /// 무엇이 어느 칸에서 열리는지는 `RestaurantFeature.tier` 한 곳, 상품은 `RestaurantPlan` 에 있다.
