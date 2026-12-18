@@ -6,10 +6,11 @@
 //
 
 import SwiftUI
+import LeeoKit
 
 struct RegularCardView: View {
     let review: RegularReview
-    /// 그림으로 내보낼 때는 앱 이름을 발치에 넣고, 올린 날은 뺀다.
+    /// 그림으로 내보낼 때는 올린 날을 뺀다. 앱 이름은 공유 카드 틀의 띠가 단다.
     var forExport = false
 
     private var tint: Color { .stampText }
@@ -86,16 +87,11 @@ struct RegularCardView: View {
             HStack {
                 Text(verbatim: review.nickname)
                     .font(.caption.weight(.semibold))
-                if forExport {
-                    Spacer()
-                    Text(verbatim: cardAppName)
-                        .font(.caption.weight(.bold))
-                        .foregroundStyle(.stampText)
-                } else {
+                if !forExport {
                     Text(review.postedAt, format: .relative(presentation: .named))
                         .font(.caption)
-                    Spacer()
                 }
+                Spacer()
             }
             .foregroundStyle(.secondary)
         }
@@ -134,7 +130,8 @@ struct RegularCardShareLink: View {
     var body: some View {
         Group {
             if let image {
-                ShareLink(item: image, preview: SharePreview(Text(verbatim: review.placeName), image: image)) {
+                LeeoShareCardLink(image: image, title: review.placeName,
+                                  appName: RestaurantMapSpec.displayName, appStoreID: RestaurantMapSpec.appStoreID) {
                     Label("단골 카드 공유", systemImage: "square.and.arrow.up")
                 }
             } else {
@@ -147,28 +144,13 @@ struct RegularCardShareLink: View {
 
     @MainActor
     private func render() -> Image? {
-        let card = RegularCardView(review: review, forExport: true)
-            .padding(24)
-            .frame(width: 360)
-            .background(Color(red: 1.0, green: 0.97, blue: 0.91))
-            .environment(\.colorScheme, .light)
-        let renderer = ImageRenderer(content: card)
-        renderer.scale = max(displayScale, 2)
-        return renderer.platformImage.map(Image.init(platformImage:))
+        renderCard(RegularCardView(review: review, forExport: true), scale: displayScale)
     }
 }
 
 // MARK: - 맛집 카드 (Pro)
 //
 // 식당 한 곳, 또는 내가 꼽은 맛집 리스트를 한 장의 그림으로. 서버를 거치지 않고 공유 시트로 넘긴다.
-
-/// 카드 발치의 앱 이름 — 홈 화면 이름 그대로 (인생맛집 · Insaeng · 人生グルメ …).
-/// "인생 맛집" 글을 번역에 맡기면 단골 단계 이름(Lifetime Favorite)으로 나온다.
-var cardAppName: String {
-    Bundle.main.localizedInfoDictionary?["CFBundleDisplayName"] as? String
-        ?? Bundle.main.infoDictionary?["CFBundleDisplayName"] as? String
-        ?? "인생맛집"
-}
 
 /// 그림으로 내보낼 때 쓰는 종이 바탕 — 단골 카드와 같은 색.
 private let cardPaper = Color(red: 1.0, green: 0.97, blue: 0.91)
@@ -409,35 +391,30 @@ struct VisitCardView: View {
     }
 }
 
-/// 카드 발치 — 내 이름(적었으면)과 앱 이름.
+/// 카드 발치 — 내 이름(적었으면). 앱 이름은 공유 카드 틀의 띠가 단다.
 private struct CardFooter: View {
     var body: some View {
-        HStack {
-            let nickname = RegularReviews.shared.nickname
-            if !nickname.isEmpty {
-                Text(verbatim: nickname).font(.caption.weight(.semibold))
-            }
-            Spacer()
-            Text(verbatim: cardAppName)
-                .font(.caption.weight(.bold))
-                .foregroundStyle(.stampText)
+        let nickname = RegularReviews.shared.nickname
+        if !nickname.isEmpty {
+            Text(verbatim: nickname)
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(.secondary)
+                .padding(.top, 4)
         }
-        .foregroundStyle(.secondary)
-        .padding(.top, 4)
     }
 }
 
-/// 카드를 그림으로. 화면 크기와 상관없이 늘 같은 폭, 밝은 종이 위에.
+/// 카드를 그림으로. 화면 크기와 상관없이 늘 같은 폭, 밝은 종이 위에, 공유 카드 틀에 넣어
+/// 아래 띠(앱 아이콘 · 이름 · App Store에서 받기 · QR)를 단다. 1080 폭 이상.
 @MainActor
 func renderCard(_ card: some View, scale: CGFloat) -> Image? {
-    let content = card
-        .padding(24)
-        .frame(width: 360)
-        .background(cardPaper)
-        .environment(\.colorScheme, .light)
-    let renderer = ImageRenderer(content: content)
-    renderer.scale = max(scale, 3)
-    return renderer.platformImage.map(Image.init(platformImage:))
+    LeeoShareCard(spec: RestaurantMapSpec.self, shape: .fit, colorScheme: .light) {
+        card
+            .padding(24)
+            .frame(width: 360)
+            .background(cardPaper)
+    }
+    .image(scale: max(scale, 3))
 }
 
 /// 고를 수 있는 리스트. 비어 있는 것은 고르는 자리에 나오지 않는다.
@@ -540,7 +517,8 @@ struct ShareCardSheet: View {
                 }
                 ToolbarItem(placement: .primaryAction) {
                     if let image {
-                        ShareLink(item: image, preview: SharePreview(Text(verbatim: title), image: image)) {
+                        LeeoShareCardLink(image: image, title: title, appName: RestaurantMapSpec.displayName,
+                                          appStoreID: RestaurantMapSpec.appStoreID) {
                             Label("공유", systemImage: "square.and.arrow.up")
                         }
                     }
