@@ -62,6 +62,10 @@ extension RestaurantMapSpec {
               detail: NSLocalizedString("맛, 즐겨 먹는 음식, 별을 많이 주는 기준이 나와 맞는 검증된 식당을 나라마다 골라 드려요.", comment: "Roadmap item detail: famous restaurants per country")),
 
         // MARK: 다음에 만들어요
+        // 2026-12-18 보고서 결정(CX팀): 중국어 요청 "맛 기록 · 요리 종류를 내 식으로" — 다음 주기, Pro.
+        .init(id: "taste.custom", status: .planned,
+              title: NSLocalizedString("맛 기록과 요리 종류를 내 식으로", comment: "Roadmap item: customize taste fields and cuisine types"),
+              detail: NSLocalizedString("맛을 적는 칸과 요리 종류를 내가 쓰는 말로 바꾸고 더할 수 있어요.", comment: "Roadmap item detail: customize taste fields and cuisine types")),
         .init(id: "reviews.nearby", status: .planned,
               title: NSLocalizedString("내 주변 단골 후기", comment: "Roadmap item: nearby reviews"),
               detail: NSLocalizedString("지금 있는 곳 가까이의 단골 후기를 먼저 보여 줘요.", comment: "Roadmap item detail: nearby reviews")),
