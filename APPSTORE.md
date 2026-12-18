@@ -304,7 +304,7 @@ https://m1zz.github.io/RestaurantMap/zh-Hans/
 
 ### 키워드
 
-想吃清单,私藏,美食日记,排行榜,聚餐,吃货,火锅,菜单,寿司,收藏,想去,韩餐,甜点,咖啡,拉面,日料,足迹,探店,攻略,夜宵,烧烤,评分,约会,牛排,烤肉,打卡,清单,餐馆,饭店,小吃,常去,日记
+想吃清单,私藏,韩餐,咖啡,小吃,常去,拉面,餐馆,饭店,吃货,想去,日料,探店日记,美食笔记,餐厅收藏,宝藏小店,吃过的店,口味记录,美食清单,常去的店,私藏餐厅,美食足迹,必吃清单,美食评分
 
 ### 프로모션 텍스트
 
@@ -514,7 +514,7 @@ Puntúa y ordena tus comidas
 
 ### 키워드
 
-diario,favoritos,reseñas,gastronomía,foodie,tapas,cafetería,ramen,sushi,asador,lista,cita,comer
+diario,favoritos,reseñas,gastronomía,foodie,bares,tapas,sitios,dónde,comer,guardar,lista,valorar
 
 ### 프로모션 텍스트
 
@@ -934,7 +934,7 @@ Chấm điểm, xếp hạng bữa ngon
 
 ### 키워드
 
-nhật ký,yêu thích,review,muốn đến,bít tết,ramen,sushi,cà phê,hẹn hò,ghim,ghi chú,nhà hàng,ăn vặt
+review,ẩm thực,nhà hàng,địa điểm,đánh giá,nhật ký,yêu thích,muốn đến,cà phê,check in,hẹn hò,lẩu
 
 ### 프로모션 텍스트
 
