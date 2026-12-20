@@ -41,6 +41,9 @@ extension RestaurantMapSpec {
         .init(id: "import.share", status: .building,
               title: NSLocalizedString("공유 버튼으로 맛집 담기", comment: "Roadmap item: save places from the share sheet"),
               detail: NSLocalizedString("인스타, 릴스, 블로그, 지도 앱에서 공유를 누르면 글 속 가게를 찾아 링크와 함께 가볼 곳에 담아요.", comment: "Roadmap item detail: save from share sheet")),
+        .init(id: "wish.remind", status: .building,
+              title: NSLocalizedString("가볼 곳 위젯과 주말 점심 알림", comment: "Roadmap item: widget and weekend reminder for wishlist places"),
+              detail: NSLocalizedString("가장 가까운 가볼 곳을 홈 화면에서 보고, 토요일 점심 전에 한 곳을 알림으로 받아요.", comment: "Roadmap item detail: wishlist widget and reminder")),
 
         .init(id: "ipad", status: .shipped("2026.48.1"),
               title: NSLocalizedString("아이패드에서 지도와 목록을 함께", comment: "Roadmap item: iPad layout"),

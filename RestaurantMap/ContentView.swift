@@ -113,6 +113,8 @@ struct ContentView: View {
         // 세끼가 넘긴 끼니: 그 자리에 저장해 둔 식당이 있으면 방문을, 없으면 식당을 날짜가 채워진 채로 연다 (→ VisitDraft)
         .onOpenURL { url in
             if let draft = VisitDraft(url: url) { router.visitDraft = draft }
+            // 가볼 곳 위젯에서 누른 식당 (→ WishShelf.swift)
+            if let name = WishPlace.name(in: url) { router.pendingName = name }
         }
         .sheet(item: $router.visitDraft) { draft in
             if let saved = draft.savedRestaurant(in: restaurants) {

@@ -216,11 +216,14 @@ struct RestaurantMapApp: App {
             .shareInbox()
             // Spotlight 에 싣는 식당을 지금 것에 맞춘다. 열 때 한 번, 뒤로 보낼 때마다.
             .task { await RestaurantLibrary.reindex(container) }
+            .task { await WishReminder.refresh(container) }
             .onChange(of: scenePhase) { _, phase in
                 if phase == .background {
                     // 뒤로 갈 때 아직 내려가지 않은 변경을 먼저 내린다 — 뒤에서 앱이 정리돼도 방금 적은 것이 남는다.
                     container.mainContext.saveNow()
                     Task { await RestaurantLibrary.reindex(container) }
+                    // 방금 담거나 다녀온 것을 위젯과 주말 점심 알림에 맞춘다
+                    Task { await WishReminder.refresh(container) }
                 }
                 // 다른 기기에서 산 것 · 구독 만료 · 환불을 앞으로 나올 때마다 맞춘다.
                 if phase == .active { Task { await purchases.refresh() } }

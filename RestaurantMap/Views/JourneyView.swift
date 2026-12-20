@@ -104,6 +104,7 @@ struct JourneyView: View {
                         ForEach(wishlist, id: \.persistentModelID) { restaurant in
                             row(restaurant, detail: restaurant.address)
                         }
+                        WishReminderToggle()
                     }
                     .listRowBackground(Color.card)
                 }
@@ -117,25 +118,31 @@ struct JourneyView: View {
     /// 식당 · 다녀온 날 · 단골 — 숫자 셋.
     private var summary: some View {
         HStack {
-            stat(visited.count, "식당")
-            stat(visitDays, "다녀온 날")
-            stat(visited.filter { $0.regular.isRanked }.count, "단골")
+            let regulars = visited.filter { $0.regular.isRanked }.count
+            stat(visited.count, String(localized: "\(visited.count) 식당"))
+            stat(visitDays, String(localized: "\(visitDays) 다녀온 날"))
+            stat(regulars, String(localized: "\(regulars) 단골"))
         }
         .padding(.vertical, 4)
         .listRowSeparator(.hidden)
     }
 
-    private func stat(_ value: Int, _ label: LocalizedStringKey) -> some View {
+    private func stat(_ value: Int, _ text: String) -> some View {
         VStack(spacing: 2) {
             Text(value, format: .number)
                 .font(.title.weight(.bold))
                 .foregroundStyle(.stampText)
-            Text(label)
+            Text(verbatim: Self.unit(of: text))
                 .font(.body)
                 .foregroundStyle(.subInk)
         }
         .frame(maxWidth: .infinity)
         .accessibilityElement(children: .combine)
+    }
+
+    /// "2 Restaurants" 에서 앞의 수를 뗀 단위. 수를 함께 번역해야 언어마다 단수 · 복수가 맞는다.
+    static func unit(of text: String) -> String {
+        String(text.drop { !$0.isLetter })
     }
 
     private func menu(_ visit: Visit) -> String {

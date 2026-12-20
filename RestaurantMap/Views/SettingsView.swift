@@ -83,6 +83,8 @@ struct SettingsView: View {
                     Text("켜면 단골 후기와 모두에게 올리기가 사라져, 나만 보는 맛집 일기가 돼요. 기록은 원래 이 기기에만 저장돼요.")
                 }
 
+                Section { WishReminderToggle() }
+
                 #if !os(visionOS)
                 // 위치를 늘 봐야 하는 알림이라 Vision Pro 에는 없다.
                 reminderSection
