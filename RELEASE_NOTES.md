@@ -47,35 +47,35 @@ Fixed sync quietly stopping on one device
 用更好看的卡片分享常去的店和造訪紀錄
 修正了某台裝置同步悄悄停止的問題
 
-### App Store (ru)
+### App Store (Russian)
 
 Места, куда хочется сходить, теперь в виджете
 Идея для обеда в выходные из вашего списка
 Делитесь любимыми местами на красивой карточке
 Исправлена остановка синхронизации
 
-### App Store (es)
+### App Store (Spanish)
 
 Mira en un widget los sitios que quieres probar
 Una idea de tu lista para comer el fin de semana
 Comparte favoritos y visitas en una tarjeta mejor
 Corregida la sincronización que se paraba
 
-### App Store (de)
+### App Store (German)
 
 Deine Wunschorte jetzt als Widget
 Am Wochenende ein Mittagstipp aus deiner Liste
 Teile Stammlokale und Besuche als schönere Karte
 Behoben: Sync blieb auf einem Gerät stehen
 
-### App Store (fr)
+### App Store (French)
 
 Vos adresses à essayer dans un widget
 Une idée de déjeuner le week-end, tirée de votre liste
 Partagez favoris et visites sur une plus belle carte
 La synchro ne s'arrête plus sur un appareil
 
-### App Store (it)
+### App Store (Italian)
 
 I posti da provare ora in un widget
 Un'idea per il pranzo del weekend dalla tua lista
@@ -89,84 +89,84 @@ Uma ideia da sua lista para o almoço de fim de semana
 Compartilhe favoritos e visitas em um cartão melhor
 Corrigida a sincronização que parava
 
-### App Store (th)
+### App Store (Thai)
 
 ดูร้านที่อยากไปได้ในวิดเจ็ต
 แนะนำร้านมื้อเที่ยงวันหยุดจากรายการของคุณ
 แชร์ร้านโปรดและการไปเยือนด้วยการ์ดที่สวยขึ้น
 แก้ปัญหาการซิงค์หยุดในบางเครื่อง
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Xem quán muốn thử ngay trong tiện ích
 Gợi ý bữa trưa cuối tuần từ danh sách của bạn
 Chia sẻ quán quen và lần ghé bằng thẻ đẹp hơn
 Đã sửa lỗi đồng bộ âm thầm dừng lại
 
-### App Store (cs)
+### App Store (Czech)
 
 Místa, která chcete zkusit, ve widgetu
 Víkendový tip na oběd z vašeho seznamu
 Sdílejte oblíbené a návštěvy na hezčí kartě
 Synchronizace se už tiše nezastaví
 
-### App Store (da)
+### App Store (Danish)
 
 Se steder du vil prøve i en widget
 Et frokosttip i weekenden fra din egen liste
 Del favoritter og besøg på et flottere kort
 Synkroniseringen stopper ikke længere
 
-### App Store (el)
+### App Store (Greek)
 
 Τα μέρη που θέλετε να δοκιμάσετε σε widget
 Μια ιδέα για μεσημεριανό το Σαββατοκύριακο
 Μοιραστείτε αγαπημένα και επισκέψεις με πιο όμορφη κάρτα
 Διορθώθηκε ο συγχρονισμός που σταματούσε
 
-### App Store (fi)
+### App Store (Finnish)
 
 Näe toivepaikkasi widgetissä
 Viikonlopun lounasvinkki omalta listaltasi
 Jaa suosikit ja käynnit kauniimmalla kortilla
 Synkronointi ei enää pysähdy huomaamatta
 
-### App Store (id)
+### App Store (Indonesian)
 
 Lihat tempat yang ingin dicoba di widget
 Ide makan siang akhir pekan dari daftar Anda
 Bagikan favorit dan kunjungan dengan kartu cantik
 Memperbaiki sinkronisasi yang terhenti
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Se stedene du vil prøve i en widget
 Et lunsjtips i helgen fra din egen liste
 Del favoritter og besøk på et penere kort
 Synkroniseringen stopper ikke lenger
 
-### App Store (nl)
+### App Store (Dutch)
 
 Je wensplekken nu in een widget
 Een lunchidee voor het weekend uit je eigen lijst
 Deel favorieten en bezoeken op een mooiere kaart
 Synchronisatie stopt niet meer ongemerkt
 
-### App Store (pl)
+### App Store (Polish)
 
 Miejsca do odwiedzenia teraz w widżecie
 Pomysł na weekendowy lunch z twojej listy
 Udostępniaj ulubione i wizyty na ładniejszej karcie
 Synchronizacja nie zatrzymuje się już po cichu
 
-### App Store (sv)
+### App Store (Swedish)
 
 Se ställen du vill testa i en widget
 Ett lunchtips på helgen från din egen lista
 Dela favoriter och besök på ett snyggare kort
 Synken stannar inte längre på en enhet
 
-### App Store (tr)
+### App Store (Turkish)
 
 Gitmek istediğiniz yerler artık widget'ta
 Hafta sonu öğle yemeği için listenizden öneri
