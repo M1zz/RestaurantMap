@@ -269,7 +269,7 @@ struct SettingsView: View {
 
     // MARK: - 인생 맛집 Plus · Pro
 
-    /// 요금제와 응원 - 설정 맨 위 한 칸. 요금제 · 응원 · 선물, 복원은 칸 끝에 둔다.
+    /// 요금제와 응원 - 설정 맨 위 한 칸. 요금제 · 내 회원 카드 · 응원 · 선물, 복원은 칸 끝에 둔다.
     private var plansSection: some View {
         Section {
             if purchases.tier == .pro {
@@ -297,6 +297,8 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
+            // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
+            LeeoMemberCardRow<RestaurantMapSpec>()
             LeeoTipJarLink<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar)
             if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
                 GiftLink(first: first, last: last, gifts: purchases.store.gifts)
