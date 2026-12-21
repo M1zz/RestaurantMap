@@ -15,6 +15,8 @@ struct RestaurantMapApp: App {
     #endif
     @Environment(\.scenePhase) private var scenePhase
     @State private var purchases = Purchases.shared
+    /// 친구가 링크로 보낸 내 이름을 건 맛집 (→ ClipInvite.swift)
+    @State private var friendPicks: ClipInvite?
 
     init() {
         // LeeoKit — 백업 금고(예약된 복원 · 업데이트 직전 백업) · 사용량 기록 · 크래시 진단 · 익명 사용 통계 (FeedbackHub).
@@ -216,6 +218,21 @@ struct RestaurantMapApp: App {
             .leeoFeedbackReplyNotice(RestaurantMapSpec.self)
             // 인스타 · 블로그 · 지도 앱에서 공유로 담은 식당을 '가볼 곳' 에 넣는다 (→ ShareInboxReceiver)
             .shareInbox()
+            // 친구가 보낸 맛집 링크 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다. 앱 클립에서 보고 앱을 깔았으면 처음 열 때 꺼낸다.
+            .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+                if let invite = ClipInvite(url: activity.webpageURL) { friendPicks = invite }
+            }
+            .task { if friendPicks == nil { friendPicks = ClipInvite.takeFromClip() } }
+            .sheet(item: $friendPicks) { invite in
+                NavigationStack {
+                    FriendPicksView(invite: invite)
+                        .toolbar {
+                            ToolbarItem(placement: .cancellationAction) {
+                                Button("닫기") { friendPicks = nil }
+                            }
+                        }
+                }
+            }
             // Spotlight 에 싣는 식당을 지금 것에 맞춘다. 열 때 한 번, 뒤로 보낼 때마다.
             .task { await RestaurantLibrary.reindex(container) }
             .task { await WishReminder.refresh(container) }

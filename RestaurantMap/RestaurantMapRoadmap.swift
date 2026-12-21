@@ -20,6 +20,9 @@ extension RestaurantMapSpec {
         // 새 디자인(도장첩) 미리 써 보기 — 켠 사람만 새 화면을 본다. 모두에게 내는 배포에서 이 줄을 지운다.
         .newDesign(),
         // MARK: 다음 업데이트에 들어가요
+        .init(id: "signature.clip", status: .building,
+              title: NSLocalizedString("친구에게 링크로 내 맛집 보내기", comment: "Roadmap item: send my top restaurants to a friend as a link that opens an App Clip"),
+              detail: NSLocalizedString("내 이름을 건 맛집을 링크로 보내면 친구는 앱 없이 지도에서 보고 바로 길을 찾아요.", comment: "Roadmap item detail: top restaurants link opens an App Clip")),
         .init(id: "regulars", status: .shipped("1.0.2"),
               title: NSLocalizedString("자주 가면 단골로 인정", comment: "Roadmap item: regulars are recognized by visits"),
               detail: NSLocalizedString("다녀온 날을 세어 단골과 인생 맛집을 앱이 인정하고, 나의 미슐랭 순위를 매겨요.", comment: "Roadmap item detail: regulars")),

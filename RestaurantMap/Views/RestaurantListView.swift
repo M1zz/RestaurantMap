@@ -716,6 +716,29 @@ struct SignaturePicksView: View {
         .paperBackground()
         .navigationTitle(Text(verbatim: title))
         .inlineNavigationTitle()
+        .toolbar {
+            // 친구에게 보내기 — 앱 없이 지도로 열리는 링크 (→ ClipInvite.swift)
+            if let invite = ClipInvite(picks: picks, title: title) {
+                ToolbarItem(placement: .primaryAction) {
+                    ShareLink(item: invite.url, message: Text("내가 아끼는 맛집이에요")) {
+                        Label("친구에게 보내기", systemImage: "square.and.arrow.up")
+                    }
+                }
+            }
+        }
+    }
+}
+
+extension ClipInvite {
+    /// 내 이름을 건 맛집으로 만든다. 좌표가 있는 곳이 하나도 없으면 nil.
+    init?(picks: [Restaurant], title: String) {
+        let places = picks.compactMap { restaurant -> Place? in
+            guard let average = restaurant.averageScore else { return nil }
+            return Place(name: restaurant.name, category: restaurant.foodCategory.localizedName,
+                         score: Int(average.rounded()), latitude: restaurant.latitude, longitude: restaurant.longitude)
+        }
+        self.init(title: title, kind: picks.first?.placeKind.rawValue ?? "meal", places: places)
+        if self.places.isEmpty { return nil }
     }
 }
 
