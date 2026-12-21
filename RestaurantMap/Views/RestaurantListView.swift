@@ -123,6 +123,8 @@ struct RestaurantListView: View {
     @AppStorage("list.sort") private var sort: RestaurantSort = .recent
     /// 고른 음식 종류. nil 이면 전부.
     @State private var categoryFilter: FoodCategory?
+    /// 식당 · 카페 · 디저트 중 보는 것 — 순위가 종류 안에서만 매겨지므로 목록도 종류마다 본다 (→ PlaceKind.swift).
+    @State private var kindChoice = PlaceKind.meal
     /// 지우기 전에 한 번 묻는다 — 방문 기록과 사진까지 같이 사라진다.
     @State private var pendingDelete: Restaurant?
     @State private var saveFailed = false
@@ -139,12 +141,24 @@ struct RestaurantListView: View {
 
     private var isFiltering: Bool { !searchText.isEmpty || categoryFilter != nil }
 
-    /// 검색어 · 음식 종류로 거른 식당.
+    /// 저장한 식당에 있는 종류. 하나뿐이면 고르기를 보이지 않는다.
+    private var kinds: [PlaceKind] {
+        Set(restaurants.filter { !$0.isGone }.map(\.placeKind)).sorted()
+    }
+
+    /// 지금 보는 종류. 고른 종류가 없으면(카페만 저장한 사람 등) 있는 것 중 첫째.
+    private var kind: PlaceKind {
+        let kinds = kinds
+        return kinds.contains(kindChoice) ? kindChoice : (kinds.first ?? .meal)
+    }
+
+    /// 검색어 · 종류 · 음식 종류로 거른 식당. 검색할 때는 종류를 가리지 않고 모두에서 찾는다.
     private var shown: [Restaurant] {
         let query = searchText.trimmingCharacters(in: .whitespaces)
+        let kind = kind
         return restaurants.filter { restaurant in
             if let categoryFilter, restaurant.foodCategory.id != categoryFilter.id { return false }
-            guard !query.isEmpty else { return true }
+            guard !query.isEmpty else { return restaurant.placeKind == kind }
             let menus = (restaurant.visits ?? []).map(\.displayMenuName) + (restaurant.menus ?? []).map(\.name)
             return ([restaurant.name, restaurant.address, restaurant.notes, restaurant.foodCategory.localizedName] + menus)
                 .contains { $0.localizedCaseInsensitiveContains(query) }
@@ -154,10 +168,11 @@ struct RestaurantListView: View {
     /// 나의 미슐랭 — 순위는 거르기 전 전체에서 매긴다. 걸러도 순위 숫자는 그대로다.
     private var ranks: [PersistentIdentifier: Int] { restaurants.regularRanks() }
 
-    /// 지금 저장된 식당에 쓰인 음식 종류.
+    /// 지금 보는 종류(식당 · 카페 · 디저트)의 식당에 쓰인 음식 종류.
     private var usedCategories: [FoodCategory] {
         var seen = Set<UUID>()
-        return restaurants.map(\.foodCategory).filter { seen.insert($0.id).inserted }
+        let kind = kind
+        return restaurants.filter { $0.placeKind == kind }.map(\.foodCategory).filter { seen.insert($0.id).inserted }
             .sorted { $0.localizedName.localizedStandardCompare($1.localizedName) == .orderedAscending }
     }
 
@@ -177,12 +192,15 @@ struct RestaurantListView: View {
         // 다녀온 곳: 나의 미슐랭에 오른 집이 순위대로 먼저, 나머지는 고른 정렬대로
         let visitedAll = shown.filter { !$0.isWishlist }
         let ranked = visitedAll.filter { ranks[$0.persistentModelID] != nil }
-            .sorted { (ranks[$0.persistentModelID] ?? 99) < (ranks[$1.persistentModelID] ?? 99) }
+            .sorted { ($0.placeKind, ranks[$0.persistentModelID] ?? 99) < ($1.placeKind, ranks[$1.persistentModelID] ?? 99) }
         let visited = ranked + sort.sorted(visitedAll.filter { ranks[$0.persistentModelID] == nil })
         let wishlist = sort.sorted(shown.filter(\.isWishlist))
 
         NavigationStack {
             List {
+                if kinds.count > 1 && searchText.isEmpty {
+                    kindPicker
+                }
                 // 식당이 하나도 없으면 칸을 그리지 않는다 — 아래 덮개의 빈 화면 안내 하나만 보인다
                 if !restaurants.isEmpty, !newDesign {
                     legacySections(shown: shown, ranks: ranks)
@@ -364,7 +382,7 @@ struct RestaurantListView: View {
     /// 간장색 카드 한 장: "○○의 맛집", 평균 점수 1위 식당, 별점, 기울어진 붉은 도장.
     /// 누르면 여섯 곳이 다 보인다. 이름을 붙이는 단추도 이 안에 있다.
     private var signatureCard: some View {
-        let picks = restaurants.signaturePicks()
+        let picks = restaurants.signaturePicks(kind)
         let top = picks.first
         return NavigationLink {
             SignaturePicksView(picks: picks, title: SignatureList.title(signatureName), open: openDetail)
@@ -487,6 +505,25 @@ struct RestaurantListView: View {
             .padding(.vertical, 8)
     }
 
+    /// 식당 · 카페 · 디저트 고르기. 카페 · 디저트를 저장한 사람에게만 선다.
+    private var kindPicker: some View {
+        Section {
+            Picker("구분", selection: Binding(get: { kind }, set: { new in
+                kindChoice = new
+                // 다른 종류의 음식 종류로 거르고 있었으면 푼다
+                if let categoryFilter, PlaceKind(categoryFilter) != new { self.categoryFilter = nil }
+            })) {
+                ForEach(kinds) { kind in
+                    Text(verbatim: "\(kind.emoji) \(kind.title)").tag(kind)
+                }
+            }
+            .pickerStyle(.segmented)
+            .labelsHidden()
+            .listRowInsets(EdgeInsets())
+            .listRowBackground(Color.clear)
+        }
+    }
+
     // MARK: 지금 목록 (새 디자인을 켜지 않았을 때)
     // 새 디자인을 모두에게 내는 배포에서 이 묶음과 `newDesign` 갈래를 지운다.
 
@@ -494,12 +531,12 @@ struct RestaurantListView: View {
     @ViewBuilder
     private func legacySections(shown: [Restaurant], ranks: [PersistentIdentifier: Int]) -> some View {
         let michelin = shown.filter { ranks[$0.persistentModelID] != nil }
-            .sorted { (ranks[$0.persistentModelID] ?? 99) < (ranks[$1.persistentModelID] ?? 99) }
+            .sorted { ($0.placeKind, ranks[$0.persistentModelID] ?? 99) < ($1.placeKind, ranks[$1.persistentModelID] ?? 99) }
         let visited = sort.sorted(shown.filter { !$0.isWishlist && ranks[$0.persistentModelID] == nil })
         let wishlist = sort.sorted(shown.filter(\.isWishlist))
         // 내 이름을 건 맛집 — 순위는 거르기 전 전체에서, 보이는 것은 거른 것만
         let shownIDs = Set(shown.map(\.persistentModelID))
-        let signature = restaurants.signaturePicks().enumerated()
+        let signature = restaurants.signaturePicks(kind).enumerated()
             .map { (rank: $0.offset + 1, restaurant: $0.element) }
             .filter { shownIDs.contains($0.restaurant.persistentModelID) }
 

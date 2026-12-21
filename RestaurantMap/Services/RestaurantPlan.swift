@@ -67,8 +67,32 @@ enum RestaurantPlan {
 
     // MARK: - 무료 한도
 
-    /// 가본 곳 · 가볼 곳을 합친 식당 수.
-    static let freeRestaurants = 30
+    /// 가본 곳 · 가볼 곳을 합친 식당 수. 처음 쓰는 사람은 10곳, 2026.52 전부터 쓰던 사람은 30곳 그대로다
+    /// (쓰던 사람이 쓰던 것을 잃지 않게).
+    /// 10 의 근거(2026-12-21, 기기 427대): 5곳쯤 저장한 사람의 71% 가 일주일 넘게 이어 쓴다 — "좋다" 가 생기는 자리다.
+    /// 그 두 배까지는 무료로 두어 습관이 붙은 뒤에 요금제를 보인다.
+    static var freeRestaurants: Int { isEarlyUser ? earlyFreeRestaurants : newFreeRestaurants }
+    static let newFreeRestaurants = 10
+    static let earlyFreeRestaurants = 30
+
+    private static let earlyUserKey = "plan.earlyUser"
+    /// 한도가 10곳으로 바뀌기 전부터 쓰던 사람인가. 한 번 옛 사용자로 적히면 바뀌지 않는다.
+    static func isEarlyUser(in defaults: UserDefaults = .standard) -> Bool { defaults.bool(forKey: earlyUserKey) }
+    static var isEarlyUser: Bool { isEarlyUser() }
+
+    /// 앱을 켤 때 LeeoKit 이 실행을 세기 **전에** 한 번 부른다. 이 기기에서 켠 적이 있으면 옛 사용자다.
+    static func settleFreeLimit(priorLaunches: Int, defaults: UserDefaults = .standard) {
+        guard defaults.object(forKey: earlyUserKey) == nil else { return }
+        defaults.set(priorLaunches > 0, forKey: earlyUserKey)
+    }
+
+    /// 한도가 바뀌기 전 날짜의 식당이 있으면 옛 사용자다 — 새 기기에서 백업 · iCloud 로 옮겨 온 사람.
+    static let limitChangeDate = DateComponents(calendar: Calendar(identifier: .gregorian),
+                                                year: 2026, month: 12, day: 22).date ?? .distantPast
+    static func noteSavedDates(_ dates: [Date], defaults: UserDefaults = .standard) {
+        guard !isEarlyUser(in: defaults), dates.contains(where: { $0 < limitChangeDate }) else { return }
+        defaults.set(true, forKey: earlyUserKey)
+    }
 
     // MARK: - 상품 ID
     //

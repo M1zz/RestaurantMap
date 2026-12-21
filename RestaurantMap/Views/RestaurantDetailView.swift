@@ -395,7 +395,7 @@ struct RestaurantDetailView: View {
     private var kicker: String {
         if isUnvisited { return RestaurantListType.wishlist.displayName }
         var parts = [restaurant.regular.title]
-        if let rank { parts.append(String(localized: "나의 미슐랭 \(rank)위")) }
+        if let rank { parts.append(restaurant.michelinTitle(rank: rank)) }
         return parts.joined(separator: " · ")
     }
 
@@ -918,11 +918,16 @@ extension RestaurantDetailView {
                 }
             }
             if let rank {
-                LabeledContent("나의 미슐랭") {
+                LabeledContent {
                     HStack(spacing: 4) {
                         Image(systemName: "crown.fill").foregroundStyle(.starText).accessibilityHidden(true)
                         Text("\(rank)위")
                     }
+                } label: {
+                    // 카페 · 디저트는 제 종류 안의 순위다 (→ PlaceKind.swift)
+                    let kind = restaurant.placeKind
+                    Text(verbatim: kind == .meal ? String(localized: "나의 미슐랭")
+                         : "\(String(localized: "나의 미슐랭")) · \(kind.title)")
                 }
             }
             LabeledContent("다녀온 날", value: String(localized: "\(regular.days)회"))

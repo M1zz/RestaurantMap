@@ -33,7 +33,8 @@ struct ContentView: View {
     /// 식당을 `firstValueAt` 곳 이상 담은 무료 칸 사람에게 평생 한 번, 지금까지 담은 것으로 Plus 를 보여 준다.
     /// 지도가 채워지기 시작한 때라 쓸모를 가장 크게 느끼는 자리다. 저장 화면이 내려간 뒤에 뜨고, 닫으면 다시 뜨지 않는다.
     /// 사진 · 구글로 한꺼번에 가져온 것도 센다.
-    private static let firstValueAt = 3
+    /// 5곳 — 이만큼 담은 사람의 71% 가 이어 쓴다(2026-12-21). 그 전에 요금제를 보이면 좋다고 느끼기 전에 떠난다.
+    private static let firstValueAt = 5
 
     private func offerAfterSaving(old: Int, new: Int) {
         guard new > old, new >= Self.firstValueAt, !firstValuePaywallShown,
@@ -165,7 +166,7 @@ struct ContentView: View {
             switch note.object as? String {
             case "tab.list": selectedTab = 1
             case "tab.taste": selectedTab = 3
-            case "detail": router.restaurantID = restaurants.rankedRegulars().first?.persistentModelID
+            case "detail": router.restaurantID = restaurants.topRegular?.persistentModelID
             case "undetail": router.restaurantID = nil
             default: break
             }
@@ -176,6 +177,10 @@ struct ContentView: View {
         .sheet(isPresented: $showsSalePaywall) { PaywallView() }
         .sheet(item: $firstValueCount) { PaywallView(savedCount: $0.id) }
         .onChange(of: restaurants.count) { old, new in offerAfterSaving(old: old, new: new) }
+        // 백업 · iCloud 로 옛 식당이 들어온 새 기기는 옛 한도(30곳)를 지킨다 (→ RestaurantPlan.freeRestaurants)
+        .task(id: restaurants.count) {
+            RestaurantPlan.noteSavedDates(restaurants.filter { !$0.isGone }.map(\.visitDate))
+        }
         .sheet(isPresented: $showsGraduation) {
             LeeoGraduationOfferView(graduate: purchases.product(RestaurantPlan.graduateID)) {
                 await purchases.refresh()

@@ -163,7 +163,7 @@ struct PlaceCardView: View {
     private var kicker: String {
         if restaurant.isWishlist { return RestaurantListType.wishlist.displayName }
         var parts = [restaurant.regular.title]
-        if let rank { parts.append(String(localized: "나의 미슐랭 \(rank)위")) }
+        if let rank { parts.append(restaurant.michelinTitle(rank: rank)) }
         return parts.joined(separator: " · ")
     }
 
@@ -419,7 +419,8 @@ func renderCard(_ card: some View, scale: CGFloat) -> Image? {
 
 /// 고를 수 있는 리스트. 비어 있는 것은 고르는 자리에 나오지 않는다.
 enum PlaceList: String, CaseIterable, Identifiable {
-    case signature, michelin, best, wishlist
+    /// 나의 미슐랭은 식당 · 카페 · 디저트가 따로다 (→ PlaceKind.swift).
+    case signature, michelin, cafes, desserts, best, wishlist
     var id: String { rawValue }
 
     @MainActor
@@ -427,6 +428,8 @@ enum PlaceList: String, CaseIterable, Identifiable {
         switch self {
         case .signature: SignatureList.title(UserDefaults.standard.string(forKey: SignatureList.nameKey) ?? "")
         case .michelin: String(localized: "나의 미슐랭")
+        case .cafes: "\(String(localized: "나의 미슐랭")) · \(PlaceKind.cafe.title)"
+        case .desserts: "\(String(localized: "나의 미슐랭")) · \(PlaceKind.dessert.title)"
         case .best: String(localized: "별점 높은 맛집")
         case .wishlist: String(localized: "가볼 곳")
         }
@@ -436,10 +439,13 @@ enum PlaceList: String, CaseIterable, Identifiable {
     func restaurants(from all: [Restaurant]) -> [Restaurant] {
         let live = all.filter { !$0.isGone && !$0.isAvoided }
         switch self {
-        case .signature: return all.signaturePicks()
-        case .michelin: return all.rankedRegulars()
+        case .signature: return all.signaturePicks(.meal)
+        case .michelin: return all.rankedRegulars(.meal)
+        case .cafes: return all.rankedRegulars(.cafe)
+        case .desserts: return all.rankedRegulars(.dessert)
         case .best:
-            return Array(live.filter { !$0.isWishlist && $0.averageRating > 0 }
+            // 맛집 카드 — 카페 · 디저트는 제 칸이 있다
+            return Array(live.filter { !$0.isWishlist && $0.averageRating > 0 && $0.placeKind == .meal }
                 .sorted { $0.averageRating > $1.averageRating }.prefix(10))
         case .wishlist:
             return Array(live.filter(\.isWishlist).prefix(10))

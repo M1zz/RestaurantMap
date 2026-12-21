@@ -128,9 +128,10 @@ extension Restaurant {
 
 extension Sequence where Element == Restaurant {
     /// 나의 미슐랭 — 단골 이상을 앱이 줄 세운다. 단계 → 다녀온 날 수 → 평균 별점 → 최근 방문 순.
-    /// 같은 자리가 둘일 수 없고, 자리는 여섯이다.
-    func rankedRegulars(seats: Int = Regular.rankedSeats) -> [Restaurant] {
+    /// 식당 · 카페 · 디저트는 따로 줄 세운다(→ PlaceKind.swift). 종류마다 자리는 여섯이다.
+    func rankedRegulars(_ kind: PlaceKind, seats: Int = Regular.rankedSeats) -> [Restaurant] {
         let entries: [(Restaurant, Regular)] = compactMap { restaurant in
+            guard restaurant.placeKind == kind else { return nil }
             let regular = restaurant.regular
             return regular.isRanked && !restaurant.isAvoided ? (restaurant, regular) : nil
         }
@@ -146,9 +147,17 @@ extension Sequence where Element == Restaurant {
         return sorted.prefix(seats).map(\.0)
     }
 
+    /// 가장 앞의 단골 — 식당 1위, 없으면 카페 1위, 그다음 디저트 1위.
+    var topRegular: Restaurant? {
+        PlaceKind.allCases.lazy.compactMap { self.rankedRegulars($0).first }.first
+    }
+
     /// 식당 → 순위(1부터). 순위에 없는 식당은 들어 있지 않다.
+    /// 순위는 그 종류 안의 순위다 — 식당 1위와 카페 1위가 함께 있다.
     func regularRanks() -> [PersistentIdentifier: Int] {
         // 같은 식당이 두 번 들어온 목록(화면이 합쳐 넘긴 배열 등)이어도 죽지 않게 — 겹치면 앞 순위를 쓴다.
-        Dictionary(rankedRegulars().enumerated().map { ($1.persistentModelID, $0 + 1) }, uniquingKeysWith: { first, _ in first })
+        Dictionary(PlaceKind.allCases.flatMap { kind in
+            rankedRegulars(kind).enumerated().map { ($1.persistentModelID, $0 + 1) }
+        }, uniquingKeysWith: { first, _ in first })
     }
 }

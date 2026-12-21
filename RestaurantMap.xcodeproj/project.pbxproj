@@ -85,6 +85,7 @@
 		AD5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift */; };
 		AD5DD7478A564E4BCEFD6FFC /* PlaceHours.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */; };
 		ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD344414C33E6D2075E459E /* VisitScore.swift */; };
+		ADD3444150C1A5E0BEEF0001 /* PlaceKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD3444150C1A5E0BEEF0001 /* PlaceKind.swift */; };
 		B50D07424B3FECD2425F4D43 /* PlaceGuess.swift in Sources */ = {isa = PBXBuildFile; fileRef = E59E1A4DF328326666452DFE /* PlaceGuess.swift */; };
 		B60294BB536A0E5F624240AC /* AddCustomCategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 130C9D405E83F0E949E172F4 /* AddCustomCategoryView.swift */; };
 		B9E8B5F5A4CCDFF14972A85B /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 51D24E197D9C3B021DC0834E /* Localizable.xcstrings */; };
@@ -234,6 +235,7 @@
 		AC5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoImportView.swift; sourceTree = "<group>"; };
 		AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHours.swift; sourceTree = "<group>"; };
 		ACD344414C33E6D2075E459E /* VisitScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitScore.swift; sourceTree = "<group>"; };
+		ACD3444150C1A5E0BEEF0001 /* PlaceKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceKind.swift; sourceTree = "<group>"; };
 		BAA38B4F848311E044C1489D /* HeroImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMap/Views/Components/HeroImageView.swift; sourceTree = "<group>"; };
 		C8ABC7E8763FC9F4985C2D7E /* PlatformModifiers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlatformModifiers.swift; sourceTree = "<group>"; };
 		D8049614B201675E306A8E09 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestaurantMap/Views/Components/CameraView.swift; sourceTree = "<group>"; };
@@ -400,6 +402,7 @@
 			isa = PBXGroup;
 			children = (
 				ACD344414C33E6D2075E459E /* VisitScore.swift */,
+				ACD3444150C1A5E0BEEF0001 /* PlaceKind.swift */,
 				1A000004 /* Restaurant.swift */,
 				AACEAE8A2084D47ED45E0A3D /* RegularReview.swift */,
 				AA483B68ED8D13FB601C3544 /* Gourmet.swift */,
@@ -797,6 +800,7 @@
 				3336BD53930C467CA748977B /* RoutePlanner.swift in Sources */,
 				AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */,
 				ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */,
+				ADD3444150C1A5E0BEEF0001 /* PlaceKind.swift in Sources */,
 				1A000007 /* MapView.swift in Sources */,
 				1A000009 /* RestaurantListView.swift in Sources */,
 				1A00000B /* AddRestaurantView.swift in Sources */,

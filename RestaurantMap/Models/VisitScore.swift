@@ -72,9 +72,10 @@ extension Restaurant {
 
 extension Sequence where Element == Restaurant {
     /// 내 이름을 건 맛집 — 평균 점수 → 매긴 방문 수 → 최근 방문 순. 가본 곳에서만, 여섯 자리.
-    func signaturePicks(seats: Int = Regular.rankedSeats) -> [Restaurant] {
+    /// 식당 · 카페 · 디저트는 따로 줄 세운다(→ PlaceKind.swift).
+    func signaturePicks(_ kind: PlaceKind = .meal, seats: Int = Regular.rankedSeats) -> [Restaurant] {
         let entries: [(Restaurant, Double)] = compactMap { restaurant in
-            guard !restaurant.isGone, !restaurant.isWishlist, !restaurant.isAvoided, let average = restaurant.averageScore else { return nil }
+            guard !restaurant.isGone, restaurant.placeKind == kind, !restaurant.isWishlist, !restaurant.isAvoided, let average = restaurant.averageScore else { return nil }
             return (restaurant, average)
         }
         return entries.sorted { a, b in
@@ -90,7 +91,9 @@ extension Sequence where Element == Restaurant {
 
     /// 식당 → 내 이름을 건 맛집 순위(1부터).
     func signatureRanks() -> [PersistentIdentifier: Int] {
-        Dictionary(signaturePicks().enumerated().map { ($1.persistentModelID, $0 + 1) }, uniquingKeysWith: { first, _ in first })
+        Dictionary(PlaceKind.allCases.flatMap { kind in
+            signaturePicks(kind).enumerated().map { ($1.persistentModelID, $0 + 1) }
+        }, uniquingKeysWith: { first, _ in first })
     }
 }
 

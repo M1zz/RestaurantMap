@@ -19,6 +19,8 @@ struct RestaurantMapApp: App {
     init() {
         // LeeoKit — 백업 금고(예약된 복원 · 업데이트 직전 백업) · 사용량 기록 · 크래시 진단 · 익명 사용 통계 (FeedbackHub).
         // 금고가 저장소보다 먼저 돌아야 해서 맨 앞에 둔다.
+        // 무료 한도를 먼저 정한다 — LeeoKit 이 이번 실행을 세기 전이어야 "전에 켠 적이 있나" 를 안다.
+        RestaurantPlan.settleFreeLimit(priorLaunches: LeeoEngagement.shared.launchCount)
         LeeoKit.bootstrap(RestaurantMapSpec.self)
         // 단골 후기 공개를 심사 없이 끌 수 있는 스위치. 읽지 못하면 켠 채로 둔다.
         LeeoRemoteFlags(spec: RestaurantMapSpec.self).refreshInBackground(RestaurantFlag.self)

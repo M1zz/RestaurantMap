@@ -94,6 +94,7 @@ struct LegacyRankedStamp: View {
     var body: some View {
         VisitStamp(restaurant: restaurant, size: size)
             .accessibilityHidden(true)
+            .overlay(alignment: .bottomLeading) { PlaceKindMark(kind: restaurant.placeKind, size: size) }
             .overlay(alignment: .topTrailing) {
                 if let rank {
                     Text(verbatim: "\(rank)")
@@ -259,5 +260,23 @@ struct FlowLayout: Layout {
             widest = max(widest, x - spacing)
         }
         return (points, widest, y + rowHeight)
+    }
+}
+
+/// 카페 · 디저트 핀의 작은 표시(☕️ · 🍰) — 지도에서 식당과 한눈에 갈린다. 식당은 달지 않는다.
+struct PlaceKindMark: View {
+    let kind: PlaceKind
+    var size: CGFloat = 40
+
+    var body: some View {
+        if kind != .meal {
+            Text(verbatim: kind.emoji)
+                .font(.system(size: size * 0.26))
+                .frame(width: size * 0.42, height: size * 0.42)
+                .background(.background, in: Circle())
+                .overlay(Circle().stroke(.secondary.opacity(0.4), lineWidth: 0.5))
+                .offset(x: -size * 0.12, y: size * 0.12)
+                .accessibilityHidden(true)
+        }
     }
 }

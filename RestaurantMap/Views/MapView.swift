@@ -526,9 +526,9 @@ struct MapView: View {
             #if DEBUG
             .onAppear {
                 switch ScreenshotScene.current {
-                case .mapcard where newDesign: picked = restaurants.rankedRegulars().first
+                case .mapcard where newDesign: picked = restaurants.topRegular
                 case .settings: showSettings = true
-                case .visit: stamping = restaurants.rankedRegulars().first
+                case .visit: stamping = restaurants.topRegular
                 case .addform, .tidy:
                     let item = MKMapItem(placemark: MKPlacemark(coordinate: CLLocationCoordinate2D(latitude: 37.5446, longitude: 127.0557)))
                     item.name = "Sample Bistro"
@@ -540,7 +540,7 @@ struct MapView: View {
             }
             .onReceive(NotificationCenter.default.publisher(for: ScreenshotDemo.step)) { note in
                 switch note.object as? String {
-                case "stamp": stamping = restaurants.rankedRegulars().first
+                case "stamp": stamping = restaurants.topRegular
                 case "unstamp": stamping = nil
                 default: break
                 }
@@ -1117,12 +1117,13 @@ struct RestaurantPinView: View {
         .accessibleTap(onTap)
         .accessibilityLabel(Text(verbatim: restaurant.name))
         .accessibilityAddTraits(isFocused ? .isSelected : [])
-        .accessibilityValue(rank.map { Text("나의 미슐랭 \($0)위") } ?? Text("저장한 식당"))
+        .accessibilityValue(rank.map { Text(verbatim: restaurant.michelinTitle(rank: $0)) } ?? Text("저장한 식당"))
     }
 
     private var pin: some View {
         // 지도 핀도 도장이다 (→ VisitStamp.swift). 숫자는 다녀온 횟수(한 번은 체크), 별은 인생 맛집, 빈 테는 가볼 곳.
         VisitStamp(restaurant: restaurant, size: 40)
+            .overlay(alignment: .bottomLeading) { PlaceKindMark(kind: restaurant.placeKind, size: 40) }
             .overlay { if isFocused { Circle().strokeBorder(.ink, lineWidth: 3).padding(-4) } }
             .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
             .scaleEffect(isFocused ? 1.2 : 1)
@@ -1214,7 +1215,7 @@ extension Restaurant {
         if regular.days > 1 {
             parts.append(String(localized: "도장 \(regular.days)개", comment: "Number of stamps (visits on different days) at a restaurant"))
         }
-        if let rank { parts.append(String(localized: "나의 미슐랭 \(rank)위")) }
+        if let rank { parts.append(michelinTitle(rank: rank)) }
         return parts.joined(separator: " · ")
     }
 
