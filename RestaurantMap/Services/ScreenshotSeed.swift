@@ -22,6 +22,8 @@ enum ScreenshotScene: String {
     case demo
     /// 여정 탭의 맛집 카드첩 확인용: 최근 방문 몇 곳에 사진을 붙이고 여정 탭을 연다
     case journey
+    /// 함께한 사람으로 보기 확인용: 지도에서 첫 이름을 골라 둔다 (`-leeo.preview.companions.map YES` 와 함께)
+    case companions
 
     static var current: ScreenshotScene? {
         UserDefaults.standard.string(forKey: "screenshotScene").flatMap(Self.init(rawValue:))
@@ -29,7 +31,7 @@ enum ScreenshotScene: String {
 
     var tab: Int {
         switch self {
-        case .map, .mapcard, .settings, .paywall, .visit, .demo, .addform, .tidy: 0
+        case .map, .mapcard, .settings, .paywall, .visit, .demo, .addform, .tidy, .companions: 0
         // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
         // 새 디자인을 켜지 않았으면 단골 후기는 제 탭에 있다
         case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
@@ -53,6 +55,7 @@ enum ScreenshotSeed {
 
         let names = Self.names(for: Locale.preferredLanguages.first ?? "en")
         let cats = FoodCategoryRepository.builtInCategories
+        let friends = (Locale.preferredLanguages.first ?? "en").hasPrefix("ko") ? ["지은", "민수"] : ["Anna", "Leo"]
         // 미리보기 영상은 찍는 날과 상관없이 같은 날짜가 보이게 기준을 박아 둔다
         let base = ScreenshotScene.current == .demo ? ScreenshotDemo.today : Date.now
         let day: (Int) -> Date = { Calendar.current.date(byAdding: .day, value: -$0, to: base)! }
@@ -78,6 +81,8 @@ enum ScreenshotSeed {
             context.insert(r)
             for v in 0..<count {
                 let visit = Visit(restaurant: r, visitDate: day(5 + i * 9 + v * 30), rating: rating)
+                // 함께한 사람: 지도에서 누구와 간 곳 보기를 확인할 수 있게 — 셋에 하나는 혼자 간 날
+                visit.companions = [[friends[0]], friends, []][(i + v) % 3]
                 // 100점 점수: 맨 위 카드(내 이름을 건 맛집)에 1위가 보이게
                 if i < 6 { visit.score = [96, 93, 91, 84, 88, 90][i] + [0, 1, -1][v % 3] }
                 if i < 6 { // 단골집: 상세 화면에 미식 기준이 보이게

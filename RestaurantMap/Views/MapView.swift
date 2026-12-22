@@ -149,6 +149,18 @@ struct MapView: View {
     /// 지도에서 고른 것: 애플 지도가 그려 둔 식당 · 카페 표시(MapFeature)를 누르면 여기로 온다.
     @State private var mapSelection: MapSelection<MKMapItem>?
     @State private var showSavedOnly = false
+    /// 함께한 사람으로 보기 — 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 메뉴에도 지도에도 나오지 않는다.
+    @AppStorage(LeeoPreview.key("companions.map")) private var companionPreview = false
+    /// 고른 사람. 그 사람과 간 집만 지도에 남긴다 (→ CompanionFilter).
+    @State private var pickedCompanion: CompanionFilter?
+    /// 메뉴에 올릴 이름 · 혼자 간 집이 있는지. 화면이 뜰 때와 방문을 적고 돌아올 때 다시 센다.
+    @State private var companionNames: [String] = []
+    @State private var hasSoloPlaces = false
+    @State private var purchases = Purchases.shared
+    @State private var paywallFeature: RestaurantFeature?
+    private var companionFilter: CompanionFilter? { companionPreview ? pickedCompanion : nil }
+    /// 내 식당만 남길 때 — 주변 · 검증된 식당 핀을 치운다.
+    private var hidesOtherPlaces: Bool { showSavedOnly || companionFilter != nil }
     /// 불러온 도시의 검증된 식당 (→ FamousStore). 지도가 도시 가까이 가면 그 도시를 내려받는다.
     @State private var famous = FamousStore.shared
     @State private var openedFamous: FamousPlace?
@@ -173,7 +185,7 @@ struct MapView: View {
     /// 지도에 세울 검증된 식당 — 지금 보는 영역 안, 좌표가 있고 아직 저장하지 않은 집을 가운데에서 가까운 순으로.
     /// 나라가 다 보이게 줄였을 때는 세우지 않는다.
     private var famousPins: [FamousPlace] {
-        guard showFamous, !showSavedOnly, let region = mapRegion, region.span.latitudeDelta < 1.2 else { return [] }
+        guard showFamous, !hidesOtherPlaces, let region = mapRegion, region.span.latitudeDelta < 1.2 else { return [] }
         let saved = Set(restaurants.filter { !$0.isGone }.map(\.name))
         let halfLat = region.span.latitudeDelta / 2, halfLon = region.span.longitudeDelta / 2
         func distance(_ c: CLLocationCoordinate2D) -> Double {
@@ -197,7 +209,77 @@ struct MapView: View {
     /// 지도에 세울 저장한 식당. 지워진 식당 · 찍을 수 없는 좌표는 빼고(목록에서는 그대로 보인다),
     /// 한도를 넘으면 지금 보는 곳(없으면 내 위치)에서 가까운 것부터 한도만큼.
     private var savedPins: [Restaurant] {
-        Self.pins(of: restaurants, near: mapRegion?.center ?? locationDelegate.userLocation)
+        let shown = companionFilter.map { filter in restaurants.filter { !$0.isGone && $0.matches(filter) } } ?? restaurants
+        return Self.pins(of: shown, near: mapRegion?.center ?? locationDelegate.userLocation)
+    }
+
+    private func refreshCompanions() {
+        guard companionPreview else { return }
+        companionNames = Array(restaurants.companionNames.prefix(12))
+        hasSoloPlaces = restaurants.contains { !$0.isGone && $0.matches(.solo) }
+    }
+
+    /// 사람을 고르면 그 사람과 간 집이 한눈에 들어오게 지도를 맞춘다. Pro 가 아니면 요금제를 보인다.
+    private func show(_ filter: CompanionFilter?) {
+        guard let filter else {
+            withAnimation(reduceMotion ? nil : .snappy) { pickedCompanion = nil }
+            return
+        }
+        guard purchases.allows(.companionMap) else {
+            paywallFeature = .companionMap
+            return
+        }
+        apply(filter)
+    }
+
+    private func apply(_ filter: CompanionFilter) {
+        let spots = restaurants.filter { !$0.isGone && $0.coordinate.isMappable && $0.matches(filter) }.map(\.coordinate)
+        withAnimation(reduceMotion ? nil : .snappy) {
+            picked = nil
+            pickedCompanion = filter
+            if let region = Self.region(fitting: spots) { position = .region(region) }
+        }
+    }
+
+    /// 좌표를 모두 담는 영역. 한 곳뿐이면 동네 크기로.
+    static func region(fitting spots: [CLLocationCoordinate2D]) -> MKCoordinateRegion? {
+        guard let first = spots.first else { return nil }
+        var minLat = first.latitude, maxLat = first.latitude, minLon = first.longitude, maxLon = first.longitude
+        for spot in spots.dropFirst() {
+            minLat = min(minLat, spot.latitude); maxLat = max(maxLat, spot.latitude)
+            minLon = min(minLon, spot.longitude); maxLon = max(maxLon, spot.longitude)
+        }
+        return MKCoordinateRegion(
+            center: CLLocationCoordinate2D(latitude: (minLat + maxLat) / 2, longitude: (minLon + maxLon) / 2),
+            span: MKCoordinateSpan(latitudeDelta: min(max((maxLat - minLat) * 1.4, 0.02), 170),
+                                   longitudeDelta: min(max((maxLon - minLon) * 1.4, 0.02), 350))
+        )
+    }
+
+    /// 지도 위 이름표 — 누구와 간 곳을 보는 중인지. 누르면 모든 식당으로 돌아간다.
+    private func companionChip(_ filter: CompanionFilter) -> some View {
+        Button {
+            show(nil)
+        } label: {
+            HStack(spacing: 8) {
+                Image(systemName: filter == .solo ? "person.fill" : "person.2.fill")
+                switch filter {
+                case .solo: Text("혼자 간 곳")
+                case .with(let name): Text(verbatim: name)
+                }
+                Image(systemName: "xmark").font(.body.weight(.semibold))
+            }
+            .font(.body.weight(.semibold))
+            .lineLimit(1)
+            .padding(.horizontal, 14)
+            .frame(minHeight: 44)
+            .background(.card, in: Capsule())
+            .foregroundStyle(.ink)
+            .shadow(color: .black.opacity(0.15), radius: 6, y: 2)
+        }
+        .buttonStyle(.plain)
+        .padding(.top, 8)
+        .accessibilityHint(Text("모든 식당 보기"))
     }
 
     static func pins(of restaurants: [Restaurant], near center: CLLocationCoordinate2D?, limit: Int = savedPinLimit) -> [Restaurant] {
@@ -335,6 +417,7 @@ struct MapView: View {
                 } else if let picked, !picked.isGone {
                     PickedRestaurantCard(
                         restaurant: picked,
+                        companions: companionPreview ? picked.companionNames : [],
                         onOpen: { openDetail(picked) },
                         onStamp: { stamping = picked },
                         onClose: { withAnimation(reduceMotion ? nil : .snappy) { self.picked = nil } }
@@ -393,6 +476,33 @@ struct MapView: View {
                             )
                         }
 
+                        // 함께한 사람으로 보기 — 이름을 고르면 그 사람과 간 집만 남는다 (미리 써 보기 · Pro)
+                        if companionPreview, !companionNames.isEmpty {
+                            Menu {
+                                if companionFilter != nil {
+                                    Button { show(nil) } label: { Label("모든 식당 보기", systemImage: "map") }
+                                    Divider()
+                                }
+                                ForEach(companionNames, id: \.self) { name in
+                                    Button { show(.with(name)) } label: {
+                                        if companionFilter == .with(name) {
+                                            Label { Text(verbatim: name) } icon: { Image(systemName: "checkmark") }
+                                        } else {
+                                            Text(verbatim: name)
+                                        }
+                                    }
+                                }
+                                if hasSoloPlaces {
+                                    Divider()
+                                    Button { show(.solo) } label: {
+                                        Label("혼자 간 곳", systemImage: companionFilter == .solo ? "checkmark" : "person.fill")
+                                    }
+                                }
+                            } label: {
+                                Label("함께한 사람으로 보기", systemImage: "person.2.fill")
+                            }
+                        }
+
                         // 검증된 식당 핀 보기 토글
                         Button {
                             showFamous.toggle()
@@ -418,8 +528,16 @@ struct MapView: View {
                 }
             }
             .safeAreaInset(edge: .top) {
-                if showSearch { searchField }
+                VStack(spacing: 0) {
+                    if showSearch { searchField }
+                    if let companionFilter { companionChip(companionFilter) }
+                }
             }
+            .onAppear(perform: refreshCompanions)
+            .onChange(of: companionPreview) { refreshCompanions() }
+            .onChange(of: stamping == nil) { refreshCompanions() }
+            .onChange(of: showingDetail) { refreshCompanions() }
+            .paywall(for: $paywallFeature)
             // 여정 화면의 '기록하기' — 검색 칸을 열어 다녀온 곳부터 찾게 한다
             .onChange(of: RestaurantRouter.shared.wantsSearch, initial: true) { _, wants in
                 guard wants else { return }
@@ -529,6 +647,10 @@ struct MapView: View {
                 case .mapcard where newDesign: picked = restaurants.topRegular
                 case .settings: showSettings = true
                 case .visit: stamping = restaurants.topRegular
+                case .companions:
+                    refreshCompanions()
+                    // 요금제와 상관없이 걸러진 지도를 본다 — 페이월은 메뉴에서 고를 때 뜬다
+                    if let name = companionNames.last { apply(.with(name)) }
                 case .addform, .tidy:
                     let item = MKMapItem(placemark: MKPlacemark(coordinate: CLLocationCoordinate2D(latitude: 37.5446, longitude: 127.0557)))
                     item.name = "Sample Bistro"
@@ -589,7 +711,7 @@ struct MapView: View {
             }
 
             // 주변 POI 마커 표시 (저장된 식당만 보기가 꺼져있을 때만)
-            if !showSavedOnly {
+            if !hidesOtherPlaces {
                 // 카카오 검색 결과 마커 (파란색 - 우선 표시)
                 if isUsingKakaoSearch {
                     ForEach(kakaoSearchResults.filter(\.coordinate.isMappable)) { place in
@@ -1139,6 +1261,8 @@ struct RestaurantPinView: View {
 /// 핀을 누르면 아래에 뜨는 카드: 도장 · 이름 · 한 줄 · "오늘 다녀왔어요 · 도장 찍기". 카드를 누르면 자세히.
 struct PickedRestaurantCard: View {
     let restaurant: Restaurant
+    /// 이 집에 함께 간 사람 (함께한 사람으로 보기를 켰을 때만).
+    var companions: [String] = []
     let onOpen: () -> Void
     let onStamp: () -> Void
     let onClose: () -> Void
@@ -1154,6 +1278,16 @@ struct PickedRestaurantCard: View {
                             .foregroundStyle(.ink)
                             .fixedSize(horizontal: false, vertical: true)
                         StampSummaryLine(restaurant: restaurant)
+                        if !companions.isEmpty {
+                            Label {
+                                Text(verbatim: companions.formatted(.list(type: .and)))
+                            } icon: {
+                                Image(systemName: "person.2.fill")
+                            }
+                            .font(.body)
+                            .foregroundStyle(.stampText)
+                            .lineLimit(2)
+                        }
                     }
                     Spacer(minLength: 0)
                 }

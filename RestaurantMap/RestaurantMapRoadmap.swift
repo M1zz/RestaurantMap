@@ -19,6 +19,12 @@ extension RestaurantMapSpec {
     static var roadmap: [LeeoRoadmapItem] {[
         // 새 디자인(도장첩) 미리 써 보기 — 켠 사람만 새 화면을 본다. 모두에게 내는 배포에서 이 줄을 지운다.
         .newDesign(),
+        // 기능 미리 써 보기 — 켠 사람만 지도 메뉴에서 본다. 정식으로 낼 때 스위치를 걷어 내고 .shipped 로 (Pro).
+        // 2026-12-22 중국어 의견: "나 혼자, 그리고 사랑하는 사람과 먹은 식사를 지도에서 보면 추억이 된다".
+        .init(id: "companions.map", status: .building,
+              title: NSLocalizedString("지도에서 누구와 간 곳 보기", comment: "Roadmap item: filter the map by the person I dined with"),
+              detail: NSLocalizedString("이름을 고르면 그 사람과 간 집만 지도에 남아요. 혼자 간 집도 따로 볼 수 있어요.", comment: "Roadmap item detail and paywall note: filter the map by dining companion"),
+              preview: true),
         // MARK: 다음 업데이트에 들어가요
         .init(id: "signature.clip", status: .building,
               title: NSLocalizedString("친구에게 링크로 내 맛집 보내기", comment: "Roadmap item: send my top restaurants to a friend as a link that opens an App Clip"),

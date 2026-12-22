@@ -94,6 +94,7 @@
 		AD5DD7478A564E4BCEFD6FFC /* PlaceHours.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */; };
 		ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD344414C33E6D2075E459E /* VisitScore.swift */; };
 		ADD3444150C1A5E0BEEF0001 /* PlaceKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD3444150C1A5E0BEEF0001 /* PlaceKind.swift */; };
+		C0FA17E250C1A5E0BEEF0002 /* CompanionFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FA17E250C1A5E0BEEF0001 /* CompanionFilter.swift */; };
 		AFE22B8104453254834546F0 /* FriendPicksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98E71E1D33081504D4AA5CFD /* FriendPicksView.swift */; };
 		B50D07424B3FECD2425F4D43 /* PlaceGuess.swift in Sources */ = {isa = PBXBuildFile; fileRef = E59E1A4DF328326666452DFE /* PlaceGuess.swift */; };
 		B60294BB536A0E5F624240AC /* AddCustomCategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 130C9D405E83F0E949E172F4 /* AddCustomCategoryView.swift */; };
@@ -272,6 +273,7 @@
 		AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHours.swift; sourceTree = "<group>"; };
 		ACD344414C33E6D2075E459E /* VisitScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitScore.swift; sourceTree = "<group>"; };
 		ACD3444150C1A5E0BEEF0001 /* PlaceKind.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceKind.swift; sourceTree = "<group>"; };
+		C0FA17E250C1A5E0BEEF0001 /* CompanionFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionFilter.swift; sourceTree = "<group>"; };
 		B7E0A1D2C3F4000000000002 /* RestaurantMapWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RestaurantMapWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B7E0A1D2C3F400000000000D /* WishShelf.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WishShelf.swift; sourceTree = "<group>"; };
 		B7E0A1D2C3F4000000000010 /* WishReminder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WishReminder.swift; sourceTree = "<group>"; };
@@ -465,6 +467,7 @@
 			children = (
 				ACD344414C33E6D2075E459E /* VisitScore.swift */,
 				ACD3444150C1A5E0BEEF0001 /* PlaceKind.swift */,
+				C0FA17E250C1A5E0BEEF0001 /* CompanionFilter.swift */,
 				1A000004 /* Restaurant.swift */,
 				AACEAE8A2084D47ED45E0A3D /* RegularReview.swift */,
 				AA483B68ED8D13FB601C3544 /* Gourmet.swift */,
@@ -898,6 +901,7 @@
 				AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */,
 				ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */,
 				ADD3444150C1A5E0BEEF0001 /* PlaceKind.swift in Sources */,
+				C0FA17E250C1A5E0BEEF0002 /* CompanionFilter.swift in Sources */,
 				1A000007 /* MapView.swift in Sources */,
 				1A000009 /* RestaurantListView.swift in Sources */,
 				1A00000B /* AddRestaurantView.swift in Sources */,
@@ -1602,7 +1606,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.95.0;
+				minimumVersion = 3.95.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
