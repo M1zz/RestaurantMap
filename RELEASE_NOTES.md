@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+링크로 친구에게 내 맛집 목록을 보내요
+식당, 카페, 디저트 순위를 따로 매겨요
+Pro에서 누구와 간 곳인지 지도로 미리 써 보세요
+공유 창 맨 앞에 두는 법을 설정에서 알려 드려요
+
+### App Store (en)
+
+Send friends your list of favorite places by link
+Restaurants, cafes and desserts are ranked apart
+Try a map of who you went with, a Pro preview
+Settings shows how to put us first when sharing
+
+### App Store (en-GB)
+
+Send friends your list of favourite places by link
+Restaurants, cafés and desserts are ranked apart
+Try a map of who you went with, a Pro preview
+Settings shows how to put us first when sharing
+
+### App Store (ja)
+
+お気に入りの店のリストをリンクで友だちに送れます
+レストラン、カフェ、スイーツを別々に順位付け
+誰と行ったかを地図で見る機能をProで先行体験
+共有画面の先頭に置く方法を設定で案内します
+
+### App Store (zh-Hans)
+
+用链接把你的美食清单发给朋友
+餐厅、咖啡馆和甜品分开排名
+Pro 可抢先试用：在地图上看和谁去过
+设置里会教你把本应用排在分享面板最前
+
+### App Store (zh-Hant)
+
+用連結把你的美食清單傳給朋友
+餐廳、咖啡館和甜點分開排名
+Pro 可搶先試用：在地圖上看和誰去過
+設定裡會教你把本 App 排在分享面板最前面
+
+### App Store (Russian)
+
+Отправьте друзьям список любимых мест по ссылке
+Рестораны, кафе и десерты теперь в разных рейтингах
+Карта «с кем я был»: ранний доступ в Pro
+В настройках: как поднять нас в меню «Поделиться»
+
+### App Store (Spanish)
+
+Envía a tus amigos tu lista de sitios por enlace
+Restaurantes, cafés y postres con ranking propio
+Prueba con Pro el mapa de con quién fuiste
+En Ajustes: cómo ponernos primero al compartir
+
+### App Store (German)
+
+Schick Freunden deine Lieblingslokale per Link
+Restaurants, Cafés und Desserts getrennt gereiht
+Vorab in Pro: Karte, mit wem du dort warst
+So stehen wir beim Teilen ganz vorn: Einstellungen
+
+### App Store (French)
+
+Envoyez votre liste de bonnes adresses par lien
+Restaurants, cafés et desserts classés à part
+En avant-première Pro : la carte de qui était là
+Réglages : comment nous placer en tête du partage
+
+### App Store (Italian)
+
+Invia agli amici i tuoi posti preferiti con un link
+Ristoranti, caffè e dolci in classifiche separate
+In anteprima Pro: la mappa di chi era con te
+In Impostazioni: come metterci primi in Condividi
+
+### App Store (pt-BR)
+
+Envie sua lista de lugares favoritos por link
+Restaurantes, cafés e doces em rankings separados
+Prévia no Pro: o mapa de com quem você foi
+Nos Ajustes: como nos deixar em 1º ao compartilhar
+
+### App Store (Thai)
+
+ส่งรายชื่อร้านโปรดให้เพื่อนด้วยลิงก์
+จัดอันดับร้านอาหาร คาเฟ่ และของหวานแยกกัน
+ลองก่อนใน Pro: แผนที่ว่าไปกับใครมา
+การตั้งค่าบอกวิธีวางแอปไว้หน้าสุดตอนแชร์
+
+### App Store (Vietnamese)
+
+Gửi bạn bè danh sách quán ruột qua liên kết
+Quán ăn, cà phê và món ngọt xếp hạng riêng
+Dùng thử sớm trong Pro: bản đồ đã đi cùng ai
+Cài đặt chỉ cách đưa ứng dụng lên đầu khi chia sẻ
+
+### App Store (Czech)
+
+Pošlete přátelům seznam oblíbených míst odkazem
+Restaurace, kavárny a dezerty mají vlastní pořadí
+Předběžně v Pro: mapa, s kým jste kde byli
+Nastavení poradí, jak nás mít při sdílení první
+
+### App Store (Danish)
+
+Send venner din liste over yndlingssteder via link
+Restauranter, caféer og desserter rangeres hver for sig
+Prøv tidligt i Pro: kort over, hvem du var med
+Indstillinger viser, hvordan vi kommer først i Del
+
+### App Store (Greek)
+
+Στείλε τη λίστα με τα στέκια σου με σύνδεσμο
+Εστιατόρια, καφέ και γλυκά με δική τους κατάταξη
+Δοκίμασε στο Pro: χάρτης με ποιον πήγες πού
+Οι Ρυθμίσεις δείχνουν πώς να μας βάλεις πρώτους
+
+### App Store (Finnish)
+
+Lähetä suosikkipaikkojesi lista linkillä
+Ravintolat, kahvilat ja jälkiruoat omina listoinaan
+Kokeile Prossa ennakkoon: kartta seuralaisista
+Asetukset kertovat, miten nousemme jaossa kärkeen
+
+### App Store (Indonesian)
+
+Kirim daftar tempat favoritmu lewat tautan
+Restoran, kafe, dan dessert punya peringkat sendiri
+Coba lebih awal di Pro: peta dengan siapa kamu pergi
+Pengaturan memandu agar kami muncul pertama saat berbagi
+
+### App Store (Norwegian Bokmål)
+
+Send venner listen over favorittsteder via lenke
+Restauranter, kafeer og desserter rangeres hver for seg
+Prøv tidlig i Pro: kart over hvem du var med
+Innstillinger viser hvordan vi kommer først i Del
+
+### App Store (Dutch)
+
+Stuur vrienden je lijst met favoriete plekken
+Restaurants, cafés en desserts apart gerangschikt
+Probeer alvast in Pro: kaart van met wie je ging
+Instellingen toont hoe je ons vooraan zet bij delen
+
+### App Store (Polish)
+
+Wyślij znajomym listę ulubionych miejsc linkiem
+Restauracje, kawiarnie i desery w osobnych rankingach
+Wypróbuj w Pro: mapa, z kim gdzie byłeś
+Ustawienia pokażą, jak dać nas na początek listy
+
+### App Store (Swedish)
+
+Skicka din lista med favoritställen via länk
+Restauranger, kaféer och desserter rankas var för sig
+Prova tidigt i Pro: karta över vem du var med
+Inställningar visar hur vi hamnar först i Dela
+
+### App Store (Turkish)
+
+Sevdiğiniz yerleri arkadaşlarınıza bağlantıyla yollayın
+Restoran, kafe ve tatlılar ayrı ayrı sıralanır
+Pro'da önden deneyin: kiminle gittiğinizin haritası
+Paylaşırken başa almanın yolu Ayarlar'da
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
