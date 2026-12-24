@@ -625,3 +625,51 @@ struct LockedLabel: View {
         }
     }
 }
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension RestaurantFeature {
+    /// 페이월 카드와 회원 카드 화면이 함께 읽는 이름.
+    var title: String {
+        switch self {
+        case .restaurants: String(localized: "식당 무제한")
+        case .customCategory: String(localized: "음식 종류 직접 추가")
+        case .tasteProfile: String(localized: "기록이 말하는 취향")
+        case .gourmetSummary: String(localized: "미식 총평")
+        case .regularCard: String(localized: "단골 카드")
+        case .avoid: String(localized: "안 갈 곳 표시")
+        case .visitReminder: String(localized: "다녀온 뒤 기록 알림")
+        case .backup: String(localized: "iCloud 백업 · 복구")
+        case .countryPicks: String(localized: "나라별로 가볼 만한 곳")
+        case .placeCard: String(localized: "맛집 카드 공유")
+        case .companionMap: String(localized: "함께한 사람으로 보기")
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .restaurants: "mappin.and.ellipse"
+        case .customCategory: "plus.square.on.square"
+        case .tasteProfile: "sparkles"
+        case .gourmetSummary: "leaf"
+        case .regularCard: "heart.circle"
+        case .avoid: "hand.thumbsdown"
+        case .visitReminder: "bell.badge"
+        case .backup: "icloud"
+        case .countryPicks: "globe.asia.australia"
+        case .placeCard: "square.and.arrow.up"
+        case .companionMap: "person.2"
+        }
+    }
+}
+
+extension RestaurantTier {
+    /// 무료면 nil. 새로 열린 것부터, 아래 칸에서 열린 것까지 적는다.
+    var plan: LeeoPlan? {
+        guard self > .free else { return nil }
+        return LeeoPlan(id: self == .pro ? "pro" : "plus", name: self == .pro ? "Pro" : "Plus",
+                        features: RestaurantFeature.allCases.filter { $0.tier <= self }
+                            .sorted { $0.tier > $1.tier }
+                            .map { .init(icon: $0.systemImage, title: $0.title) })
+    }
+}

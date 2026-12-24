@@ -272,21 +272,29 @@ struct SettingsView: View {
     /// 요금제와 응원 - 설정 맨 위 한 칸. 요금제 · 내 회원 카드 · 응원 · 선물, 복원은 칸 끝에 둔다.
     private var plansSection: some View {
         Section {
-            if purchases.tier == .pro {
-                Label {
-                    Text(String(localized: "\(RestaurantTier.pro.title) 사용 중"))
-                } icon: {
-                    Image(systemName: "checkmark.seal.fill").foregroundStyle(.stampText)
+            // 산 사람은 지금 요금제 줄을 눌러 내 회원 카드로 들어간다
+            if let plan = purchases.tier.plan {
+                LeeoPlanLink<RestaurantMapSpec>(plan) {
+                    Label {
+                        Text(String(localized: "\(purchases.tier.title) 사용 중"))
+                    } icon: {
+                        Image(systemName: "checkmark.seal.fill").foregroundStyle(.stampText)
+                    }
+                } plans: {
+                    PaywallView()
                 }
-            } else {
+            }
+            if purchases.tier < .pro {
                 Button {
                     showsPaywall = true
                 } label: {
                     VStack(alignment: .leading, spacing: 2) {
                         Text(purchases.tier == .plus ? RestaurantTier.pro.title : String(localized: "인생 맛집 Plus · Pro"))
                             .font(.body.weight(.semibold))
-                        Text(statusLine)
-                            .foregroundStyle(.secondary)
+                        if purchases.tier == .free {
+                            Text(statusLine)
+                                .foregroundStyle(.secondary)
+                        }
                     }
                 }
             }
@@ -297,8 +305,6 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
-            // 내 회원 카드 - 요금제 · 응원 중 높은 쪽의 등급. 등급이 있을 때만 선다.
-            LeeoMemberCardRow<RestaurantMapSpec>()
             LeeoTipJarLink<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar)
             if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
                 GiftLink(first: first, last: last, gifts: purchases.store.gifts)
@@ -319,9 +325,7 @@ struct SettingsView: View {
     /// 지금 칸을 한 줄로. 아직 App Store 에 묻는 중이면 '무료'라고 단정하지 않는다.
     private var statusLine: String {
         guard purchases.isKnown else { return String(localized: "확인 중…") }
-        return purchases.tier == .plus
-            ? String(localized: "\(RestaurantTier.plus.title) 사용 중")
-            : String(localized: "식당 무제한, 다녀온 뒤 기록 알림, iCloud 백업")
+        return String(localized: "식당 무제한, 다녀온 뒤 기록 알림, iCloud 백업")
     }
 
     // MARK: - 다녀온 뒤 기록 알림 (Pro)
