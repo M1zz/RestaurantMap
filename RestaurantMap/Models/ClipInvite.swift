@@ -14,12 +14,18 @@ struct ClipInvite: Equatable, Identifiable {
     struct Place: Equatable, Identifiable {
         var name: String
         var category: String
-        /// 평균 점수, 100점 만점 (반올림).
+        /// 평균 점수, 100점 만점 (반올림). 0 은 아직 매기지 않은 것.
         var score: Int
         var latitude: Double
         var longitude: Double
 
         var id: String { "\(name)|\(latitude)|\(longitude)" }
+
+        /// '가볼 곳' 보관함에 넣을 모양 — 앱이 꺼내 식당으로 만든다 (→ ShareInboxReceiver).
+        var shared: SharedPlace {
+            SharedPlace(name: name, address: "", phone: "", category: category, categoryHints: [category],
+                        latitude: latitude, longitude: longitude, link: "", fromFriend: true)
+        }
     }
 
     /// "레오의 맛집" — 보낸 사람이 보던 제목 그대로. 없으면 nil.

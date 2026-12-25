@@ -740,6 +740,16 @@ extension ClipInvite {
         self.init(title: title, kind: picks.first?.placeKind.rawValue ?? "meal", places: places)
         if self.places.isEmpty { return nil }
     }
+
+    /// 식당 한 곳. 점수를 매기지 않은 집도 보낼 수 있다(0점은 화면에 적지 않는다). 좌표가 없으면 nil.
+    init?(place restaurant: Restaurant) {
+        self.init(title: nil, kind: restaurant.placeKind.rawValue, places: [
+            Place(name: restaurant.name, category: restaurant.foodCategory.localizedName,
+                  score: Int((restaurant.averageScore ?? 0).rounded()),
+                  latitude: restaurant.latitude, longitude: restaurant.longitude),
+        ])
+        if self.places.isEmpty { return nil }
+    }
 }
 
 // MARK: - 단골 인정 표시

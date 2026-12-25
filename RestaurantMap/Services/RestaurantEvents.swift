@@ -13,7 +13,12 @@ import LeeoKit
 enum RestaurantEvents {
 
     enum Source: String {
-        case manual, map, famous, share, photos, google
+        case manual, map, famous, share, friend, photos, google
+    }
+
+    /// 친구가 보낸 링크로 앱이 열렸다 — 공유가 사람을 데려오는지 본다. `fromClip` 은 앱 클립에서 보고 앱을 새로 받은 사람.
+    static func friendLinkOpened(fromClip: Bool) {
+        LeeoAnalyticsCenter.track(.custom(name: "friend_link_opened:\(fromClip ? "clip" : "app")", parameters: [:]))
     }
 
     static func saved(from source: Source) {

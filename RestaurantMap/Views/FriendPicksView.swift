@@ -12,6 +12,11 @@ import SwiftUI
 
 struct FriendPicksView: View {
     let invite: ClipInvite
+    /// 이미 내 식당에 있는 곳. 앱 클립은 저장소를 열지 않아 모른다.
+    var isMine: (ClipInvite.Place) -> Bool = { _ in false }
+    /// '가볼 곳' 에 담은 뒤 — 앱 클립은 여기서 앱 받기를 띄운다.
+    var onSave: () -> Void = {}
+    @State private var savedIDs: Set<String> = []
 
     var body: some View {
         List {
@@ -32,6 +37,7 @@ struct FriendPicksView: View {
                     Button { open(place) } label: { row(place, rank: index + 1) }
                         .buttonStyle(.plain)
                         .accessibilityHint(Text("Apple 지도에서 열기"))
+                    saveButton(place)
                 }
             } header: {
                 Label { Text(verbatim: kindTitle) } icon: { Image(systemName: kindSymbol) }
@@ -40,13 +46,29 @@ struct FriendPicksView: View {
         .navigationTitle(invite.title.map { Text(verbatim: $0) } ?? Text("친구의 맛집"))
     }
 
+    @ViewBuilder
+    private func saveButton(_ place: ClipInvite.Place) -> some View {
+        if savedIDs.contains(place.id) || isMine(place) {
+            Label("가볼 곳에 담았어요.", systemImage: "checkmark").foregroundStyle(.secondary)
+        } else {
+            Button("가볼 곳에 담기", systemImage: "plus") {
+                ShareInbox.add(place.shared)
+                savedIDs.insert(place.id)
+                onSave()
+            }
+        }
+    }
+
     private func row(_ place: ClipInvite.Place, rank: Int) -> some View {
         HStack(spacing: 12) {
-            Text(verbatim: "\(rank)")
-                .font(.headline.monospacedDigit())
-                .foregroundStyle(.white)
-                .frame(width: 34, height: 34)
-                .background(rank <= 3 ? Color.stamp : Color.subInk, in: Circle())
+            // 한 곳만 보냈으면 순위가 아니다.
+            if invite.places.count > 1 {
+                Text(verbatim: "\(rank)")
+                    .font(.headline.monospacedDigit())
+                    .foregroundStyle(.white)
+                    .frame(width: 34, height: 34)
+                    .background(rank <= 3 ? Color.stamp : Color.subInk, in: Circle())
+            }
             VStack(alignment: .leading, spacing: 2) {
                 Text(verbatim: place.name).font(.headline)
                 if !place.category.isEmpty {
@@ -54,8 +76,10 @@ struct FriendPicksView: View {
                 }
             }
             Spacer()
-            Text("\(place.score)점")
-                .font(.title3.weight(.bold).monospacedDigit())
+            if place.score > 0 {
+                Text("\(place.score)점")
+                    .font(.title3.weight(.bold).monospacedDigit())
+            }
             Image(systemName: "map").foregroundStyle(.secondary).accessibilityHidden(true)
         }
         .contentShape(Rectangle())

@@ -17,6 +17,8 @@ struct RestaurantMapApp: App {
     @State private var purchases = Purchases.shared
     /// 친구가 링크로 보낸 내 이름을 건 맛집 (→ ClipInvite.swift)
     @State private var friendPicks: ClipInvite?
+    /// 첫 실행 안내를 마쳤나 (→ WelcomeView). 안내가 떠 있는 동안에는 친구 맛집 시트가 못 뜬다.
+    @AppStorage("welcome.regulars.seen") private var welcomeSeen = false
 
     init() {
         // LeeoKit — 백업 금고(예약된 복원 · 업데이트 직전 백업) · 사용량 기록 · 크래시 진단 · 익명 사용 통계 (FeedbackHub).
@@ -217,21 +219,19 @@ struct RestaurantMapApp: App {
             // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
             .leeoFeedbackReplyNotice(RestaurantMapSpec.self)
             // 인스타 · 블로그 · 지도 앱에서 공유로 담은 식당을 '가볼 곳' 에 넣는다 (→ ShareInboxReceiver)
-            .shareInbox()
+            .shareInbox(friendPicks: $friendPicks)
             // 친구가 보낸 맛집 링크 — 앱이 깔려 있으면 앱 클립 대신 여기로 온다. 앱 클립에서 보고 앱을 깔았으면 처음 열 때 꺼낸다.
             .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
-                if let invite = ClipInvite(url: activity.webpageURL) { friendPicks = invite }
+                guard let invite = ClipInvite(url: activity.webpageURL) else { return }
+                guard welcomeSeen else { return invite.keepForApp() }
+                friendPicks = invite
+                RestaurantEvents.friendLinkOpened(fromClip: false)
             }
-            .task { if friendPicks == nil { friendPicks = ClipInvite.takeFromClip() } }
-            .sheet(item: $friendPicks) { invite in
-                NavigationStack {
-                    FriendPicksView(invite: invite)
-                        .toolbar {
-                            ToolbarItem(placement: .cancellationAction) {
-                                Button("닫기") { friendPicks = nil }
-                            }
-                        }
-                }
+            // 처음 깐 사람은 첫 실행 안내를 마친 뒤에 꺼낸다 — 먼저 꺼내면 안내에 가려 사라진다.
+            .task(id: welcomeSeen) {
+                guard welcomeSeen, friendPicks == nil, let invite = ClipInvite.takeFromClip() else { return }
+                friendPicks = invite
+                RestaurantEvents.friendLinkOpened(fromClip: true)
             }
             // Spotlight 에 싣는 식당을 지금 것에 맞춘다. 열 때 한 번, 뒤로 보낼 때마다.
             .task { await RestaurantLibrary.reindex(container) }

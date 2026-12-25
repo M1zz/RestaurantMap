@@ -13,10 +13,14 @@ import CoreLocation
 
 extension View {
     /// 공유로 담은 식당을 받아 넣는다. 앱의 맨 바깥 화면에 붙인다.
-    func shareInbox() -> some View { modifier(ShareInboxReceiver()) }
+    /// 친구가 보낸 맛집 시트도 여기서 띄운다 — 거기서 담은 곳은 시트를 닫을 때 같은 길로 들어온다.
+    func shareInbox(friendPicks: Binding<ClipInvite?>) -> some View {
+        modifier(ShareInboxReceiver(friendPicks: friendPicks))
+    }
 }
 
 private struct ShareInboxReceiver: ViewModifier {
+    @Binding var friendPicks: ClipInvite?
     @Environment(\.modelContext) private var modelContext
     @Environment(\.scenePhase) private var scenePhase
     @State private var purchases = Purchases.shared
@@ -30,6 +34,9 @@ private struct ShareInboxReceiver: ViewModifier {
             .onChange(of: scenePhase) { _, phase in
                 if phase == .active { receive() }
             }
+            .sheet(item: $friendPicks, onDismiss: receive) { invite in
+                FriendPicksSheet(invite: invite)
+            }
             .sheet(item: $paywallFeature, onDismiss: receive) { feature in
                 PaywallView(highlight: feature)
             }
@@ -37,18 +44,18 @@ private struct ShareInboxReceiver: ViewModifier {
 
     private func receive() {
         let inbox = ShareInbox.items
-        guard !inbox.isEmpty, paywallFeature == nil else { return }
+        guard !inbox.isEmpty, paywallFeature == nil, friendPicks == nil else { return }
         let saved = (try? modelContext.fetch(FetchDescriptor<Restaurant>())) ?? []
         var count = saved.count
         var done: [SharedPlace] = []
-        var addedNew = false
+        var sources: [RestaurantEvents.Source] = []
         for place in inbox {
             if let existing = saved.first(where: { $0.isSame(as: place) }) {
                 if existing.sourceLink.isEmpty { existing.sourceLink = place.link }
             } else if purchases.canAddRestaurant(having: count) {
                 modelContext.insert(Restaurant(shared: place))
                 count += 1
-                addedNew = true
+                sources.append(place.fromFriend == true ? .friend : .share)
             } else {
                 continue
             }
@@ -56,12 +63,34 @@ private struct ShareInboxReceiver: ViewModifier {
         }
 
         modelContext.saveNow()
-        if addedNew { RestaurantEvents.saved(from: .share) }
+        for source in Set(sources) { RestaurantEvents.saved(from: source) }
         ShareInbox.remove(done)
         if done.count < inbox.count, !askedToUpgrade {
             askedToUpgrade = true
             paywallFeature = .restaurants
         }
+    }
+}
+
+/// 친구가 보낸 맛집을 앱 안에서 보는 시트. 이미 가진 집은 담은 것으로 보인다.
+private struct FriendPicksSheet: View {
+    let invite: ClipInvite
+    @Environment(\.dismiss) private var dismiss
+    @Query private var restaurants: [Restaurant]
+
+    var body: some View {
+        NavigationStack {
+            FriendPicksView(invite: invite, isMine: { place in
+                ShareInbox.items.contains { $0.name == place.name && $0.latitude == place.latitude }
+                    || restaurants.contains { $0.isSame(as: place.shared) }
+            })
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("닫기") { dismiss() }
+                }
+            }
+        }
+        .platformSheet()
     }
 }
 

@@ -24,6 +24,8 @@ struct SharedPlace: Codable, Equatable {
     /// 보고 저장한 글 · 영상의 주소
     var link: String
     var savedAt: Date = .now
+    /// 친구가 보낸 링크에서 담았으면 true (→ ClipInvite). 옛 보관함에는 없는 칸이라 옵셔널.
+    var fromFriend: Bool?
 }
 
 /// 앱 그룹에 둔 보관함. 확장이 넣고 앱이 꺼낸다.

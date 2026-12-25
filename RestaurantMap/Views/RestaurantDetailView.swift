@@ -80,10 +80,18 @@ struct RestaurantDetailView: View {
                     }
                 }
                 ToolbarItem(placement: .primaryAction) {
-                    Button {
-                        if purchases.allows(.placeCard) { showingPlaceCard = true } else { paywallFeature = .placeCard }
+                    Menu {
+                        // 앱 없이 지도로 열리는 링크 (→ ClipInvite.swift). 위치를 모르는 집은 보낼 수 없다.
+                        if let invite = ClipInvite(place: restaurant) {
+                            ShareLink(item: invite.url, message: Text(verbatim: restaurant.name)) {
+                                Label("친구에게 보내기", systemImage: "paperplane")
+                            }
+                        }
+                        Button("맛집 카드", systemImage: "photo") {
+                            if purchases.allows(.placeCard) { showingPlaceCard = true } else { paywallFeature = .placeCard }
+                        }
                     } label: {
-                        Label("맛집 카드", systemImage: "square.and.arrow.up")
+                        Label("공유", systemImage: "square.and.arrow.up")
                     }
                 }
                 ToolbarItem(placement: .primaryAction) {

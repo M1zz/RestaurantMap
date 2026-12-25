@@ -44,4 +44,15 @@ final class ClipInviteTests: XCTestCase {
         let mixed = ClipInvite(url: URL(string: base + "&s=nope&s=37.5,127,90,x,집"))
         XCTAssertEqual(mixed?.places.map(\.name), ["집"])
     }
+
+    /// 한 곳만 보내도 링크를 거쳐 돌아오고, 받은 사람이 담으면 '가볼 곳' 보관함에 같은 이름 · 자리로 들어간다.
+    func testOnePlaceCanBeSentAndSaved() throws {
+        let restaurant = Restaurant(name: "을지면옥", address: "", latitude: 37.5663, longitude: 126.9918)
+        let sent = try XCTUnwrap(ClipInvite(place: restaurant))
+        let place = try XCTUnwrap(ClipInvite(url: sent.url)?.places.first)
+        XCTAssertEqual(place.score, 0)
+        XCTAssertEqual(place.shared.name, "을지면옥")
+        XCTAssertEqual(place.shared.latitude, 37.5663, accuracy: 0.0001)
+        XCTAssertNil(ClipInvite(place: Restaurant(name: "위치 모름", address: "", latitude: 0, longitude: 0)))
+    }
 }

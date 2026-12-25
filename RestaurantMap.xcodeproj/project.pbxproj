@@ -115,6 +115,7 @@
 		C93E5F5772FAF70B11EC6C92 /* SharedPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED711A3999613C6142918F5C /* SharedPlace.swift */; };
 		D1A63D049DC7808581DAAE8D /* ExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 717C2BEEA19F5ECCD9618005 /* ExternalLink.swift */; };
 		EF58C461041A18D03924B4D3 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = EA31E41C51A96BFB1501A4EF /* LeeoKit */; };
+		C11F5A9EDC1A4E0B9D3C7701 /* SharedPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED711A3999613C6142918F5C /* SharedPlace.swift */; };
 		F293570884E886C7E11B3E84 /* SharedPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED711A3999613C6142918F5C /* SharedPlace.swift */; };
 		F3FEC8CF47B74E084FAE9776 /* RestaurantMapRoadmap.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE5D58AA1008E7DFAC23E8AB /* RestaurantMapRoadmap.swift */; };
 		F46F8259B73BB1117293E1DF /* ClipInvite.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1075DB780A7F76B27AAC52AB /* ClipInvite.swift */; };
@@ -971,6 +972,7 @@
 				12D1D7750E8F42D8A91722B8 /* RestaurantMapClipApp.swift in Sources */,
 				F46F8259B73BB1117293E1DF /* ClipInvite.swift in Sources */,
 				A185D5C89057A7E63054B166 /* FriendPicksView.swift in Sources */,
+				C11F5A9EDC1A4E0B9D3C7701 /* SharedPlace.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

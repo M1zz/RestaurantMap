@@ -188139,6 +188139,292 @@
           }
         }
       }
+    },
+    "맛집 한 곳만 골라 친구에게 보내기" : {
+      "comment" : "Roadmap item: send one restaurant to a friend as a link",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a single place to a friend"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a single place to a friend"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "单独一家店也能发给朋友"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "單獨一家店也能傳給朋友"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お店ひとつも友だちに送る"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить другу одно место"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envía un solo sitio a un amigo"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auch ein einzelnes Lokal an Freunde senden"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer une seule adresse à un ami"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia anche un solo locale a un amico"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envie um único lugar para um amigo"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งร้านเดียวให้เพื่อนก็ได้"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi riêng một quán cho bạn bè"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poslat kamarádovi i jeden podnik"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send et enkelt sted til en ven"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στείλτε και ένα μόνο μέρος σε φίλο"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lähetä kaverille yksittäinen paikka"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirim satu tempat saja ke teman"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send ett enkelt sted til en venn"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuur ook één plek naar een vriend"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyślij znajomemu jedno miejsce"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skicka ett enda ställe till en vän"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arkadaşına tek bir mekân da gönder"
+          }
+        }
+      }
+    },
+    "식당 화면에서 링크로 보내면 친구가 가볼 곳에 바로 담아요." : {
+      "comment" : "Roadmap item detail: friend saves the shared restaurant to Want to Go",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a link from any place’s page. Your friend can add it to Want to Go right away."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send a link from any place’s page. Your friend can add it to Want to Go right away."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在店铺页面用链接发出去，朋友可以直接加入“想去”。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在店家頁面用連結傳出去，朋友可以直接加入「想去」。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "お店の画面からリンクで送ると、友だちはそのまま「行きたい」に追加できます。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправьте ссылку со страницы заведения — друг сразу добавит его в «Хочу пойти»."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envía un enlace desde la ficha del sitio y tu amigo podrá guardarlo al momento en Quiero ir."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schick den Link direkt von der Seite des Lokals. Deine Freunde setzen es sofort auf ihre Wunschliste."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyez un lien depuis la fiche du restaurant : votre ami l’ajoute aussitôt à « À tester »."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia un link dalla scheda del locale: il tuo amico può aggiungerlo subito a Da provare."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envie um link pela página do lugar, e seu amigo já pode salvar em Quero ir."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งลิงก์จากหน้าร้าน แล้วเพื่อนเพิ่มลงใน “อยากไป” ได้ทันที"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi liên kết từ trang của quán, bạn bè có thể thêm ngay vào Muốn đến."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pošlete odkaz ze stránky podniku. Kamarád si ho hned přidá do „Chci vyzkoušet“."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send et link fra stedets side. Din ven kan straks gemme det under Vil derhen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Στείλτε σύνδεσμο από τη σελίδα του μέρους. Ο φίλος σας το προσθέτει αμέσως στα «Θέλω να πάω»."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lähetä linkki paikan sivulta. Kaveri voi tallentaa sen heti Haluan käydä -listalle."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirim tautan dari halaman tempat itu. Temanmu bisa langsung menyimpannya ke “Ingin ke sana”."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send en lenke fra siden til stedet. Vennen din kan lagre det under Vil dit med en gang."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuur een link vanaf de pagina van de plek. Je vriend zet die meteen bij ‘Wil ik heen’."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyślij link ze strony miejsca. Znajomy od razu doda je do „Chcę odwiedzić”."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skicka en länk från ställets sida. Din vän kan spara det direkt under Vill besöka."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mekânın sayfasından bağlantı gönder; arkadaşın onu hemen gitmek istediklerine eklesin."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

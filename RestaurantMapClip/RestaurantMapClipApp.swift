@@ -39,7 +39,8 @@ struct ClipView: View {
     var body: some View {
         NavigationStack {
             if let invite {
-                FriendPicksView(invite: invite)
+                // 담은 곳은 앱 그룹에 남아, 앱을 받아 처음 열면 '가볼 곳' 에 들어가 있다.
+                FriendPicksView(invite: invite, onSave: { showsStore = true })
             } else {
                 ContentUnavailableView {
                     Label("친구의 맛집", systemImage: "fork.knife")
