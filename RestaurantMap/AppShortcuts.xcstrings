@@ -24,7 +24,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Βρες τα εστιατόριά μου κοντά στο ${applicationName}"
+            "value" : "Βρες κοντινά εστιατόριά μου στο ${applicationName}"
           }
         },
         "en-GB" : {
@@ -42,7 +42,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Etsi lähellä olevat ravintolani ${applicationName}ista"
+            "value" : "Etsi lähellä olevat ravintolani sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -54,7 +54,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cari restoran saya di sekitar di ${applicationName}"
+            "value" : "Cari restoranku di sekitar sini di ${applicationName}"
           }
         },
         "it" : {
@@ -196,7 +196,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} di dekat saya"
+            "value" : "${applicationName} di dekatku"
           }
         },
         "it" : {
@@ -290,7 +290,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ukaž můj seznam v ${applicationName}"
+            "value" : "Ukaž seznam Chci vyzkoušet v ${applicationName}"
           }
         },
         "da" : {
@@ -302,7 +302,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zeig meine ${applicationName}-Liste"
+            "value" : "Zeig meine ${applicationName}-Wunschliste"
           }
         },
         "el" : {
@@ -314,7 +314,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Show my ${applicationName} wishlist"
+            "value" : "Show my Want to Go list in ${applicationName}"
           }
         },
         "es" : {
@@ -338,7 +338,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tampilkan daftar ${applicationName} saya"
+            "value" : "Tampilkan daftar ingin ke sana di ${applicationName}"
           }
         },
         "it" : {
@@ -374,7 +374,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pokaż moją listę w ${applicationName}"
+            "value" : "Pokaż listę Chcę odwiedzić w ${applicationName}"
           }
         },
         "pt-BR" : {
@@ -386,7 +386,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Покажи мой список ${applicationName}"
+            "value" : "Покажи список «Хочу пойти» в ${applicationName}"
           }
         },
         "sv" : {
@@ -410,7 +410,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hiện danh sách muốn thử trong ${applicationName}"
+            "value" : "Hiện danh sách muốn đến trong ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -468,7 +468,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Missä syön ${applicationName}in mukaan"
+            "value" : "Missä söisin tänään sovelluksen ${applicationName} mukaan"
           }
         },
         "fr" : {
@@ -492,7 +492,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}でどこで食べるか"
+            "value" : "${applicationName}で今日どこに行こう"
           }
         },
         "ko" : {
@@ -528,7 +528,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Где поесть по ${applicationName}"
+            "value" : "Подскажи в ${applicationName}, где поесть"
           }
         },
         "sv" : {
@@ -610,7 +610,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kirjaa käynti paikassa ${restaurant} ${applicationName}iin"
+            "value" : "Kirjaa käynti paikassa ${restaurant} sovellukseen ${applicationName}"
           }
         },
         "fr" : {
@@ -752,7 +752,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Merkitse ${applicationName}iin, että kävin paikassa ${restaurant}"
+            "value" : "Merkitse sovellukseen ${applicationName}, että kävin paikassa ${restaurant}"
           }
         },
         "fr" : {
@@ -894,7 +894,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kirjaa käynti ${applicationName}iin"
+            "value" : "Kirjaa käynti sovellukseen ${applicationName}"
           }
         },
         "fr" : {
@@ -1036,7 +1036,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Milloin kävin viimeksi paikassa ${restaurant} ${applicationName}n mukaan"
+            "value" : "Milloin kävin viimeksi paikassa ${restaurant} sovelluksen ${applicationName} mukaan"
           }
         },
         "fr" : {
@@ -1096,7 +1096,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Когда я последний раз был в ${restaurant} по ${applicationName}"
+            "value" : "Посмотри в ${applicationName}, когда я последний раз был в ${restaurant}"
           }
         },
         "sv" : {
@@ -1178,7 +1178,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Montako kertaa olen käynyt paikassa ${restaurant} ${applicationName}n mukaan"
+            "value" : "Montako kertaa olen käynyt paikassa ${restaurant} sovelluksen ${applicationName} mukaan"
           }
         },
         "fr" : {
@@ -1238,7 +1238,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сколько раз я был в ${restaurant} по ${applicationName}"
+            "value" : "Посмотри в ${applicationName}, сколько раз я был в ${restaurant}"
           }
         },
         "sv" : {
@@ -1320,7 +1320,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Milloin oli viimeisin käyntini ${applicationName}ssa"
+            "value" : "Milloin oli viimeisin käyntini sovelluksen ${applicationName} mukaan"
           }
         },
         "fr" : {
