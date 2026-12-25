@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>친구의 맛집 · A Friend’s Picks</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#B8461F" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="친구의 맛집 · A Friend’s Picks">
+  <meta property="og:site_name" content="인생 맛집">
+  <meta property="og:image" content="https://m1zz.github.io/RestaurantMap/icon.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../icon.png">
+  <link rel="apple-touch-icon" href="../icon.png">
+  <style>
+    :root { color-scheme: light dark; --bg: #f6f3ee; --card: #fff; --ink: #1c1c1e; --sub: #66625c; --accent: #B8461F; --on: #fff }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0a0d0f; --card: #1a1e21; --ink: #f5f5f7; --sub: #a5a29c; --accent: #F08A62; --on: #1c1c1e } }
+    * { box-sizing: border-box; margin: 0; padding: 0 }
+    body { font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; background: var(--bg); color: var(--ink) }
+    main { max-width: 520px; margin: 0 auto; padding: 40px 20px 48px }
+    h1 { font-size: 30px; line-height: 1.25; overflow-wrap: anywhere }
+    .kind { color: var(--sub); margin-top: 4px }
+    ol { list-style: none; margin: 24px 0 }
+    li { background: var(--card); border-radius: 18px; padding: 18px; margin-bottom: 12px }
+    .row { display: flex; align-items: center; gap: 14px }
+    .rank { flex: none; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--on); font-weight: 700; display: grid; place-items: center }
+    .who { flex: 1; min-width: 0; overflow-wrap: anywhere }
+    .name { font-size: 19px; font-weight: 700 }
+    .sub { color: var(--sub) }
+    .score { font-size: 20px; font-weight: 700; white-space: nowrap }
+    .map { display: inline-block; margin-top: 10px; padding: 6px 0; color: var(--accent); font-weight: 600; text-decoration: none }
+    .button { display: block; text-align: center; background: var(--accent); color: var(--on); border-radius: 16px; padding: 16px; font-weight: 700; text-decoration: none }
+    .app { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 28px; color: var(--ink); font-weight: 600; text-decoration: none }
+    .app img { border-radius: 9px }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+    [hidden] { display: none !important }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title"></h1>
+    <p class="kind" id="kind"></p>
+    <ol id="places"></ol>
+    <a class="button" id="go" hidden></a>
+    <a class="app" id="app"><img src="../icon.png" alt="" width="40" height="40"><span id="name"></span></a>
+  </main>
+  <script>
+    const WORDS = __WORDS__;
+    const CLIP = "https://appclip.apple.com/id?p=com.Ysoup.restaurantmap.Clip";
+    const STORE = "https://apps.apple.com/app/id__APPSTORE__?pt=121139664&ct=friend-web";
+    const el = id => document.getElementById(id);
+
+    function pickLanguage() {
+      const codes = Object.keys(WORDS);
+      for (const tag of navigator.languages || [navigator.language]) {
+        const t = (tag || "").toLowerCase();
+        let base = t.split("-")[0];
+        if (base === "zh") return /hant|tw|hk|mo/.test(t) ? "zh-Hant" : "zh-Hans";
+        if (base === "no" || base === "nn") base = "nb";
+        const found = codes.find(c => c.toLowerCase() === t) || codes.find(c => c.toLowerCase().split("-")[0] === base);
+        if (found) return found;
+      }
+      return "en";
+    }
+
+    // 앱의 ClipInvite 와 같은 규칙으로 읽는다.
+    function read(hash) {
+      const line = s => s.replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]/g, "").trim();
+      const count = s => [...s].length;
+      const items = hash.replace(/^#/, "").split("&").map(part => {
+        const at = part.indexOf("=");
+        try { return [part.slice(0, at), decodeURIComponent(part.slice(at + 1))]; } catch (e) { return ["", ""]; }
+      });
+      const value = name => (items.find(i => i[0] === name) || [])[1];
+      const number = (s, limit) => /^-?\d+(\.\d+)?$/.test(s) && Math.abs(+s) <= limit ? +s : null;
+      const places = items.filter(i => i[0] === "s").slice(0, 6).map(([, text]) => {
+        const p = text.split(",");
+        if (p.length < 5) return null;
+        const lat = number(p[0], 90), lon = number(p[1], 180), score = /^\d+$/.test(p[2]) ? +p[2] : 101;
+        const category = line(p[3]), name = line(p.slice(4).join(","));
+        if (lat === null || lon === null || (!lat && !lon) || score > 100 || !name || count(name) > 30 || count(category) > 12) return null;
+        return { lat, lon, score, category, name };
+      }).filter(Boolean);
+      const title = line(value("t") || "");
+      const kind = value("k") || "meal";
+      return { title: count(title) <= 40 ? title : "", kind: ["meal", "cafe", "dessert"].includes(kind) ? kind : "meal", places };
+    }
+
+    const isTouchApple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    const isApple = isTouchApple || /Macintosh/.test(navigator.userAgent);
+    const isAndroid = /Android/.test(navigator.userAgent);
+
+    // 한국의 가게는 카카오맵으로 연다. (쓰시마 · 규슈는 뺀다)
+    function mapURL(p) {
+      const name = encodeURIComponent(p.name), at = p.lat + "," + p.lon;
+      if (isApple) return "https://maps.apple.com/?ll=" + at + "&q=" + name;
+      const korea = p.lat > 33 && p.lat < 38.7 && p.lon > 124.5 && p.lon < 132 && !(p.lon > 129 && p.lat < 34.9);
+      return korea ? "https://map.kakao.com/link/map/" + encodeURIComponent(p.name.replace(/[,\/]/g, " ")) + "," + at
+                   : "https://www.google.com/maps/search/?api=1&query=" + at;
+    }
+
+    function clipURL(invite) {
+      let url = CLIP;
+      if (invite.title) url += "&t=" + encodeURIComponent(invite.title);
+      if (invite.kind !== "meal") url += "&k=" + invite.kind;
+      for (const p of invite.places)
+        url += "&s=" + encodeURIComponent([p.lat.toFixed(4), p.lon.toFixed(4), p.score, p.category, p.name].join(","));
+      return url;
+    }
+
+    function add(parent, tag, className, text) {
+      const node = document.createElement(tag);
+      node.className = className;
+      if (text !== undefined) node.textContent = text;
+      parent.append(node);
+      return node;
+    }
+
+    function show() {
+      const lang = pickLanguage(), w = WORDS[lang], invite = read(location.hash), any = invite.places.length > 0;
+      document.documentElement.lang = lang;
+      document.title = el("title").textContent = invite.title || w.title;
+      el("kind").textContent = any ? w[invite.kind] : w.empty;
+      el("places").replaceChildren();
+      invite.places.forEach((p, i) => {
+        const item = add(el("places"), "li", ""), row = add(item, "div", "row");
+        if (invite.places.length > 1) add(row, "span", "rank", i + 1);
+        const who = add(row, "div", "who");
+        add(who, "div", "name", p.name);
+        if (p.category) add(who, "div", "sub", p.category);
+        if (p.score > 0) add(row, "div", "score", w.score.replace("%lld", p.score).replace("%%", "%"));
+        const link = add(item, "a", "map", w.map);
+        link.href = mapURL(p);
+        link.setAttribute("aria-label", w.map + ", " + p.name);
+      });
+      // 아이폰 · 아이패드는 앱 클립, 안드로이드는 받을 앱이 없으니 소개만, 나머지는 App Store.
+      const go = el("go");
+      go.hidden = isAndroid;
+      go.textContent = isTouchApple && any ? w.save : w.get;
+      go.href = isTouchApple && any ? clipURL(invite) : STORE;
+      el("name").textContent = w.app;
+      el("app").href = "../" + lang + "/";
+    }
+    show();
+    addEventListener("hashchange", show);
+  </script>
+  <script defer src="https://m1zz.github.io/visit.js"></script>
+</body>
+</html>

@@ -3,7 +3,8 @@
 //  인생 맛집 · RestaurantMapClip
 //
 //  친구에게 내 이름을 건 맛집 보내기 — 링크 하나로 앱 없이 지도에서 본다.
-//  링크는 Apple 이 앱 클립마다 주는 기본 주소다. 앱이 깔려 있으면 앱이, 없으면 앱 클립이 열린다.
+//  보내는 것은 웹 주소(webURL)다. 안드로이드 · PC 는 거기서 바로 보고, 아이폰은 단추 하나로 앱 클립 주소(url)로 넘어간다.
+//  앱 클립 주소는 Apple 이 앱 클립마다 주는 기본 주소다. 앱이 깔려 있으면 앱이, 없으면 앱 클립이 열린다.
 //  링크에는 목록 이름 · 종류(식당 · 카페 · 디저트) · 여섯 곳까지의 이름 · 음식 종류 · 평균 점수 · 좌표만 담는다.
 //  사진 · 메모 · 방문 기록은 담지 않는다.
 //
@@ -40,6 +41,7 @@ struct ClipInvite: Equatable, Identifiable {
     static let maxPlaces = 6
 
     private static let base = "https://appclip.apple.com/id?p=com.Ysoup.restaurantmap.Clip"
+    private static let web = "https://m1zz.github.io/RestaurantMap/friend/"
     private static let group = "group.com.Ysoup.restaurantmap"
     private static let handoffKey = "clipInvite"
 
@@ -66,9 +68,22 @@ struct ClipInvite: Equatable, Identifiable {
         self.places = places
     }
 
+    /// 앱 클립 주소.
     var url: URL {
         var parts = URLComponents(string: Self.base)!
-        var items = parts.queryItems ?? []
+        parts.queryItems = (parts.queryItems ?? []) + items
+        return parts.url!
+    }
+
+    /// 친구에게 보내는 주소 (→ scripts/friend.template.html). 맛집은 # 뒤에 두어 웹 서버로 보내지 않는다.
+    /// 메신저가 주소 끝의 괄호 · 마침표를 잘라 내지 않게 글자와 숫자만 그대로 둔다.
+    var webURL: URL {
+        let text = items.map { "\($0.name)=\($0.value?.addingPercentEncoding(withAllowedCharacters: .alphanumerics) ?? "")" }
+        return URL(string: Self.web + "#" + text.joined(separator: "&"))!
+    }
+
+    private var items: [URLQueryItem] {
+        var items: [URLQueryItem] = []
         if let title { items.append(URLQueryItem(name: "t", value: title)) }
         if kind != "meal" { items.append(URLQueryItem(name: "k", value: kind)) }
         for place in places {
@@ -76,8 +91,7 @@ struct ClipInvite: Equatable, Identifiable {
                         String(place.score), place.category, place.name].joined(separator: ",")
             items.append(URLQueryItem(name: "s", value: text))
         }
-        parts.queryItems = items
-        return parts.url!
+        return items
     }
 
     /// "위도,경도,점수,음식 종류,이름" — 이름에는 쉼표가 들어가도 된다(마지막 칸).

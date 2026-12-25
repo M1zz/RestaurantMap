@@ -45,6 +45,18 @@ final class ClipInviteTests: XCTestCase {
         XCTAssertEqual(mixed?.places.map(\.name), ["집"])
     }
 
+    /// 보내는 것은 웹 주소다. 맛집은 # 뒤에만 있고, 그 글을 앱 클립 주소에 붙이면 같은 맛집이 된다(웹 화면이 하는 일).
+    func testWebLinkCarriesPicksAfterHash() throws {
+        let invite = ClipInvite(title: "A&B #1", kind: "cafe", places: [
+            .init(name: "커피+빵, 100% (본점)", category: "커피", score: 92, latitude: 37.5665, longitude: -126.978),
+        ])
+        let text = invite.webURL.absoluteString
+        XCTAssertTrue(text.hasPrefix("https://m1zz.github.io/RestaurantMap/friend/#t="))
+        XCTAssertFalse(text.hasSuffix(")"))
+        let hash = try XCTUnwrap(text.split(separator: "#", maxSplits: 1).last)
+        XCTAssertEqual(ClipInvite(url: URL(string: base + "&" + hash)), invite)
+    }
+
     /// 한 곳만 보내도 링크를 거쳐 돌아오고, 받은 사람이 담으면 '가볼 곳' 보관함에 같은 이름 · 자리로 들어간다.
     func testOnePlaceCanBeSentAndSaved() throws {
         let restaurant = Restaurant(name: "을지면옥", address: "", latitude: 37.5663, longitude: 126.9918)

@@ -717,10 +717,10 @@ struct SignaturePicksView: View {
         .navigationTitle(Text(verbatim: title))
         .inlineNavigationTitle()
         .toolbar {
-            // 친구에게 보내기 — 앱 없이 지도로 열리는 링크 (→ ClipInvite.swift)
+            // 친구에게 보내기 — 앱 없이 웹이나 앱 클립으로 열리는 링크 (→ ClipInvite.swift)
             if let invite = ClipInvite(picks: picks, title: title) {
                 ToolbarItem(placement: .primaryAction) {
-                    ShareLink(item: invite.url, message: Text("내가 아끼는 맛집이에요")) {
+                    ShareLink(item: invite.webURL, message: Text("내가 아끼는 맛집이에요")) {
                         Label("친구에게 보내기", systemImage: "square.and.arrow.up")
                     }
                 }

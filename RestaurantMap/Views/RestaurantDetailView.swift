@@ -81,9 +81,9 @@ struct RestaurantDetailView: View {
                 }
                 ToolbarItem(placement: .primaryAction) {
                     Menu {
-                        // 앱 없이 지도로 열리는 링크 (→ ClipInvite.swift). 위치를 모르는 집은 보낼 수 없다.
+                        // 앱 없이 웹이나 앱 클립으로 열리는 링크 (→ ClipInvite.swift). 위치를 모르는 집은 보낼 수 없다.
                         if let invite = ClipInvite(place: restaurant) {
-                            ShareLink(item: invite.url, message: Text(verbatim: restaurant.name)) {
+                            ShareLink(item: invite.webURL, message: Text(verbatim: restaurant.name)) {
                                 Label("친구에게 보내기", systemImage: "paperplane")
                             }
                         }
