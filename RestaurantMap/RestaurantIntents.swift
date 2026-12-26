@@ -378,6 +378,7 @@ struct RestaurantMapShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: NearbyRestaurantsIntent(),
             phrases: [
+                "Which of my favorite restaurants are nearby in \(.applicationName)",
                 "Find my restaurants nearby in \(.applicationName)",
                 "\(.applicationName) near me"
             ],
@@ -387,6 +388,7 @@ struct RestaurantMapShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: WishlistIntent(),
             phrases: [
+                "Show me places I want to go in \(.applicationName)",
                 "Show my \(.applicationName) wishlist",
                 "Where should I eat with \(.applicationName)"
             ],
@@ -396,6 +398,7 @@ struct RestaurantMapShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: LogVisitIntent(),
             phrases: [
+                "Log a restaurant visit in \(.applicationName)",
                 "Log a visit to \(\.$restaurant) in \(.applicationName)",
                 "Add my visit to \(\.$restaurant) in \(.applicationName)",
                 "Log a visit in \(.applicationName)"
@@ -406,6 +409,7 @@ struct RestaurantMapShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: LastVisitIntent(),
             phrases: [
+                "Show my last restaurant visit in \(.applicationName)",
                 "When did I last go to \(\.$restaurant) in \(.applicationName)",
                 "How many times have I been to \(\.$restaurant) in \(.applicationName)",
                 "When was my last visit in \(.applicationName)"
