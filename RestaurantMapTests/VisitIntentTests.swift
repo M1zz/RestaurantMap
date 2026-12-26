@@ -13,7 +13,7 @@ import SwiftData
 final class VisitIntentTests: XCTestCase {
 
     func test_같은_이름의_메뉴는_다시_쓰고_없으면_만든다() throws {
-        let container = try ModelContainer(for: Restaurant.self, configurations: ModelConfiguration(isStoredInMemoryOnly: true))
+        let container = try ModelContainer(for: Restaurant.self, configurations: ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none))
         let context = container.mainContext
         let restaurant = Restaurant(name: "명동교자", address: "", latitude: 37.56, longitude: 126.98)
         context.insert(restaurant)
