@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.3
+
+### 앱스토어 (한국어)
+
+식당 한 곳만 골라 링크로 친구에게 보내요
+받은 맛집은 가볼 곳에 바로 담을 수 있어요
+식당을 많이 저장해도 지도가 더 빨리 열려요
+주변 식당을 찾는 중인지 화면에 보여 드려요
+
+### App Store (en)
+
+Send a single place to a friend by link
+Save places friends send you to Want to Go
+The map opens faster when you have many places
+See when the map is still searching nearby
+
+### App Store (en-GB)
+
+Send a single place to a friend by link
+Save places friends send you to Want to Go
+The map opens faster when you have many places
+See when the map is still searching nearby
+
+### App Store (ja)
+
+お店ひとつだけをリンクで友だちに送れます
+届いたお店はそのまま「行きたい」に追加できます
+お店をたくさん保存していても地図が速く開きます
+近くのお店を探している間は画面でお知らせします
+
+### App Store (zh-Hans)
+
+单独一家店也能用链接发给朋友
+朋友发来的店可以直接加入“想去”
+收藏的店再多，地图也打开得更快
+查找附近餐厅时，屏幕上会有提示
+
+### App Store (zh-Hant)
+
+單獨一家店也能用連結傳給朋友
+朋友傳來的店可以直接加入「想去」
+收藏的店再多，地圖也開得更快
+尋找附近餐廳時，畫面上會有提示
+
+### App Store (Russian)
+
+Отправьте другу одно место по ссылке
+Места от друзей сразу добавляются в «Хочу пойти»
+Карта открывается быстрее, даже если мест много
+Видно, когда идёт поиск заведений рядом
+
+### App Store (Spanish)
+
+Envía un solo sitio a un amigo por enlace
+Guarda en Quiero ir los sitios que te envíen
+El mapa se abre antes aunque guardes muchos sitios
+Verás cuándo se están buscando sitios cercanos
+
+### App Store (German)
+
+Schick Freunden ein einzelnes Lokal per Link
+Lokale von Freunden direkt auf die Wunschliste setzen
+Die Karte öffnet schneller, auch bei vielen Lokalen
+Du siehst, wenn die Suche in der Nähe noch läuft
+
+### App Store (French)
+
+Envoyez une seule adresse à un ami par lien
+Ajoutez à « À tester » les adresses reçues
+La carte s’ouvre plus vite, même bien remplie
+La recherche à proximité s’affiche à l’écran
+
+### App Store (Italian)
+
+Invia un solo locale a un amico con un link
+Aggiungi a Da provare i locali che ricevi
+La mappa si apre prima anche con tanti locali
+Vedi quando la ricerca nei dintorni è in corso
+
+### App Store (pt-BR)
+
+Envie um único lugar para um amigo por link
+Salve em Quero ir os lugares que você receber
+O mapa abre mais rápido mesmo com muitos lugares
+Veja quando a busca por perto está em andamento
+
+### App Store (Thai)
+
+ส่งร้านเดียวให้เพื่อนด้วยลิงก์ได้แล้ว
+เพิ่มร้านที่เพื่อนส่งมาลงใน “อยากไป” ได้ทันที
+แผนที่เปิดเร็วขึ้นแม้บันทึกไว้หลายร้าน
+หน้าจอบอกให้รู้เมื่อกำลังหาร้านใกล้ๆ
+
+### App Store (Vietnamese)
+
+Gửi riêng một quán cho bạn bè qua liên kết
+Thêm ngay quán bạn bè gửi vào Muốn đến
+Bản đồ mở nhanh hơn dù bạn lưu nhiều quán
+Màn hình cho biết khi đang tìm quán gần đây
+
+### App Store (Czech)
+
+Pošlete kamarádovi jeden podnik odkazem
+Podniky od přátel si uložte do Chci vyzkoušet
+Mapa se otevře rychleji i s mnoha podniky
+Uvidíte, kdy ještě probíhá hledání v okolí
+
+### App Store (Danish)
+
+Send et enkelt sted til en ven via link
+Gem steder fra venner direkte under Vil derhen
+Kortet åbner hurtigere, selv med mange steder
+Se, når der stadig søges i nærheden
+
+### App Store (Greek)
+
+Στείλε ένα μόνο μέρος σε φίλο με σύνδεσμο
+Πρόσθεσε όσα σου στέλνουν στα «Θέλω να πάω»
+Ο χάρτης ανοίγει πιο γρήγορα και με πολλά μέρη
+Βλέπεις πότε γίνεται ακόμη αναζήτηση κοντά σου
+
+### App Store (Finnish)
+
+Lähetä kaverille yksittäinen paikka linkillä
+Tallenna saamasi paikat Haluan käydä -listalle
+Kartta avautuu nopeammin, vaikka paikkoja on paljon
+Näet, milloin lähistön haku on vielä kesken
+
+### App Store (Indonesian)
+
+Kirim satu tempat saja ke teman lewat tautan
+Simpan tempat dari teman ke “Ingin ke sana”
+Peta terbuka lebih cepat meski tempatmu banyak
+Terlihat saat pencarian di sekitar masih berjalan
+
+### App Store (Norwegian Bokmål)
+
+Send ett enkelt sted til en venn via lenke
+Lagre steder fra venner rett under Vil dit
+Kartet åpnes raskere, selv med mange steder
+Se når det fortsatt søkes i nærheten
+
+### App Store (Dutch)
+
+Stuur een vriend één plek via een link
+Zet plekken van vrienden meteen bij ‘Wil ik heen’
+De kaart opent sneller, ook met veel plekken
+Je ziet wanneer er nog in de buurt wordt gezocht
+
+### App Store (Polish)
+
+Wyślij znajomemu jedno miejsce linkiem
+Miejsca od znajomych dodasz do „Chcę odwiedzić”
+Mapa otwiera się szybciej nawet przy wielu miejscach
+Widać, kiedy trwa szukanie lokali w pobliżu
+
+### App Store (Swedish)
+
+Skicka ett enda ställe till en vän via länk
+Spara ställen från vänner direkt under Vill besöka
+Kartan öppnas snabbare även med många ställen
+Du ser när sökningen i närheten pågår
+
+### App Store (Turkish)
+
+Arkadaşınıza bağlantıyla tek bir mekân gönderin
+Size gelen mekânları gitmek istediklerinize ekleyin
+Çok mekân kayıtlı olsa da harita daha hızlı açılır
+Yakında arama sürerken bunu ekranda görürsünüz
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)

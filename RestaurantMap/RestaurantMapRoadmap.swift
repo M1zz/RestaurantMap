@@ -26,7 +26,7 @@ extension RestaurantMapSpec {
               detail: NSLocalizedString("이름을 고르면 그 사람과 간 집만 지도에 남아요. 혼자 간 집도 따로 볼 수 있어요.", comment: "Roadmap item detail and paywall note: filter the map by dining companion"),
               preview: true),
         // MARK: 다음 업데이트에 들어가요
-        .init(id: "friend.place", status: .building,
+        .init(id: "friend.place", status: .shipped("2026.52.3"),
               title: NSLocalizedString("맛집 한 곳만 골라 친구에게 보내기", comment: "Roadmap item: send one restaurant to a friend as a link"),
               detail: NSLocalizedString("식당 화면에서 링크로 보내면 친구가 가볼 곳에 바로 담아요.", comment: "Roadmap item detail: friend saves the shared restaurant to Want to Go")),
         .init(id: "signature.clip", status: .shipped("2026.52.2"),
