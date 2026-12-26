@@ -282,6 +282,25 @@ struct MapView: View {
         .accessibilityHint(Text("모든 식당 보기"))
     }
 
+    /// 지도 위 이름표 — 찾는 중. 결과가 오면 사라진다.
+    private func searchingChip(_ kind: MapSearch) -> some View {
+        HStack(spacing: 8) {
+            ProgressView()
+            switch kind {
+            case .nearby: Text("근처 식당을 찾는 중…")
+            case .name: Text("불러오는 중...")
+            }
+        }
+        .font(.body.weight(.semibold))
+        .padding(.horizontal, 14)
+        .frame(minHeight: 44)
+        .background(.card, in: Capsule())
+        .foregroundStyle(.ink)
+        .shadow(color: .black.opacity(0.15), radius: 6, y: 2)
+        .padding(.top, 8)
+        .accessibilityElement(children: .combine)
+    }
+
     static func pins(of restaurants: [Restaurant], near center: CLLocationCoordinate2D?, limit: Int = savedPinLimit) -> [Restaurant] {
         let pins = restaurants.filter { !$0.isGone && $0.coordinate.isMappable }
         guard pins.count > limit else { return pins }
@@ -299,7 +318,9 @@ struct MapView: View {
             .prefix(limit)
             .map(\.0)
     }
-    @State private var isKakaoSearching = false
+    /// 지금 찾고 있는 것. 있으면 지도 위에 찾는 중이라고 알리고, 끝날 때까지 다시 찾지 않는다.
+    @State private var searching: MapSearch?
+    private enum MapSearch { case nearby, name }
     @State private var selectedKakaoPlace: KakaoPlace?
     @State private var kakaoPlaceForAdd: KakaoPlace?  // AddRestaurantView에 전달할 장소 정보
     @State private var showingKakaoDetail = false
@@ -453,6 +474,7 @@ struct MapView: View {
                             } label: {
                                 Label("주변 식당 보기", systemImage: "fork.knife")
                             }
+                            .disabled(searching != nil)
                         }
 
                         // 순서대로 돌기 — 지도에서 식당을 눌러 담는다
@@ -531,6 +553,7 @@ struct MapView: View {
                 VStack(spacing: 0) {
                     if showSearch { searchField }
                     if let companionFilter { companionChip(companionFilter) }
+                    if let searching { searchingChip(searching) }
                 }
             }
             .onAppear(perform: refreshCompanions)
@@ -871,6 +894,7 @@ struct MapView: View {
                     .foregroundStyle(.cream)
             }
         }
+        .disabled(searching != nil)
         .accessibilityLabel(Text("주변 식당 보기"))
         .padding(.trailing, 16)
         .padding(.bottom, 16)
@@ -879,6 +903,7 @@ struct MapView: View {
     // MARK: - Helper Methods
 
     private func loadNearbyPlaces() {
+        guard searching == nil else { return }
         logger.info("🗺️ 주변 식당 보기 버튼 탭됨")
 
         // 내 위치, 모르면 지금 보는 지도 한가운데. 둘 다 없을 때만 서울.
@@ -906,7 +931,9 @@ struct MapView: View {
         guard center.isMappable else { return }
         let request = MKLocalPointsOfInterestRequest(center: center, radius: 1000)
         request.pointOfInterestFilter = MKPointOfInterestFilter(including: [.restaurant, .cafe, .bakery, .brewery, .winery, .foodMarket])
+        searching = .nearby
         MKLocalSearch(request: request).start { [self] response, error in
+            searching = nil
             if let error { logger.error("주변 식당(Apple) 실패: \(error.localizedDescription)") }
             let here = CLLocation(latitude: center.latitude, longitude: center.longitude)
             let items = (response?.mapItems ?? [])
@@ -932,12 +959,13 @@ struct MapView: View {
     }
 
     private func performSearch() {
-        guard !searchText.isEmpty else { return }
+        guard !searchText.isEmpty, searching == nil else { return }
 
         logger.info("장소 검색 시작: \(searchText)")
 
         if isUsingKakaoSearch {
             // 카카오 키워드 검색
+            searching = .name
             Task {
                 do {
                     let result = try await kakaoService.searchByKeyword(
@@ -948,6 +976,7 @@ struct MapView: View {
                     )
 
                     await MainActor.run {
+                        searching = nil
                         // 카카오 검색 결과를 별도로 저장 (파란색으로 표시될 것)
                         kakaoSearchResults = result.documents
                         logger.info("✅ 카카오 키워드 검색 완료: \(result.documents.count)개 (파란색으로 표시)")
@@ -976,7 +1005,10 @@ struct MapView: View {
                     }
                 } catch {
                     logger.error("❌ 카카오 검색 실패: \(error.localizedDescription) — Apple 지도로 찾는다")
-                    await MainActor.run { searchApple(anywhere: false) }
+                    await MainActor.run {
+                        searching = nil
+                        searchApple(anywhere: false)
+                    }
                 }
             }
         } else {
@@ -995,7 +1027,9 @@ struct MapView: View {
         if !anywhere, let mapRegion { request.region = mapRegion }
         let near = mapRegion?.center ?? locationDelegate.userLocation
 
+        searching = .name
         Task { @MainActor in
+            defer { searching = nil }
             var items: [MKMapItem] = []
             var failure: Error?
             do {
@@ -1084,7 +1118,7 @@ struct MapView: View {
     // MARK: - Kakao Search Methods
 
     private func searchKakaoPlaces(in region: MKCoordinateRegion) {
-        isKakaoSearching = true
+        searching = .nearby
         logger.info("🔍 카카오 주변 장소 검색 시작")
 
         Task {
@@ -1108,12 +1142,12 @@ struct MapView: View {
                     // 자동 주변 검색에서는 지도를 강제로 이동하지 않음
                     // 사용자가 원하는 위치를 보고 있을 수 있으므로
 
-                    isKakaoSearching = false
+                    searching = nil
                 }
             } catch {
                 logger.error("❌ 카카오 검색 실패: \(error.localizedDescription)")
                 await MainActor.run {
-                    isKakaoSearching = false
+                    searching = nil
 
                     // 자동 검색 실패 시에는 조용히 처리 (알림 없음)
                     // 사용자가 직접 검색한 경우에만 알림 표시

@@ -126,6 +126,16 @@ final class Restaurant {
     }
 }
 
+extension Restaurant {
+    /// 모든 식당을 방문 기록까지 한 번에 읽는다. 순위(→ Regular.swift)가 모든 집의 방문을 세므로,
+    /// 미리 읽지 않으면 화면을 그리는 도중에 한 집씩 따로 읽어 그만큼 멈춘다.
+    static var withVisits: FetchDescriptor<Restaurant> {
+        var descriptor = FetchDescriptor<Restaurant>()
+        descriptor.relationshipKeyPathsForPrefetching = [\.visits]
+        return descriptor
+    }
+}
+
 extension Sequence where Element == Restaurant {
     /// 안 갈 곳으로 표시한 집의 이름 — 검증된 식당 추천에서 거를 때 쓴다 (추천 자료와는 이름으로만 이어진다).
     var avoidedNames: Set<String> { Set(filter { !$0.isGone && $0.isAvoided }.map(\.name)) }

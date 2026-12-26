@@ -7,7 +7,7 @@ private struct SavedCount: Identifiable { let id: Int }
 
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query private var restaurants: [Restaurant]
+    @Query(Restaurant.withVisits) private var restaurants: [Restaurant]
     /// 처음 서는 탭은 여정(4)이다 — 지도와 검색은 기록하거나 찾아볼 때 간다.
     @State private var selectedTab = 4
     @Bindable private var router = RestaurantRouter.shared

@@ -60,4 +60,20 @@ final class MapPinTests: XCTestCase {
         try context.save()
         XCTAssertEqual(MapView.pins(of: [kept, gone], near: nil, limit: 5).map(\.name), ["kept"])
     }
+
+    /// 방문을 미리 읽는 조회(`Restaurant.withVisits`)도 그냥 읽을 때와 같은 식당 · 같은 순위를 낸다.
+    func testPrefetchedVisitsGiveTheSameRanks() throws {
+        for index in 0..<4 {
+            let r = restaurant("r\(index)", 37.5, 127)
+            for day in 0..<(index + 3) {
+                context.insert(Visit(restaurant: r, visitDate: Date().addingTimeInterval(-Double(day) * 86_400 * 7), rating: 4))
+            }
+        }
+        try context.save()
+        let plain = try ModelContext(container).fetch(FetchDescriptor<Restaurant>())
+        let prefetched = try ModelContext(container).fetch(Restaurant.withVisits)
+        XCTAssertEqual(prefetched.count, 4)
+        XCTAssertEqual(prefetched.regularRanks(), plain.regularRanks())
+        XCTAssertEqual(prefetched.regularRanks().count, 3)
+    }
 }
