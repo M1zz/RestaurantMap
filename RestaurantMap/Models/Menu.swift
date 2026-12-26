@@ -36,12 +36,8 @@ final class MenuItem {
         visits?.count ?? 0
     }
 
-    // 평균 별점
-    var averageRating: Double {
-        guard let visits = visits, !visits.isEmpty else { return 0 }
-        let sum = visits.reduce(0) { $0 + $1.rating }
-        return Double(sum) / Double(visits.count)
-    }
+    /// 평균 별점. 별점을 매긴 방문만 센다. 하나도 없으면 0.
+    var averageRating: Double { (visits ?? []).averageStars ?? 0 }
 
     // 최근 방문일
     var lastOrderDate: Date? {

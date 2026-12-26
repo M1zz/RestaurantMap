@@ -73,9 +73,12 @@ extension Restaurant {
 extension Sequence where Element == Restaurant {
     /// 내 이름을 건 맛집 — 평균 점수 → 매긴 방문 수 → 최근 방문 순. 가본 곳에서만, 여섯 자리.
     /// 식당 · 카페 · 디저트는 따로 줄 세운다(→ PlaceKind.swift).
-    func signaturePicks(_ kind: PlaceKind = .meal, seats: Int = Regular.rankedSeats) -> [Restaurant] {
+    /// `category` 를 주면 그 음식 종류 안에서만 1위부터 매긴다.
+    func signaturePicks(_ kind: PlaceKind = .meal, category: FoodCategory? = nil, seats: Int = Regular.rankedSeats) -> [Restaurant] {
         let entries: [(Restaurant, Double)] = compactMap { restaurant in
-            guard !restaurant.isGone, restaurant.placeKind == kind, !restaurant.isWishlist, !restaurant.isAvoided, let average = restaurant.averageScore else { return nil }
+            guard !restaurant.isGone, restaurant.placeKind == kind,
+                  category == nil || restaurant.foodCategory.id == category?.id,
+                  !restaurant.isWishlist, !restaurant.isAvoided, let average = restaurant.averageScore else { return nil }
             return (restaurant, average)
         }
         return entries.sorted { a, b in

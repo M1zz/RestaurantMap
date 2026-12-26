@@ -94,10 +94,30 @@ enum RestaurantSort: String, CaseIterable, Identifiable {
         case .visits:
             restaurants.sorted { $0.regular.days > $1.regular.days }
         case .rating:
-            restaurants.sorted { $0.averageRating > $1.averageRating }
+            // 별 다섯 개끼리는 흔히 겹친다 — 같으면 100점 점수의 평균이 높은 집이 앞
+            restaurants.map { (place: $0, stars: $0.averageRating, score: $0.averageScore ?? 0) }
+                .sorted { ($0.stars, $0.score) > ($1.stars, $1.score) }
+                .map(\.place)
         case .name:
             restaurants.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
         }
+    }
+
+    /// 나의 미슐랭에 오른 단골집을 맨 앞에 세우는가. 별점 순을 고른 사람은 별점 1위를 찾는 것이라 앞세우지 않는다.
+    var putsRegularsFirst: Bool { self != .rating }
+
+    /// 다녀온 곳: 단골집이 순위대로 먼저, 나머지는 고른 정렬대로. 별점 순이면 모두 별점대로.
+    func arranged(_ visited: [Restaurant], ranks: [PersistentIdentifier: Int]) -> [Restaurant] {
+        guard putsRegularsFirst else { return sorted(visited) }
+        return visited.regularsInOrder(ranks) + sorted(visited.filter { ranks[$0.persistentModelID] == nil })
+    }
+}
+
+private extension Array where Element == Restaurant {
+    /// 나의 미슐랭에 오른 집만, 순위대로.
+    func regularsInOrder(_ ranks: [PersistentIdentifier: Int]) -> [Restaurant] {
+        filter { ranks[$0.persistentModelID] != nil }
+            .sorted { ($0.placeKind, ranks[$0.persistentModelID] ?? 99) < ($1.placeKind, ranks[$1.persistentModelID] ?? 99) }
     }
 }
 
@@ -189,11 +209,7 @@ struct RestaurantListView: View {
         let all = shown
         let shown = all.filter { !$0.isAvoided }
         let avoided = sort.sorted(all.filter(\.isAvoided))
-        // 다녀온 곳: 나의 미슐랭에 오른 집이 순위대로 먼저, 나머지는 고른 정렬대로
-        let visitedAll = shown.filter { !$0.isWishlist }
-        let ranked = visitedAll.filter { ranks[$0.persistentModelID] != nil }
-            .sorted { ($0.placeKind, ranks[$0.persistentModelID] ?? 99) < ($1.placeKind, ranks[$1.persistentModelID] ?? 99) }
-        let visited = ranked + sort.sorted(visitedAll.filter { ranks[$0.persistentModelID] == nil })
+        let visited = sort.arranged(shown.filter { !$0.isWishlist }, ranks: ranks)
         let wishlist = sort.sorted(shown.filter(\.isWishlist))
 
         NavigationStack {
@@ -231,7 +247,7 @@ struct RestaurantListView: View {
                         }
                     } footer: {
                         // 다녀온 곳의 순서가 어떻게 정해지는지 — 나의 미슐랭
-                        if page == .visited, !isFiltering {
+                        if page == .visited, !isFiltering, sort.putsRegularsFirst {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text("나의 미슐랭").fontWeight(.semibold)
                                 Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
@@ -379,13 +395,23 @@ struct RestaurantListView: View {
 
     // MARK: 맨 위 카드 — 내 이름을 건 맛집
 
+    /// 내 이름을 건 맛집. 음식 종류를 골랐으면 그 종류 안에서 1위부터 다시 매긴다.
+    private var signaturePicks: [Restaurant] {
+        restaurants.signaturePicks(categoryFilter.map(PlaceKind.init) ?? kind, category: categoryFilter)
+    }
+
+    /// "○○의 맛집", 음식 종류를 골랐으면 "○○의 맛집 · 초밥".
+    private var signatureTitle: String {
+        [SignatureList.title(signatureName), categoryFilter?.localizedName].compactMap { $0 }.joined(separator: " · ")
+    }
+
     /// 간장색 카드 한 장: "○○의 맛집", 평균 점수 1위 식당, 별점, 기울어진 붉은 도장.
     /// 누르면 여섯 곳이 다 보인다. 이름을 붙이는 단추도 이 안에 있다.
     private var signatureCard: some View {
-        let picks = restaurants.signaturePicks(kind)
+        let picks = signaturePicks
         let top = picks.first
         return NavigationLink {
-            SignaturePicksView(picks: picks, title: SignatureList.title(signatureName), open: openDetail)
+            SignaturePicksView(picks: picks, title: signatureTitle, open: openDetail)
         } label: {
             HStack(alignment: .center, spacing: 12) {
                 VStack(alignment: .leading, spacing: 4) {
@@ -394,7 +420,7 @@ struct RestaurantListView: View {
                         editingSignatureName = true
                     } label: {
                         AdaptiveStack(spacing: 6) {
-                            Text(verbatim: SignatureList.title(signatureName))
+                            Text(verbatim: signatureTitle)
                             if signatureName.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
                                 Text("이름 붙이기").underline()
                             } else {
@@ -409,7 +435,7 @@ struct RestaurantListView: View {
                     }
                     .buttonStyle(.borderless)
                     .accessibilityLabel(Text("이름 붙이기"))
-                    .accessibilityValue(Text(verbatim: SignatureList.title(signatureName)))
+                    .accessibilityValue(Text(verbatim: signatureTitle))
 
                     if let top, let average = top.averageScore {
                         Text(verbatim: top.name)
@@ -530,20 +556,22 @@ struct RestaurantListView: View {
     /// 내 이름을 건 맛집 · 나의 미슐랭 · 가본 곳 · 가볼 곳, 묶음 넷.
     @ViewBuilder
     private func legacySections(shown: [Restaurant], ranks: [PersistentIdentifier: Int]) -> some View {
-        let michelin = shown.filter { ranks[$0.persistentModelID] != nil }
-            .sorted { ($0.placeKind, ranks[$0.persistentModelID] ?? 99) < ($1.placeKind, ranks[$1.persistentModelID] ?? 99) }
-        let visited = sort.sorted(shown.filter { !$0.isWishlist && ranks[$0.persistentModelID] == nil })
+        // 별점 순이면 단골집도 '가본 곳' 에 섞어 별점대로 세운다 — 나의 미슐랭 묶음은 비켜 둔다
+        let michelin = shown.regularsInOrder(ranks)
+        let visited = sort.sorted(shown.filter {
+            !$0.isWishlist && (!sort.putsRegularsFirst || ranks[$0.persistentModelID] == nil)
+        })
         let wishlist = sort.sorted(shown.filter(\.isWishlist))
-        // 내 이름을 건 맛집 — 순위는 거르기 전 전체에서, 보이는 것은 거른 것만
+        // 내 이름을 건 맛집 — 순위는 검색하기 전에 매기고, 보이는 것은 검색에 걸린 것만
         let shownIDs = Set(shown.map(\.persistentModelID))
-        let signature = restaurants.signaturePicks(kind).enumerated()
+        let signature = signaturePicks.enumerated()
             .map { (rank: $0.offset + 1, restaurant: $0.element) }
             .filter { shownIDs.contains($0.restaurant.persistentModelID) }
 
         // 내 이름을 건 맛집 — 방문마다 매긴 100점 점수의 평균이 가장 높은 여섯 곳
         Section {
             if signature.isEmpty {
-                Text(isFiltering ? "찾는 식당이 없습니다" : "방문에 100점 점수를 매기면 평균이 가장 높은 여섯 곳이 여기 올라와요.")
+                Text(!searchText.isEmpty ? "찾는 식당이 없습니다" : "방문에 100점 점수를 매기면 평균이 가장 높은 여섯 곳이 여기 올라와요.")
                     .foregroundStyle(.secondary)
             } else {
                 ForEach(signature, id: \.restaurant.persistentModelID) { entry in
@@ -557,7 +585,7 @@ struct RestaurantListView: View {
                 Image(systemName: "signature")
                     .foregroundStyle(.stampText)
                     .accessibilityHidden(true)
-                Text(verbatim: SignatureList.title(signatureName))
+                Text(verbatim: signatureTitle)
                 Spacer()
                 Button("이름 붙이기") {
                     signatureDraft = signatureName
@@ -576,19 +604,21 @@ struct RestaurantListView: View {
         }
 
         // 나의 미슐랭 — 자주 간 집을 앱이 줄 세운다
-        Section {
-            if michelin.isEmpty {
-                legacyMichelinEmptyRow
-            } else {
-                rows(michelin, ranks: ranks)
-            }
-        } header: {
-            legacySectionHeader("나의 미슐랭", symbol: "crown.fill", tint: .starText, count: michelin.count)
-        } footer: {
-            // 단골집이 올라오면 줄이 규칙을 보여 준다
-            if michelin.isEmpty {
-                Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
-                    .font(.caption2)
+        if sort.putsRegularsFirst {
+            Section {
+                if michelin.isEmpty {
+                    legacyMichelinEmptyRow
+                } else {
+                    rows(michelin, ranks: ranks)
+                }
+            } header: {
+                legacySectionHeader("나의 미슐랭", symbol: "crown.fill", tint: .starText, count: michelin.count)
+            } footer: {
+                // 단골집이 올라오면 줄이 규칙을 보여 준다
+                if michelin.isEmpty {
+                    Text("직접 고르지 않아요. 네 번 넘게 찾은 단골집이 자주 간 순서로 여기에 올라와요.")
+                        .font(.caption2)
+                }
             }
         }
 
