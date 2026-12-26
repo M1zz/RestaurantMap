@@ -325,7 +325,6 @@ struct MapView: View {
     @State private var kakaoPlaceForAdd: KakaoPlace?  // AddRestaurantView에 전달할 장소 정보
     @State private var showingKakaoDetail = false
     @State private var errorMessage: String?
-    @State private var showingError = false
     @State private var showSettings = false  // 설정 화면 표시 여부
     @Environment(\.accessibilityReduceMotion) private var reduceMotion  // 지도 이동을 미끄러지지 않고 바로
 
@@ -709,15 +708,7 @@ struct MapView: View {
                     hasInitializedPosition = true
                 }
             }
-            .alert("오류", isPresented: $showingError) {
-                Button("확인", role: .cancel) {
-                    errorMessage = nil
-                }
-            } message: {
-                if let errorMessage = errorMessage {
-                    Text(errorMessage)
-                }
-            }
+            .leeoErrorAlert($errorMessage)
         }
     }
     
@@ -944,7 +935,6 @@ struct MapView: View {
             logger.info("주변 식당(Apple): \(searchResults.count)개")
             if searchResults.isEmpty {
                 errorMessage = String(localized: "주변에서 식당을 찾지 못했어요.\n\n지도를 옮기거나 이름으로 검색해 보세요.", comment: "Nearby restaurants: nothing found outside Korea")
-                showingError = true
             }
         }
     }
@@ -1051,7 +1041,6 @@ struct MapView: View {
 
             if items.isEmpty, more.isEmpty, let failure {
                 errorMessage = String(localized: "검색 실패\n\n\(failure.localizedDescription)\n\n인터넷 연결을 확인하거나\n다른 키워드로 시도해주세요.")
-                showingError = true
                 return
             }
             searchResults = items
@@ -1060,7 +1049,6 @@ struct MapView: View {
             logger.info("검색 결과: Apple \(items.count)개 · Foursquare \(more.count)개")
             guard !items.isEmpty || !more.isEmpty else {
                 errorMessage = String(localized: "'\(searchText)' 검색 결과가 없습니다.\n\n다른 키워드로 시도해보세요.")
-                showingError = true
                 return
             }
             isSearchingManual = true
@@ -1156,11 +1144,9 @@ struct MapView: View {
                         case .noAPIKey:
                             // API 키 누락은 한 번만 알림
                             errorMessage = String(localized: "카카오 API 키가 설정되지 않았습니다.\n\n좌측 상단에서 Apple Maps로 전환하거나,\nInfo.plist에 KAKAO_REST_API_KEY를 추가해주세요.")
-                            showingError = true
                         case .httpError(401):
                             // 401 에러도 한 번만 알림
                             errorMessage = String(localized: "카카오 API 인증 실패\n\nApple Maps 모드로 전환하거나,\nAPI 키를 확인해주세요.")
-                            showingError = true
                         default:
                             // 다른 에러는 로그만 (UI 알림 없음)
                             break

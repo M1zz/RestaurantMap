@@ -248,23 +248,8 @@ struct PaywallView: View {
 
     @ViewBuilder
     private var plansStatus: some View {
-        if purchases.products.isEmpty && loadingProducts {
-            HStack(spacing: 10) {
-                ProgressView()
-                Text("값을 불러오는 중…").foregroundStyle(.secondary)
-            }
-        } else if purchases.products.isEmpty {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("요금제를 불러오지 못했어요. 인터넷 연결을 확인하고 다시 불러와 주세요.")
-                    .foregroundStyle(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
-                Button {
-                    Task { await loadPlans() }
-                } label: {
-                    Label("다시 불러오기", systemImage: "arrow.clockwise")
-                }
-                .buttonStyle(.bordered)
-            }
+        if purchases.products.isEmpty {
+            LeeoStatusView(loadingProducts ? .loading() : .failed(), layout: .row) { await loadPlans() }
         }
     }
 

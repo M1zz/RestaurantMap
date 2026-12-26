@@ -143,18 +143,3 @@ extension RestaurantMapSpec {
               detail: NSLocalizedString("방문 기록을 적다가 앱이 꺼져도 쓰던 내용이 남아 있어요.", comment: "Roadmap item detail: keep a half-written visit")),
     ]}
 }
-
-// MARK: - 화면
-
-/// 설정 ▸ 앞으로 만들 기능. "이런 기능이 있으면 좋겠어요" 는 기능 제안으로 시작하는 피드백 창을 연다.
-struct RoadmapScreen: View {
-    @State private var showFeedback = false
-
-    var body: some View {
-        LeeoRoadmapView<RestaurantMapSpec>(onSuggest: { showFeedback = true })
-            .sheet(isPresented: $showFeedback) {
-                // LeeoFeedbackView 는 자기 NavigationStack 과 닫기 단추를 갖고 있다 — 감싸지 않는다.
-                LeeoFeedbackView<RestaurantMapSpec>(initialType: .feature)
-            }
-    }
-}

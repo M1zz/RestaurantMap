@@ -110,15 +110,7 @@ struct CountryPicksList: View {
                 }
             }
         }
-        .overlay {
-            if store.picks.isEmpty {
-                ContentUnavailableView {
-                    Label { Text("도시 목록을 불러오지 못했어요", comment: "Famous cities list failed to load") } icon: { Image(systemName: "wifi.slash") }
-                } actions: {
-                    Button("다시 시도") { Task { await store.refreshIndex(force: true) } }
-                }
-            }
-        }
+        .leeoStatus(store.picks.isEmpty ? .failed() : nil) { await store.refreshIndex(force: true) }
         .navigationTitle(Text("나라별로 가볼 만한 곳"))
         .task { await store.refreshIndex() }
         .refreshable { await store.refreshIndex(force: true) }
@@ -213,15 +205,7 @@ struct FamousCitiesList: View {
             }
         }
         .sheet(isPresented: $tipping) { FamousTipView() }
-        .overlay {
-            if store.cities.isEmpty {
-                ContentUnavailableView {
-                    Label { Text("도시 목록을 불러오지 못했어요", comment: "Famous cities list failed to load") } icon: { Image(systemName: "wifi.slash") }
-                } actions: {
-                    Button("다시 시도") { Task { await store.refreshIndex(force: true) } }
-                }
-            }
-        }
+        .leeoStatus(store.cities.isEmpty ? .failed() : nil) { await store.refreshIndex(force: true) }
         .navigationTitle(Text("도시 고르기", comment: "Famous restaurants: choose which cities to load"))
         .task { await store.refreshIndex() }
         .refreshable { await store.refreshIndex(force: true) }

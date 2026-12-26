@@ -139,7 +139,7 @@ final class RegularReviews {
         case .unknownItem, .invalidArguments:
             // 운영에 RegularReview 틀이 없거나 postedAt 색인이 없다 — 사용자 탓이 아니고 다시 해도 같다
             .preparing
-        case .networkUnavailable, .networkFailure, .serviceUnavailable, .requestRateLimited, .zoneBusy:
+        case .networkUnavailable, .networkFailure:
             .offline
         default:
             .failed

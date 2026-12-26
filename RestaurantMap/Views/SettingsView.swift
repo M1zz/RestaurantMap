@@ -24,7 +24,6 @@ struct SettingsView: View {
     @State private var purchases = Purchases.shared
     @State private var reminder = VisitReminderManager.shared
     @State private var paywallFeature: RestaurantFeature?
-    @State private var showsPaywall = false
     @State private var showsGraduation = false
     @State private var showsManageSubscription = false
     @State private var showsGoogleImport = false
@@ -40,8 +39,10 @@ struct SettingsView: View {
 
     var body: some View {
         NavigationStack {
-            List {
+            // 요금제와 응원 · 지원 · 정보 칸은 LeeoKit 이 모든 앱에서 같은 순서로 그린다. 여기는 이 앱만의 설정이다.
+            LeeoSettingsList(RestaurantMapSpec.self) {
                 plansSection
+            } content: {
                 // 데이터 관리
                 Section {
                     NavigationLink {
@@ -161,16 +162,6 @@ struct SettingsView: View {
                     .disabled(backupService.isBackingUp || backupService.isRestoring)
                 }
 
-                // 지원
-                Section {
-                    // 앞으로 만들 기능 — 원본은 RestaurantMapRoadmap.swift
-                    NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
-                    LeeoShareAppLink<RestaurantMapSpec>()
-                    LeeoSupportSection<RestaurantMapSpec>()
-                } header: {
-                    Text("지원")
-                }
-
                 if masterMode && !asksPasscode {
                     Section {
                         NavigationLink {
@@ -203,7 +194,6 @@ struct SettingsView: View {
             .inlineNavigationTitle()
             .manageSubscriptions(isPresented: $showsManageSubscription)
             .paywall(for: $paywallFeature)
-            .sheet(isPresented: $showsPaywall) { PaywallView() }
             .sheet(isPresented: $showsGoogleImport) { GoogleImportView() }
             .sheet(isPresented: $showsPhotoImport) { PhotoImportView() }
             .sheet(isPresented: $showsGraduation) {
@@ -269,35 +259,13 @@ struct SettingsView: View {
 
     // MARK: - 인생 맛집 Plus · Pro
 
-    /// 요금제와 응원 - 설정 맨 위 한 칸. 요금제 · 내 회원 카드 · 응원 · 선물, 복원은 칸 끝에 둔다.
+    /// 설정 맨 위 '요금제와 응원'. 줄은 LeeoKit 이 그린다.
+    /// 구독 관리 · 평생으로 바꾸기는 내 회원 카드 안에, 구매 복원 · 코드 사용은 요금제 화면에 있다.
     private var plansSection: some View {
-        Section {
-            // 산 사람은 지금 요금제 줄을 눌러 내 회원 카드로 들어간다
-            if let plan = purchases.tier.plan {
-                LeeoPlanLink<RestaurantMapSpec>(plan) {
-                    Label {
-                        Text(String(localized: "\(purchases.tier.title) 사용 중"))
-                    } icon: {
-                        Image(systemName: "checkmark.seal.fill").foregroundStyle(.stampText)
-                    }
-                } plans: {
-                    PaywallView()
-                }
-            }
-            if purchases.tier < .pro {
-                Button {
-                    showsPaywall = true
-                } label: {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(purchases.tier == .plus ? RestaurantTier.pro.title : String(localized: "인생 맛집 Plus · Pro"))
-                            .font(.body.weight(.semibold))
-                        if purchases.tier == .free {
-                            Text(statusLine)
-                                .foregroundStyle(.secondary)
-                        }
-                    }
-                }
-            }
+        LeeoPlanSection<RestaurantMapSpec>(tiers: ["Plus", "Pro"], plan: purchases.tier.plan,
+                                           tipJar: purchases.tipJar, gifts: purchases.store.gifts) {
+            PaywallView()
+        } manage: {
             // 구독 중인 사람에게는 늘 평생으로 바꾸는 길이 있다.
             if purchases.subscription != nil {
                 Button(LeeoLadderText.manageSubscription) { showsManageSubscription = true }
@@ -305,27 +273,7 @@ struct SettingsView: View {
                     Button(LeeoLadderText.switchToLifetimeEntry) { showsGraduation = true }
                 }
             }
-            LeeoTipJarLink<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar)
-            if let first = purchases.store.gifts.first, let last = purchases.store.gifts.last {
-                GiftLink(first: first, last: last, gifts: purchases.store.gifts)
-            }
-            Button("구매 복원") {
-                Task { await purchases.restore() }
-            }
-            .disabled(purchases.isWorking)
-        } header: {
-            Text(LeeoTipText.planSection)
-        } footer: {
-            if let message = purchases.failureMessage {
-                Text(message)
-            }
         }
-    }
-
-    /// 지금 칸을 한 줄로. 아직 App Store 에 묻는 중이면 '무료'라고 단정하지 않는다.
-    private var statusLine: String {
-        guard purchases.isKnown else { return String(localized: "확인 중…") }
-        return String(localized: "식당 무제한, 다녀온 뒤 기록 알림, iCloud 백업")
     }
 
     // MARK: - 다녀온 뒤 기록 알림 (Pro)
@@ -417,40 +365,4 @@ struct SettingsView: View {
 #Preview {
     SettingsView()
         .modelContainer(for: Restaurant.self, inMemory: true)
-}
-
-// MARK: - 선물하기
-
-/// 설정 ▸ 선물하기. 들어가면 칸 · 기간(Plus · Pro 1개월 · 1년)을 고르고 선물하는 한 화면이다(LeeoKit `LeeoGiftPickerView`).
-/// ⚠️ 상품이 App Store 에서 와야 줄이 선다(`isAvailable`). 이미 보냈거나 결제만 되고 코드를 못 받은 선물이 있으면 늘 선다.
-/// ⚠️ 선물 엔진은 따로 지켜본다 — 상품은 앱이 뜬 뒤에 온다. 적힌 순서대로 불러오므로 마지막이 오면 다 온 것이다.
-/// ⚠️ 선물 화면 문구는 LeeoKit 카탈로그(`LeeoGiftText`)에 있다. 설정 줄 "선물하기" 만 앱 카탈로그에 있다.
-private struct GiftLink: View {
-    @ObservedObject var first: LeeoGiftStore
-    @ObservedObject var last: LeeoGiftStore
-    let gifts: [LeeoGiftStore]
-    @State private var showSupport = false
-
-    private var senders: [LeeoGiftStore] {
-        gifts.filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
-    }
-
-    var body: some View {
-        let senders = self.senders
-        if !senders.isEmpty {
-            NavigationLink {
-                LeeoGiftPickerView<RestaurantMapSpec>(gifts: senders, showsRedeemLink: false,
-                                                      onContactSupport: { showSupport = true })
-                    .sheet(isPresented: $showSupport) {
-                        NavigationStack {
-                            LeeoFeedbackView<RestaurantMapSpec>(initialType: .bug,
-                                                                extraInfo: gifts.flatMap(\.supportLines),
-                                                                initialCategory: .purchase)
-                        }
-                    }
-            } label: {
-                Label("선물하기", systemImage: "gift")
-            }
-        }
-    }
 }

@@ -228,19 +228,19 @@ struct ReviewFeedView: View {
     private var others: some View {
         switch store.phase {
         case .idle, .loading:
-            HStack { Spacer(); ProgressView(); Spacer() }
+            LeeoStatusView(.loading(), layout: .row)
         case .preparing:
             EmptyView()   // 아직 열지 않았으면 이 칸을 통째로 숨긴다 (list 가 거른다)
         case .offline:
-            status("연결할 수 없어요", "인터넷 연결을 확인한 뒤 다시 불러와 주세요.", symbol: "wifi.slash", retries: true)
+            LeeoStatusView(.offline, layout: .row) { await store.load() }
         case .failed:
-            status("후기를 불러오지 못했어요", "잠시 뒤 다시 불러와 주세요.", symbol: "exclamationmark.triangle", retries: true)
+            LeeoStatusView(.failed(), layout: .row) { await store.load() }
         case .loaded:
             if store.visible.isEmpty {
-                status("아직 후기가 없어요",
-                       // 단골이 되는 법은 위 '내 단골집' 칸이 이미 말한다 — 여기서 되풀이하지 않는다
-                       myRegulars.isEmpty ? nil : "내 단골집 후기를 처음으로 올려 보세요.",
-                       symbol: "heart.circle", retries: false)
+                // 단골이 되는 법은 위 '내 단골집' 칸이 이미 말한다 — 여기서 되풀이하지 않는다
+                LeeoStatusView(.empty(title: String(localized: "아직 후기가 없어요"),
+                                      message: myRegulars.isEmpty ? nil : String(localized: "내 단골집 후기를 처음으로 올려 보세요."),
+                                      symbol: "heart.circle"), layout: .row)
             }
             ForEach(store.visible) { review in
                 RegularCardView(review: review)
@@ -268,23 +268,6 @@ struct ReviewFeedView: View {
                     .frame(maxWidth: .infinity)
             }
         }
-    }
-
-    private func status(_ title: LocalizedStringKey, _ detail: LocalizedStringKey?, symbol: String, retries: Bool) -> some View {
-        VStack(spacing: 6) {
-            Image(systemName: symbol).font(.title2).foregroundStyle(.secondary).accessibilityHidden(true)
-            Text(title).font(.subheadline.weight(.semibold))
-            if let detail {
-                Text(detail).font(.caption).foregroundStyle(.secondary).multilineTextAlignment(.center)
-            }
-            if retries {
-                Button("다시 불러오기") { Task { await store.load() } }
-                    .font(.subheadline)
-                    .padding(.top, 2)
-            }
-        }
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 12)
     }
 
     @ViewBuilder
@@ -608,12 +591,11 @@ struct ReportedReviewsView: View {
         List {
             switch phase {
             case .loading:
-                ProgressView().frame(maxWidth: .infinity)
+                LeeoStatusView(.loading(), layout: .row)
             case .failed:
-                ContentUnavailableView("신고를 불러오지 못했어요", systemImage: "wifi.exclamationmark",
-                                       description: Text("연결을 확인한 뒤 당겨서 다시 불러 주세요."))
+                LeeoStatusView(.failed(), layout: .row) { await load() }
             case .loaded where reports.isEmpty:
-                ContentUnavailableView("들어온 신고가 없어요", systemImage: "checkmark.shield")
+                LeeoStatusView(.empty(title: String(localized: "들어온 신고가 없어요"), symbol: "checkmark.shield"), layout: .row)
             case .loaded:
                 Section {
                     ForEach(reports) { row($0) }
