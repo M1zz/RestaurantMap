@@ -56,14 +56,14 @@ struct SettingsView: View {
                         Label("맛 항목 관리", systemImage: "slider.horizontal.3")
                     }
                     Button { showsPhotoImport = true } label: {
-                        Label("사진으로 지난 맛집 불러오기", systemImage: "photo.on.rectangle.angled")
+                        LeeoRowLabel("사진으로 지난 맛집 불러오기", systemImage: "photo.on.rectangle.angled")
                     }
                     Button { showsGoogleImport = true } label: {
-                        Label("구글 지도에서 가져오기", systemImage: "square.and.arrow.down")
+                        LeeoRowLabel("구글 지도에서 가져오기", systemImage: "square.and.arrow.down")
                     }
                     ShareLink(item: RestaurantExport(restaurants: restaurants),
                               preview: SharePreview(RestaurantExport.fileName)) {
-                        Label("식당 · 방문 기록 CSV로 내보내기", systemImage: "tablecells")
+                        LeeoRowLabel("식당 · 방문 기록 CSV로 내보내기", systemImage: "tablecells")
                     }
                     .disabled(restaurants.isEmpty)
                 } header: {
@@ -112,7 +112,8 @@ struct SettingsView: View {
                         }
                     } label: {
                         HStack {
-                            LockedLabel(title: "iCloud에 백업", systemImage: "icloud.and.arrow.up", feature: .backup)
+                            LeeoRowLabel("iCloud에 백업", systemImage: "icloud.and.arrow.up")
+                            LockBadge(feature: .backup)
                             Spacer()
                             if backupService.isBackingUp {
                                 ProgressView()
@@ -126,7 +127,7 @@ struct SettingsView: View {
                         showRestoreAlert = true
                     } label: {
                         HStack {
-                            Label("iCloud에서 복구", systemImage: "icloud.and.arrow.down")
+                            LeeoRowLabel("iCloud에서 복구", systemImage: "icloud.and.arrow.down")
                             Spacer()
                             if backupService.isRestoring {
                                 ProgressView()

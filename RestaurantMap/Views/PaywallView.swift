@@ -593,7 +593,6 @@ struct LockedLabel: View {
     let title: LocalizedStringKey
     var systemImage: String?
     let feature: RestaurantFeature
-    @State private var purchases = Purchases.shared
 
     var body: some View {
         HStack(spacing: 8) {
@@ -602,11 +601,21 @@ struct LockedLabel: View {
             } else {
                 Text(title)
             }
-            if !purchases.allows(feature) {
-                Image(systemName: "lock.fill")
-                    .foregroundStyle(.secondary)
-                    .accessibilityLabel(Text(String(localized: "잠김, \(feature.tier.title) 필요")))
-            }
+            LockBadge(feature: feature)
+        }
+    }
+}
+
+/// 아직 안 열린 기능에만 뜨는 자물쇠.
+struct LockBadge: View {
+    let feature: RestaurantFeature
+    @State private var purchases = Purchases.shared
+
+    var body: some View {
+        if !purchases.allows(feature) {
+            Image(systemName: "lock.fill")
+                .foregroundStyle(.secondary)
+                .accessibilityLabel(Text(String(localized: "잠김, \(feature.tier.title) 필요")))
         }
     }
 }
