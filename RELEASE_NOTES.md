@@ -3,6 +3,176 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.52.4
+
+### 앱스토어 (한국어)
+
+같은 식당을 다시 추가하면 방문으로 남아요
+두 번 저장된 식당을 찾아 하나로 합쳐 드려요
+먹은 메뉴를 메뉴판에 바로 올릴 수 있어요
+음식 종류를 고르면 그 안에서 1위부터 보여요
+
+### App Store (en)
+
+Adding the same place again now logs a visit
+Find places saved twice and merge them into one
+Add dishes you've had to the menu in one tap
+Pick a cuisine to see your ranking within it
+
+### App Store (en-GB)
+
+Adding the same place again now logs a visit
+Find places saved twice and merge them into one
+Add dishes you've had to the menu in one tap
+Pick a cuisine to see your ranking within it
+
+### App Store (ja)
+
+同じお店をもう一度追加すると訪問として残ります
+重複したお店を見つけて1つにまとめます
+食べた料理をメニューにすぐ追加できます
+料理の種類を選ぶと、その中の1位から並びます
+
+### App Store (zh-Hans)
+
+再次添加同一家餐厅，会记为一次到访
+自动找出重复保存的餐厅，可合并为一家
+吃过的菜一点就能加入菜单
+选择菜系，就能看到该菜系里的排名
+
+### App Store (zh-Hant)
+
+再次加入同一家餐廳，會記為一次造訪
+自動找出重複儲存的餐廳，可合併為一家
+吃過的菜一點就能加入菜單
+選擇料理種類，就能看到該類的排名
+
+### App Store (Russian)
+
+Повторно добавленный ресторан станет визитом
+Дубли ресторанов найдутся и объединятся в один
+Съеденные блюда добавляются в меню одним касанием
+Выберите кухню и увидите свой рейтинг внутри неё
+
+### App Store (Spanish)
+
+Añadir el mismo sitio otra vez cuenta como visita
+Detecta sitios duplicados y combínalos en uno
+Añade a la carta lo que has comido con un toque
+Elige un tipo de cocina y mira su clasificación
+
+### App Store (German)
+
+Erneut hinzugefügte Lokale zählen als Besuch
+Doppelte Lokale finden und zusammenführen
+Gegessene Gerichte mit einem Tipp zur Karte
+Küche wählen und die Rangliste darin sehen
+
+### App Store (French)
+
+Ajouter à nouveau une adresse compte une visite
+Repérez les doublons et fusionnez-les en un
+Ajoutez au menu les plats goûtés d’un geste
+Choisissez une cuisine pour voir son classement
+
+### App Store (Italian)
+
+Se riaggiungi un locale, diventa una visita
+Trova i locali doppi e uniscili in uno solo
+Aggiungi al menu i piatti provati con un tocco
+Scegli una cucina e guarda la sua classifica
+
+### App Store (pt-BR)
+
+Adicionar o mesmo lugar de novo vira uma visita
+Encontre lugares repetidos e junte em um só
+Ponha no cardápio o que você já comeu num toque
+Escolha uma culinária e veja o ranking dela
+
+### App Store (Thai)
+
+เพิ่มร้านเดิมอีกครั้งจะบันทึกเป็นการไปร้านนั้น
+ค้นหาร้านที่บันทึกซ้ำแล้วรวมเป็นร้านเดียวได้
+แตะครั้งเดียวเพิ่มจานที่เคยกินลงในเมนู
+เลือกประเภทอาหารเพื่อดูอันดับในประเภทนั้น
+
+### App Store (Vietnamese)
+
+Thêm lại quán cũ sẽ được ghi thành một lần ghé
+Tìm quán bị lưu trùng và gộp lại thành một
+Thêm món đã ăn vào thực đơn chỉ với một chạm
+Chọn loại món để xem xếp hạng trong loại đó
+
+### App Store (Czech)
+
+Znovu přidaný podnik se uloží jako návštěva
+Najde duplicitní podniky a sloučí je do jednoho
+Snědená jídla přidáte do menu jedním klepnutím
+Vyberte kuchyni a uvidíte pořadí v ní
+
+### App Store (Danish)
+
+Tilføjer du samme sted igen, bliver det et besøg
+Find steder gemt to gange, og flet dem til ét
+Føj retter, du har spist, til menuen med ét tryk
+Vælg et køkken, og se din rangliste for det
+
+### App Store (Greek)
+
+Αν ξαναπροσθέσεις ένα μέρος, γράφεται επίσκεψη
+Βρες διπλά μέρη και συγχώνευσέ τα σε ένα
+Βάλε στο μενού ό,τι έφαγες με ένα άγγιγμα
+Διάλεξε κουζίνα και δες την κατάταξή της
+
+### App Store (Finnish)
+
+Saman paikan lisääminen uudelleen on nyt käynti
+Löydä kahdesti tallennetut paikat ja yhdistä ne
+Lisää syömäsi annokset listalle napautuksella
+Valitse keittiö ja näet sen oman järjestyksen
+
+### App Store (Indonesian)
+
+Menambah tempat yang sama dicatat jadi kunjungan
+Temukan tempat ganda dan gabungkan jadi satu
+Tambahkan hidangan ke menu dengan sekali ketuk
+Pilih jenis masakan untuk melihat peringkatnya
+
+### App Store (Norwegian Bokmål)
+
+Legger du til samme sted igjen, blir det et besøk
+Finn steder lagret to ganger og slå dem sammen
+Legg retter du har spist på menyen med ett trykk
+Velg et kjøkken og se rangeringen din der
+
+### App Store (Dutch)
+
+Dezelfde plek opnieuw toevoegen telt als bezoek
+Vind dubbele plekken en voeg ze samen tot één
+Zet gegeten gerechten met één tik op de kaart
+Kies een keuken en bekijk je ranglijst daarin
+
+### App Store (Polish)
+
+Ponownie dodane miejsce zapisze się jako wizyta
+Znajdź zdublowane miejsca i połącz je w jedno
+Dodaj zjedzone dania do menu jednym dotknięciem
+Wybierz kuchnię i zobacz ranking w jej obrębie
+
+### App Store (Swedish)
+
+Lägger du till samma ställe igen blir det ett besök
+Hitta dubbletter och slå ihop dem till ett ställe
+Lägg till rätter du ätit på menyn med ett tryck
+Välj ett kök och se din rankning inom det
+
+### App Store (Turkish)
+
+Aynı yeri yeniden eklemek artık ziyaret sayılır
+İki kez kaydedilen yerleri bul ve birleştir
+Yediğin yemekleri tek dokunuşla menüye ekle
+Mutfak türünü seç, içindeki sıralamanı gör
+
 ## 2026.52.3
 
 ### 앱스토어 (한국어)

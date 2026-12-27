@@ -179,7 +179,8 @@ struct RestaurantListView: View {
         return restaurants.filter { restaurant in
             if let categoryFilter, restaurant.foodCategory.id != categoryFilter.id { return false }
             guard !query.isEmpty else { return restaurant.placeKind == kind }
-            let menus = (restaurant.visits ?? []).map(\.displayMenuName) + (restaurant.menus ?? []).map(\.name)
+            let visits = restaurant.visits ?? []
+            let menus = visits.map(\.displayMenuName) + visits.map(\.notes) + (restaurant.menus ?? []).map(\.name)
             return ([restaurant.name, restaurant.address, restaurant.notes, restaurant.foodCategory.localizedName] + menus)
                 .contains { $0.localizedCaseInsensitiveContains(query) }
         }

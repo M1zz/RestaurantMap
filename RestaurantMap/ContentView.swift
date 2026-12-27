@@ -25,6 +25,10 @@ struct ContentView: View {
     @AppStorage("firstValuePaywallShown") private var firstValuePaywallShown = false
     /// 지금 시트가 식당을 한 번이라도 열었는가 — 연 뒤에 사라졌으면 지운 것이라 오류 화면을 띄우지 않는다.
     @State private var openedRestaurant = false
+    /// 둘로 저장된 같은 집 — 합칠지 묻는 시트. 앱을 켤 때마다 한 번까지만 묻는다 (→ SamePlace.swift).
+    @State private var duplicates: DuplicateGroups?
+    @State private var askedDuplicates = false
+    @AppStorage("welcome.regulars.seen") private var welcomeSeen = false
     /// 새 디자인 미리 써 보기 (설정 ▸ 앞으로 만들 기능). 꺼져 있으면 지금 화면: 탭 넷(지도 · 목록 · 단골 후기 · 취향).
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
     /// 나만 쓰기를 켜면 남의 후기를 보는 탭을 숨긴다 (→ 설정). 새 디자인에서는 도장첩이 그 줄을 숨긴다.
@@ -47,6 +51,20 @@ struct ContentView: View {
             firstValuePaywallShown = true
             firstValueCount = SavedCount(id: restaurants.filter { !$0.isGone }.count)
         }
+    }
+
+    private func askAboutDuplicates() async {
+        try? await Task.sleep(for: .seconds(3))
+        guard !Task.isCancelled, welcomeSeen, !askedDuplicates, router.restaurantID == nil, router.visitDraft == nil,
+              !showsSalePaywall, !showsGraduation, firstValueCount == nil else { return }
+        #if DEBUG
+        if let scene = ScreenshotScene.current, scene != .duplicates { return }
+        #endif
+        let groups = SamePlace.duplicates(in: restaurants)
+        // LeeoKit 의 다른 안내(설문 · 새 소식 · 축하)와 겹치지 않게 자리를 받는다. 못 받으면 다음에 묻는다
+        guard !groups.isEmpty, LeeoPromptStage.shared.begin("duplicates", .notice) else { return }
+        askedDuplicates = true
+        duplicates = DuplicateGroups(groups: groups)
     }
 
     var body: some View {
@@ -181,6 +199,9 @@ struct ContentView: View {
         .task(id: restaurants.count) {
             RestaurantPlan.noteSavedDates(restaurants.filter { !$0.isGone }.map(\.visitDate))
         }
+        // iCloud 에서 식당이 들어오는 중이면 잠잠해질 때까지 기다린다
+        .task(id: "\(restaurants.count)|\(welcomeSeen)") { await askAboutDuplicates() }
+        .sheet(item: $duplicates, onDismiss: { LeeoPromptStage.shared.end("duplicates") }) { DuplicatesView(groups: $0.groups) }
         .sheet(isPresented: $showsGraduation) {
             LeeoGraduationOfferView(graduate: purchases.product(RestaurantPlan.graduateID)) {
                 await purchases.refresh()

@@ -2,6 +2,7 @@ import SwiftUI
 import MapKit
 import SwiftData
 import OSLog
+import LeeoKit
 
 struct AddRestaurantView: View {
     @Environment(\.modelContext) private var modelContext
@@ -39,6 +40,18 @@ struct AddRestaurantView: View {
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
     @State private var pendingSave = false
+    /// 이미 저장한 같은 집이 있는데도 새 식당으로 따로 저장할지.
+    @State private var savesSeparately = false
+
+    /// 적은 이름 · 주소 · 자리로 이미 저장한 같은 집 (→ SamePlace.swift).
+    private var savedPlace: Restaurant? {
+        savedRestaurants.samePlace(name: name, address: address, coordinate: selectedCoordinate, within: SamePlace.likely)
+    }
+
+    /// 이번 기록이 들어갈 식당. nil 이면 새 식당을 만든다.
+    private var target: Restaurant? { savesSeparately ? nil : savedPlace }
+
+    private var canSave: Bool { target != nil || purchases.canAddRestaurant(having: savedRestaurants.count) }
 
     /// 빈 칸으로 열었을 때(목록의 +) 지금 위치 근처 식당을 띄워 고르면 채운다 (→ NearbyRestaurants).
     @StateObject private var locator = LocationDelegate()
@@ -129,6 +142,9 @@ struct AddRestaurantView: View {
                     nearbySection
                 }
 
+                if let savedPlace { savedPlaceSection(savedPlace) }
+
+                // 식당에 남는 것
                 Section("기본 정보") {
                     FoodCategoryPicker(selection: $foodCategory)
 
@@ -137,8 +153,13 @@ struct AddRestaurantView: View {
                     TextField("카테고리 (예: 한식, 중식)", text: POICategoryMapper.editable($category))
                     TextField("전화번호", text: $phoneNumber)
                         .keyboard(.phonePad)
+                    Button { showingMap = true } label: {
+                        Label("위치 고치기", systemImage: "map")
+                    }
+                    .foregroundStyle(.stampText)
                 }
-                
+
+                // 이번 방문에 남는 것
                 Section("방문 정보") {
                     // 가본곳/가볼곳 선택
                     Picker("구분", selection: $listType) {
@@ -184,29 +205,10 @@ struct AddRestaurantView: View {
                     VisitScoreSection(score: $score, stars: rating)
                 }
 
-                Section("위치") {
-                    Button {
-                        showingMap = true
-                    } label: {
-                        HStack {
-                            VStack(alignment: .leading) {
-                                Text("위도: \(selectedCoordinate.latitude, specifier: "%.6f")")
-                                Text("경도: \(selectedCoordinate.longitude, specifier: "%.6f")")
-                            }
-                            .font(.caption)
-                            .foregroundStyle(.secondary)
-                            
-                            Spacer()
-                            
-                            Image(systemName: "map")
-                                .foregroundStyle(.stampText)
-                        }
-                    }
-                }
-                
-                Section("메모") {
+                // 가본 곳의 메모는 그날의 방문에, 가볼 곳의 메모는 식당에 남는다
+                Section(listType == .visited ? "방문 메모" : "식당 메모") {
                     TextEditor(text: $notes)
-                        .accessibilityLabel(Text("메모"))
+                        .accessibilityLabel(Text(listType == .visited ? "방문 메모" : "식당 메모"))
                         .frame(minHeight: 100)
                 }
             }
@@ -225,7 +227,7 @@ struct AddRestaurantView: View {
                 
                 ToolbarItem(placement: .confirmationAction) {
                     Button("저장", systemImage: "checkmark") {
-                        if purchases.canAddRestaurant(having: savedRestaurants.count) {
+                        if canSave {
                             saveRestaurant()
                         } else {
                             // 적은 내용은 그대로 둔다. Plus 를 열고 돌아오면 바로 저장된다.
@@ -251,7 +253,7 @@ struct AddRestaurantView: View {
             }
             .sheet(item: $paywallFeature, onDismiss: {
                 // 막혀서 페이월에 갔다가 열고 돌아왔으면 하던 저장을 마친다.
-                if pendingSave, purchases.canAddRestaurant(having: savedRestaurants.count) { saveRestaurant() }
+                if pendingSave, canSave { saveRestaurant() }
                 pendingSave = false
             }) { feature in
                 PaywallView(highlight: feature)
@@ -267,6 +269,29 @@ struct AddRestaurantView: View {
         .platformSheet()
     }
     
+    // MARK: 이미 저장한 집
+
+    private func savedPlaceSection(_ place: Restaurant) -> some View {
+        Section {
+            VStack(alignment: .leading, spacing: 2) {
+                Text(verbatim: place.name)
+                    .font(.headline)
+                Text(verbatim: [place.listType.displayName, place.hasVisits ? String(localized: "\(place.visitCount)회") : place.address]
+                    .filter { !$0.isEmpty }.joined(separator: " · "))
+                    .foregroundStyle(.secondary)
+            }
+            .accessibilityElement(children: .combine)
+            Toggle("다른 식당으로 따로 저장", isOn: $savesSeparately)
+        } header: {
+            Text("이미 저장한 식당이에요")
+        } footer: {
+            if !savesSeparately {
+                Text(listType == .visited ? "저장하면 이 식당의 방문 기록으로 들어가요." : "이미 목록에 있어서 새로 만들지 않아요.")
+                    .font(.body)
+            }
+        }
+    }
+
     // MARK: 근처 식당
 
     @ViewBuilder
@@ -377,43 +402,55 @@ struct AddRestaurantView: View {
     }
 
     private func saveRestaurant() {
-        logger.info("식당 저장 시작: 이름=\(name), 주소=\(address), 카테고리=\(category), 별점=\(rating), 메뉴=\(menuItem), 구분=\(listType.displayName)")
-
-        let restaurant = Restaurant(
-            name: name,
-            address: address,
-            latitude: selectedCoordinate.latitude,
-            longitude: selectedCoordinate.longitude,
-            notes: notes,
-            rating: rating,
-            visitDate: visitDate,
-            category: category,
-            phoneNumber: phoneNumber,
-            categoryIcon: POICategoryMapper.toIcon(category),
-            foodCategory: foodCategory,
-            listType: listType
-        )
-
-        modelContext.insert(restaurant)
+        let isVisit = listType == .visited
+        let separated = savesSeparately ? savedPlace : nil
         // 저장에 실패하면 이번에 넣은 것만 걷어 낸다
-        var inserted: [any PersistentModel] = [restaurant]
+        var inserted: [any PersistentModel] = []
 
-        // 가본곳일 때만 첫 방문 기록 생성 (별점이 있거나 메뉴가 입력된 경우)
-        if listType == .visited && (rating > 0 || !menuItem.isEmpty || score != nil || !selectedPhotos.isEmpty) {
-            let firstVisit = Visit(
-                restaurant: restaurant,
+        let place: Restaurant
+        let isNew = target == nil
+        if let target {
+            place = target
+        } else {
+            place = Restaurant(
+                name: name,
+                address: address,
+                latitude: selectedCoordinate.latitude,
+                longitude: selectedCoordinate.longitude,
+                notes: isVisit ? "" : notes,
+                rating: isVisit ? rating : 0,
                 visitDate: visitDate,
-                notes: notes,
-                rating: rating
+                category: category,
+                phoneNumber: phoneNumber,
+                categoryIcon: POICategoryMapper.toIcon(category),
+                foodCategory: foodCategory,
+                listType: listType
             )
-            firstVisit.menuItem = menuItem
-            firstVisit.score = score
-            modelContext.insert(firstVisit)
-            inserted.append(firstVisit)
-            for image in selectedPhotos {
-                if let photo = firstVisit.addPhoto(image) { inserted.append(photo) }
+            modelContext.insert(place)
+            inserted.append(place)
+        }
+        let before = (phone: place.phoneNumber, notes: place.notes, isWishlist: place.isWishlist)
+        if !isNew {
+            if place.phoneNumber.isEmpty { place.phoneNumber = phoneNumber }
+            if !isVisit, !notes.isEmpty { place.notes = [place.notes, notes].filter { !$0.isEmpty }.joined(separator: "\n") }
+        }
+
+        // 가본 곳은 늘 방문을 하나 남긴다 — 날짜 · 별점 · 메뉴 · 사진 · 메모는 식당이 아니라 방문의 것이다
+        if isVisit {
+            let visit = Visit(restaurant: place, visitDate: visitDate, notes: notes, rating: rating)
+            visit.score = score
+            modelContext.insert(visit)
+            inserted.append(visit)
+            let known = Set((place.menus ?? []).map(\.persistentModelID))
+            if let menu = place.menu(named: menuItem, in: modelContext) {
+                visit.menu = menu
+                visit.menuItem = menu.name
+                if !known.contains(menu.persistentModelID) { inserted.append(menu) }
             }
-            logger.info("첫 방문 기록 생성: 메뉴=\(menuItem), 별점=\(rating), 사진=\(selectedPhotos.count)장")
+            for image in selectedPhotos {
+                if let photo = visit.addPhoto(image) { inserted.append(photo) }
+            }
+            place.isWishlist = false
         }
 
         // 자동 저장에 맡기지 않는다 — 실패하면 알리고 화면을 닫지 않는다
@@ -424,10 +461,18 @@ struct AddRestaurantView: View {
             // 저장되지 않은 식당을 컨텍스트에 남겨 두면 다시 '저장' 을 누를 때마다 같은 식당이 하나씩 더 생긴다.
             // rollback() 은 같은 컨텍스트에서 아직 저장되지 않은 다른 화면의 고침까지 버리므로, 이번에 넣은 것만 지운다.
             for model in inserted.reversed() { modelContext.delete(model) }
+            if !isNew { (place.phoneNumber, place.notes, place.isWishlist) = before }
             saveFailed = true
             return
         }
-        RestaurantEvents.saved(from: .manual)
+        if isNew {
+            RestaurantEvents.saved(from: .manual)
+            // 따로 두겠다고 고른 집을 앱이 다시 합치자고 묻지 않게
+            if let separated { SamePlace.keepApart([separated, place]) }
+        } else if isVisit {
+            LeeoAnalyticsCenter.track(.custom(name: "visit_saved", parameters: [:]))
+            Task { await RegularReviews.shared.refreshSnapshot(for: place) }
+        }
         dismiss()
     }
 }
