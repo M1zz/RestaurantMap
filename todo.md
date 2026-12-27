@@ -64,7 +64,8 @@
 - [x] 새 문구 6개 24개 언어, `CompanionFilterTests` 4개, DEBUG 장면 `-screenshotScene companions -leeo.preview.companions.map YES`(시드 방문에 함께한 사람)
 - [x] LeeoKit 3.95.2, iOS 테스트 · macOS 빌드 통과, 시뮬레이터에서 걸러진 지도 · 이름표 · 페이월 확인
 - [ ] 실기기: 메뉴에서 이름 고르기 · 풀기, 아이패드 · 맥 메뉴 모양 (시뮬레이터에서는 메뉴를 눌러 보지 못했다)
-- [ ] visionOS 서명 빌드가 App Clip 권한(`associated-appclip-app-identifiers`) 때문에 실패한다 — 이번 변경 전부터. 서명 없이는 통과. 배포 전에 visionOS 에서 그 권한을 빼야 한다
+- [x] visionOS 서명 빌드: 12/25 배포(2026.52.2 빌드 46)에서 App Clip 권한이 있는 채로 통과했다. 고칠 것 없음
+- [ ] 맥 · visionOS 2026.52.4 배포: 2026.52.2 가 심사 대기라 12/27 에 거절됨. 그 심사가 끝나면 `--platform macos`, `--platform visionos` 로 하나씩 낸다 (iOS 2026.52.4 빌드 49 는 12/27 심사 제출)
 - [ ] 정식으로 낼 때: 스위치 걷어 내고 `.shipped`, 스토어 문구 · 릴리즈 노트에 한 줄
 - [ ] 그 사용자에게 답장
 
