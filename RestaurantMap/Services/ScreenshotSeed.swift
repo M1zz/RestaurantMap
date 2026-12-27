@@ -155,8 +155,8 @@ enum ScreenshotSeed {
 ///   18.0  상세를 닫고 취향: 맛 지도
 enum ScreenshotDemo {
     static let step = Notification.Name("ScreenshotDemo.step")
-    /// 예시 데이터의 '오늘'
-    static let today = DateComponents(calendar: .current, year: 2026, month: 11, day: 28, hour: 19).date!
+    /// 예시 데이터의 '오늘'. 태국은 기기 달력이 불기라 양력으로 고정한다
+    static let today = DateComponents(calendar: Calendar(identifier: .gregorian), year: 2026, month: 11, day: 28, hour: 19).date!
 
     static let timeline: [(TimeInterval, String)] = [
         (3.5, "stamp"),
