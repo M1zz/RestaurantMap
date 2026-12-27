@@ -83,7 +83,7 @@ extension Restaurant {
     func menu(named raw: String, in context: ModelContext) -> MenuItem? {
         let name = raw.trimmingCharacters(in: .whitespaces)
         guard !name.isEmpty else { return nil }
-        if let existing = menus?.first(where: { $0.name == name }) { return existing }
+        if let existing = menus?.first(where: { !$0.isDeleted && $0.name.nameKey == name.nameKey }) { return existing }
         let created = MenuItem(name: name, restaurant: self)
         context.insert(created)
         return created

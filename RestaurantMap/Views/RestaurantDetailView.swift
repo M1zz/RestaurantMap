@@ -19,6 +19,8 @@ struct RestaurantDetailView: View {
     @State private var showingAddVisit = false
     @State private var selectedVisit: Visit?
     @State private var isEditing = false
+    @State private var fixingLocation = false
+    @State private var merging = false
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
     @State private var showingPlaceCard = false
@@ -135,6 +137,8 @@ struct RestaurantDetailView: View {
             .sheet(isPresented: $showingPlaceCard) {
                 ShareCardSheet(subject: .place(restaurant, rank: rank))
             }
+            .sheet(isPresented: $fixingLocation) { MapSelectionView(coordinate: fixedLocation) }
+            .sheet(isPresented: $merging) { MergePickerView(keeper: restaurant, others: allRestaurants.filter { $0 !== restaurant }) }
             .sheet(isPresented: $composingReview) { ReviewComposeView(restaurant: restaurant) }
             .mapItemDetailSheet(item: $shownPlace)
             // 이름 · 자리가 바뀌면(편집) 다시 찾는다.
@@ -179,6 +183,7 @@ struct RestaurantDetailView: View {
                 .listRowBackground(Color.card)
 
             Section {
+                mergeButton
                 Button(role: .destructive) {
                     showingDeleteAlert = true
                 } label: {
@@ -203,67 +208,18 @@ struct RestaurantDetailView: View {
     /// 절을 접지 않고 한 화면에 차례로 편 짜임: 단골 인정 · 점수 · 맛 · 메뉴 · 방문 기록 · 기본 정보 · 메모 · 위치.
     private var legacyForm: some View {
         Form {
-            if !restaurant.isWishlist {
-                regularSection
-                ScoreSection(restaurant: restaurant,
-                             signatureRank: allRestaurants.signatureRanks()[restaurant.persistentModelID],
-                             signatureTitle: SignatureList.title(signatureName))
-                TasteShiftSection(restaurant: restaurant)
-                gourmetSection
-                tasteSection
-                shareSection
+            if isEditing {
+                // 편집: 고칠 칸만 맨 위에 — 방문 기록을 지나 내려가지 않게
+                basicInfoSection
+                notesSection
+            } else {
+                legacySections
             }
-
-            // 응원 부탁 — 이미 Pro 인 사람에게만, 방문 기록을 꽤 쌓아 온 때 드물게(방문을 남기고 돌아온 자리)
-            if purchases.tier == .pro {
-                Section {
-                    LeeoTipAskSlot<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar,
-                                                      reached: RestaurantMapTipMoments.reachedNow(in: allRestaurants))
-                        .listRowInsets(EdgeInsets())
-                        .listRowBackground(Color.clear)
-                }
-            }
-
-            // 메뉴 목록
-            Section {
-                NavigationLink(destination: MenuListView(restaurant: restaurant)) {
-                    HStack {
-                        Image(systemName: "fork.knife.circle.fill")
-                            .foregroundStyle(.stampText)
-                        Text("메뉴 관리")
-                        Spacer()
-                        if let menuCount = restaurant.menus?.count, menuCount > 0 {
-                            Text("\(menuCount)개")
-                                .font(.body)
-                                .foregroundStyle(.secondary)
-                        }
-                    }
-                }
-
-                // 또 시킬 메뉴 — 다음에 와서 바로 본다
-                let again = (restaurant.menus ?? []).filter { !$0.isDeleted && $0.wouldOrderAgain == true }
-                    .sorted { $0.displayRating > $1.displayRating }
-                if !again.isEmpty {
-                    VStack(alignment: .leading, spacing: 4) {
-                        ReorderLabel(again: true)
-                            .foregroundStyle(.stampText)
-                        Text(again.map(\.name).formatted(.list(type: .and)))
-                            .font(.body)
-                    }
-                    .accessibilityElement(children: .combine)
-                }
-            } header: {
-                Text("메뉴")
-            }
-
-            visitsSection
-            basicInfoSection
-            notesSection
-            legacyLocationSection
 
             avoidSection
 
             Section {
+                mergeButton
                 Button(role: .destructive) {
                     showingDeleteAlert = true
                 } label: {
@@ -277,6 +233,67 @@ struct RestaurantDetailView: View {
         }
         .paperBackground()
         .navigationTitle(restaurant.name)
+    }
+
+    @ViewBuilder
+    private var legacySections: some View {
+        if !restaurant.isWishlist {
+            regularSection
+            ScoreSection(restaurant: restaurant,
+                         signatureRank: allRestaurants.signatureRanks()[restaurant.persistentModelID],
+                         signatureTitle: SignatureList.title(signatureName))
+            TasteShiftSection(restaurant: restaurant)
+            gourmetSection
+            tasteSection
+            shareSection
+        }
+
+        // 응원 부탁 — 이미 Pro 인 사람에게만, 방문 기록을 꽤 쌓아 온 때 드물게(방문을 남기고 돌아온 자리)
+        if purchases.tier == .pro {
+            Section {
+                LeeoTipAskSlot<RestaurantMapSpec>(tipJar: RestaurantMapTip.tipJar,
+                                                  reached: RestaurantMapTipMoments.reachedNow(in: allRestaurants))
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+            }
+        }
+
+        // 메뉴 목록
+        Section {
+            NavigationLink(destination: MenuListView(restaurant: restaurant)) {
+                HStack {
+                    Image(systemName: "fork.knife.circle.fill")
+                        .foregroundStyle(.stampText)
+                    Text("메뉴 관리")
+                    Spacer()
+                    if let menuCount = restaurant.menus?.count, menuCount > 0 {
+                        Text("\(menuCount)개")
+                            .font(.body)
+                            .foregroundStyle(.secondary)
+                    }
+                }
+            }
+
+            // 또 시킬 메뉴 — 다음에 와서 바로 본다
+            let again = (restaurant.menus ?? []).filter { !$0.isDeleted && $0.wouldOrderAgain == true }
+                .sorted { $0.displayRating > $1.displayRating }
+            if !again.isEmpty {
+                VStack(alignment: .leading, spacing: 4) {
+                    ReorderLabel(again: true)
+                        .foregroundStyle(.stampText)
+                    Text(again.map(\.name).formatted(.list(type: .and)))
+                        .font(.body)
+                }
+                .accessibilityElement(children: .combine)
+            }
+        } header: {
+            Text("메뉴")
+        }
+
+        visitsSection
+        basicInfoSection
+        notesSection
+        legacyLocationSection
     }
 
     /// 안 갈 곳 — 표시하면 추천 · 순위에서 빠지고, 지도에는 흐린 ✕ 로 남는다. 기록은 그대로다.
@@ -656,36 +673,39 @@ struct RestaurantDetailView: View {
     private var basicInfoSection: some View {
         Section("기본 정보") {
             if isEditing {
-                // 편집 모드
-                TextField("식당 이름", text: $restaurant.name)
-                TextField("주소", text: $restaurant.address)
-                TextField("카테고리", text: POICategoryMapper.editable($restaurant.category))
-                TextField("전화번호", text: $restaurant.phoneNumber)
-                    .keyboard(.phonePad)
-                TextField("보고 저장한 글 링크", text: $restaurant.sourceLink)
-                    .keyboard(.url)
-                    .noAutocapitalization()
-                    .autocorrectionDisabled()
-
+                // 칸마다 이름을 붙인다 — 채워진 칸은 자리 글이 사라져 무엇인지 알 수 없다
+                editRow("식당 이름", text: $restaurant.name)
                 FoodCategoryPicker(selection: Binding(
                     get: { restaurant.foodCategory },
                     set: { restaurant.foodCategory = $0 }
                 ))
-
-                // 가본 곳 / 가볼 곳
-                Picker("구분", selection: Binding(
-                    get: { restaurant.listType },
-                    set: { restaurant.listType = $0 }
-                )) {
-                    ForEach([RestaurantListType.visited, RestaurantListType.wishlist], id: \.self) { type in
-                        HStack {
-                            Image(systemName: type.icon)
-                            Text(type.displayName)
-                        }
-                        .tag(type)
-                    }
+                editRow("주소", text: $restaurant.address)
+                Button { fixingLocation = true } label: { Label("위치 고치기", systemImage: "map") }
+                    .foregroundStyle(.stampText)
+                editRow("전화번호", text: $restaurant.phoneNumber)
+                    .keyboard(.phonePad)
+                if let place, canFill(from: place) {
+                    Button { fill(from: place) } label: { Label("Apple 지도에서 빈칸 채우기", systemImage: "wand.and.stars") }
+                        .foregroundStyle(.stampText)
                 }
-                .pickerStyle(.segmented)
+                editRow("카테고리", text: POICategoryMapper.editable($restaurant.category))
+                editRow("보고 저장한 글 링크", text: $restaurant.sourceLink)
+                    .keyboard(.url)
+                    .noAutocapitalization()
+                    .autocorrectionDisabled()
+
+                // 다녀온 기록이 있으면 가본 곳이다 — 고를 것이 없다
+                if sortedVisits.isEmpty || restaurant.isWishlist {
+                    Picker("구분", selection: Binding(
+                        get: { restaurant.listType },
+                        set: { restaurant.listType = $0 }
+                    )) {
+                        ForEach([RestaurantListType.visited, RestaurantListType.wishlist], id: \.self) { type in
+                            Text(type.displayName).tag(type)
+                        }
+                    }
+                    .pickerStyle(.segmented)
+                }
             } else {
                 // 보기 모드
                 LabeledContent("주소", value: restaurant.address)
@@ -719,6 +739,45 @@ struct RestaurantDetailView: View {
                     }
                 }
             }
+        }
+    }
+
+    private func editRow(_ title: LocalizedStringKey, text: Binding<String>) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(title)
+                .foregroundStyle(.secondary)
+                .accessibilityHidden(true)
+            TextField(title, text: text)
+        }
+    }
+
+    /// 지도에서 찾은 가게로 채울 빈칸이 있나. 적어 둔 것은 바꾸지 않는다.
+    private func canFill(from place: MKMapItem) -> Bool {
+        (restaurant.address.isEmpty && !place.restaurantAddress.isEmpty)
+            || (restaurant.phoneNumber.isEmpty && place.phoneNumber?.isEmpty == false)
+    }
+
+    private func fill(from place: MKMapItem) {
+        if restaurant.address.isEmpty { restaurant.address = place.restaurantAddress }
+        if restaurant.phoneNumber.isEmpty { restaurant.phoneNumber = place.phoneNumber ?? "" }
+    }
+
+    /// 지도에서 고친 자리. 쓸 수 없는 좌표면 지도는 서울에서 연다.
+    private var fixedLocation: Binding<CLLocationCoordinate2D> {
+        Binding(
+            get: { restaurant.coordinate.isMappable ? restaurant.coordinate : CLLocationCoordinate2D(latitude: 37.5665, longitude: 126.9780) },
+            set: { (restaurant.latitude, restaurant.longitude) = ($0.latitude, $0.longitude) }
+        )
+    }
+
+    /// 같은 집을 두 번 저장했으면 여기로 모은다 (→ MergeViews.swift).
+    @ViewBuilder
+    private var mergeButton: some View {
+        if allRestaurants.count > 1 {
+            Button { merging = true } label: {
+                Label("다른 식당과 합치기", systemImage: "arrow.triangle.merge")
+            }
+            .foregroundStyle(.ink)
         }
     }
 

@@ -304,9 +304,7 @@ struct ReviewFeedView: View {
 
     /// 후기의 가게를 내 '가볼 곳'으로 가져온다. 이미 있는 가게면 알려만 준다.
     private func addToWishlist(_ review: RegularReview) {
-        let already = restaurants.contains {
-            $0.name == review.placeName && abs($0.latitude - review.latitude) < 0.001 && abs($0.longitude - review.longitude) < 0.001
-        }
+        let already = restaurants.samePlace(name: review.placeName, address: review.address, coordinate: review.coordinate) != nil
         guard !already else {
             notice = String(localized: "이미 내 목록에 있는 가게예요.")
             return

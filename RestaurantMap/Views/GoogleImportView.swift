@@ -188,15 +188,8 @@ struct GoogleImportView: View {
         return nil
     }
 
-    /// 이름이 같고 200m 안이면 같은 집으로 본다.
     private func isAlreadySaved(_ place: ImportedPlace) -> Bool {
-        let name = place.name.lowercased().filter { !$0.isWhitespace }
-        return restaurants.contains { saved in
-            guard saved.name.lowercased().filter({ !$0.isWhitespace }) == name else { return false }
-            guard let c = place.coordinate else { return true }
-            return CLLocation(latitude: c.latitude, longitude: c.longitude)
-                .distance(from: CLLocation(latitude: saved.latitude, longitude: saved.longitude)) < 200
-        }
+        restaurants.samePlace(name: place.name, address: place.address, coordinate: place.coordinate) != nil
     }
 
     // MARK: - 저장
@@ -218,16 +211,23 @@ struct GoogleImportView: View {
         let places = chosen.prefix(saveCount)
         // 저장에 실패하면 이번에 넣은 것만 걷어 낸다 (rollback 은 다른 화면의 저장 전 고침까지 버린다)
         var inserted: [any PersistentModel] = []
-        var restaurantCount = 0
+        var created: [Restaurant] = []
         for (place, visited) in places {
             guard let c = place.coordinate else { continue }
-            let restaurant = Restaurant(name: place.name, address: place.address,
+            // 여러 목록에 든 같은 집은 식당 하나로
+            let restaurant: Restaurant
+            if let same = created.samePlace(name: place.name, address: place.address, coordinate: c) {
+                restaurant = same
+                if visited { same.isWishlist = false }
+            } else {
+                restaurant = Restaurant(name: place.name, address: place.address,
                                         latitude: c.latitude, longitude: c.longitude,
                                         notes: place.note, rating: place.rating, visitDate: place.date ?? Date(),
                                         listType: visited ? .visited : .wishlist)
-            modelContext.insert(restaurant)
-            inserted.append(restaurant)
-            restaurantCount += 1
+                modelContext.insert(restaurant)
+                inserted.append(restaurant)
+                created.append(restaurant)
+            }
             // 구글에 별점을 남긴 곳은 그날 한 번 다녀온 것으로 적는다.
             if visited && place.rating > 0 {
                 let visit = Visit(restaurant: restaurant, visitDate: place.date ?? Date(),
@@ -239,8 +239,8 @@ struct GoogleImportView: View {
         do {
             try modelContext.save()
             // 위치가 없어 건너뛴 곳은 세지 않는다 — 실제로 저장한 식당 수
-            savedCount = restaurantCount
-            if restaurantCount > 0 { RestaurantEvents.saved(from: .google) }
+            savedCount = created.count
+            if !created.isEmpty { RestaurantEvents.saved(from: .google) }
         } catch {
             for model in inserted.reversed() { modelContext.delete(model) }
             failure = error.localizedDescription

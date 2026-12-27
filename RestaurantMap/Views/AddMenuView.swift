@@ -145,6 +145,8 @@ struct AddMenuView: View {
         menu.setPhoto(photo)
 
         modelContext.insert(menu)
+        // 같은 이름이 이미 있으면 줄을 늘리지 않고 하나로 — 방금 적은 것이 먼저다
+        for spare in restaurant.foldMenus(keeping: menu) { modelContext.delete(spare) }
         // 적은 메뉴를 바로 내린다
         modelContext.saveNow()
     }

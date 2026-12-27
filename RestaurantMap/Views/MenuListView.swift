@@ -64,31 +64,41 @@ struct MenuListView: View {
                     .padding(.vertical, 40)
                 }
             } else {
-                Section {
-                    ForEach(sortedMenus) { menu in
+                // 다음에 와서 고르기 좋게: 또 시킬 메뉴가 맨 위, 안 시킬 메뉴가 맨 아래
+                menuSection("또 시킬래요", sortedMenus.filter { $0.wouldOrderAgain == true })
+                menuSection("메뉴", sortedMenus.filter { $0.wouldOrderAgain == nil })
+                menuSection("다음엔 안 시킬래요", sortedMenus.filter { $0.wouldOrderAgain == false })
+            }
+
+            let eaten = restaurant.eatenOffMenu
+            if !eaten.isEmpty {
+                Section("먹었지만 메뉴판에 없는 메뉴") {
+                    ForEach(eaten, id: \.self) { name in
                         Button {
-                            selectedMenu = menu
+                            restaurant.addEatenMenu(name, in: modelContext)
+                            modelContext.saveNow()
                         } label: {
-                            MenuRowView(menuItem: menu)
+                            HStack {
+                                Text(verbatim: name).foregroundStyle(.ink)
+                                Spacer()
+                                Image(systemName: "plus.circle.fill")
+                                    .foregroundStyle(.stampText)
+                                    .accessibilityHidden(true)
+                            }
                         }
-                        .buttonStyle(.plain)
-                    }
-                    .onDelete(perform: deleteMenus)
-                } header: {
-                    HStack {
-                        Text("메뉴 목록 (\(sortedMenus.count))")
-                        Spacer()
-                        Button {
-                            showingAddMenu = true
-                        } label: {
-                            Image(systemName: "plus.circle.fill")
-                                .foregroundStyle(.stampText)
-                        }
-                        .accessibilityLabel(Text("메뉴 추가"))
+                        .accessibilityHint(Text("메뉴판에 넣기"))
                     }
                 }
             }
         }
+        .toolbar {
+            if !sortedMenus.isEmpty {
+                ToolbarItem(placement: .primaryAction) {
+                    Button("메뉴 추가", systemImage: "plus") { showingAddMenu = true }
+                }
+            }
+        }
+        .paperBackground()
         .navigationTitle(String(localized: "\(restaurant.name)의 메뉴"))
         .inlineNavigationTitle()
         .sheet(isPresented: $showingAddMenu) {
@@ -99,14 +109,23 @@ struct MenuListView: View {
         }
     }
 
-    private func deleteMenus(at offsets: IndexSet) {
-        // 지우는 동안 목록이 바뀌어도 번호가 어긋나지 않게 먼저 한 번만 읽는다
-        let menus = sortedMenus
-        for index in offsets where index < menus.count {
-            if selectedMenu === menus[index] { selectedMenu = nil }
-            modelContext.delete(menus[index])
+    @ViewBuilder
+    private func menuSection(_ title: LocalizedStringKey, _ menus: [MenuItem]) -> some View {
+        if !menus.isEmpty {
+            Section(title) {
+                ForEach(menus) { menu in
+                    Button { selectedMenu = menu } label: { MenuRowView(menuItem: menu) }
+                        .buttonStyle(.plain)
+                }
+                .onDelete { offsets in
+                    for index in offsets where index < menus.count {
+                        if selectedMenu === menus[index] { selectedMenu = nil }
+                        modelContext.delete(menus[index])
+                    }
+                    modelContext.saveNow()
+                }
+            }
         }
-        modelContext.saveNow()
     }
 }
 

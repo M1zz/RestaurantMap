@@ -382,13 +382,7 @@ struct PhotoImportView: View {
 
     /// 이름이 같고 200m 안이면 이미 저장한 집.
     private func existing(for item: MKMapItem) -> Restaurant? {
-        let name = PhotoLibraryImport.normalized(item.name ?? "")
-        let spot = item.placemark.coordinate
-        let here = CLLocation(latitude: spot.latitude, longitude: spot.longitude)
-        return restaurants.first { saved in
-            PhotoLibraryImport.normalized(saved.name) == name
-                && CLLocation(latitude: saved.latitude, longitude: saved.longitude).distance(from: here) < 200
-        }
+        restaurants.samePlace(name: item.name ?? "", address: item.restaurantAddress, coordinate: item.placemark.coordinate)
     }
 
     /// 새로 만들 식당 수 (같은 집을 여러 날 갔으면 한 곳).

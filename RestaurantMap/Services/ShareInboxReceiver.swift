@@ -3,7 +3,7 @@
 //  인생 맛집
 //
 //  공유 확장이 보관함에 넣어 둔 식당을 앱이 앞으로 나올 때 '가볼 곳' 에 넣는다 (→ SharedPlace.swift).
-//  이미 저장한 집(이름이 같고 100m 안)이면 새로 만들지 않고 링크만 붙인다.
+//  이미 저장한 집(→ SamePlace.swift)이면 새로 만들지 않고 링크만 붙인다.
 //  무료 한도에 걸린 것은 보관함에 남겨 두고 이번 실행에 한 번 페이월을 띄운다 — 열고 돌아오면 마저 넣는다.
 //
 
@@ -45,7 +45,7 @@ private struct ShareInboxReceiver: ViewModifier {
     private func receive() {
         let inbox = ShareInbox.items
         guard !inbox.isEmpty, paywallFeature == nil, friendPicks == nil else { return }
-        let saved = (try? modelContext.fetch(FetchDescriptor<Restaurant>())) ?? []
+        var saved = (try? modelContext.fetch(FetchDescriptor<Restaurant>())) ?? []
         var count = saved.count
         var done: [SharedPlace] = []
         var sources: [RestaurantEvents.Source] = []
@@ -53,7 +53,9 @@ private struct ShareInboxReceiver: ViewModifier {
             if let existing = saved.first(where: { $0.isSame(as: place) }) {
                 if existing.sourceLink.isEmpty { existing.sourceLink = place.link }
             } else if purchases.canAddRestaurant(having: count) {
-                modelContext.insert(Restaurant(shared: place))
+                let restaurant = Restaurant(shared: place)
+                modelContext.insert(restaurant)
+                saved.append(restaurant)
                 count += 1
                 sources.append(place.fromFriend == true ? .friend : .share)
             } else {
@@ -113,8 +115,7 @@ private extension Restaurant {
     }
 
     func isSame(as place: SharedPlace) -> Bool {
-        guard !isGone, name == place.name, coordinate.isMappable else { return false }
-        return CLLocation(latitude: latitude, longitude: longitude)
-            .distance(from: CLLocation(latitude: place.latitude, longitude: place.longitude)) < 100
+        isSamePlace(name: place.name, address: place.address,
+                    coordinate: CLLocationCoordinate2D(latitude: place.latitude, longitude: place.longitude))
     }
 }

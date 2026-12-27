@@ -1855,7 +1855,7 @@ extension MKMapItem {
 }
 
 /// 장소 정보에서 한 번 눌러 '가볼 곳' 에 저장한다. 이름 · 주소 · 전화번호 · 음식 종류는 장소에서 채우고,
-/// 별점 · 메뉴 · 메모는 나중에 식당 자세히에서 적는다. 이미 저장한 곳(이름이 같고 100m 안)이면 저장했다고만 보인다.
+/// 별점 · 메뉴 · 메모는 나중에 식당 자세히에서 적는다. 이미 저장한 곳(→ SamePlace.swift)이면 저장했다고만 보인다.
 struct QuickSaveButton: View {
     let name: String
     let address: String
@@ -1873,13 +1873,7 @@ struct QuickSaveButton: View {
     @State private var saveFailed = false
 
     private var alreadySaved: Bool {
-        guard coordinate.isMappable else { return false }
-        let here = CLLocation(latitude: coordinate.latitude, longitude: coordinate.longitude)
-        return savedRestaurants.contains { restaurant in
-            !restaurant.isGone && restaurant.name == name && restaurant.coordinate.isMappable
-                && CLLocation(latitude: restaurant.coordinate.latitude, longitude: restaurant.coordinate.longitude)
-                    .distance(from: here) < 100
-        }
+        savedRestaurants.samePlace(name: name, address: address, coordinate: coordinate) != nil
     }
 
     var body: some View {

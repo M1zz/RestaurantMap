@@ -24,6 +24,8 @@ enum ScreenshotScene: String {
     case journey
     /// 함께한 사람으로 보기 확인용: 지도에서 첫 이름을 골라 둔다 (`-leeo.preview.companions.map YES` 와 함께)
     case companions
+    /// 같은 식당 합치기 확인용: 첫 집을 한 번 더 저장해 둔다 (첫 실행 안내를 마친 상태에서)
+    case duplicates
 
     static var current: ScreenshotScene? {
         UserDefaults.standard.string(forKey: "screenshotScene").flatMap(Self.init(rawValue:))
@@ -31,7 +33,7 @@ enum ScreenshotScene: String {
 
     var tab: Int {
         switch self {
-        case .map, .mapcard, .settings, .paywall, .visit, .demo, .addform, .tidy, .companions: 0
+        case .map, .mapcard, .settings, .paywall, .visit, .demo, .addform, .tidy, .companions, .duplicates: 0
         // 단골 후기는 도장첩 안으로 들어갔다 — 도장첩을 열고 거기서 후기를 띄운다 (→ RestaurantListView)
         // 새 디자인을 켜지 않았으면 단골 후기는 제 탭에 있다
         case .reviews: LeeoPreview.isOn("design.new") ? 1 : 2
@@ -110,6 +112,13 @@ enum ScreenshotSeed {
                 context.insert(visit)
             }
             if first == nil { first = r }
+        }
+        if ScreenshotScene.current == .duplicates {
+            let twin = Restaurant(name: names[0] + " ", address: "", latitude: 37.5447, longitude: 127.0558)
+            context.insert(twin)
+            let visit = Visit(restaurant: twin, visitDate: day(1), rating: 4)
+            visit.menuItem = names[1]
+            context.insert(visit)
         }
         let profile = TasteProfile()
         profile.selfDepth = 3
