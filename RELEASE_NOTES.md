@@ -3,6 +3,104 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Smoother and more reliable overall
+
+### App Store (ja)
+
+より安定して快適に使えるようになりました
+
+### App Store (zh-Hans)
+
+运行更稳定、更流畅
+
+### App Store (zh-Hant)
+
+運作更穩定、更順暢
+
+### App Store (Russian)
+
+Приложение стало стабильнее и плавнее
+
+### App Store (Spanish)
+
+Más estable y fluida en general
+
+### App Store (German)
+
+Insgesamt stabiler und flüssiger
+
+### App Store (French)
+
+Plus stable et plus fluide
+
+### App Store (Italian)
+
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Mais estável e fluido no geral
+
+### App Store (Thai)
+
+เสถียรและลื่นไหลยิ่งขึ้น
+
+### App Store (Vietnamese)
+
+Ổn định và mượt mà hơn
+
+### App Store (Czech)
+
+Celkově stabilnější a plynulejší
+
+### App Store (Danish)
+
+Mere stabil og flydende
+
+### App Store (Greek)
+
+Πιο σταθερή και ομαλή συνολικά
+
+### App Store (Finnish)
+
+Entistä vakaampi ja sujuvampi
+
+### App Store (Indonesian)
+
+Lebih stabil dan lancar
+
+### App Store (Norwegian Bokmål)
+
+Mer stabil og smidig
+
+### App Store (Dutch)
+
+Stabieler en soepeler
+
+### App Store (Polish)
+
+Stabilniejsza i płynniejsza
+
+### App Store (Swedish)
+
+Stabilare och smidigare
+
+### App Store (Turkish)
+
+Daha kararlı ve akıcı
+
 ## 2026.52.4
 
 ### 앱스토어 (한국어)
