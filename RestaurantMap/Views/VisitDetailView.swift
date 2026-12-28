@@ -298,7 +298,7 @@ struct VisitDetailView: View {
                 }
 
                 if !isEditing {
-                    ToolbarItem(placement: .primaryAction) {
+                    ToolbarItem(placement: .sheetSecondaryAction) {
                         Button {
                             if purchases.allows(.placeCard) { showingCard = true } else { paywallFeature = .placeCard }
                         } label: {
@@ -306,7 +306,7 @@ struct VisitDetailView: View {
                         }
                     }
                 }
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button(isEditing ? LocalizedStringKey("완료") : LocalizedStringKey("편집"), systemImage: isEditing ? "checkmark" : "pencil") {
                         logger.info("🔵 편집 버튼 클릭 - isEditing: \(isEditing) -> \(!isEditing)")
 

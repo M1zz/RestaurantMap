@@ -521,7 +521,7 @@ struct ShareCardSheet: View {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("닫기", systemImage: "xmark") { dismiss() }
                 }
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     if let image {
                         LeeoShareCardLink(image: image, title: title, appName: RestaurantMapSpec.displayName,
                                           appStoreID: RestaurantMapSpec.appStoreID) {

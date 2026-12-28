@@ -93,7 +93,7 @@ struct MenuListView: View {
         }
         .toolbar {
             if !sortedMenus.isEmpty {
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button("메뉴 추가", systemImage: "plus") { showingAddMenu = true }
                 }
             }

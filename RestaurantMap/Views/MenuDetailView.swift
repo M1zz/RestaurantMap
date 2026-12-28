@@ -177,7 +177,7 @@ struct MenuDetailView: View {
             .navigationTitle(menuItem.name)
             .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button(isEditing ? LocalizedStringKey("완료") : LocalizedStringKey("편집"), systemImage: isEditing ? "checkmark" : "pencil") {
                         if isEditing {
                             saveChanges()

@@ -81,7 +81,7 @@ struct RestaurantDetailView: View {
                         if let onClose { onClose() } else { dismiss() }
                     }
                 }
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetSecondaryAction) {
                     Menu {
                         // 앱 없이 웹이나 앱 클립으로 열리는 링크 (→ ClipInvite.swift). 위치를 모르는 집은 보낼 수 없다.
                         if let invite = ClipInvite(place: restaurant) {
@@ -96,7 +96,7 @@ struct RestaurantDetailView: View {
                         Label("공유", systemImage: "square.and.arrow.up")
                     }
                 }
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button(isEditing ? LocalizedStringKey("완료") : LocalizedStringKey("편집"), systemImage: isEditing ? "checkmark" : "pencil") {
                         isEditing.toggle()
                         // 고친 것을 '완료' 에서 바로 내린다 (자동 저장만 믿으면 직후에 꺼질 때 사라진다)

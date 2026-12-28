@@ -101,6 +101,28 @@ extension View {
     }
 }
 
+// 맥의 시트는 아래쪽 단추 줄에 주된 단추를 하나만 그린다. `.primaryAction` 을 둘 두면 뒤의 것이 사라지고,
+// 닫기 없이 그것만 두면 단추 줄이 통째로 없다. 그래서 시트로 여는 화면은 아래 두 자리만 쓴다.
+extension ToolbarItemPlacement {
+    /// 시트의 주된 단추 하나 (저장 · 완료 · 편집).
+    static var sheetAction: ToolbarItemPlacement {
+        #if os(macOS)
+        .confirmationAction
+        #else
+        .primaryAction
+        #endif
+    }
+
+    /// 주된 단추 옆의 다른 단추 (공유 · 카드).
+    static var sheetSecondaryAction: ToolbarItemPlacement {
+        #if os(macOS)
+        .automatic
+        #else
+        .primaryAction
+        #endif
+    }
+}
+
 extension Color {
     #if os(macOS)
     static let systemBackground = Color(nsColor: .windowBackgroundColor)

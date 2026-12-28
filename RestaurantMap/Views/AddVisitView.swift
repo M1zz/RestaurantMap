@@ -179,7 +179,7 @@ struct AddVisitView: View {
                     }
                 }
 
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button("저장", systemImage: "checkmark") {
                         logger.info("🔵 저장 버튼 클릭")
                         saveVisit()

@@ -58,13 +58,16 @@ struct SettingsView: View {
                     Button { showsPhotoImport = true } label: {
                         LeeoRowLabel("사진으로 지난 맛집 불러오기", systemImage: "photo.on.rectangle.angled")
                     }
+                    .leeoSettingsRow()
                     Button { showsGoogleImport = true } label: {
                         LeeoRowLabel("구글 지도에서 가져오기", systemImage: "square.and.arrow.down")
                     }
+                    .leeoSettingsRow()
                     ShareLink(item: RestaurantExport(restaurants: restaurants),
                               preview: SharePreview(RestaurantExport.fileName)) {
                         LeeoRowLabel("식당 · 방문 기록 CSV로 내보내기", systemImage: "tablecells")
                     }
+                    .leeoSettingsRow()
                     .disabled(restaurants.isEmpty)
                 } header: {
                     Text("데이터 관리")
@@ -120,6 +123,7 @@ struct SettingsView: View {
                             }
                         }
                     }
+                    .leeoSettingsRow()
                     .disabled(backupService.isBackingUp || backupService.isRestoring)
 
                     // 복구 버튼 — 내 기록을 되찾는 길은 잠그지 않는다
@@ -134,6 +138,7 @@ struct SettingsView: View {
                             }
                         }
                     }
+                    .leeoSettingsRow()
                     .disabled(backupService.isBackingUp || backupService.isRestoring)
 
                 } header: {
@@ -204,7 +209,7 @@ struct SettingsView: View {
             }
             .task { await purchases.refresh() }
             .toolbar {
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button("완료", systemImage: "checkmark") {
                         dismiss()
                     }

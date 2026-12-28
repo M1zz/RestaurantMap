@@ -1508,7 +1508,7 @@ struct POIDetailView: View {
             .navigationTitle("장소 정보")
             .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button {
                         dismiss()
                     } label: {
@@ -1830,7 +1830,7 @@ struct KakaoPlaceDetailView: View {
             .navigationTitle("장소 정보")
             .inlineNavigationTitle()
             .toolbar {
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button {
                         dismiss()
                     } label: {

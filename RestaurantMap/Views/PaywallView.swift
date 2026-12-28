@@ -62,7 +62,7 @@ struct PaywallView: View {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("나중에") { dismiss() }
                 }
-                ToolbarItem(placement: .primaryAction) {
+                ToolbarItem(placement: .sheetAction) {
                     Button("구매 복원") {
                         Task {
                             await purchases.restore()
