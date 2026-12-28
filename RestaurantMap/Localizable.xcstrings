@@ -190503,6 +190503,155 @@
           }
         }
       }
+    },
+    "안 가는 식당을 지우면 그 자리에 새로 저장할 수 있어요." : {
+      "comment" : "Paywall, shown under the reason when the free restaurant limit is reached: deleting a saved place frees a slot, so the person can keep going without paying",
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nebo smažte podnik, kam už nechodíte, a na jeho místo uložíte nový."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eller slet et sted, du ikke længere kommer, så kan du gemme et nyt i stedet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oder lösch ein Lokal, in das du nicht mehr gehst, dann kannst du dafür ein neues speichern."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ή διαγράψτε ένα μέρος όπου δεν πηγαίνετε πια και αποθηκεύστε ένα νέο στη θέση του."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Or delete a place you no longer go to, and you can save a new one in its spot."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Or delete a place you no longer go to, and you can save a new one in its spot."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "O borra un sitio al que ya no vas y podrás guardar uno nuevo en su lugar."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tai poista paikka, jossa et enää käy, niin voit tallentaa sen tilalle uuden."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ou supprimez une adresse où vous n’allez plus pour en enregistrer une nouvelle à la place."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atau hapus tempat yang sudah tidak kamu datangi, lalu simpan yang baru sebagai gantinya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oppure elimina un posto dove non vai più e potrai salvarne uno nuovo al suo posto."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "行かなくなったお店を削除すれば、その分だけ新しく保存できます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "안 가는 식당을 지우면 그 자리에 새로 저장할 수 있어요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eller slett et sted du ikke lenger går til, så kan du lagre et nytt i stedet."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Of verwijder een plek waar je niet meer komt, dan kun je er een nieuwe voor bewaren."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Albo usuń miejsce, do którego już nie chodzisz, a w jego miejsce zapiszesz nowe."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ou apague um lugar aonde você não vai mais e salve um novo no lugar dele."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Или удалите место, куда больше не ходите, и на его место можно сохранить новое."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eller ta bort ett ställe du inte längre går till, så kan du spara ett nytt i stället."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "หรือลบร้านที่ไม่ไปแล้ว ก็บันทึกร้านใหม่แทนที่ได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya da artık gitmediğin bir yeri sil, onun yerine yenisini kaydedebilirsin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hoặc xóa một quán bạn không còn ghé nữa để lưu quán mới vào chỗ đó."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除不再去的餐厅，就能在空出的位置保存新的。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "刪除不再去的餐廳，就能在空出的位置儲存新的。"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

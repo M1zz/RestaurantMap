@@ -54,7 +54,7 @@ iPhone
 
 #### 무료, Plus, Pro
 
-- 가본 곳과 가볼 곳을 합쳐 식당 30곳까지 무료로 저장하고, 지도 검색과 위치 직접 고르기, 방문 기록, 미식 기준과 맛 기록, 단골 인정과 맛 지도, 길찾기와 전화, 식당과 방문 기록 CSV 내보내기를 쓸 수 있습니다. 30곳이 넘는 기록도 언제든 보고 고치고 지울 수 있습니다.
+- 가본 곳과 가볼 곳을 합쳐 식당 10곳까지 무료로 저장하고, 지도 검색과 위치 직접 고르기, 방문 기록, 미식 기준과 맛 기록, 단골 인정과 맛 지도, 길찾기와 전화, 식당과 방문 기록 CSV 내보내기를 쓸 수 있습니다. 10곳이 넘는 기록도 언제든 보고 고치고 지울 수 있습니다.
 - Plus는 식당 무제한 저장, 음식 종류 직접 추가, 미식 기준 총평, 기록이 말하는 취향, 단골 카드 꾸며 내보내기를 엽니다.
 - Pro는 Plus의 모든 기능에 다녀온 뒤 기록 알림과 iCloud 백업을 더합니다.
 - Plus와 Pro는 주간, 월간, 연간 구독 또는 한 번 결제하는 평생 이용 중에 고를 수 있습니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신되며, App Store 계정 설정에서 관리하고 해지할 수 있습니다.
@@ -103,7 +103,7 @@ It is a private food diary that stays on your device. Share a review with others
 
 #### Free, Plus, and Pro
 
-- For free, you can save up to 30 restaurants, Visited and Want to Go combined, and use map search, pick a spot yourself, visit logs, gourmet criteria and taste notes, regulars and your taste map, directions and calling, and CSV export of your restaurants and visits. Anything past 30 places can always be viewed, edited, and deleted.
+- For free, you can save up to 10 restaurants, Visited and Want to Go combined, and use map search, pick a spot yourself, visit logs, gourmet criteria and taste notes, regulars and your taste map, directions and calling, and CSV export of your restaurants and visits. Anything past 10 places can always be viewed, edited, and deleted.
 - Plus unlocks unlimited restaurants, your own food types, the gourmet criteria summary, what your records say about your taste, and designed regular cards to share.
 - Pro includes everything in Plus, plus after-visit reminders and iCloud backup.
 - Plus and Pro are available as a weekly, monthly, or yearly subscription, or as a one-time lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period, and you can manage or cancel them in your App Store account settings.
