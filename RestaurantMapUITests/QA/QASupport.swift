@@ -54,6 +54,13 @@ extension XCTestCase {
 }
 
 extension XCTestCase {
+    /// 칸을 눌러 글을 넣는다. 화면이 밀려 초점이 안 잡히면 한 번 더 누른다.
+    func qaType(_ field: XCUIElement, _ text: String) {
+        field.tap()
+        if (field.value(forKey: "hasKeyboardFocus") as? Bool) != true { sleep(1); field.tap() }
+        field.typeText(text)
+    }
+
     func qaField(_ app: XCUIApplication, placeholderContains s: String) -> XCUIElement {
         app.textFields.matching(NSPredicate(format: "placeholderValue CONTAINS %@", s)).firstMatch
     }
@@ -65,25 +72,25 @@ extension XCTestCase {
         // Siri 안내 띠가 떠 있으면 닫는다
         let tip = app.buttons["xmark"]
         if tip.waitForExistence(timeout: 1) { tip.tap() }
+        qaDismissMergeAsk(app, wait: 0)
         app.tabBars.buttons.element(boundBy: tab).tap()
         qaAllowSystemAlert(wait: 1)
         return app
     }
 
     /// 목록 탭에서 식당을 손으로 적어 추가한다(ko 고정).
-    func qaAddRestaurant(_ app: XCUIApplication, name: String, wishlist: Bool = false, stars: Int? = nil, menu: String? = nil) {
+    func qaAddRestaurant(_ app: XCUIApplication, name: String, address: String? = nil, wishlist: Bool = false, stars: Int? = nil, menu: String? = nil) {
         app.buttons["식당 추가"].firstMatch.tap()
         let nameField = qaField(app, placeholderContains: "식당 이름")
         XCTAssertTrue(nameField.waitForExistence(timeout: 8), "식당 추가 양식이 안 뜸")
-        nameField.tap()
-        nameField.typeText(name)
+        qaAllowSystemAlert(wait: 1) // 처음 열면 위치 권한을 묻는다
+        qaType(nameField, name)
         // 주소가 비면 저장이 켜지지 않는다(탐색에서 확인)
-        let addr = qaField(app, placeholderContains: "주소")
-        addr.tap(); addr.typeText("QA시 시험구 1")
+        qaType(qaField(app, placeholderContains: "주소"), address ?? "QA시 시험구 \(abs(name.hashValue) % 900 + 1)")
         if wishlist { app.buttons["가볼 곳"].tap() }
         if let menu {
             let f = qaField(app, placeholderContains: "먹은 메뉴")
-            f.tap(); f.typeText(menu)
+            qaType(f, menu)
         }
         if let stars {
             let b = app.buttons["\(stars)점"]
@@ -93,6 +100,24 @@ extension XCTestCase {
         let save = app.navigationBars["식당 추가"].buttons["저장"]
         XCTAssertTrue(save.isEnabled, "이름을 적었는데 저장이 꺼져 있음")
         save.tap()
+        XCTAssertTrue(app.navigationBars["식당 추가"].waitForNonExistence(timeout: 8), "저장을 눌렀는데 양식이 닫히지 않음")
+        qaDismissSurvey(app)
+    }
+
+    /// 저장 뒤에 뜰 수 있는 설문 창('다음에')을 닫는다. 이 시험들이 볼 것이 아니다.
+    func qaDismissSurvey(_ app: XCUIApplication, wait: TimeInterval = 3) {
+        let later = app.buttons["다음에"].firstMatch
+        if later.waitForExistence(timeout: wait) { later.tap(); sleep(1) }
+    }
+
+    /// 켤 때 뜨는 '한 곳으로 합치기' 물음이 있으면 '나중에' 로 닫는다. 떴는지 돌려준다.
+    @discardableResult
+    func qaDismissMergeAsk(_ app: XCUIApplication, wait: TimeInterval) -> Bool {
+        let nav = app.navigationBars["한 곳으로 합치기"]
+        guard wait > 0 ? nav.waitForExistence(timeout: wait) : nav.exists else { return false }
+        qaShot("merge-ask")
+        nav.buttons["나중에"].tap(); sleep(1)
+        return true
     }
 
     func qaRow(_ app: XCUIApplication, containing name: String) -> XCUIElement {

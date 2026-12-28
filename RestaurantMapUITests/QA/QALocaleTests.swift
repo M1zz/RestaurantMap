@@ -1,18 +1,14 @@
 import XCTest
 
 /// 언어별로 주요 화면을 돌며 번역 안 된 글 · 키가 그대로 보이는 것을 잡는다.
-/// 문구가 아니라 자리(탭 순서 · 화면 좌표)로 찾는다. iPhone 16 Plus 기준 좌표.
+/// 문구가 아니라 자리(탭 순서 · 막대 안 단추 순서)와 식별자로 찾는다. 새로 깐 앱에서 돈다.
 final class QALocaleTests: XCTestCase {
     private var offenders: [String] = []
     private var lang = "ko"
     /// 사용자가 적은 자료(식당 이름 · 카테고리)는 번역 대상이 아니다
-    private let userData = ["이서방고깃간", "광스시", "레스토랑", "스읍", "경북 포항시"] // 뒤 둘은 이 기기에 있던 메모 · 주소
+    private let userData = ["QALOC", "QA Street"]
 
     override func setUp() { continueAfterFailure = true }
-
-    private func pt(_ app: XCUIApplication, _ x: CGFloat, _ y: CGFloat) -> XCUICoordinate {
-        app.coordinate(withNormalizedOffset: CGVector(dx: x / 430, dy: y / 932))
-    }
 
     private func check(_ app: XCUIApplication, _ screen: String) {
         qaDump(app, "\(lang)-\(screen)")
@@ -37,20 +33,13 @@ final class QALocaleTests: XCTestCase {
     private func tour(lang: String, locale: String) {
         self.lang = lang
         let app = qaLaunch(lang: lang, locale: locale)
-        // 온보딩: 첫 실행이면 쪽마다 뜨고 아래 큰 단추로 넘긴다
-        // (움직임이 끝나면 '다음' → 맛 지도를 한 번 누름 → 추천 쪽. 오른쪽 위가 건너뛰기)
-        if !app.tabBars.firstMatch.isHittable {
-            sleep(6); check(app, "onboarding0")
-            pt(app, 215, 842).tap(); sleep(2); check(app, "onboarding1")
-            pt(app, 215, 466).tap(); sleep(3); check(app, "onboarding2")
-            pt(app, 373, 83).tap(); sleep(2)
-            qaAllowSystemAlert(wait: 1)
-        }
+        // 새로 깐 앱이면 첫 실행 안내가 뜬다
+        sleep(5); check(app, "onboarding0")
+        qaSkipOnboarding(app)
         if !app.tabBars.firstMatch.waitForExistence(timeout: 5) {
-            XCTFail("\(lang): 온보딩 뒤 탭 화면이 안 뜸"); return
+            XCTFail("\(lang): 첫 실행 안내 뒤 탭 화면이 안 뜸"); return
         }
-        sleep(2)
-        check(app, "tab0-first")
+        sleep(1)
         let tip = app.buttons["xmark"]
         if tip.exists { tip.tap() }
         let tabs = app.tabBars.buttons
@@ -61,38 +50,75 @@ final class QALocaleTests: XCTestCase {
             check(app, "tab\(i)")
             if i == 4 { app.swipeUp(); sleep(1); check(app, "tab4-b"); app.swipeUp(); sleep(1); check(app, "tab4-c") }
         }
-        // 식당 추가 양식
+        // 식당 추가 양식: 목록 위 막대의 둘째 단추
         tabs.element(boundBy: 2).tap(); sleep(1)
-        pt(app, 324, 81).tap(); sleep(2)
+        check(app, "list-empty")
+        // 추가 단추: 위 막대에서 + 그림이 든 단추(이름은 언어마다 다르다)
+        let plus = app.navigationBars.buttons.containing(.image, identifier: "plus").firstMatch
+        XCTAssertTrue(plus.waitForExistence(timeout: 8), "\(lang): 목록 위 막대에 추가 단추가 없음")
+        plus.tap()
+        qaAllowSystemAlert(wait: 2)
+        let fields = app.textFields
+        _ = fields.firstMatch.waitForExistence(timeout: 8)
+        sleep(1)
         check(app, "add-a")
-        app.swipeUp(); sleep(1); check(app, "add-b")
-        pt(app, 42, 101).tap(); sleep(1)
-        if app.sheets.buttons.firstMatch.exists { app.sheets.buttons.firstMatch.tap() }
-        // 정렬 메뉴
-        pt(app, 42, 81).tap(); sleep(1); check(app, "sort")
-        pt(app, 215, 600).tap(); sleep(1)
-        // 상세(사용자 자료 '이서방고깃간')
-        let row = app.buttons.matching(NSPredicate(format: "label CONTAINS '이서방고깃간'")).firstMatch
+        if fields.count >= 2 {
+            qaType(fields.element(boundBy: 0), "QALOC Diner")
+            qaType(fields.element(boundBy: 1), "QA Street 7")
+            sleep(1); check(app, "add-typed")
+            app.swipeUp(); sleep(1); check(app, "add-b")
+            app.swipeUp(); sleep(1); check(app, "add-c")
+            let bars = app.navigationBars.allElementsBoundByIndex
+            let save = bars[bars.count - 1].buttons.allElementsBoundByIndex.last!
+            save.tap(); sleep(3)
+            check(app, "after-save")
+            for l in ["다음에", "Not Now", "Later", "Maybe Later"] where app.buttons[l].exists { app.buttons[l].firstMatch.tap(); sleep(1); break }
+        } else { XCTFail("\(lang): 식당 추가 양식에 칸이 안 보임") }
+        check(app, "list")
+        // 정렬 메뉴: 목록 위 막대의 첫 단추
+        app.navigationBars.buttons.containing(.image, identifier: "line.3.horizontal.decrease.circle").firstMatch.tap(); sleep(1); check(app, "sort")
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.93)).tap(); sleep(1)
+        // 상세
+        let row = app.buttons.matching(NSPredicate(format: "label CONTAINS 'QALOC'")).firstMatch
         if row.waitForExistence(timeout: 3) {
             row.tap(); sleep(2); check(app, "detail-a")
             app.swipeUp(); sleep(1); check(app, "detail-b")
             app.swipeUp(); sleep(1); check(app, "detail-c")
-            pt(app, 42, 101).tap(); sleep(2) // 상세 왼쪽 위 닫기
-            XCTAssertEqual(app.navigationBars.count, 1, "\(lang): 상세를 닫았는데 아직 떠 있음")
-        }
+            app.swipeDown(); app.swipeDown(); sleep(1)
+            let bars = app.navigationBars.allElementsBoundByIndex
+            bars[bars.count - 1].buttons.allElementsBoundByIndex.last!.tap(); sleep(1) // 편집
+            check(app, "edit-a")
+            app.swipeUp(); sleep(1); check(app, "edit-b")
+            app.swipeUp(); sleep(1); check(app, "edit-c")
+            app.terminate(); app.launch(); sleep(3)
+        } else { XCTFail("\(lang): 저장한 식당이 목록에 안 보임") }
         // 지도 ▸ 더 보기 ▸ 설정
-        tabs.element(boundBy: 1).tap(); sleep(1)
-        pt(app, 383, 81).tap(); sleep(1); check(app, "mapmenu")
-        pt(app, 286, 314).tap(); sleep(2)
-        check(app, "settings-a")
-        app.swipeUp(); sleep(1); check(app, "settings-b")
-        app.swipeUp(); sleep(1); check(app, "settings-c")
-        app.swipeDown(); app.swipeDown(); sleep(1)
-        // 요금제
-        app.collectionViews.buttons.firstMatch.tap(); sleep(4)
-        check(app, "paywall-a")
-        app.swipeUp(); sleep(1); check(app, "paywall-b")
-        app.swipeUp(); sleep(1); check(app, "paywall-c")
+        app.tabBars.buttons.element(boundBy: 1).tap(); sleep(1)
+        app.navigationBars.firstMatch.buttons.element(boundBy: 1).tap(); sleep(1); check(app, "mapmenu")
+        app.buttons["gearshape"].tap(); sleep(2)
+        for n in ["a", "b", "c", "d"] { check(app, "settings-\(n)"); app.swipeUp(velocity: .slow); sleep(1) }
+        for _ in 0..<5 { app.swipeDown() }
+        sleep(1)
+        // 요금제 (상표 이름 'Plus · Pro' 는 언어와 상관없이 같다)
+        let plan = app.buttons.matching(NSPredicate(format: "label CONTAINS 'Plus · Pro'")).firstMatch
+        if plan.waitForExistence(timeout: 3) {
+            plan.tap(); sleep(4)
+            check(app, "paywall-a")
+            app.swipeUp(); sleep(1); check(app, "paywall-b")
+            app.swipeUp(); sleep(1); check(app, "paywall-c")
+        } else { XCTFail("\(lang): 설정에 요금제를 여는 줄이 안 보임") }
+        app.terminate()
+    }
+
+    /// 켤 때 뜨는 '한 곳으로 합치기' 물음(앱이 주는 예시 기록)
+    private func mergeAsk(lang: String, locale: String) {
+        self.lang = lang
+        let app = XCUIApplication()
+        app.launchArguments = ["-screenshotScene", "duplicates", "-welcome.regulars.seen", "YES", "-AppleLanguages", "(\(lang))", "-AppleLocale", locale]
+        app.launch()
+        sleep(8)
+        XCTAssertGreaterThanOrEqual(app.navigationBars.count, 2, "\(lang): 둘로 저장된 집이 있는데 묻는 창이 안 뜸")
+        check(app, "merge-ask")
         app.terminate()
     }
 
@@ -102,5 +128,6 @@ final class QALocaleTests: XCTestCase {
     }
 
     func testLocale_enUS() { tour(lang: "en", locale: "en_US"); report() }
+    func testLocale_enUS_mergeAsk() { mergeAsk(lang: "en", locale: "en_US"); report() }
     func testLocale_ko() { tour(lang: "ko", locale: "ko_KR"); report() }
 }

@@ -1,122 +1,225 @@
 {
-  "date": "2026-12-27",
-  "commit": "be52572",
+  "date": "2026-12-28",
+  "commit": "4c3d729",
   "verdict": "needs-human",
-  "passed": 0,
+  "passed": 14,
   "failed": 0,
-  "device": "없음 (iPhone 17 시뮬레이터 예정, 시험을 돌리지 못함)",
-  "locales": [],
   "bugs": [],
-  "suspects": [],
+  "notChecked": [
+    "한도 화면의 영어 문구(한국어로만 봄)",
+    "켤 때 묻는 창에서 합친 뒤 방문 수가 더해지는지",
+    "합치기에서 사진이 남는지(시뮬레이터에 사진을 넣지 않음)",
+    "핵심 기능 묶음(QACoreTests) 전부",
+    "요금제 화면 열고 닫기",
+    "다국어 화면 돌기 ko · en",
+    "단추 하나씩 누르기",
+    "en-GB, ja, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr (이번 범위 아님)",
+    "결제 · Plus/Pro 안의 기능 · 사진 · 위치 알림 · Siri와 단축어 · iCloud 백업/복구 · 모든 데이터 삭제 · 바깥 링크 · 공유로 담기"
+  ],
+  "suspects": [
+    {
+      "id": "S1",
+      "title": "5곳째 저장 직후 요금제 화면이 저절로 뜬다('식당 5곳을 모았어요'). 무료 한도는 10곳인데 절반에서 결제 화면이 끼어드는 것이 의도인지 확인 필요",
+      "severity": "low",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QALimitTests/testFreeLimit_tenSaved_eleventhShowsLimitWithFreeWay"
+    },
+    {
+      "id": "S2",
+      "title": "설정 맨 아래 버전이 2026.52.4 (49) 다. 릴리즈 노트는 2026.53.1 까지 쓰여 있다(배포 때 올리는 것이면 정상)",
+      "severity": "low",
+      "locale": "",
+      "test": ""
+    },
+    {
+      "id": "S3",
+      "title": "설정에서 'iCloud에 백업' 은 Pro 잠금 표시가 있는데 'iCloud에서 복구' 에는 없다. 스토어 설명은 백업과 복구 모두 Pro 라고 한다(복구는 누르지 않아 실제 막힘 여부는 못 봄)",
+      "severity": "low",
+      "locale": "ko, en",
+      "test": ""
+    },
+    {
+      "id": "S4",
+      "title": "두 집을 합친 뒤 '다녀온 날' 이 1회로 보인다. 방문 기록 줄은 둘이다 — 같은 날의 방문이라 날 수로 센 것으로 보이나, 사용자는 방문 수로 읽을 수 있다",
+      "severity": "low",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testMergeFromDetail_keepsVisitsAndMenus_survivesRelaunch"
+    }
+  ],
+  "device": "iPhone 17 시뮬레이터 (iOS 27.0, QA 전용으로 새로 만든 기기, 끝난 뒤 지움)",
+  "locales": [
+    "ko",
+    "en"
+  ],
   "failures": [],
   "checks": [
     {
       "area": "핵심 기능",
-      "feature": "식당 추가 · 방문 기록 · 지도 · 검색",
-      "what": "스토어 설명의 기능을 첫 화면부터 따라가려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
-      "result": "skip",
-      "locale": "",
-      "test": ""
-    },
-    {
-      "area": "핵심 기능",
       "feature": "같은 식당을 다시 추가하면 방문이 된다",
-      "what": "같은 이름 · 주소로 두 번 추가해 한 곳인지 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
-      "result": "skip",
-      "locale": "",
-      "test": ""
-    },
-    {
-      "area": "핵심 기능",
-      "feature": "둘로 저장된 식당 합치기",
-      "what": "켤 때 묻는지, 합친 뒤 방문 · 사진 · 메뉴가 남는지 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
-      "result": "skip",
-      "locale": "",
-      "test": ""
-    },
-    {
-      "area": "핵심 기능",
-      "feature": "다른 식당으로 따로 저장 · 다른 식당과 합치기",
-      "what": "따로 저장하면 둘로 남는지, 상세에서 합쳐지는지 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
-      "result": "skip",
-      "locale": "",
-      "test": ""
+      "what": "같은 이름 · 주소로 두 번 추가하니 두 번째 양식에 '이미 저장한 식당이에요' 가 뜨고, 목록에는 한 줄만 있으며 두 번의 메뉴가 그 집에 남았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testAddTwice_onePlaceTwoVisits_survivesRelaunch"
     },
     {
       "area": "저장",
-      "feature": "껐다 켠 뒤에도 그대로",
-      "what": "추가 · 고침 · 삭제 · 설정이 다시 켠 뒤 남는지 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
-      "result": "skip",
-      "locale": "",
-      "test": ""
+      "feature": "같은 식당을 다시 추가한 결과가 남는다",
+      "what": "앱을 강제로 끄고 다시 켠 뒤에도 한 곳이고 첫날 · 둘째 날 메뉴가 모두 상세에 보였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testAddTwice_onePlaceTwoVisits_survivesRelaunch"
     },
     {
-      "area": "버튼",
-      "feature": "요금제 열기 (Plus · Pro 보기)",
-      "what": "설정에서 요금제 화면이 열리고 닫히는지 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
+      "area": "핵심 기능",
+      "feature": "다른 식당으로 따로 저장",
+      "what": "같은 이름 · 주소를 다시 적고 '다른 식당으로 따로 저장' 을 켜서 저장하니 목록에 두 줄이 됐다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testSaveSeparately_twoPlaces_survivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "따로 저장한 두 집이 남는다",
+      "what": "강제로 끄고 다시 켠 뒤에도 두 줄이고, 일부러 따로 둔 집을 켤 때 다시 합치자고 묻지 않았다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testSaveSeparately_twoPlaces_survivesRelaunch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "둘로 저장된 집을 켤 때 합칠지 묻기",
+      "what": "같은 집이 둘인 예시 기록으로 켜니 '한 곳으로 합치기' 창이 떴고, '나중에' 를 누르니 닫히고 두 집이 그대로였다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testDuplicatesOnLaunch_later_keepsBoth"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "켤 때 묻는 창에서 합치기",
+      "what": "'합치기' 를 누르니 창은 닫혔으나, 합친 뒤 목록이 한 줄인지 · 방문 수가 더해졌는지는 시험이 목록의 줄을 잘못 찾아 두 번 다 가리지 못했고(시험 쪽 문제), 다시 고친 시험은 빌드 차례가 오지 않아 돌리지 못함",
       "result": "skip",
-      "locale": "",
-      "test": ""
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testDuplicatesOnLaunch_askAndMerge_visitsAddUp"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "식당 상세의 '다른 식당과 합치기'",
+      "what": "두 식당을 만들고 상세 ▸ 편집 ▸ 다른 식당과 합치기 ▸ 다른 집 고르기 ▸ 확인 창의 합치기를 누르니 한 곳이 됐다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testMergeFromDetail_keepsVisitsAndMenus_survivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "합친 뒤 방문 · 메뉴가 남는다",
+      "what": "강제로 끄고 다시 켠 뒤 옮겨 온 쪽은 목록에서 사라지고, 남은 집에 방문 기록 두 줄과 메뉴 2개(두 집 것)가 있었다. 사진은 넣지 못해 보지 못함",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASamePlaceTests/testMergeFromDetail_keepsVisitsAndMenus_survivesRelaunch"
     },
     {
       "area": "버튼",
       "feature": "앞으로 만들 기능에서 기능 제안",
-      "what": "제안 단추를 눌러 의견 쓰기 화면이 열리는지 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
+      "what": "설정 ▸ 앞으로 만들 기능 맨 아래 '이런 기능이 있으면 좋겠어요' 를 누르니 의견 쓰기 화면이 열렸고, 보내지 않고 닫으니 제자리로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASettingsTests/testRoadmap_suggestOpensFeedbackForm"
+    },
+    {
+      "area": "다국어",
+      "feature": "설정의 누르는 줄 다섯",
+      "what": "영어로 켠 설정에 다섯 줄(Import Past Restaurants from Photos, Import from Google Maps, Export Restaurants & Visits as CSV, Back Up to iCloud, Restore from iCloud)이 영어로 나왔고 한글 줄은 없었다",
+      "result": "pass",
+      "locale": "en",
+      "test": "RestaurantMapUITests/QASettingsTests/testFiveRows_en"
+    },
+    {
+      "area": "다국어",
+      "feature": "설정의 누르는 줄 다섯",
+      "what": "한국어로 켠 설정에 다섯 줄이 한국어로 나왔다. 스크린샷에서 글은 검정, 심볼만 앱 색이었다(iCloud 두 줄 포함, 영어도 같음)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QASettingsTests/testFiveRows_ko"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "무료로 식당 10곳까지 저장",
+      "what": "새로 깐 앱에서 식당 10곳을 막힘 없이 저장했다(5곳째 뒤 뜬 요금제 화면은 '나중에' 로 닫음)",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QALimitTests/testFreeLimit_tenSaved_eleventhShowsLimitWithFreeWay"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "한도에 닿은 화면의 안내",
+      "what": "11번째를 저장하려 하니 '식당 10곳을 모았어요' 와 함께 '안 가는 식당을 지우면 그 자리에 새로 저장할 수 있어요' 가 보였다. 수는 스토어 설명(10곳)과 같고 옛 수(30곳)는 없었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QALimitTests/testFreeLimit_tenSaved_eleventhShowsLimitWithFreeWay"
+    },
+    {
+      "area": "저장",
+      "feature": "한도까지 넣은 기록이 남는다",
+      "what": "강제로 끄고 다시 켠 뒤 여정의 식당 수가 10이었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QALimitTests/testFreeLimit_tenSaved_eleventhShowsLimitWithFreeWay"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "돈을 내지 않고 계속 쓰는 길",
+      "what": "한도에서 한 곳을 지우니 새 식당이 그 자리에 저장됐다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QALimitTests/testFreeLimit_tenSaved_eleventhShowsLimitWithFreeWay"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "식당 추가 · 가볼 곳 · 삭제 · 이름 고치기 · 방문 기록 · 메뉴 등록 · 여정 수 · 지도 표시 · 목록 검색 · 지도 검색 저장 · CSV 내보내기",
+      "what": "시험은 써서 빌드까지 통과했으나, 빌드 · 시험 줄에서 차례가 오지 않아(배포가 먼저 감) 돌리지 못함",
       "result": "skip",
-      "locale": "",
-      "test": ""
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QACoreTests"
+    },
+    {
+      "area": "저장",
+      "feature": "추가 · 고침 · 삭제 · 정렬 · 나만 쓰기 설정이 껐다 켠 뒤 남는지",
+      "what": "시험은 써서 빌드까지 통과했으나, 빌드 · 시험 줄에서 차례가 오지 않아(배포가 먼저 감) 돌리지 못함",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QACoreTests"
     },
     {
       "area": "버튼",
-      "feature": "주요 화면의 단추",
-      "what": "하나씩 눌러 반응 · 죽음 · 막다른 화면을 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
-      "result": "skip",
-      "locale": "",
-      "test": ""
-    },
-    {
-      "area": "다국어",
-      "feature": "설정의 누르는 줄 다섯",
-      "what": "번역과 글자색 · 심볼 색을 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
+      "feature": "요금제 열기 (Plus · Pro 보기)",
+      "what": "시험은 써서 빌드까지 통과했으나, 빌드 · 시험 줄에서 차례가 오지 않아(배포가 먼저 감) 돌리지 못함",
       "result": "skip",
       "locale": "ko",
-      "test": ""
+      "test": "RestaurantMapUITests/QACoreTests/testPaywall_opensAndCloses"
     },
     {
       "area": "다국어",
-      "feature": "설정의 누르는 줄 다섯",
-      "what": "번역과 글자색 · 심볼 색을 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
+      "feature": "영어로 주요 화면 돌기 (첫 실행 안내 · 탭 다섯 · 추가 · 상세 · 편집 · 설정 · 요금제 · 합치기 물음)",
+      "what": "시험은 써서 빌드까지 통과했으나, 빌드 · 시험 줄에서 차례가 오지 않아(배포가 먼저 감) 돌리지 못함",
       "result": "skip",
       "locale": "en",
-      "test": ""
+      "test": "RestaurantMapUITests/QALocaleTests/testLocale_enUS"
     },
     {
       "area": "다국어",
-      "feature": "주요 화면 한국어",
-      "what": "번역 안 된 글 · 잘린 글을 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
+      "feature": "한국어로 주요 화면 돌기",
+      "what": "시험은 써서 빌드까지 통과했으나, 빌드 · 시험 줄에서 차례가 오지 않아(배포가 먼저 감) 돌리지 못함",
       "result": "skip",
       "locale": "ko",
-      "test": ""
+      "test": "RestaurantMapUITests/QALocaleTests/testLocale_ko"
     },
     {
-      "area": "다국어",
-      "feature": "주요 화면 영어",
-      "what": "번역 안 된 글 · 잘린 글을 보려 했으나 빌드 · 시험 잠금 차례가 두 시간 안에 오지 않아 돌리지 못함",
+      "area": "버튼",
+      "feature": "설정 · 목록 · 상세 · 지도 · 취향 · 후기 · 여정의 단추 하나씩 누르기",
+      "what": "시험은 써서 빌드까지 통과했으나, 빌드 · 시험 줄에서 차례가 오지 않아(배포가 먼저 감) 돌리지 못함",
       "result": "skip",
-      "locale": "en",
-      "test": ""
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAButtonTests"
     }
-  ],
-  "notChecked": [
-    "전부: 빌드 · 시험 잠금(heavy.sh) 차례가 두 시간 안에 오지 않았다 (21:40 줄 섬, 23:42 에도 앞에 5개)",
-    "핵심 기능 끝까지",
-    "저장 (껐다 켠 뒤)",
-    "다국어 ko · en",
-    "단추",
-    "설정의 요금제 단추 이름 · 누르는 줄 다섯 · iCloud 두 줄",
-    "앞으로 만들 기능의 기능 제안 단추",
-    "같은 식당 다시 추가 · 합치기 · 따로 저장 · 다른 식당과 합치기",
-    "QA 폴더가 빌드에 잡히는지",
-    "나머지 22개 언어 (이번 범위 아님)"
   ]
 }

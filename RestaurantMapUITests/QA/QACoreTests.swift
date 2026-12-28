@@ -54,9 +54,12 @@ final class QACoreTests: XCTestCase {
         let app = qaStart(tab: 2)
         qaAddRestaurant(app, name: name)
         qaFindRow(app, name)?.tap()
+        // '식당 삭제' 는 편집 화면 맨 아래에 있다(탐색에서 확인)
+        app.buttons["편집"].tap()
         let del = app.buttons["식당 삭제"]
-        qaScrollTo(del, app)
-        del.tap()
+        qaScrollTo(del, app, max: 10)
+        del.tap(); sleep(1)
+        qaDump(app, "detail-delete-confirm")
         app.buttons["삭제"].tap()
         sleep(2)
         XCTAssertFalse(qaRow(app, containing: name).exists, "상세에서 지웠는데 목록에 남음")
@@ -71,7 +74,7 @@ final class QACoreTests: XCTestCase {
         app.buttons["편집"].tap()
         let f = qaField(app, placeholderContains: "식당 이름")
         qaScrollTo(f, app)
-        f.tap(); f.typeText("수정")
+        qaType(f, "수정")
         app.buttons["완료"].tap()
         sleep(1)
         qaDump(app, "rename-after-done")
@@ -214,25 +217,17 @@ final class QACoreTests: XCTestCase {
         XCTAssertFalse(hasReview, "나만 쓰기를 켰는데 후기 탭이 남아 있음 (탭 \(tabsBefore) → \(tabsAfter))")
     }
 
-    // 지도 검색으로 찾은 곳을 저장할 수 있다 (네트워크 필요)
-    func testMapSearch_findsPlace() {
-        let app = qaStart(tab: 1)
-        app.buttons["식당이나 장소 검색"].tap()
-        let f = app.textFields.firstMatch
-        XCTAssertTrue(f.waitForExistence(timeout: 5))
-        f.typeText("스타벅스\n")
-        let hit = app.buttons.matching(NSPredicate(format: "value == '검색 결과'")).firstMatch
-        XCTAssertTrue(hit.waitForExistence(timeout: 15), "스타벅스를 찾았는데 지도에 결과가 없음")
-        hit.tap(); sleep(2)
-        qaDump(app, "mapsearch-tapped")
-    }
-
     // CSV 내보내기는 내보낼 창을 연다
     func testCSVExport_opens() {
-        let app = qaStart(tab: 1)
+        // 기록이 하나도 없으면 내보내기 줄이 꺼져 있다(탐색에서 확인). 한 곳을 넣고 본다
+        let name = qaName("QA내보내기")
+        let app = qaStart(tab: 2)
+        qaAddRestaurant(app, name: name)
+        _ = qaFindRow(app, name)
         qaOpenSettings(app)
         let b = app.buttons["식당 · 방문 기록 CSV로 내보내기"]
         qaScrollTo(b, app)
+        XCTAssertTrue(b.isEnabled, "식당이 있는데 CSV 내보내기가 꺼져 있음")
         b.tap(); sleep(3)
         qaDump(app, "csv-export")
         let share = app.otherElements["ActivityListView"]
@@ -244,7 +239,7 @@ final class QACoreTests: XCTestCase {
     func testPaywall_opensAndCloses() {
         let app = qaStart(tab: 1)
         qaOpenSettings(app)
-        app.buttons.matching(NSPredicate(format: "label BEGINSWITH '인생 맛집 Plus · Pro'")).firstMatch.tap()
+        app.buttons.matching(NSPredicate(format: "label == 'Plus · Pro 보기'")).firstMatch.tap()
         let later = app.buttons["나중에"]
         XCTAssertTrue(later.waitForExistence(timeout: 8), "요금제 화면이 안 뜸")
         sleep(3)

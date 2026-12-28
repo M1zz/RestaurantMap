@@ -62,15 +62,21 @@ final class QAButtonTests: XCTestCase {
     }
 
     func testSettingsButtons() {
-        let items = ["음식 종류 관리", "사진으로 지난 맛집 불러오기", "구글 지도에서 가져오기", "언어",
-                     "iCloud에 백업", "앞으로 만들 기능", "친구에게 소개하기", "개발자 응원하기",
-                     "피드백 보내기", "Siri와 단축어", "백업 및 복원"]
+        // 위에서 아래 차례. 리뷰 남기기 · 개인정보 처리방침 · 지원 페이지(바깥) · iCloud에서 복구 · 모든 데이터 삭제는 누르지 않는다
+        let items = ["지금 쓰는 요금제", "Plus · Pro 보기", "개발자 응원하기", "선물하기", "음식 종류 관리", "맛 항목 관리",
+                     "사진으로 지난 맛집 불러오기", "구글 지도에서 가져오기", "언어", "iCloud에 백업",
+                     "피드백 보내기", "앞으로 만들 기능", "친구에게 소개하기", "Siri와 단축어", "공유 창 맨 앞에 두기",
+                     "함께 쓰는 앱", "내 데이터는 어디에", "백업 및 복원"]
+        var app = qaStart(tab: 1)
+        qaOpenSettings(app)
         for item in items {
-            let app = qaStart(tab: 1)
-            qaOpenSettings(app)
+            if !(app.navigationBars["설정"].exists && app.navigationBars["설정"].isHittable) {
+                app.terminate(); app = qaStart(tab: 1); qaOpenSettings(app)
+            }
             let el = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", item)).firstMatch
+            if !el.exists { for _ in 0..<3 { app.swipeDown() } } // 위쪽 줄이면 맨 위로
+            qaScrollTo(el, app, max: 10)
             press(app, el, "설정-\(item)", home: app.navigationBars["설정"])
-            app.terminate()
         }
     }
 
