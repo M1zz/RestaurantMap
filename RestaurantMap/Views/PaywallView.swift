@@ -105,7 +105,9 @@ struct PaywallView: View {
         let (title, note): (String, String) = switch feature {
         case .restaurants:
             (String(localized: "식당 \(RestaurantPlan.freeRestaurants)곳을 모았어요"),
-             String(localized: "Plus부터 식당을 마음껏 저장할 수 있어요. 지금 적은 식당 정보는 그대로 남아 있어요."))
+             // 한도는 지금 저장된 수만 본다(→ Purchases.canAddRestaurant). 하나 지우면 돈을 내지 않고도 이어 쓴다.
+             String(localized: "Plus부터 식당을 마음껏 저장할 수 있어요. 지금 적은 식당 정보는 그대로 남아 있어요.")
+             + "\n" + String(localized: "안 가는 식당을 지우면 그 자리에 새로 저장할 수 있어요."))
         case .customCategory:
             (String(localized: "음식 종류 직접 추가는 Plus에서 열려요"),
              String(localized: "자주 가는 음식 종류를 더해 내 방식대로 정리해요."))
