@@ -32,6 +32,14 @@ NOT_SOURCES = {
     "ktriptips.com": "K-TRIP TIPS — 관광공사 자료가 아닌 민간 사이트, 쿠폰 · 등록 문의가 있다",
     "top10berlin.de": "Top10 Berlin — 'Top10 Partner werden', 실리는 방식을 밝히지 않는다",
     "mesprestiges.com": "Mes Prestiges — 'Claim your listing' 이 있는 신생 목록",
+    # 2026-12-30 에 걸림 — 가게 · 여행을 알려 돈을 버는 곳
+    "secretmuenchen.com": "Secret München — 행사 표를 파는 회사(Fever)의 매체",
+    "barcelonasecreta.com": "Barcelona Secreta — 행사 표를 파는 회사(Fever)의 매체",
+    "easyjet.com": "easyJet — 항공사 홍보 매체",
+    "tasteoflisboa.com": "Taste of Lisboa — 음식 투어를 파는 회사",
+    "misstamchiak.com": "Miss Tam Chiak — 업소 광고를 받는 블로그",
+    "danielfooddiary.com": "Daniel Food Diary — 업소 광고를 받는 블로그",
+    "2foodtrippers.com": "2foodtrippers — 협찬 글 · 홍보 캠페인을 파는 블로그",
 }
 # 같은 회사 매체는 한 곳으로 센다
 SAME_PUBLISHER = {
@@ -228,6 +236,12 @@ for path in files:
             err(where, f"notes 문장 {n}개인데 근거는 {len(en)}개 — 문장마다 하나씩")
         for i, item in enumerate(en):
             proof(where, f"notes[{i}]", item, srcs)
+            if isinstance(item, dict) and item.get("url") and publisher(item["url"]) is None:
+                strict(f"notes[{i}] 맛 근거가 출처로 치지 않는 곳: {host(item['url'])}")
+        # 널리 알려진 근거(popularity)를 적은 집 = 2026-12-29 뒤 조사분 — 맛 근거는 서로 다른 매체 2곳
+        pubs = {publisher(i["url"]) for i in en if isinstance(i, dict) and i.get("url")} - {None}
+        if e.get("popularity") and len(pubs) < 2 and not baeknyeon:
+            strict(f"맛 근거 매체가 {len(pubs)}곳뿐 — 서로 다른 매체 2곳이 필요")
 
 for w in warnings:
     print("△", w)

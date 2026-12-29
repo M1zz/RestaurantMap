@@ -1,7 +1,7 @@
 {
   "city": "sao-paulo",
   "country": "BR",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": -23.5505,
     "longitude": -46.6333
@@ -286,8 +286,8 @@
       },
       "symbol": "takeoutbag.and.cup.and.straw.fill",
       "address": "Largo do Paissandu, 27 – Centro, São Paulo – SP",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -23.542847,
+      "longitude": -46.63884,
       "family": "meat",
       "depth": 4.0,
       "kick": 3.0,
@@ -505,8 +505,8 @@
       },
       "symbol": "fork.knife",
       "address": "Rua Jairo Góis, 126 – Brás, São Paulo – SP",
-      "latitude": null,
-      "longitude": null,
+      "latitude": -23.544476,
+      "longitude": -46.62145,
       "family": "basic",
       "depth": 3.0,
       "kick": 3.0,
@@ -853,6 +853,468 @@
         "https://prefeitura.sp.gov.br/web/cultura/w/restaurantes-e-bares-cl%C3%A1ssicos-e-nost%C3%A1lgicos-em-sp-para-ter-experi%C3%AAncia-raiz-no-patrim%C3%B4nio-%C3%A0-mesa",
         "https://prefeitura.sp.gov.br/web/cultura/w/confira-os-estabelecimentos-que-participam-do-patrim%C3%B4nio-%C3%A0-mesa",
         "https://www1.folha.uol.com.br/comida/2009/04/548964-mais-antiga-pizzaria-de-sp-bruno-completa-70-anos-na-freguesia-do-o.shtml"
+      ]
+    },
+    {
+      "id": "sao-paulo-jardim-de-napoli",
+      "language": "pt-BR",
+      "name": {
+        "en": "Jardim de Napoli",
+        "pt-BR": "Jardim de Napoli",
+        "ko": "자르딩 지 나폴리"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "이탈리아 칸치나",
+        "en": "Italian cantina",
+        "ja": "イタリアン・カンティーナ",
+        "zh-Hans": "意式小馆",
+        "zh-Hant": "義式小館",
+        "th": "กันตินาอิตาเลียน",
+        "vi": "Quán cantina Ý",
+        "id": "Kantina Italia",
+        "es": "Cantina italiana",
+        "fr": "Cantine italienne",
+        "it": "Cantina italiana",
+        "pt-BR": "Cantina italiana",
+        "de": "Italienische Cantina",
+        "ru": "Итальянская кантина",
+        "cs": "Italská cantina",
+        "pl": "Włoska cantina",
+        "el": "Ιταλική καντίνα",
+        "tr": "İtalyan kantini",
+        "nl": "Italiaanse cantina",
+        "da": "Italiensk cantina",
+        "nb": "Italiensk cantina",
+        "sv": "Italiensk cantina",
+        "fi": "Italialainen cantina"
+      },
+      "symbol": "fork.knife",
+      "address": "Rua Martinico Prado, 463 – Vila Buarque, São Paulo – SP",
+      "latitude": -23.5427101,
+      "longitude": -46.6555462,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "fat": 3.5,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "폴페토네는 고기를 둥글넓적하게 빚어 치즈를 채우고 빵가루를 입혀 튀긴다.",
+          "토마토소스를 곁들여 낸다.",
+          "겉은 마르고 바삭하며, 속은 부드럽고 폭신하다.",
+          "모차렐라는 소스 속으로 완전히 녹아든다."
+        ],
+        "en": [
+          "The polpettone is a disc of meat stuffed with cheese, breaded and fried.",
+          "It is served with tomato sauce.",
+          "The crust is dry and crisp, the inside soft and airy.",
+          "The mozzarella melts completely into the sauce."
+        ],
+        "ja": [
+          "ポルペットーネは肉を円盤状にしてチーズを詰め、衣をつけて揚げる。",
+          "トマトソースを添えて出す。",
+          "衣は乾いてカリッとし、中はやわらかくふんわりしている。",
+          "モッツァレラはソースの中にすっかり溶け込む。"
+        ],
+        "zh-Hans": [
+          "Polpettone是把肉做成圆饼，填入奶酪，裹上面包糠油炸。",
+          "配番茄酱上桌。",
+          "外壳干爽酥脆，里面柔软蓬松。",
+          "马苏里拉奶酪完全融进酱汁里。"
+        ],
+        "zh-Hant": [
+          "Polpettone是把肉做成圓餅，填入起司，裹上麵包粉油炸。",
+          "配番茄醬上桌。",
+          "外殼乾爽酥脆，裡面柔軟蓬鬆。",
+          "莫札瑞拉起司完全融進醬汁裡。"
+        ],
+        "th": [
+          "โพลเปตโตเนคือเนื้อปั้นเป็นแผ่นกลม สอดไส้ชีส ชุบเกล็ดขนมปังแล้วทอด",
+          "เสิร์ฟพร้อมซอสมะเขือเทศ",
+          "เปลือกนอกแห้งกรอบ ข้างในนุ่มฟู",
+          "มอซซาเรลลาละลายเข้ากับซอสจนหมด"
+        ],
+        "vi": [
+          "Polpettone là miếng thịt tròn dẹt nhồi phô mai, tẩm bột chiên xù rồi rán.",
+          "Món được dọn kèm sốt cà chua.",
+          "Vỏ ngoài khô và giòn, bên trong mềm xốp.",
+          "Phô mai mozzarella tan hẳn vào nước sốt."
+        ],
+        "id": [
+          "Polpettone adalah cakram daging berisi keju, dibalut tepung roti lalu digoreng.",
+          "Disajikan dengan saus tomat.",
+          "Kulitnya kering dan renyah, bagian dalamnya lembut dan ringan.",
+          "Mozarelanya meleleh sepenuhnya ke dalam saus."
+        ],
+        "es": [
+          "El polpettone es un disco de carne relleno de queso, empanado y frito.",
+          "Se sirve con salsa de tomate.",
+          "La corteza es seca y crujiente; el interior, tierno y esponjoso.",
+          "La mozzarella se funde por completo en la salsa."
+        ],
+        "fr": [
+          "Le polpettone est un disque de viande farci de fromage, pané puis frit.",
+          "Il est servi avec une sauce tomate.",
+          "La croûte est sèche et croustillante, l'intérieur tendre et aéré.",
+          "La mozzarella fond entièrement dans la sauce."
+        ],
+        "it": [
+          "Il polpettone è un disco di carne ripieno di formaggio, impanato e fritto.",
+          "Viene servito con salsa di pomodoro.",
+          "La crosta è asciutta e croccante, l'interno morbido e arioso.",
+          "La mozzarella si scioglie completamente nel sugo."
+        ],
+        "pt-BR": [
+          "O polpettone é um disco de carne empanado, recheado com queijo e frito.",
+          "É servido com molho de tomate.",
+          "A casquinha é seca e crocante; o interior, macio e aerado.",
+          "A muçarela derrete por completo no molho."
+        ],
+        "de": [
+          "Das Polpettone ist eine mit Käse gefüllte, panierte und frittierte Fleischscheibe.",
+          "Dazu gibt es Tomatensauce.",
+          "Die Kruste ist trocken und knusprig, das Innere weich und luftig.",
+          "Der Mozzarella schmilzt vollständig in die Sauce."
+        ],
+        "ru": [
+          "Польпеттоне — диск из мяса с сырной начинкой, в панировке и обжаренный.",
+          "Подают с томатным соусом.",
+          "Корочка сухая и хрустящая, внутри — мягко и воздушно.",
+          "Моцарелла полностью расплавляется в соусе."
+        ],
+        "cs": [
+          "Polpettone je masový disk plněný sýrem, obalený a smažený.",
+          "Podává se s rajčatovou omáčkou.",
+          "Kůrka je suchá a křupavá, vnitřek měkký a nadýchaný.",
+          "Mozzarella se v omáčce úplně rozpustí."
+        ],
+        "pl": [
+          "Polpettone to krążek mięsa nadziewany serem, panierowany i smażony.",
+          "Podaje się go z sosem pomidorowym.",
+          "Skórka jest sucha i chrupiąca, środek miękki i puszysty.",
+          "Mozzarella całkowicie rozpływa się w sosie."
+        ],
+        "el": [
+          "Το πολπετόνε είναι δίσκος κρέατος γεμιστός με τυρί, πανέ και τηγανητός.",
+          "Σερβίρεται με σάλτσα ντομάτας.",
+          "Η κρούστα είναι στεγνή και τραγανή, το εσωτερικό μαλακό και αφράτο.",
+          "Η μοτσαρέλα λιώνει εντελώς μέσα στη σάλτσα."
+        ],
+        "tr": [
+          "Polpettone, içi peynirle doldurulup galeta ununa bulanan ve kızartılan yassı bir et diskidir.",
+          "Domates sosuyla servis edilir.",
+          "Kabuğu kuru ve çıtır, içi yumuşak ve kabarıktır.",
+          "Mozzarella sosun içinde tamamen erir."
+        ],
+        "nl": [
+          "De polpettone is een schijf vlees gevuld met kaas, gepaneerd en gefrituurd.",
+          "Hij wordt geserveerd met tomatensaus.",
+          "De korst is droog en knapperig, de binnenkant zacht en luchtig.",
+          "De mozzarella smelt helemaal in de saus."
+        ],
+        "da": [
+          "Polpettone er en skive kød fyldt med ost, paneret og stegt.",
+          "Den serveres med tomatsauce.",
+          "Skorpen er tør og sprød, indersiden blød og luftig.",
+          "Mozzarellaen smelter helt ud i saucen."
+        ],
+        "nb": [
+          "Polpettone er en skive kjøtt fylt med ost, panert og stekt.",
+          "Den serveres med tomatsaus.",
+          "Skorpen er tørr og sprø, innsiden myk og luftig.",
+          "Mozzarellaen smelter helt ut i sausen."
+        ],
+        "sv": [
+          "Polpettone är en köttskiva fylld med ost, panerad och friterad.",
+          "Den serveras med tomatsås.",
+          "Skorpan är torr och krispig, insidan mjuk och luftig.",
+          "Mozzarellan smälter helt ut i såsen."
+        ],
+        "fi": [
+          "Polpettone on juustolla täytetty, leivitetty ja paistettu lihakiekko.",
+          "Se tarjoillaan tomaattikastikkeen kanssa.",
+          "Kuori on kuiva ja rapea, sisus pehmeä ja ilmava.",
+          "Mozzarella sulaa kokonaan kastikkeeseen."
+        ]
+      },
+      "signature": {
+        "ko": "치즈를 채운 폴페토네",
+        "en": "Cheese-stuffed polpettone",
+        "ja": "チーズ入りポルペットーネ",
+        "zh-Hans": "奶酪夹心肉饼（Polpettone）",
+        "zh-Hant": "起司夾心肉餅（Polpettone）",
+        "th": "โพลเปตโตเนไส้ชีส",
+        "vi": "Polpettone nhồi phô mai",
+        "id": "Polpettone isi keju",
+        "es": "Polpettone relleno de queso",
+        "fr": "Polpettone farci au fromage",
+        "it": "Polpettone ripieno di formaggio",
+        "pt-BR": "Polpettone recheado",
+        "de": "Mit Käse gefülltes Polpettone",
+        "ru": "Польпеттоне с сыром",
+        "cs": "Polpettone plněné sýrem",
+        "pl": "Polpettone z serem",
+        "el": "Πολπετόνε γεμιστό με τυρί",
+        "tr": "Peynir dolgulu polpettone",
+        "nl": "Polpettone gevuld met kaas",
+        "da": "Ostefyldt polpettone",
+        "nb": "Ostefylt polpettone",
+        "sv": "Ostfylld polpettone",
+        "fi": "Juustotäytteinen polpettone"
+      },
+      "sources": [
+        "https://prefeitura.sp.gov.br/documents/d/cultura/fichas_selo_de_valor_cultural__jardim-de-napoli",
+        "https://prefeitura.sp.gov.br/web/cultura/w/restaurantes-e-bares-cl%C3%A1ssicos-e-nost%C3%A1lgicos-em-sp-para-ter-experi%C3%AAncia-raiz-no-patrim%C3%B4nio-%C3%A0-mesa",
+        "https://prefeitura.sp.gov.br/web/cultura/w/confira-os-estabelecimentos-que-participam-do-patrim%C3%B4nio-%C3%A0-mesa",
+        "https://www1.folha.uol.com.br/o-melhor-de-sao-paulo/2023/08/jardim-de-napoli-colado-em-higienopolis-e-eleito-a-melhor-cantina-de-sao-paulo.shtml"
+      ]
+    },
+    {
+      "id": "sao-paulo-mocoto",
+      "language": "pt-BR",
+      "name": {
+        "en": "Mocotó",
+        "pt-BR": "Mocotó",
+        "ko": "모코토"
+      },
+      "city": {
+        "en": "São Paulo",
+        "ko": "상파울루",
+        "pt-BR": "São Paulo",
+        "ru": "Сан-Паулу",
+        "cs": "São Paulo",
+        "pl": "São Paulo",
+        "el": "Σάο Πάολο",
+        "tr": "São Paulo",
+        "es": "São Paulo",
+        "fr": "São Paulo",
+        "it": "San Paolo",
+        "de": "São Paulo",
+        "nl": "São Paulo",
+        "da": "São Paulo",
+        "nb": "São Paulo",
+        "sv": "São Paulo",
+        "fi": "São Paulo",
+        "ja": "サンパウロ",
+        "zh-Hans": "圣保罗",
+        "zh-Hant": "聖保羅",
+        "th": "เซาเปาโล",
+        "vi": "São Paulo",
+        "id": "São Paulo"
+      },
+      "cuisine": {
+        "ko": "브라질 북동부 요리",
+        "en": "Northeastern Brazilian",
+        "ja": "ブラジル北東部料理",
+        "zh-Hans": "巴西东北菜",
+        "zh-Hant": "巴西東北菜",
+        "th": "อาหารบราซิลภาคตะวันออกเฉียงเหนือ",
+        "vi": "Món Đông Bắc Brazil",
+        "id": "Masakan Brasil timur laut",
+        "es": "Cocina del nordeste brasileño",
+        "fr": "Cuisine du Nordeste brésilien",
+        "it": "Cucina del nord-est brasiliano",
+        "pt-BR": "Cozinha nordestina",
+        "de": "Nordostbrasilianische Küche",
+        "ru": "Кухня северо-востока Бразилии",
+        "cs": "Severovýchodní brazilská kuchyně",
+        "pl": "Kuchnia północno-wschodniej Brazylii",
+        "el": "Κουζίνα βορειοανατολικής Βραζιλίας",
+        "tr": "Kuzeydoğu Brezilya mutfağı",
+        "nl": "Noordoost-Braziliaanse keuken",
+        "da": "Nordøstbrasiliansk køkken",
+        "nb": "Nordøstbrasiliansk kjøkken",
+        "sv": "Nordostbrasiliansk mat",
+        "fi": "Koillis-Brasilian keittiö"
+      },
+      "symbol": "flame.fill",
+      "address": "Avenida Nossa Senhora do Loreto, 1100 – Vila Medeiros, São Paulo – SP",
+      "latitude": -23.4867214,
+      "longitude": -46.5815741,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.5,
+      "axes": {
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "eye": null,
+      "notes": {
+        "ko": [
+          "햇볕에 말린 소고기 카르니 지 소우를 그릴에 구워 병에 담은 버터(만테이가 지 가하파)와 낸다.",
+          "돼지껍질 튀김 토헤즈무도 가게에서 직접 만든다.",
+          "가게 이름이 된 칼두 지 모코토는 든든한 소족 수프로, 카사바를 갈아 넣어 더 가볍고 맛이 살아 있다."
+        ],
+        "en": [
+          "Carne de sol, sun-cured beef, is cooked on the grill and served with bottled butter (manteiga de garrafa).",
+          "The torresmo, pork scratchings, is made in-house.",
+          "The namesake caldo de mocotó is a hearty cow's-heel soup, made lighter and more flavourful with grated manioc."
+        ],
+        "ja": [
+          "天日で干した牛肉カルネ・ジ・ソルを網で焼き、瓶入りバター（マンテイガ・ジ・ガハーファ）を添える。",
+          "豚皮の揚げ物トヘズモも店で手作りする。",
+          "店名の由来カルド・ジ・モコトーは食べごたえのある牛足のスープで、すりおろしたキャッサバで軽く、味わい深く仕上げる。"
+        ],
+        "zh-Hans": [
+          "日晒牛肉（carne de sol）上炉烤，配瓶装黄油（manteiga de garrafa）。",
+          "炸猪皮（torresmo）也是店里自制的。",
+          "招牌汤 caldo de mocotó 是分量十足的牛蹄汤，加入磨碎的木薯，更清爽也更有味。"
+        ],
+        "zh-Hant": [
+          "日曬牛肉（carne de sol）上爐烤，配瓶裝奶油（manteiga de garrafa）。",
+          "炸豬皮（torresmo）也是店裡自製的。",
+          "招牌湯 caldo de mocotó 是分量十足的牛蹄湯，加入磨碎的木薯，更清爽也更有味。"
+        ],
+        "th": [
+          "การ์เนจีโซล เนื้อวัวตากแดด ย่างบนเตา เสิร์ฟกับเนยบรรจุขวด (manteiga de garrafa)",
+          "โตเฮซมู หนังหมูทอด ก็ทำเองในร้าน",
+          "กัลดูจีโมโกโต ซุปขาวัวที่เป็นที่มาของชื่อร้าน กินอิ่มท้อง ใส่มันสำปะหลังขูดให้เบาขึ้นและมีรสชาติขึ้น"
+        ],
+        "vi": [
+          "Carne de sol, thịt bò phơi nắng, được nướng vỉ và ăn kèm bơ đóng chai (manteiga de garrafa).",
+          "Torresmo, da heo chiên, cũng do quán tự làm.",
+          "Caldo de mocotó, món làm nên tên quán, là súp chân bò đậm đà no bụng, thêm sắn bào nên nhẹ và ngon vị hơn."
+        ],
+        "id": [
+          "Carne de sol, daging sapi yang dijemur, dipanggang dan disajikan dengan mentega botol (manteiga de garrafa).",
+          "Torresmo, kerupuk kulit babi, dibuat sendiri.",
+          "Caldo de mocotó, asal nama rumah makan ini, adalah sup kaki sapi yang mengenyangkan, dibuat lebih ringan dan lebih gurih dengan parutan singkong."
+        ],
+        "es": [
+          "La carne de sol, carne de res curada al sol, se hace a la parrilla y se sirve con mantequilla de botella (manteiga de garrafa).",
+          "El torresmo, chicharrón de cerdo, se hace en casa.",
+          "El caldo de mocotó que da nombre a la casa es una sopa contundente de pata de vaca, más ligera y sabrosa gracias a la yuca rallada."
+        ],
+        "fr": [
+          "La carne de sol, bœuf séché au soleil, est grillée et servie avec du beurre en bouteille (manteiga de garrafa).",
+          "Le torresmo, couenne de porc frite, est fait maison.",
+          "Le caldo de mocotó, qui donne son nom à la maison, est une soupe généreuse de pied de bœuf, plus légère et plus goûteuse grâce au manioc râpé."
+        ],
+        "it": [
+          "La carne de sol, manzo essiccato al sole, è cotta alla griglia e servita con burro in bottiglia (manteiga de garrafa).",
+          "Il torresmo, cotenna di maiale fritta, è fatto in casa.",
+          "Il caldo de mocotó che dà il nome al locale è una zuppa sostanziosa di piede di bue, resa più leggera e saporita dalla manioca grattugiata."
+        ],
+        "pt-BR": [
+          "A carne de sol é feita na grelha e servida com manteiga de garrafa.",
+          "O torresmo é feito na casa.",
+          "O caldo de mocotó que dá nome à casa é encorpado, e a mandioca ralada o deixa mais leve e saboroso."
+        ],
+        "de": [
+          "Carne de sol, sonnengetrocknetes Rind, wird gegrillt und mit Flaschenbutter (manteiga de garrafa) serviert.",
+          "Der Torresmo, frittierte Schweineschwarte, wird im Haus gemacht.",
+          "Die namensgebende Caldo de mocotó ist eine herzhafte Rinderfußsuppe, durch geriebenen Maniok leichter und aromatischer."
+        ],
+        "ru": [
+          "Карне-ди-сол, вяленую на солнце говядину, жарят на гриле и подают с «бутылочным» маслом (manteiga de garrafa).",
+          "Торрезму, свиные шкварки, делают сами.",
+          "Калду-ди-мокото, давший имя заведению, — сытный суп из говяжьих ног; тёртый маниок делает его легче и вкуснее."
+        ],
+        "cs": [
+          "Carne de sol, na slunci sušené hovězí, se griluje a podává s lahvovým máslem (manteiga de garrafa).",
+          "Torresmo, smažené vepřové škvarky, si dělají sami.",
+          "Caldo de mocotó, po němž se podnik jmenuje, je vydatná polévka z hovězích nožek, díky strouhanému manioku lehčí a chutnější."
+        ],
+        "pl": [
+          "Carne de sol, suszona na słońcu wołowina, jest grillowana i podawana z masłem z butelki (manteiga de garrafa).",
+          "Torresmo, skwarki z wieprzowej skóry, robi się na miejscu.",
+          "Caldo de mocotó, od którego lokal wziął nazwę, to sycąca zupa z nóg wołowych, dzięki tartemu maniokowi lżejsza i smaczniejsza."
+        ],
+        "el": [
+          "Η carne de sol, μοσχάρι αποξηραμένο στον ήλιο, ψήνεται στη σχάρα και σερβίρεται με βούτυρο σε μπουκάλι (manteiga de garrafa).",
+          "Το torresmo, τηγανητή πέτσα χοιρινού, φτιάχνεται στο μαγαζί.",
+          "Το caldo de mocotó, που δίνει το όνομα στο μαγαζί, είναι χορταστική σούπα από πόδι βοδιού, πιο ελαφριά και νόστιμη χάρη στην τριμμένη μανιόκα."
+        ],
+        "tr": [
+          "Güneşte kurutulmuş sığır eti carne de sol ızgarada pişirilir, şişe tereyağıyla (manteiga de garrafa) sunulur.",
+          "Domuz derisi kızartması torresmo burada yapılır.",
+          "Mekâna adını veren caldo de mocotó doyurucu bir sığır paçası çorbasıdır; rendelenmiş manyok onu daha hafif ve lezzetli kılar."
+        ],
+        "nl": [
+          "Carne de sol, in de zon gedroogd rundvlees, wordt gegrild en geserveerd met flesboter (manteiga de garrafa).",
+          "De torresmo, gefrituurd varkenszwoerd, wordt zelf gemaakt.",
+          "De caldo de mocotó waaraan de zaak haar naam dankt is een stevige soep van runderpoot, lichter en smaakvoller door geraspte maniok."
+        ],
+        "da": [
+          "Carne de sol, soltørret oksekød, grilles og serveres med flaskesmør (manteiga de garrafa).",
+          "Torresmo, sprøde flæskesvær, laves i huset.",
+          "Caldo de mocotó, som har givet stedet navn, er en mættende suppe på oksefod, gjort lettere og mere smagfuld med revet maniok."
+        ],
+        "nb": [
+          "Carne de sol, soltørket storfekjøtt, grilles og serveres med flaskesmør (manteiga de garrafa).",
+          "Torresmo, sprø svineskinn, lages på huset.",
+          "Caldo de mocotó, som har gitt stedet navn, er en mettende suppe på oksefot, gjort lettere og mer smakfull med revet maniok."
+        ],
+        "sv": [
+          "Carne de sol, soltorkat nötkött, grillas och serveras med flasksmör (manteiga de garrafa).",
+          "Torresmo, friterat fläsksvål, görs på plats.",
+          "Caldo de mocotó, som gett stället dess namn, är en mättande soppa på oxfot, lättare och smakrikare tack vare riven maniok."
+        ],
+        "fi": [
+          "Auringossa kuivattu naudanliha carne de sol grillataan ja tarjoillaan pullovoin (manteiga de garrafa) kera.",
+          "Porsaankamararouhe torresmo tehdään talossa.",
+          "Paikan nimikkokeitto caldo de mocotó on tuhti naudansorkkakeitto, jota raastettu maniokki keventää ja maustaa."
+        ]
+      },
+      "signature": {
+        "ko": "카르니 지 소우 (햇볕에 말린 소고기)",
+        "en": "Carne de sol (sun-cured beef)",
+        "ja": "カルネ・ジ・ソル（天日干し牛肉）",
+        "zh-Hans": "日晒牛肉（Carne de sol）",
+        "zh-Hant": "日曬牛肉（Carne de sol）",
+        "th": "การ์เนจีโซล (เนื้อวัวตากแดด)",
+        "vi": "Carne de sol (thịt bò phơi nắng)",
+        "id": "Carne de sol (daging sapi jemur)",
+        "es": "Carne de sol (carne curada al sol)",
+        "fr": "Carne de sol (bœuf séché au soleil)",
+        "it": "Carne de sol (manzo essiccato al sole)",
+        "pt-BR": "Carne de sol",
+        "de": "Carne de sol (sonnengetrocknetes Rind)",
+        "ru": "Карне-ди-сол (вяленая говядина)",
+        "cs": "Carne de sol (na slunci sušené hovězí)",
+        "pl": "Carne de sol (wołowina suszona na słońcu)",
+        "el": "Carne de sol (μοσχάρι αποξηραμένο στον ήλιο)",
+        "tr": "Carne de sol (güneşte kurutulmuş sığır eti)",
+        "nl": "Carne de sol (in de zon gedroogd rundvlees)",
+        "da": "Carne de sol (soltørret oksekød)",
+        "nb": "Carne de sol (soltørket storfe)",
+        "sv": "Carne de sol (soltorkat nötkött)",
+        "fi": "Carne de sol (auringossa kuivattu naudanliha)"
+      },
+      "sources": [
+        "https://guide.michelin.com/en/sao-paulo-region/sao-paulo/restaurant/mocoto",
+        "https://www.saveur.com/mocoto-soup-brazil",
+        "https://gb.guiadasemana.com.br/sao-paulo/en/restaurants/venues/369/mocoto",
+        "https://exame.com/casual/guia-michelin-2026-selecao-tem-38-restaurantes-em-sp-e-oito-no-rio/"
       ]
     }
   ]

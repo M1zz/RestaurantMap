@@ -1,7 +1,7 @@
 {
   "city": "vienna",
   "country": "AT",
-  "researchedAt": "2026-12-08",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 48.2085,
     "longitude": 16.3721
@@ -836,6 +836,682 @@
       "sources": [
         "https://www.timeout.com/vienna/restaurants/best-cafes-in-vienna",
         "https://www.wien.info/en/dine-drink/coffeehouses/in-the-old-city-348958"
+      ]
+    },
+    {
+      "id": "vienna-figlmueller-wollzeile",
+      "language": "de",
+      "name": {
+        "de": "Figlmüller Wollzeile",
+        "en": "Figlmüller Wollzeile",
+        "ko": "피글뮐러 볼차일레"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "빈 전통 음식 · 슈니첼",
+        "en": "Viennese cuisine and schnitzel",
+        "ja": "ウィーン料理・シュニッツェル",
+        "zh-Hans": "维也纳菜与炸肉排",
+        "zh-Hant": "維也納菜與炸肉排",
+        "th": "อาหารเวียนนาและชนิตเซิล",
+        "vi": "Món Viên và schnitzel",
+        "id": "Masakan Wina dan schnitzel",
+        "es": "Cocina vienesa y schnitzel",
+        "fr": "Cuisine viennoise et schnitzel",
+        "it": "Cucina viennese e schnitzel",
+        "pt-BR": "Cozinha vienense e schnitzel",
+        "de": "Wiener Küche und Schnitzel",
+        "ru": "Венская кухня и шницель",
+        "cs": "Vídeňská kuchyně a řízky",
+        "pl": "Kuchnia wiedeńska i sznycle",
+        "el": "Βιεννέζικη κουζίνα και σνίτσελ",
+        "tr": "Viyana mutfağı ve şnitzel",
+        "nl": "Weense keuken en schnitzel",
+        "da": "Wiensk køkken og schnitzel",
+        "nb": "Wiensk mat og schnitzel",
+        "sv": "Wienskt kök och schnitzel",
+        "fi": "Wieniläinen keittiö ja leikkeet"
+      },
+      "signature": {
+        "ko": "피글뮐러 슈니첼 (돼지고기)",
+        "en": "Figlmüller schnitzel (pork)",
+        "ja": "フィグルミュラー・シュニッツェル（豚肉）",
+        "zh-Hans": "菲格尔米勒炸猪排",
+        "zh-Hant": "菲格爾米勒炸豬排",
+        "th": "ฟิกล์มึลเลอร์ชนิตเซิล (หมู)",
+        "vi": "Schnitzel Figlmüller (thịt heo)",
+        "id": "Schnitzel Figlmüller (daging babi)",
+        "es": "Schnitzel Figlmüller (de cerdo)",
+        "fr": "Schnitzel Figlmüller (au porc)",
+        "it": "Schnitzel Figlmüller (di maiale)",
+        "pt-BR": "Schnitzel Figlmüller (de porco)",
+        "de": "Figlmüller-Schnitzel (vom Schwein)",
+        "ru": "Шницель «Фигльмюллер» (из свинины)",
+        "cs": "Řízek Figlmüller (vepřový)",
+        "pl": "Sznycel Figlmüller (wieprzowy)",
+        "el": "Σνίτσελ Figlmüller (χοιρινό)",
+        "tr": "Figlmüller şnitzeli (domuz eti)",
+        "nl": "Figlmüller-schnitzel (varkensvlees)",
+        "da": "Figlmüller-schnitzel (svinekød)",
+        "nb": "Figlmüller-schnitzel (svinekjøtt)",
+        "sv": "Figlmüller-schnitzel (fläskkött)",
+        "fi": "Figlmüller-leike (porsaasta)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "Wollzeile 5, 1010 Wien",
+      "latitude": 48.2094207,
+      "longitude": 16.3748431,
+      "family": "meat",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 3.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "얇게 두드려 편 부드러운 돼지 등심에 바삭한 튀김옷을 입힌다.",
+          "지름이 약 30cm라 접시 밖으로 넘친다.",
+          "곁들이는 감자 샐러드는 슈니첼만큼 인상적이지는 않다는 평이다."
+        ],
+        "en": [
+          "Tender pork loin is pounded thin and wrapped in a crunchy crust.",
+          "At about 30 cm across, it spills over the edge of the plate.",
+          "The potato salad on the side is considered less memorable than the schnitzel."
+        ],
+        "ja": [
+          "薄く叩いたやわらかな豚ロースを、カリッとした衣で包む。",
+          "直径はおよそ30cmで、皿からはみ出す。",
+          "付け合わせのポテトサラダは、シュニッツェルほど印象に残らないという評だ。"
+        ],
+        "zh-Hans": [
+          "软嫩的猪里脊拍薄，裹上酥脆的外壳。",
+          "直径约30厘米，大得伸出盘边。",
+          "有评价认为配菜土豆沙拉不如炸肉排令人难忘。"
+        ],
+        "zh-Hant": [
+          "軟嫩的豬里肌拍薄，裹上酥脆的外殼。",
+          "直徑約30公分，大得伸出盤邊。",
+          "有評價認為配菜馬鈴薯沙拉不如炸肉排令人難忘。"
+        ],
+        "th": [
+          "เนื้อสันหมูนุ่มทุบจนบาง หุ้มด้วยเปลือกทอดกรอบ",
+          "กว้างราว 30 ซม. จนล้นขอบจาน",
+          "สลัดมันฝรั่งที่เสิร์ฟคู่กันไม่น่าจดจำเท่าชนิตเซิล"
+        ],
+        "vi": [
+          "Thịt thăn heo mềm được dần mỏng, bọc lớp vỏ giòn rụm.",
+          "Miếng thịt rộng khoảng 30 cm, tràn ra ngoài mép đĩa.",
+          "Món salad khoai tây ăn kèm được cho là không ấn tượng bằng schnitzel."
+        ],
+        "id": [
+          "Daging has babi yang empuk dipipihkan lalu dibalut lapisan renyah.",
+          "Lebarnya sekitar 30 cm sampai melewati tepi piring.",
+          "Salad kentang pendampingnya dinilai tidak semengesankan schnitzelnya."
+        ],
+        "es": [
+          "El lomo de cerdo, tierno y golpeado hasta quedar fino, va envuelto en un rebozado crujiente.",
+          "Mide unos 30 cm y sobresale del plato.",
+          "La ensalada de patata que lo acompaña se considera menos memorable que el schnitzel."
+        ],
+        "fr": [
+          "La longe de porc, tendre et aplatie finement, est enveloppée d’une panure croustillante.",
+          "Avec environ 30 cm de diamètre, elle déborde de l’assiette.",
+          "La salade de pommes de terre servie à côté est jugée moins mémorable que le schnitzel."
+        ],
+        "it": [
+          "La lonza di maiale, tenera e battuta sottile, è avvolta in una panatura croccante.",
+          "Con i suoi 30 cm circa di diametro, esce dal piatto.",
+          "L’insalata di patate di contorno è giudicata meno memorabile della cotoletta."
+        ],
+        "pt-BR": [
+          "O lombo de porco, macio e batido até ficar fino, vem envolto numa crosta crocante.",
+          "Com cerca de 30 cm de diâmetro, passa da borda do prato.",
+          "A salada de batata que acompanha é considerada menos marcante que o schnitzel."
+        ],
+        "de": [
+          "Zartes Schweinefleisch wird dünn geklopft und steckt in einer knusprigen Panier.",
+          "Mit rund 30 cm Durchmesser ragt das Schnitzel über den Tellerrand.",
+          "Der Erdäpfelsalat dazu gilt als weniger einprägsam als das Schnitzel selbst."
+        ],
+        "ru": [
+          "Нежную свинину тонко отбивают и жарят в хрустящей панировке.",
+          "Шницель около 30 см в поперечнике свисает с тарелки.",
+          "Картофельный салат к нему, по отзывам, запоминается меньше, чем сам шницель."
+        ],
+        "cs": [
+          "Křehké vepřové se naklepe dotenka a obalí křupavou strouhankou.",
+          "S průměrem asi 30 cm přesahuje okraj talíře.",
+          "Bramborový salát k němu prý zaujme méně než samotný řízek."
+        ],
+        "pl": [
+          "Delikatny schab wieprzowy rozbija się cienko i otacza chrupiącą panierką.",
+          "Sznycel ma około 30 cm średnicy i wystaje poza talerz.",
+          "Podawana obok sałatka ziemniaczana uchodzi za mniej wyrazistą niż sam sznycel."
+        ],
+        "el": [
+          "Τρυφερό χοιρινό, χτυπημένο ώσπου να λεπτύνει, τυλίγεται σε τραγανή κρούστα.",
+          "Με διάμετρο περίπου 30 εκ. ξεχειλίζει από το πιάτο.",
+          "Η πατατοσαλάτα που το συνοδεύει θεωρείται λιγότερο αξιομνημόνευτη από το σνίτσελ."
+        ],
+        "tr": [
+          "Yumuşak domuz eti ince dövülür ve çıtır bir kaplamayla sarılır.",
+          "Yaklaşık 30 cm çapıyla tabağın kenarından taşar.",
+          "Yanındaki patates salatası, şnitzel kadar akılda kalıcı bulunmaz."
+        ],
+        "nl": [
+          "Mals varkensvlees wordt dun geslagen en zit in een krokante korst.",
+          "Met een doorsnede van zo’n 30 cm steekt de schnitzel over de rand van het bord.",
+          "De aardappelsalade erbij geldt als minder memorabel dan de schnitzel zelf."
+        ],
+        "da": [
+          "Mørt svinekød bankes tyndt og får en sprød panering.",
+          "Med omkring 30 cm i diameter går den ud over tallerkenens kant.",
+          "Kartoffelsalaten til anses for mindre mindeværdig end selve schnitzlen."
+        ],
+        "nb": [
+          "Mørt svinekjøtt bankes tynt og får en sprø panering.",
+          "Med rundt 30 cm i diameter går den utenfor tallerkenkanten.",
+          "Potetsalaten ved siden av regnes som mindre minneverdig enn selve schnitzelen."
+        ],
+        "sv": [
+          "Mört fläskkött bankas tunt och får en krispig panering.",
+          "Med omkring 30 cm i diameter sticker den ut över tallrikskanten.",
+          "Potatissalladen till anses mindre minnesvärd än själva schnitzeln."
+        ],
+        "fi": [
+          "Murea porsaanliha nuijitaan ohueksi ja kääritään rapeaan leivitykseen.",
+          "Noin 30 cm:n levyinen leike ulottuu lautasen reunan yli.",
+          "Lisukkeena tulevaa perunasalaattia pidetään vähemmän mieleenpainuvana kuin itse leikettä."
+        ]
+      },
+      "sources": [
+        "https://www.offbeatbudapest.com/places/figlmueller-vienna/",
+        "https://www.afar.com/places/figlmuller-vienna-wien"
+      ]
+    },
+    {
+      "id": "vienna-trzesniewski",
+      "language": "de",
+      "name": {
+        "de": "Trześniewski",
+        "en": "Trześniewski",
+        "ko": "트셰시니에프스키"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "빈식 오픈 샌드위치",
+        "en": "Viennese open sandwiches",
+        "ja": "ウィーン風オープンサンド",
+        "zh-Hans": "维也纳开放式三明治",
+        "zh-Hant": "維也納開放式三明治",
+        "th": "แซนด์วิชเปิดหน้าแบบเวียนนา",
+        "vi": "Bánh mì mở kiểu Viên",
+        "id": "Roti lapis terbuka khas Wina",
+        "es": "Canapés vieneses",
+        "fr": "Tartines viennoises",
+        "it": "Tartine viennesi",
+        "pt-BR": "Canapés vienenses",
+        "de": "Wiener Brötchen",
+        "ru": "Венские открытые бутерброды",
+        "cs": "Vídeňské chlebíčky",
+        "pl": "Wiedeńskie kanapki",
+        "el": "Βιεννέζικα ανοιχτά σάντουιτς",
+        "tr": "Viyana usulü açık sandviç",
+        "nl": "Weense belegde broodjes",
+        "da": "Wienske smørrebrød",
+        "nb": "Wienske smørbrød",
+        "sv": "Wienska smörgåsar",
+        "fi": "Wieniläiset voileivät"
+      },
+      "signature": {
+        "ko": "베이컨 달걀 오픈 샌드위치",
+        "en": "Bacon and egg open sandwich",
+        "ja": "ベーコンと卵のオープンサンド",
+        "zh-Hans": "培根鸡蛋开放式三明治",
+        "zh-Hant": "培根雞蛋開放式三明治",
+        "th": "แซนด์วิชเปิดหน้าเบคอนกับไข่",
+        "vi": "Bánh mì mở thịt xông khói và trứng",
+        "id": "Roti terbuka bacon dan telur",
+        "es": "Canapé de beicon y huevo",
+        "fr": "Tartine au bacon et à l’œuf",
+        "it": "Tartina con bacon e uovo",
+        "pt-BR": "Canapé de bacon e ovo",
+        "de": "Brötchen Speck mit Ei",
+        "ru": "Бутерброд с беконом и яйцом",
+        "cs": "Chlebíček se slaninou a vejcem",
+        "pl": "Kanapka z boczkiem i jajkiem",
+        "el": "Ανοιχτό σάντουιτς με μπέικον και αυγό",
+        "tr": "Pastırmalı (bacon) ve yumurtalı açık sandviç",
+        "nl": "Broodje spek met ei",
+        "da": "Smørrebrød med bacon og æg",
+        "nb": "Smørbrød med bacon og egg",
+        "sv": "Smörgås med bacon och ägg",
+        "fi": "Pekoni-munavoileipä"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "Dorotheergasse 1, 1010 Wien",
+      "latitude": 48.2080281,
+      "longitude": 16.3701887,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "harmony",
+      "notes": {
+        "ko": [
+          "짙은 색 빵에 27가지 스프레드를 발라 낸다.",
+          "스프레드는 진하고 크리미하며, 달걀을 바탕으로 한 것들이 두루 맛있다는 평이다.",
+          "간 당근이 든 스프레드에는 홀스래디시의 매운맛이 살아 있다.",
+          "청어 스프레드는 짭짤하고 맛이 강해 찬 맥주와 어울린다."
+        ],
+        "en": [
+          "Dark bread comes with a choice of 27 toppings.",
+          "The spreads are rich and creamy, and the egg-based ones are praised across the board.",
+          "The one with grated carrot has a kick of horseradish.",
+          "The herring one is salty and punchy, a match for cold beer."
+        ],
+        "ja": [
+          "黒っぽいパンに、27種類のスプレッドをのせて出す。",
+          "スプレッドは濃厚でクリーミー、卵ベースのものはどれもおいしいと評される。",
+          "すりおろしにんじん入りのものは、ホースラディッシュの辛みが効いている。",
+          "ニシンのものは塩気と味が強く、冷えたビールに合う。"
+        ],
+        "zh-Hans": [
+          "深色面包配27种抹酱。",
+          "抹酱浓郁绵滑，以鸡蛋为底的几款普遍受好评。",
+          "加胡萝卜丝的那款带有辣根的辛辣。",
+          "鲱鱼口味咸香浓烈，适合配冰啤酒。"
+        ],
+        "zh-Hant": [
+          "深色麵包配27種抹醬。",
+          "抹醬濃郁綿滑，以雞蛋為底的幾款普遍受好評。",
+          "加胡蘿蔔絲的那款帶有辣根的嗆辣。",
+          "鯡魚口味鹹香濃烈，適合配冰啤酒。"
+        ],
+        "th": [
+          "ขนมปังสีเข้มมีหน้าให้เลือก 27 แบบ",
+          "สเปรดเข้มข้นและครีมมี่ แบบที่ทำจากไข่ได้รับคำชมทุกแบบ",
+          "แบบใส่แครอตขูดมีรสเผ็ดซ่าของฮอร์สแรดิช",
+          "แบบปลาเฮร์ริงเค็มและรสจัด เข้ากับเบียร์เย็น"
+        ],
+        "vi": [
+          "Bánh mì sẫm màu với 27 loại phết để chọn.",
+          "Các loại phết béo và mịn, những loại làm từ trứng đều được khen.",
+          "Loại có cà rốt bào nồng vị cải ngựa.",
+          "Loại cá trích mặn và đậm vị, hợp với bia lạnh."
+        ],
+        "id": [
+          "Roti gelap disajikan dengan 27 pilihan olesan.",
+          "Olesannya pekat dan lembut, dan yang berbahan telur semuanya dipuji.",
+          "Olesan dengan wortel parut terasa pedas lobak horseradish.",
+          "Yang berisi ikan haring asin dan tajam, cocok dengan bir dingin."
+        ],
+        "es": [
+          "Pan oscuro con 27 coberturas a elegir.",
+          "Las cremas son densas y untuosas, y las de base de huevo gustan todas.",
+          "La que lleva zanahoria rallada tiene el picante del rábano picante.",
+          "La de arenque es salada e intensa, ideal con cerveza fría."
+        ],
+        "fr": [
+          "Du pain noir avec 27 garnitures au choix.",
+          "Les tartinades sont riches et crémeuses, et celles à base d’œuf sont toutes appréciées.",
+          "Celle aux carottes râpées a le piquant du raifort.",
+          "Celle au hareng est salée et corsée, parfaite avec une bière fraîche."
+        ],
+        "it": [
+          "Pane scuro con 27 farciture a scelta.",
+          "Le creme sono ricche e vellutate, e quelle a base di uovo piacciono tutte.",
+          "Quella con carote grattugiate ha il pizzico del rafano.",
+          "Quella all’aringa è salata e decisa, adatta a una birra fredda."
+        ],
+        "pt-BR": [
+          "Pão escuro com 27 coberturas à escolha.",
+          "As pastas são ricas e cremosas, e as de base de ovo agradam todas.",
+          "A que leva cenoura ralada tem o ardor da raiz-forte.",
+          "A de arenque é salgada e intensa, boa com cerveja gelada."
+        ],
+        "de": [
+          "Dunkles Brot gibt es mit 27 verschiedenen Aufstrichen.",
+          "Die Aufstriche sind gehaltvoll und cremig, die auf Ei-Basis werden durchweg gelobt.",
+          "Der mit geriebenen Karotten hat die Schärfe von Kren.",
+          "Der mit Hering ist salzig und kräftig und passt zu einem kalten Bier."
+        ],
+        "ru": [
+          "Тёмный хлеб подают с 27 намазками на выбор.",
+          "Намазки насыщенные и кремовые, а все яичные хвалят.",
+          "В намазке с тёртой морковью чувствуется острота хрена.",
+          "Селёдочная — солёная и яркая, хороша к холодному пиву."
+        ],
+        "cs": [
+          "Tmavý chléb se podává s 27 druhy pomazánek.",
+          "Pomazánky jsou syté a krémové, ty vaječné sklízejí chválu všechny.",
+          "Ta se strouhanou mrkví má říz křenu.",
+          "Sleďová je slaná a výrazná, hodí se ke studenému pivu."
+        ],
+        "pl": [
+          "Ciemny chleb podaje się z 27 pastami do wyboru.",
+          "Pasty są treściwe i kremowe, a wszystkie jajeczne zbierają pochwały.",
+          "Ta z tartą marchewką ma ostrość chrzanu.",
+          "Śledziowa jest słona i wyrazista, pasuje do zimnego piwa."
+        ],
+        "el": [
+          "Σκούρο ψωμί με 27 επιλογές για επάλειψη.",
+          "Τα αλείμματα είναι πλούσια και κρεμώδη, και όσα έχουν βάση το αυγό επαινούνται όλα.",
+          "Εκείνο με το τριμμένο καρότο έχει την κάψα του χρένου.",
+          "Της ρέγκας είναι αλμυρό και έντονο, ταιριαστό με κρύα μπίρα."
+        ],
+        "tr": [
+          "Koyu renkli ekmek 27 çeşit sürmeyle sunulur.",
+          "Sürmeler yoğun ve kremamsıdır, yumurtalı olanların hepsi beğenilir.",
+          "Rende havuçlu olanda yaban turpunun keskinliği vardır.",
+          "Ringalı olan tuzlu ve güçlü tatlıdır, soğuk birayla iyi gider."
+        ],
+        "nl": [
+          "Donker brood met keuze uit 27 soorten beleg.",
+          "De spreads zijn vol en romig, en die op basis van ei worden allemaal geprezen.",
+          "Die met geraspte wortel heeft de pit van mierikswortel.",
+          "Die met haring is zout en pittig van smaak, goed bij een koud biertje."
+        ],
+        "da": [
+          "Mørkt brød med 27 slags pålæg at vælge imellem.",
+          "Smørelserne er fyldige og cremede, og dem med æg får alle ros.",
+          "Den med revet gulerod har peberrodens skarphed.",
+          "Den med sild er salt og kraftig og passer til en kold øl."
+        ],
+        "nb": [
+          "Mørkt brød med 27 slags pålegg å velge mellom.",
+          "Påleggene er fyldige og kremete, og de med egg får alle ros.",
+          "Det med revet gulrot har skarpheten fra pepperrot.",
+          "Det med sild er salt og kraftig og passer til en kald øl."
+        ],
+        "sv": [
+          "Mörkt bröd med 27 sorters pålägg att välja på.",
+          "Rörorna är fylliga och krämiga, och de med ägg får alla beröm.",
+          "Den med riven morot har pepparrotens hetta.",
+          "Den med sill är salt och kraftig och passar till en kall öl."
+        ],
+        "fi": [
+          "Tummaa leipää saa 27 erilaisella levitteellä.",
+          "Levitteet ovat täyteläisiä ja kermaisia, ja kananmunapohjaisia kehutaan kaikkia.",
+          "Porkkanaraastetta sisältävässä maistuu piparjuuren tulisuus.",
+          "Silliversio on suolainen ja voimakas ja sopii kylmän oluen kanssa."
+        ]
+      },
+      "sources": [
+        "https://www.thediscoveriesof.com/trzesniewski-vienna-review/",
+        "https://www.offbeatbudapest.com/places/trzesniewski-dorotheergasse-vienna/",
+        "https://www.wien.info/en/dine-drink/viennese-cuisine/trzesniewski-362100"
+      ]
+    },
+    {
+      "id": "vienna-schweizerhaus",
+      "language": "de",
+      "name": {
+        "de": "Schweizerhaus",
+        "en": "Schweizerhaus",
+        "ko": "슈바이처하우스"
+      },
+      "city": {
+        "ko": "빈",
+        "en": "Vienna",
+        "ja": "ウィーン",
+        "zh-Hans": "维也纳",
+        "zh-Hant": "維也納",
+        "th": "เวียนนา",
+        "vi": "Viên",
+        "id": "Wina",
+        "es": "Viena",
+        "fr": "Vienne",
+        "it": "Vienna",
+        "pt-BR": "Viena",
+        "de": "Wien",
+        "ru": "Вена",
+        "cs": "Vídeň",
+        "pl": "Wiedeń",
+        "el": "Βιέννη",
+        "tr": "Viyana",
+        "nl": "Wenen",
+        "da": "Wien",
+        "nb": "Wien",
+        "sv": "Wien",
+        "fi": "Wien"
+      },
+      "cuisine": {
+        "ko": "프라터의 비어가든",
+        "en": "Beer garden in the Prater",
+        "ja": "プラーターのビアガーデン",
+        "zh-Hans": "普拉特公园啤酒花园",
+        "zh-Hant": "普拉特公園啤酒花園",
+        "th": "สวนเบียร์ในพราเทอร์",
+        "vi": "Vườn bia ở Prater",
+        "id": "Taman bir di Prater",
+        "es": "Cervecería con jardín en el Prater",
+        "fr": "Brasserie en plein air du Prater",
+        "it": "Birreria all’aperto nel Prater",
+        "pt-BR": "Cervejaria ao ar livre no Prater",
+        "de": "Biergarten im Prater",
+        "ru": "Пивной сад в Пратере",
+        "cs": "Pivní zahrada v Prátru",
+        "pl": "Ogródek piwny na Praterze",
+        "el": "Μπιραρία με κήπο στο Πράτερ",
+        "tr": "Prater’de bira bahçesi",
+        "nl": "Biertuin in het Prater",
+        "da": "Ølhave i Prater",
+        "nb": "Ølhage i Prater",
+        "sv": "Ölträdgård i Prater",
+        "fi": "Olutpuutarha Praterissa"
+      },
+      "signature": {
+        "ko": "슈바인스슈텔체 (구운 돼지 정강이)",
+        "en": "Schweinsstelze (roast pork knuckle)",
+        "ja": "シュヴァインスシュテルツェ（豚すね肉のロースト）",
+        "zh-Hans": "烤猪肘",
+        "zh-Hant": "烤豬腳",
+        "th": "ชไวน์สชเตลเซอ (ขาหมูอบกรอบ)",
+        "vi": "Schweinsstelze (giò heo nướng)",
+        "id": "Schweinsstelze (betis babi panggang)",
+        "es": "Schweinsstelze (codillo de cerdo asado)",
+        "fr": "Schweinsstelze (jarret de porc rôti)",
+        "it": "Schweinsstelze (stinco di maiale arrosto)",
+        "pt-BR": "Schweinsstelze (joelho de porco assado)",
+        "de": "Schweinsstelze",
+        "ru": "Швайнсштельце (запечённая свиная рулька)",
+        "cs": "Schweinsstelze (pečené vepřové koleno)",
+        "pl": "Schweinsstelze (pieczona golonka)",
+        "el": "Schweinsstelze (ψητό χοιρινό κότσι)",
+        "tr": "Schweinsstelze (fırında domuz incik)",
+        "nl": "Schweinsstelze (geroosterde varkensschenkel)",
+        "da": "Schweinsstelze (stegt svineskank)",
+        "nb": "Schweinsstelze (stekt svineknoke)",
+        "sv": "Schweinsstelze (rostat fläsklägg)",
+        "fi": "Schweinsstelze (paahdettu porsaanpotka)"
+      },
+      "symbol": "mug.fill",
+      "address": "Prater 116, 1020 Wien",
+      "latitude": 48.2139213,
+      "longitude": 16.401556,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "fat": 4.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "큼직한 돼지 정강이는 껍질이 아주 바삭하고 살은 촉촉하다.",
+          "양배추 샐러드와 감자전을 곁들인다.",
+          "체코식 내장 수프는 캐러웨이 · 마저럼 · 파프리카 향이 뚜렷하다."
+        ],
+        "en": [
+          "The huge pork knuckle has very crisp skin and juicy meat.",
+          "It is accompanied by cabbage salad and potato pancakes.",
+          "The Czech-style tripe soup is well seasoned with caraway, marjoram and paprika."
+        ],
+        "ja": [
+          "大きな豚すね肉は皮がとてもカリカリで、身はジューシーだ。",
+          "キャベツのサラダとじゃがいものパンケーキを添える。",
+          "チェコ風のもつスープは、キャラウェイ、マジョラム、パプリカがしっかり効いている。"
+        ],
+        "zh-Hans": [
+          "硕大的猪肘外皮极脆，肉质多汁。",
+          "配卷心菜沙拉和土豆煎饼。",
+          "捷克风味牛肚汤里葛缕子、马郁兰和红椒粉的味道很足。"
+        ],
+        "zh-Hant": [
+          "碩大的豬腳外皮極脆，肉質多汁。",
+          "配高麗菜沙拉和馬鈴薯煎餅。",
+          "捷克風味牛肚湯裡葛縷子、馬鬱蘭和紅椒粉的味道很足。"
+        ],
+        "th": [
+          "ขาหมูชิ้นใหญ่ หนังกรอบมาก เนื้อฉ่ำ",
+          "กินคู่กับสลัดกะหล่ำปลีและแพนเค้กมันฝรั่ง",
+          "ซุปเครื่องในแบบเช็กหอมยี่หร่าฝรั่ง มาจอแรม และปาปริกาชัดเจน"
+        ],
+        "vi": [
+          "Giò heo rất to, da cực giòn, thịt mọng nước.",
+          "Ăn kèm salad bắp cải và bánh khoai tây rán.",
+          "Súp lòng bò kiểu Séc đậm vị caraway, kinh giới ngọt và ớt paprika."
+        ],
+        "id": [
+          "Betis babinya besar, kulitnya sangat garing dan dagingnya juicy.",
+          "Disantap dengan salad kol dan panekuk kentang.",
+          "Sup babat ala Ceko berbumbu kuat jintan caraway, marjoram, dan paprika."
+        ],
+        "es": [
+          "El enorme codillo tiene la piel muy crujiente y la carne jugosa.",
+          "Se acompaña de ensalada de col y tortitas de patata.",
+          "La sopa de callos a la checa va bien cargada de alcaravea, mejorana y pimentón."
+        ],
+        "fr": [
+          "L’énorme jarret a une peau très croustillante et une chair juteuse.",
+          "On l’accompagne de salade de chou et de galettes de pommes de terre.",
+          "La soupe de tripes à la tchèque est bien relevée de carvi, de marjolaine et de paprika."
+        ],
+        "it": [
+          "L’enorme stinco ha la cotenna molto croccante e la carne succosa.",
+          "Si accompagna con insalata di cavolo e frittelle di patate.",
+          "La zuppa di trippa alla ceca è ben condita con cumino dei prati, maggiorana e paprica."
+        ],
+        "pt-BR": [
+          "O enorme joelho de porco tem pele muito crocante e carne suculenta.",
+          "Acompanha salada de repolho e panquecas de batata.",
+          "A sopa de tripas à moda tcheca é bem temperada com alcaravia, manjerona e páprica."
+        ],
+        "de": [
+          "Die riesige Stelze hat eine sehr knusprige Schwarte und saftiges Fleisch.",
+          "Dazu gibt es Krautsalat und Erdäpfelpuffer.",
+          "Die Prager Kuttelsuppe ist kräftig mit Kümmel, Majoran und Paprika gewürzt."
+        ],
+        "ru": [
+          "У огромной рульки очень хрустящая корочка и сочное мясо.",
+          "К ней берут капустный салат и картофельные оладьи.",
+          "Чешский суп из рубца щедро приправлен тмином, майораном и паприкой."
+        ],
+        "cs": [
+          "Obří koleno má velmi křupavou kůži a šťavnaté maso.",
+          "Přikusuje se k němu zelný salát a bramboráky.",
+          "Pražská dršťková polévka je pořádně kořeněná kmínem, majoránkou a paprikou."
+        ],
+        "pl": [
+          "Ogromna golonka ma bardzo chrupiącą skórę i soczyste mięso.",
+          "Do niej je się sałatkę z kapusty i placki ziemniaczane.",
+          "Praska zupa z flaków jest mocno przyprawiona kminkiem, majerankiem i papryką."
+        ],
+        "el": [
+          "Το τεράστιο κότσι έχει πολύ τραγανή πέτσα και ζουμερό κρέας.",
+          "Συνοδεύεται από λαχανοσαλάτα και τηγανίτες πατάτας.",
+          "Η τσέχικη σούπα με πατσά έχει έντονο άρωμα από αγριοκύμινο, μαντζουράνα και πάπρικα."
+        ],
+        "tr": [
+          "Kocaman inciğin derisi çok çıtır, eti suludur.",
+          "Yanında lahana salatası ve patates mücveri yenir.",
+          "Çek usulü işkembe çorbası karaman kimyonu, mercanköşk ve paprikayla bolca baharatlanır."
+        ],
+        "nl": [
+          "De enorme schenkel heeft een zeer knapperige korst en sappig vlees.",
+          "Erbij horen koolsalade en aardappelkoekjes.",
+          "De Tsjechische penssoep is flink gekruid met karwij, marjolein en paprika."
+        ],
+        "da": [
+          "Den kæmpestore skank har meget sprød svær og saftigt kød.",
+          "Dertil spises kålsalat og kartoffelpandekager.",
+          "Den tjekkiske kallunsuppe er godt krydret med kommen, merian og paprika."
+        ],
+        "nb": [
+          "Den enorme knoken har svært sprø svor og saftig kjøtt.",
+          "Til den spises kålsalat og potetpannekaker.",
+          "Den tsjekkiske innmatsuppen er godt krydret med karve, merian og paprika."
+        ],
+        "sv": [
+          "Den enorma läggen har mycket krispig svål och saftigt kött.",
+          "Till den äts kålsallad och potatisplättar.",
+          "Den tjeckiska komagsoppan är rejält kryddad med kummin, mejram och paprika."
+        ],
+        "fi": [
+          "Valtavassa potkassa on hyvin rapea nahka ja mehukas liha.",
+          "Kylkeen syödään kaalisalaattia ja perunalettuja.",
+          "Tšekkiläinen mahakeitto on maustettu reilusti kuminalla, meiramilla ja paprikalla."
+        ]
+      },
+      "sources": [
+        "https://wienuncovered.com/stelzen-in-diesen-7-wirtschaften-in-wien/",
+        "https://www.derstandard.at/story/3000000265979/schnelltest-was-kann-eine-vegane-stelze",
+        "https://www.derstandard.at/story/3000000328802"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "city": "munich",
   "country": "DE",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 48.1374,
     "longitude": 11.5755
@@ -660,6 +660,227 @@
         "https://www.timeout.com/munich/restaurants/best-restaurants-in-munich",
         "https://www.timeout.com/munich/restaurants/bratwurst-gloeckl-am-dom",
         "https://www.in-muenchen.de/gastro/wirtshaus-bayerische-kuche/nuernberger-bratwurst-gloeckl"
+      ],
+      "latitude": 48.138212,
+      "longitude": 11.574151
+    },
+    {
+      "id": "munich-cafe-frischhut",
+      "language": "de",
+      "name": {
+        "de": "Café Frischhut",
+        "en": "Café Frischhut",
+        "ko": "카페 프리슈후트"
+      },
+      "city": {
+        "ko": "뮌헨",
+        "en": "Munich",
+        "ja": "ミュンヘン",
+        "zh-Hans": "慕尼黑",
+        "zh-Hant": "慕尼黑",
+        "th": "มิวนิก",
+        "vi": "München",
+        "id": "München",
+        "es": "Múnich",
+        "fr": "Munich",
+        "it": "Monaco di Baviera",
+        "pt-BR": "Munique",
+        "de": "München",
+        "ru": "Мюнхен",
+        "cs": "Mnichov",
+        "pl": "Monachium",
+        "el": "Μόναχο",
+        "tr": "Münih",
+        "nl": "München",
+        "da": "München",
+        "nb": "München",
+        "sv": "München",
+        "fi": "München"
+      },
+      "cuisine": {
+        "ko": "바이에른 튀김 과자 카페",
+        "en": "Bavarian fried-pastry café",
+        "ja": "バイエルンの揚げ菓子カフェ",
+        "zh-Hans": "巴伐利亚油炸点心咖啡馆",
+        "zh-Hant": "巴伐利亞油炸點心咖啡館",
+        "th": "คาเฟ่ขนมทอดแบบบาวาเรีย",
+        "vi": "Quán cà phê bánh chiên kiểu Bayern",
+        "id": "Kafe kue goreng khas Bavaria",
+        "es": "Café de dulces fritos bávaros",
+        "fr": "Café de beignets bavarois",
+        "it": "Caffè di dolci fritti bavaresi",
+        "pt-BR": "Café de doces fritos da Baviera",
+        "de": "Café für bayerisches Schmalzgebäck",
+        "ru": "Кафе с баварской жареной выпечкой",
+        "cs": "Kavárna s bavorským smaženým pečivem",
+        "pl": "Kawiarnia z bawarskimi smażonymi wypiekami",
+        "el": "Καφέ με βαυαρέζικα τηγανητά γλυκά",
+        "tr": "Bavyera usulü kızarmış hamur kafesi",
+        "nl": "Café met Beiers frituurgebak",
+        "da": "Café med bayersk fedtbagværk",
+        "nb": "Kafé med bayersk smultbakst",
+        "sv": "Kafé med bayerska friterade bakverk",
+        "fi": "Baijerilaisten rasvaleivonnaisten kahvila"
+      },
+      "signature": {
+        "ko": "슈말츠누델 (아우스초게네)",
+        "en": "Schmalznudel (Auszogne)",
+        "ja": "シュマルツヌーデル（アウスツォーグネ）",
+        "zh-Hans": "巴伐利亚炸面饼（Schmalznudel）",
+        "zh-Hant": "巴伐利亞炸麵餅（Schmalznudel）",
+        "th": "ชมัลซ์นูเดิล (เอาส์โซกเนอ)",
+        "vi": "Schmalznudel (Auszogne)",
+        "id": "Schmalznudel (Auszogne)",
+        "es": "Schmalznudel (Auszogne)",
+        "fr": "Schmalznudel (Auszogne)",
+        "it": "Schmalznudel (Auszogne)",
+        "pt-BR": "Schmalznudel (Auszogne)",
+        "de": "Schmalznudel (Auszogne)",
+        "ru": "Шмальцнудель (аусцогне)",
+        "cs": "Schmalznudel (Auszogne)",
+        "pl": "Schmalznudel (Auszogne)",
+        "el": "Σμαλτσνούντελ (Auszogne)",
+        "tr": "Schmalznudel (Auszogne)",
+        "nl": "Schmalznudel (Auszogne)",
+        "da": "Schmalznudel (Auszogne)",
+        "nb": "Schmalznudel (Auszogne)",
+        "sv": "Schmalznudel (Auszogne)",
+        "fi": "Schmalznudel (Auszogne)"
+      },
+      "symbol": "birthday.cake.fill",
+      "address": "Prälat-Zistl-Straße 8, 80331 München",
+      "latitude": 48.1348883,
+      "longitude": 11.5745521,
+      "family": "sweet",
+      "depth": 2.5,
+      "kick": 1.0,
+      "axes": {
+        "sweetness": 3.0,
+        "heaviness": 3.5,
+        "acidity": 1.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "효모 반죽을 날씨에 따라 최대 40분 숙성한 뒤 뜨거운 기름에 5~6분 튀긴다.",
+          "가장자리는 도톰하고 부드러우며 가운데는 창처럼 얇고, 위에 설탕을 뿌린다.",
+          "뜨거울 때 먹으며, 달고 기름진 맛이다."
+        ],
+        "en": [
+          "The yeast dough rests for up to 40 minutes, depending on the weather, then fries in hot fat for five to six.",
+          "The rim is soft, the middle a thin \"window\", with sugar on top.",
+          "Eaten hot, it is sweet and rich."
+        ],
+        "ja": [
+          "イースト生地を天候に合わせて最長40分休ませ、熱い油で5〜6分揚げる。",
+          "縁はやわらかく、中央は窓のように薄く、上に砂糖をふる。",
+          "熱いうちに食べる、甘くて油のコクのある味だ。"
+        ],
+        "zh-Hans": [
+          "酵母面团视天气最多静置40分钟，再下热油炸五六分钟。",
+          "边缘柔软，中间薄得像一扇小窗，上面撒糖。",
+          "趁热吃，又甜又油润。"
+        ],
+        "zh-Hant": [
+          "酵母麵團視天氣最多靜置40分鐘，再下熱油炸五六分鐘。",
+          "邊緣柔軟，中間薄得像一扇小窗，上面撒糖。",
+          "趁熱吃，又甜又油潤。"
+        ],
+        "th": [
+          "แป้งยีสต์พักไว้นานสุด 40 นาทีตามสภาพอากาศ แล้วทอดในน้ำมันร้อน 5–6 นาที",
+          "ขอบนุ่ม ตรงกลางบางเหมือนหน้าต่าง โรยน้ำตาลด้านบน",
+          "กินตอนร้อน รสหวานมัน"
+        ],
+        "vi": [
+          "Bột men được ủ tối đa 40 phút tùy thời tiết, rồi chiên trong mỡ nóng 5–6 phút.",
+          "Viền bánh mềm, phần giữa mỏng như ô cửa sổ, bên trên rắc đường.",
+          "Ăn khi còn nóng, vị ngọt và béo."
+        ],
+        "id": [
+          "Adonan ragi didiamkan hingga 40 menit tergantung cuaca, lalu digoreng dalam minyak panas 5–6 menit.",
+          "Pinggirannya lembut, tengahnya tipis seperti jendela, dengan taburan gula.",
+          "Dimakan panas-panas, rasanya manis dan berlemak."
+        ],
+        "es": [
+          "La masa de levadura reposa hasta 40 minutos, según el tiempo que haga, y se fríe de cinco a seis en grasa caliente.",
+          "El borde es tierno, el centro fino como una ventana, con azúcar por encima.",
+          "Se come caliente y es dulce y contundente."
+        ],
+        "fr": [
+          "La pâte levée repose jusqu’à 40 minutes selon la météo, puis frit cinq à six minutes dans la graisse chaude.",
+          "Le bord est moelleux, le centre fin comme une fenêtre, avec du sucre dessus.",
+          "Elle se mange chaude, sucrée et bien grasse."
+        ],
+        "it": [
+          "L’impasto lievitato riposa fino a 40 minuti, a seconda del tempo, poi frigge cinque o sei minuti nel grasso caldo.",
+          "Il bordo è morbido, il centro sottile come una finestra, con zucchero sopra.",
+          "Si mangia caldo, dolce e ricco."
+        ],
+        "pt-BR": [
+          "A massa fermentada descansa até 40 minutos, conforme o clima, e frita de cinco a seis em gordura quente.",
+          "A borda é macia, o centro fino como uma janela, com açúcar por cima.",
+          "Come-se quente, doce e gordurosa."
+        ],
+        "de": [
+          "Der Hefeteig ruht je nach Wetter bis zu 40 Minuten und wird dann fünf bis sechs Minuten in heißem Fett ausgebacken.",
+          "Der Rand ist weich, die Mitte dünn wie ein Fenster, obenauf kommt Zucker.",
+          "Heiß gegessen schmeckt das Gebäck süß und gehaltvoll."
+        ],
+        "ru": [
+          "Дрожжевое тесто отдыхает до 40 минут, смотря по погоде, а затем пять-шесть минут жарится в горячем жире.",
+          "Край мягкий, середина тонкая, как окошко, сверху сахар.",
+          "Едят горячим: сладко и жирно."
+        ],
+        "cs": [
+          "Kynuté těsto odpočívá podle počasí až 40 minut a pak se pět až šest minut smaží v horkém tuku.",
+          "Okraj je měkký, střed tenký jako okénko a navrch přijde cukr.",
+          "Jí se horké, je sladké a mastné."
+        ],
+        "pl": [
+          "Ciasto drożdżowe odpoczywa do 40 minut, zależnie od pogody, a potem smaży się pięć do sześciu minut w gorącym tłuszczu.",
+          "Brzeg jest miękki, środek cienki jak okienko, a na wierzchu jest cukier.",
+          "Je się je na gorąco; jest słodkie i tłuste."
+        ],
+        "el": [
+          "Η ζύμη με μαγιά ξεκουράζεται έως 40 λεπτά, ανάλογα με τον καιρό, και τηγανίζεται πέντε με έξι λεπτά σε καυτό λίπος.",
+          "Το χείλος είναι μαλακό, το κέντρο λεπτό σαν παράθυρο, με ζάχαρη από πάνω.",
+          "Τρώγεται καυτή, γλυκιά και πλούσια."
+        ],
+        "tr": [
+          "Mayalı hamur havaya göre en çok 40 dakika dinlendirilir, sonra kızgın yağda beş altı dakika kızartılır.",
+          "Kenarı yumuşak, ortası pencere gibi incedir, üzerine şeker serpilir.",
+          "Sıcak yenir; tatlı ve yağlıdır."
+        ],
+        "nl": [
+          "Het gistdeeg rust afhankelijk van het weer tot 40 minuten en bakt dan vijf tot zes minuten in heet vet.",
+          "De rand is zacht, het midden dun als een venster, met suiker erop.",
+          "Heet gegeten is het zoet en machtig."
+        ],
+        "da": [
+          "Gærdejen hviler op til 40 minutter alt efter vejret og steges så fem-seks minutter i varmt fedt.",
+          "Kanten er blød, midten tynd som et vindue, med sukker på toppen.",
+          "Den spises varm og er sød og fed."
+        ],
+        "nb": [
+          "Gjærdeigen hviler i opptil 40 minutter, alt etter været, og stekes så fem–seks minutter i varmt fett.",
+          "Kanten er myk, midten tynn som et vindu, med sukker på toppen.",
+          "Den spises varm og er søt og mektig."
+        ],
+        "sv": [
+          "Jästdegen vilar i upp till 40 minuter beroende på vädret och friteras sedan fem–sex minuter i hett fett.",
+          "Kanten är mjuk, mitten tunn som ett fönster, med socker på toppen.",
+          "Den äts varm och är söt och mäktig."
+        ],
+        "fi": [
+          "Hiivataikina lepää säästä riippuen enintään 40 minuuttia ja paistuu sitten viidestä kuuteen minuuttia kuumassa rasvassa.",
+          "Reuna on pehmeä, keskusta ohut kuin ikkuna, ja päällä on sokeria.",
+          "Se syödään kuumana, makeana ja tuhtina."
+        ]
+      },
+      "sources": [
+        "http://www.leahampel.de/fett-macht-froh/",
+        "https://www.muenchen.de/en/restaurants/beautiful-cafes-munich-city-center"
       ]
     }
   ]

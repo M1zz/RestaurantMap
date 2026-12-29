@@ -1,7 +1,7 @@
 {
   "city": "hong-kong",
   "country": "HK",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 22.3193,
     "longitude": 114.1694
@@ -199,7 +199,9 @@
       "sources": [
         "https://www.hk01.com/食玩買/1034576/香港燒鵝推介8間-不止深井燒鵝-新開發達-甘牌-波記必食",
         "https://www.tatlerasia.com/dining/food/michelin-guide-hong-kong-macau-2026"
-      ]
+      ],
+      "latitude": 22.277706,
+      "longitude": 114.175301
     },
     {
       "id": "hong-kong-yat-lok",
@@ -1214,6 +1216,590 @@
       "sources": [
         "https://www.hk01.com/食玩買/966568/雲吞麵全港13間-大粒爆餡似乒乓波-竹昇麵-米芝蓮-惹味辣椒油",
         "https://www.tatlerasia.com/dining/food/michelin-guide-hong-kong-macau-2026"
+      ]
+    },
+    {
+      "id": "hong-kong-oi-man-sang",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "愛文生飯店",
+        "en": "Oi Man Sang",
+        "ko": "오이만상"
+      },
+      "city": {
+        "ko": "홍콩",
+        "en": "Hong Kong",
+        "ja": "香港",
+        "zh-Hans": "香港",
+        "zh-Hant": "香港",
+        "th": "ฮ่องกง",
+        "vi": "Hồng Kông",
+        "id": "Hong Kong",
+        "es": "Hong Kong",
+        "fr": "Hong Kong",
+        "it": "Hong Kong",
+        "pt-BR": "Hong Kong",
+        "de": "Hongkong",
+        "ru": "Гонконг",
+        "cs": "Hongkong",
+        "pl": "Hongkong",
+        "el": "Χονγκ Κονγκ",
+        "tr": "Hong Kong",
+        "nl": "Hongkong",
+        "da": "Hongkong",
+        "nb": "Hongkong",
+        "sv": "Hongkong",
+        "fi": "Hongkong"
+      },
+      "cuisine": {
+        "ko": "다이파이동(노천 식당) 볶음 요리",
+        "en": "Dai pai dong (open-air food stall) stir-fries",
+        "ja": "大牌檔（屋台食堂）の炒め物",
+        "zh-Hans": "大排档小炒",
+        "zh-Hant": "大牌檔小炒",
+        "th": "อาหารผัดไดไผ่ตง (ร้านริมทาง)",
+        "vi": "Món xào đại bài đương (quán ăn ngoài trời)",
+        "id": "Tumisan dai pai dong (warung terbuka)",
+        "es": "Salteados de dai pai dong (puesto al aire libre)",
+        "fr": "Sautés de dai pai dong (gargote en plein air)",
+        "it": "Salti in wok da dai pai dong (chiosco all'aperto)",
+        "pt-BR": "Salteados de dai pai dong (barraca ao ar livre)",
+        "de": "Wokgerichte vom Dai Pai Dong (Garküche im Freien)",
+        "ru": "Блюда в воке из дайпайдона (уличной закусочной)",
+        "cs": "Pokrmy z woku z dai pai dongu (pouliční jídelny)",
+        "pl": "Dania z woka z dai pai dong (ulicznej jadłodajni)",
+        "el": "Πιάτα γουόκ από dai pai dong (υπαίθριο πάγκο)",
+        "tr": "Dai pai dong (açık hava büfesi) wok yemekleri",
+        "nl": "Wokgerechten van een dai pai dong (eetkraam in de open lucht)",
+        "da": "Wokretter fra dai pai dong (udendørs madbod)",
+        "nb": "Wokretter fra dai pai dong (utendørs matbod)",
+        "sv": "Wokrätter från dai pai dong (matstånd utomhus)",
+        "fi": "Dai pai dongin (ulkoruokakojun) wokkiruoat"
+      },
+      "symbol": "flame.fill",
+      "address": "香港九龍深水埗石硤尾街1號地下B-C舖",
+      "latitude": 22.326688,
+      "longitude": 114.1622648,
+      "family": "meat",
+      "depth": 4,
+      "kick": 3.5,
+      "axes": {
+        "doneness": 3.5,
+        "fat": 3,
+        "meatiness": 4
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "흑후추 감자 소고기 볶음",
+        "en": "Black pepper beef and potatoes",
+        "ja": "牛肉とじゃがいもの黒胡椒炒め",
+        "zh-Hans": "黑椒薯仔牛柳粒",
+        "zh-Hant": "黑椒薯仔牛柳粒",
+        "th": "เนื้อวัวผัดมันฝรั่งพริกไทยดำ",
+        "vi": "Bò xào khoai tây tiêu đen",
+        "id": "Tumis sapi dan kentang lada hitam",
+        "es": "Ternera con patatas a la pimienta negra",
+        "fr": "Bœuf et pommes de terre au poivre noir",
+        "it": "Manzo e patate al pepe nero",
+        "pt-BR": "Carne com batata e pimenta-do-reino",
+        "de": "Rindfleisch mit Kartoffeln und schwarzem Pfeffer",
+        "ru": "Говядина с картофелем и чёрным перцем",
+        "cs": "Hovězí s bramborami a černým pepřem",
+        "pl": "Wołowina z ziemniakami i czarnym pieprzem",
+        "el": "Μοσχάρι με πατάτες και μαύρο πιπέρι",
+        "tr": "Karabiberli dana eti ve patates",
+        "nl": "Rundvlees met aardappel en zwarte peper",
+        "da": "Oksekød med kartofler og sort peber",
+        "nb": "Storfekjøtt med poteter og sort pepper",
+        "sv": "Nötkött med potatis och svartpeppar",
+        "fi": "Naudanlihaa ja perunaa mustapippurilla"
+      },
+      "notes": {
+        "ko": [
+          "소고기는 연하면서 고기 맛이 살아 있고, 감자는 입에서 포슬포슬 부서진다.",
+          "등유 화로의 센 불에서 볶아 웍 향이 가득하다."
+        ],
+        "en": [
+          "The beef is tender and meaty, and the potatoes crumble softly in the mouth.",
+          "It is stir-fried over a roaring kerosene stove, so it is full of wok aroma."
+        ],
+        "ja": [
+          "牛肉は柔らかく肉の旨みがあり、じゃがいもは口の中でほろりと崩れる。",
+          "灯油コンロの強い火で炒め、鍋の香ばしさ（鑊気）に満ちている。"
+        ],
+        "zh-Hans": [
+          "牛肉软嫩而有肉香，土豆入口松化。",
+          "用火力很猛的煤油炉快炒，镬气十足。"
+        ],
+        "zh-Hant": [
+          "牛肉軟嫩而有肉香，薯仔入口鬆化。",
+          "以火力很猛的火水爐快炒，鑊氣十足。"
+        ],
+        "th": [
+          "เนื้อวัวนุ่มและได้รสเนื้อเต็มที่ ส่วนมันฝรั่งร่วนนุ่มในปาก",
+          "ผัดบนเตาน้ำมันก๊าดไฟแรง จึงหอมกลิ่นกระทะเต็มที่"
+        ],
+        "vi": [
+          "Thịt bò mềm mà đậm vị thịt, khoai tây bở mềm trong miệng.",
+          "Món được xào trên bếp dầu hỏa lửa rất mạnh nên đậm mùi chảo lửa."
+        ],
+        "id": [
+          "Daging sapinya empuk dan terasa dagingnya, kentangnya lembut dan mudah hancur di mulut.",
+          "Ditumis di atas kompor minyak tanah berapi besar, sehingga kaya aroma wajan."
+        ],
+        "es": [
+          "La ternera es tierna y con sabor a carne, y las patatas se deshacen suavemente en la boca.",
+          "Se saltea en un fogón de queroseno de fuego muy vivo y sale lleno de aroma a wok."
+        ],
+        "fr": [
+          "Le bœuf est tendre et a un vrai goût de viande, les pommes de terre s'effritent doucement en bouche.",
+          "Il est sauté sur un réchaud à kérosène au feu très vif et exhale tout le parfum du wok."
+        ],
+        "it": [
+          "Il manzo è tenero e sa di carne, le patate si sbriciolano morbide in bocca.",
+          "È saltato su un fornello a cherosene dalla fiamma molto forte ed è pieno del profumo del wok."
+        ],
+        "pt-BR": [
+          "A carne é macia e tem gosto de carne de verdade, e a batata se desfaz na boca.",
+          "É salteado num fogareiro a querosene de fogo muito forte e sai cheio de aroma de wok."
+        ],
+        "de": [
+          "Das Rindfleisch ist zart und schmeckt kräftig nach Fleisch, die Kartoffeln zerfallen weich im Mund.",
+          "Gebraten wird auf einem Kerosinbrenner mit sehr starker Flamme, daher das volle Wok-Aroma."
+        ],
+        "ru": [
+          "Говядина нежная, с ярким мясным вкусом, а картофель мягко рассыпается во рту.",
+          "Блюдо обжаривают на керосиновой горелке с мощным огнём, и оно насыщено ароматом вока."
+        ],
+        "cs": [
+          "Hovězí je měkké a masitě chutné, brambory se v ústech jemně rozpadají.",
+          "Smaží se na petrolejovém hořáku s velmi silným plamenem, takže je plné vůně woku."
+        ],
+        "pl": [
+          "Wołowina jest miękka i mięsista w smaku, a ziemniaki delikatnie rozpadają się w ustach.",
+          "Danie smaży się na palniku naftowym o bardzo silnym ogniu, więc pełne jest aromatu woka."
+        ],
+        "el": [
+          "Το μοσχάρι είναι τρυφερό με γεμάτη γεύση κρέατος και οι πατάτες θρυμματίζονται απαλά στο στόμα.",
+          "Σοτάρεται σε καμινέτο κηροζίνης με πολύ δυνατή φωτιά και είναι γεμάτο άρωμα γουόκ."
+        ],
+        "tr": [
+          "Dana eti yumuşak ve et tadı belirgin, patatesler ağızda yumuşacık dağılıyor.",
+          "Çok harlı bir gazyağı ocağında kavrulduğu için wok kokusuyla dolu."
+        ],
+        "nl": [
+          "Het rundvlees is mals en vol van smaak, de aardappelen vallen zacht uiteen in de mond.",
+          "Er wordt gewokt op een kerosinebrander met een zeer felle vlam, dus vol wokaroma."
+        ],
+        "da": [
+          "Oksekødet er mørt og smager tydeligt af kød, og kartoflerne smuldrer blødt i munden.",
+          "Retten steges over et petroleumsblus med meget kraftig flamme og er fuld af wokaroma."
+        ],
+        "nb": [
+          "Storfekjøttet er mørt og smaker tydelig av kjøtt, og potetene smuldrer mykt i munnen.",
+          "Retten stekes over en parafinbrenner med svært kraftig flamme og er full av wokaroma."
+        ],
+        "sv": [
+          "Nötköttet är mört med tydlig köttsmak och potatisen faller mjukt sönder i munnen.",
+          "Rätten steks över ett fotogenkök med mycket kraftig låga och är full av wokarom."
+        ],
+        "fi": [
+          "Naudanliha on mureaa ja maistuu kunnolla lihalta, ja perunat murenevat pehmeästi suussa.",
+          "Ruoka paistetaan kerosiinipolttimen kovalla liekillä, joten se on täynnä wokin aromia."
+        ]
+      },
+      "sources": [
+        "https://www.mirrormedia.mg/story/20250616food006",
+        "https://www.mirrormedia.mg/story/20240110food018",
+        "https://www.stheadline.com/realtime-finance/3598130"
+      ]
+    },
+    {
+      "id": "hong-kong-mak-man-kee",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "麥文記麵家",
+        "en": "Mak Man Kee",
+        "ko": "막만키"
+      },
+      "city": {
+        "ko": "홍콩",
+        "en": "Hong Kong",
+        "ja": "香港",
+        "zh-Hans": "香港",
+        "zh-Hant": "香港",
+        "th": "ฮ่องกง",
+        "vi": "Hồng Kông",
+        "id": "Hong Kong",
+        "es": "Hong Kong",
+        "fr": "Hong Kong",
+        "it": "Hong Kong",
+        "pt-BR": "Hong Kong",
+        "de": "Hongkong",
+        "ru": "Гонконг",
+        "cs": "Hongkong",
+        "pl": "Hongkong",
+        "el": "Χονγκ Κονγκ",
+        "tr": "Hong Kong",
+        "nl": "Hongkong",
+        "da": "Hongkong",
+        "nb": "Hongkong",
+        "sv": "Hongkong",
+        "fi": "Hongkong"
+      },
+      "cuisine": {
+        "ko": "광둥식 완탕면",
+        "en": "Cantonese wonton noodles",
+        "ja": "広東式ワンタン麺",
+        "zh-Hans": "广式云吞面",
+        "zh-Hant": "廣東雲吞麵",
+        "th": "บะหมี่เกี๊ยวกวางตุ้ง",
+        "vi": "Mì hoành thánh Quảng Đông",
+        "id": "Mi pangsit Kanton",
+        "es": "Fideos cantoneses con wonton",
+        "fr": "Nouilles cantonaises aux wontons",
+        "it": "Noodles cantonesi con wonton",
+        "pt-BR": "Macarrão cantonês com wonton",
+        "de": "Kantonesische Wan-Tan-Nudeln",
+        "ru": "Кантонская лапша с вонтонами",
+        "cs": "Kantonské nudle s wontony",
+        "pl": "Kantoński makaron z wontonami",
+        "el": "Καντονέζικα νουντλς με γουόντον",
+        "tr": "Kanton usulü wonton eriştesi",
+        "nl": "Kantonese wontonnoedels",
+        "da": "Kantonesiske wontonnudler",
+        "nb": "Kantonesiske wontonnudler",
+        "sv": "Kantonesiska wontonnudlar",
+        "fi": "Kantonilaiset wonton-nuudelit"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "九龍佐敦白加士街51號",
+      "latitude": 22.3046844,
+      "longitude": 114.1705344,
+      "family": "noodle",
+      "depth": 3,
+      "kick": 2,
+      "axes": {
+        "broth": 3,
+        "noodleBite": 4.5
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "새우 완탕면",
+        "en": "Shrimp wonton noodles in broth",
+        "ja": "海老ワンタン麺",
+        "zh-Hans": "上汤云吞面",
+        "zh-Hant": "上湯雲吞麵",
+        "th": "บะหมี่เกี๊ยวกุ้งน้ำ",
+        "vi": "Mì nước hoành thánh tôm",
+        "id": "Mi pangsit udang kuah",
+        "es": "Fideos con wonton de gambas en caldo",
+        "fr": "Nouilles aux wontons de crevettes en bouillon",
+        "it": "Noodles con wonton di gamberi in brodo",
+        "pt-BR": "Macarrão com wonton de camarão no caldo",
+        "de": "Nudelsuppe mit Garnelen-Wan-Tan",
+        "ru": "Лапша в бульоне с вонтонами из креветок",
+        "cs": "Nudle ve vývaru s krevetovými wontony",
+        "pl": "Makaron w bulionie z wontonami z krewetek",
+        "el": "Νουντλς σε ζωμό με γουόντον γαρίδας",
+        "tr": "Et suyunda karidesli wonton eriştesi",
+        "nl": "Noedels met garnalenwontons in bouillon",
+        "da": "Nudler med rejewontons i suppe",
+        "nb": "Nudler med rekewontons i kraft",
+        "sv": "Nudlar med räkwonton i buljong",
+        "fi": "Nuudelit ja katkarapuwontonit liemessä"
+      },
+      "notes": {
+        "ko": [
+          "오리알로 직접 만든 면은 탱탱하고 달걀 향이 진하다.",
+          "얇은 피에 새우를 여러 마리 싼 완탕은 신선한 감칠맛이 나고 향긋하다."
+        ],
+        "en": [
+          "The house-made duck egg noodles are springy, with a rich egg flavour.",
+          "The wontons wrap several shrimp in a thin skin and taste fresh and fragrant."
+        ],
+        "ja": [
+          "アヒルの卵で作る自家製麺は弾力があり、卵の風味が濃い。",
+          "薄い皮で数尾の海老を包んだワンタンは、旨みがあって香り高い。"
+        ],
+        "zh-Hans": [
+          "自家制面条用鸭蛋做成，爽滑弹牙，蛋香浓郁。",
+          "薄皮云吞包着几只大虾，又鲜又香。"
+        ],
+        "zh-Hant": [
+          "自家製麵條以鴨蛋做成，爽滑彈牙，蛋香濃郁。",
+          "薄皮雲吞包着幾隻大蝦，又鮮又香。"
+        ],
+        "th": [
+          "บะหมี่ไข่เป็ดทำเองเด้งสู้ฟันและหอมกลิ่นไข่",
+          "เกี๊ยวแป้งบางห่อกุ้งหลายตัว รสสดหวานและหอม"
+        ],
+        "vi": [
+          "Mì trứng vịt nhà làm dai giòn, đậm mùi trứng.",
+          "Hoành thánh vỏ mỏng gói vài con tôm, vị tươi ngọt và thơm."
+        ],
+        "id": [
+          "Mi telur bebek buatan sendiri terasa kenyal dengan rasa telur yang kuat.",
+          "Pangsitnya membungkus beberapa udang dalam kulit tipis, rasanya segar dan harum."
+        ],
+        "es": [
+          "Los fideos caseros de huevo de pato son elásticos y con intenso sabor a huevo.",
+          "Los wonton envuelven varias gambas en una masa fina y resultan frescos y aromáticos."
+        ],
+        "fr": [
+          "Les nouilles maison aux œufs de cane sont élastiques et ont un goût d'œuf prononcé.",
+          "Les wontons enferment plusieurs crevettes dans une pâte fine, frais et parfumés."
+        ],
+        "it": [
+          "I noodles fatti in casa con uova d'anatra sono elastici e sanno intensamente di uovo.",
+          "I wonton racchiudono diversi gamberi in una sfoglia sottile e sono freschi e profumati."
+        ],
+        "pt-BR": [
+          "O macarrão caseiro de ovo de pata é elástico e tem sabor intenso de ovo.",
+          "Os wontons envolvem vários camarões em massa fina, com sabor fresco e perfumado."
+        ],
+        "de": [
+          "Die hausgemachten Enteneiernudeln sind federnd und schmecken kräftig nach Ei.",
+          "Die Wan Tans umhüllen mehrere Garnelen mit dünnem Teig und schmecken frisch und aromatisch."
+        ],
+        "ru": [
+          "Домашняя лапша на утиных яйцах упругая, с насыщенным яичным вкусом.",
+          "В тонкое тесто завёрнуто по несколько креветок: вонтоны свежие и ароматные."
+        ],
+        "cs": [
+          "Domácí nudle z kachních vajec jsou pružné a mají výraznou vaječnou chuť.",
+          "Wontony skrývají v tenkém těstě několik krevet, chutnají svěže a voní."
+        ],
+        "pl": [
+          "Domowy makaron z kaczych jaj jest sprężysty i mocno jajeczny w smaku.",
+          "Wontony kryją w cienkim cieście kilka krewetek, są świeże i aromatyczne."
+        ],
+        "el": [
+          "Τα σπιτικά νουντλς με αυγό πάπιας είναι ελαστικά, με έντονη γεύση αυγού.",
+          "Τα γουόντον τυλίγουν μερικές γαρίδες σε λεπτό φύλλο και είναι φρέσκα και αρωματικά."
+        ],
+        "tr": [
+          "Ördek yumurtasıyla yapılan ev eriştesi diri ve yoğun yumurta tadında.",
+          "Wontonlar ince hamurun içinde birkaç karides barındırıyor; tadı taze ve hoş kokulu."
+        ],
+        "nl": [
+          "De huisgemaakte noedels van eendenei zijn veerkrachtig en smaken vol naar ei.",
+          "De wontons verpakken meerdere garnalen in dun deeg en smaken fris en geurig."
+        ],
+        "da": [
+          "De hjemmelavede nudler af andeæg er fjedrende med fyldig smag af æg.",
+          "Wontonerne gemmer flere rejer i en tynd dej og smager friskt og duftende."
+        ],
+        "nb": [
+          "De hjemmelagde nudlene av andeegg er spenstige med fyldig eggesmak.",
+          "Wontonene har flere reker i tynn deig og smaker friskt og aromatisk."
+        ],
+        "sv": [
+          "De hemgjorda nudlarna på ankägg är spänstiga med fyllig äggsmak.",
+          "Wontonerna rymmer flera räkor i tunn deg och smakar friskt och doftrikt."
+        ],
+        "fi": [
+          "Ankanmunasta tehdyt talon nuudelit ovat kimmoisia ja maistuvat vahvasti munalta.",
+          "Wontoneissa on useita katkarapuja ohuessa kuoressa, ja maku on raikas ja tuoksuva."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/hk/zh_HK/hong-kong-region/hong-kong/restaurant/mak-man-kee",
+        "https://www.mirrormedia.mg/story/20230320tour008"
+      ]
+    },
+    {
+      "id": "hong-kong-tai-wing-wah",
+      "language": "zh-Hant",
+      "name": {
+        "zh-Hant": "大榮華酒樓",
+        "en": "Tai Wing Wah",
+        "ko": "타이윙와"
+      },
+      "city": {
+        "ko": "홍콩",
+        "en": "Hong Kong",
+        "ja": "香港",
+        "zh-Hans": "香港",
+        "zh-Hant": "香港",
+        "th": "ฮ่องกง",
+        "vi": "Hồng Kông",
+        "id": "Hong Kong",
+        "es": "Hong Kong",
+        "fr": "Hong Kong",
+        "it": "Hong Kong",
+        "pt-BR": "Hong Kong",
+        "de": "Hongkong",
+        "ru": "Гонконг",
+        "cs": "Hongkong",
+        "pl": "Hongkong",
+        "el": "Χονγκ Κονγκ",
+        "tr": "Hong Kong",
+        "nl": "Hongkong",
+        "da": "Hongkong",
+        "nb": "Hongkong",
+        "sv": "Hongkong",
+        "fi": "Hongkong"
+      },
+      "cuisine": {
+        "ko": "광둥 딤섬 · 웨이춘(성벽 마을) 요리",
+        "en": "Cantonese dim sum and walled-village dishes",
+        "ja": "広東点心と圍村（城壁村）料理",
+        "zh-Hans": "粤式点心与围村菜",
+        "zh-Hant": "粵式點心與圍村菜",
+        "th": "ติ่มซำกวางตุ้งและอาหารหมู่บ้านกำแพงล้อม",
+        "vi": "Dim sum Quảng Đông và món làng cổ có tường bao",
+        "id": "Dim sum Kanton dan masakan desa bertembok",
+        "es": "Dim sum cantonés y cocina de aldea amurallada",
+        "fr": "Dim sum cantonais et cuisine des villages fortifiés",
+        "it": "Dim sum cantonesi e cucina dei villaggi murati",
+        "pt-BR": "Dim sum cantonês e cozinha das vilas muradas",
+        "de": "Kantonesische Dim Sum und Küche der Mauerdörfer",
+        "ru": "Кантонские димсамы и кухня деревень-крепостей",
+        "cs": "Kantonské dim sum a kuchyně opevněných vesnic",
+        "pl": "Kantońskie dim sum i kuchnia osad otoczonych murem",
+        "el": "Καντονέζικα ντιμ σαμ και κουζίνα των τειχισμένων χωριών",
+        "tr": "Kanton dim sumu ve surlu köy mutfağı",
+        "nl": "Kantonese dimsum en keuken van de ommuurde dorpen",
+        "da": "Kantonesisk dim sum og mad fra de befæstede landsbyer",
+        "nb": "Kantonesisk dim sum og mat fra de befestede landsbyene",
+        "sv": "Kantonesisk dim sum och mat från de muromgärdade byarna",
+        "fi": "Kantonilainen dim sum ja muurikylien ruoka"
+      },
+      "symbol": "fork.knife",
+      "address": "新界元朗安寧路2-6號2樓",
+      "latitude": 22.4461776,
+      "longitude": 114.0295609,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "personality",
+      "signature": {
+        "ko": "웨이터우 오미계(다섯 가지 맛 닭)",
+        "en": "Walled-village five-flavour chicken",
+        "ja": "圍頭五味鶏",
+        "zh-Hans": "围头五味鸡",
+        "zh-Hant": "圍頭五味雞",
+        "th": "ไก่ห้ารสแบบหมู่บ้านกำแพงล้อม",
+        "vi": "Gà ngũ vị kiểu làng cổ",
+        "id": "Ayam lima rasa khas desa bertembok",
+        "es": "Pollo de cinco sabores de aldea amurallada",
+        "fr": "Poulet aux cinq saveurs des villages fortifiés",
+        "it": "Pollo ai cinque sapori dei villaggi murati",
+        "pt-BR": "Frango de cinco sabores das vilas muradas",
+        "de": "Fünf-Geschmäcker-Huhn der Mauerdörfer",
+        "ru": "Курица «пять вкусов» из деревень-крепостей",
+        "cs": "Kuře pěti chutí z opevněných vesnic",
+        "pl": "Kurczak pięciu smaków z osad otoczonych murem",
+        "el": "Κοτόπουλο πέντε γεύσεων των τειχισμένων χωριών",
+        "tr": "Surlu köy usulü beş lezzetli tavuk",
+        "nl": "Kip met vijf smaken uit de ommuurde dorpen",
+        "da": "Kylling med fem smage fra de befæstede landsbyer",
+        "nb": "Kylling med fem smaker fra de befestede landsbyene",
+        "sv": "Kyckling med fem smaker från de muromgärdade byarna",
+        "fi": "Muurikylien viiden maun kana"
+      },
+      "notes": {
+        "ko": [
+          "웨이터우 오미계는 맛이 진하고 살결이 매끄럽다.",
+          "직접 만든 소시지 반 개를 통째로 싼 소시지 롤은 단단하지만 씹을수록 향이 살아난다."
+        ],
+        "en": [
+          "The walled-village five-flavour chicken is strong in taste with silky flesh.",
+          "The sausage roll wraps half a house-made cured sausage; it takes some chewing, and gets more fragrant as you chew."
+        ],
+        "ja": [
+          "圍頭五味鶏は味が濃く、肉はなめらか。",
+          "自家製の腸詰を半本まるごと包んだ腸詰ロールは歯ごたえがあり、噛むほどに香りが立つ。"
+        ],
+        "zh-Hans": [
+          "围头五味鸡味道浓郁，肉质嫩滑。",
+          "腊肠卷包着半根自家制腊肠，颇有嚼劲，越嚼越香。"
+        ],
+        "zh-Hant": [
+          "圍頭五味雞味道濃郁，肉質嫩滑。",
+          "臘腸卷包着半根自家製臘腸，頗有嚼勁，越嚼越香。"
+        ],
+        "th": [
+          "ไก่ห้ารสแบบหมู่บ้านกำแพงล้อมรสเข้ม เนื้อเนียนลื่น",
+          "ซาลาเปาม้วนห่อกุนเชียงทำเองครึ่งแท่ง ต้องออกแรงเคี้ยวหน่อย แต่ยิ่งเคี้ยวยิ่งหอม"
+        ],
+        "vi": [
+          "Gà ngũ vị kiểu làng cổ đậm vị, thịt mềm mượt.",
+          "Bánh cuộn gói nửa cây lạp xưởng nhà làm, hơi dai nhưng càng nhai càng thơm."
+        ],
+        "id": [
+          "Ayam lima rasa khas desa bertembok berasa kuat dengan daging yang halus.",
+          "Roti gulung sosisnya membungkus setengah batang sosis kering buatan sendiri; agak liat, tetapi makin dikunyah makin harum."
+        ],
+        "es": [
+          "El pollo de cinco sabores tiene un gusto intenso y la carne sedosa.",
+          "El rollo envuelve media salchicha curada de la casa: hay que masticar, y cuanto más se mastica, más aroma suelta."
+        ],
+        "fr": [
+          "Le poulet aux cinq saveurs a un goût prononcé et une chair soyeuse.",
+          "Le petit pain roulé renferme une demi-saucisse séchée maison ; ferme sous la dent, elle embaume à mesure qu'on la mâche."
+        ],
+        "it": [
+          "Il pollo ai cinque sapori ha gusto intenso e carne setosa.",
+          "Il rotolo avvolge mezza salsiccia stagionata della casa: è tenace, e più si mastica più profuma."
+        ],
+        "pt-BR": [
+          "O frango de cinco sabores tem gosto intenso e carne sedosa.",
+          "O rolinho envolve meia linguiça curada da casa: é firme, e quanto mais se mastiga, mais perfumado fica."
+        ],
+        "de": [
+          "Das Fünf-Geschmäcker-Huhn ist kräftig im Geschmack, das Fleisch seidig.",
+          "Die Wurstrolle umhüllt eine halbe hausgemachte getrocknete Wurst; sie ist bissfest und duftet beim Kauen immer mehr."
+        ],
+        "ru": [
+          "У курицы «пять вкусов» насыщенный вкус и шелковистое мясо.",
+          "В рулет завёрнута половина домашней вяленой колбаски: она плотная, но чем дольше жуёшь, тем ароматнее."
+        ],
+        "cs": [
+          "Kuře pěti chutí má výraznou chuť a hedvábné maso.",
+          "Rolka skrývá půlku domácí sušené klobásy; je tuhá na skus, ale čím déle žvýkáte, tím víc voní."
+        ],
+        "pl": [
+          "Kurczak pięciu smaków jest wyrazisty, a mięso jedwabiste.",
+          "Rolka kryje pół domowej suszonej kiełbaski; trzeba ją pogryźć, ale im dłużej się żuje, tym bardziej pachnie."
+        ],
+        "el": [
+          "Το κοτόπουλο πέντε γεύσεων έχει έντονη γεύση και μεταξένια σάρκα.",
+          "Το ρολό τυλίγει μισό σπιτικό αποξηραμένο λουκάνικο· θέλει μάσημα, και όσο το μασάς τόσο πιο αρωματικό γίνεται."
+        ],
+        "tr": [
+          "Beş lezzetli tavuğun tadı yoğun, eti ipeksi.",
+          "Rulo, ev yapımı yarım kurutulmuş sosisi sarıyor; biraz sert, ama çiğnedikçe kokusu açılıyor."
+        ],
+        "nl": [
+          "De kip met vijf smaken is krachtig van smaak met zijdezacht vlees.",
+          "Het worstbroodje omhult een halve huisgemaakte gedroogde worst: stevig, en hoe langer je kauwt, hoe geuriger."
+        ],
+        "da": [
+          "Kyllingen med fem smage er kraftig i smagen med silkeblødt kød.",
+          "Pølserullen rummer en halv hjemmelavet tørret pølse; den kræver lidt tygning og dufter mere, jo længere man tygger."
+        ],
+        "nb": [
+          "Kyllingen med fem smaker er kraftig på smak med silkemykt kjøtt.",
+          "Pølserullen rommer en halv hjemmelaget tørket pølse; den krever litt tygging og dufter mer jo lenger du tygger."
+        ],
+        "sv": [
+          "Kycklingen med fem smaker är kraftig i smaken med silkeslent kött.",
+          "Korvrullen rymmer en halv hemgjord torkad korv; den är seg och doftar mer ju längre man tuggar."
+        ],
+        "fi": [
+          "Viiden maun kana on voimakkaan makuinen ja sen liha silkkistä.",
+          "Makkararullan sisällä on puolikas talon omaa kuivattua makkaraa; se on sitkeähköä, ja tuoksu voimistuu pureskellessa."
+        ]
+      },
+      "sources": [
+        "https://guide.michelin.com/hk/zh_HK/hong-kong-region/hong-kong/restaurant/tai-wing-wah",
+        "https://www.mirrormedia.mg/story/20230320tour003"
       ]
     }
   ]

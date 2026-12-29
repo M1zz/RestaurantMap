@@ -1,7 +1,7 @@
 {
   "city": "new-york",
   "country": "US",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 40.7128,
     "longitude": -74.006
@@ -1578,8 +1578,8 @@
       },
       "symbol": "flame.fill",
       "address": "1424 Avenue J, Brooklyn, NY 11230",
-      "latitude": null,
-      "longitude": null,
+      "latitude": 40.625065,
+      "longitude": -73.961517,
       "family": "basic",
       "depth": 3.5,
       "kick": 3.0,
@@ -1732,6 +1732,651 @@
         "https://www.theinfatuation.com/new-york/reviews/di-fara-pizza",
         "https://www.timeout.com/newyork/restaurants/di-fara-pizza",
         "https://www.theinfatuation.com/new-york/guides/best-pizza-nyc"
+      ]
+    },
+    {
+      "id": "new-york-johns-of-bleecker-street",
+      "language": "en",
+      "name": {
+        "en": "John's of Bleecker Street",
+        "ko": "존스 오브 블리커 스트리트"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York"
+      },
+      "cuisine": {
+        "ko": "피자(석탄 오븐)",
+        "en": "Pizza (coal oven)",
+        "ja": "ピザ（石炭窯）",
+        "zh-Hans": "披萨（煤炉）",
+        "zh-Hant": "披薩（煤爐）",
+        "th": "พิซซ่า (เตาถ่านหิน)",
+        "vi": "Pizza (lò than đá)",
+        "id": "Pizza (oven batu bara)",
+        "es": "Pizza (horno de carbón)",
+        "fr": "Pizza (four à charbon)",
+        "it": "Pizza (forno a carbone)",
+        "pt-BR": "Pizza (forno a carvão)",
+        "de": "Pizza (Kohleofen)",
+        "ru": "Пицца (угольная печь)",
+        "cs": "Pizza (uhelná pec)",
+        "pl": "Pizza (piec węglowy)",
+        "el": "Πίτσα (φούρνος με κάρβουνο)",
+        "tr": "Pizza (kömür fırını)",
+        "nl": "Pizza (kolenoven)",
+        "da": "Pizza (kulovn)",
+        "nb": "Pizza (kullfyrt ovn)",
+        "sv": "Pizza (kolugn)",
+        "fi": "Pizza (hiiliuuni)"
+      },
+      "symbol": "flame.fill",
+      "address": "278 Bleecker St, New York, NY 10014",
+      "latitude": 40.7316098,
+      "longitude": -74.0033416,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "석탄 오븐 피자(한 판)",
+        "en": "Coal-fired whole pie",
+        "ja": "石炭窯のホールピザ",
+        "zh-Hans": "煤炉整张披萨",
+        "zh-Hant": "煤爐整張披薩",
+        "th": "พิซซ่าเตาถ่านหินทั้งถาด",
+        "vi": "Pizza nguyên chiếc nướng lò than",
+        "id": "Pizza utuh oven batu bara",
+        "es": "Pizza entera al horno de carbón",
+        "fr": "Pizza entière au four à charbon",
+        "it": "Pizza intera al forno a carbone",
+        "pt-BR": "Pizza inteira no forno a carvão",
+        "de": "Ganze Pizza aus dem Kohleofen",
+        "ru": "Целая пицца из угольной печи",
+        "cs": "Celá pizza z uhelné pece",
+        "pl": "Cała pizza z pieca węglowego",
+        "el": "Ολόκληρη πίτσα σε φούρνο με κάρβουνο",
+        "tr": "Kömür fırınında bütün pizza",
+        "nl": "Hele pizza uit de kolenoven",
+        "da": "Hel pizza fra kulovn",
+        "nb": "Hel pizza fra kullfyrt ovn",
+        "sv": "Hel pizza från kolugn",
+        "fi": "Kokonainen pizza hiiliuunista"
+      },
+      "notes": {
+        "ko": [
+          "백 년 가까이 된 석탄 오븐이 피자에 깊은 불 그을음 맛을 입힌다.",
+          "도우는 바삭하면서도 무척 쫄깃하다.",
+          "토핑은 생마늘 · 달큰한 이탈리아 소시지 · 버섯 같은 전통적인 것들이다."
+        ],
+        "en": [
+          "The century-old coal-fired oven gives the pizza a deep, charred flavor.",
+          "The crust is crisp yet very chewy.",
+          "Toppings are traditional ones such as fresh garlic, sweet Italian sausage and mushrooms."
+        ],
+        "ja": [
+          "百年ものの石炭窯が、ピザに深い焦げの風味をつける。",
+          "生地はカリッとしていながら、とてももちもちしている。",
+          "具は生にんにく、スイートイタリアンソーセージ、マッシュルームといった昔ながらのもの。"
+        ],
+        "zh-Hans": [
+          "有百年历史的煤炉给披萨带来浓郁的焦香。",
+          "饼底酥脆，又很有嚼劲。",
+          "配料走传统路线，有鲜蒜、甜味意式香肠和蘑菇等。"
+        ],
+        "zh-Hant": [
+          "有百年歷史的煤爐為披薩帶來濃郁的焦香。",
+          "餅皮酥脆，又很有嚼勁。",
+          "配料走傳統路線，有鮮蒜、甜味義式香腸和蘑菇等。"
+        ],
+        "th": [
+          "เตาถ่านหินอายุร่วมร้อยปีให้กลิ่นไหม้หอมลึกแก่พิซซ่า",
+          "แป้งกรอบแต่เหนียวนุ่มเคี้ยวเพลิน",
+          "หน้าเป็นแบบดั้งเดิม เช่น กระเทียมสด ไส้กรอกอิตาเลียนรสหวาน และเห็ด"
+        ],
+        "vi": [
+          "Lò than trăm tuổi cho pizza vị cháy cạnh đậm sâu.",
+          "Đế bánh giòn mà vẫn rất dai.",
+          "Nhân theo kiểu truyền thống như tỏi tươi, xúc xích Ý vị ngọt và nấm."
+        ],
+        "id": [
+          "Oven batu bara berusia seabad memberi pizza rasa gosong yang dalam.",
+          "Kulitnya renyah sekaligus sangat kenyal.",
+          "Topingnya tradisional, seperti bawang putih segar, sosis Italia manis, dan jamur."
+        ],
+        "es": [
+          "El horno de carbón centenario da a la pizza un sabor tostado y profundo.",
+          "La masa es crujiente y a la vez muy elástica.",
+          "Los ingredientes son tradicionales: ajo fresco, salchicha italiana dulce o champiñones."
+        ],
+        "fr": [
+          "Le four à charbon centenaire donne à la pizza un goût grillé profond.",
+          "La pâte est croustillante et pourtant très élastique.",
+          "Les garnitures sont traditionnelles : ail frais, saucisse italienne douce, champignons."
+        ],
+        "it": [
+          "Il forno a carbone centenario dà alla pizza un profondo sapore di bruciacchiato.",
+          "La base è croccante ma molto elastica.",
+          "I condimenti sono tradizionali: aglio fresco, salsiccia italiana dolce, funghi."
+        ],
+        "pt-BR": [
+          "O forno a carvão centenário dá à pizza um sabor tostado e profundo.",
+          "A massa é crocante e, ao mesmo tempo, bem puxenta.",
+          "As coberturas são tradicionais, como alho fresco, linguiça italiana doce e cogumelos."
+        ],
+        "de": [
+          "Der hundertjährige Kohleofen gibt der Pizza ein tiefes Röstaroma.",
+          "Der Boden ist knusprig und dabei sehr zäh-elastisch.",
+          "Der Belag ist traditionell: frischer Knoblauch, milde italienische Wurst, Pilze."
+        ],
+        "ru": [
+          "Столетняя угольная печь придаёт пицце глубокий вкус подпалин.",
+          "Корочка хрустящая, но при этом очень тягучая.",
+          "Начинки традиционные: свежий чеснок, сладкая итальянская колбаска, грибы."
+        ],
+        "cs": [
+          "Stoletá uhelná pec dává pizze hlubokou opečenou chuť.",
+          "Těsto je křupavé, a přitom hodně vláčné.",
+          "Oblohy jsou tradiční: čerstvý česnek, sladká italská klobása, houby."
+        ],
+        "pl": [
+          "Stuletni piec węglowy nadaje pizzy głęboki, przypieczony smak.",
+          "Ciasto jest chrupiące, a zarazem bardzo ciągnące.",
+          "Dodatki są tradycyjne: świeży czosnek, słodka włoska kiełbasa, pieczarki."
+        ],
+        "el": [
+          "Ο αιωνόβιος φούρνος με κάρβουνο δίνει στην πίτσα βαθιά, καψαλισμένη γεύση.",
+          "Η ζύμη είναι τραγανή αλλά και πολύ μαστιχωτή.",
+          "Τα υλικά είναι παραδοσιακά: φρέσκο σκόρδο, γλυκό ιταλικό λουκάνικο, μανιτάρια."
+        ],
+        "tr": [
+          "Yüzyıllık kömür fırını pizzaya derin, közlenmiş bir tat verir.",
+          "Hamuru hem çıtır hem de çok lastiksi, çiğnemeliktir.",
+          "Malzemeler geleneksel: taze sarımsak, tatlı İtalyan sosisi, mantar."
+        ],
+        "nl": [
+          "De honderd jaar oude kolenoven geeft de pizza een diepe, geblakerde smaak.",
+          "De bodem is knapperig en toch heel taai.",
+          "De toppings zijn traditioneel: verse knoflook, milde Italiaanse worst, champignons."
+        ],
+        "da": [
+          "Den hundredårige kulovn giver pizzaen en dyb, brændt smag.",
+          "Bunden er sprød, men samtidig meget sej.",
+          "Fyldet er traditionelt: frisk hvidløg, sød italiensk pølse og svampe."
+        ],
+        "nb": [
+          "Den hundreårige kullovnen gir pizzaen en dyp, svidd smak.",
+          "Bunnen er sprø, men samtidig veldig seig.",
+          "Fyllet er tradisjonelt: fersk hvitløk, søt italiensk pølse og sopp."
+        ],
+        "sv": [
+          "Den hundraåriga kolugnen ger pizzan en djup, rostad smak.",
+          "Botten är krispig men ändå mycket seg.",
+          "Fyllningarna är traditionella: färsk vitlök, söt italiensk korv och svamp."
+        ],
+        "fi": [
+          "Satavuotias hiiliuuni antaa pizzalle syvän, paahtuneen maun.",
+          "Pohja on rapea mutta samalla hyvin sitkeä.",
+          "Täytteet ovat perinteisiä: tuoretta valkosipulia, makeaa italialaista makkaraa ja sieniä."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/johns-of-bleecker-street",
+        "https://www.gayot.com/restaurants/johns-new-york-ny-10014_1ny99873-01.html",
+        "https://www.timeout.com/newyork/restaurants/famous-restaurants-in-nyc"
+      ]
+    },
+    {
+      "id": "new-york-russ-and-daughters",
+      "language": "en",
+      "name": {
+        "en": "Russ & Daughters",
+        "ko": "러스 앤 도터스"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York"
+      },
+      "cuisine": {
+        "ko": "유대식 훈제 생선 · 베이글 가게",
+        "en": "Jewish appetizing store (smoked fish and bagels)",
+        "ja": "ユダヤ系の燻製魚とベーグルの店",
+        "zh-Hans": "犹太熏鱼与贝果店",
+        "zh-Hant": "猶太燻魚與貝果店",
+        "th": "ร้านปลารมควันและเบเกิลแบบยิว",
+        "vi": "Tiệm cá hun khói và bagel kiểu Do Thái",
+        "id": "Toko ikan asap dan bagel Yahudi",
+        "es": "Tienda judía de pescado ahumado y bagels",
+        "fr": "Épicerie juive de poissons fumés et bagels",
+        "it": "Bottega ebraica di pesce affumicato e bagel",
+        "pt-BR": "Casa judaica de peixes defumados e bagels",
+        "de": "Jüdischer Laden für Räucherfisch und Bagels",
+        "ru": "Еврейская лавка копчёной рыбы и бейглов",
+        "cs": "Židovský obchod s uzenými rybami a bagely",
+        "pl": "Żydowski sklep z wędzonymi rybami i bajglami",
+        "el": "Εβραϊκό κατάστημα με καπνιστά ψάρια και μπέιγκελ",
+        "tr": "Yahudi usulü füme balık ve bagel dükkânı",
+        "nl": "Joodse winkel voor gerookte vis en bagels",
+        "da": "Jødisk butik med røget fisk og bagels",
+        "nb": "Jødisk butikk med røkt fisk og bagels",
+        "sv": "Judisk butik med rökt fisk och bagels",
+        "fi": "Juutalainen savukala- ja bagelkauppa"
+      },
+      "symbol": "fish.fill",
+      "address": "179 E Houston St, New York, NY 10002",
+      "latitude": 40.7225826,
+      "longitude": -73.9881925,
+      "family": "seafood",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "연어 록스 베이글 샌드위치",
+        "en": "Bagel and lox sandwich",
+        "ja": "ロックス（サーモン）のベーグルサンド",
+        "zh-Hans": "熏三文鱼贝果三明治",
+        "zh-Hant": "燻鮭魚貝果三明治",
+        "th": "แซนด์วิชเบเกิลปลาแซลมอนล็อกซ์",
+        "vi": "Bánh bagel kẹp cá hồi lox",
+        "id": "Roti isi bagel dan lox (salmon)",
+        "es": "Bagel con lox (salmón)",
+        "fr": "Bagel au lox (saumon)",
+        "it": "Bagel con lox (salmone)",
+        "pt-BR": "Bagel com lox (salmão)",
+        "de": "Bagel mit Lox (Lachs)",
+        "ru": "Бейгл с локсом (лососем)",
+        "cs": "Bagel s lososem lox",
+        "pl": "Bajgiel z łososiem lox",
+        "el": "Μπέιγκελ με σολομό lox",
+        "tr": "Lox (somon) bagel sandviç",
+        "nl": "Bagel met lox (zalm)",
+        "da": "Bagel med lox (laks)",
+        "nb": "Bagel med lox (laks)",
+        "sv": "Bagel med lox (lax)",
+        "fi": "Lox-bagel (lohi)"
+      },
+      "notes": {
+        "ko": [
+          "연어는 속이 비칠 만큼 아주 얇게 썬다.",
+          "록스 베이글에는 유난히 달큰한 크림치즈를 발라 연어와 균형을 맞춘다.",
+          "흰살 생선과 구운 연어로 만든 샐러드는 진하고 훈연 향이 난다."
+        ],
+        "en": [
+          "The salmon is sliced so thin you could almost read through it.",
+          "The lox bagel uses a notably sweet cream cheese that balances the fish.",
+          "The whitefish and baked salmon salad is rich and smoky."
+        ],
+        "ja": [
+          "サーモンは向こうの字が読めそうなほど薄く切る。",
+          "ロックスのベーグルには甘めのクリームチーズを使い、魚との釣り合いをとる。",
+          "ホワイトフィッシュと焼きサーモンのサラダは濃厚で燻製の香りがする。"
+        ],
+        "zh-Hans": [
+          "三文鱼切得极薄，几乎能透出字来。",
+          "熏三文鱼贝果用的奶油奶酪偏甜，正好平衡鱼味。",
+          "白鱼与烤三文鱼沙拉浓郁，带烟熏香。"
+        ],
+        "zh-Hant": [
+          "鮭魚切得極薄，幾乎能透出字來。",
+          "燻鮭魚貝果用的奶油起司偏甜，正好平衡魚味。",
+          "白魚與烤鮭魚沙拉濃郁，帶煙燻香。"
+        ],
+        "th": [
+          "ปลาแซลมอนแล่บางเฉียบจนแทบอ่านหนังสือทะลุได้",
+          "เบเกิลล็อกซ์ใช้ครีมชีสที่ออกหวานเป็นพิเศษ ช่วยถ่วงรสปลาให้พอดี",
+          "สลัดปลาไวต์ฟิชกับแซลมอนอบรสเข้มข้น หอมกลิ่นรมควัน"
+        ],
+        "vi": [
+          "Cá hồi được lạng mỏng đến mức gần như đọc chữ xuyên qua được.",
+          "Bagel lox dùng loại kem phô mai ngọt hơn hẳn, cân bằng với vị cá.",
+          "Salad cá trắng và cá hồi nướng đậm đà, thơm mùi khói."
+        ],
+        "id": [
+          "Salmonnya diiris begitu tipis hingga tulisan di baliknya nyaris terbaca.",
+          "Bagel lox memakai krim keju yang agak manis untuk mengimbangi ikannya.",
+          "Salad ikan putih dan salmon panggangnya kaya rasa dan beraroma asap."
+        ],
+        "es": [
+          "El salmón se corta tan fino que casi se podría leer a través de él.",
+          "El bagel de lox lleva un queso crema especialmente dulce que equilibra el pescado.",
+          "La ensalada de pescado blanco y salmón horneado es intensa y ahumada."
+        ],
+        "fr": [
+          "Le saumon est tranché si fin qu'on pourrait presque lire au travers.",
+          "Le bagel au lox est garni d'un cream cheese nettement doux qui équilibre le poisson.",
+          "La salade de corégone et de saumon cuit au four est riche et fumée."
+        ],
+        "it": [
+          "Il salmone è tagliato così sottile che quasi ci si legge attraverso.",
+          "Il bagel con lox usa un formaggio cremoso particolarmente dolce che bilancia il pesce.",
+          "L'insalata di coregone e salmone al forno è ricca e affumicata."
+        ],
+        "pt-BR": [
+          "O salmão é fatiado tão fino que quase dá para ler através dele.",
+          "O bagel de lox leva um cream cheese bem adocicado, que equilibra o peixe.",
+          "A salada de peixe branco e salmão assado é rica e defumada."
+        ],
+        "de": [
+          "Der Lachs ist so dünn geschnitten, dass man fast hindurchlesen könnte.",
+          "Auf den Lox-Bagel kommt ein auffallend süßer Frischkäse, der den Fisch ausgleicht.",
+          "Der Salat aus Weißfisch und gebackenem Lachs ist gehaltvoll und rauchig."
+        ],
+        "ru": [
+          "Лосося режут так тонко, что сквозь него почти можно читать.",
+          "Для бейгла с локсом берут заметно сладкий сливочный сыр — он уравновешивает рыбу.",
+          "Салат из сига и запечённого лосося насыщенный, с дымным вкусом."
+        ],
+        "cs": [
+          "Losos je nakrájený tak tence, že by se přes něj dalo skoro číst.",
+          "Do bagelu s lososem dávají výrazně sladší smetanový sýr, který rybu vyvažuje.",
+          "Salát ze síha a pečeného lososa je sytý a kouřový."
+        ],
+        "pl": [
+          "Łosoś jest krojony tak cienko, że niemal można przez niego czytać.",
+          "Do bajgla z łososiem trafia wyraźnie słodki serek, który równoważy rybę.",
+          "Sałatka z siei i pieczonego łososia jest treściwa i dymna."
+        ],
+        "el": [
+          "Ο σολομός κόβεται τόσο λεπτός που σχεδόν διαβάζεις από μέσα του.",
+          "Στο μπέιγκελ με lox μπαίνει ένα ιδιαίτερα γλυκό τυρί κρέμα που ισορροπεί το ψάρι.",
+          "Η σαλάτα με λευκόψαρο και ψητό σολομό είναι πλούσια και καπνιστή."
+        ],
+        "tr": [
+          "Somon, neredeyse arkasındaki yazı okunacak kadar ince dilimlenir.",
+          "Lox bagel'da balığı dengeleyen, belirgin biçimde tatlı bir krem peynir kullanılır.",
+          "Beyaz balık ve fırınlanmış somon salatası yoğun ve islidir."
+        ],
+        "nl": [
+          "De zalm is zo dun gesneden dat je er bijna doorheen kunt lezen.",
+          "Op de lox-bagel gaat een opvallend zoete roomkaas die de vis in balans brengt.",
+          "De salade van witvis en gebakken zalm is rijk en rokerig."
+        ],
+        "da": [
+          "Laksen skæres så tyndt, at man næsten kan læse igennem den.",
+          "På lox-bagelen kommer en tydeligt sød flødeost, der afbalancerer fisken.",
+          "Salaten med helt og bagt laks er fyldig og røget."
+        ],
+        "nb": [
+          "Laksen skjæres så tynt at man nesten kan lese gjennom den.",
+          "Lox-bagelen har en tydelig søt kremost som balanserer fisken.",
+          "Salaten med sik og bakt laks er fyldig og røykfylt."
+        ],
+        "sv": [
+          "Laxen skivas så tunt att man nästan kan läsa igenom den.",
+          "Lox-bageln har en påtagligt söt färskost som balanserar fisken.",
+          "Salladen på sik och bakad lax är fyllig och rökig."
+        ],
+        "fi": [
+          "Lohi leikataan niin ohueksi, että sen läpi voisi melkein lukea.",
+          "Lox-bagelissa on selvästi makeahko tuorejuusto, joka tasapainottaa kalaa.",
+          "Siika-uunilohisalaatti on täyteläinen ja savuinen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/russ-daughters",
+        "https://www.npr.org/transcripts/nx-s1-5382315-e1",
+        "https://www.timeout.com/newyork/restaurants/famous-restaurants-in-nyc"
+      ]
+    },
+    {
+      "id": "new-york-grand-central-oyster-bar",
+      "language": "en",
+      "name": {
+        "en": "Grand Central Oyster Bar",
+        "ko": "그랜드 센트럴 오이스터 바"
+      },
+      "city": {
+        "en": "New York",
+        "ko": "뉴욕",
+        "ru": "Нью-Йорк",
+        "cs": "New York",
+        "pl": "Nowy Jork",
+        "el": "Νέα Υόρκη",
+        "tr": "New York",
+        "es": "Nueva York",
+        "fr": "New York",
+        "it": "New York",
+        "pt-BR": "Nova York",
+        "de": "New York",
+        "nl": "New York",
+        "da": "New York",
+        "nb": "New York",
+        "sv": "New York",
+        "fi": "New York",
+        "ja": "ニューヨーク",
+        "zh-Hans": "纽约",
+        "zh-Hant": "紐約",
+        "th": "นิวยอร์ก",
+        "vi": "New York",
+        "id": "New York"
+      },
+      "cuisine": {
+        "ko": "굴 · 해산물",
+        "en": "Oysters and seafood",
+        "ja": "牡蠣・シーフード",
+        "zh-Hans": "生蚝与海鲜",
+        "zh-Hant": "生蠔與海鮮",
+        "th": "หอยนางรมและอาหารทะเล",
+        "vi": "Hàu và hải sản",
+        "id": "Tiram dan hidangan laut",
+        "es": "Ostras y marisco",
+        "fr": "Huîtres et fruits de mer",
+        "it": "Ostriche e frutti di mare",
+        "pt-BR": "Ostras e frutos do mar",
+        "de": "Austern und Meeresfrüchte",
+        "ru": "Устрицы и морепродукты",
+        "cs": "Ústřice a mořské plody",
+        "pl": "Ostrygi i owoce morza",
+        "el": "Στρείδια και θαλασσινά",
+        "tr": "İstiridye ve deniz ürünleri",
+        "nl": "Oesters en zeevruchten",
+        "da": "Østers og skaldyr",
+        "nb": "Østers og sjømat",
+        "sv": "Ostron och skaldjur",
+        "fi": "Ostereita ja mereneläviä"
+      },
+      "symbol": "fish.fill",
+      "address": "89 E 42nd St, New York, NY 10017",
+      "latitude": 40.7524188,
+      "longitude": -73.9773429,
+      "family": "seafood",
+      "depth": 3.0,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "ingredient",
+      "signature": {
+        "ko": "생굴",
+        "en": "Oysters on the half shell",
+        "ja": "生牡蠣",
+        "zh-Hans": "生蚝",
+        "zh-Hant": "生蠔",
+        "th": "หอยนางรมสด",
+        "vi": "Hàu sống",
+        "id": "Tiram mentah",
+        "es": "Ostras crudas",
+        "fr": "Huîtres crues",
+        "it": "Ostriche crude",
+        "pt-BR": "Ostras frescas na concha",
+        "de": "Rohe Austern",
+        "ru": "Сырые устрицы",
+        "cs": "Syrové ústřice",
+        "pl": "Surowe ostrygi",
+        "el": "Ωμά στρείδια",
+        "tr": "Çiğ istiridye",
+        "nl": "Rauwe oesters",
+        "da": "Rå østers",
+        "nb": "Rå østers",
+        "sv": "Råa ostron",
+        "fi": "Raa'at osterit"
+      },
+      "notes": {
+        "ko": [
+          "굴은 미국 곳곳에서 들여오며 흠잡을 데 없이 신선하다.",
+          "굴 팬 로스트는 크림에 우스터소스와 양념을 넣고 증기 솥에서 빠르게 끓인 것이다.",
+          "토마토 칠리소스가 들어가 분홍빛에 토마토 맛이 강하고, 토스트 한 장이 곁들여진다."
+        ],
+        "en": [
+          "Oysters come from all over the country and are impeccably fresh.",
+          "The oyster pan roast is cream, seasoning and Worcestershire sauce boiled fast in a steam kettle.",
+          "Tomato-chile sauce turns it pink and strongly tomatoey, and a slice of toast comes with it."
+        ],
+        "ja": [
+          "牡蠣は全米各地から届き、申し分なく新鮮だ。",
+          "オイスター・パンローストは、クリームに調味料とウスターソースを加え、蒸気釜で一気に煮立てる。",
+          "トマトチリソースが入るので色はピンク、トマトの味が強く、トーストが一枚つく。"
+        ],
+        "zh-Hans": [
+          "生蚝来自美国各地，新鲜得无可挑剔。",
+          "牡蛎 pan roast 是把奶油、调味料和伍斯特酱放进蒸汽锅里快速煮沸。",
+          "加了番茄辣酱，汤色粉红，番茄味很重，附一片吐司。"
+        ],
+        "zh-Hant": [
+          "生蠔來自美國各地，新鮮得無可挑剔。",
+          "牡蠣 pan roast 是把鮮奶油、調味料和伍斯特醬放進蒸氣鍋裡快速煮沸。",
+          "加了番茄辣醬，湯色粉紅，番茄味很重，附一片吐司。"
+        ],
+        "th": [
+          "หอยนางรมมาจากทั่วสหรัฐฯ และสดไม่มีที่ติ",
+          "ออยสเตอร์แพนโรสต์คือครีมกับเครื่องปรุงและซอสวูสเตอร์ ต้มเดือดเร็ว ๆ ในหม้อไอน้ำ",
+          "ใส่ซอสมะเขือเทศพริกจนเป็นสีชมพูและรสมะเขือเทศชัด มาพร้อมขนมปังปิ้งหนึ่งแผ่น"
+        ],
+        "vi": [
+          "Hàu đến từ khắp nước Mỹ và tươi không chê vào đâu được.",
+          "Oyster pan roast là kem tươi, gia vị và sốt Worcestershire đun sôi nhanh trong nồi hơi.",
+          "Sốt cà chua ớt khiến món này có màu hồng và đậm vị cà chua, ăn kèm một lát bánh mì nướng."
+        ],
+        "id": [
+          "Tiramnya datang dari seluruh Amerika dan sangat segar.",
+          "Oyster pan roast adalah krim, bumbu, dan saus Worcestershire yang dididihkan cepat di ketel uap.",
+          "Saus tomat-cabai membuatnya merah muda dan kuat rasa tomatnya, disertai selembar roti panggang."
+        ],
+        "es": [
+          "Las ostras llegan de todo el país y son de una frescura impecable.",
+          "El pan roast de ostras es nata con condimentos y salsa Worcestershire, hervida a toda prisa en una marmita de vapor.",
+          "La salsa de tomate y chile lo vuelve rosado y con mucho sabor a tomate; se acompaña de una tostada."
+        ],
+        "fr": [
+          "Les huîtres viennent de tout le pays et sont d'une fraîcheur irréprochable.",
+          "Le pan roast aux huîtres, c'est de la crème, des épices et de la sauce Worcestershire portées vivement à ébullition dans une marmite à vapeur.",
+          "La sauce tomate-piment le rend rose et très tomaté ; une tranche de pain grillé l'accompagne."
+        ],
+        "it": [
+          "Le ostriche arrivano da tutto il Paese e sono freschissime.",
+          "Il pan roast di ostriche è panna, condimenti e salsa Worcestershire bolliti in fretta in una pentola a vapore.",
+          "La salsa di pomodoro e peperoncino lo rende rosa e dal forte gusto di pomodoro; c'è anche una fetta di pane tostato."
+        ],
+        "pt-BR": [
+          "As ostras vêm de todo o país e são de um frescor impecável.",
+          "O pan roast de ostras é creme de leite, temperos e molho inglês fervidos depressa em uma panela a vapor.",
+          "O molho de tomate com pimenta o deixa rosado e com gosto forte de tomate; vem com uma torrada."
+        ],
+        "de": [
+          "Die Austern kommen aus dem ganzen Land und sind tadellos frisch.",
+          "Der Austern-Pan-Roast besteht aus Sahne, Gewürzen und Worcestershiresauce, im Dampfkessel rasch aufgekocht.",
+          "Tomaten-Chili-Sauce macht ihn rosa und kräftig tomatig, dazu gibt es eine Scheibe Toast."
+        ],
+        "ru": [
+          "Устрицы привозят со всей страны, и они безупречно свежие.",
+          "Устричный пан-роуст — это сливки со специями и вустерским соусом, быстро вскипячённые в паровом котле.",
+          "Томатный соус чили делает его розовым, с сильным вкусом томата; к нему дают ломтик тоста."
+        ],
+        "cs": [
+          "Ústřice sem vozí z celé země a jsou dokonale čerstvé.",
+          "Ústřicový pan roast je smetana s kořením a worcesterem, rychle svařená v parním kotlíku.",
+          "Rajčatovo-chilli omáčka ho barví do růžova a dodává výraznou chuť rajčat; k tomu je plátek toastu."
+        ],
+        "pl": [
+          "Ostrygi pochodzą z całego kraju i są nienagannie świeże.",
+          "Ostrygowy pan roast to śmietanka z przyprawami i sosem Worcestershire, szybko zagotowana w kotle parowym.",
+          "Sos pomidorowo-chili nadaje mu różowy kolor i mocny pomidorowy smak; do tego kromka tosta."
+        ],
+        "el": [
+          "Τα στρείδια έρχονται από όλη τη χώρα και είναι ολόφρεσκα.",
+          "Το pan roast με στρείδια είναι κρέμα γάλακτος, μπαχαρικά και σάλτσα Γούστερ που βράζουν γρήγορα σε ατμολέβητα.",
+          "Η σάλτσα ντομάτας-τσίλι το κάνει ροζ με έντονη γεύση ντομάτας, και συνοδεύεται από μια φέτα τοστ."
+        ],
+        "tr": [
+          "İstiridyeler ülkenin dört bir yanından gelir ve kusursuz tazeliktedir.",
+          "İstiridyeli pan roast; krema, baharat ve Worcestershire sosunun buharlı kazanda hızla kaynatılmasıyla yapılır.",
+          "Domatesli acı sos ona pembe renk ve güçlü bir domates tadı verir; yanında bir dilim kızarmış ekmek gelir."
+        ],
+        "nl": [
+          "De oesters komen uit het hele land en zijn onberispelijk vers.",
+          "De oester-pan roast is room met kruiden en worcestersaus, snel gekookt in een stoomketel.",
+          "Tomaten-chilisaus maakt hem roze en sterk tomatig; er hoort een sneetje toast bij."
+        ],
+        "da": [
+          "Østersene kommer fra hele landet og er upåklageligt friske.",
+          "Østers-pan roast er fløde, krydderi og worcestersauce, kogt hurtigt op i en dampkedel.",
+          "Tomat-chilisauce gør den lyserød med kraftig tomatsmag, og der følger en skive toast med."
+        ],
+        "nb": [
+          "Østersene kommer fra hele landet og er upåklagelig ferske.",
+          "Østers-pan roast er fløte, krydder og worcestersaus, kokt raskt opp i en dampkjele.",
+          "Tomat-chilisaus gjør den rosa med kraftig tomatsmak, og en skive toast følger med."
+        ],
+        "sv": [
+          "Ostronen kommer från hela landet och är oklanderligt färska.",
+          "Ostron-pan roast är grädde, kryddor och worcestersås som kokas upp snabbt i en ånggryta.",
+          "Tomat-chilisås gör den rosa med kraftig tomatsmak, och en skiva rostat bröd följer med."
+        ],
+        "fi": [
+          "Osterit tulevat eri puolilta maata ja ovat moitteettoman tuoreita.",
+          "Osteri-pan roast on kermaa, mausteita ja worcesterkastiketta, jotka kiehautetaan nopeasti höyrykattilassa.",
+          "Tomaatti-chilikastike tekee siitä vaaleanpunaisen ja vahvasti tomaattisen, ja mukana tulee paahtoleipäviipale."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/new-york/reviews/grand-central-oyster-bar",
+        "https://archive.jamesbeard.org/blog/americas-classics-april-bloomfield-grand-central-oyster-bar",
+        "https://www.villagevoice.com/?p=239913"
       ]
     }
   ]

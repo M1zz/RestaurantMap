@@ -1,7 +1,7 @@
 {
  "city": "taipei",
  "country": "TW",
- "researchedAt": "2026-12-04",
+ "researchedAt": "2026-12-29",
  "center": {
   "latitude": 25.0375,
   "longitude": 121.5637
@@ -1746,6 +1746,589 @@
     "https://supertaste.tvbs.com.tw/food/350856",
     "https://supertaste.tvbs.com.tw/esg/360513",
     "https://guide.michelin.com/tw/zh_TW/taipei-region/taipei/restaurant/chung-chia-sheng-jian-bao"
+   ]
+  },
+  {
+   "id": "taipei-liu-yu-zi",
+   "language": "zh-Hant",
+   "name": {
+    "zh-Hant": "劉芋仔蛋黃芋餅",
+    "en": "Liu Yu Zi",
+    "ko": "류위짜이"
+   },
+   "city": {
+    "en": "Taipei",
+    "ko": "타이베이",
+    "zh-Hant": "臺北",
+    "ru": "Тайбэй",
+    "cs": "Tchaj-pej",
+    "pl": "Tajpej",
+    "el": "Ταϊπέι",
+    "tr": "Taipei",
+    "es": "Taipéi",
+    "fr": "Taipei",
+    "it": "Taipei",
+    "pt-BR": "Taipé",
+    "de": "Taipeh",
+    "nl": "Taipei",
+    "da": "Taipei",
+    "nb": "Taipei",
+    "sv": "Taipei",
+    "fi": "Taipei",
+    "ja": "台北",
+    "zh-Hans": "台北",
+    "th": "ไทเป",
+    "vi": "Đài Bắc",
+    "id": "Taipei"
+   },
+   "cuisine": {
+    "en": "Taiwanese night-market fried taro",
+    "ko": "타이완 야시장 토란 튀김",
+    "zh-Hant": "臺灣夜市炸芋頭",
+    "ru": "Жареное таро с тайваньского ночного рынка",
+    "cs": "Smažené taro z tchajwanského nočního trhu",
+    "pl": "Smażone taro z tajwańskiego nocnego targu",
+    "el": "Τηγανητό τάρο από ταϊβανέζικη νυχτερινή αγορά",
+    "tr": "Tayvan gece pazarı usulü kızarmış taro",
+    "es": "Taro frito de mercado nocturno taiwanés",
+    "fr": "Taro frit de marché nocturne taïwanais",
+    "it": "Taro fritto da mercato notturno taiwanese",
+    "pt-BR": "Taro frito de mercado noturno taiwanês",
+    "de": "Frittierter Taro vom taiwanischen Nachtmarkt",
+    "nl": "Gefrituurde taro van de Taiwanese avondmarkt",
+    "da": "Friteret taro fra taiwansk natmarked",
+    "nb": "Fritert taro fra taiwansk nattmarked",
+    "sv": "Friterad taro från taiwanesisk nattmarknad",
+    "fi": "Taiwanilaisen yötorin friteerattu taro",
+    "ja": "台湾夜市のタロイモ揚げ",
+    "zh-Hans": "台湾夜市炸芋头",
+    "th": "เผือกทอดตลาดกลางคืนไต้หวัน",
+    "vi": "Khoai môn chiên chợ đêm Đài Loan",
+    "id": "Talas goreng pasar malam Taiwan"
+   },
+   "symbol": "birthday.cake",
+   "address": "台北市大同區寧夏路（寧夏夜市091攤）",
+   "latitude": null,
+   "longitude": null,
+   "family": "sweet",
+   "depth": 3.5,
+   "kick": 2.5,
+   "axes": {
+    "sweetness": 3,
+    "heaviness": 3.5,
+    "acidity": 1
+   },
+   "confidence": "medium",
+   "eye": "harmony",
+   "signature": {
+    "en": "Fried taro cake with egg yolk",
+    "ko": "달걀노른자 토란 튀김",
+    "zh-Hant": "蛋黃芋餅",
+    "ru": "Жареная лепёшка из таро с желтком",
+    "cs": "Smažený placek z tara se žloutkem",
+    "pl": "Smażony placek z taro z żółtkiem",
+    "el": "Τηγανητό πιτάκι τάρο με κρόκο",
+    "tr": "Yumurta sarılı kızarmış taro keki",
+    "es": "Pastel frito de taro con yema",
+    "fr": "Galette de taro frite au jaune d'œuf",
+    "it": "Tortino fritto di taro con tuorlo",
+    "pt-BR": "Bolinho frito de taro com gema",
+    "de": "Frittierter Taro-Kuchen mit Eigelb",
+    "nl": "Gefrituurd tarokoekje met eidooier",
+    "da": "Friteret tarokage med æggeblomme",
+    "nb": "Fritert tarokake med eggeplomme",
+    "sv": "Friterad tarokaka med äggula",
+    "fi": "Friteerattu tarokakku munankeltuaisella",
+    "ja": "卵黄入りタロイモ揚げ（蛋黃芋餅）",
+    "zh-Hans": "蛋黄芋饼",
+    "th": "เผือกทอดไส้ไข่แดง",
+    "vi": "Bánh khoai môn trứng muối chiên",
+    "id": "Kue talas goreng isi kuning telur"
+   },
+   "notes": {
+    "en": [
+     "Freshly fried, the taro balls are crisp outside with soft, fine taro paste inside.",
+     "In the egg-yolk version, sweet taro, rich yolk and salty pork floss come in layers."
+    ],
+    "ko": [
+     "갓 튀긴 토란 튀김은 겉이 바삭하고 속은 폭신하고 고운 토란 앙금이다.",
+     "노른자가 든 것은 토란의 단맛, 노른자의 진한 맛, 러우쑹(말린 돼지고기 보푸라기)의 짭짤함이 겹친다."
+    ],
+    "zh-Hant": [
+     "現炸的芋丸外皮酥脆，裡頭是鬆軟綿密的芋泥。",
+     "蛋黃芋餅裡，芋泥的甜、蛋黃的濃郁和肉鬆的鹹香層層交織。"
+    ],
+    "ru": [
+     "Только что обжаренные шарики таро хрустят снаружи, а внутри мягкая нежная паста из таро.",
+     "В варианте с желтком слоями раскрываются сладость таро, насыщенный желток и солоноватая мясная стружка."
+    ],
+    "cs": [
+     "Čerstvě usmažené kuličky z tara jsou zvenku křupavé a uvnitř mají měkkou jemnou tarovou pastu.",
+     "Ve verzi se žloutkem se vrství sladkost tara, plnost žloutku a slanost sušeného vepřového vlákna."
+    ],
+    "pl": [
+     "Świeżo usmażone kulki taro są chrupiące z zewnątrz, a w środku mają miękką, gładką pastę z taro.",
+     "W wersji z żółtkiem nakładają się słodycz taro, bogactwo żółtka i słoność suszonych włókien wieprzowych."
+    ],
+    "el": [
+     "Φρεσκοτηγανισμένες, οι μπάλες τάρο είναι τραγανές έξω, με απαλή και λεπτή πάστα τάρο μέσα.",
+     "Στην εκδοχή με κρόκο, η γλύκα του τάρο, ο πλούσιος κρόκος και το αλμυρό τριμμένο χοιρινό έρχονται σε στρώσεις."
+    ],
+    "tr": [
+     "Yeni kızarmış taro topları dışta çıtır, içte yumuşak ve ince taro ezmeli.",
+     "Yumurta sarılı olanda taronun tatlılığı, sarının yoğunluğu ve kurutulmuş didik domuz etinin tuzu katman katman geliyor."
+    ],
+    "es": [
+     "Recién fritas, las bolas de taro son crujientes por fuera y por dentro llevan una pasta de taro suave y fina.",
+     "En la versión con yema se superponen el dulzor del taro, la intensidad de la yema y lo salado de la hebra de cerdo."
+    ],
+    "fr": [
+     "Tout juste frites, les boules de taro sont croustillantes dehors, avec une purée de taro moelleuse et fine dedans.",
+     "Dans la version au jaune d'œuf, la douceur du taro, la richesse du jaune et le salé du porc effiloché séché se superposent."
+    ],
+    "it": [
+     "Appena fritte, le palline di taro sono croccanti fuori con una crema di taro soffice e fine dentro.",
+     "Nella versione col tuorlo si sovrappongono il dolce del taro, la ricchezza del tuorlo e il salato del maiale sfilacciato."
+    ],
+    "pt-BR": [
+     "Recém-fritas, as bolinhas de taro são crocantes por fora, com pasta de taro macia e fina por dentro.",
+     "Na versão com gema, o doce do taro, a riqueza da gema e o salgado da carne de porco desfiada seca se sobrepõem."
+    ],
+    "de": [
+     "Frisch frittiert sind die Tarobällchen außen knusprig, innen weiche, feine Taropaste.",
+     "In der Version mit Eigelb überlagern sich süßer Taro, gehaltvolles Eigelb und salzige Schweinefleischflocken."
+    ],
+    "nl": [
+     "Versgebakken zijn de taroballetjes krokant vanbuiten, met zachte, fijne taropasta vanbinnen.",
+     "In de versie met dooier komen zoete taro, volle dooier en zoute varkensfloss laag voor laag samen."
+    ],
+    "da": [
+     "Nyfriterede er tarokuglerne sprøde udenpå med blød, fin taromos indeni.",
+     "I udgaven med æggeblomme lægger sød taro, fyldig blomme og salte svinekødstrevler sig i lag."
+    ],
+    "nb": [
+     "Nyfriterte er tarobollene sprø utenpå med myk, fin taropuré inni.",
+     "I utgaven med eggeplomme legger søt taro, fyldig plomme og salte svinekjøttrevler seg i lag."
+    ],
+    "sv": [
+     "Nyfriterade är tarobollarna krispiga utanpå med mjuk, fin taropuré inuti.",
+     "I varianten med äggula lägger sig söt taro, fyllig gula och salt torkat strimlat fläsk i lager."
+    ],
+    "fi": [
+     "Vastapaistettuina taropallot ovat päältä rapeita ja sisältä pehmeää, hienoa tarotahnaa.",
+     "Keltuaisversiossa taron makeus, keltuaisen täyteläisyys ja kuivatun revityn possun suolaisuus tulevat kerroksittain."
+    ],
+    "ja": [
+     "揚げたては外がサクサク、中はふんわりきめ細かなタロイモ餡。",
+     "卵黄入りは、タロイモの甘み、卵黄のコク、豚肉でんぶの塩気が重なる。"
+    ],
+    "zh-Hans": [
+     "现炸的芋丸外皮酥脆，里面是松软绵密的芋泥。",
+     "蛋黄芋饼里，芋泥的甜、蛋黄的浓郁和肉松的咸香层层交织。"
+    ],
+    "th": [
+     "เผือกทอดใหม่ ๆ ข้างนอกกรอบ ข้างในเป็นเผือกกวนนุ่มฟูเนื้อละเอียด",
+     "แบบไส้ไข่แดงมีความหวานของเผือก ความมันของไข่แดง และความเค็มของหมูหยองซ้อนกันเป็นชั้น"
+    ],
+    "vi": [
+     "Viên khoai môn mới chiên giòn bên ngoài, bên trong là nhân khoai mềm xốp và mịn.",
+     "Loại có lòng đỏ trứng xếp lớp vị ngọt của khoai môn, vị béo của lòng đỏ và vị mặn của chà bông."
+    ],
+    "id": [
+     "Bola talas yang baru digoreng renyah di luar, dengan pasta talas lembut dan halus di dalam.",
+     "Pada versi kuning telur, manisnya talas, gurihnya kuning telur, dan asinnya abon babi berlapis-lapis."
+    ]
+   },
+   "sources": [
+    "https://www.hk01.com/旅遊/60344274/台北美食-寧夏夜市10家必吃美食-米芝蓮推薦蚵仔煎-爆漿雞蛋糕",
+    "https://www.marieclaire.com.tw/lifestyle/taste/88553",
+    "https://supertaste.tvbs.com.tw/food/310800"
+   ]
+  },
+  {
+   "id": "taipei-yuan-huan-bian-oyster-omelet",
+   "language": "zh-Hant",
+   "name": {
+    "zh-Hant": "圓環邊蚵仔煎",
+    "en": "Yuan Huan Bian Oyster Omelet",
+    "ko": "위안환볜 커짜이젠"
+   },
+   "city": {
+    "en": "Taipei",
+    "ko": "타이베이",
+    "zh-Hant": "臺北",
+    "ru": "Тайбэй",
+    "cs": "Tchaj-pej",
+    "pl": "Tajpej",
+    "el": "Ταϊπέι",
+    "tr": "Taipei",
+    "es": "Taipéi",
+    "fr": "Taipei",
+    "it": "Taipei",
+    "pt-BR": "Taipé",
+    "de": "Taipeh",
+    "nl": "Taipei",
+    "da": "Taipei",
+    "nb": "Taipei",
+    "sv": "Taipei",
+    "fi": "Taipei",
+    "ja": "台北",
+    "zh-Hans": "台北",
+    "th": "ไทเป",
+    "vi": "Đài Bắc",
+    "id": "Taipei"
+   },
+   "cuisine": {
+    "en": "Taiwanese oyster omelette",
+    "ko": "타이완 굴전",
+    "zh-Hant": "臺灣蚵仔煎",
+    "ru": "Тайваньский омлет с устрицами",
+    "cs": "Tchajwanská ústřicová omeleta",
+    "pl": "Tajwański omlet z ostrygami",
+    "el": "Ταϊβανέζικη ομελέτα με στρείδια",
+    "tr": "Tayvan usulü istiridyeli omlet",
+    "es": "Tortilla de ostras taiwanesa",
+    "fr": "Omelette aux huîtres taïwanaise",
+    "it": "Omelette di ostriche taiwanese",
+    "pt-BR": "Omelete de ostras taiwanesa",
+    "de": "Taiwanisches Austernomelett",
+    "nl": "Taiwanese oesteromelet",
+    "da": "Taiwansk østersomelet",
+    "nb": "Taiwansk østersomelett",
+    "sv": "Taiwanesisk ostronomelett",
+    "fi": "Taiwanilainen osterimunakas",
+    "ja": "台湾の牡蠣オムレツ",
+    "zh-Hans": "台湾蚵仔煎",
+    "th": "ไข่เจียวหอยนางรมไต้หวัน",
+    "vi": "Trứng chiên hàu Đài Loan",
+    "id": "Telur dadar tiram Taiwan"
+   },
+   "symbol": "frying.pan.fill",
+   "address": "台北市大同區寧夏路46號",
+   "latitude": 25.0563594,
+   "longitude": 121.5152754,
+   "family": "seafood",
+   "depth": 3,
+   "kick": 2.5,
+   "axes": {},
+   "confidence": "medium",
+   "eye": "ingredient",
+   "signature": {
+    "en": "Oyster omelette",
+    "ko": "굴전(커짜이젠)",
+    "zh-Hant": "蚵仔煎",
+    "ru": "Омлет с устрицами",
+    "cs": "Ústřicová omeleta",
+    "pl": "Omlet z ostrygami",
+    "el": "Ομελέτα με στρείδια",
+    "tr": "İstiridyeli omlet",
+    "es": "Tortilla de ostras",
+    "fr": "Omelette aux huîtres",
+    "it": "Omelette di ostriche",
+    "pt-BR": "Omelete de ostras",
+    "de": "Austernomelett",
+    "nl": "Oesteromelet",
+    "da": "Østersomelet",
+    "nb": "Østersomelett",
+    "sv": "Ostronomelett",
+    "fi": "Osterimunakas",
+    "ja": "牡蠣オムレツ（蚵仔煎）",
+    "zh-Hans": "蚵仔煎",
+    "th": "ไข่เจียวหอยนางรม",
+    "vi": "Trứng chiên hàu",
+    "id": "Telur dadar tiram"
+   },
+   "notes": {
+    "en": [
+     "Oysters sent straight from Tainan are smooth and tender, set in fragrant egg.",
+     "Every bite holds plenty of egg, greens and oyster."
+    ],
+    "ko": [
+     "타이난에서 바로 올라온 굴은 매끄럽고 연하며, 달걀 향이 진하다.",
+     "한입마다 달걀과 푸른 채소, 굴이 넉넉히 들어온다."
+    ],
+    "zh-Hant": [
+     "臺南直送的鮮蚵滑嫩，蛋香濃郁。",
+     "每一口都有滿滿的煎蛋、青菜和蚵仔。"
+    ],
+    "ru": [
+     "Устрицы, доставленные прямо из Тайнаня, гладкие и нежные, а яйцо очень ароматное.",
+     "В каждом кусочке много яйца, зелени и устриц."
+    ],
+    "cs": [
+     "Ústřice dovezené přímo z Tchaj-nanu jsou hladké a jemné, ve voňavém vejci.",
+     "V každém soustu je spousta vejce, zeleniny a ústřic."
+    ],
+    "pl": [
+     "Ostrygi przywożone prosto z Tainanu są gładkie i delikatne, w mocno pachnącym jajku.",
+     "W każdym kęsie jest dużo jajka, zieleniny i ostryg."
+    ],
+    "el": [
+     "Τα στρείδια έρχονται κατευθείαν από το Ταϊνάν, λεία και τρυφερά, μέσα σε αρωματικό αυγό.",
+     "Κάθε μπουκιά έχει άφθονο αυγό, χόρτα και στρείδια."
+    ],
+    "tr": [
+     "Doğrudan Tainan'dan gelen istiridyeler kaygan ve yumuşak, yumurtanın kokusu yoğun.",
+     "Her lokmada bol yumurta, yeşillik ve istiridye var."
+    ],
+    "es": [
+     "Las ostras, traídas directamente de Tainan, son suaves y tiernas, entre huevo de aroma intenso.",
+     "Cada bocado lleva abundante huevo, verdura y ostras."
+    ],
+    "fr": [
+     "Les huîtres venues directement de Tainan sont lisses et tendres, dans un œuf très parfumé.",
+     "Chaque bouchée est généreuse en œuf, en légumes verts et en huîtres."
+    ],
+    "it": [
+     "Le ostriche, in arrivo diretto da Tainan, sono lisce e tenere, avvolte in un uovo profumato.",
+     "Ogni boccone ha in abbondanza uovo, verdura e ostriche."
+    ],
+    "pt-BR": [
+     "As ostras vindas direto de Tainan são lisas e macias, envoltas em ovo bem perfumado.",
+     "Cada garfada traz bastante ovo, verdura e ostra."
+    ],
+    "de": [
+     "Die direkt aus Tainan gelieferten Austern sind glatt und zart, dazu kommt kräftiger Eiduft.",
+     "In jedem Bissen stecken reichlich Ei, Blattgemüse und Austern."
+    ],
+    "nl": [
+     "De oesters, rechtstreeks uit Tainan, zijn glad en mals, in geurig ei.",
+     "Elke hap zit vol ei, bladgroente en oester."
+    ],
+    "da": [
+     "Østersene, sendt direkte fra Tainan, er glatte og møre i duftende æg.",
+     "Hver bid har rigeligt med æg, grønt og østers."
+    ],
+    "nb": [
+     "Østersene, sendt rett fra Tainan, er glatte og møre i duftende egg.",
+     "Hver bit har rikelig med egg, grønt og østers."
+    ],
+    "sv": [
+     "Ostronen, skickade direkt från Tainan, är lena och möra i doftande ägg.",
+     "Varje tugga har gott om ägg, bladgrönt och ostron."
+    ],
+    "fi": [
+     "Suoraan Tainanista tuodut osterit ovat sileitä ja mureita, ja munan tuoksu on vahva.",
+     "Jokaisessa suupalassa on runsaasti munaa, vihanneksia ja ostereita."
+    ],
+    "ja": [
+     "台南直送の牡蠣はつるりと柔らかく、卵の香りが濃い。",
+     "ひと口ごとに卵と青菜と牡蠣がたっぷり入る。"
+    ],
+    "zh-Hans": [
+     "台南直送的鲜蚵滑嫩，蛋香浓郁。",
+     "每一口都有满满的煎蛋、青菜和蚵仔。"
+    ],
+    "th": [
+     "หอยนางรมส่งตรงจากไถหนานเนื้อลื่นนุ่ม หอมกลิ่นไข่เข้มข้น",
+     "ทุกคำมีไข่ ผักเขียว และหอยนางรมเต็ม ๆ"
+    ],
+    "vi": [
+     "Hàu chuyển thẳng từ Đài Nam trơn mềm, quyện với trứng thơm đậm.",
+     "Miếng nào cũng đầy trứng, rau xanh và hàu."
+    ],
+    "id": [
+     "Tiram yang dikirim langsung dari Tainan licin dan lembut, dengan aroma telur yang kuat.",
+     "Setiap suapan penuh telur, sayuran hijau, dan tiram."
+    ]
+   },
+   "sources": [
+    "https://www.marieclaire.com.tw/lifestyle/taste/88553",
+    "https://supertaste.tvbs.com.tw/esg/338010",
+    "https://www.hk01.com/旅遊/60344274/台北美食-寧夏夜市10家必吃美食-米芝蓮推薦蚵仔煎-爆漿雞蛋糕"
+   ]
+  },
+  {
+   "id": "taipei-fuzhou-shizu-pepper-bun",
+   "language": "zh-Hant",
+   "name": {
+    "zh-Hant": "福州世祖胡椒餅",
+    "en": "Fuzhou Black Pepper Bun",
+    "ko": "푸저우스쭈 후자오빙"
+   },
+   "city": {
+    "en": "Taipei",
+    "ko": "타이베이",
+    "zh-Hant": "臺北",
+    "ru": "Тайбэй",
+    "cs": "Tchaj-pej",
+    "pl": "Tajpej",
+    "el": "Ταϊπέι",
+    "tr": "Taipei",
+    "es": "Taipéi",
+    "fr": "Taipei",
+    "it": "Taipei",
+    "pt-BR": "Taipé",
+    "de": "Taipeh",
+    "nl": "Taipei",
+    "da": "Taipei",
+    "nb": "Taipei",
+    "sv": "Taipei",
+    "fi": "Taipei",
+    "ja": "台北",
+    "zh-Hans": "台北",
+    "th": "ไทเป",
+    "vi": "Đài Bắc",
+    "id": "Taipei"
+   },
+   "cuisine": {
+    "en": "Taiwanese night-market pepper buns",
+    "ko": "타이완 야시장 후추 빵",
+    "zh-Hant": "臺灣夜市胡椒餅",
+    "ru": "Перечные булочки с тайваньского ночного рынка",
+    "cs": "Pepřové bochánky z tchajwanského nočního trhu",
+    "pl": "Bułeczki pieprzowe z tajwańskiego nocnego targu",
+    "el": "Ψωμάκια με πιπέρι από ταϊβανέζικη νυχτερινή αγορά",
+    "tr": "Tayvan gece pazarı usulü biberli çörek",
+    "es": "Panecillos de pimienta de mercado nocturno taiwanés",
+    "fr": "Petits pains au poivre de marché nocturne taïwanais",
+    "it": "Panini al pepe da mercato notturno taiwanese",
+    "pt-BR": "Pãezinhos de pimenta de mercado noturno taiwanês",
+    "de": "Pfefferbrötchen vom taiwanischen Nachtmarkt",
+    "nl": "Peperbroodjes van de Taiwanese avondmarkt",
+    "da": "Peberboller fra taiwansk natmarked",
+    "nb": "Pepperboller fra taiwansk nattmarked",
+    "sv": "Pepparbullar från taiwanesisk nattmarknad",
+    "fi": "Taiwanilaisen yötorin pippurisämpylät",
+    "ja": "台湾夜市の胡椒餅",
+    "zh-Hans": "台湾夜市胡椒饼",
+    "th": "ขนมปังพริกไทยตลาดกลางคืนไต้หวัน",
+    "vi": "Bánh nướng nhân tiêu chợ đêm Đài Loan",
+    "id": "Roti lada pasar malam Taiwan"
+   },
+   "symbol": "flame.fill",
+   "address": "台北市松山區饒河街249號",
+   "latitude": 25.0509974,
+   "longitude": 121.5774695,
+   "family": "basic",
+   "depth": 3.5,
+   "kick": 3.5,
+   "axes": {},
+   "confidence": "medium",
+   "eye": "technique",
+   "signature": {
+    "en": "Pork pepper bun",
+    "ko": "후추 빵(후자오빙)",
+    "zh-Hant": "胡椒餅",
+    "ru": "Перечная булочка со свининой",
+    "cs": "Pepřový bochánek s vepřovým",
+    "pl": "Bułeczka pieprzowa z wieprzowiną",
+    "el": "Ψωμάκι με χοιρινό και πιπέρι",
+    "tr": "Domuz etli karabiberli çörek",
+    "es": "Panecillo de cerdo a la pimienta",
+    "fr": "Petit pain au porc et au poivre",
+    "it": "Panino di maiale al pepe",
+    "pt-BR": "Pãozinho de porco com pimenta",
+    "de": "Pfefferbrötchen mit Schweinefleisch",
+    "nl": "Peperbroodje met varkensvlees",
+    "da": "Peberbolle med svinekød",
+    "nb": "Pepperbolle med svinekjøtt",
+    "sv": "Pepparbulle med fläsk",
+    "fi": "Pippurisämpylä possutäytteellä",
+    "ja": "胡椒餅",
+    "zh-Hans": "胡椒饼",
+    "th": "ขนมปังพริกไทยไส้หมู (หูเจียวปิ่ง)",
+    "vi": "Bánh nướng nhân thịt heo tiêu (hồ tiêu bính)",
+    "id": "Roti lada isi babi (hu jiao bing)"
+   },
+   "notes": {
+    "en": [
+     "Baked against the wall of the kiln, the crust turns golden and lightly charred, fragrant and crisp.",
+     "First comes the aroma of sesame, then a juicy pork filling scented with pepper and scallion."
+    ],
+    "ko": [
+     "화덕 벽에 붙여 구운 껍질은 노릇하게 살짝 그을려 고소하고 바삭하다.",
+     "베어 물면 참깨 향에 이어 후추와 파 향이 밴 돼지고기 소가 육즙 가득 나온다."
+    ],
+    "zh-Hant": [
+     "貼著窯壁烤出的餅皮金黃微焦，香酥而脆。",
+     "一口咬下先是芝麻香，接著是帶著胡椒和青蔥香氣的豬肉餡，飽滿多汁。"
+    ],
+    "ru": [
+     "Булочки пекут на стенке печи: корочка золотистая, чуть подпалённая, ароматная и хрустящая.",
+     "Сначала чувствуется кунжут, затем сочная свиная начинка с ароматом перца и зелёного лука."
+    ],
+    "cs": [
+     "Kůrka pečená na stěně pece je zlatavá, lehce připálená, voňavá a křupavá.",
+     "Nejdřív přijde vůně sezamu, pak šťavnatá vepřová náplň provoněná pepřem a jarní cibulkou."
+    ],
+    "pl": [
+     "Skórka pieczona na ścianie pieca jest złota, lekko przypalona, pachnąca i chrupiąca.",
+     "Najpierw czuć sezam, potem soczyste wieprzowe nadzienie pachnące pieprzem i dymką."
+    ],
+    "el": [
+     "Ψημένη κολλητά στο τοίχωμα του φούρνου, η κρούστα γίνεται χρυσαφένια και ελαφρά καψαλισμένη, μυρωδάτη και τραγανή.",
+     "Πρώτα έρχεται το άρωμα του σουσαμιού και μετά μια ζουμερή γέμιση χοιρινού με πιπέρι και φρέσκο κρεμμυδάκι."
+    ],
+    "tr": [
+     "Fırının duvarına yapıştırılarak pişen kabuk altın renkli, hafif yanık, mis kokulu ve çıtır.",
+     "Önce susam kokusu geliyor, ardından karabiber ve taze soğan kokan sulu domuz eti içi."
+    ],
+    "es": [
+     "Horneada contra la pared del horno, la corteza queda dorada y algo tostada, aromática y crujiente.",
+     "Primero llega el aroma del sésamo y luego un relleno de cerdo jugoso, perfumado con pimienta y cebolleta."
+    ],
+    "fr": [
+     "Cuite contre la paroi du four, la croûte est dorée et légèrement brûlée, parfumée et croustillante.",
+     "D'abord l'arôme du sésame, puis une farce de porc juteuse parfumée au poivre et à la ciboule."
+    ],
+    "it": [
+     "Cotta contro la parete del forno, la crosta è dorata e appena bruciacchiata, fragrante e croccante.",
+     "Prima arriva il profumo del sesamo, poi un ripieno di maiale succoso che sa di pepe e cipollotto."
+    ],
+    "pt-BR": [
+     "Assada colada à parede do forno, a casca fica dourada e levemente tostada, perfumada e crocante.",
+     "Primeiro vem o aroma de gergelim, depois um recheio de porco suculento, perfumado com pimenta e cebolinha."
+    ],
+    "de": [
+     "An der Ofenwand gebacken, wird die Kruste goldbraun und leicht angekohlt, duftend und knusprig.",
+     "Zuerst kommt der Duft von Sesam, dann eine saftige Schweinefleischfüllung mit Pfeffer und Frühlingszwiebel."
+    ],
+    "nl": [
+     "Tegen de ovenwand gebakken wordt de korst goudbruin en licht geblakerd, geurig en krokant.",
+     "Eerst komt de geur van sesam, daarna een sappige varkensvulling met peper en lente-ui."
+    ],
+    "da": [
+     "Bagt op ad ovnvæggen bliver skorpen gylden og let brændt, duftende og sprød.",
+     "Først kommer duften af sesam, så et saftigt svinekødsfyld med peber og forårsløg."
+    ],
+    "nb": [
+     "Stekt mot ovnsveggen blir skorpen gyllen og lett svidd, duftende og sprø.",
+     "Først kommer duften av sesam, så et saftig svinekjøttfyll med pepper og vårløk."
+    ],
+    "sv": [
+     "Gräddad mot ugnsväggen blir skorpan gyllene och lätt bränd, doftande och krispig.",
+     "Först kommer doften av sesam, sedan en saftig fläskfyllning med peppar och salladslök."
+    ],
+    "fi": [
+     "Uunin seinämää vasten paistettu kuori on kullanruskea ja hieman kärähtänyt, tuoksuva ja rapea.",
+     "Ensin tuoksuu seesami, sitten tulee mehukas possutäyte, jossa on pippuria ja kevätsipulia."
+    ],
+    "ja": [
+     "窯の壁に貼りつけて焼く皮は、黄金色にほんのり焦げて香ばしくサクサク。",
+     "かじるとまず胡麻の香り、続いて胡椒と葱の香る豚肉餡から肉汁があふれる。"
+    ],
+    "zh-Hans": [
+     "贴着窑壁烤出的饼皮金黄微焦，香酥而脆。",
+     "一口咬下先是芝麻香，接着是带着胡椒和青葱香气的猪肉馅，饱满多汁。"
+    ],
+    "th": [
+     "แป้งที่แปะอบกับผนังเตาเป็นสีทองเกรียมนิด ๆ หอมและกรอบ",
+     "กัดแล้วได้กลิ่นงาก่อน ตามด้วยไส้หมูฉ่ำ ๆ หอมพริกไทยกับต้นหอม"
+    ],
+    "vi": [
+     "Vỏ bánh dán vào thành lò mà nướng, vàng hơi xém, thơm và giòn.",
+     "Cắn vào thấy mùi mè trước, rồi đến nhân thịt heo mọng nước thơm tiêu và hành lá."
+    ],
+    "id": [
+     "Dipanggang menempel di dinding tungku, kulitnya keemasan sedikit gosong, harum dan renyah.",
+     "Mula-mula tercium wijen, lalu isian babi yang berair dengan aroma lada dan daun bawang."
+    ]
+   },
+   "sources": [
+    "https://guide.michelin.com/sg/zh_CN/article/travel/michelin-bib-gourmand-taipei-fuzhou-black-pepper-bun",
+    "https://supertaste.tvbs.com.tw/food/356346",
+    "https://www.bella.tw/articles/travel&foodies/50049"
    ]
   }
  ]

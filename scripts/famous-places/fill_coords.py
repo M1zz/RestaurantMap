@@ -8,7 +8,7 @@
 그 밖 · 키가 없을 때: Apple 지도(geocode.swift) — 주소 둘레 400m 안에서 가게 이름이 맞는 곳만.
 애매하면 비워 둔다(앱이 담을 때 이름 · 주소로 찾는다). 찾은 근거는 research/coords.json 에 남긴다.
 """
-import glob, json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
+import glob, json, math, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
@@ -42,6 +42,14 @@ def korea(place, key):
         d = roads[0]
         return {"lat": float(d["y"]), "lon": float(d["x"]), "name": d["address_name"], "how": "카카오 도로명 주소"}
     return None
+
+
+def near(places, hit, km=60):
+    """같은 도시에 이미 아는 집이 있으면 그 둘레인가 — 이름만으로 찾으면 다른 나라의 같은 이름이 나온다."""
+    known = [p for p in places if p.get("latitude") is not None]
+    return not known or any(
+        111 * math.hypot(p["latitude"] - hit["lat"], (p["longitude"] - hit["lon"]) * math.cos(math.radians(hit["lat"]))) <= km
+        for p in known)
 
 
 only = set(sys.argv[1:])
@@ -81,6 +89,8 @@ for f in files:
     for p in d["places"]:
         h = found.get(p["id"])
         if h and p.get("latitude") is None:
+            if not near([q for q in d["places"] if q["id"] not in found], h):
+                print("✗", p["id"], "다른 지역이 나와 비워 둠", h["name"]); continue
             p["latitude"], p["longitude"] = round(h["lat"], 6), round(h["lon"], 6)
             log[p["id"]] = h; touched = True; changed += 1
     if touched:

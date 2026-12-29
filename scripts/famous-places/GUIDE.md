@@ -63,7 +63,7 @@
 2. **광고가 아닌 평이다** — 출처로 치는 것은
    - 미쉐린 · 공신력 있는 가이드, 신문 · 방송 · 전문 음식 매체의 기자 글, 현지 정부 · 관광청 자료, 오래 써 온 개인 음식 평론가
    - **출처로 치지 않는 것:** 협찬 · 체험단 · 'sponsored' · 'in partnership with' · 'invited' · 'hosted' · 'complimentary' 가 적힌 글, 가게가 돈을 내고 오르는 목록, 인플루언서 · SNS 게시물, 가게 자신의 홍보 글, 예약 · 배달 앱 광고 페이지. 출처 2곳은 모두 광고가 아닌 글이어야 한다
-   - **이름으로 막아 둔 곳** (2026-12-07 표본 대조에서 걸림, 검사 스크립트 `NOT_SOURCES`): K-TRIP TIPS(ktriptips.com — 관광공사 자료처럼 보이지만 민간 사이트, 쿠폰 · 등록 문의가 있다. 관광공사 정보는 visitkorea.or.kr 원문을 쓴다), Top10 Berlin · Mes Prestiges(업체가 자리를 신청하는 목록), 타베로그 가게 · 후기 페이지(이용자 글 모음 — 백명점 `award.tabelog.com` 만 평가로 친다)
+   - **이름으로 막아 둔 곳** (2026-12-07 표본 대조에서 걸림, 검사 스크립트 `NOT_SOURCES`): K-TRIP TIPS(ktriptips.com — 관광공사 자료처럼 보이지만 민간 사이트, 쿠폰 · 등록 문의가 있다. 관광공사 정보는 visitkorea.or.kr 원문을 쓴다), Top10 Berlin · Mes Prestiges(업체가 자리를 신청하는 목록), 타베로그 가게 · 후기 페이지(이용자 글 모음 — 백명점 `award.tabelog.com` 만 평가로 친다). 2026-12-30 에 더함: Secret München · Barcelona Secreta(행사 표를 파는 회사의 매체 — 같은 Secret 계열 도시판도 모두), easyJet(항공사), Taste of Lisboa(투어 회사), 2foodtrippers(협찬 글을 판다), Miss Tam Chiak · Daniel Food Diary(업소 광고를 받는 블로그). 투어 · 여행 상품 · 표를 파는 곳은 이름이 목록에 없어도 출처로 치지 않는다
    - **서로 다른 매체 2곳.** 같은 매체의 기사 여러 개, 같은 회사 매체(Tasting Table · Food Republic 등 Static Media)는 한 곳이다
    - 남의 문장을 이 집 이야기로 옮기지 않는다. 구절이 그 집 단락 안에 있는지 본다(도시 · 음식 일반을 말한 문장은 안 된다)
 

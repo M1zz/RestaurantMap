@@ -1,7 +1,7 @@
 {
   "city": "shanghai",
   "country": "CN",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 31.2304,
     "longitude": 121.4737
@@ -1033,6 +1033,438 @@
       "sources": [
         "https://english.shanghai.gov.cn/en-GlobalTasteinShanghai2026-LocalFlavors/20260316/00b0c6d1698d406c8d532a6e169e1a1e.html",
         "https://rachelgouk.com/the-best-xiao-long-bao-in-shanghai/"
+      ]
+    },
+    {
+      "id": "shanghai-lan-xin",
+      "language": "zh-Hans",
+      "name": {
+        "zh-Hans": "兰心餐厅（进贤路）",
+        "en": "Lan Xin (Jinxian Road)",
+        "ko": "란신 (진셴루)"
+      },
+      "city": {
+        "en": "Shanghai",
+        "ko": "상하이",
+        "zh-Hans": "上海",
+        "ru": "Шанхай",
+        "cs": "Šanghaj",
+        "pl": "Szanghaj",
+        "el": "Σαγκάη",
+        "tr": "Şanghay",
+        "es": "Shanghái",
+        "fr": "Shanghai",
+        "it": "Shanghai",
+        "pt-BR": "Xangai",
+        "de": "Shanghai",
+        "nl": "Shanghai",
+        "da": "Shanghai",
+        "nb": "Shanghai",
+        "sv": "Shanghai",
+        "fi": "Shanghai",
+        "ja": "上海",
+        "zh-Hant": "上海",
+        "th": "เซี่ยงไฮ้",
+        "vi": "Thượng Hải",
+        "id": "Shanghai"
+      },
+      "cuisine": {
+        "en": "Shanghainese home cooking (benbang cai)",
+        "ko": "상하이 가정식(번방차이)",
+        "zh-Hans": "本帮菜",
+        "ru": "Домашняя шанхайская кухня (бэньбан цай)",
+        "cs": "Šanghajská domácí kuchyně (pen-pang cchaj)",
+        "pl": "Szanghajska kuchnia domowa (benbang cai)",
+        "el": "Σπιτική κουζίνα της Σαγκάης (μπενμπάνγκ τσάι)",
+        "tr": "Şanghay ev yemekleri (benbang cai)",
+        "es": "Cocina casera de Shanghái (benbang cai)",
+        "fr": "Cuisine familiale shanghaïenne (benbang cai)",
+        "it": "Cucina casalinga di Shanghai (benbang cai)",
+        "pt-BR": "Comida caseira de Xangai (benbang cai)",
+        "de": "Shanghaier Hausmannskost (Benbang Cai)",
+        "nl": "Shanghainese huiskeuken (benbang cai)",
+        "da": "Shanghainesisk hjemmemad (benbang cai)",
+        "nb": "Shanghainesisk hjemmemat (benbang cai)",
+        "sv": "Shanghainesisk husmanskost (benbang cai)",
+        "fi": "Shanghailainen kotiruoka (benbang cai)",
+        "ja": "上海家庭料理（本幇菜）",
+        "zh-Hant": "本幫菜",
+        "th": "อาหารเซี่ยงไฮ้แบบบ้านๆ (เปิ่นปังไช่)",
+        "vi": "Món nhà kiểu Thượng Hải (bản bang thái)",
+        "id": "Masakan rumahan Shanghai (benbang cai)"
+      },
+      "symbol": "fork.knife",
+      "address": "上海市黄浦区进贤路130号",
+      "latitude": null,
+      "longitude": null,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 3.0,
+      "axes": {
+        "fat": 3.0
+      },
+      "confidence": "medium",
+      "eye": null,
+      "signature": {
+        "en": "Braised pork (hong shao rou)",
+        "ko": "훙사오러우",
+        "zh-Hans": "红烧肉",
+        "ru": "Хуншаожоу (тушёная свинина)",
+        "cs": "Dušené vepřové (chung-šao-žou)",
+        "pl": "Duszona wieprzowina (hong shao rou)",
+        "el": "Μαγειρευτό χοιρινό (χονγκ σάο ρου)",
+        "tr": "Hong shao rou (soslu domuz)",
+        "es": "Cerdo estofado (hong shao rou)",
+        "fr": "Porc braisé (hong shao rou)",
+        "it": "Maiale brasato (hong shao rou)",
+        "pt-BR": "Porco braseado (hong shao rou)",
+        "de": "Rotgeschmortes Schweinefleisch (Hong Shao Rou)",
+        "nl": "Gestoofd varkensvlees (hong shao rou)",
+        "da": "Braiseret svinekød (hong shao rou)",
+        "nb": "Braisert svinekjøtt (hong shao rou)",
+        "sv": "Bräserat fläsk (hong shao rou)",
+        "fi": "Haudutettu porsas (hong shao rou)",
+        "ja": "紅焼肉",
+        "zh-Hant": "紅燒肉",
+        "th": "หงเซาโร่ว (หมูตุ๋นซีอิ๊ว)",
+        "vi": "Thịt kho kiểu Thượng Hải (hồng thiêu nhục)",
+        "id": "Hong shao rou (babi masak kecap)"
+      },
+      "notes": {
+        "en": [
+          "The braised pork soaks up a sweet sauce.",
+          "It tastes rich without being too greasy.",
+          "The duck braised in brown sauce and the yellow croaker in sweet vinegar sauce are good too."
+        ],
+        "ko": [
+          "훙사오러우(돼지고기 간장 조림)가 달콤한 양념을 흠뻑 머금었다.",
+          "맛은 진하지만 지나치게 기름지지 않다.",
+          "갈색 양념의 오리 조림과 달콤한 식초 소스를 쓴 조기 요리도 좋다."
+        ],
+        "zh-Hans": [
+          "红烧肉吸饱了甜口的酱汁。",
+          "味道浓郁，但不过分油腻。",
+          "酱鸭和糖醋小黄鱼也不错。"
+        ],
+        "ru": [
+          "Тушёная свинина пропитана сладким соусом.",
+          "Вкус насыщенный, но не слишком жирный.",
+          "Хороши и утка, тушённая в коричневом соусе, и жёлтый горбыль в сладком уксусном соусе."
+        ],
+        "cs": [
+          "Dušené vepřové nasákne sladkou omáčku.",
+          "Chutná sytě, ale ne příliš mastně.",
+          "Dobrá je i kachna dušená v hnědé omáčce a žlutá smuha ve sladké octové omáčce."
+        ],
+        "pl": [
+          "Duszona wieprzowina wchłania słodki sos.",
+          "Smak jest głęboki, ale nie za tłusty.",
+          "Dobre są też kaczka duszona w brązowym sosie i kulbin żółty w słodkim sosie octowym."
+        ],
+        "el": [
+          "Το μαγειρευτό χοιρινό ρουφά μια γλυκιά σάλτσα.",
+          "Η γεύση είναι πλούσια χωρίς να είναι υπερβολικά λιπαρή.",
+          "Καλά είναι και η πάπια μαγειρευτή σε καφέ σάλτσα και το κίτρινο μυλοκόπι σε γλυκιά σάλτσα ξιδιού."
+        ],
+        "tr": [
+          "Kızarmış domuz eti tatlı sosu iyice emiyor.",
+          "Tadı yoğun ama aşırı yağlı değil.",
+          "Kahverengi sosta pişmiş ördek ve tatlı sirke soslu sarı eşkina da güzel."
+        ],
+        "es": [
+          "El cerdo estofado absorbe una salsa dulce.",
+          "Es intenso sin resultar demasiado grasiento.",
+          "También están buenos el pato estofado en salsa oscura y la corvina amarilla en salsa de vinagre dulce."
+        ],
+        "fr": [
+          "Le porc braisé s'imprègne d'une sauce sucrée.",
+          "Le goût est riche sans être trop gras.",
+          "Le canard braisé en sauce brune et le tambour jaune à la sauce au vinaigre doux sont bons aussi."
+        ],
+        "it": [
+          "Il maiale brasato assorbe una salsa dolce.",
+          "Il sapore è ricco senza essere troppo unto.",
+          "Buoni anche l'anatra brasata in salsa scura e l'ombrina gialla in salsa di aceto dolce."
+        ],
+        "pt-BR": [
+          "O porco braseado absorve um molho adocicado.",
+          "É encorpado sem ficar gorduroso demais.",
+          "O pato braseado em molho escuro e a corvina-amarela em molho de vinagre doce também são bons."
+        ],
+        "de": [
+          "Das geschmorte Schweinefleisch saugt eine süße Sauce auf.",
+          "Es schmeckt kräftig, ohne zu fettig zu sein.",
+          "Gut sind auch die in brauner Sauce geschmorte Ente und der Gelbe Umberfisch in süßer Essigsauce."
+        ],
+        "nl": [
+          "Het gestoofde varkensvlees zuigt een zoete saus op.",
+          "Het smaakt rijk zonder te vet te zijn.",
+          "Ook de in bruine saus gestoofde eend en de gele ombervis in zoete azijnsaus zijn goed."
+        ],
+        "da": [
+          "Det braiserede svinekød suger en sød sauce til sig.",
+          "Det smager fyldigt uden at være for fedtet.",
+          "Anden braiseret i brun sauce og den gule ørnefisk i sød eddikesauce er også gode."
+        ],
+        "nb": [
+          "Det braiserte svinekjøttet suger til seg en søt saus.",
+          "Det smaker fyldig uten å være for fett.",
+          "Anden braisert i brun saus og den gule ørnefisken i søt eddiksaus er også gode."
+        ],
+        "sv": [
+          "Det bräserade fläsket suger upp en söt sås.",
+          "Det smakar fylligt utan att vara för flottigt.",
+          "Ankan bräserad i brun sås och den gula havsgösen i söt vinägersås är också goda."
+        ],
+        "fi": [
+          "Haudutettu porsas imee itseensä makean kastikkeen.",
+          "Maku on täyteläinen olematta liian rasvainen.",
+          "Hyviä ovat myös ruskeassa kastikkeessa haudutettu ankka ja keltainen rummukala makeassa etikkakastikkeessa."
+        ],
+        "ja": [
+          "豚の角煮（紅焼肉）は甘いタレをたっぷり吸っている。",
+          "味は濃厚だが、脂っこすぎない。",
+          "褐色のたれで煮た鴨と、甘酢だれのキグチもおいしい。"
+        ],
+        "zh-Hant": [
+          "紅燒肉吸飽了甜口的醬汁。",
+          "味道濃郁，但不過分油膩。",
+          "醬鴨和糖醋小黃魚也不錯。"
+        ],
+        "th": [
+          "หมูตุ๋นซีอิ๊วดูดซับซอสหวานไว้เต็มที่",
+          "รสเข้มข้นแต่ไม่เลี่ยนเกินไป",
+          "เป็ดตุ๋นซอสน้ำตาล และปลาจวดเหลืองราดซอสน้ำส้มสายชูหวานก็อร่อยเช่นกัน"
+        ],
+        "vi": [
+          "Thịt kho thấm đẫm nước sốt ngọt.",
+          "Vị đậm đà mà không quá ngấy.",
+          "Vịt kho nước sốt nâu và cá đù vàng sốt giấm ngọt cũng ngon."
+        ],
+        "id": [
+          "Babi masak kecap menyerap saus manisnya.",
+          "Rasanya kaya tanpa terlalu berminyak.",
+          "Bebek masak saus cokelat dan ikan gulama kuning saus cuka manis juga enak."
+        ]
+      },
+      "sources": [
+        "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+        "https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/lan-xin-jinxian-road"
+      ]
+    },
+    {
+      "id": "shanghai-yangzhou-fan-dian",
+      "language": "zh-Hans",
+      "name": {
+        "zh-Hans": "扬州饭店（福建中路）",
+        "en": "Yangzhou Fan Dian (Middle Fujian Road)",
+        "ko": "양저우판뎬 (푸젠중루)"
+      },
+      "city": {
+        "en": "Shanghai",
+        "ko": "상하이",
+        "zh-Hans": "上海",
+        "ru": "Шанхай",
+        "cs": "Šanghaj",
+        "pl": "Szanghaj",
+        "el": "Σαγκάη",
+        "tr": "Şanghay",
+        "es": "Shanghái",
+        "fr": "Shanghai",
+        "it": "Shanghai",
+        "pt-BR": "Xangai",
+        "de": "Shanghai",
+        "nl": "Shanghai",
+        "da": "Shanghai",
+        "nb": "Shanghai",
+        "sv": "Shanghai",
+        "fi": "Shanghai",
+        "ja": "上海",
+        "zh-Hant": "上海",
+        "th": "เซี่ยงไฮ้",
+        "vi": "Thượng Hải",
+        "id": "Shanghai"
+      },
+      "cuisine": {
+        "en": "Huaiyang cuisine",
+        "ko": "화이양 요리",
+        "zh-Hans": "淮扬菜",
+        "ru": "Кухня хуайян",
+        "cs": "Chuaj-jangská kuchyně",
+        "pl": "Kuchnia huaiyang",
+        "el": "Κουζίνα Χουάιγιανγκ",
+        "tr": "Huaiyang mutfağı",
+        "es": "Cocina huaiyang",
+        "fr": "Cuisine huaiyang",
+        "it": "Cucina huaiyang",
+        "pt-BR": "Culinária huaiyang",
+        "de": "Huaiyang-Küche",
+        "nl": "Huaiyang-keuken",
+        "da": "Huaiyang-køkken",
+        "nb": "Huaiyang-kjøkken",
+        "sv": "Huaiyang-köket",
+        "fi": "Huaiyang-keittiö",
+        "ja": "淮揚料理",
+        "zh-Hant": "淮揚菜",
+        "th": "อาหารหวยหยาง",
+        "vi": "Ẩm thực Hoài Dương",
+        "id": "Masakan Huaiyang"
+      },
+      "symbol": "fork.knife",
+      "address": "上海市黄浦区福建中路345号",
+      "latitude": 31.2380897,
+      "longitude": 121.4756255,
+      "family": "basic",
+      "depth": 2.5,
+      "kick": 1.5,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "harmony",
+      "signature": {
+        "en": "Stewed dried tofu shreds in chicken soup",
+        "ko": "다주간쓰(닭 육수 두부채 조림)",
+        "zh-Hans": "大煮干丝",
+        "ru": "Соломка сушёного тофу, тушённая в курином бульоне",
+        "cs": "Nudličky sušeného tofu dušené v kuřecím vývaru",
+        "pl": "Paski suszonego tofu duszone w rosole",
+        "el": "Λωρίδες αποξηραμένου τόφου σιγομαγειρεμένες σε κοτόζωμο",
+        "tr": "Tavuk suyunda pişmiş kuru tofu şeritleri",
+        "es": "Tiras de tofu seco guisadas en caldo de pollo",
+        "fr": "Lamelles de tofu séché mijotées au bouillon de poulet",
+        "it": "Striscioline di tofu secco stufate in brodo di pollo",
+        "pt-BR": "Tiras de tofu seco cozidas em caldo de frango",
+        "de": "Geschmorte Trockentofu-Streifen in Hühnerbrühe",
+        "nl": "Gestoofde reepjes gedroogde tofu in kippenbouillon",
+        "da": "Strimler af tørret tofu simret i hønsesuppe",
+        "nb": "Strimler av tørket tofu småkokt i kyllingkraft",
+        "sv": "Strimlor av torkad tofu sjudade i kycklingbuljong",
+        "fi": "Kanaliemessä haudutetut kuivatun tofun suikaleet",
+        "ja": "大煮干絲（干し豆腐の鶏スープ煮）",
+        "zh-Hant": "大煮乾絲",
+        "th": "ต้าจู่กานซือ (เต้าหู้แห้งเส้นในน้ำซุปไก่)",
+        "vi": "Đại chử can ty (đậu phụ khô sợi hầm nước gà)",
+        "id": "Da zhu gan si (tahu kering suwir dalam kaldu ayam)"
+      },
+      "notes": {
+        "en": [
+          "Thinly sliced dried tofu melds into chicken soup.",
+          "Its aroma is what stays with diners.",
+          "Overall the cooking is authentically Huaiyang in flavour and finely made."
+        ],
+        "ko": [
+          "얇게 썬 말린 두부가 닭 육수에 고루 어우러진다.",
+          "이 요리는 무엇보다 향이 인상적이다.",
+          "전체로는 정통 화이양 요리의 맛이고, 만듦새가 꼼꼼하다."
+        ],
+        "zh-Hans": [
+          "切得细细的干丝与鸡汤融为一体。",
+          "这道菜最让人印象深刻的是香气。",
+          "整体是正宗的淮扬风味，做工精细。"
+        ],
+        "ru": [
+          "Тонко нарезанный сушёный тофу сливается с куриным бульоном.",
+          "Больше всего запоминается аромат.",
+          "В целом это подлинный вкус кухни хуайян и тонкая работа."
+        ],
+        "cs": [
+          "Na tenko krájené sušené tofu splyne s kuřecím vývarem.",
+          "Nejvíc utkví v paměti vůně.",
+          "Celkově má kuchyně autentickou chuaj-jangskou chuť a jemné zpracování."
+        ],
+        "pl": [
+          "Cienko krojone suszone tofu łączy się z rosołem.",
+          "Najbardziej zapada w pamięć aromat.",
+          "Całość ma autentyczny smak kuchni huaiyang i jest starannie przyrządzona."
+        ],
+        "el": [
+          "Το λεπτοκομμένο αποξηραμένο τόφου δένει με τον κοτόζωμο.",
+          "Αυτό που μένει είναι το άρωμά του.",
+          "Συνολικά η κουζίνα έχει αυθεντική γεύση Χουάιγιανγκ και προσεγμένη εκτέλεση."
+        ],
+        "tr": [
+          "İnce dilimlenmiş kuru tofu tavuk suyuyla bütünleşiyor.",
+          "Akılda en çok kokusu kalıyor.",
+          "Genel olarak yemekler özgün Huaiyang lezzetinde ve özenle hazırlanmış."
+        ],
+        "es": [
+          "El tofu seco en láminas se funde con el caldo de pollo.",
+          "Lo que más se recuerda es su aroma.",
+          "En conjunto, la cocina tiene un auténtico sabor huaiyang y una elaboración cuidada."
+        ],
+        "fr": [
+          "Le tofu séché émincé se fond dans le bouillon de poulet.",
+          "C'est son arôme qui marque les convives.",
+          "Dans l'ensemble, la cuisine a un goût huaiyang authentique et une exécution soignée."
+        ],
+        "it": [
+          "Il tofu secco affettato si fonde con il brodo di pollo.",
+          "È il profumo a restare impresso.",
+          "Nel complesso la cucina ha un autentico gusto huaiyang ed è preparata con cura."
+        ],
+        "pt-BR": [
+          "O tofu seco fatiado se funde ao caldo de frango.",
+          "O que fica na memória é o aroma.",
+          "No conjunto, a cozinha tem sabor huaiyang autêntico e preparo caprichado."
+        ],
+        "de": [
+          "Fein geschnittener Trockentofu verbindet sich mit Hühnerbrühe.",
+          "Vor allem das Aroma bleibt in Erinnerung.",
+          "Insgesamt schmeckt die Küche authentisch nach Huaiyang und ist fein gearbeitet."
+        ],
+        "nl": [
+          "Dun gesneden gedroogde tofu gaat op in kippenbouillon.",
+          "Vooral het aroma blijft hangen.",
+          "Over het geheel smaakt de keuken authentiek Huaiyang en is ze verfijnd bereid."
+        ],
+        "da": [
+          "Tyndt skåret tørret tofu smelter sammen med hønsesuppe.",
+          "Det er duften, der bliver hængende.",
+          "Samlet set smager køkkenet autentisk af Huaiyang og er fint udført."
+        ],
+        "nb": [
+          "Tynt skåret tørket tofu smelter sammen med kyllingkraft.",
+          "Det er duften som blir sittende.",
+          "Samlet sett smaker maten autentisk Huaiyang og er fint tilberedt."
+        ],
+        "sv": [
+          "Tunt skivad torkad tofu smälter samman med kycklingbuljong.",
+          "Det är doften som stannar kvar.",
+          "Som helhet smakar köket äkta Huaiyang och är fint tillagat."
+        ],
+        "fi": [
+          "Ohueksi leikattu kuivattu tofu sulautuu kanaliemeen.",
+          "Mieleen jää ennen kaikkea tuoksu.",
+          "Kokonaisuutena ruoka maistuu aidolta Huaiyangilta ja on huolella tehtyä."
+        ],
+        "ja": [
+          "細切りの干し豆腐が鶏スープにしっくりなじむ。",
+          "この料理は何より香りが印象に残る。",
+          "全体に本場の淮揚料理の味で、仕事が細やか。"
+        ],
+        "zh-Hant": [
+          "切得細細的乾絲與雞湯融為一體。",
+          "這道菜最讓人印象深刻的是香氣。",
+          "整體是正宗的淮揚風味，做工精細。"
+        ],
+        "th": [
+          "เต้าหู้แห้งหั่นบางกลมกลืนกับน้ำซุปไก่",
+          "จุดเด่นที่สุดคือกลิ่นหอม",
+          "โดยรวมเป็นรสหวยหยางแท้ ๆ และทำอย่างประณีต"
+        ],
+        "vi": [
+          "Đậu phụ khô thái mỏng hòa quyện vào nước dùng gà.",
+          "Điều đọng lại nhất là mùi thơm.",
+          "Nhìn chung món ăn đúng vị Hoài Dương và được làm tỉ mỉ."
+        ],
+        "id": [
+          "Tahu kering iris tipis menyatu dengan kaldu ayam.",
+          "Yang paling membekas adalah aromanya.",
+          "Secara keseluruhan rasanya khas Huaiyang asli dan pengerjaannya halus."
+        ]
+      },
+      "sources": [
+        "https://english.shanghai.gov.cn/en-Restaurants/20240614/7b5bcc20630c427f9414e72714bece10.html",
+        "https://guide.michelin.com/sg/zh_CN/shanghai-municipality/shanghai/restaurant/yangzhou-fan-dian-huangpu"
       ]
     }
   ]

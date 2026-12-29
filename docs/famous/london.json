@@ -1,7 +1,7 @@
 {
   "city": "london",
   "country": "GB",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 51.5074,
     "longitude": -0.1278
@@ -1083,7 +1083,9 @@
       "sources": [
         "https://www.theinfatuation.com/london/reviews/quality-chop-house",
         "https://www.thegoodfoodguide.co.uk/best-of/classic-london-restaurants"
-      ]
+      ],
+      "latitude": 51.524746,
+      "longitude": -0.110055
     },
     {
       "id": "london-the-river-cafe",
@@ -1729,6 +1731,887 @@
       "sources": [
         "https://www.theinfatuation.com/london/reviews/maison-bertaux",
         "https://www.timeout.com/london/restaurants/maison-bertaux"
+      ]
+    },
+    {
+      "id": "london-bar-italia",
+      "language": "en",
+      "name": {
+        "en": "Bar Italia",
+        "ko": "바 이탈리아"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던",
+        "ru": "Лондон",
+        "cs": "Londýn",
+        "pl": "Londyn",
+        "el": "Λονδίνο",
+        "tr": "Londra",
+        "es": "Londres",
+        "fr": "Londres",
+        "it": "Londra",
+        "pt-BR": "Londres",
+        "de": "London",
+        "nl": "Londen",
+        "da": "London",
+        "nb": "London",
+        "sv": "London",
+        "fi": "Lontoo",
+        "ja": "ロンドン",
+        "zh-Hans": "伦敦",
+        "zh-Hant": "倫敦",
+        "th": "ลอนดอน",
+        "vi": "London",
+        "id": "London"
+      },
+      "cuisine": {
+        "ko": "이탈리아식 카페",
+        "en": "Italian café",
+        "ja": "イタリアンカフェ",
+        "zh-Hans": "意式咖啡馆",
+        "zh-Hant": "義式咖啡館",
+        "th": "คาเฟ่อิตาเลียน",
+        "vi": "Quán cà phê Ý",
+        "id": "Kafe Italia",
+        "es": "Café italiano",
+        "fr": "Café italien",
+        "it": "Caffè italiano",
+        "pt-BR": "Café italiano",
+        "de": "Italienisches Café",
+        "ru": "Итальянское кафе",
+        "cs": "Italská kavárna",
+        "pl": "Włoska kawiarnia",
+        "el": "Ιταλικό καφέ",
+        "tr": "İtalyan kafesi",
+        "nl": "Italiaans café",
+        "da": "Italiensk café",
+        "nb": "Italiensk kafé",
+        "sv": "Italienskt kafé",
+        "fi": "Italialainen kahvila"
+      },
+      "symbol": "cup.and.saucer.fill",
+      "address": "22 Frith St, London W1D 4RF",
+      "latitude": 51.513421,
+      "longitude": -0.1312352,
+      "family": "basic",
+      "depth": 3.0,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": null,
+      "notes": {
+        "ko": [
+          "커피는 뜨겁고 진하다.",
+          "에스프레소는 양이 아주 짧고 매끄러우며, 끝에 쌉쌀함이 살짝 남는다.",
+          "알리오 스파게티는 단순하지만 마늘을 아끼지 않는다.",
+          "티라미수는 크리미하다."
+        ],
+        "en": [
+          "The coffee is hot and strong.",
+          "The espresso is very short and smooth, with a hint of bitterness in the aftertaste.",
+          "The spaghetti aglio is simple but heavy on garlic.",
+          "The tiramisu is creamy."
+        ],
+        "ja": [
+          "コーヒーは熱くて濃い。",
+          "エスプレッソはごく少量でなめらか、後味にほのかな苦みが残る。",
+          "スパゲッティ・アーリオはシンプルだが、にんにくがたっぷり。",
+          "ティラミスはクリーミーだ。"
+        ],
+        "zh-Hans": [
+          "咖啡又烫又浓。",
+          "浓缩咖啡量少而顺滑，余味带一丝苦。",
+          "蒜香意面很简单，但大蒜放得很多。",
+          "提拉米苏口感绵滑。"
+        ],
+        "zh-Hant": [
+          "咖啡又燙又濃。",
+          "濃縮咖啡量少而順滑，餘味帶一絲苦。",
+          "蒜香義大利麵很簡單，但大蒜放得很多。",
+          "提拉米蘇口感綿滑。"
+        ],
+        "th": [
+          "กาแฟร้อนและเข้ม",
+          "เอสเปรสโซช็อตสั้นมากและนุ่มลื่น ทิ้งรสขมจาง ๆ ไว้ตอนท้าย",
+          "สปาเกตตีอาลีโอเรียบง่ายแต่ใส่กระเทียมเยอะ",
+          "ทีรามิสุเนื้อครีมมี่"
+        ],
+        "vi": [
+          "Cà phê nóng và đậm.",
+          "Espresso rất ngắn và mượt, hậu vị thoáng chút đắng.",
+          "Mì spaghetti aglio đơn giản nhưng nhiều tỏi.",
+          "Bánh tiramisu béo mịn."
+        ],
+        "id": [
+          "Kopinya panas dan kuat.",
+          "Espresonya sangat pendek dan halus, dengan sedikit pahit di akhir.",
+          "Spageti aglio-nya sederhana tetapi banyak bawang putih.",
+          "Tiramisunya creamy."
+        ],
+        "es": [
+          "El café es caliente y fuerte.",
+          "El espresso es muy corto y suave, con un toque amargo al final.",
+          "Los espaguetis al ajo son sencillos pero muy cargados de ajo.",
+          "El tiramisú es cremoso."
+        ],
+        "fr": [
+          "Le café est chaud et corsé.",
+          "L'expresso est très court et velouté, avec une pointe d'amertume en fin de bouche.",
+          "Les spaghetti aglio sont simples mais très aillés.",
+          "Le tiramisu est crémeux."
+        ],
+        "it": [
+          "Il caffè è caldo e forte.",
+          "L'espresso è molto corto e morbido, con una punta di amaro nel retrogusto.",
+          "Gli spaghetti aglio sono semplici ma carichi d'aglio.",
+          "Il tiramisù è cremoso."
+        ],
+        "pt-BR": [
+          "O café é quente e forte.",
+          "O espresso é bem curto e macio, com um leve amargor no fim.",
+          "O espaguete aglio é simples, mas leva muito alho.",
+          "O tiramisù é cremoso."
+        ],
+        "de": [
+          "Der Kaffee ist heiß und stark.",
+          "Der Espresso ist sehr kurz und weich, mit einem Hauch Bitterkeit im Nachgeschmack.",
+          "Die Spaghetti aglio sind schlicht, aber knoblauchlastig.",
+          "Das Tiramisu ist cremig."
+        ],
+        "ru": [
+          "Кофе горячий и крепкий.",
+          "Эспрессо очень короткий и мягкий, с лёгкой горчинкой в послевкусии.",
+          "Спагетти с чесноком простые, но чеснока не жалеют.",
+          "Тирамису кремовое."
+        ],
+        "cs": [
+          "Káva je horká a silná.",
+          "Espresso je velmi krátké a hladké, s náznakem hořkosti v dochuti.",
+          "Špagety aglio jsou jednoduché, ale s hodně česneku.",
+          "Tiramisu je krémové."
+        ],
+        "pl": [
+          "Kawa jest gorąca i mocna.",
+          "Espresso jest bardzo krótkie i gładkie, z nutą goryczy w posmaku.",
+          "Spaghetti aglio są proste, ale z dużą ilością czosnku.",
+          "Tiramisu jest kremowe."
+        ],
+        "el": [
+          "Ο καφές είναι καυτός και δυνατός.",
+          "Ο εσπρέσο είναι πολύ κοντός και απαλός, με μια υποψία πίκρας στην επίγευση.",
+          "Τα σπαγγέτι αλιο είναι απλά αλλά με πολύ σκόρδο.",
+          "Το τιραμισού είναι κρεμώδες."
+        ],
+        "tr": [
+          "Kahve sıcak ve sert.",
+          "Espresso çok kısa ve yumuşaktır, sonunda hafif bir acılık bırakır.",
+          "Sarımsaklı spagetti sade ama bol sarımsaklı.",
+          "Tiramisu kremamsı."
+        ],
+        "nl": [
+          "De koffie is heet en sterk.",
+          "De espresso is heel kort en zacht, met een vleugje bitterheid in de afdronk.",
+          "De spaghetti aglio is eenvoudig maar rijk aan knoflook.",
+          "De tiramisu is romig."
+        ],
+        "da": [
+          "Kaffen er varm og stærk.",
+          "Espressoen er meget kort og blød med et strejf af bitterhed i eftersmagen.",
+          "Spaghetti aglio er enkel, men med masser af hvidløg.",
+          "Tiramisuen er cremet."
+        ],
+        "nb": [
+          "Kaffen er varm og sterk.",
+          "Espressoen er svært kort og myk, med et hint av bitterhet i ettersmaken.",
+          "Spaghetti aglio er enkel, men med mye hvitløk.",
+          "Tiramisuen er kremet."
+        ],
+        "sv": [
+          "Kaffet är varmt och starkt.",
+          "Espresson är mycket kort och len, med en aning beska i eftersmaken.",
+          "Spaghetti aglio är enkel men med mycket vitlök.",
+          "Tiramisun är krämig."
+        ],
+        "fi": [
+          "Kahvi on kuumaa ja vahvaa.",
+          "Espresso on hyvin lyhyt ja pehmeä, ja jälkimaussa on häivähdys kitkeryyttä.",
+          "Spaghetti aglio on yksinkertainen mutta runsaan valkosipulinen.",
+          "Tiramisu on kermaista."
+        ]
+      },
+      "signature": {
+        "ko": "에스프레소 커피",
+        "en": "Espresso coffee",
+        "ja": "エスプレッソ",
+        "zh-Hans": "意式浓缩咖啡",
+        "zh-Hant": "義式濃縮咖啡",
+        "th": "กาแฟเอสเปรสโซ",
+        "vi": "Cà phê espresso",
+        "id": "Kopi espreso",
+        "es": "Café espresso",
+        "fr": "Café expresso",
+        "it": "Caffè espresso",
+        "pt-BR": "Café espresso",
+        "de": "Espresso",
+        "ru": "Эспрессо",
+        "cs": "Espresso",
+        "pl": "Espresso",
+        "el": "Εσπρέσο",
+        "tr": "Espresso",
+        "nl": "Espresso",
+        "da": "Espresso",
+        "nb": "Espresso",
+        "sv": "Espresso",
+        "fi": "Espresso"
+      },
+      "sources": [
+        "https://www.theinfatuation.com/london/reviews/bar-italia",
+        "https://www.timeout.com/london/restaurants/bar-italia",
+        "https://www.brian-coffee-spot.com/2012/10/11/bar-italia"
+      ]
+    },
+    {
+      "id": "london-beigel-bake",
+      "language": "en",
+      "name": {
+        "en": "Beigel Bake",
+        "ko": "베이글 베이크"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던",
+        "ru": "Лондон",
+        "cs": "Londýn",
+        "pl": "Londyn",
+        "el": "Λονδίνο",
+        "tr": "Londra",
+        "es": "Londres",
+        "fr": "Londres",
+        "it": "Londra",
+        "pt-BR": "Londres",
+        "de": "London",
+        "nl": "Londen",
+        "da": "London",
+        "nb": "London",
+        "sv": "London",
+        "fi": "Lontoo",
+        "ja": "ロンドン",
+        "zh-Hans": "伦敦",
+        "zh-Hant": "倫敦",
+        "th": "ลอนดอน",
+        "vi": "London",
+        "id": "London"
+      },
+      "cuisine": {
+        "ko": "유대식 베이글 빵집",
+        "en": "Jewish beigel bakery",
+        "ja": "ユダヤ系ベーグル店",
+        "zh-Hans": "犹太贝果面包房",
+        "zh-Hant": "猶太貝果麵包店",
+        "th": "ร้านเบเกิลแบบยิว",
+        "vi": "Tiệm bánh bagel Do Thái",
+        "id": "Toko roti bagel Yahudi",
+        "es": "Panadería judía de bagels",
+        "fr": "Boulangerie juive de bagels",
+        "it": "Panificio ebraico di bagel",
+        "pt-BR": "Padaria judaica de bagels",
+        "de": "Jüdische Bagel-Bäckerei",
+        "ru": "Еврейская пекарня бейглов",
+        "cs": "Židovské pekařství s bagely",
+        "pl": "Żydowska piekarnia z bajglami",
+        "el": "Εβραϊκός φούρνος με μπέιγκελ",
+        "tr": "Yahudi usulü bagel fırını",
+        "nl": "Joodse bagelbakkerij",
+        "da": "Jødisk bagelbageri",
+        "nb": "Jødisk bagelbakeri",
+        "sv": "Judiskt bagelbageri",
+        "fi": "Juutalainen bagelleipomo"
+      },
+      "symbol": "takeoutbag.and.cup.and.straw.fill",
+      "address": "159 Brick Lane, London E1 6SB",
+      "latitude": 51.5245116,
+      "longitude": -0.0717527,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 3.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "솔트 비프 베이글",
+        "en": "Salt beef beigel",
+        "ja": "ソルトビーフのベーグル",
+        "zh-Hans": "咸牛肉贝果",
+        "zh-Hant": "鹹牛肉貝果",
+        "th": "เบเกิลเนื้อเค็มซอลต์บีฟ",
+        "vi": "Bagel kẹp bò muối",
+        "id": "Bagel daging sapi asin",
+        "es": "Bagel de ternera en salmuera",
+        "fr": "Bagel au bœuf salé",
+        "it": "Bagel con manzo salato",
+        "pt-BR": "Bagel de carne salgada",
+        "de": "Bagel mit gepökeltem Rindfleisch",
+        "ru": "Бейгл с солёной говядиной",
+        "cs": "Bagel s nakládaným hovězím",
+        "pl": "Bajgiel z peklowaną wołowiną",
+        "el": "Μπέιγκελ με παστό μοσχάρι",
+        "tr": "Tuzlanmış dana etli bagel",
+        "nl": "Bagel met pekelvlees",
+        "da": "Bagel med saltet oksekød",
+        "nb": "Bagel med saltet storfekjøtt",
+        "sv": "Bagel med salt nötkött",
+        "fi": "Suolalihabageli"
+      },
+      "notes": {
+        "ko": [
+          "베이글은 겉이 노릇하고 쫄깃하다.",
+          "솔트 비프는 분홍빛 결대로 부드럽게 찢어진다.",
+          "머스터드를 듬뿍 바르고 새콤한 오이 피클을 얹는다."
+        ],
+        "en": [
+          "The beigels are golden-crusted and chewy.",
+          "The salt beef pulls away in soft pink strands.",
+          "It is slathered in mustard and topped with a tangy gherkin."
+        ],
+        "ja": [
+          "ベーグルは表面がこんがりとして、もっちりしている。",
+          "ソルトビーフは、やわらかなピンク色の繊維にほぐれる。",
+          "マスタードをたっぷり塗り、酸味のあるピクルスをのせる。"
+        ],
+        "zh-Hans": [
+          "贝果外皮金黄，口感有嚼劲。",
+          "咸牛肉一扯就散成柔软的粉色肉丝。",
+          "抹上厚厚的芥末，再放酸爽的腌黄瓜。"
+        ],
+        "zh-Hant": [
+          "貝果外皮金黃，口感有嚼勁。",
+          "鹹牛肉一扯就散成柔軟的粉色肉絲。",
+          "抹上厚厚的芥末，再放酸爽的醃黃瓜。"
+        ],
+        "th": [
+          "เบเกิลผิวสีทองและเหนียวนุ่ม",
+          "เนื้อซอลต์บีฟฉีกออกเป็นเส้นนุ่มสีชมพู",
+          "ทามัสตาร์ดหนา ๆ และวางแตงกวาดองรสเปรี้ยวด้านบน"
+        ],
+        "vi": [
+          "Bánh bagel vỏ vàng ruộm và dai.",
+          "Thịt bò muối tơi ra thành từng thớ hồng mềm.",
+          "Bánh phết đẫm mù tạt, bên trên là dưa chuột muối chua."
+        ],
+        "id": [
+          "Bagelnya berkulit keemasan dan kenyal.",
+          "Daging sapi asinnya terurai menjadi serat merah muda yang lembut.",
+          "Diolesi mustar tebal dan diberi acar mentimun yang asam segar."
+        ],
+        "es": [
+          "Los bagels tienen la corteza dorada y son correosos al morder.",
+          "La ternera en salmuera se deshace en hebras rosadas y tiernas.",
+          "Lleva mostaza en abundancia y un pepinillo ácido encima."
+        ],
+        "fr": [
+          "Les bagels ont une croûte dorée et une mie bien élastique.",
+          "Le bœuf salé se défait en filaments roses et tendres.",
+          "Il est généreusement tartiné de moutarde et coiffé d'un cornichon acidulé."
+        ],
+        "it": [
+          "I bagel hanno la crosta dorata e sono elastici al morso.",
+          "Il manzo salato si sfilaccia in fibre rosa e morbide.",
+          "È spalmato di abbondante senape e completato da un cetriolino acidulo."
+        ],
+        "pt-BR": [
+          "Os bagels têm casca dourada e são bem puxentos.",
+          "A carne salgada se desfaz em fios rosados e macios.",
+          "Leva bastante mostarda e um picles azedinho por cima."
+        ],
+        "de": [
+          "Die Bagels haben eine goldene Kruste und sind schön zäh.",
+          "Das Pökelfleisch zerfällt in weiche, rosa Fasern.",
+          "Dazu kommen reichlich Senf und eine säuerliche Gewürzgurke."
+        ],
+        "ru": [
+          "Бейглы с золотистой корочкой и тягучие.",
+          "Солёная говядина распадается на мягкие розовые волокна.",
+          "Его щедро мажут горчицей и кладут сверху кисловатый корнишон."
+        ],
+        "cs": [
+          "Bagely mají zlatavou kůrku a jsou vláčné na skus.",
+          "Nakládané hovězí se trhá na měkká růžová vlákna.",
+          "Bohatě se maže hořčicí a navrch patří nakyslá okurka."
+        ],
+        "pl": [
+          "Bajgle mają złocistą skórkę i są ciągnące.",
+          "Peklowana wołowina rozpada się na miękkie, różowe włókna.",
+          "Smaruje się go obficie musztardą i kładzie na wierzch kwaskowaty ogórek."
+        ],
+        "el": [
+          "Τα μπέιγκελ έχουν χρυσαφένια κρούστα και είναι μαστιχωτά.",
+          "Το παστό μοσχάρι ξεκολλά σε μαλακές ροζ ίνες.",
+          "Αλείφεται με μπόλικη μουστάρδα και από πάνω μπαίνει ξινό αγγουράκι τουρσί."
+        ],
+        "tr": [
+          "Bagel'lar altın kabuklu ve çiğnemeliktir.",
+          "Tuzlanmış dana eti yumuşak, pembe lifler hâlinde ayrılır.",
+          "Bolca hardal sürülür, üzerine ekşi bir salatalık turşusu konur."
+        ],
+        "nl": [
+          "De bagels hebben een goudbruine korst en zijn lekker taai.",
+          "Het pekelvlees valt uiteen in zachte, roze draden.",
+          "Er gaat veel mosterd op en een friszure augurk."
+        ],
+        "da": [
+          "Bagelsene har gylden skorpe og er seje.",
+          "Det saltede oksekød falder fra hinanden i bløde, lyserøde trevler.",
+          "Den smøres med rigeligt sennep og toppes med en syrlig agurk."
+        ],
+        "nb": [
+          "Bagelsene har gyllen skorpe og er seige.",
+          "Det saltede storfekjøttet faller fra hverandre i myke, rosa trevler.",
+          "Den smøres med rikelig sennep og toppes med en syrlig sylteagurk."
+        ],
+        "sv": [
+          "Baglarna har gyllene skorpa och är sega.",
+          "Det salta nötköttet faller isär i mjuka, rosa trådar.",
+          "Den breds med rikligt med senap och toppas med en syrlig gurka."
+        ],
+        "fi": [
+          "Bageleissa on kullanruskea kuori ja sitkeä purutuntuma.",
+          "Suolaliha irtoaa pehmeinä, vaaleanpunaisina säikeinä.",
+          "Väliin tulee reilusti sinappia ja päälle kirpeä suolakurkku."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/london/reviews/beigel-bake",
+        "https://www.timeout.com/london/restaurants/brick-lane-beigel-bake"
+      ]
+    },
+    {
+      "id": "london-regency-cafe",
+      "language": "en",
+      "name": {
+        "en": "Regency Café",
+        "ko": "리젠시 카페"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던",
+        "ru": "Лондон",
+        "cs": "Londýn",
+        "pl": "Londyn",
+        "el": "Λονδίνο",
+        "tr": "Londra",
+        "es": "Londres",
+        "fr": "Londres",
+        "it": "Londra",
+        "pt-BR": "Londres",
+        "de": "London",
+        "nl": "Londen",
+        "da": "London",
+        "nb": "London",
+        "sv": "London",
+        "fi": "Lontoo",
+        "ja": "ロンドン",
+        "zh-Hans": "伦敦",
+        "zh-Hant": "倫敦",
+        "th": "ลอนดอน",
+        "vi": "London",
+        "id": "London"
+      },
+      "cuisine": {
+        "ko": "영국식 카프(아침 식사)",
+        "en": "British caff (breakfast)",
+        "ja": "英国式カフ（朝食）",
+        "zh-Hans": "英式平价小馆（早餐）",
+        "zh-Hant": "英式平價小館（早餐）",
+        "th": "คาเฟ่อังกฤษแบบชาวบ้าน (อาหารเช้า)",
+        "vi": "Quán caff kiểu Anh (bữa sáng)",
+        "id": "Kafe rakyat Inggris (sarapan)",
+        "es": "Cafetería popular británica (desayunos)",
+        "fr": "Caff britannique (petit-déjeuner)",
+        "it": "Caff britannico (colazione)",
+        "pt-BR": "Lanchonete britânica (café da manhã)",
+        "de": "Britisches Caff (Frühstück)",
+        "ru": "Британское простое кафе (завтраки)",
+        "cs": "Britské lidové bistro (snídaně)",
+        "pl": "Brytyjski bar śniadaniowy",
+        "el": "Βρετανικό λαϊκό καφέ (πρωινό)",
+        "tr": "İngiliz esnaf kafesi (kahvaltı)",
+        "nl": "Britse caff (ontbijt)",
+        "da": "Britisk caff (morgenmad)",
+        "nb": "Britisk caff (frokost)",
+        "sv": "Brittiskt fik (frukost)",
+        "fi": "Brittiläinen kansankahvila (aamiainen)"
+      },
+      "symbol": "frying.pan.fill",
+      "address": "17-19 Regency Street, London SW1P 4BY",
+      "latitude": 51.494002,
+      "longitude": -0.1320948,
+      "family": "basic",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": null,
+      "signature": {
+        "ko": "영국식 아침 식사(프라이업)",
+        "en": "Full English breakfast (fry-up)",
+        "ja": "フル・イングリッシュ・ブレックファスト",
+        "zh-Hans": "全套英式早餐",
+        "zh-Hant": "全套英式早餐",
+        "th": "อาหารเช้าแบบอังกฤษชุดใหญ่",
+        "vi": "Bữa sáng kiểu Anh đầy đủ",
+        "id": "Sarapan Inggris lengkap",
+        "es": "Desayuno inglés completo",
+        "fr": "Petit-déjeuner anglais complet",
+        "it": "Colazione all'inglese completa",
+        "pt-BR": "Café da manhã inglês completo",
+        "de": "Englisches Frühstück",
+        "ru": "Полный английский завтрак",
+        "cs": "Anglická snídaně",
+        "pl": "Pełne angielskie śniadanie",
+        "el": "Πλήρες αγγλικό πρωινό",
+        "tr": "Tam İngiliz kahvaltısı",
+        "nl": "Volledig Engels ontbijt",
+        "da": "Fuld engelsk morgenmad",
+        "nb": "Full engelsk frokost",
+        "sv": "Full engelsk frukost",
+        "fi": "Täysi englantilainen aamiainen"
+      },
+      "notes": {
+        "ko": [
+          "아침 세트의 달걀은 노른자가 흐르고 베이컨은 바삭하다.",
+          "스테이크 파이는 두꺼운 페이스트리 속에 토마토 맛 소스로 익힌 부드러운 고기가 들었다.",
+          "머그잔에 주는 차는 타닌이 진하다."
+        ],
+        "en": [
+          "In the set breakfast the egg is runny and the bacon crisp.",
+          "The steak pie hides tender meat in a tomatoey sauce under thick pastry.",
+          "Tea comes in mugs and is rich in tannin."
+        ],
+        "ja": [
+          "朝食セットの卵は黄身がとろりとして、ベーコンはカリカリだ。",
+          "ステーキパイは、厚い生地の中にトマト風味のソースをまとったやわらかな肉が入っている。",
+          "マグで出る紅茶はタンニンが濃い。"
+        ],
+        "zh-Hans": [
+          "早餐套餐里的鸡蛋是流心的，培根酥脆。",
+          "牛排派厚厚的酥皮下，是番茄味酱汁里的软嫩牛肉。",
+          "用马克杯装的红茶单宁很重。"
+        ],
+        "zh-Hant": [
+          "早餐套餐裡的雞蛋是流心的，培根酥脆。",
+          "牛排派厚厚的酥皮下，是番茄味醬汁裡的軟嫩牛肉。",
+          "用馬克杯裝的紅茶單寧很重。"
+        ],
+        "th": [
+          "ชุดอาหารเช้ามีไข่แดงเยิ้มและเบคอนกรอบ",
+          "พายสเต๊กแป้งหนา ข้างในเป็นเนื้อนุ่มในซอสรสมะเขือเทศ",
+          "ชาเสิร์ฟในแก้วมัก รสฝาดแทนนินเข้ม"
+        ],
+        "vi": [
+          "Trong suất ăn sáng, trứng còn lòng đào và thịt xông khói giòn.",
+          "Bánh nướng nhân bò có lớp vỏ dày, bên trong là thịt mềm trong sốt vị cà chua.",
+          "Trà rót trong cốc to, đậm vị chát tannin."
+        ],
+        "id": [
+          "Dalam paket sarapan, telurnya setengah cair dan bakonnya renyah.",
+          "Pai steiknya berkulit tebal, berisi daging empuk dalam saus bercita rasa tomat.",
+          "Tehnya disajikan dalam mug dan kaya tanin."
+        ],
+        "es": [
+          "En el desayuno fijo, el huevo queda líquido y el beicon crujiente.",
+          "El pastel de carne esconde carne tierna en salsa de tomate bajo una masa gruesa.",
+          "El té se sirve en taza grande y tiene mucho tanino."
+        ],
+        "fr": [
+          "Dans la formule petit-déjeuner, l'œuf est coulant et le bacon croustillant.",
+          "La tourte au bœuf cache, sous une pâte épaisse, une viande tendre dans une sauce tomatée.",
+          "Le thé, servi en mug, est riche en tanins."
+        ],
+        "it": [
+          "Nella colazione fissa l'uovo è morbido e il bacon croccante.",
+          "Il pasticcio di manzo nasconde, sotto una pasta spessa, carne tenera in una salsa al pomodoro.",
+          "Il tè, servito in tazza grande, è ricco di tannini."
+        ],
+        "pt-BR": [
+          "No combo de café da manhã, o ovo vem com gema mole e o bacon, crocante.",
+          "A torta de carne esconde, sob a massa grossa, carne macia em molho com tomate.",
+          "O chá vem em caneca e é rico em taninos."
+        ],
+        "de": [
+          "Beim Frühstücksgedeck ist das Ei weich und der Speck knusprig.",
+          "In der Steak Pie steckt unter dickem Teig zartes Fleisch in tomatiger Sauce.",
+          "Der Tee kommt im Becher und ist reich an Gerbstoffen."
+        ],
+        "ru": [
+          "В наборе для завтрака желток жидкий, а бекон хрустящий.",
+          "В пироге со стейком под толстым тестом — нежное мясо в томатном соусе.",
+          "Чай подают в кружках, он крепкий, с выраженными танинами."
+        ],
+        "cs": [
+          "Ve snídaňovém menu je vejce tekuté a slanina křupavá.",
+          "Steakový koláč skrývá pod silným těstem křehké maso v rajčatové omáčce.",
+          "Čaj se podává v hrncích a je bohatý na třísloviny."
+        ],
+        "pl": [
+          "W zestawie śniadaniowym jajko jest płynne, a bekon chrupiący.",
+          "Steak pie kryje pod grubym ciastem miękkie mięso w pomidorowym sosie.",
+          "Herbatę podaje się w kubkach; jest bogata w taniny."
+        ],
+        "el": [
+          "Στο σετ πρωινού το αυγό είναι ρευστό και το μπέικον τραγανό.",
+          "Η πίτα με μοσχάρι κρύβει κάτω από χοντρή ζύμη τρυφερό κρέας σε σάλτσα με ντομάτα.",
+          "Το τσάι σερβίρεται σε κούπα και είναι πλούσιο σε τανίνες."
+        ],
+        "tr": [
+          "Kahvaltı menüsünde yumurta akışkan, pastırma çıtırdır.",
+          "Etli turtada kalın hamurun altında domatesli sosta yumuşacık et vardır.",
+          "Çay kupada gelir ve taneni yoğundur."
+        ],
+        "nl": [
+          "In het ontbijtmenu is het ei zacht en de bacon knapperig.",
+          "De steak pie verbergt onder dik deeg mals vlees in een tomatige saus.",
+          "De thee komt in mokken en is rijk aan tannine."
+        ],
+        "da": [
+          "I morgenmadsmenuen er ægget blødt og baconen sprød.",
+          "Steak pie gemmer mørt kød i tomatsauce under en tyk dej.",
+          "Teen serveres i krus og er rig på tannin."
+        ],
+        "nb": [
+          "I frokostmenyen er egget rennende og baconet sprøtt.",
+          "Steak pie skjuler mørt kjøtt i tomatsaus under tykk deig.",
+          "Teen serveres i krus og er rik på tanniner."
+        ],
+        "sv": [
+          "I frukostmenyn är ägget rinnigt och baconet krispigt.",
+          "Pajen med biff döljer mört kött i tomatig sås under ett tjockt degtäcke.",
+          "Teet serveras i mugg och är rikt på tanniner."
+        ],
+        "fi": [
+          "Aamiaissetissä muna on valuva ja pekoni rapeaa.",
+          "Pihvipiirakassa on paksun taikinan alla mureaa lihaa tomaattisessa kastikkeessa.",
+          "Tee tarjoillaan mukissa, ja siinä on runsaasti tanniinia."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/london/reviews/regency-cafe",
+        "https://www.timeout.com/london/restaurants/regency-cafe",
+        "https://www.timeout.com/london/restaurants/londons-best-british-restaurants"
+      ]
+    },
+    {
+      "id": "london-wiltons",
+      "language": "en",
+      "name": {
+        "en": "Wiltons",
+        "ko": "윌턴스"
+      },
+      "city": {
+        "en": "London",
+        "ko": "런던",
+        "ru": "Лондон",
+        "cs": "Londýn",
+        "pl": "Londyn",
+        "el": "Λονδίνο",
+        "tr": "Londra",
+        "es": "Londres",
+        "fr": "Londres",
+        "it": "Londra",
+        "pt-BR": "Londres",
+        "de": "London",
+        "nl": "Londen",
+        "da": "London",
+        "nb": "London",
+        "sv": "London",
+        "fi": "Lontoo",
+        "ja": "ロンドン",
+        "zh-Hans": "伦敦",
+        "zh-Hant": "倫敦",
+        "th": "ลอนดอน",
+        "vi": "London",
+        "id": "London"
+      },
+      "cuisine": {
+        "ko": "영국식 해산물",
+        "en": "British seafood",
+        "ja": "英国式シーフード",
+        "zh-Hans": "英式海鲜",
+        "zh-Hant": "英式海鮮",
+        "th": "อาหารทะเลแบบอังกฤษ",
+        "vi": "Hải sản kiểu Anh",
+        "id": "Hidangan laut Inggris",
+        "es": "Marisco y pescado británicos",
+        "fr": "Poissons et fruits de mer à l'anglaise",
+        "it": "Pesce e frutti di mare all'inglese",
+        "pt-BR": "Frutos do mar à inglesa",
+        "de": "Britische Fischküche",
+        "ru": "Британские рыба и морепродукты",
+        "cs": "Britské ryby a mořské plody",
+        "pl": "Brytyjskie ryby i owoce morza",
+        "el": "Βρετανικά θαλασσινά",
+        "tr": "İngiliz usulü deniz ürünleri",
+        "nl": "Britse vis en zeevruchten",
+        "da": "Britisk fisk og skaldyr",
+        "nb": "Britisk fisk og sjømat",
+        "sv": "Brittisk fisk och skaldjur",
+        "fi": "Brittiläiset kala- ja äyriäisruoat"
+      },
+      "symbol": "fish.fill",
+      "address": "55 Jermyn Street, London SW1Y 6LX",
+      "latitude": 51.5076994,
+      "longitude": -0.1392041,
+      "family": "seafood",
+      "depth": 3.5,
+      "kick": 2.0,
+      "axes": {},
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "윌턴스 피시 파이",
+        "en": "Wiltons fish pie",
+        "ja": "ウィルトンズのフィッシュパイ",
+        "zh-Hans": "Wiltons 鱼肉派",
+        "zh-Hant": "Wiltons 魚肉派",
+        "th": "พายปลาวิลตันส์",
+        "vi": "Bánh nướng nhân cá Wiltons",
+        "id": "Pai ikan Wiltons",
+        "es": "Pastel de pescado Wiltons",
+        "fr": "Fish pie Wiltons (parmentier de poisson)",
+        "it": "Fish pie Wiltons (pasticcio di pesce)",
+        "pt-BR": "Torta de peixe Wiltons",
+        "de": "Wiltons Fish Pie (Fischauflauf)",
+        "ru": "Рыбный пирог Wiltons",
+        "cs": "Rybí koláč Wiltons",
+        "pl": "Zapiekanka rybna Wiltons",
+        "el": "Ψαρόπιτα με πουρέ Wiltons",
+        "tr": "Wiltons balık turtası",
+        "nl": "Wiltons-vispastei",
+        "da": "Wiltons fisketærte med mos",
+        "nb": "Wiltons fiskepai",
+        "sv": "Wiltons fiskpaj",
+        "fi": "Wiltons-kalapiirakka"
+      },
+      "notes": {
+        "ko": [
+          "피시 파이는 가장자리가 바삭한 매시트포테이토 아래 연어 · 대구 · 넙치 덩어리가 들었다.",
+          "두 번 구운 스틸턴 수플레는 치즈 맛이 아주 진하고, 겉은 바삭하며 속은 부드럽다.",
+          "넙치 구이는 신선하고 단순하며, 랍스터 테르미도르는 맛이 진하다."
+        ],
+        "en": [
+          "The fish pie sets crisp-edged mash over chunks of salmon, cod and halibut.",
+          "The twice-baked Stilton soufflé is intensely cheesy, crisp outside and soft inside.",
+          "The grilled halibut is fresh and simple, the lobster thermidor rich."
+        ],
+        "ja": [
+          "フィッシュパイは、縁がカリッとしたマッシュポテトの下にサーモン、タラ、オヒョウの塊が入る。",
+          "二度焼きのスティルトンのスフレはチーズの味がとても濃く、外はカリッと、中はやわらかい。",
+          "オヒョウのグリルは新鮮で簡素、ロブスター・テルミドールは濃厚だ。"
+        ],
+        "zh-Hans": [
+          "鱼肉派上是边缘酥脆的土豆泥，下面是大块三文鱼、鳕鱼和大比目鱼。",
+          "两次烘烤的斯蒂尔顿奶酪舒芙蕾奶酪味极浓，外脆内软。",
+          "烤大比目鱼新鲜简单，焗龙虾则味道浓郁。"
+        ],
+        "zh-Hant": [
+          "魚肉派上是邊緣酥脆的馬鈴薯泥，下面是大塊鮭魚、鱈魚和大比目魚。",
+          "兩次烘烤的斯蒂爾頓起司舒芙蕾起司味極濃，外脆內軟。",
+          "烤大比目魚新鮮簡單，焗龍蝦則味道濃郁。"
+        ],
+        "th": [
+          "พายปลามีมันบดขอบกรอบคลุมชิ้นแซลมอน ปลาค็อด และปลาฮาลิบัต",
+          "ซูเฟล่ชีสสติลตันอบสองรอบ รสชีสเข้มมาก ข้างนอกกรอบ ข้างในนุ่ม",
+          "ปลาฮาลิบัตย่างสดและเรียบง่าย ส่วนล็อบสเตอร์เทอร์มิดอร์เข้มข้น"
+        ],
+        "vi": [
+          "Bánh nhân cá có lớp khoai nghiền viền giòn phủ trên những miếng cá hồi, cá tuyết và cá bơn halibut.",
+          "Soufflé phô mai Stilton nướng hai lần đậm vị phô mai, ngoài giòn trong mềm.",
+          "Cá halibut nướng tươi và giản dị, còn tôm hùm thermidor thì béo đậm."
+        ],
+        "id": [
+          "Pai ikannya berupa kentang tumbuk bertepi renyah di atas potongan salmon, kod, dan halibut.",
+          "Soufflé Stilton yang dipanggang dua kali sangat kuat rasa kejunya, renyah di luar dan lembut di dalam.",
+          "Halibut panggangnya segar dan sederhana, sedangkan lobster thermidornya pekat."
+        ],
+        "es": [
+          "El pastel de pescado lleva puré de bordes crujientes sobre trozos de salmón, bacalao y halibut.",
+          "El suflé de Stilton horneado dos veces sabe intensamente a queso, crujiente por fuera y suave por dentro.",
+          "El halibut a la parrilla es fresco y sencillo; la langosta Thermidor, intensa."
+        ],
+        "fr": [
+          "Le fish pie cache, sous une purée aux bords croustillants, des morceaux de saumon, de cabillaud et de flétan.",
+          "Le soufflé au stilton cuit deux fois a un goût de fromage intense, croustillant dehors et moelleux dedans.",
+          "Le flétan grillé est frais et simple, le homard Thermidor riche."
+        ],
+        "it": [
+          "Il fish pie ha un purè dai bordi croccanti sopra pezzi di salmone, merluzzo e halibut.",
+          "Il soufflé allo Stilton cotto due volte sa intensamente di formaggio, croccante fuori e morbido dentro.",
+          "L'halibut alla griglia è fresco e semplice, l'astice alla Thermidor ricco."
+        ],
+        "pt-BR": [
+          "A torta de peixe traz purê de bordas crocantes sobre pedaços de salmão, bacalhau fresco e halibute.",
+          "O suflê de Stilton assado duas vezes tem sabor intenso de queijo, crocante por fora e macio por dentro.",
+          "O halibute grelhado é fresco e simples; a lagosta Thermidor, encorpada."
+        ],
+        "de": [
+          "Beim Fish Pie liegt Kartoffelpüree mit knusprigem Rand über Stücken von Lachs, Kabeljau und Heilbutt.",
+          "Das zweimal gebackene Stilton-Soufflé schmeckt intensiv nach Käse, außen knusprig, innen weich.",
+          "Der gegrillte Heilbutt ist frisch und schlicht, der Hummer Thermidor gehaltvoll."
+        ],
+        "ru": [
+          "В рыбном пироге под пюре с хрустящими краями — куски лосося, трески и палтуса.",
+          "Дважды запечённое суфле со стилтоном очень сырное, снаружи хрустящее, внутри мягкое.",
+          "Палтус на гриле свежий и простой, а лобстер «Термидор» — насыщенный."
+        ],
+        "cs": [
+          "Rybí koláč má bramborovou kaši s křupavými okraji na kouscích lososa, tresky a halibuta.",
+          "Dvakrát pečené suflé se stiltonem je silně sýrové, zvenku křupavé a uvnitř měkké.",
+          "Grilovaný halibut je svěží a jednoduchý, humr Thermidor sytý."
+        ],
+        "pl": [
+          "W zapiekance rybnej pod purée o chrupiących brzegach kryją się kawałki łososia, dorsza i halibuta.",
+          "Dwukrotnie pieczony suflet ze stiltonem jest mocno serowy, chrupiący z zewnątrz i miękki w środku.",
+          "Grillowany halibut jest świeży i prosty, homar Thermidor treściwy."
+        ],
+        "el": [
+          "Η ψαρόπιτα έχει πουρέ με τραγανές άκρες πάνω από κομμάτια σολομού, μπακαλιάρου και ιππόγλωσσου.",
+          "Το διπλοψημένο σουφλέ με στίλτον έχει έντονη γεύση τυριού, τραγανό έξω και μαλακό μέσα.",
+          "Ο ιππόγλωσσος στη σχάρα είναι φρέσκος και απλός, ο αστακός Θερμιδόρ πλούσιος."
+        ],
+        "tr": [
+          "Balık turtasında kenarları çıtır patates püresinin altında somon, morina ve halibut parçaları vardır.",
+          "İki kez pişirilmiş Stilton suflesi yoğun peynirlidir; dışı çıtır, içi yumuşaktır.",
+          "Izgara halibut taze ve sade, ıstakoz thermidor ise yoğundur."
+        ],
+        "nl": [
+          "De vispastei heeft puree met knapperige randjes op stukken zalm, kabeljauw en heilbot.",
+          "De twee keer gebakken stiltonsoufflé smaakt intens naar kaas, knapperig vanbuiten en zacht vanbinnen.",
+          "De gegrilde heilbot is vers en eenvoudig, de kreeft thermidor rijk."
+        ],
+        "da": [
+          "Fisketærten har mos med sprøde kanter over stykker af laks, torsk og helleflynder.",
+          "Den dobbeltbagte stiltonsoufflé smager intenst af ost, sprød udenpå og blød indeni.",
+          "Den grillede helleflynder er frisk og enkel, hummer thermidor er fyldig."
+        ],
+        "nb": [
+          "Fiskepaien har potetmos med sprø kanter over biter av laks, torsk og kveite.",
+          "Den dobbeltstekte stiltonsuffleen smaker intenst av ost, sprø utenpå og myk inni.",
+          "Den grillede kveiten er fersk og enkel, hummer thermidor er fyldig."
+        ],
+        "sv": [
+          "Fiskpajen har mos med krispiga kanter över bitar av lax, torsk och hälleflundra.",
+          "Den dubbelbakade stiltonsufflén smakar intensivt av ost, krispig utanpå och mjuk inuti.",
+          "Den grillade hälleflundran är färsk och enkel, hummer thermidor fyllig."
+        ],
+        "fi": [
+          "Kalapiirakassa on rapeareunaista perunamuusia lohen, turskan ja ruijanpallaksen palojen päällä.",
+          "Kahdesti paistettu stilton-kohokas maistuu vahvasti juustolta, on päältä rapea ja sisältä pehmeä.",
+          "Grillattu ruijanpallas on tuore ja yksinkertainen, hummeri thermidor täyteläinen."
+        ]
+      },
+      "sources": [
+        "https://www.theinfatuation.com/london/reviews/wiltons",
+        "https://www.timeout.com/london/restaurants/wiltons"
       ]
     }
   ]

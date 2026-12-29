@@ -1,7 +1,7 @@
 {
   "city": "beijing",
   "country": "CN",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 39.9042,
     "longitude": 116.4074
@@ -873,6 +873,421 @@
         "https://www.visitbeijing.com.cn/article/4RSwGvEnoL0",
         "https://www.visitbeijing.com.cn/article/4TAKUeo9vh9",
         "https://www.chinadaily.com.cn/a/201803/10/WS5aa34962a3106e7dcc140d2e_6.html"
+      ]
+    },
+    {
+      "id": "beijing-ju-bao-yuan",
+      "language": "zh-Hans",
+      "name": {
+        "zh-Hans": "聚宝源",
+        "en": "Ju Bao Yuan",
+        "ko": "쥐바오위안"
+      },
+      "city": {
+        "ko": "베이징",
+        "en": "Beijing",
+        "ja": "北京",
+        "zh-Hans": "北京",
+        "zh-Hant": "北京",
+        "th": "ปักกิ่ง",
+        "vi": "Bắc Kinh",
+        "id": "Beijing",
+        "es": "Pekín",
+        "fr": "Pékin",
+        "it": "Pechino",
+        "pt-BR": "Pequim",
+        "de": "Peking",
+        "ru": "Пекин",
+        "cs": "Peking",
+        "pl": "Pekin",
+        "el": "Πεκίνο",
+        "tr": "Pekin",
+        "nl": "Peking",
+        "da": "Beijing",
+        "nb": "Beijing",
+        "sv": "Peking",
+        "fi": "Peking"
+      },
+      "cuisine": {
+        "ko": "베이징식 동냄비 양고기 샤브샤브",
+        "en": "Beijing copper-pot lamb hot pot",
+        "ja": "北京式銅鍋の羊しゃぶしゃぶ",
+        "zh-Hans": "老北京铜锅涮肉",
+        "zh-Hant": "老北京銅鍋涮肉",
+        "th": "หม้อไฟเนื้อแกะหม้อทองแดงสไตล์ปักกิ่ง",
+        "vi": "Lẩu cừu nồi đồng kiểu Bắc Kinh",
+        "id": "Hot pot domba panci tembaga khas Beijing",
+        "es": "Hot pot de cordero en olla de cobre al estilo de Pekín",
+        "fr": "Fondue d'agneau en marmite de cuivre à la pékinoise",
+        "it": "Hot pot di agnello in pentola di rame alla pechinese",
+        "pt-BR": "Hot pot de cordeiro em panela de cobre ao estilo de Pequim",
+        "de": "Pekinger Lamm-Feuertopf im Kupferkessel",
+        "ru": "Пекинский самовар-хого с бараниной",
+        "cs": "Pekingské jehněčí fondue v měděném hrnci",
+        "pl": "Pekiński hot pot z jagnięciną w miedzianym kociołku",
+        "el": "Πεκινέζικο χοτ ποτ αρνιού σε χάλκινη χύτρα",
+        "tr": "Pekin usulü bakır kazanda kuzu güveci (hot pot)",
+        "nl": "Pekinese lamshotpot in koperen pot",
+        "da": "Pekingesisk lammehotpot i kobbergryde",
+        "nb": "Pekingsk lammehotpot i kobbergryte",
+        "sv": "Pekingsk lammhotpot i kopparkittel",
+        "fi": "Pekingiläinen lammas-hotpot kuparipadassa"
+      },
+      "symbol": "fork.knife",
+      "address": "北京市西城区牛街5-2号",
+      "latitude": 39.8853572,
+      "longitude": 116.3570952,
+      "family": "meat",
+      "depth": 3,
+      "kick": 2,
+      "axes": {
+        "doneness": 2,
+        "fat": 3,
+        "meatiness": 4
+      },
+      "confidence": "medium",
+      "eye": "ingredient",
+      "signature": {
+        "ko": "동냄비 양고기 샤브샤브",
+        "en": "Copper-pot lamb hot pot",
+        "ja": "銅鍋の羊しゃぶしゃぶ",
+        "zh-Hans": "铜锅涮羊肉",
+        "zh-Hant": "銅鍋涮羊肉",
+        "th": "หม้อไฟเนื้อแกะหม้อทองแดง",
+        "vi": "Lẩu cừu nồi đồng",
+        "id": "Hot pot domba panci tembaga",
+        "es": "Hot pot de cordero en olla de cobre",
+        "fr": "Fondue d'agneau en marmite de cuivre",
+        "it": "Hot pot di agnello in pentola di rame",
+        "pt-BR": "Hot pot de cordeiro em panela de cobre",
+        "de": "Lamm-Feuertopf im Kupferkessel",
+        "ru": "Баранина в медном самоваре-хого",
+        "cs": "Jehněčí fondue v měděném hrnci",
+        "pl": "Hot pot z jagnięciną w miedzianym kociołku",
+        "el": "Χοτ ποτ αρνιού σε χάλκινη χύτρα",
+        "tr": "Bakır kazanda kuzu güveci",
+        "nl": "Lamshotpot in koperen pot",
+        "da": "Lammehotpot i kobbergryde",
+        "nb": "Lammehotpot i kobbergryte",
+        "sv": "Lammhotpot i kopparkittel",
+        "fi": "Lammas-hotpot kuparipadassa"
+      },
+      "notes": {
+        "ko": [
+          "얇게 썬 양고기를 구리 냄비의 맑은 국물에 익혀 참깨장에 찍는다.",
+          "고추기름을 더한 걸쭉한 참깨장을 묻히면 양고기의 신선한 단맛이 난다.",
+          "참깨장을 겹겹이 넣어 구운 사오빙은 부스러질 만큼 바삭하다."
+        ],
+        "en": [
+          "Thin slices of lamb are cooked in clear broth in a copper pot, then dipped in sesame sauce.",
+          "With thick sesame sauce and a little chili oil, the lamb tastes fresh and sweet.",
+          "The flatbread is layered with sesame paste and baked until it flakes."
+        ],
+        "ja": [
+          "薄切りの羊肉を銅鍋の澄んだスープで煮て、ごまだれにつける。",
+          "ラー油を加えた濃いごまだれをまとうと、羊肉の新鮮な甘みが出る。",
+          "ごまペーストを幾重にも挟んだ焼餅は、ほろほろ崩れるほど香ばしく焼かれている。"
+        ],
+        "zh-Hans": [
+          "薄切羊肉在铜锅清汤里涮熟，再蘸麻酱。",
+          "蘸上加了辣椒油的浓稠麻酱，羊肉吃来鲜甜。",
+          "烧饼一层层裹着芝麻酱，烤得酥到掉渣。"
+        ],
+        "zh-Hant": [
+          "薄切羊肉在銅鍋清湯裡涮熟，再蘸麻醬。",
+          "蘸上加了辣椒油的濃稠麻醬，羊肉吃來鮮甜。",
+          "燒餅一層層裹著芝麻醬，烤得酥到掉渣。"
+        ],
+        "th": [
+          "เนื้อแกะสไลซ์บางต้มในน้ำซุปใสในหม้อทองแดง แล้วจิ้มซอสงา",
+          "เมื่อจิ้มซอสงาข้นใส่น้ำมันพริก เนื้อแกะจะมีรสสดหวาน",
+          "แป้งย่างซ้อนชั้นด้วยงาบดแล้วอบจนกรอบร่วน"
+        ],
+        "vi": [
+          "Thịt cừu thái mỏng chín trong nước trong ở nồi đồng rồi chấm sốt mè.",
+          "Chấm sốt mè đặc thêm dầu ớt, thịt cừu có vị tươi ngọt.",
+          "Bánh nướng cuộn nhiều lớp sốt mè, nướng giòn đến vụn ra."
+        ],
+        "id": [
+          "Irisan tipis domba dimasak dalam kuah bening di panci tembaga, lalu dicocol saus wijen.",
+          "Dengan saus wijen kental dan minyak cabai, daging dombanya terasa segar dan manis.",
+          "Roti pipihnya berlapis pasta wijen dan dipanggang sampai renyah berremah."
+        ],
+        "es": [
+          "Las finas lonchas de cordero se cuecen en caldo claro en una olla de cobre y se mojan en salsa de sésamo.",
+          "Con la salsa de sésamo espesa y aceite de chile, el cordero sabe fresco y dulce.",
+          "El pan plano lleva capas de pasta de sésamo y se hornea hasta deshacerse en migas."
+        ],
+        "fr": [
+          "De fines tranches d'agneau cuisent dans un bouillon clair en marmite de cuivre, puis se trempent dans la sauce au sésame.",
+          "Avec une épaisse sauce au sésame relevée d'huile pimentée, l'agneau a un goût frais et doux.",
+          "La galette, feuilletée de pâte de sésame, est cuite jusqu'à s'émietter."
+        ],
+        "it": [
+          "Fettine sottili di agnello si cuociono nel brodo chiaro in una pentola di rame e si intingono nella salsa di sesamo.",
+          "Con la densa salsa di sesamo e olio al peperoncino, l'agnello è fresco e dolce.",
+          "La focaccina è a strati di pasta di sesamo, cotta finché si sbriciola."
+        ],
+        "pt-BR": [
+          "Fatias finas de cordeiro cozinham no caldo claro em panela de cobre e vão ao molho de gergelim.",
+          "Com o molho grosso de gergelim e óleo de pimenta, o cordeiro tem gosto fresco e adocicado.",
+          "O pão achatado leva camadas de pasta de gergelim e é assado até esfarelar."
+        ],
+        "de": [
+          "Dünne Lammscheiben garen in klarer Brühe im Kupferkessel und werden in Sesamsauce getaucht.",
+          "Mit dicker Sesamsauce und Chiliöl schmeckt das Lamm frisch und süßlich.",
+          "Das Fladenbrot ist mit Sesampaste geschichtet und so gebacken, dass es blättrig bröselt."
+        ],
+        "ru": [
+          "Тонкие ломтики баранины варят в прозрачном бульоне в медном котле и макают в кунжутный соус.",
+          "С густым кунжутным соусом и маслом чили баранина свежая и сладковатая.",
+          "Лепёшка прослоена кунжутной пастой и пропечена до рассыпчатости."
+        ],
+        "cs": [
+          "Tenké plátky jehněčího se vaří v čirém vývaru v měděném hrnci a namáčejí v sezamové omáčce.",
+          "S hustou sezamovou omáčkou a chilli olejem chutná jehněčí svěže a nasládle.",
+          "Placka je prokládaná sezamovou pastou a upečená tak, že se drolí."
+        ],
+        "pl": [
+          "Cienkie plasterki jagnięciny gotuje się w czystym bulionie w miedzianym kociołku i macza w sosie sezamowym.",
+          "Z gęstym sosem sezamowym i olejem chili jagnięcina smakuje świeżo i słodkawo.",
+          "Placek przekładany jest pastą sezamową i pieczony, aż się kruszy."
+        ],
+        "el": [
+          "Λεπτές φέτες αρνιού βράζουν σε διάφανο ζωμό σε χάλκινη χύτρα και βουτιούνται σε σάλτσα σουσαμιού.",
+          "Με πηχτή σάλτσα σουσαμιού και λάδι τσίλι, το αρνί έχει φρέσκια, γλυκιά γεύση.",
+          "Η πίτα έχει στρώσεις από πάστα σουσαμιού και ψήνεται ώσπου να θρυμματίζεται."
+        ],
+        "tr": [
+          "İnce kuzu dilimleri bakır kazanda berrak suda pişirilip susam sosuna batırılıyor.",
+          "Acı biber yağı eklenmiş koyu susam sosuyla kuzu eti taze ve tatlımsı.",
+          "Susam ezmesiyle kat kat açılan yassı ekmek ufalanacak kadar gevrek pişiriliyor."
+        ],
+        "nl": [
+          "Dunne plakjes lam garen in heldere bouillon in een koperen pot en gaan dan door de sesamsaus.",
+          "Met dikke sesamsaus en chiliolie smaakt het lam fris en zoet.",
+          "Het platte broodje is gelaagd met sesampasta en zo gebakken dat het kruimelt."
+        ],
+        "da": [
+          "Tynde skiver lam koges i klar suppe i en kobbergryde og dyppes i sesamsauce.",
+          "Med tyk sesamsauce og chiliolie smager lammet friskt og sødligt.",
+          "Fladbrødet er lagt i lag med sesampasta og bagt, til det smuldrer."
+        ],
+        "nb": [
+          "Tynne skiver lam kokes i klar kraft i en kobbergryte og dyppes i sesamsaus.",
+          "Med tykk sesamsaus og chiliolje smaker lammet friskt og søtlig.",
+          "Flatbrødet er lagvis med sesampasta og stekt til det smuldrer."
+        ],
+        "sv": [
+          "Tunna skivor lamm kokas i klar buljong i en kopparkittel och doppas i sesamsås.",
+          "Med tjock sesamsås och chiliolja smakar lammet friskt och sött.",
+          "Det platta brödet är varvat med sesampasta och gräddat tills det smular."
+        ],
+        "fi": [
+          "Ohuet lammasviipaleet kypsyvät kirkkaassa liemessä kuparipadassa ja kastetaan seesamikastikkeeseen.",
+          "Paksun seesamikastikkeen ja chiliöljyn kanssa lammas maistuu raikkaalta ja makealta.",
+          "Litteä leipä on kerrostettu seesamitahnalla ja paistettu murenevan rapeaksi."
+        ]
+      },
+      "sources": [
+        "https://www.mirrormedia.mg/story/20261220tour003",
+        "https://www.thenationalnews.com/lifestyle/food/2026/08/13/seven-halal-dishes-to-try-in-niujie-beijings-central-muslim-neighbourhood/"
+      ]
+    },
+    {
+      "id": "beijing-kao-rou-ji",
+      "language": "zh-Hans",
+      "name": {
+        "zh-Hans": "烤肉季",
+        "en": "Kao Rou Ji",
+        "ko": "카오러우지"
+      },
+      "city": {
+        "ko": "베이징",
+        "en": "Beijing",
+        "ja": "北京",
+        "zh-Hans": "北京",
+        "zh-Hant": "北京",
+        "th": "ปักกิ่ง",
+        "vi": "Bắc Kinh",
+        "id": "Beijing",
+        "es": "Pekín",
+        "fr": "Pékin",
+        "it": "Pechino",
+        "pt-BR": "Pequim",
+        "de": "Peking",
+        "ru": "Пекин",
+        "cs": "Peking",
+        "pl": "Pekin",
+        "el": "Πεκίνο",
+        "tr": "Pekin",
+        "nl": "Peking",
+        "da": "Beijing",
+        "nb": "Beijing",
+        "sv": "Peking",
+        "fi": "Peking"
+      },
+      "cuisine": {
+        "ko": "베이징식 무슬림 고기구이",
+        "en": "Beijing halal grilled meat",
+        "ja": "北京式清真焼肉",
+        "zh-Hans": "老北京清真烤肉",
+        "zh-Hant": "老北京清真烤肉",
+        "th": "เนื้อย่างฮาลาลสไตล์ปักกิ่ง",
+        "vi": "Thịt nướng halal kiểu Bắc Kinh",
+        "id": "Daging panggang halal khas Beijing",
+        "es": "Carne a la parrilla halal de Pekín",
+        "fr": "Viandes grillées halal de Pékin",
+        "it": "Carne alla griglia halal di Pechino",
+        "pt-BR": "Carne grelhada halal de Pequim",
+        "de": "Pekinger Halal-Grillfleisch",
+        "ru": "Пекинское халяльное жареное мясо",
+        "cs": "Pekingské halal grilované maso",
+        "pl": "Pekińskie mięso z grilla halal",
+        "el": "Ψητό κρέας χαλάλ του Πεκίνου",
+        "tr": "Pekin usulü helal ızgara et",
+        "nl": "Pekinees halal gegrild vlees",
+        "da": "Pekingesisk halal grillkød",
+        "nb": "Pekingsk halal grillkjøtt",
+        "sv": "Pekingskt halal grillkött",
+        "fi": "Pekingiläinen halal-grilliliha"
+      },
+      "symbol": "flame.fill",
+      "address": "北京市西城区前海东沿14号",
+      "latitude": 39.9376778,
+      "longitude": 116.3876379,
+      "family": "meat",
+      "depth": 3.5,
+      "kick": 2.5,
+      "axes": {
+        "doneness": 3,
+        "fat": 3,
+        "meatiness": 4
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "signature": {
+        "ko": "양고기 구이",
+        "en": "Roast lamb",
+        "ja": "羊肉の焼肉",
+        "zh-Hans": "烤羊肉",
+        "zh-Hant": "烤羊肉",
+        "th": "เนื้อแกะย่าง",
+        "vi": "Thịt cừu nướng",
+        "id": "Daging domba panggang",
+        "es": "Cordero asado",
+        "fr": "Agneau grillé",
+        "it": "Agnello arrosto",
+        "pt-BR": "Cordeiro assado",
+        "de": "Gegrilltes Lammfleisch",
+        "ru": "Жареная баранина",
+        "cs": "Pečené jehněčí",
+        "pl": "Pieczona jagnięcina",
+        "el": "Ψητό αρνί",
+        "tr": "Kuzu kızartma",
+        "nl": "Geroosterd lamsvlees",
+        "da": "Grillet lam",
+        "nb": "Grillet lam",
+        "sv": "Grillat lamm",
+        "fi": "Grillattu lammas"
+      },
+      "notes": {
+        "ko": [
+          "양고기 구이는 양념에 재워 맛이 진하고, 누린내 없이 퍽퍽하지 않다.",
+          "양념을 묻힌 고기를 철판에 굽고, 다 익으면 파와 고수에 버무려 낸다."
+        ],
+        "en": [
+          "The roast lamb is marinated for a deep flavour, with no gaminess and no dryness.",
+          "The slices are dipped in sauce, grilled on an iron plate, then tossed with scallions and coriander."
+        ],
+        "ja": [
+          "羊肉の焼肉は下味に漬け込まれ、味が深く、臭みもパサつきもない。",
+          "たれをくぐらせた肉を鉄板で焼き、仕上げに葱と香菜を和える。"
+        ],
+        "zh-Hans": [
+          "烤羊肉经腌制，味道醇厚，不膻不柴。",
+          "肉片先蘸酱汁再上铁炙子烤，烤好后拌上葱和香菜。"
+        ],
+        "zh-Hant": [
+          "烤羊肉經醃製，味道醇厚，不羶不柴。",
+          "肉片先蘸醬汁再上鐵炙子烤，烤好後拌上蔥和香菜。"
+        ],
+        "th": [
+          "เนื้อแกะย่างหมักมาจนรสเข้มข้น ไม่มีกลิ่นสาบและไม่แห้ง",
+          "เนื้อสไลซ์จุ่มซอสแล้วย่างบนแผ่นเหล็ก สุกแล้วคลุกกับต้นหอมและผักชี"
+        ],
+        "vi": [
+          "Thịt cừu nướng được ướp nên vị đậm, không hôi và không bị khô.",
+          "Lát thịt nhúng sốt rồi nướng trên vỉ sắt, chín thì trộn với hành và rau mùi."
+        ],
+        "id": [
+          "Daging domba panggangnya dimarinasi hingga rasanya dalam, tanpa bau prengus dan tidak kering.",
+          "Irisan daging dicelup saus, dipanggang di atas pelat besi, lalu diaduk dengan daun bawang dan ketumbar."
+        ],
+        "es": [
+          "El cordero asado va marinado, con un sabor profundo, sin olor fuerte y sin resecarse.",
+          "Las lonchas se pasan por salsa, se asan sobre una plancha de hierro y se mezclan con cebolleta y cilantro."
+        ],
+        "fr": [
+          "L'agneau grillé est mariné, au goût profond, sans odeur forte ni sécheresse.",
+          "Les tranches sont trempées dans la sauce, grillées sur une plaque de fer, puis mêlées à de la ciboule et de la coriandre."
+        ],
+        "it": [
+          "L'agnello arrosto è marinato, dal sapore profondo, senza odore forte e senza seccarsi.",
+          "Le fettine si intingono nella salsa, si grigliano su una piastra di ferro e si mescolano con cipollotto e coriandolo."
+        ],
+        "pt-BR": [
+          "O cordeiro assado é marinado, de sabor profundo, sem cheiro forte e sem ressecar.",
+          "As fatias passam no molho, são grelhadas em chapa de ferro e depois misturadas com cebolinha e coentro."
+        ],
+        "de": [
+          "Das gegrillte Lamm ist mariniert, schmeckt tief und vollmundig, ohne strengen Geruch und ohne trocken zu sein.",
+          "Die Scheiben werden in Sauce getaucht, auf einer Eisenplatte gegrillt und dann mit Frühlingszwiebeln und Koriander vermengt."
+        ],
+        "ru": [
+          "Баранина маринуется, вкус у неё глубокий, без специфического запаха и не сухой.",
+          "Ломтики обмакивают в соус, жарят на железной плите и перемешивают с зелёным луком и кинзой."
+        ],
+        "cs": [
+          "Pečené jehněčí je marinované, s plnou chutí, bez pachu a nevysušené.",
+          "Plátky se namočí do omáčky, grilují na železné plotně a pak se promíchají s jarní cibulkou a koriandrem."
+        ],
+        "pl": [
+          "Pieczona jagnięcina jest marynowana, ma głęboki smak, bez zapachu i nie jest sucha.",
+          "Plastry macza się w sosie, grilluje na żelaznej płycie, a potem miesza z dymką i kolendrą."
+        ],
+        "el": [
+          "Το ψητό αρνί είναι μαριναρισμένο, με βαθιά γεύση, χωρίς έντονη μυρωδιά και χωρίς να στεγνώνει.",
+          "Οι φέτες βουτιούνται σε σάλτσα, ψήνονται σε σιδερένια πλάκα και ανακατεύονται με φρέσκο κρεμμυδάκι και κόλιανδρο."
+        ],
+        "tr": [
+          "Kuzu kızartma marine edilir; tadı derindir, kokusu yoktur ve kurumaz.",
+          "Dilimler sosa batırılıp demir sacda pişiriliyor, sonra taze soğan ve kişnişle karıştırılıyor."
+        ],
+        "nl": [
+          "Het geroosterde lam is gemarineerd, met een diepe smaak, zonder sterke geur en niet droog.",
+          "De plakjes worden in saus gedoopt, op een ijzeren plaat gegrild en dan gemengd met lente-ui en koriander."
+        ],
+        "da": [
+          "Det grillede lam er marineret, med dyb smag, uden stærk lugt og uden at være tørt.",
+          "Skiverne dyppes i sauce, grilles på en jernplade og vendes derefter med forårsløg og koriander."
+        ],
+        "nb": [
+          "Det grillede lammet er marinert, med dyp smak, uten sterk lukt og uten å være tørt.",
+          "Skivene dyppes i saus, grilles på en jernplate og vendes deretter med vårløk og koriander."
+        ],
+        "sv": [
+          "Det grillade lammet är marinerat, med djup smak, utan stark lukt och utan att vara torrt.",
+          "Skivorna doppas i sås, grillas på en järnplatta och blandas sedan med salladslök och koriander."
+        ],
+        "fi": [
+          "Grillattu lammas on marinoitu, ja sen maku on syvä, ilman voimakasta hajua ja kuivumatta.",
+          "Viipaleet kastetaan kastikkeeseen, grillataan rautalevyllä ja sekoitetaan sitten kevätsipuliin ja korianteriin."
+        ]
+      },
+      "sources": [
+        "https://news.bjd.com.cn/2025/06/24/11210213.shtml",
+        "https://english.dbw.cn/system/2013/01/21/000624569.shtml"
       ]
     }
   ]

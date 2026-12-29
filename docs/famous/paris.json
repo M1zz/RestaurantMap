@@ -1,7 +1,7 @@
 {
   "city": "paris",
   "country": "FR",
-  "researchedAt": "2026-12-04",
+  "researchedAt": "2026-12-29",
   "center": {
     "latitude": 48.8566,
     "longitude": 2.3522
@@ -1482,6 +1482,398 @@
         "https://www.timeout.fr/paris/restaurants/du-pain-et-des-idees",
         "https://www.afar.com/places/du-pain-et-des-idees-paris",
         "https://honorelemag.fr/2026/09/du-pain-a-la-pizza-des-amis-christophe-vasseur-passe-a-table-23-ans-apres/"
+      ]
+    },
+    {
+      "id": "paris-benoit",
+      "language": "fr",
+      "name": {
+        "fr": "Benoit",
+        "en": "Benoit",
+        "ko": "브누아"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Bistrot parisien classique",
+        "en": "Classic Parisian bistro",
+        "ko": "정통 파리 비스트로",
+        "ja": "伝統的なパリのビストロ",
+        "zh-Hans": "传统巴黎小酒馆",
+        "zh-Hant": "傳統巴黎小酒館",
+        "th": "บิสโทรปารีสแบบดั้งเดิม",
+        "vi": "Quán bistro Paris truyền thống",
+        "id": "Bistro Paris klasik",
+        "es": "Bistró parisino clásico",
+        "it": "Bistrot parigino classico",
+        "pt-BR": "Bistrô parisiense clássico",
+        "de": "Klassisches Pariser Bistro",
+        "ru": "Классическое парижское бистро",
+        "cs": "Klasické pařížské bistro",
+        "pl": "Klasyczne paryskie bistro",
+        "el": "Κλασικό παριζιάνικο μπιστρό",
+        "tr": "Klasik Paris bistrosu",
+        "nl": "Klassieke Parijse bistro",
+        "da": "Klassisk parisisk bistro",
+        "nb": "Klassisk parisisk bistro",
+        "sv": "Klassisk parisisk bistro",
+        "fi": "Klassinen pariisilainen bistro"
+      },
+      "symbol": "fork.knife",
+      "address": "20 Rue Saint-Martin, 75004 Paris",
+      "latitude": 48.8584067,
+      "longitude": 2.3500541,
+      "family": "meat",
+      "depth": 4.5,
+      "kick": 2.5,
+      "axes": {
+        "fat": 4.5,
+        "meatiness": 3.5
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "송아지 흉선에 푸아그라를 넣은 소테는 감칠맛이 아주 진하고, 트러플 향 육즙을 두른다.",
+          "맛이 크고 양이 넉넉하며, 기름지고 전통적인 요리다."
+        ],
+        "en": [
+          "The sauté of veal sweetbreads with foie gras is intensely savoury, in a truffled jus.",
+          "The flavours and portions are big, the cooking unctuous and traditional."
+        ],
+        "ja": [
+          "仔牛の胸腺肉とフォアグラのソテーは旨みがとても濃く、トリュフ風味のジュをまとう。",
+          "味もボリュームも大きく、こってりとした伝統の料理。"
+        ],
+        "zh-Hans": [
+          "小牛胸腺配鹅肝同炒，鲜味极浓，淋松露肉汁。",
+          "味道重、分量大，菜式油润而传统。"
+        ],
+        "zh-Hant": [
+          "小牛胸腺與肥肝同炒，鮮味極濃，淋上松露肉汁。",
+          "味道重、份量大，菜色油潤而傳統。"
+        ],
+        "th": [
+          "ต่อมไทมัสลูกวัวผัดกับฟัวกราส์ รสกลมกล่อมเข้มข้นมาก ราดซอสเนื้อกลิ่นทรัฟเฟิล",
+          "รสจัด จานใหญ่ อาหารมันเยิ้มแบบดั้งเดิม"
+        ],
+        "vi": [
+          "Món áp chảo tuyến ức bê với gan béo rất đậm đà, rưới nước thịt nấm truffle.",
+          "Hương vị đậm, phần ăn lớn, món ăn béo ngậy và truyền thống."
+        ],
+        "id": [
+          "Tumis kelenjar timus sapi muda dengan foie gras sangat gurih, disiram kaldu beraroma truffle.",
+          "Rasanya kuat, porsinya besar, masakannya gurih berlemak dan tradisional."
+        ],
+        "es": [
+          "El salteado de mollejas de ternera con foie gras es muy sabroso, con un jugo trufado.",
+          "Sabores y raciones son grandes, y la cocina, untuosa y tradicional."
+        ],
+        "fr": [
+          "Le sauté de ris de veau au foie gras a une saveur très intense, avec un jus truffé.",
+          "Saveurs et portions sont généreuses, la cuisine onctueuse et traditionnelle."
+        ],
+        "it": [
+          "Le animelle di vitello saltate con foie gras sono saporitissime, con un sugo al tartufo.",
+          "Sapori e porzioni sono abbondanti, la cucina untuosa e tradizionale."
+        ],
+        "pt-BR": [
+          "O salteado de molejas de vitela com foie gras é intensamente saboroso, com um molho trufado.",
+          "Os sabores e as porções são grandes, e a cozinha, untuosa e tradicional."
+        ],
+        "de": [
+          "Das Sauté aus Kalbsbries und Foie gras schmeckt äußerst intensiv, dazu kommt eine Trüffeljus.",
+          "Große Aromen, große Portionen, eine reichhaltige, traditionelle Küche."
+        ],
+        "ru": [
+          "Соте из телячьей зобной железы с фуа-гра очень насыщенное, с трюфельным соусом.",
+          "Вкусы яркие, порции большие, кухня сытная и традиционная."
+        ],
+        "cs": [
+          "Restovaný telecí brzlík s foie gras má velmi výraznou chuť a lanýžovou šťávu.",
+          "Chutě i porce jsou velké, kuchyně vydatná a tradiční."
+        ],
+        "pl": [
+          "Smażona grasica cielęca z foie gras ma bardzo intensywny smak, z truflowym sosem.",
+          "Smaki i porcje są duże, a kuchnia tłusta i tradycyjna."
+        ],
+        "el": [
+          "Τα σοταρισμένα μοσχαρίσια γλυκάδια με φουά γκρα έχουν πολύ έντονη νοστιμιά, με ζωμό τρούφας.",
+          "Μεγάλες γεύσεις, μεγάλες μερίδες, κουζίνα πλούσια και παραδοσιακή."
+        ],
+        "tr": [
+          "Kaz ciğeriyle sotelenen dana uykuluk çok yoğun lezzetli, trüflü et suyuyla geliyor.",
+          "Tatlar ve porsiyonlar büyük, mutfak yağlı ve geleneksel."
+        ],
+        "nl": [
+          "De sauté van kalfszwezerik met foie gras is intens hartig, met een truffeljus.",
+          "Grote smaken, grote porties, een smeuïge, traditionele keuken."
+        ],
+        "da": [
+          "Sauté af kalvebrisler med foie gras smager meget intenst og har en trøffelsky.",
+          "Store smage, store portioner og et fedmefuldt, traditionelt køkken."
+        ],
+        "nb": [
+          "Sauté av kalvebrissel med foie gras smaker svært intenst, med en trøffelsjy.",
+          "Store smaker, store porsjoner og et fyldig, tradisjonelt kjøkken."
+        ],
+        "sv": [
+          "Sautén på kalvbräss med foie gras smakar mycket intensivt, med en tryffelsky.",
+          "Stora smaker, stora portioner och ett fylligt, traditionellt kök."
+        ],
+        "fi": [
+          "Vasikan kateenkorvasta ja hanhenmaksasta tehty paistos on hyvin voimakkaan makuinen, ja sen kanssa on tryffelilientä.",
+          "Maut ja annokset ovat suuria, keittiö runsas ja perinteinen."
+        ]
+      },
+      "signature": {
+        "fr": "Pâté en croûte",
+        "en": "Pâté en croûte (meat pie in pastry)",
+        "ko": "파테 앙 크루트 (파이 반죽에 싼 고기 파테)",
+        "ja": "パテ・アン・クルート",
+        "zh-Hans": "酥皮肉冻派",
+        "zh-Hant": "酥皮肉凍派",
+        "th": "ปาเต อ็อง ครูต (พายเนื้อในแป้งอบ)",
+        "vi": "Pâté en croûte (pa tê thịt bọc bánh)",
+        "id": "Pâté en croûte (pai daging berbalut pastri)",
+        "es": "Pâté en croûte (paté en hojaldre)",
+        "it": "Pâté en croûte (pasticcio di carne in crosta)",
+        "pt-BR": "Pâté en croûte (patê de carne em massa)",
+        "de": "Pâté en croûte (Pastete im Teigmantel)",
+        "ru": "Паштет в тесте (пате-ан-крут)",
+        "cs": "Paštika v těstě (pâté en croûte)",
+        "pl": "Pasztet w cieście (pâté en croûte)",
+        "el": "Πατέ αν κρουτ (κρεατόπιτα σε ζύμη)",
+        "tr": "Pâté en croûte (hamur içinde etli pate)",
+        "nl": "Pâté en croûte (vleespastei in deeg)",
+        "da": "Pâté en croûte (postej i butterdej)",
+        "nb": "Pâté en croûte (postei i deig)",
+        "sv": "Pâté en croûte (pastej i deg)",
+        "fi": "Pâté en croûte (taikinakuorinen pasteija)"
+      },
+      "sources": [
+        "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/282668-benoit-paris-l-excellent-bistrot-etoile-d-alain-ducasse-aux-halles",
+        "https://www.timeout.com/paris/en/restaurants/benoit",
+        "https://fr.gaultmillau.com/restaurant/benoit"
+      ]
+    },
+    {
+      "id": "paris-josephine-chez-dumonet",
+      "language": "fr",
+      "name": {
+        "fr": "Joséphine Chez Dumonet",
+        "en": "Joséphine Chez Dumonet",
+        "ko": "조세핀 셰 뒤모네"
+      },
+      "city": {
+        "fr": "Paris",
+        "en": "Paris",
+        "ko": "파리",
+        "ja": "パリ",
+        "zh-Hans": "巴黎",
+        "zh-Hant": "巴黎",
+        "th": "ปารีส",
+        "vi": "Paris",
+        "id": "Paris",
+        "es": "París",
+        "it": "Parigi",
+        "pt-BR": "Paris",
+        "de": "Paris",
+        "ru": "Париж",
+        "cs": "Paříž",
+        "pl": "Paryż",
+        "el": "Παρίσι",
+        "tr": "Paris",
+        "nl": "Parijs",
+        "da": "Paris",
+        "nb": "Paris",
+        "sv": "Paris",
+        "fi": "Pariisi"
+      },
+      "cuisine": {
+        "fr": "Bistrot parisien",
+        "en": "Parisian bistro",
+        "ko": "파리 비스트로",
+        "ja": "パリのビストロ",
+        "zh-Hans": "巴黎小酒馆",
+        "zh-Hant": "巴黎小酒館",
+        "th": "บิสโทรปารีส",
+        "vi": "Quán bistro Paris",
+        "id": "Bistro Paris",
+        "es": "Bistró parisino",
+        "it": "Bistrot parigino",
+        "pt-BR": "Bistrô parisiense",
+        "de": "Pariser Bistro",
+        "ru": "Парижское бистро",
+        "cs": "Pařížské bistro",
+        "pl": "Paryskie bistro",
+        "el": "Παριζιάνικο μπιστρό",
+        "tr": "Paris bistrosu",
+        "nl": "Parijse bistro",
+        "da": "Parisisk bistro",
+        "nb": "Parisisk bistro",
+        "sv": "Parisisk bistro",
+        "fi": "Pariisilainen bistro"
+      },
+      "symbol": "flame.fill",
+      "address": "117 Rue du Cherche-Midi, 75006 Paris",
+      "latitude": 48.8458037,
+      "longitude": 2.3198071,
+      "family": "meat",
+      "depth": 4.0,
+      "kick": 2.5,
+      "axes": {
+        "fat": 3.0,
+        "meatiness": 4.0
+      },
+      "confidence": "medium",
+      "eye": "technique",
+      "notes": {
+        "ko": [
+          "청어 살은 커다란 도기 그릇에 올리브유를 넉넉히 부어 재운 채로 나온다.",
+          "구운 쇠고기 안심에는 베아르네즈 소스와 집에서 튀긴 감자를 곁들인다."
+        ],
+        "en": [
+          "The herring fillets come in a big earthenware dish, steeped in plenty of olive oil.",
+          "The grilled beef fillet is served with béarnaise sauce and home-made fries."
+        ],
+        "ja": [
+          "ニシンの切り身は、大きな陶器の器でたっぷりのオリーブオイルに漬かったまま出てくる。",
+          "焼いた牛フィレ肉には、ベアルネーズソースと自家製フライドポテトを添える。"
+        ],
+        "zh-Hans": [
+          "鲱鱼片盛在大陶盆里，浸在大量橄榄油中上桌。",
+          "烤牛里脊配贝亚恩酱和自制炸薯条。"
+        ],
+        "zh-Hant": [
+          "鯡魚片盛在大陶盆裡，浸在大量橄欖油中上桌。",
+          "烤牛菲力搭配貝亞恩醬和自製薯條。"
+        ],
+        "th": [
+          "เนื้อปลาเฮร์ริงมาในชามดินเผาใบใหญ่ แช่อยู่ในน้ำมันมะกอกเต็มที่",
+          "เนื้อสันในย่างเสิร์ฟกับซอสเบอาร์เนสและมันฝรั่งทอดทำเอง"
+        ],
+        "vi": [
+          "Phi lê cá trích dọn trong bát gốm lớn, ngâm trong thật nhiều dầu ô liu.",
+          "Thăn bò nướng dùng với sốt béarnaise và khoai tây chiên nhà làm."
+        ],
+        "id": [
+          "Filet ikan haring datang dalam wadah tembikar besar, terendam banyak minyak zaitun.",
+          "Filet sapi panggang disajikan dengan saus béarnaise dan kentang goreng buatan sendiri."
+        ],
+        "es": [
+          "Los filetes de arenque llegan en una gran fuente de barro, macerados en abundante aceite de oliva.",
+          "El solomillo de buey a la parrilla se sirve con salsa bearnesa y patatas fritas caseras."
+        ],
+        "fr": [
+          "Les filets de hareng arrivent dans un grand plat en terre, baignés de beaucoup d'huile d'olive.",
+          "Le filet de bœuf grillé est servi avec une sauce béarnaise et des frites maison."
+        ],
+        "it": [
+          "I filetti di aringa arrivano in un grande recipiente di terracotta, immersi in abbondante olio d'oliva.",
+          "Il filetto di manzo alla griglia è servito con salsa bernese e patate fritte della casa."
+        ],
+        "pt-BR": [
+          "Os filés de arenque chegam em uma grande travessa de barro, mergulhados em bastante azeite.",
+          "O filé-mignon grelhado é servido com molho béarnaise e batatas fritas da casa."
+        ],
+        "de": [
+          "Die Heringsfilets kommen in einer großen Tonschale, eingelegt in reichlich Olivenöl.",
+          "Das gegrillte Rinderfilet wird mit Sauce béarnaise und hausgemachten Pommes serviert."
+        ],
+        "ru": [
+          "Филе сельди приносят в большой глиняной посуде, залитым щедрой порцией оливкового масла.",
+          "Говяжью вырезку на гриле подают с соусом беарнез и домашним картофелем фри."
+        ],
+        "cs": [
+          "Filety sledě přicházejí ve velké kameninové míse, naložené ve spoustě olivového oleje.",
+          "Grilovaná hovězí svíčková se podává s bearnskou omáčkou a domácími hranolky."
+        ],
+        "pl": [
+          "Filety śledziowe podaje się w dużym glinianym naczyniu, zanurzone w sporej ilości oliwy.",
+          "Grillowana polędwica wołowa podawana jest z sosem béarnaise i domowymi frytkami."
+        ],
+        "el": [
+          "Τα φιλέτα ρέγκας έρχονται σε μεγάλο πήλινο σκεύος, βουτηγμένα σε άφθονο ελαιόλαδο.",
+          "Το ψητό βοδινό φιλέτο σερβίρεται με σάλτσα μπεαρνέζ και σπιτικές τηγανητές πατάτες."
+        ],
+        "tr": [
+          "Ringa filetoları büyük bir toprak kapta, bol zeytinyağına yatırılmış halde geliyor.",
+          "Izgara dana bonfile, béarnaise sos ve ev yapımı patates kızartmasıyla sunuluyor."
+        ],
+        "nl": [
+          "De haringfilets komen in een grote aardewerken schaal, in een ruime hoeveelheid olijfolie.",
+          "De gegrilde ossenhaas wordt geserveerd met bearnaisesaus en huisgemaakte friet."
+        ],
+        "da": [
+          "Sildefileterne kommer i et stort lerfad, lagt i rigeligt olivenolie.",
+          "Den grillede oksemørbrad serveres med bearnaisesauce og hjemmelavede fritter."
+        ],
+        "nb": [
+          "Sildefiletene kommer i et stort leirfat, lagt i rikelig med olivenolje.",
+          "Den grillede oksefileten serveres med bearnaisesaus og hjemmelagde pommes frites."
+        ],
+        "sv": [
+          "Sillfiléerna kommer i ett stort lerfat, inlagda i rikligt med olivolja.",
+          "Den grillade oxfilén serveras med bearnaisesås och hemgjorda pommes frites."
+        ],
+        "fi": [
+          "Sillifileet tulevat suuressa savivadissa runsaassa oliiviöljyssä.",
+          "Grillattu naudan sisäfilee tarjoillaan bearnaisekastikkeen ja itse tehtyjen ranskalaisten kanssa."
+        ]
+      },
+      "signature": {
+        "ko": "베아르네즈 소스 쇠고기 안심",
+        "en": "Beef fillet with béarnaise sauce",
+        "ja": "牛フィレ肉のベアルネーズソース",
+        "zh-Hans": "牛里脊配贝亚恩酱",
+        "zh-Hant": "牛菲力佐貝亞恩醬",
+        "th": "เนื้อสันในกับซอสเบอาร์เนส",
+        "vi": "Thăn bò sốt béarnaise",
+        "id": "Filet sapi dengan saus béarnaise",
+        "es": "Solomillo de buey con salsa bearnesa",
+        "fr": "Filet de bœuf sauce béarnaise",
+        "it": "Filetto di manzo con salsa bernese",
+        "pt-BR": "Filé-mignon com molho béarnaise",
+        "de": "Rinderfilet mit Sauce béarnaise",
+        "ru": "Говяжья вырезка с соусом беарнез",
+        "cs": "Hovězí svíčková s bearnskou omáčkou",
+        "pl": "Polędwica wołowa z sosem béarnaise",
+        "el": "Βοδινό φιλέτο με σάλτσα μπεαρνέζ",
+        "tr": "Béarnaise soslu dana bonfile",
+        "nl": "Ossenhaas met bearnaisesaus",
+        "da": "Oksemørbrad med bearnaisesauce",
+        "nb": "Oksefilet med bearnaisesaus",
+        "sv": "Oxfilé med bearnaisesås",
+        "fi": "Naudan sisäfilee bearnaisekastikkeella"
+      },
+      "sources": [
+        "https://fr.gaultmillau.com/en/restaurants/josephine-chez-dumonet",
+        "https://www.davidlebovitz.com/chez-dumonet-jospehine-paris-french-bistro",
+        "https://www.timeout.com/paris/en/food-and-drink/chez-dumonet-josephine"
       ]
     }
   ]

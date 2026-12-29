@@ -1,10 +1,82 @@
 {
+  "andong-kim-jeongsun-myeongin-ui-jip": {
+    "how": "카카오 도로명 주소",
+    "lat": 36.5516010057721,
+    "lon": 128.762563232635,
+    "name": "경북 안동시 마들6길 3"
+  },
+  "andong-mat50nyeon-heotjesabap": {
+    "how": "카카오 도로명 주소",
+    "lat": 36.5775369150851,
+    "lon": 128.758059228673,
+    "name": "경북 안동시 석주로 201"
+  },
+  "andong-wonjo-andong-jjimdak": {
+    "how": "카카오 도로명 주소",
+    "lat": 36.5654323934735,
+    "lon": 128.727848961297,
+    "name": "경북 안동시 번영1길 47"
+  },
+  "athens-leloudas": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.9767308,
+    "lon": 23.6938459,
+    "meters": 67,
+    "name": "Ταβέρνα Λελούδας"
+  },
+  "berlin-curry-36": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 52.4934862,
+    "lon": 13.3877114,
+    "meters": 5,
+    "name": "Curry 36"
+  },
+  "berlin-max-und-moritz": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 52.5026397,
+    "lon": 13.4140107,
+    "meters": 4,
+    "name": "Max und Moritz"
+  },
+  "boston-myers-and-chang": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 42.3438906,
+    "lon": -71.0662179,
+    "meters": 9,
+    "name": "Myers + Chang"
+  },
+  "boston-o-ya": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 42.3514064,
+    "lon": -71.0569156,
+    "meters": 5,
+    "name": "o ya"
+  },
+  "brno-u-blahovky": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 49.1991957,
+    "lon": 16.5923415,
+    "meters": 0,
+    "name": "U Bláhovky"
+  },
   "busan-baekhwa-yanggopchang": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 35.0969229,
     "lon": 129.027021,
     "meters": 16,
     "name": "백화양곱창"
+  },
+  "busan-chaaejeon-halmae-kalguksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.1871680140672,
+    "lon": 129.102484799834,
+    "name": "부산 연제구 과정로191번가길 70"
+  },
+  "busan-gombo-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.1965561631687,
+    "lon": 128.98783219548,
+    "name": "부산 사상구 낙동대로 1564"
   },
   "busan-hapcheon-gukbapjip": {
     "how": "주소 둘레에서 이름 일치",
@@ -13,12 +85,617 @@
     "meters": 4,
     "name": "합천국밥집"
   },
+  "busan-pyeongsanok": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.1142870759589,
+    "lon": 129.037101380825,
+    "name": "부산 동구 초량중로 26"
+  },
+  "busan-seongiljip": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.0994183033553,
+    "lon": 129.037468704694,
+    "name": "부산 중구 대교로 103"
+  },
   "busan-wonjo-busan-jokbal": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 35.0995893,
     "lon": 129.02666,
     "meters": 3,
     "name": "부산족발"
+  },
+  "busan-wonjo-kkorigomjip": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.2160358940651,
+    "lon": 129.080939424331,
+    "name": "부산 동래구 온천장로 52"
+  },
+  "busan-yonggwang-hoetjip": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.1040465047253,
+    "lon": 129.022596416612,
+    "name": "부산 중구 보수대로106번길 35"
+  },
+  "chiang-mai-kuay-jab-chang-moi-tat-mai": {
+    "how": "이름 + 도시로 하나만 나옴",
+    "lat": 18.7898918,
+    "lon": 98.9988041,
+    "meters": 626,
+    "name": "ก๋วยจั๊บช้างม่อยตัดใหม่"
+  },
+  "chicago-pequods-pizza": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.9218313,
+    "lon": -87.6645076,
+    "meters": 5,
+    "name": "Pequod's Pizza"
+  },
+  "chicago-vito-and-nicks-pizzeria": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.7392878,
+    "lon": -87.7213625,
+    "meters": 9,
+    "name": "Vito & Nick's"
+  },
+  "chuncheon-hoeyeongnu": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.8808842082109,
+    "lon": 127.726361519583,
+    "name": "강원특별자치도 춘천시 금강로 38"
+  },
+  "chuncheon-silbi-makguksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.8836855755583,
+    "lon": 127.725862167759,
+    "name": "강원특별자치도 춘천시 소양고개길 25"
+  },
+  "chuncheon-yupori-makguksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.9460982415584,
+    "lon": 127.778328580135,
+    "name": "강원특별자치도 춘천시 신북읍 맥국2길 123"
+  },
+  "copenhagen-coffee-collective": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 55.6937331,
+    "lon": 12.5422881,
+    "meters": 11,
+    "name": "Coffee Collective"
+  },
+  "daegu-daedonggang-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.8438737439718,
+    "lon": 128.60391357,
+    "name": "대구 남구 대봉로 57-1"
+  },
+  "daegu-gugil-ttaro-gukbap": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.8711315525501,
+    "lon": 128.593201067609,
+    "name": "대구 중구 국채보상로 571"
+  },
+  "daegu-hyeonpung-park-soseon-halmaejip-gomtang": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.6945836427899,
+    "lon": 128.445782377426,
+    "name": "대구 달성군 현풍읍 현풍중앙로 56-1"
+  },
+  "daegu-mirim-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.8708853149134,
+    "lon": 128.581093576453,
+    "name": "대구 중구 국채보상로93길 6"
+  },
+  "daejeon-hanbat-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 36.3309743237628,
+    "lon": 127.430926703682,
+    "name": "대전 동구 태전로 3"
+  },
+  "dublin-uno-mas": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 53.3410632,
+    "lon": -6.2653878,
+    "meters": 216,
+    "name": "Uno Mas"
+  },
+  "fukuoka-ganso-nagahamaya": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 33.5924879,
+    "lon": 130.3865595,
+    "meters": 15,
+    "name": "元祖長浜屋"
+  },
+  "fukuoka-hakata-daruma": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 33.5852464,
+    "lon": 130.4060592,
+    "meters": 4,
+    "name": "博多だるま 総本店"
+  },
+  "fukuoka-hakata-gion-tetsunabe": {
+    "how": "이름 + 도시로 하나만 나옴",
+    "lat": 33.592484,
+    "lon": 130.4139834,
+    "meters": -1,
+    "name": "博多 祇園 鉄なべ"
+  },
+  "fukuoka-kokinchan": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 33.591179,
+    "lon": 130.395707,
+    "meters": 30,
+    "name": "小金ちゃん"
+  },
+  "fukuoka-suzukake": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 33.5948879,
+    "lon": 130.4067303,
+    "meters": 19,
+    "name": "博多 鈴懸本店"
+  },
+  "gangneung-chodang-halmeoni-sundubu": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.7905246376,
+    "lon": 128.915325268246,
+    "name": "강원특별자치도 강릉시 초당순두부길 77"
+  },
+  "gyeongju-matdol-sundubu": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.8517737863494,
+    "lon": 129.262858430287,
+    "name": "경북 경주시 북군길 7"
+  },
+  "gyeongju-samneung-gohyang-son-kalguksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.7947332968254,
+    "lon": 129.205578211151,
+    "name": "경북 경주시 삼릉3길 2"
+  },
+  "hakodate-ajisai": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.7945863,
+    "lon": 140.7533397,
+    "meters": 10,
+    "name": "아지사이"
+  },
+  "hakodate-asari": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.7605447,
+    "lon": 140.7199905,
+    "meters": 0,
+    "name": "아사리본점"
+  },
+  "hakodate-houran": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.7714906,
+    "lon": 140.730797,
+    "meters": 0,
+    "name": "鳳蘭"
+  },
+  "ho-chi-minh-city-banh-cuon-tay-ho": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 10.7907645,
+    "lon": 106.6970086,
+    "meters": 1,
+    "name": "Bánh Cuốn Tây Hồ Cô Nhỏ"
+  },
+  "ho-chi-minh-city-bun-rieu-yen": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 10.7917584,
+    "lon": 106.6639451,
+    "meters": 20,
+    "name": "Bún Riêu Yến"
+  },
+  "ho-chi-minh-city-pho-minh": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 10.7752222,
+    "lon": 106.7004848,
+    "meters": 213,
+    "name": "Phở Minh"
+  },
+  "hong-kong-kams-roast-goose": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 22.277706,
+    "lon": 114.1753005,
+    "meters": 0,
+    "name": "甘牌燒鵝"
+  },
+  "honolulu-sushi-izakaya-gaku": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 21.2987297,
+    "lon": -157.8413481,
+    "meters": 12,
+    "name": "Sushi Izakaya Gaku"
+  },
+  "incheon-bokhwaru": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.4943054735862,
+    "lon": 126.723951946805,
+    "name": "인천 부평구 부평대로32번길 16"
+  },
+  "incheon-gyeongin-myeonok": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.472524745489,
+    "lon": 126.628211678368,
+    "name": "인천 제물포구 신포로46번길 38"
+  },
+  "incheon-samgangok": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.4730749112502,
+    "lon": 126.634074696959,
+    "name": "인천 제물포구 참외전로158번길 1"
+  },
+  "incheon-sinseongru": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.4697728965648,
+    "lon": 126.62641265641,
+    "name": "인천 제물포구 우현로 19-14"
+  },
+  "jakarta-cakue-ko-atek": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -6.162694,
+    "lon": 106.833545,
+    "meters": 3,
+    "name": "Cakue Ko Atek"
+  },
+  "jakarta-gado-gado-direksi": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -6.140012,
+    "lon": 106.813464,
+    "meters": 292,
+    "name": "Gado Gado Direksi"
+  },
+  "jakarta-soto-betawi-h-maruf": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -6.191936,
+    "lon": 106.835944,
+    "meters": 16,
+    "name": "Soto Betawi H. Ma'ruf Cabang Gondangdia"
+  },
+  "jeju-jamae-guksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 33.4985789993217,
+    "lon": 126.459142607002,
+    "name": "제주특별자치도 제주시 항골남길 46"
+  },
+  "jeju-ollae-guksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 33.4915121784385,
+    "lon": 126.497192044579,
+    "name": "제주특별자치도 제주시 귀아랑길 24"
+  },
+  "jeju-sinjeju-bomal-kalguksu": {
+    "how": "카카오 도로명 주소",
+    "lat": 33.4879383654905,
+    "lon": 126.499979523735,
+    "name": "제주특별자치도 제주시 선덕로5길 19"
+  },
+  "jeonju-owonjip": {
+    "how": "카카오 도로명 주소",
+    "lat": 35.8260730838844,
+    "lon": 127.140915995651,
+    "name": "전북특별자치도 전주시 완산구 공북로 84"
+  },
+  "kanazawa-grill-otsuka": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 36.5619422,
+    "lon": 136.6518996,
+    "meters": 5,
+    "name": "グリルオーツカ"
+  },
+  "kanazawa-oden-sanko-honten": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 36.5587148,
+    "lon": 136.6527325,
+    "meters": 5,
+    "name": "おでん居酒屋三幸 本店"
+  },
+  "kobe-freundlieb": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 34.7007878,
+    "lon": 135.1951924,
+    "meters": 6,
+    "name": "FREUNDLIEB SHOP&CAFE"
+  },
+  "kobe-roshoki": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 34.6882982,
+    "lon": 135.188282,
+    "meters": 36,
+    "name": "老祥記"
+  },
+  "krakow-kielbaski-z-niebieskiej-nyski": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 50.0584,
+    "lon": 19.9485,
+    "meters": 0,
+    "name": "Kiełbaski z Niebieskiej Nyski"
+  },
+  "krakow-u-stasi": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 50.0614506,
+    "lon": 19.9416042,
+    "meters": 15,
+    "name": "Jadłodajnia U Stasi"
+  },
+  "kuala-lumpur-lai-foong-lala-noodles": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 3.1447048,
+    "lon": 101.6987818,
+    "meters": 25,
+    "name": "Lai Foong Lala Noodle"
+  },
+  "kyoto-demachi-futaba": {
+    "how": "이름 + 도시로 하나만 나옴",
+    "lat": 35.0300975,
+    "lon": 135.7696472,
+    "meters": -1,
+    "name": "出町ふたば"
+  },
+  "kyoto-inoda-coffee": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 35.008109,
+    "lon": 135.763209,
+    "meters": 15,
+    "name": "이노다 커피 본점"
+  },
+  "kyoto-rokuyosha": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 35.0084565,
+    "lon": 135.7691449,
+    "meters": 7,
+    "name": "六曜社珈琲店 一階店"
+  },
+  "lisbon-cervejaria-ramiro": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 38.7203257,
+    "lon": -9.1357084,
+    "meters": 0,
+    "name": "Cervejaria Ramiro"
+  },
+  "london-quality-chop-house": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 51.5247458,
+    "lon": -0.1100546,
+    "meters": 8,
+    "name": "The Quality Chop House"
+  },
+  "los-angeles-langers-delicatessen": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 34.0561933,
+    "lon": -118.2768309,
+    "meters": 2,
+    "name": "Langer's"
+  },
+  "macau-o-castico": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 22.1537202,
+    "lon": 113.5582699,
+    "meters": 3,
+    "name": "O Castiço"
+  },
+  "melbourne-cafe-di-stasio": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -37.861785,
+    "lon": 144.9743482,
+    "meters": 17,
+    "name": "Café Di Stasio"
+  },
+  "mexico-city-el-cardenal": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 19.4337159,
+    "lon": -99.1352713,
+    "meters": 3,
+    "name": "Restaurante El Cardenal"
+  },
+  "mexico-city-nicos": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 19.4649971,
+    "lon": -99.1776635,
+    "meters": 5,
+    "name": "Nicos"
+  },
+  "milan-al-matarel": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 45.4755512,
+    "lon": 9.1833426,
+    "meters": 38,
+    "name": "Al Matarel"
+  },
+  "milan-trattoria-masuelli-san-marco": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 45.456413,
+    "lon": 9.2172021,
+    "meters": 3,
+    "name": "Trattoria Masuelli San Marco"
+  },
+  "mokpo-junghwaru": {
+    "how": "카카오 도로명 주소",
+    "lat": 34.7897639466928,
+    "lon": 126.384819623042,
+    "name": "전남광주통합특별시 목포시 영산로75번길 6"
+  },
+  "mokpo-seongyeong-junchi-hoetjip": {
+    "how": "카카오 도로명 주소",
+    "lat": 34.7808035959948,
+    "lon": 126.370814040521,
+    "name": "전남광주통합특별시 목포시 해안로57번길 2"
+  },
+  "moscow-dr-zhivago": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 55.75674,
+    "lon": 37.613849,
+    "meters": 0,
+    "name": "Гранд Кафе Dr.Живаго"
+  },
+  "munich-bratwurst-gloeckl-am-dom": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 48.1382122,
+    "lon": 11.5741514,
+    "meters": 11,
+    "name": "Nürnberger Bratwurst Glöckl am Dom"
+  },
+  "nagoya-atsuta-horaiken": {
+    "how": "이름 + 도시로 하나만 나옴",
+    "lat": 35.1200799,
+    "lon": 136.9069536,
+    "meters": -1,
+    "name": "あつた蓬莱軒 本店"
+  },
+  "nagoya-daijin-honten": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 35.1680426,
+    "lon": 136.8970291,
+    "meters": 12,
+    "name": "大甚 本店"
+  },
+  "naha-george-restaurant": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 26.2172361,
+    "lon": 127.6719272,
+    "meters": 0,
+    "name": "ジョージレストラン"
+  },
+  "new-orleans-brigtsens": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 29.945701,
+    "lon": -90.1347269,
+    "meters": 4,
+    "name": "Brigtsen's"
+  },
+  "new-orleans-castnet-seafood": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 30.0515995,
+    "lon": -89.9789742,
+    "meters": 3,
+    "name": "Castnet Seafood"
+  },
+  "new-york-di-fara-pizza": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 40.6250648,
+    "lon": -73.9615171,
+    "meters": 15,
+    "name": "Di Fara Pizza"
+  },
+  "niigata-sankichiya": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.9208361,
+    "lon": 139.0432746,
+    "meters": 97,
+    "name": "三吉屋 西堀本店"
+  },
+  "osaka-hokkyokusei-shinsaibashi": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 34.6697138,
+    "lon": 135.4987543,
+    "meters": 9,
+    "name": "北極星 心斎橋本店"
+  },
+  "osaka-kushikatsu-daruma-shinsekai": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 34.6515778,
+    "lon": 135.506227,
+    "meters": 4,
+    "name": "쿠시카츠 다루마 신세카이 총본점"
+  },
+  "porto-a-cozinha-do-manel": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.1462969,
+    "lon": -8.593111,
+    "meters": 3,
+    "name": "A Cozinha do Manel"
+  },
+  "rio-de-janeiro-bar-urca": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -22.9436111,
+    "lon": -43.1602111,
+    "meters": 4,
+    "name": "Bar Urca"
+  },
+  "rio-de-janeiro-casa-paladino": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -22.9009915,
+    "lon": -43.1820047,
+    "meters": 6,
+    "name": "Paladino"
+  },
+  "rio-de-janeiro-casa-urich": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -22.9052516,
+    "lon": -43.1755823,
+    "meters": 0,
+    "name": "Casa Urich"
+  },
+  "rome-da-enzo-al-29": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.8880806,
+    "lon": 12.4778107,
+    "meters": 1,
+    "name": "Da Enzo"
+  },
+  "rome-felice-a-testaccio": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.878571,
+    "lon": 12.4774161,
+    "meters": 3,
+    "name": "Felice a Testaccio"
+  },
+  "rome-pizzeria-da-remo": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 41.8808775,
+    "lon": 12.4754741,
+    "meters": 14,
+    "name": "Pizzeria da Remo"
+  },
+  "san-francisco-la-taqueria": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.7508849,
+    "lon": -122.4181782,
+    "meters": 10,
+    "name": "La Taqueria"
+  },
+  "san-francisco-mandalay": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.7851545,
+    "lon": -122.4643261,
+    "meters": 13,
+    "name": "Mandalay Restaurant"
+  },
+  "san-sebastian-bar-bergara": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 43.3243577,
+    "lon": -1.9724202,
+    "meters": 10,
+    "name": "Bar Bergara"
+  },
+  "san-sebastian-bar-nestor": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 43.3238707,
+    "lon": -1.9837205,
+    "meters": 4,
+    "name": "Bar Néstor"
+  },
+  "sao-paulo-casteloes": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -23.5444764,
+    "lon": -46.6214498,
+    "meters": 3,
+    "name": "Castelões"
+  },
+  "sao-paulo-ponto-chic": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -23.5428468,
+    "lon": -46.6388404,
+    "meters": 11,
+    "name": "Ponto Chic"
+  },
+  "seattle-oriental-mart": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 47.6089224,
+    "lon": -122.340663,
+    "meters": 0,
+    "name": "Oriental Mart"
   },
   "seoul-alice-cheongdam": {
     "how": "주소 둘레에서 이름 일치",
@@ -34,12 +711,30 @@
     "meters": 15,
     "name": "봉피양"
   },
+  "seoul-charles-h": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5706978504521,
+    "lon": 126.975398227489,
+    "name": "서울 종로구 새문안로 97"
+  },
+  "seoul-cheongjinok": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.571729636393,
+    "lon": 126.979463167521,
+    "name": "서울 종로구 종로3길 32"
+  },
   "seoul-coffee-hanyakbang": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 37.566574,
     "lon": 126.988593,
     "meters": 1,
     "name": "커피한약방"
+  },
+  "seoul-daesungjip": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5727329912624,
+    "lon": 126.960931227106,
+    "name": "서울 종로구 사직로 5"
   },
   "seoul-downtowner-hannam": {
     "how": "주소 둘레에서 이름 일치",
@@ -48,12 +743,24 @@
     "meters": 1,
     "name": "다운타우너"
   },
+  "seoul-fritz-coffee-dohwa": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5410849843371,
+    "lon": 126.949049173125,
+    "name": "서울 마포구 새창로2길 17"
+  },
   "seoul-geumdwaeji-sikdang": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 37.5570907,
     "lon": 127.0116668,
     "meters": 0,
     "name": "금돼지식당"
+  },
+  "seoul-hakrim-dabang": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5819304868796,
+    "lon": 127.001677370261,
+    "name": "서울 종로구 대학로 119"
   },
   "seoul-hanilkwan": {
     "how": "주소 둘레에서 이름 일치",
@@ -104,6 +811,12 @@
     "meters": 0,
     "name": "만족오향족발"
   },
+  "seoul-myeongdong-kyoja": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5611823740872,
+    "lon": 126.986096945438,
+    "name": "서울 중구 퇴계로 129"
+  },
   "seoul-napoleon-bakery-seongbuk": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 37.5889326,
@@ -139,6 +852,18 @@
     "meters": 5,
     "name": "리치몬드"
   },
+  "seoul-second-best-in-seoul": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5862572927526,
+    "lon": 126.981836457019,
+    "name": "서울 종로구 삼청로 122-1"
+  },
+  "seoul-sunhuine-bindaetteok": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5706272507423,
+    "lon": 127.000733625376,
+    "name": "서울 종로구 종로32길 5"
+  },
   "seoul-taegeukdang": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 37.5595471,
@@ -160,6 +885,12 @@
     "meters": 67,
     "name": "바토스"
   },
+  "seoul-yonggeumok-tongin": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.5797730882054,
+    "lon": 126.970907137927,
+    "name": "서울 종로구 자하문로 41-2"
+  },
   "seoul-yukjeon-hoekwan": {
     "how": "주소 둘레에서 이름 일치",
     "lat": 37.5429376,
@@ -173,5 +904,110 @@
     "lon": 127.04245,
     "meters": 2,
     "name": "제스티살룬"
+  },
+  "seville-casa-ricardo": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.3975747,
+    "lon": -5.9959326,
+    "meters": 1,
+    "name": "Casa Ricardo"
+  },
+  "seville-confiteria-la-campana": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.3925339,
+    "lon": -5.9948377,
+    "meters": 43,
+    "name": "La Campana"
+  },
+  "seville-el-rinconcillo": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.3933713,
+    "lon": -5.9882847,
+    "meters": 7,
+    "name": "El Rinconcillo"
+  },
+  "seville-eslava": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 37.3974883,
+    "lon": -5.9969305,
+    "meters": 8,
+    "name": "Eslava"
+  },
+  "singapore-da-dong-prawn-noodles": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 1.308459,
+    "lon": 103.902936,
+    "meters": 0,
+    "name": "Da Dong Prawn Noodles"
+  },
+  "singapore-hill-street-tai-hwa-pork-noodle": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": 1.305088,
+    "lon": 103.862602,
+    "meters": 0,
+    "name": "Tai Hwa Pork Noodle"
+  },
+  "sokcho-gamjabawoo": {
+    "how": "카카오 도로명 주소",
+    "lat": 38.2000884002604,
+    "lon": 128.58396169532,
+    "name": "강원특별자치도 속초시 청초호반로 242"
+  },
+  "sokcho-hamheung-naengmyeonok": {
+    "how": "카카오 도로명 주소",
+    "lat": 38.201962607829,
+    "lon": 128.589854089866,
+    "name": "강원특별자치도 속초시 청초호반로 299"
+  },
+  "sokcho-new-york-jegwa": {
+    "how": "카카오 도로명 주소",
+    "lat": 38.2010580726635,
+    "lon": 128.579379971529,
+    "name": "강원특별자치도 속초시 교동로 19"
+  },
+  "suwon-gabojeong": {
+    "how": "카카오 도로명 주소",
+    "lat": 37.274228322033,
+    "lon": 127.028708890937,
+    "name": "경기 수원시 팔달구 장다리로 282"
+  },
+  "sydney-beppis": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -33.8754013,
+    "lon": 151.2140535,
+    "meters": 10,
+    "name": "Beppi's"
+  },
+  "sydney-bill-and-tonis": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -33.8756198,
+    "lon": 151.2155243,
+    "meters": 0,
+    "name": "Bill & Toni's"
+  },
+  "sydney-seans": {
+    "how": "주소 둘레에서 이름 일치",
+    "lat": -33.8896188,
+    "lon": 151.2813474,
+    "meters": 15,
+    "name": "Seans"
+  },
+  "tongyeong-donggwang-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 34.8449009032392,
+    "lon": 128.425009736201,
+    "name": "경남 통영시 통영해안로 343-1"
+  },
+  "tongyeong-hansanseom-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 34.8432810928327,
+    "lon": 128.431155843717,
+    "name": "경남 통영시 정동4길 58"
+  },
+  "yeosu-gubaek-sikdang": {
+    "how": "카카오 도로명 주소",
+    "lat": 34.7387372766393,
+    "lon": 127.732044935404,
+    "name": "전남광주통합특별시 여수시 여객선터미널길 18"
   }
 }
