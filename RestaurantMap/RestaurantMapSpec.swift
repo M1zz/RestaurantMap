@@ -22,6 +22,18 @@ enum RestaurantMapSpec: LeeoAppSpec {
     static let beta: LeeoBetaConfig? = LeeoBetaConfig(
         testFlightURL: URL(string: "https://testflight.apple.com/join/zW9HnbVf")!)
 
+    /// 오래 쓴 사람에게 한 번 묻는 설문의 "어떤 일에 쓰세요?" 보기 — 글을 안 적고 눌러서 답한다.
+    /// `id` 는 허브가 세는 이름이라 바꾸지 않고, 번역하지 않는다.
+    static var interview: LeeoInterviewConfig {
+        LeeoInterviewConfig(useChoices: [
+            LeeoChoice(id: "wishlist", title: String(localized: "가 보고 싶은 식당 모아 두기")),
+            LeeoChoice(id: "diary", title: String(localized: "다녀온 식당 기록하기")),
+            LeeoChoice(id: "again", title: String(localized: "맛있던 식당 다시 찾기")),
+            LeeoChoice(id: "share", title: String(localized: "친구에게 맛집 알려 주기")),
+            LeeoChoice(id: "trip", title: String(localized: "여행 가서 먹을 곳 찾기")),
+        ])
+    }
+
     /// 수익모델 — 무료 다운로드 + 무료 · Plus · Pro. 칸마다 주 · 월 · 연 구독과 평생.
     /// (1.0.2 빌드 5 까지는 유료 다운로드였다. 그때 산 사람은 Pro 평생 → RestaurantPlan.boughtTheApp)
     /// 무엇이 어느 칸에서 열리는지는 `RestaurantFeature.tier` 한 곳, 상품은 `RestaurantPlan` 에 있다.
