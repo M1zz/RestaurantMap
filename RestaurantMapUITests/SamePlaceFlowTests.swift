@@ -85,6 +85,9 @@ final class SamePlaceFlowTests: XCTestCase {
             // 저장 뒤에 LeeoKit 설문이 뜰 수 있다 — 이 시험이 볼 것이 아니다
             let later = app.buttons["다음에"].firstMatch
             if later.waitForExistence(timeout: 4) { later.tap() }
+            // 다섯 곳째를 저장하면 요금제 화면이 한 번 뜬다. 떠 있으면 다음 추가 단추를 가린다
+            let paywall = app.buttons["나중에"].firstMatch
+            if paywall.waitForExistence(timeout: 4) { paywall.tap(); sleep(1) }
         }
         let search = app.searchFields.firstMatch
         for _ in 0..<3 where !search.isHittable { app.swipeDown() }
