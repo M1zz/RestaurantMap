@@ -245,7 +245,7 @@ struct JourneyView: View {
 
 // MARK: - 맛집 카드첩
 //
-// 여정 맨 위, 옆으로 넘기는 큰 사진 카드. 내가 찍은 방문 사진은 카드가 되어 남고,
+// 여정 맨 위, 옆으로 넘기는 큰 사진 카드. 식당마다 가장 빛난 날의 사진이 카드 한 장이 되고,
 // 자주 가는 집일수록 · 점수를 높게 줄수록 테두리가 빛난다. 카드가 적을 때는 기록을 권하는 카드가 뒤에 붙는다.
 
 /// 카드 테두리가 얼마나 빛나는가 (0~1). 반은 얼마나 자주 갔나, 반은 그날 얼마나 좋았나.
@@ -280,8 +280,8 @@ struct CardGlow: Equatable {
     }
 }
 
-/// 내 방문 사진 한 장이 카드 한 장.
-private struct MemoryCard: Identifiable {
+/// 식당 한 곳이 카드 한 장 — 그 집에서 가장 빛난 날의 사진.
+struct MemoryCard: Identifiable {
     let restaurant: Restaurant
     let visit: Visit
     let photo: VisitPhoto
@@ -324,14 +324,19 @@ struct CardShelf: View {
 
     static let cardSize = CGSize(width: 250, height: 330)
 
-    /// 사진이 있는 방문 — 빛나는 카드부터, 같으면 최근 것부터. 스무 장까지.
-    private var memories: [MemoryCard] {
-        restaurants.filter { !$0.isGone && !$0.isWishlist }
+    private var memories: [MemoryCard] { Self.cards(from: restaurants) }
+
+    /// 식당마다 한 장 — 그 집에서 가장 빛난 날(같으면 최근)의 사진. 빛나는 카드부터 스무 장까지.
+    /// 방문마다 한 장씩 만들면 자주 가는 집의 카드가 첫 화면에 여러 장 겹친다.
+    static func cards(from restaurants: [Restaurant]) -> [MemoryCard] {
+        var seen = Set<PersistentIdentifier>()
+        return restaurants.filter { !$0.isGone && !$0.isWishlist }
             .flatMap { r in (r.visits ?? []).compactMap { v -> MemoryCard? in
                 guard !v.isGone, let photo = v.heroPhoto else { return nil }
                 return MemoryCard(restaurant: r, visit: v, photo: photo)
             } }
             .sorted { ($0.glow.value, $0.visit.visitDate) > ($1.glow.value, $1.visit.visitDate) }
+            .filter { seen.insert($0.restaurant.persistentModelID).inserted }
             .prefix(20).map { $0 }
     }
 
