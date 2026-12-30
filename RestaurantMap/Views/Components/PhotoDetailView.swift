@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 전체화면 사진 뷰어 (스와이프로 이동, 핀치 줌 지원)
 struct PhotoDetailView: View {
@@ -62,6 +63,7 @@ struct PhotoDetailView: View {
             VStack {
                 Spacer()
                 Text("\(currentIndex + 1) / \(photos.count)")
+                    .leeoRolling(currentIndex)
                     .font(.caption)
                     .foregroundStyle(.white)
                     .padding(.horizontal, 12)

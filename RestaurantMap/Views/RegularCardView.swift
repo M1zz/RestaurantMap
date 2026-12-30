@@ -505,6 +505,7 @@ struct ShareCardSheet: View {
                             .shadow(color: .black.opacity(0.12), radius: 12, y: 4)
                             .frame(maxWidth: 400)
                             .accessibilityLabel(Text(verbatim: title))
+                            .transition(.leeoBlur)
                     } else if case .lists = subject, lists.isEmpty {
                         ContentUnavailableView("아직 카드에 담을 맛집이 없어요", systemImage: "list.star",
                                                description: Text("다녀온 곳에 별점을 남기면 리스트가 생겨요."))
@@ -531,7 +532,11 @@ struct ShareCardSheet: View {
                 }
             }
             .onAppear { if let first = lists.first, !lists.contains(list) { list = first } }
-            .task(id: renderKey) { image = render() }
+            .task(id: renderKey) {
+                let rendered = render()
+                // 처음 그려진 카드만 흐릿했다가 선명해진다
+                if image == nil { withAnimation(.easeOut(duration: 0.3)) { image = rendered } } else { image = rendered }
+            }
         }
     }
 

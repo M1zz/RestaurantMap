@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 여러 사진을 그리드 레이아웃으로 표시하는 갤러리 뷰
 struct PhotoGalleryView: View {
@@ -70,9 +71,7 @@ struct PhotoGalleryView: View {
             .fill(Color.gray.opacity(0.2))
             .frame(width: 100, height: 100)
             .cornerRadius(8)
-            .overlay {
-                ProgressView()
-            }
+            .leeoSkeleton(true)
     }
 
     private var failurePlaceholder: some View {
@@ -104,7 +103,7 @@ struct PhotoDataImage<Content: View, Loading: View, Failure: View>: View {
     var body: some View {
         Group {
             if let image {
-                content(Image(platformImage: image))
+                content(Image(platformImage: image)).transition(.leeoBlur)
             } else if failed {
                 failure()
             } else {
@@ -125,7 +124,8 @@ struct PhotoDataImage<Content: View, Loading: View, Failure: View>: View {
             }.value
             if let decoded {
                 if let key { PhotoDownsampler.thumbnails.setObject(decoded, forKey: key, cost: decoded.memoryCost) }
-                image = decoded
+                // 방금 푼 사진만 흐릿했다가 선명해진다 (쥐어 둔 사진은 바로 보인다)
+                withAnimation(.easeOut(duration: 0.3)) { image = decoded }
             } else {
                 failed = true
             }
