@@ -421,6 +421,8 @@ struct ReviewComposeView: View {
                         if publishes, let problem, !text.isEmpty { Text(verbatim: problem.message).foregroundStyle(.red) }
                         Spacer()
                         Text(verbatim: "\(text.count)/\(RegularReview.textLimit)")
+                            .leeoRolling(text.count)
+                            .leeoShake(trigger: text.count > RegularReview.textLimit, when: text.count > RegularReview.textLimit)
                     }
                 }
 

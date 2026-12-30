@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 방문 상세 화면 상단의 큰 히어로 이미지
 struct HeroImageView: View {
@@ -30,9 +31,7 @@ struct HeroImageView: View {
         Rectangle()
             .fill(Color.gray.opacity(0.2))
             .frame(height: height)
-            .overlay {
-                ProgressView()
-            }
+            .leeoSkeleton(true)
     }
 
     private var failurePlaceholder: some View {

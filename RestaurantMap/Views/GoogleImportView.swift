@@ -7,6 +7,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import CoreLocation
 
@@ -105,6 +106,7 @@ struct GoogleImportView: View {
             if progress.total > 0 {
                 ProgressView(value: Double(progress.done), total: Double(progress.total))
                 Text("장소 위치를 찾는 중이에요 \(progress.done)/\(progress.total)")
+                    .leeoRolling(progress.done)
             } else {
                 ProgressView()
                 Text("파일을 읽는 중이에요")

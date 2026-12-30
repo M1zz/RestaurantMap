@@ -14,6 +14,7 @@
 //
 
 import SwiftUI
+import LeeoKit
 import SwiftData
 import PhotosUI
 import MapKit
@@ -214,6 +215,7 @@ struct PhotoImportView: View {
             Text(progress.label).font(.headline)
             Text(verbatim: "\(progress.done) / \(progress.total)")
                 .font(.body.monospacedDigit())
+                .leeoRolling(progress.done)
                 .foregroundStyle(.secondary)
         }
         .padding(32)

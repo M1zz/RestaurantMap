@@ -659,6 +659,7 @@ struct RestaurantListView: View {
             Spacer()
             Text("\(count)")
                 .font(.caption)
+                .leeoRolling(count)
                 .foregroundStyle(.secondary)
         }
         .font(.headline)

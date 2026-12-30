@@ -118,9 +118,7 @@ struct SettingsView: View {
                             LeeoRowLabel("iCloud에 백업", systemImage: "icloud.and.arrow.up")
                             LockBadge(feature: .backup)
                             Spacer()
-                            if backupService.isBackingUp {
-                                ProgressView()
-                            }
+                            LeeoPhaseIcon(backupService.isBackingUp ? .loading : .idle)
                         }
                     }
                     .leeoSettingsRow()
@@ -133,9 +131,7 @@ struct SettingsView: View {
                         HStack {
                             LeeoRowLabel("iCloud에서 복구", systemImage: "icloud.and.arrow.down")
                             Spacer()
-                            if backupService.isRestoring {
-                                ProgressView()
-                            }
+                            LeeoPhaseIcon(backupService.isRestoring ? .loading : .idle)
                         }
                     }
                     .leeoSettingsRow()
