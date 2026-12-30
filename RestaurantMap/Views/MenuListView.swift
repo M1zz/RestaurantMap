@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 struct MenuListView: View {
     @Environment(\.modelContext) private var modelContext
@@ -91,6 +92,8 @@ struct MenuListView: View {
                 }
             }
         }
+        // 피사계 심도: 메뉴 추가 · 메뉴 자세히 시트가 뜬 동안 메뉴판이 뒤로 물러난다
+        .leeoDepth(showingAddMenu || selectedMenu != nil)
         .toolbar {
             if !sortedMenus.isEmpty {
                 ToolbarItem(placement: .sheetAction) {

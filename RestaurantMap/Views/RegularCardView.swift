@@ -505,6 +505,7 @@ struct ShareCardSheet: View {
                             .shadow(color: .black.opacity(0.12), radius: 12, y: 4)
                             .frame(maxWidth: 400)
                             .accessibilityLabel(Text(verbatim: title))
+                            .leeoPan(lists.firstIndex(of: list) ?? 0)   // 옆으로 돌리기: 리스트를 바꾸면 그 차례 쪽에서 들어온다
                             .transition(.leeoBlur)
                     } else if case .lists = subject, lists.isEmpty {
                         ContentUnavailableView("아직 카드에 담을 맛집이 없어요", systemImage: "list.star",
