@@ -265,6 +265,8 @@ struct RestaurantListView: View {
                     avoidedSection(avoided, ranks: ranks)
                 }
             }
+            // 피사계 심도: 시트가 뜬 동안 목록이 뒤로 물러난다
+            .leeoDepth(showingAddSheet || showingPhotoImport || showingListCard || showingReviews || showingDetail)
             .compactSections(newDesign)
             .paperBackground()
             .navigationTitle(newDesign ? Text("도장첩", comment: "Tab and screen title: the user's stamp book of restaurants") : Text("식당 목록"))

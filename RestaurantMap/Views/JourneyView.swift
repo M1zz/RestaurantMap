@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 /// 여정 — 앱을 열면 가장 먼저 보이는 화면. 내가 다녀온 발자취와 단골이 되어 가는 집을 한눈에.
 /// 식당 검색은 기록하거나 새로 찾아볼 때만 쓰므로 여기에 두지 않고, '기록하기'가 지도의 검색을 연다.
@@ -344,10 +345,12 @@ struct CardShelf: View {
                 ForEach(memories) { card in
                     Button { open(card.restaurant) } label: { MemoryCardView(card: card) }
                         .buttonStyle(.plain)
+                        .leeoPeekItem()   // 화면 밖 암시: 옆에 걸친 카드는 살짝 작고 옅게
                 }
                 ForEach(invites) { invite in
                     Button(action: record) { InviteCardView(invite: invite) }
                         .buttonStyle(.plain)
+                        .leeoPeekItem()
                 }
             }
             .scrollTargetLayout()

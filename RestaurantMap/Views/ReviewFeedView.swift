@@ -52,6 +52,8 @@ struct ReviewFeedView: View {
     var body: some View {
         NavigationStack {
             list
+            // 피사계 심도: 후기 쓰기 · 규칙 시트가 뜬 동안 후기 목록이 뒤로 물러난다
+            .leeoDepth(composing != nil || showsRules)
             .navigationTitle("단골 후기")
             .toolbar {
                 if let onClose {

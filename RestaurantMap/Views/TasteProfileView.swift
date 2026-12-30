@@ -13,6 +13,7 @@
 
 import SwiftUI
 import SwiftData
+import LeeoKit
 
 struct TasteProfileView: View {
     @Environment(\.modelContext) private var modelContext
@@ -41,6 +42,8 @@ struct TasteProfileView: View {
                 if !report.favorites.isEmpty { favoritesSection(report) }
                 insightSection(report)
             }
+            // 피사계 심도: 식당 · 맛집 시트가 뜬 동안 취향 화면이 뒤로 물러난다
+            .leeoDepth(opened != nil || famousOpened != nil || tipping)
             .paperBackground()
             .navigationTitle("취향")
             .sheet(item: $opened) { RestaurantDetailView(restaurant: $0) }
