@@ -34,6 +34,8 @@ struct AddRestaurantView: View {
     @State private var selectedCoordinate: CLLocationCoordinate2D
     @State private var region: MKCoordinateRegion
     @State private var showingMap = false
+    /// 지도에서 자리를 직접 골랐나. 골랐으면 늦게 잡힌 지금 위치가 덮어쓰지 않는다.
+    @State private var pickedOnMap = false
 
     /// 무료 한도(식당 30곳)를 세는 데 쓴다. 가본 곳 · 가볼 곳을 합친다.
     @Query private var savedRestaurants: [Restaurant]
@@ -239,7 +241,7 @@ struct AddRestaurantView: View {
             }
             .onChange(of: locator.userLocation?.latitude) { _, _ in
                 guard nearbyState == .locating, let here = locator.userLocation else { return }
-                if here.isMappable {
+                if here.isMappable, !pickedOnMap {
                     selectedCoordinate = here
                     region.center = here
                 }
@@ -249,7 +251,10 @@ struct AddRestaurantView: View {
                 if nearbyState == .locating, status == .denied || status == .restricted { nearbyState = .denied }
             }
             .sheet(isPresented: $showingMap) {
-                MapSelectionView(coordinate: $selectedCoordinate)
+                MapSelectionView(coordinate: Binding(
+                    get: { selectedCoordinate },
+                    set: { selectedCoordinate = $0; pickedOnMap = true }
+                ))
             }
             .sheet(item: $paywallFeature, onDismiss: {
                 // 막혀서 페이월에 갔다가 열고 돌아왔으면 하던 저장을 마친다.
@@ -477,6 +482,8 @@ struct AddRestaurantView: View {
     }
 }
 
+/// 지도에서 식당 자리를 고른다. 핀은 지도에 꽂혀 있고 누른 자리로만 옮겨 간다 —
+/// 화면 가운데를 자리로 삼으면 다 맞춘 뒤 손이 미끄러져도 자리가 바뀐다(사용자 의견, 2026-12-31).
 struct MapSelectionView: View {
     @Environment(\.dismiss) private var dismiss
     @Binding var coordinate: CLLocationCoordinate2D
@@ -497,10 +504,27 @@ struct MapSelectionView: View {
     
     var body: some View {
         NavigationStack {
-            Map(position: $position)
-                .onMapCameraChange { context in
-                    // 쓸 수 없는 중심(지구가 다 보이게 줄였을 때 등)은 받지 않는다 — 식당 좌표로 저장된다
-                    if context.region.center.isMappable { selectedLocation = context.region.center }
+            MapReader { map in
+                Map(position: $position) {
+                    Annotation("위치 선택", coordinate: selectedLocation, anchor: .bottom) {
+                        Image(systemName: "mappin")
+                            .foregroundStyle(.red)
+                            .font(.system(size: 40))
+                            .accessibilityIdentifier("locationPin")
+                    }
+                    .annotationTitles(.hidden)
+                }
+                .onTapGesture { point in
+                    // 쓸 수 없는 자리(지구 바깥 등)는 받지 않는다 — 식당 좌표로 저장된다
+                    if let spot = map.convert(point, from: .local), spot.isMappable { selectedLocation = spot }
+                }
+            }
+                .safeAreaInset(edge: .bottom) {
+                    Text("지도를 누르면 핀이 옮겨져요")
+                        .multilineTextAlignment(.center)
+                        .padding()
+                        .frame(maxWidth: .infinity)
+                        .background(.bar)
                 }
                 .navigationTitle("위치 선택")
                 .inlineNavigationTitle()
@@ -518,12 +542,6 @@ struct MapSelectionView: View {
                             dismiss()
                         }
                     }
-                }
-                .overlay(alignment: .center) {
-                    Image(systemName: "mappin")
-                        .foregroundStyle(.red)
-                        .font(.system(size: 40))
-                        .offset(y: -20)
                 }
         }
     }
