@@ -91,6 +91,7 @@
 		ABFDA4457021684BED378416 /* RegularCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAFDA4457021684BED378416 /* RegularCardView.swift */; };
 		AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC01CA8B07C7FC0BBDD5907F /* ScoreViews.swift */; };
 		AD4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift */; };
+		ADA0D2E55A07000000000001 /* AddressSpot.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA0D2E55A07000000000001 /* AddressSpot.swift */; };
 		AD5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift */; };
 		AD5DD7478A564E4BCEFD6FFC /* PlaceHours.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */; };
 		ADD344414C33E6D2075E459E /* VisitScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD344414C33E6D2075E459E /* VisitScore.swift */; };
@@ -273,6 +274,7 @@
 		AAFDA4457021684BED378416 /* RegularCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegularCardView.swift; sourceTree = "<group>"; };
 		AC01CA8B07C7FC0BBDD5907F /* ScoreViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreViews.swift; sourceTree = "<group>"; };
 		AC4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyRestaurants.swift; sourceTree = "<group>"; };
+		ACA0D2E55A07000000000001 /* AddressSpot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressSpot.swift; sourceTree = "<group>"; };
 		AC5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoImportView.swift; sourceTree = "<group>"; };
 		AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHours.swift; sourceTree = "<group>"; };
 		ACD344414C33E6D2075E459E /* VisitScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisitScore.swift; sourceTree = "<group>"; };
@@ -400,6 +402,7 @@
 			isa = PBXGroup;
 			children = (
 				AC4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift */,
+				ACA0D2E55A07000000000001 /* AddressSpot.swift */,
 				AC5DD7478A564E4BCEFD6FFC /* PlaceHours.swift */,
 				DE32945D7EBD40BC914B5F12 /* RoutePlanner.swift */,
 				68A098629C0D400DBFE7ADB4 /* RestaurantExport.swift */,
@@ -903,6 +906,7 @@
 				AB16EADDC6616A5907499656 /* Regular.swift in Sources */,
 				AD5CE6C5A9FB57F9D2E9D64B /* PhotoImportView.swift in Sources */,
 				AD4CC6367F453D3ABDEC5EEB /* NearbyRestaurants.swift in Sources */,
+				ADA0D2E55A07000000000001 /* AddressSpot.swift in Sources */,
 				AD5DD7478A564E4BCEFD6FFC /* PlaceHours.swift in Sources */,
 				3336BD53930C467CA748977B /* RoutePlanner.swift in Sources */,
 				AD01CA8B07C7FC0BBDD5907F /* ScoreViews.swift in Sources */,

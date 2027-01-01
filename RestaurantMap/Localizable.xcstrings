@@ -188580,6 +188580,154 @@
         }
       }
     },
+    "주소만으로는 정확한 자리를 알기 어려워요. 위치 고치기에서 핀을 확인해 주세요." : {
+      "localizations" : {
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podle této adresy nejde určit přesné místo. Zkontrolujte špendlík v části „Upravit polohu“."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adressen er ikke nok til at finde det præcise sted. Tjek nålen under \"Ret placering\"."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit dieser Adresse lässt sich der genaue Ort nicht bestimmen. Prüfe die Stecknadel unter „Ort anpassen“."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Η διεύθυνση δεν αρκεί για να βρεθεί το ακριβές σημείο. Ελέγξτε την πινέζα στη «Διόρθωση τοποθεσίας»."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We can't tell the exact spot from this address. Check the pin in Adjust Location."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "We can't tell the exact spot from this address. Check the pin in Adjust Location."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con esta dirección no podemos saber el punto exacto. Revisa el marcador en «Corregir ubicación»."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarkkaa paikkaa ei löydy pelkän osoitteen perusteella. Tarkista nuppineula kohdasta ”Korjaa sijaintia”."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette adresse ne suffit pas pour trouver l'endroit exact. Vérifiez le repère dans « Corriger l'emplacement »."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alamat ini belum cukup untuk menentukan titik yang tepat. Periksa pin di \"Perbaiki lokasi\"."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Questo indirizzo non basta per trovare il punto esatto. Controlla il segnaposto in \"Correggi posizione\"."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "この住所だけでは正確な場所がわかりません。「位置を直す」でピンを確認してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "주소만으로는 정확한 자리를 알기 어려워요. 위치 고치기에서 핀을 확인해 주세요."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adressen er ikke nok til å finne det nøyaktige stedet. Sjekk nålen under «Juster plassering»."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Met dit adres kunnen we de exacte plek niet bepalen. Controleer de speld bij \"Locatie aanpassen\"."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sam adres nie wystarcza, by ustalić dokładne miejsce. Sprawdź pinezkę w sekcji „Popraw lokalizację”."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Só com este endereço não dá para saber o ponto exato. Confira o marcador em \"Corrigir localização\"."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По этому адресу не удалось определить точное место. Проверьте метку в разделе «Изменить место»."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adressen räcker inte för att hitta den exakta platsen. Kontrollera nålen under ”Justera plats”."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ที่อยู่นี้ยังไม่พอที่จะระบุตำแหน่งที่แน่นอน โปรดตรวจสอบหมุดใน \"แก้ตำแหน่ง\""
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu adresle tam yeri belirleyemiyoruz. Lütfen \"Konumu düzelt\" bölümünden iğneyi kontrol edin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chỉ với địa chỉ này thì chưa xác định được vị trí chính xác. Hãy kiểm tra ghim trong \"Sửa vị trí\"."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅凭这个地址无法确定准确位置。请在“修改位置”中确认图钉。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只憑這個地址無法確定準確位置。請在「修改位置」中確認圖釘。"
+          }
+        }
+      }
+    },
     "위치 고치기" : {
       "localizations" : {
         "cs" : {
