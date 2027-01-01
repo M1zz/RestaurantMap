@@ -94,7 +94,7 @@ struct RestaurantDetailView: View {
                                 Label("친구에게 보내기", systemImage: "paperplane")
                             }
                             #else
-                            // 시트의 메뉴 안에 둔 ShareLink 는 눌러도 메뉴만 닫힌다 — 공유 창은 이 화면이 띄운다.
+                            // 이 화면에서는 메뉴 안 ShareLink 를 눌러도 메뉴만 닫혔다(iOS 27 시뮬레이터, 원인 못 찾음. 빈 시트의 메뉴에서는 열린다) — 공유 창은 이 화면이 띄운다.
                             Button("친구에게 보내기", systemImage: "paperplane") { sending = invite }
                             #endif
                         }
