@@ -55,12 +55,12 @@ https://m1zz.github.io/RestaurantMap/
 Pro에서는 저장한 식당에 머물다 나오면 40분 뒤 방문 기록을 남기라고 알려 줍니다. 위치 권한을 허용했을 때만 동작합니다.
 
 iCloud 백업
-기록은 기기에 저장되고, Pro에서는 원할 때 내 iCloud에 백업하고 복구할 수 있습니다.
+iCloud에 로그인되어 있으면 기록이 내 iCloud에 자동으로 백업됩니다. 무료입니다. Pro에서는 원할 때 직접 백업을 한 번 더 남길 수 있고, 복구는 누구나 할 수 있습니다.
 
 무료, Plus, Pro
 가본 곳과 가볼 곳을 합쳐 식당 10곳까지 무료로 저장하고, 지도 검색과 위치 직접 고르기, 방문 기록, 미식 기준과 맛 기록, 단골 인정과 맛 지도, 길찾기와 전화, 식당과 방문 기록 CSV 내보내기를 쓸 수 있습니다. 10곳이 넘는 기록도 언제든 보고 고치고 지울 수 있습니다.
 Plus는 식당 무제한 저장, 음식 종류 직접 추가, 미식 기준 총평, 기록이 말하는 취향, 단골 카드 꾸며 내보내기를 엽니다.
-Pro는 Plus의 모든 기능에 다녀온 뒤 기록 알림과 iCloud 백업을 더합니다.
+Pro는 Plus의 모든 기능에 다녀온 뒤 기록 알림과 원할 때 하는 iCloud 백업을 더합니다.
 Plus와 Pro는 주간, 월간, 연간 구독 또는 한 번 결제하는 평생 이용 중에 고를 수 있습니다. 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신되며, App Store 계정 설정에서 관리하고 해지할 수 있습니다.
 이전에 앱을 구입하신 분은 추가 결제 없이 Pro를 평생 쓸 수 있습니다.
 광고와 회원가입이 없고, 기록은 기기에 저장됩니다.
@@ -125,12 +125,12 @@ After-visit reminders
 With Pro, we remind you to log a visit 40 minutes after you leave a saved restaurant. This works only if you allow location access.
 
 Backup to iCloud
-Your records stay on your device, and with Pro you can back up to and restore from your own iCloud whenever you like.
+When you’re signed in to iCloud, your records are backed up to your own iCloud automatically, for free. With Pro, you can also make an extra backup whenever you like, and anyone can restore.
 
 Free, Plus, and Pro
 For free, you can save up to 10 restaurants, Visited and Want to Go combined, and use map search, pick a spot yourself, visit logs, gourmet criteria and taste notes, regulars and your taste map, directions and calling, and CSV export of your restaurants and visits. Anything past 10 places can always be viewed, edited, and deleted.
 Plus unlocks unlimited restaurants, your own food types, the gourmet criteria summary, what your records say about your taste, and designed regular cards to share.
-Pro includes everything in Plus, plus after-visit reminders and iCloud backup.
+Pro includes everything in Plus, plus after-visit reminders and on-demand iCloud backup.
 Plus and Pro are available as a weekly, monthly, or yearly subscription, or as a one-time lifetime purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period, and you can manage or cancel them in your App Store account settings.
 If you already bought the app, you keep Pro for life at no extra cost.
 No ads, no sign-up, and your records stay on your device.
@@ -195,12 +195,12 @@ After-visit reminders
 With Pro, we remind you to log a visit 40 minutes after you leave a saved restaurant. This works only if you allow location access.
 
 Backup to iCloud
-Your records stay on your device, and with Pro you can back up to and restore from your own iCloud whenever you like.
+When you’re signed in to iCloud, your records are backed up to your own iCloud automatically, for free. With Pro, you can also make an extra backup whenever you like, and anyone can restore.
 
 Free, Plus and Pro
 For free, you can save up to 10 restaurants, Visited and Want to Go combined, and use map search, pick a spot yourself, visit logs, gourmet criteria and taste notes, regulars and your taste map, directions and calling, and CSV export of your restaurants and visits. Anything past 10 places can always be viewed, edited, and deleted.
 Plus unlocks unlimited restaurants, your own food types, the gourmet criteria summary, what your records say about your taste, and designed regular cards to share.
-Pro includes everything in Plus, plus after-visit reminders and iCloud backup.
+Pro includes everything in Plus, plus after-visit reminders and on-demand iCloud backup.
 Plus and Pro are available as a weekly, monthly or yearly subscription, or as a one-off lifetime purchase. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period, and you can manage or cancel them in your App Store account settings.
 If you have already bought the app, you keep Pro for life at no extra cost.
 No ads, no sign-up, and your records stay on your device.
@@ -265,12 +265,12 @@ https://m1zz.github.io/RestaurantMap/ja/
 Proなら、保存したお店に滞在して店を出た40分後に、訪問記録を残すようお知らせします。位置情報の利用を許可した場合のみ動作します。
 
 iCloudバックアップ
-記録は端末に保存され、Proなら好きなタイミングで自分のiCloudにバックアップ・復元できます。
+iCloudにサインインしていれば、記録は自分のiCloudに自動でバックアップされます。無料です。Proなら好きなタイミングで手動のバックアップも残せます。復元は誰でも使えます。
 
 無料、Plus、Pro
 行った店と行きたい店を合わせて10軒まで無料で保存でき、地図検索、場所の直接指定、訪問記録、グルメ基準と味の記録、常連の認定と味マップ、経路案内と電話、店と訪問記録のCSV書き出しを使えます。10軒を超えた記録もいつでも見て、直して、削除できます。
 Plusでは店の無制限保存、料理の種類の追加、グルメ基準の総評、記録が語る好み、常連カードのデザインと書き出しが使えます。
-Proでは、Plusのすべての機能に加えて、訪問後の記録リマインドとiCloudバックアップが使えます。
+Proでは、Plusのすべての機能に加えて、訪問後の記録リマインドと手動のiCloudバックアップが使えます。
 PlusとProは、週・月・年の購読か、一度の支払いでずっと使える買い切りから選べます。購読は、期間終了の24時間前までに解約しない限り自動で更新され、App Storeのアカウント設定で管理・解約できます。
 すでにアプリを購入された方は、追加料金なしでProをずっとお使いいただけます。
 広告も会員登録もなく、記録は端末に保存されます。
@@ -335,12 +335,12 @@ https://m1zz.github.io/RestaurantMap/zh-Hans/
 开通 Pro 后，在保存的餐厅停留并离开 40 分钟后，会提醒你记录这次到访。仅在你允许位置权限时生效。
 
 iCloud 备份
-记录保存在设备上，开通 Pro 后，需要时可以备份到你自己的 iCloud，也可以随时恢复。
+登录 iCloud 后，记录会自动备份到你自己的 iCloud，完全免费。开通 Pro 后，还可以随时手动多备份一份。恢复功能人人可用。
 
 免费版、Plus 与 Pro
 去过的和想去的合计 10 家以内免费保存，并可使用地图搜索、手动选点、到访记录、美食标准与口味记录、常客认定与口味地图、路线与拨号，以及餐厅和到访记录的 CSV 导出。超过 10 家的记录也随时可以查看、修改和删除。
 Plus 解锁无限保存餐厅、自定义料理类型、美食标准总评、记录里的口味，以及精美的常客卡片分享。
-Pro 包含 Plus 的全部功能，并增加到访后的记录提醒和 iCloud 备份。
+Pro 包含 Plus 的全部功能，并增加到访后的记录提醒和手动 iCloud 备份。
 Plus 和 Pro 可以选择按周、按月、按年订阅，或一次付费永久使用。订阅会自动续订，除非在当前周期结束前至少 24 小时取消；你可以在 App Store 账户设置中管理或取消订阅。
 已经购买过本 App 的用户，无需额外付费即可永久使用 Pro。
 没有广告，无需注册，记录保存在你的设备上。
@@ -405,12 +405,12 @@ https://m1zz.github.io/RestaurantMap/zh-Hant/
 升級 Pro 後，在儲存的餐廳停留並離開 40 分鐘後，會提醒你記錄這次造訪。僅在你允許定位權限時生效。
 
 iCloud 備份
-紀錄儲存在裝置上，升級 Pro 後，需要時可以備份到你自己的 iCloud，也可以隨時還原。
+登入 iCloud 後，紀錄會自動備份到你自己的 iCloud，完全免費。升級 Pro 後，還可以隨時手動多備份一份。還原功能人人可用。
 
 免費版、Plus 與 Pro
 去過的和想去的合計 10 家以內免費儲存，並可使用地圖搜尋、手動選點、到訪記錄、美食標準與口味記錄、常客認定與口味地圖、路線與撥號，以及餐廳和到訪記錄的 CSV 匯出。超過 10 家的記錄也隨時可以查看、修改和刪除。
 Plus 解鎖無限儲存餐廳、自訂料理類型、美食標準總評、記錄裡的口味，以及精美的常客卡片分享。
-Pro 包含 Plus 的全部功能，並增加造訪後的記錄提醒和 iCloud 備份。
+Pro 包含 Plus 的全部功能，並增加造訪後的記錄提醒和手動 iCloud 備份。
 Plus 和 Pro 可以選擇每週、每月、每年訂閱，或一次付費永久使用。訂閱會自動續訂，除非在目前週期結束前至少 24 小時取消；你可以在 App Store 帳號設定中管理或取消訂閱。
 已經購買過本 App 的使用者，無需額外付費即可永久使用 Pro。
 沒有廣告，不需註冊，紀錄儲存在你的裝置上。
@@ -475,12 +475,12 @@ Insaeng — ваша личная гастрономическая карта, �
 С Pro через 40 минут после того, как вы ушли из сохранённого ресторана, придёт напоминание записать визит. Работает, только если вы разрешили доступ к геопозиции.
 
 Резервная копия в iCloud
-Записи хранятся на устройстве, а с Pro их можно в любой момент скопировать в ваш iCloud и восстановить оттуда.
+Если вы вошли в iCloud, записи автоматически и бесплатно копируются в ваш iCloud. С Pro можно в любой момент сделать ещё одну копию вручную, а восстановление доступно всем.
 
 Бесплатно, Plus и Pro
 Бесплатно можно сохранить до 10 ресторанов в списках «Был» и «Хочу сходить» вместе и пользоваться поиском по карте, выбором точки вручную, журналом визитов, гастрономическими критериями и заметками о вкусе, постоянными местами и картой вкуса, маршрутами и звонками, экспортом ресторанов и визитов в CSV. Записи сверх 10 мест всегда можно смотреть, править и удалять.
 Plus открывает неограниченное число ресторанов, свои виды кухни, сводку гастрономических критериев, раздел «Что говорят ваши записи» и оформленные карточки постоянного гостя для отправки.
-Pro включает всё из Plus, а также напоминания после визита и резервную копию в iCloud.
+Pro включает всё из Plus, а также напоминания после визита и резервную копию в iCloud вручную.
 Plus и Pro доступны как подписка на неделю, месяц или год либо как разовая покупка навсегда. Подписка продлевается автоматически, если не отменить её не позднее чем за 24 часа до конца текущего периода. Управлять подпиской и отменить её можно в настройках учётной записи App Store.
 Если вы уже купили приложение, Pro остаётся у вас навсегда без доплаты.
 Без рекламы и регистрации, записи хранятся на устройстве.
@@ -545,12 +545,12 @@ Recordatorio tras la visita
 Con Pro, te avisamos para que registres la visita 40 minutos después de salir de un restaurante guardado. Solo funciona si permites el acceso a tu ubicación.
 
 Copia de seguridad en iCloud
-Tus registros se guardan en el dispositivo y, con Pro, cuando quieras puedes copiarlos a tu iCloud y restaurarlos desde allí.
+Si has iniciado sesión en iCloud, tus registros se copian automáticamente y gratis en tu propio iCloud. Con Pro también puedes hacer una copia extra cuando quieras, y cualquiera puede restaurar.
 
 Gratis, Plus y Pro
 Gratis puedes guardar hasta 10 restaurantes entre visitados y por visitar, y usar la búsqueda en el mapa, elegir un punto tú mismo, el registro de visitas, los criterios gastronómicos y notas de sabor, los habituales y tu mapa de sabor, cómo llegar y llamar, y exportar restaurantes y visitas en CSV. Todo lo que pase de 10 sitios siempre se puede ver, editar y borrar.
 Plus desbloquea restaurantes ilimitados, tus propios tipos de comida, el resumen de criterios gastronómicos, lo que dicen tus registros sobre tu gusto y tarjetas de habitual diseñadas para compartir.
-Pro incluye todo lo de Plus, además de los recordatorios tras la visita y la copia de seguridad en iCloud.
+Pro incluye todo lo de Plus, además de los recordatorios tras la visita y la copia de seguridad manual en iCloud.
 Plus y Pro se ofrecen como suscripción semanal, mensual o anual, o como compra única de por vida. Las suscripciones se renuevan automáticamente salvo que se cancelen al menos 24 horas antes del final del periodo actual, y puedes gestionarlas o cancelarlas en los ajustes de tu cuenta del App Store.
 Si ya compraste la app, conservas Pro de por vida sin pagar nada más.
 Sin anuncios, sin registro y con tus datos guardados en tu dispositivo.
@@ -615,12 +615,12 @@ Erinnerung nach dem Besuch
 Mit Pro erinnern wir dich 40 Minuten nachdem du ein gespeichertes Restaurant verlassen hast daran, den Besuch einzutragen. Das funktioniert nur, wenn du den Zugriff auf deinen Standort erlaubst.
 
 iCloud-Backup
-Deine Einträge bleiben auf dem Gerät. Mit Pro kannst du sie, wann immer du möchtest, in deiner eigenen iCloud sichern und von dort wiederherstellen.
+Wenn du bei iCloud angemeldet bist, werden deine Einträge automatisch und kostenlos in deiner eigenen iCloud gesichert. Mit Pro kannst du jederzeit zusätzlich selbst ein Backup anlegen. Wiederherstellen können alle.
 
 Kostenlos, Plus und Pro
 Kostenlos speicherst du bis zu 10 Restaurants, Besucht und Will hin zusammen, und nutzt Kartensuche, eigene Ortswahl, Besuchsprotokoll, Gourmet-Kriterien und Geschmacksnotizen, Stammlokale und Geschmackskarte, Routen und Anrufe sowie den CSV-Export deiner Restaurants und Besuche. Alles über 10 Orte kannst du jederzeit ansehen, bearbeiten und löschen.
 Plus schaltet unbegrenzt viele Restaurants frei, eigene Speisearten, die Zusammenfassung der Gourmet-Kriterien, was deine Einträge über deinen Geschmack sagen, und gestaltete Stammgast-Karten zum Teilen.
-Pro enthält alles aus Plus und dazu Erinnerungen nach dem Besuch und das iCloud-Backup.
+Pro enthält alles aus Plus und dazu Erinnerungen nach dem Besuch und das manuelle iCloud-Backup.
 Plus und Pro gibt es als Wochen-, Monats- oder Jahresabo oder als einmaligen Kauf auf Lebenszeit. Abos verlängern sich automatisch, wenn sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt werden. Verwalten und kündigen kannst du sie in den Einstellungen deines App Store-Accounts.
 Wenn du die App schon gekauft hast, behältst du Pro ohne Aufpreis auf Lebenszeit.
 Keine Werbung, keine Anmeldung, und deine Einträge bleiben auf deinem Gerät.
@@ -685,12 +685,12 @@ Rappel après la visite
 Avec Pro, nous vous rappelons de noter votre visite 40 minutes après avoir quitté un restaurant enregistré. Cela ne fonctionne que si vous autorisez l’accès à votre position.
 
 Sauvegarde iCloud
-Vos données restent sur votre appareil, et avec Pro, vous pouvez les sauvegarder sur votre iCloud et les restaurer quand vous voulez.
+Si vous êtes connecté à iCloud, vos données sont sauvegardées automatiquement et gratuitement sur votre propre iCloud. Avec Pro, vous pouvez aussi faire une sauvegarde de plus quand vous voulez, et tout le monde peut restaurer.
 
 Gratuit, Plus et Pro
 Gratuitement, enregistrez jusqu'à 10 restaurants entre visités et à essayer, et profitez de la recherche sur la carte, du choix manuel d'un point, du carnet de visites, des critères gastronomiques et notes de goût, des habitués et de la carte des goûts, de l'itinéraire et de l'appel, et de l'export CSV de vos restaurants et visites. Au-delà de 10 adresses, tout reste consultable, modifiable et supprimable.
 Plus débloque les restaurants illimités, vos propres types de cuisine, le résumé des critères gastronomiques, ce que disent vos notes sur vos goûts et des cartes d'habitué soignées à partager.
-Pro comprend tout Plus, ainsi que les rappels après la visite et la sauvegarde iCloud.
+Pro comprend tout Plus, ainsi que les rappels après la visite et la sauvegarde iCloud à la demande.
 Plus et Pro sont proposés en abonnement hebdomadaire, mensuel ou annuel, ou en achat unique à vie. Les abonnements se renouvellent automatiquement sauf résiliation au moins 24 heures avant la fin de la période en cours, et vous pouvez les gérer ou les résilier dans les réglages de votre compte App Store.
 Si vous avez déjà acheté l’app, vous gardez Pro à vie sans rien payer de plus.
 Sans publicité, sans inscription, et vos données restent sur votre appareil.
@@ -755,12 +755,12 @@ Promemoria dopo la visita
 Con Pro ti ricordiamo di registrare la visita 40 minuti dopo che sei uscito da un ristorante salvato. Funziona solo se consenti l’accesso alla posizione.
 
 Backup su iCloud
-I tuoi dati restano sul dispositivo, e con Pro quando vuoi puoi salvarli sul tuo iCloud e ripristinarli.
+Se hai effettuato l’accesso a iCloud, i tuoi dati vengono salvati automaticamente e gratis sul tuo iCloud. Con Pro puoi anche fare un backup in più quando vuoi, e il ripristino è per tutti.
 
 Gratis, Plus e Pro
 Gratis puoi salvare fino a 10 ristoranti tra visitati e da provare, e usare la ricerca sulla mappa, la scelta manuale del punto, il diario delle visite, i criteri gastronomici e le note di gusto, gli abituali e la mappa del gusto, indicazioni e chiamate, e l'esportazione CSV di ristoranti e visite. Oltre i 10 posti puoi sempre vedere, modificare ed eliminare tutto.
 Plus sblocca ristoranti illimitati, i tuoi tipi di cucina, il riepilogo dei criteri gastronomici, cosa dicono i tuoi appunti sul tuo gusto e schede da abituale curate da condividere.
-Pro include tutto Plus, più i promemoria dopo la visita e il backup su iCloud.
+Pro include tutto Plus, più i promemoria dopo la visita e il backup manuale su iCloud.
 Plus e Pro sono disponibili con abbonamento settimanale, mensile o annuale, oppure con un acquisto unico a vita. Gli abbonamenti si rinnovano automaticamente se non vengono disdetti almeno 24 ore prima della fine del periodo in corso, e puoi gestirli o disdirli nelle impostazioni del tuo account App Store.
 Se hai già comprato l’app, Pro resta tuo a vita senza costi aggiuntivi.
 Niente pubblicità, niente registrazione, e i tuoi dati restano sul dispositivo.
@@ -825,12 +825,12 @@ Lembrete depois da visita
 Com o Pro, avisamos para você registrar a visita 40 minutos depois de sair de um restaurante salvo. Só funciona se você permitir o acesso à localização.
 
 Backup no iCloud
-Seus registros ficam no dispositivo e, com o Pro, quando quiser você pode fazer backup no seu iCloud e restaurar de lá.
+Se você estiver conectado ao iCloud, seus registros são copiados automaticamente e de graça para o seu próprio iCloud. Com o Pro, você também pode fazer um backup extra quando quiser, e qualquer pessoa pode restaurar.
 
 Grátis, Plus e Pro
 De graça, você salva até 10 restaurantes somando visitados e quero ir, e usa busca no mapa, escolha manual do ponto, registro de visitas, critérios gastronômicos e notas de sabor, frequentes e mapa de sabor, rotas e ligações, e exportação em CSV dos restaurantes e visitas. Tudo além de 10 lugares pode sempre ser visto, editado e apagado.
 O Plus libera restaurantes ilimitados, seus próprios tipos de comida, o resumo dos critérios gastronômicos, o que seus registros dizem sobre seu gosto e cartões de frequentador caprichados para compartilhar.
-O Pro inclui tudo do Plus, mais os lembretes depois da visita e o backup no iCloud.
+O Pro inclui tudo do Plus, mais os lembretes depois da visita e o backup manual no iCloud.
 Plus e Pro estão disponíveis em assinatura semanal, mensal ou anual, ou em compra única vitalícia. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual, e você pode gerenciá-las ou cancelá-las nos ajustes da sua conta da App Store.
 Se você já comprou o app, continua com o Pro para sempre, sem pagar nada a mais.
 Sem anúncios, sem cadastro, e seus registros ficam no seu dispositivo.
@@ -895,12 +895,12 @@ Insaeng คือแผนที่ร้านอาหารส่วนตั
 เมื่อใช้ Pro หลังคุณออกจากร้านที่บันทึกไว้ 40 นาที เราจะเตือนให้บันทึกการเยี่ยมชม ใช้งานได้เมื่ออนุญาตการเข้าถึงตำแหน่งเท่านั้น
 
 สำรองข้อมูลบน iCloud
-บันทึกของคุณเก็บไว้บนเครื่อง และเมื่อใช้ Pro ก็สำรองไปยัง iCloud ของคุณเองหรือกู้คืนได้ทุกเมื่อที่ต้องการ
+เมื่อลงชื่อเข้าใช้ iCloud บันทึกจะสำรองไปยัง iCloud ของคุณเองโดยอัตโนมัติ ฟรี เมื่อใช้ Pro ก็สำรองเพิ่มเองได้ทุกเมื่อที่ต้องการ ส่วนการกู้คืนใช้ได้ทุกคน
 
 ฟรี Plus และ Pro
 ฟรี บันทึกร้านได้สูงสุด 10 ร้าน รวมร้านที่เคยไปและอยากไป และใช้การค้นหาบนแผนที่ การเลือกจุดเอง บันทึกการไป เกณฑ์ความอร่อยและบันทึกรสชาติ ร้านประจำและแผนที่รสชาติ การนำทางและโทร และส่งออกร้านกับบันทึกการไปเป็น CSV ได้ บันทึกที่เกิน 10 ร้านยังดู แก้ไข และลบได้เสมอ
 Plus ปลดล็อกการบันทึกร้านไม่จำกัด เพิ่มประเภทอาหารเอง สรุปเกณฑ์ความอร่อย รสนิยมที่บันทึกบอก และการ์ดขาประจำสวยๆ สำหรับแชร์
-Pro มีทุกอย่างใน Plus พร้อมการเตือนให้บันทึกหลังไปร้านและการสำรองข้อมูล iCloud
+Pro มีทุกอย่างใน Plus พร้อมการเตือนให้บันทึกหลังไปร้านและการสำรองข้อมูล iCloud ด้วยตัวเอง
 Plus และ Pro เลือกได้ทั้งแบบสมัครสมาชิกรายสัปดาห์ รายเดือน รายปี หรือจ่ายครั้งเดียวใช้ได้ตลอดไป การสมัครสมาชิกจะต่ออายุอัตโนมัติ เว้นแต่จะยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบปัจจุบัน และจัดการหรือยกเลิกได้ในการตั้งค่าบัญชี App Store
 ผู้ที่ซื้อแอปไปแล้วใช้ Pro ได้ตลอดไปโดยไม่ต้องจ่ายเพิ่ม
 ไม่มีโฆษณา ไม่ต้องสมัครสมาชิก และบันทึกของคุณเก็บไว้บนเครื่อง
@@ -965,12 +965,12 @@ Nhắc ghi chép sau khi ghé
 Với Pro, 40 phút sau khi bạn rời một quán đã lưu, ứng dụng nhắc bạn ghi lại lượt ghé. Chỉ hoạt động khi bạn cho phép truy cập vị trí.
 
 Sao lưu iCloud
-Dữ liệu được lưu trên thiết bị, và với Pro, bạn có thể sao lưu lên iCloud của mình cũng như khôi phục bất cứ lúc nào.
+Khi bạn đăng nhập iCloud, dữ liệu tự động được sao lưu miễn phí lên iCloud của chính bạn. Với Pro, bạn còn có thể tự tạo thêm bản sao lưu bất cứ lúc nào, và ai cũng có thể khôi phục.
 
 Miễn phí, Plus và Pro
 Miễn phí, bạn lưu tối đa 10 quán gồm cả đã đến và muốn đến, và dùng tìm kiếm trên bản đồ, tự chọn điểm, nhật ký ghé thăm, tiêu chí ẩm thực và ghi chép vị, quán quen và bản đồ vị, chỉ đường và gọi điện, cùng xuất CSV quán và lượt ghé. Mọi ghi chép vượt 10 quán vẫn luôn xem, sửa và xóa được.
 Plus mở khóa lưu quán không giới hạn, tự thêm loại món, tổng hợp tiêu chí ẩm thực, ghi chép nói gì về khẩu vị và thẻ khách quen được thiết kế sẵn để chia sẻ.
-Pro gồm mọi tính năng của Plus, thêm lời nhắc ghi chép sau khi ghé và sao lưu iCloud.
+Pro gồm mọi tính năng của Plus, thêm lời nhắc ghi chép sau khi ghé và sao lưu iCloud thủ công.
 Plus và Pro có gói đăng ký theo tuần, tháng, năm hoặc mua một lần dùng trọn đời. Gói đăng ký tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kỳ hiện tại kết thúc, và bạn có thể quản lý hoặc hủy trong cài đặt tài khoản App Store.
 Nếu đã mua ứng dụng trước đây, bạn tiếp tục dùng Pro trọn đời mà không phải trả thêm.
 Không quảng cáo, không cần đăng ký và dữ liệu được lưu trên thiết bị của bạn.
@@ -1035,12 +1035,12 @@ Připomínka po návštěvě
 S Pro vám 40 minut po odchodu z uložené restaurace připomeneme, abyste si návštěvu zapsali. Funguje jen v případě, že povolíte přístup k poloze.
 
 Záloha na iCloudu
-Záznamy zůstávají v zařízení a s Pro je můžete kdykoli zazálohovat na vlastní iCloud a znovu obnovit.
+Když jste přihlášeni k iCloudu, záznamy se automaticky a zdarma zálohují na váš vlastní iCloud. S Pro můžete kdykoli vytvořit další zálohu ručně a obnovit data může každý.
 
 Zdarma, Plus a Pro
 Zdarma uložíte až 10 restaurací v seznamech navštívené a chci navštívit dohromady a můžete používat hledání na mapě, ruční výběr místa, deník návštěv, gurmánská kritéria a poznámky o chuti, stálé podniky a mapu chutí, navigaci a volání i export restaurací a návštěv do CSV. Záznamy nad 10 míst můžete vždy zobrazit, upravit i smazat.
 Plus odemyká neomezený počet restaurací, vlastní druhy jídel, souhrn gurmánských kritérií, co říkají vaše záznamy o vaší chuti a vyladěné karty štamgasta ke sdílení.
-Pro obsahuje vše z Plus a navíc připomínky po návštěvě a zálohu na iCloud.
+Pro obsahuje vše z Plus a navíc připomínky po návštěvě a ruční zálohu na iCloud.
 Plus a Pro jsou k dispozici jako týdenní, měsíční nebo roční předplatné, nebo jako jednorázový nákup napořád. Předplatné se automaticky obnovuje, pokud ho nezrušíte nejpozději 24 hodin před koncem aktuálního období. Spravovat a zrušit ho můžete v nastavení účtu App Store.
 Pokud jste si aplikaci už koupili, Pro vám zůstává napořád bez doplatku.
 Bez reklam a bez registrace, záznamy zůstávají v zařízení.
@@ -1105,12 +1105,12 @@ Påmindelse efter besøget
 Med Pro minder vi dig om at registrere besøget 40 minutter efter, at du har forladt en gemt restaurant. Det virker kun, hvis du giver adgang til din position.
 
 iCloud-backup
-Dine optegnelser ligger på enheden, og med Pro kan du når som helst tage backup til din egen iCloud og gendanne derfra.
+Når du er logget ind på iCloud, sikkerhedskopieres dine optegnelser automatisk og gratis til din egen iCloud. Med Pro kan du også selv tage en ekstra backup når som helst, og alle kan gendanne.
 
 Gratis, Plus og Pro
 Gratis kan du gemme op til 10 restauranter i Besøgt og Vil prøve tilsammen og bruge kortsøgning, selv at vælge et punkt, besøgslog, gourmetkriterier og smagsnoter, stamsteder og smagskort, rutevejledning og opkald samt CSV-eksport af restauranter og besøg. Alt over 10 steder kan altid ses, redigeres og slettes.
 Plus låser op for ubegrænset antal restauranter, dine egne madtyper, resuméet af gourmetkriterierne, hvad dine noter siger om din smag, og flotte stamgæstkort til deling.
-Pro rummer alt i Plus og derudover påmindelser efter besøget og iCloud-backup.
+Pro rummer alt i Plus og derudover påmindelser efter besøget og manuel iCloud-backup.
 Plus og Pro fås som abonnement pr. uge, måned eller år eller som et engangskøb for altid. Abonnementer fornyes automatisk, medmindre de opsiges mindst 24 timer før den aktuelle periode udløber, og du kan administrere og opsige dem i dine App Store-kontoindstillinger.
 Har du allerede købt appen, beholder du Pro for altid uden ekstra betaling.
 Ingen reklamer, ingen tilmelding, og dine optegnelser bliver på enheden.
@@ -1175,12 +1175,12 @@ Insaeng: Χάρτης εστιατορίων
 Με το Pro, 40 λεπτά αφού φύγετε από ένα αποθηκευμένο εστιατόριο, σας υπενθυμίζουμε να καταγράψετε την επίσκεψη. Λειτουργεί μόνο αν επιτρέψετε την πρόσβαση στην τοποθεσία.
 
 Αντίγραφο ασφαλείας στο iCloud
-Οι καταγραφές μένουν στη συσκευή σας και, με το Pro, όποτε θέλετε μπορείτε να τις αποθηκεύσετε στο δικό σας iCloud και να τις επαναφέρετε.
+Όταν είστε συνδεδεμένοι στο iCloud, οι καταγραφές σας αποθηκεύονται αυτόματα και δωρεάν στο δικό σας iCloud. Με το Pro μπορείτε επίσης να δημιουργείτε ένα επιπλέον αντίγραφο όποτε θέλετε, ενώ η επαναφορά είναι διαθέσιμη σε όλους.
 
 Δωρεάν, Plus και Pro
 Δωρεάν αποθηκεύετε έως 10 εστιατόρια, Επισκέφθηκα και Θέλω να πάω μαζί, και χρησιμοποιείτε αναζήτηση στον χάρτη, χειροκίνητη επιλογή σημείου, ημερολόγιο επισκέψεων, γαστρονομικά κριτήρια και σημειώσεις γεύσης, στέκια και χάρτη γεύσης, οδηγίες και κλήσεις, και εξαγωγή εστιατορίων και επισκέψεων σε CSV. Ό,τι ξεπερνά τα 10 μέρη μπορείτε πάντα να το βλέπετε, να το επεξεργάζεστε και να το διαγράφετε.
 Το Plus ξεκλειδώνει απεριόριστα εστιατόρια, δικά σας είδη φαγητού, τη σύνοψη των γαστρονομικών κριτηρίων, τι λένε οι σημειώσεις για τη γεύση σας και φροντισμένες κάρτες θαμώνα για κοινοποίηση.
-Το Pro περιλαμβάνει όλα όσα έχει το Plus, καθώς και υπενθυμίσεις μετά την επίσκεψη και αντίγραφο ασφαλείας στο iCloud.
+Το Pro περιλαμβάνει όλα όσα έχει το Plus, καθώς και υπενθυμίσεις μετά την επίσκεψη και μη αυτόματο αντίγραφο ασφαλείας στο iCloud.
 Τα Plus και Pro διατίθενται ως εβδομαδιαία, μηνιαία ή ετήσια συνδρομή ή ως εφάπαξ αγορά για πάντα. Η συνδρομή ανανεώνεται αυτόματα, εκτός αν την ακυρώσετε τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου. Μπορείτε να τη διαχειριστείτε και να την ακυρώσετε στις ρυθμίσεις του λογαριασμού σας στο App Store.
 Αν έχετε ήδη αγοράσει την εφαρμογή, κρατάτε το Pro για πάντα χωρίς επιπλέον χρέωση.
 Χωρίς διαφημίσεις και χωρίς εγγραφή, οι καταγραφές μένουν στη συσκευή σας.
@@ -1245,12 +1245,12 @@ Muistutus käynnin jälkeen
 Prolla muistutamme kirjaamaan käynnin 40 minuuttia sen jälkeen, kun lähdet tallennetusta ravintolasta. Toimii vain, jos sallit sijainnin käytön.
 
 iCloud-varmuuskopio
-Tietosi pysyvät laitteellasi, ja Prolla voit halutessasi varmuuskopioida ne omaan iCloudiisi ja palauttaa sieltä.
+Kun olet kirjautunut iCloudiin, tietosi varmuuskopioidaan automaattisesti ja maksutta omaan iCloudiisi. Prolla voit tehdä myös ylimääräisen varmuuskopion milloin haluat, ja palauttaminen on kaikkien käytössä.
 
 Ilmainen, Plus ja Pro
 Ilmaiseksi voit tallentaa enintään 10 ravintolaa käytyjen ja kokeiltavien listoille yhteensä ja käyttää karttahakua, oman kohdan valintaa, käyntilokia, gurmeekriteerejä ja makumerkintöjä, kantapaikkoja ja makukarttaa, reittiohjeita ja soittamista sekä ravintoloiden ja käyntien CSV-vientiä. Yli 10 paikan merkinnät voit aina katsoa, muokata ja poistaa.
 Plus avaa rajattomat ravintolat, omat ruokalajit, gurmeekriteerien yhteenvedon, mitä merkintäsi kertovat maustasi, sekä viimeistellyt kanta-asiakaskortit jaettavaksi.
-Pro sisältää kaiken Plussan lisäksi käynnin jälkeiset muistutukset ja iCloud-varmuuskopion.
+Pro sisältää kaiken Plussan lisäksi käynnin jälkeiset muistutukset ja itse tehtävän iCloud-varmuuskopion.
 Plus ja Pro ovat saatavilla viikko-, kuukausi- tai vuositilauksena tai kertaostona, joka on voimassa pysyvästi. Tilaus uusiutuu automaattisesti, ellei sitä peruta viimeistään 24 tuntia ennen kuluvan jakson päättymistä. Voit hallita ja perua tilauksia App Store -tilisi asetuksissa.
 Jos olet jo ostanut sovelluksen, Pro on käytössäsi pysyvästi ilman lisämaksua.
 Ei mainoksia eikä rekisteröitymistä, ja tietosi pysyvät laitteellasi.
@@ -1315,12 +1315,12 @@ Pengingat setelah berkunjung
 Dengan Pro, 40 menit setelah kamu meninggalkan restoran yang tersimpan, kami mengingatkanmu untuk mencatat kunjungan. Hanya berfungsi jika kamu mengizinkan akses lokasi.
 
 Cadangan iCloud
-Catatanmu tersimpan di perangkat, dan dengan Pro kapan saja kamu bisa mencadangkannya ke iCloud milikmu sendiri lalu memulihkannya.
+Jika kamu masuk ke iCloud, catatanmu otomatis dicadangkan ke iCloud milikmu sendiri, gratis. Dengan Pro kamu juga bisa membuat cadangan tambahan kapan saja, dan semua orang bisa memulihkan.
 
 Gratis, Plus, dan Pro
 Gratis, kamu bisa menyimpan hingga 10 restoran gabungan pernah dan ingin dikunjungi, serta memakai pencarian peta, memilih titik sendiri, catatan kunjungan, kriteria gurmet dan catatan rasa, tempat langganan dan peta rasa, petunjuk arah dan telepon, serta ekspor CSV restoran dan kunjungan. Catatan lebih dari 10 tempat selalu bisa dilihat, diubah, dan dihapus.
 Plus membuka restoran tanpa batas, jenis makanan sendiri, ringkasan kriteria gurmet, kata catatanmu soal selera, dan kartu pelanggan setia yang rapi untuk dibagikan.
-Pro mencakup semua fitur Plus, ditambah pengingat setelah berkunjung dan cadangan iCloud.
+Pro mencakup semua fitur Plus, ditambah pengingat setelah berkunjung dan cadangan iCloud manual.
 Plus dan Pro tersedia sebagai langganan mingguan, bulanan, atau tahunan, atau sebagai pembelian sekali bayar untuk selamanya. Langganan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum periode berjalan berakhir. Kamu bisa mengelola dan membatalkannya di pengaturan akun App Store.
 Kalau kamu sudah membeli aplikasinya, Pro tetap bisa kamu pakai selamanya tanpa biaya tambahan.
 Tanpa iklan dan tanpa daftar akun, catatanmu tersimpan di perangkat.
@@ -1385,12 +1385,12 @@ Påminnelse etter besøket
 Med Pro minner vi deg på å registrere besøket 40 minutter etter at du har forlatt en lagret restaurant. Det fungerer bare hvis du gir tilgang til posisjonen din.
 
 iCloud-sikkerhetskopi
-Oppføringene dine ligger på enheten, og med Pro kan du når som helst sikkerhetskopiere dem til din egen iCloud og gjenopprette derfra.
+Når du er logget på iCloud, sikkerhetskopieres oppføringene dine automatisk og gratis til din egen iCloud. Med Pro kan du også lage en ekstra kopi når du vil, og alle kan gjenopprette.
 
 Gratis, Plus og Pro
 Gratis kan du lagre opptil 10 restauranter i Besøkt og Vil prøve til sammen og bruke kartsøk, velge punkt selv, besøkslogg, gourmetkriterier og smaksnotater, stamsteder og smakskart, veibeskrivelse og anrop samt CSV-eksport av restauranter og besøk. Alt over 10 steder kan alltid ses, redigeres og slettes.
 Plus låser opp ubegrenset antall restauranter, egne mattyper, sammendraget av gourmetkriteriene, hva notatene sier om smaken din, og pene stamgjestkort til deling.
-Pro har alt i Plus, i tillegg til påminnelser etter besøket og iCloud-sikkerhetskopi.
+Pro har alt i Plus, i tillegg til påminnelser etter besøket og manuell iCloud-sikkerhetskopi.
 Plus og Pro finnes som abonnement per uke, måned eller år, eller som et engangskjøp for alltid. Abonnementer fornyes automatisk med mindre de sies opp minst 24 timer før gjeldende periode utløper, og du kan administrere og si dem opp i App Store-kontoinnstillingene.
 Har du allerede kjøpt appen, beholder du Pro for alltid uten ekstra kostnad.
 Ingen reklame, ingen registrering, og oppføringene dine blir på enheten.
@@ -1455,12 +1455,12 @@ Herinnering na het bezoek
 Met Pro herinneren we je eraan je bezoek vast te leggen, 40 minuten nadat je een bewaard restaurant hebt verlaten. Dit werkt alleen als je toegang tot je locatie toestaat.
 
 iCloud-back-up
-Je gegevens blijven op je apparaat en met Pro kun je ze wanneer je maar wilt in je eigen iCloud bewaren en terugzetten.
+Als je bent ingelogd bij iCloud, worden je gegevens automatisch en gratis in je eigen iCloud bewaard. Met Pro kun je ook zelf een extra back-up maken wanneer je wilt, en iedereen kan gegevens terugzetten.
 
 Gratis, Plus en Pro
 Gratis bewaar je tot 10 restaurants in Bezocht en Wil ik heen samen en gebruik je zoeken op de kaart, zelf een punt kiezen, het bezoeklog, gourmetcriteria en smaaknotities, vaste adressen en de smaakkaart, routes en bellen, en CSV-export van restaurants en bezoeken. Alles boven 10 plekken kun je altijd bekijken, bewerken en verwijderen.
 Plus ontgrendelt onbeperkt restaurants, eigen soorten eten, de samenvatting van gourmetcriteria, wat je notities over je smaak zeggen en verzorgde vaste-gastkaarten om te delen.
-Pro bevat alles van Plus, plus herinneringen na een bezoek en iCloud-back-up.
+Pro bevat alles van Plus, plus herinneringen na een bezoek en handmatige iCloud-back-up.
 Plus en Pro zijn er als abonnement per week, maand of jaar, of als eenmalige aankoop voor altijd. Abonnementen worden automatisch verlengd, tenzij je ze minstens 24 uur voor het einde van de lopende periode opzegt. Je beheert en annuleert ze in je App Store-accountinstellingen.
 Heb je de app al eerder gekocht, dan houd je Pro voor altijd, zonder extra kosten.
 Geen advertenties, geen registratie, en je gegevens blijven op je apparaat.
@@ -1525,12 +1525,12 @@ Przypomnienie po wizycie
 Z Pro 40 minut po wyjściu z zapisanej restauracji przypomnimy Ci o zapisaniu wizyty. Działa tylko po zezwoleniu na dostęp do lokalizacji.
 
 Kopia w iCloud
-Twoje zapisy są na urządzeniu, a z Pro w każdej chwili możesz utworzyć ich kopię we własnym iCloud i je przywrócić.
+Gdy zalogujesz się do iCloud, zapisy są automatycznie i bezpłatnie kopiowane do Twojego własnego iCloud. Z Pro możesz też w każdej chwili samodzielnie utworzyć dodatkową kopię, a przywracanie jest dostępne dla wszystkich.
 
 Za darmo, Plus i Pro
 Za darmo zapiszesz do 10 restauracji łącznie w odwiedzonych i do odwiedzenia oraz skorzystasz z wyszukiwania na mapie, ręcznego wyboru punktu, dziennika wizyt, kryteriów kulinarnych i notatek o smaku, stałych miejsc i mapy smaku, nawigacji i dzwonienia oraz eksportu restauracji i wizyt do CSV. Wpisy powyżej 10 miejsc zawsze możesz przeglądać, edytować i usuwać.
 Plus odblokowuje nielimitowane restauracje, własne rodzaje jedzenia, podsumowanie kryteriów kulinarnych, to, co mówią zapiski o twoim guście, i dopracowane karty stałego bywalca do udostępniania.
-Pro zawiera wszystko z Plus, a do tego przypomnienia po wizycie i kopię w iCloud.
+Pro zawiera wszystko z Plus, a do tego przypomnienia po wizycie i ręczną kopię w iCloud.
 Plus i Pro są dostępne jako subskrypcja tygodniowa, miesięczna lub roczna albo jako jednorazowy zakup na zawsze. Subskrypcja odnawia się automatycznie, jeśli nie anulujesz jej co najmniej 24 godziny przed końcem bieżącego okresu. Możesz nią zarządzać i ją anulować w ustawieniach konta App Store.
 Jeśli aplikacja jest już przez Ciebie kupiona, Pro zostaje z Tobą na zawsze bez dopłaty.
 Bez reklam i rejestracji, a zapisy zostają na urządzeniu.
@@ -1595,12 +1595,12 @@ Påminnelse efter besöket
 Med Pro påminner vi dig om att registrera besöket 40 minuter efter att du lämnat en sparad restaurang. Fungerar bara om du ger tillgång till din plats.
 
 iCloud-säkerhetskopia
-Dina anteckningar finns kvar på enheten, och med Pro kan du när som helst säkerhetskopiera dem till din egen iCloud och återställa därifrån.
+När du är inloggad på iCloud säkerhetskopieras dina anteckningar automatiskt och gratis till din egen iCloud. Med Pro kan du också göra en extra kopia när du vill, och alla kan återställa.
 
 Gratis, Plus och Pro
 Gratis kan du spara upp till 10 restauranger i Besökt och Vill testa tillsammans och använda kartsökning, välja punkt själv, besökslogg, gourmetkriterier och smaknoteringar, stamställen och smakkarta, vägbeskrivning och samtal samt CSV-export av restauranger och besök. Allt över 10 ställen kan du alltid se, redigera och ta bort.
 Plus låser upp obegränsat antal restauranger, egna mattyper, sammanfattningen av gourmetkriterierna, vad anteckningarna säger om din smak och snygga stamgästkort att dela.
-Pro innehåller allt i Plus och dessutom påminnelser efter besöket och iCloud-säkerhetskopiering.
+Pro innehåller allt i Plus och dessutom påminnelser efter besöket och manuell iCloud-säkerhetskopiering.
 Plus och Pro finns som prenumeration per vecka, månad eller år, eller som ett engångsköp för alltid. Prenumerationer förnyas automatiskt om de inte sägs upp minst 24 timmar innan den aktuella perioden slutar, och du hanterar och avslutar dem i dina kontoinställningar för App Store.
 Har du redan köpt appen behåller du Pro för alltid utan extra kostnad.
 Ingen reklam, ingen registrering, och dina anteckningar stannar på enheten.
@@ -1665,12 +1665,12 @@ Ziyaret sonrası hatırlatma
 Pro ile kaydettiğiniz bir restorandan ayrıldıktan 40 dakika sonra ziyareti kaydetmenizi hatırlatırız. Yalnızca konum erişimine izin verirseniz çalışır.
 
 iCloud yedeği
-Kayıtlarınız aygıtınızda durur; Pro ile istediğiniz zaman kendi iCloud’unuza yedekleyip geri yükleyebilirsiniz.
+iCloud’a giriş yaptıysanız kayıtlarınız kendi iCloud’unuza otomatik ve ücretsiz olarak yedeklenir. Pro ile istediğiniz zaman ek bir yedek de alabilirsiniz; geri yükleme herkese açıktır.
 
 Ücretsiz, Plus ve Pro
 Ücretsiz olarak gittiklerin ve gitmek istediklerin toplam 10 restorana kadar kaydedebilir; harita araması, noktayı kendin seçme, ziyaret kaydı, gurme kriterleri ve tat notları, müdavim yerler ve tat haritası, yol tarifi ve arama, restoran ve ziyaretlerin CSV dışa aktarımını kullanabilirsin. 10 yeri aşan kayıtlar her zaman görülebilir, düzenlenebilir ve silinebilir.
 Plus sınırsız restoran, kendi yemek türlerin, gurme kriterleri özeti, kayıtlarının damak tadın hakkında söyledikleri ve paylaşmak için tasarlanmış müdavim kartlarının kilidini açar.
-Pro, Plus’taki her şeye ek olarak ziyaret sonrası hatırlatmaları ve iCloud yedeğini sunar.
+Pro, Plus’taki her şeye ek olarak ziyaret sonrası hatırlatmaları ve elle alınan iCloud yedeğini sunar.
 Plus ve Pro haftalık, aylık veya yıllık abonelik ya da tek seferlik ömür boyu satın alma olarak sunulur. Abonelik, geçerli dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Aboneliğinizi App Store hesap ayarlarınızdan yönetebilir ve iptal edebilirsiniz.
 Uygulamayı daha önce satın aldıysanız Pro’yu ek ücret ödemeden ömür boyu kullanırsınız.
 Reklam ve üyelik yoktur, kayıtlarınız aygıtınızda saklanır.
