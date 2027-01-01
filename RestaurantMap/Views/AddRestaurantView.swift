@@ -36,6 +36,13 @@ struct AddRestaurantView: View {
     @State private var showingMap = false
     /// 지도에서 자리를 직접 골랐나. 골랐으면 늦게 잡힌 지금 위치가 덮어쓰지 않는다.
     @State private var pickedOnMap = false
+    /// 주소를 적지 않았을 때 꽂을 자리 — 지금 있는 곳, 모르면 서울시청.
+    @State private var startingSpot: CLLocationCoordinate2D
+    /// 자리를 찾아본 주소 (→ AddressSpot).
+    @State private var checkedAddress = ""
+    /// 적은 주소로 정확한 자리를 찾지 못했다. 저장은 막지 않고 핀을 확인해 달라고 알린다.
+    @State private var spotNeedsCheck = false
+    @State private var isSaving = false
 
     /// 무료 한도(식당 30곳)를 세는 데 쓴다. 가본 곳 · 가볼 곳을 합친다.
     @Query private var savedRestaurants: [Restaurant]
@@ -92,6 +99,7 @@ struct AddRestaurantView: View {
         let initialCoordinate = coordinate.flatMap { $0.isMappable ? $0 : nil }
             ?? CLLocationCoordinate2D(latitude: 37.5665, longitude: 126.9780)
         _selectedCoordinate = State(initialValue: initialCoordinate)
+        _startingSpot = State(initialValue: initialCoordinate)
         _region = State(initialValue: MKCoordinateRegion(
             center: initialCoordinate,
             span: MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
@@ -147,7 +155,7 @@ struct AddRestaurantView: View {
                 if let savedPlace { savedPlaceSection(savedPlace) }
 
                 // 식당에 남는 것
-                Section("기본 정보") {
+                Section {
                     FoodCategoryPicker(selection: $foodCategory)
 
                     TextField("식당 이름", text: $name)
@@ -159,6 +167,13 @@ struct AddRestaurantView: View {
                         Label("위치 고치기", systemImage: "map")
                     }
                     .foregroundStyle(.stampText)
+                } header: {
+                    Text("기본 정보")
+                } footer: {
+                    if spotNeedsCheck {
+                        Text("주소만으로는 정확한 자리를 알기 어려워요. 위치 고치기에서 핀을 확인해 주세요.")
+                            .font(.body)
+                    }
                 }
 
                 // 이번 방문에 남는 것
@@ -229,23 +244,38 @@ struct AddRestaurantView: View {
                 
                 ToolbarItem(placement: .confirmationAction) {
                     Button("저장", systemImage: "checkmark") {
-                        if canSave {
-                            saveRestaurant()
-                        } else {
-                            // 적은 내용은 그대로 둔다. Plus 를 열고 돌아오면 바로 저장된다.
-                            paywallFeature = .restaurants
+                        isSaving = true
+                        Task {
+                            // 주소를 적자마자 저장해도 그 주소에 꽂힌다
+                            await placeAtTypedAddress()
+                            isSaving = false
+                            if canSave {
+                                saveRestaurant()
+                            } else {
+                                // 적은 내용은 그대로 둔다. Plus 를 열고 돌아오면 바로 저장된다.
+                                paywallFeature = .restaurants
+                            }
                         }
                     }
-                    .disabled(name.isEmpty || address.isEmpty)
+                    .disabled(name.isEmpty || address.isEmpty || isSaving)
                 }
             }
             .onChange(of: locator.userLocation?.latitude) { _, _ in
                 guard nearbyState == .locating, let here = locator.userLocation else { return }
-                if here.isMappable, !pickedOnMap {
-                    selectedCoordinate = here
-                    region.center = here
+                if here.isMappable {
+                    startingSpot = here
+                    if !pickedOnMap, pickedNearby == nil {
+                        move(to: here)
+                        // 지금 위치를 모르고 찾은 주소는 다시 찾는다
+                        checkedAddress = ""
+                        Task { await placeAtTypedAddress() }
+                    }
                 }
                 searchNearby(around: here)
+            }
+            .task(id: address) {
+                try? await Task.sleep(for: .milliseconds(800))  // 다 적을 때까지 기다린다
+                if !Task.isCancelled { await placeAtTypedAddress() }
             }
             .onChange(of: locator.authorizationStatus) { _, status in
                 if nearbyState == .locating, status == .denied || status == .restricted { nearbyState = .denied }
@@ -253,7 +283,7 @@ struct AddRestaurantView: View {
             .sheet(isPresented: $showingMap) {
                 MapSelectionView(coordinate: Binding(
                     get: { selectedCoordinate },
-                    set: { selectedCoordinate = $0; pickedOnMap = true }
+                    set: { selectedCoordinate = $0; pickedOnMap = true; spotNeedsCheck = false }
                 ))
             }
             .sheet(item: $paywallFeature, onDismiss: {
@@ -399,11 +429,35 @@ struct AddRestaurantView: View {
         }
         foodCategory = FoodCategoryRepository.guess(
             from: [item.pointOfInterestCategory?.rawValue, item.name].compactMap { $0 })
+        spotNeedsCheck = false
         let spot = item.placemark.coordinate
-        if spot.isMappable {
-            selectedCoordinate = spot
-            region.center = spot
-        }
+        if spot.isMappable { move(to: spot) }
+    }
+
+    // MARK: 적은 주소의 자리
+
+    /// 핀 자리를 주소로 정하나. 지도에서 골랐거나, 자리를 알고 연 화면이거나, 근처 식당에서 채운 주소면 그 자리를 둔다.
+    private var addressDecidesSpot: Bool {
+        guard startsBlank, coordinate?.isMappable != true, !pickedOnMap else { return false }
+        return pickedNearby.map { !address.hasPrefix($0.restaurantAddress) } ?? true
+    }
+
+    /// 손으로 적은 주소에 핀을 꽂는다. 찾지 못하면 처음 자리에 둔다.
+    private func placeAtTypedAddress() async {
+        let typed = address.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard addressDecidesSpot, typed != checkedAddress else { return }
+        let spot = typed.isEmpty ? nil : await AddressSpot.find(typed, here: locator.userLocation)
+        // 찾는 동안 주소를 더 적었거나 자리를 직접 골랐으면 버린다
+        guard !Task.isCancelled, addressDecidesSpot,
+              typed == address.trimmingCharacters(in: .whitespacesAndNewlines) else { return }
+        checkedAddress = typed
+        spotNeedsCheck = spot.map { !$0.isExact } ?? false
+        move(to: spot?.coordinate ?? startingSpot)
+    }
+
+    private func move(to spot: CLLocationCoordinate2D) {
+        selectedCoordinate = spot
+        region.center = spot
     }
 
     private func saveRestaurant() {
