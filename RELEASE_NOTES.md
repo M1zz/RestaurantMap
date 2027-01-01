@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+믿을 만한 맛집 65곳이 늘었어요
+지도를 움직여도 고른 자리가 그대로예요
+카드첩에 같은 식당이 한 장만 나와요
+
+### App Store (en)
+
+65 more trusted restaurants to explore
+Your pin stays put when you move the map
+Each restaurant now has just one card
+
+### App Store (en-GB)
+
+65 more trusted restaurants to explore
+Your pin stays put when you move the map
+Each restaurant now has just one card
+
+### App Store (ja)
+
+信頼できるお店が65軒増えました
+地図を動かしても選んだ場所はそのままです
+カード帳には同じお店が1枚だけ並びます
+
+### App Store (zh-Hans)
+
+新增 65 家值得信赖的餐厅
+移动地图时，选好的位置不会再变
+卡片册里每家餐厅只显示一张
+
+### App Store (zh-Hant)
+
+新增 65 家值得信賴的餐廳
+移動地圖時，選好的位置不會再變
+卡片冊裡每家餐廳只顯示一張
+
+### App Store (Russian)
+
+Ещё 65 проверенных ресторанов
+Метка остаётся на месте, когда вы двигаете карту
+Теперь у каждого ресторана одна карточка
+
+### App Store (Spanish)
+
+65 restaurantes de confianza más
+Tu marcador no se mueve al desplazar el mapa
+Cada restaurante aparece en una sola tarjeta
+
+### App Store (German)
+
+65 weitere empfehlenswerte Restaurants
+Dein Pin bleibt beim Verschieben der Karte stehen
+Jedes Restaurant hat jetzt nur noch eine Karte
+
+### App Store (French)
+
+65 nouvelles adresses de confiance
+Votre repère reste en place quand la carte bouge
+Chaque restaurant n'a plus qu'une seule carte
+
+### App Store (Italian)
+
+Altri 65 ristoranti affidabili
+Il segnaposto resta fermo quando sposti la mappa
+Ogni ristorante ha ora una sola scheda
+
+### App Store (pt-BR)
+
+Mais 65 restaurantes de confiança
+O marcador fica no lugar ao mover o mapa
+Cada restaurante agora tem um só cartão
+
+### App Store (Thai)
+
+เพิ่มร้านอาหารที่เชื่อถือได้อีก 65 ร้าน
+เลื่อนแผนที่แล้วหมุดยังอยู่ที่เดิม
+แต่ละร้านแสดงการ์ดเพียงใบเดียว
+
+### App Store (Vietnamese)
+
+Thêm 65 nhà hàng đáng tin cậy
+Ghim giữ nguyên vị trí khi bạn di chuyển bản đồ
+Mỗi nhà hàng giờ chỉ có một thẻ
+
+### App Store (Czech)
+
+Dalších 65 prověřených restaurací
+Špendlík při posunu mapy zůstane na místě
+Každá restaurace má teď jen jednu kartu
+
+### App Store (Danish)
+
+65 nye restauranter, du kan stole på
+Din nål bliver stående, når du flytter kortet
+Hver restaurant har nu kun ét kort
+
+### App Store (Greek)
+
+65 ακόμη αξιόπιστα εστιατόρια
+Η πινέζα μένει στη θέση της όταν κινείτε τον χάρτη
+Κάθε εστιατόριο έχει πλέον μία μόνο κάρτα
+
+### App Store (Finnish)
+
+65 uutta luotettavaa ravintolaa
+Merkki pysyy paikallaan, kun siirrät karttaa
+Jokaisella ravintolalla on nyt vain yksi kortti
+
+### App Store (Indonesian)
+
+65 restoran tepercaya baru
+Pin tetap di tempatnya saat peta digeser
+Setiap restoran kini hanya punya satu kartu
+
+### App Store (Norwegian Bokmål)
+
+65 nye restauranter du kan stole på
+Nålen blir stående når du flytter kartet
+Hver restaurant har nå bare ett kort
+
+### App Store (Dutch)
+
+65 extra betrouwbare restaurants
+Je speld blijft staan als je de kaart verschuift
+Elk restaurant heeft nu nog maar één kaart
+
+### App Store (Polish)
+
+65 nowych sprawdzonych restauracji
+Pinezka zostaje na miejscu, gdy przesuwasz mapę
+Każda restauracja ma teraz tylko jedną kartę
+
+### App Store (Swedish)
+
+65 nya pålitliga restauranger
+Nålen står kvar när du flyttar kartan
+Varje restaurang har nu bara ett kort
+
+### App Store (Turkish)
+
+65 yeni güvenilir restoran
+Haritayı kaydırsan da iğne yerinde kalır
+Her restoranın artık tek bir kartı var
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
