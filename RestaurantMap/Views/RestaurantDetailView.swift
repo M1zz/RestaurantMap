@@ -23,6 +23,10 @@ struct RestaurantDetailView: View {
     @State private var merging = false
     @State private var purchases = Purchases.shared
     @State private var paywallFeature: RestaurantFeature?
+    #if !os(macOS)
+    /// 친구에게 보낼 링크 — 있으면 공유 창이 뜬다.
+    @State private var sending: ClipInvite?
+    #endif
     @State private var showingPlaceCard = false
     @State private var composingReview = false
     /// "길찾기" 를 누르면 지도 앱을 고른다.
@@ -85,9 +89,14 @@ struct RestaurantDetailView: View {
                     Menu {
                         // 앱 없이 웹이나 앱 클립으로 열리는 링크 (→ ClipInvite.swift). 위치를 모르는 집은 보낼 수 없다.
                         if let invite = ClipInvite(place: restaurant) {
+                            #if os(macOS)
                             ShareLink(item: invite.webURL, message: Text(verbatim: restaurant.name)) {
                                 Label("친구에게 보내기", systemImage: "paperplane")
                             }
+                            #else
+                            // 시트의 메뉴 안에 둔 ShareLink 는 눌러도 메뉴만 닫힌다 — 공유 창은 이 화면이 띄운다.
+                            Button("친구에게 보내기", systemImage: "paperplane") { sending = invite }
+                            #endif
                         }
                         Button("맛집 카드", systemImage: "photo") {
                             if purchases.allows(.placeCard) { showingPlaceCard = true } else { paywallFeature = .placeCard }
@@ -137,6 +146,9 @@ struct RestaurantDetailView: View {
             .sheet(isPresented: $showingPlaceCard) {
                 ShareCardSheet(subject: .place(restaurant, rank: rank))
             }
+            #if !os(macOS)
+            .sheet(item: $sending) { ShareSheet(items: [restaurant.name, $0.webURL]).presentationDetents([.medium, .large]) }
+            #endif
             .sheet(isPresented: $fixingLocation) { MapSelectionView(coordinate: fixedLocation) }
             .sheet(isPresented: $merging) { MergePickerView(keeper: restaurant, others: allRestaurants.filter { $0 !== restaurant }) }
             .sheet(isPresented: $composingReview) { ReviewComposeView(restaurant: restaurant) }
