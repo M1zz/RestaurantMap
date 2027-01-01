@@ -94,7 +94,7 @@ Rate, rank and map your meals
 
 ### 키워드
 
-tasting,date night,brunch,journal,places,spots,bucketlist,ramen,foodie,favorites,wishlist,diary
+restaurant,tracker,journal,log,list,diary,places,eat,ramen,wishlist,bucketlist,foodie,date night
 
 ### 프로모션 텍스트
 
