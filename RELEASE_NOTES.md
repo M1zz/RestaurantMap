@@ -15,13 +15,13 @@ App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이
 
 Type an address and the pin moves close to it
 Send to a Friend now opens the share sheet
-Settings now says exactly where records are kept
+Settings now shows where records are kept
 
 ### App Store (en-GB)
 
 Type an address and the pin moves close to it
 Send to a Friend now opens the share sheet
-Settings now says exactly where records are kept
+Settings now shows where records are kept
 
 ### App Store (ja)
 
