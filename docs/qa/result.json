@@ -1,69 +1,46 @@
 {
   "date": "2027-01-02",
-  "commit": "a01d437",
+  "commit": "9a299b6",
   "verdict": "needs-human",
-  "passed": 39,
+  "passed": 46,
   "failed": 1,
   "bugs": [
     {
-      "id": "B0",
-      "title": "식당 상세 ▸ 공유 ▸ '친구에게 보내기' 를 눌러도 아무것도 열리지 않는다(iCloud 계정 없는 시뮬레이터, 2번 중 2번)",
-      "severity": "high",
-      "locale": "ko",
-      "test": "RestaurantMapUITests/QAButtonTests/testDetailShareMenu"
-    },
-    {
       "id": "B1",
-      "title": "다시 갈 집 안내가 영어로 어색하다: 'One more visit makes it a Went Back'",
-      "severity": "low",
-      "locale": "en-US",
-      "test": "RestaurantMapUITests/QALocaleTests/testLocale_enUS"
-    },
-    {
-      "id": "B2",
-      "title": "영어 취향 탭에서 같은 맛 축을 'kick' 과 'Spice & salt' 로 다르게 부른다",
-      "severity": "low",
-      "locale": "en-US",
-      "test": "RestaurantMapUITests/QALocaleTests/testLocale_enUS"
+      "title": "식당 추가에 주소를 적어도 그 주소가 아니라 지금 있는 곳에 핀이 꽂힌다(알림 없음, 친구에게 보내는 링크의 좌표도 틀림)",
+      "severity": "medium",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testRealAddress_pinsAtThatAddress"
     }
   ],
   "notChecked": [
-    "설정의 누르는 줄 다섯 (QASettingsTests/testFiveRows_ko)",
-    "설정의 누르는 줄 다섯 (QASettingsTests/testFiveRows_en)",
-    "기능 제안 (QASettingsTests/testRoadmap_suggestOpensFeedbackForm)",
+    "받은 링크의 '가볼 곳에 담기': App Clip 이라 실기기에서만 됨",
     "사진 찍어 남기기: 카메라는 시뮬레이터에서 못 함",
     "iCloud 백업 · 복구 실행: iCloud 계정이 없어 시뮬레이터에서 못 함",
     "결제와 Plus · Pro 안의 기능: 결제 확정은 누르지 않음. 원화 가격도 못 봄",
     "알림 · Siri와 단축어 · 공유로 담기: 시뮬레이터 화면 시험으로 가리지 못함",
-    "검증된 식당 더하기: 도시 목록은 열리지만 더한 뒤 늘어난 수는 확인하지 못함",
     "CSV 파일 내용: 공유 창까지만 봄",
     "모든 데이터 삭제 · 바깥 링크: 누르기 전까지만 확인하는 것이라 누르지 않음",
     "언어: en-GB, ja, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr (이번 범위 아님)",
     "사진이 많은 집 합치기",
     "다녀온 뒤 알림 · 주말 점심 알림",
-    "맥 · visionOS"
+    "맥 · visionOS",
+    "검증된 식당을 더한 뒤 지도에 늘어난 수"
   ],
   "suspects": [
-    {
-      "id": "S1",
-      "title": "찾을 수 없는 주소를 적으면 알림 없이 서울시청 근처에 핀이 꽂혀 저장된다(시뮬레이터에 위치가 없는 상태에서 봄)",
-      "severity": "medium",
-      "locale": "ko, en-US",
-      "test": "RestaurantMapUITests/QALocaleTests/testLocale_enUS"
-    },
     {
       "id": "S2",
       "title": "'방문 기록 추가' 에서 날짜와 별점만 적으면 저장이 꺼져 있고, 메뉴가 더 필요하다는 안내가 없다",
       "severity": "medium",
       "locale": "ko",
-      "test": "RestaurantMapUITests/QACoreTests/testVisitRecord_survivesRelaunch"
+      "test": "RestaurantMapUITests/QARelease53Tests/testFourDays_becomesRegular_survivesRelaunch"
     },
     {
       "id": "S3",
-      "title": "무료인데 설정의 'iCloud에 자동 백업' 이 켜진 모습이다. 스토어는 iCloud 백업을 Pro 라고 한다",
+      "title": "무료인데 설정 ▸ 백업 및 복원의 'iCloud에 자동 백업' 이 켜져 있고 하루 한 번 iCloud 에 올린다고 적혀 있다. 스토어와 설정의 다른 줄은 iCloud 백업을 Pro 라고 한다",
       "severity": "medium",
       "locale": "ko",
-      "test": ""
+      "test": "RestaurantMapUITests/QAButtonTests/testSettingsButtons"
     },
     {
       "id": "S4",
@@ -71,13 +48,6 @@
       "severity": "low",
       "locale": "ko",
       "test": "RestaurantMapUITests/QAButtonTests/testRestoreFromICloud_freeUser_responds"
-    },
-    {
-      "id": "S5",
-      "title": "5곳째 저장 직후 요금제 화면이 저절로 뜬다(한도는 10곳)",
-      "severity": "low",
-      "locale": "ko",
-      "test": "RestaurantMapUITests/QALimitTests/testFreeLimit_tenSaved_eleventhShowsLimitWithFreeWay"
     },
     {
       "id": "S6",
@@ -94,11 +64,11 @@
       "test": ""
     },
     {
-      "id": "S8",
-      "title": "지도 검색 결과에 같은 지점이 한국어와 일본어 이름으로 두 번 나온다",
+      "id": "S9",
+      "title": "영어 추가 양식의 메뉴 안내 글이 끝에서 잘린다('margherita p…')",
       "severity": "low",
-      "locale": "ko",
-      "test": "RestaurantMapUITests/QACoreTests/testMapSearch_saveToWishlist_survivesRelaunch"
+      "locale": "en-US",
+      "test": "RestaurantMapUITests/QALocaleTests/testLocale_enUS"
     }
   ],
   "device": "QA Recheck iPhone Plus (iPhone 16 Plus 시뮬레이터, iOS 27.0, 세로)",
@@ -108,9 +78,9 @@
   ],
   "failures": [
     {
-      "feature": "상세의 공유 ▸ 친구에게 보내기",
-      "what": "상세의 공유 메뉴에서 '친구에게 보내기' 를 누르니 메뉴만 닫히고 5초쯤 지나도 창도 알림도 없었다. 두 번 눌러 두 번 다 같았다",
-      "test": "RestaurantMapUITests/QAButtonTests/testDetailShareMenu",
+      "feature": "주소를 적어 추가한 식당의 지도 자리",
+      "what": "서울 주소를 적어 저장했는데 지도 핀과 친구에게 보내는 링크의 좌표가 현재 위치인 부산이었다",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testRealAddress_pinsAtThatAddress",
       "locale": "ko"
     }
   ],
@@ -214,7 +184,7 @@
     {
       "area": "핵심 기능",
       "feature": "카드첩에 식당마다 한 장",
-      "what": "같은 집에 사진 든 방문을 두 번 남겨도 카드는 한 장이었고 껐다 켜도 같았다. 발자취는 두 줄(껐다 켠 화면 기록으로 확인). 시험은 카드까지 발자취로 세어 마지막 단언에서 실패했고, 고친 시험은 아직 돌리지 못했다",
+      "what": "같은 집에 사진 든 방문을 두 번 남겨도 카드는 한 장이었고 껐다 켜도 같았다. 발자취에는 두 번의 방문이 둘로 남았다",
       "result": "pass",
       "locale": "ko",
       "test": "RestaurantMapUITests/QARelease53Tests/testCardShelf_onePerRestaurant_survivesRelaunch"
@@ -342,7 +312,7 @@
     {
       "area": "다국어",
       "feature": "영어 화면 돌기",
-      "what": "같은 길을 영어로 도니 한글이나 번역 키가 보이지 않았다(어색한 문구는 버그에 적음)",
+      "what": "같은 길을 영어로 도니 한글이나 번역 키가 보이지 않았다. 지난번 어색하던 문구 둘도 고쳐져 있었다",
       "result": "pass",
       "locale": "en-US",
       "test": "RestaurantMapUITests/QALocaleTests/testLocale_enUS"
@@ -358,16 +328,16 @@
     {
       "area": "다국어",
       "feature": "설정의 누르는 줄 다섯",
-      "what": "이번 커밋에서 통과까지 확인하지 못함(시험 쪽 문제이거나 시간 부족)",
-      "result": "skip",
+      "what": "사진 · 구글 지도 가져오기 · CSV · iCloud 백업 · 복구 줄이 모두 있었다",
+      "result": "pass",
       "locale": "ko",
       "test": "RestaurantMapUITests/QASettingsTests/testFiveRows_ko"
     },
     {
       "area": "다국어",
       "feature": "설정의 누르는 줄 다섯",
-      "what": "이번 커밋에서 통과까지 확인하지 못함(시험 쪽 문제이거나 시간 부족)",
-      "result": "skip",
+      "what": "같은 다섯 줄이 영어로 있었고 한글 줄이 없었다(새로 깐 상태)",
+      "result": "pass",
       "locale": "en-US",
       "test": "RestaurantMapUITests/QASettingsTests/testFiveRows_en"
     },
@@ -382,7 +352,7 @@
     {
       "area": "버튼",
       "feature": "추가 양식 · 상세 · 목록의 단추",
-      "what": "새 음식 종류 · 음식 종류 정리 · 100점 · 위치 고치기 · 메뉴 관리 · 안 갈 곳으로 · 리스트 카드 · 이름 붙이기가 열리고 돌아왔다. 이 실행의 유일한 실패였던 공유 단추는 펼침 메뉴라 따로 봤다",
+      "what": "새 음식 종류 · 음식 종류 정리 · 100점 · 위치 고치기 · 메뉴 관리 · 안 갈 곳으로 · 리스트 카드 · 이름 붙이기가 열리고 돌아왔다",
       "result": "pass",
       "locale": "ko",
       "test": "RestaurantMapUITests/QAButtonTests/testListAndDetailButtons"
@@ -438,8 +408,8 @@
     {
       "area": "버튼",
       "feature": "기능 제안",
-      "what": "이번 커밋에서 통과까지 확인하지 못함(시험 쪽 문제이거나 시간 부족)",
-      "result": "skip",
+      "what": "앞으로 만들 기능에서 '이런 기능이 있으면 좋겠어요' 를 누르니 글 쓸 칸이 있는 화면이 열렸고 닫으니 돌아왔다(보내지 않음)",
+      "result": "pass",
       "locale": "ko",
       "test": "RestaurantMapUITests/QASettingsTests/testRoadmap_suggestOpensFeedbackForm"
     },
@@ -454,8 +424,8 @@
     {
       "area": "버튼",
       "feature": "상세의 공유 ▸ 친구에게 보내기",
-      "what": "상세의 공유 메뉴에서 '친구에게 보내기' 를 누르니 메뉴만 닫히고 5초쯤 지나도 창도 알림도 없었다. 두 번 눌러 두 번 다 같았다",
-      "result": "fail",
+      "what": "지난번 실패를 다시 봤다. 이번에는 누르니 링크가 담긴 공유 창이 열렸다(시험 둘에서)",
+      "result": "pass",
       "locale": "ko",
       "test": "RestaurantMapUITests/QAButtonTests/testDetailShareMenu"
     },
@@ -494,7 +464,7 @@
     {
       "area": "핵심 기능",
       "feature": "검증된 식당 더하기",
-      "what": "도시 목록은 열리지만 더한 뒤 늘어난 수는 확인하지 못함",
+      "what": "도시를 켜고 끄는 것은 확인했지만, 더한 뒤 지도에 늘어난 수는 확인하지 못함",
       "result": "skip",
       "locale": "",
       "test": ""
@@ -514,6 +484,46 @@
       "result": "skip",
       "locale": "",
       "test": ""
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "친구에게 보낸 링크",
+      "what": "공유 창에서 복사해 글 칸에 붙이니 식당 이름과 링크가 들어갔고, 그 링크를 사파리로 여니 그 식당이 적힌 페이지가 떴다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testSendToFriend_copiedText_hasLinkWhenPasted"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "공유 창을 닫은 뒤",
+      "what": "복사를 누르니 공유 창이 닫히고 식당 상세로 돌아왔다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testSendToFriend_copyLink_returnsToDetail"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "주소를 적어 추가한 식당의 지도 자리",
+      "what": "현재 위치를 부산으로 두고 서울특별시 중구 세종대로 110 을 적어 저장하니 알림 없이 부산에 핀이 꽂혔다. 친구에게 보내는 링크의 좌표도 부산이었다. 두 번 해서 두 번 다 같았다",
+      "result": "fail",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testRealAddress_pinsAtThatAddress"
+    },
+    {
+      "area": "저장",
+      "feature": "도시 고르기",
+      "what": "강릉을 끄니 껐다 켠 뒤에도 꺼져 있었다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testCityChoice_survivesRelaunch"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "받은 링크에서 '가볼 곳에 담기'",
+      "what": "App Clip 을 여는 단추라 시뮬레이터에서는 못 함. 실기기에서 볼 것",
+      "result": "skip",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/QAFollowUpTests/testReceivedLink_savesToWishlist"
     }
   ]
 }
