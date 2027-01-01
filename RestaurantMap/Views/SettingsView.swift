@@ -84,7 +84,7 @@ struct SettingsView: View {
                         Label("나만 쓰기", systemImage: "lock")
                     }
                 } footer: {
-                    Text("켜면 단골 후기와 모두에게 올리기가 사라져, 나만 보는 맛집 일기가 돼요. 기록은 원래 이 기기에만 저장돼요.")
+                    Text("켜면 단골 후기와 모두에게 올리기가 사라져, 나만 보는 맛집 일기가 돼요. 기록은 이 기기와 내 iCloud에만 저장돼요.")
                 }
 
                 Section { WishReminderToggle() }

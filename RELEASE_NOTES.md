@@ -3,6 +3,152 @@
 App Store 의 "이 버전의 새로운 기능" 에 그대로 올라가는 글이다.
 평문만 쓴다. 한 줄에 한 문장, 3~5줄, 한 줄 40자 이내.
 
+## 2026.53.3
+
+### 앱스토어 (한국어)
+
+식당 주소를 적으면 핀이 그 근처로 옮겨 가요
+친구에게 보내기를 누르면 공유 창이 바로 떠요
+기록이 저장되는 곳을 설정에서 정확히 알려 드려요
+
+### App Store (en)
+
+Type an address and the pin moves close to it
+Send to a Friend now opens the share sheet
+Settings now says exactly where records are kept
+
+### App Store (en-GB)
+
+Type an address and the pin moves close to it
+Send to a Friend now opens the share sheet
+Settings now says exactly where records are kept
+
+### App Store (ja)
+
+お店の住所を入力するとピンがその近くに移ります
+友だちに送るを押すと共有画面がすぐ開きます
+記録の保存先を設定で正しく案内します
+
+### App Store (zh-Hans)
+
+输入餐厅地址，图钉会移到附近
+点发送给朋友，分享窗口会立即打开
+设置中准确说明了记录保存在哪里
+
+### App Store (zh-Hant)
+
+輸入餐廳地址，圖釘會移到附近
+點傳送給朋友，分享視窗會立即開啟
+設定中準確說明了紀錄儲存在哪裡
+
+### App Store (Russian)
+
+Введите адрес, и метка встанет рядом с ним
+Отправка другу сразу открывает меню
+В настройках точно указано, где записи
+
+### App Store (Spanish)
+
+Escribe la dirección y el pin se acerca
+Enviar a un amigo ya abre el menú compartir
+Ajustes indica bien dónde se guardan tus datos
+
+### App Store (German)
+
+Adresse eingeben und der Pin rückt in die Nähe
+An Freunde senden öffnet jetzt das Teilen-Menü
+Einstellungen zeigen genau den Speicherort
+
+### App Store (French)
+
+Saisissez l’adresse, le repère s’en approche
+Envoyer à un ami ouvre bien le partage
+Réglages précise où vos notes sont gardées
+
+### App Store (Italian)
+
+Scrivi l’indirizzo e il segnaposto si avvicina
+Invia a un amico apre subito la condivisione
+Impostazioni indica dove sono i tuoi dati
+
+### App Store (pt-BR)
+
+Digite o endereço e o pino vai para perto dele
+Enviar a um amigo já abre o compartilhamento
+Ajustes mostra onde seus registros ficam
+
+### App Store (Thai)
+
+พิมพ์ที่อยู่ร้าน แล้วหมุดจะย้ายไปใกล้ที่นั่น
+กดส่งให้เพื่อนแล้วหน้าต่างแชร์เปิดทันที
+การตั้งค่าบอกที่เก็บบันทึกอย่างถูกต้อง
+
+### App Store (Vietnamese)
+
+Nhập địa chỉ, ghim sẽ chuyển đến gần đó
+Gửi cho bạn bè nay mở ngay bảng chia sẻ
+Cài đặt ghi rõ nơi lưu dữ liệu của bạn
+
+### App Store (Czech)
+
+Zadejte adresu a špendlík se přesune poblíž
+Poslat příteli teď hned otevře sdílení
+Nastavení přesně říká, kde jsou záznamy
+
+### App Store (Danish)
+
+Skriv adressen, så flytter nålen tæt på
+Send til en ven åbner nu delingsmenuen
+Indstillinger viser, hvor dine noter gemmes
+
+### App Store (Greek)
+
+Γράψτε τη διεύθυνση και η πινέζα πάει κοντά
+Η αποστολή σε φίλο ανοίγει την κοινή χρήση
+Οι ρυθμίσεις δείχνουν πού μένουν οι καταγραφές
+
+### App Store (Finnish)
+
+Kirjoita osoite, niin neula siirtyy lähelle
+Lähetä ystävälle avaa nyt jakovalikon
+Asetukset kertoo, missä merkinnät ovat
+
+### App Store (Indonesian)
+
+Ketik alamat dan pin pindah ke dekatnya
+Kirim ke teman kini langsung membuka menu
+Pengaturan menjelaskan tempat catatan disimpan
+
+### App Store (Norwegian Bokmål)
+
+Skriv adressen, så flytter nålen seg nær den
+Send til en venn åpner nå delingsmenyen
+Innstillinger viser hvor notatene lagres
+
+### App Store (Dutch)
+
+Typ het adres en de speld gaat naar die buurt
+Stuur naar een vriend opent nu het deelmenu
+Instellingen toont waar je gegevens staan
+
+### App Store (Polish)
+
+Wpisz adres, a pinezka przesunie się w pobliże
+Wyślij znajomemu od razu otwiera udostępnianie
+Ustawienia mówią, gdzie są Twoje wpisy
+
+### App Store (Swedish)
+
+Skriv adressen så flyttas nålen nära den
+Skicka till en vän öppnar nu delningsmenyn
+Inställningar visar var anteckningarna sparas
+
+### App Store (Turkish)
+
+Adresi yazın, iğne yakınına gitsin
+Arkadaşa gönder artık paylaşımı hemen açıyor
+Ayarlar kayıtların nerede olduğunu gösterir
+
 ## 2026.53.2
 
 ### 앱스토어 (한국어)
