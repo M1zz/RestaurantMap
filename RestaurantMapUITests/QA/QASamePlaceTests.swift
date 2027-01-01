@@ -14,6 +14,7 @@ final class QASamePlaceTests: XCTestCase {
         XCTAssertTrue(add.waitForExistence(timeout: 10), "식당 추가 단추가 없음")
         add.tap()
         let nameField = qaField(app, placeholderContains: "식당 이름")
+        qaFormReady(app, nameField)
         XCTAssertTrue(nameField.waitForExistence(timeout: 8), "식당 추가 양식이 안 뜸")
         qaAllowSystemAlert(wait: 1)
         qaType(nameField, name)

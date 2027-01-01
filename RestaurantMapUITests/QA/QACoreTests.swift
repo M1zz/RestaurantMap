@@ -259,16 +259,26 @@ final class QACoreTests: XCTestCase {
         f.typeText("스타벅스\n")
         let hit = app.buttons.matching(NSPredicate(format: "value == '검색 결과'")).firstMatch
         XCTAssertTrue(hit.waitForExistence(timeout: 15), "스타벅스를 찾았는데 지도에 결과가 없음")
-        hit.tap()
+        sleep(2); qaDump(app, "mapsearch-results")
+        // 결과가 여럿이면 목록이 먼저 올라온다 — 목록의 첫 줄을 고른다
+        if app.buttons["목록 닫기"].exists {
+            app.collectionViews.buttons.matching(NSPredicate(format: "label CONTAINS '스타벅스'")).firstMatch.tap(); sleep(2)
+            qaDump(app, "mapsearch-picked")
+        } else { hit.tap() }
         let save = app.buttons["가볼 곳에 저장"]
         XCTAssertTrue(save.waitForExistence(timeout: 5), "장소 정보에 저장 단추가 없음")
         save.tap(); sleep(2)
         qaDump(app, "mapsave-after")
         app = qaRelaunch(app, tab: 2)
+        // 카페는 목록의 '☕️ 카페' 칸에 들어간다. 식당이 하나도 없으면 칸 없이 바로 나온다
+        let cafe = app.buttons.matching(NSPredicate(format: "label == '☕️ 카페'")).firstMatch
+        if cafe.waitForExistence(timeout: 3) { cafe.tap(); sleep(1) }
         let row = qaFindRow(app, "스타벅스")
         qaDump(app, "mapsave-list")
         XCTAssertNotNil(row, "지도에서 가볼 곳에 저장했는데 껐다 켠 목록에 없음")
         qaDeleteFromList(app, "스타벅스")
+        let food = app.buttons.matching(NSPredicate(format: "label == '🍽️ 식당'")).firstMatch
+        if food.exists { food.tap() }
     }
 
     // 메뉴를 등록하면 상세에 메뉴와 가격이 보이고 껐다 켜도 남는다

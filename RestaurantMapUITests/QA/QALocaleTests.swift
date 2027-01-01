@@ -68,9 +68,7 @@ final class QALocaleTests: XCTestCase {
             sleep(1); check(app, "add-typed")
             app.swipeUp(); sleep(1); check(app, "add-b")
             app.swipeUp(); sleep(1); check(app, "add-c")
-            let bars = app.navigationBars.allElementsBoundByIndex
-            let save = bars[bars.count - 1].buttons.allElementsBoundByIndex.last!
-            save.tap(); sleep(3)
+            qaTopRight(app).tap(); sleep(3) // 저장
             check(app, "after-save")
             for l in ["다음에", "Not Now", "Later", "Maybe Later"] where app.buttons[l].exists { app.buttons[l].firstMatch.tap(); sleep(1); break }
         } else { XCTFail("\(lang): 식당 추가 양식에 칸이 안 보임") }
@@ -85,8 +83,7 @@ final class QALocaleTests: XCTestCase {
             app.swipeUp(); sleep(1); check(app, "detail-b")
             app.swipeUp(); sleep(1); check(app, "detail-c")
             app.swipeDown(); app.swipeDown(); sleep(1)
-            let bars = app.navigationBars.allElementsBoundByIndex
-            bars[bars.count - 1].buttons.allElementsBoundByIndex.last!.tap(); sleep(1) // 편집
+            qaTopRight(app).tap(); sleep(1) // 편집
             check(app, "edit-a")
             app.swipeUp(); sleep(1); check(app, "edit-b")
             app.swipeUp(); sleep(1); check(app, "edit-c")

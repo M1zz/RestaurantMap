@@ -69,5 +69,19 @@ final class QALimitTests: XCTestCase {
         app.swipeDown()
         qaAddRestaurant(app, name: "QA한도다시", address: "QA시 한도구 5")
         XCTAssertNotNil(qaFindRow(app, "QA한도다시"), "한 곳을 지웠는데 그 자리에 새로 저장되지 않음")
+
+        // 영어로 켜서 한도 화면의 문구를 본다(다시 10곳)
+        app.terminate()
+        app = qaStart(tab: 2, lang: "en", locale: "en_US")
+        app.navigationBars.buttons.containing(.image, identifier: "plus").firstMatch.tap(); sleep(2)
+        let fields = app.textFields
+        if fields.count >= 2 && app.navigationBars.count > 1 {
+            qaType(fields.element(boundBy: 0), "QALimit Eleven")
+            qaType(fields.element(boundBy: 1), "QA Street 11")
+            qaTopRight(app).tap(); sleep(3)
+        }
+        let en = app.debugDescription; qaDump(app, "limit-en")
+        XCTAssertTrue(en.contains("10 restaurants") || en.contains("10 places"), "영어 한도 화면에 10이라는 수가 안 보임")
+        XCTAssertTrue(en.range(of: "delete|remove", options: [.regularExpression, .caseInsensitive]) != nil, "영어 한도 화면에 돈을 내지 않는 길이 안 보임")
     }
 }

@@ -80,6 +80,35 @@ final class QAButtonTests: XCTestCase {
         }
     }
 
+    // 무료 사용자가 'iCloud에서 복구' 를 누르면 무언가 알려 준다(요금제 · 로그인 안내 · 확인 창). 되돌리기 확정은 누르지 않는다
+    func testRestoreFromICloud_freeUser_responds() {
+        let app = qaStart(tab: 1)
+        qaOpenSettings(app)
+        press(app, app.buttons["iCloud에서 복구"].firstMatch, "설정-iCloud에서 복구", home: app.navigationBars["설정"])
+    }
+
+    // 상세 ▸ 공유(펼침 메뉴): 두 항목 모두 무언가 열리고 상세로 돌아온다. '맛집 카드' 는 Pro 라 무료에서는 요금제가 뜬다
+    func testDetailShareMenu() {
+        let name = qaName("QA공유")
+        var app = qaStart(tab: 2)
+        qaAddRestaurant(app, name: name)
+        for item in ["맛집 카드", "친구에게 보내기"] {
+            app = qaRelaunch(app, tab: 2)
+            qaFindRow(app, name)?.tap(); sleep(1)
+            app.buttons["공유"].firstMatch.tap()
+            let b = app.buttons[item].firstMatch
+            XCTAssertTrue(b.waitForExistence(timeout: 3), "공유 메뉴에 '\(item)' 이 없음")
+            b.tap(); sleep(3)
+            // 공유 창은 처음 뜰 때 늦을 수 있어 15초까지 더 기다린다
+            for _ in 0..<15 where !(app.buttons["나중에"].exists || app.otherElements["ActivityListView"].exists || app.navigationBars.count > 2) { sleep(1) }
+            qaDump(app, "share-\(item)")
+            let opened = app.buttons["나중에"].exists || app.otherElements["ActivityListView"].exists || app.navigationBars.count > 2
+            XCTAssertTrue(opened, "'\(item)' 을 눌렀는데 아무것도 열리지 않음")
+        }
+        app = qaRelaunch(app, tab: 2)
+        qaDeleteFromList(app, name)
+    }
+
     func testListAndDetailButtons() {
         let name = qaName("QA단추")
         var app = qaStart(tab: 2)
@@ -88,17 +117,18 @@ final class QAButtonTests: XCTestCase {
         app.terminate()
 
         // 식당 추가 양식 안의 단추
-        for item in ["새 음식 종류 만들기", "음식 종류 정리", "100점 만점으로 매기기", "위도"] {
+        for item in ["새 음식 종류 만들기", "음식 종류 정리", "100점 만점으로 매기기", "위치 고치기"] {
             app = qaStart(tab: 2)
             app.buttons["식당 추가"].firstMatch.tap()
             let nav = app.navigationBars["식당 추가"]
             _ = nav.waitForExistence(timeout: 5)
+            qaAllowSystemAlert(wait: 1)
             let el = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", item)).firstMatch
             press(app, el, "추가-\(item)", home: nav.buttons["취소"])
             app.terminate()
         }
         // 상세 화면의 단추
-        for item in ["맛집 카드", "메뉴 관리", "안 갈 곳으로"] {
+        for item in ["메뉴 관리", "안 갈 곳으로"] {
             app = qaStart(tab: 2)
             qaFindRow(app, name)?.tap(); sleep(1)
             let el = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", item)).firstMatch
@@ -116,7 +146,10 @@ final class QAButtonTests: XCTestCase {
     }
 
     func testOtherTabButtons() {
-        var app: XCUIApplication
+        // '모두 보기' · '나라별로' 는 취향을 적어야 나온다
+        var app = qaStart(tab: 4)
+        qaSetSelfTaste(app)
+        app.terminate()
         for item in ["모두 보기", "도시 고르기", "나라별로 가볼 만한 곳", "기록이 말하는 취향"] {
             app = qaStart(tab: 4)
             let el = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", item)).firstMatch
@@ -154,6 +187,7 @@ final class QAButtonTests: XCTestCase {
     func testAddForm_cuisinePicker() {
         let app = qaStart(tab: 2)
         app.buttons["식당 추가"].firstMatch.tap()
+        qaAllowSystemAlert(wait: 3) // 새로 깐 앱은 여기서 위치 권한을 묻는다
         let picker = app.buttons.matching(NSPredicate(format: "label BEGINSWITH '음식 종류,'")).firstMatch
         XCTAssertTrue(picker.waitForExistence(timeout: 5))
         picker.tap()
@@ -166,7 +200,9 @@ final class QAButtonTests: XCTestCase {
 
     // 취향 ▸ 검증된 식당 줄을 누르면 그 식당이 열리고, 돌아올 수 있다
     func testTaste_verifiedRow() {
-        let app = qaStart(tab: 4)
+        var app = qaStart(tab: 4)
+        qaSetSelfTaste(app) // 취향을 적어야 검증된 식당이 나온다
+        app = qaRelaunch(app, tab: 4)
         app.swipeUp(velocity: .slow); sleep(1)
         let rows = app.collectionViews.buttons.matching(NSPredicate(format: "label CONTAINS ' · '"))
         var row = rows.firstMatch

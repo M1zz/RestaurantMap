@@ -3,6 +3,7 @@ import XCTest
 /// QA 공용 도구. 화면 계층과 스크린샷을 결과 묶음에 붙인다.
 extension XCTestCase {
     func qaLaunch(lang: String = "ko", locale: String = "ko_KR", extra: [String] = []) -> XCUIApplication {
+        XCUIDevice.shared.orientation = .portrait
         let app = XCUIApplication()
         app.launchArguments += ["-AppleLanguages", "(\(lang))", "-AppleLocale", locale] + extra
         app.launch()
@@ -73,6 +74,9 @@ extension XCTestCase {
         let tip = app.buttons["xmark"]
         if tip.waitForExistence(timeout: 1) { tip.tap() }
         qaDismissMergeAsk(app, wait: 0)
+        // 여러 번 켜면 '같이 만들기' 초대 창이 한 번 뜬다
+        let invite = app.buttons["다음에 할게요"].firstMatch
+        if invite.exists { qaShot("beta-invite"); invite.tap(); sleep(1) }
         app.tabBars.buttons.element(boundBy: tab).tap()
         qaAllowSystemAlert(wait: 1)
         return app
@@ -82,6 +86,7 @@ extension XCTestCase {
     func qaAddRestaurant(_ app: XCUIApplication, name: String, address: String? = nil, wishlist: Bool = false, stars: Int? = nil, menu: String? = nil) {
         app.buttons["식당 추가"].firstMatch.tap()
         let nameField = qaField(app, placeholderContains: "식당 이름")
+        qaFormReady(app, nameField)
         XCTAssertTrue(nameField.waitForExistence(timeout: 8), "식당 추가 양식이 안 뜸")
         qaAllowSystemAlert(wait: 1) // 처음 열면 위치 권한을 묻는다
         qaType(nameField, name)
@@ -108,6 +113,9 @@ extension XCTestCase {
     func qaDismissSurvey(_ app: XCUIApplication, wait: TimeInterval = 3) {
         let later = app.buttons["다음에"].firstMatch
         if later.waitForExistence(timeout: wait) { later.tap(); sleep(1) }
+        // 기록이 5곳이 되면 요금제 화면이 한 번 뜬다('나중에' 로 닫는다)
+        let paywall = app.buttons["나중에"].firstMatch
+        if paywall.exists && !app.tabBars.firstMatch.isHittable { paywall.tap(); sleep(1) }
     }
 
     /// 켤 때 뜨는 '한 곳으로 합치기' 물음이 있으면 '나중에' 로 닫는다. 떴는지 돌려준다.
@@ -150,6 +158,8 @@ extension XCTestCase {
     /// 목록 탭에서 그 이름의 식당을 쓸어서 지운다(뒷정리 · 삭제 시험 공용).
     func qaDeleteFromList(_ app: XCUIApplication, _ name: String) {
         guard let row = qaFindRow(app, name, swipes: 3) else { return }
+        // 탭 막대 뒤에 걸린 줄은 쓸리지 않는다 — 위로 올리고 쓴다
+        if row.frame.maxY > app.tabBars.firstMatch.frame.minY - 10 { app.swipeUp(velocity: .slow); sleep(1) }
         row.swipeLeft()
         let del = app.buttons["지우기"].firstMatch
         if del.waitForExistence(timeout: 3) { del.tap() }
@@ -173,5 +183,49 @@ extension XCTestCase {
     func qaRelaunch(_ app: XCUIApplication, tab: Int) -> XCUIApplication {
         app.terminate()
         return qaStart(tab: tab)
+    }
+}
+
+extension XCTestCase {
+    /// 맨 앞 화면의 위 막대 오른쪽 끝 단추(저장 · 편집). 이름은 언어마다 달라 자리로 찾는다. 뒤에 깔린 막대의 단추는 눌리지 않으므로 거른다.
+    func qaTopRight(_ app: XCUIApplication) -> XCUIElement {
+        let hit = app.navigationBars.buttons.allElementsBoundByIndex.filter { $0.isHittable }
+        return hit.max { $0.frame.midX < $1.frame.midX } ?? app.navigationBars.buttons.firstMatch
+    }
+}
+
+extension XCTestCase {
+    /// 취향 탭의 '내가 생각하는 나' 에 진하기 · 자극을 4로 적는다(ko). 취향 탭에 있어야 한다.
+    func qaSetSelfTaste(_ app: XCUIApplication) {
+        let rich = app.otherElements["진하기, 담백 – 진함"].firstMatch, kick = app.otherElements["자극, 순함 – 자극적"].firstMatch
+        for _ in 0..<5 where !(rich.exists && kick.exists && kick.frame.maxY < app.tabBars.firstMatch.frame.minY) { app.swipeUp(velocity: .slow); sleep(1) }
+        for el in [rich, kick] where (el.value as? String) == "적지 않음" {
+            el.coordinate(withNormalizedOffset: CGVector(dx: 0.68, dy: 0.77)).tap(); sleep(1)
+        }
+    }
+}
+
+extension XCTestCase {
+    /// 요소를 화면 한가운데쯤(위 막대와 자판 사이)으로 옮긴다. 쓸어올리기는 많이 밀려 막대 밑에 들어가기도 한다.
+    func qaCenter(_ el: XCUIElement, _ app: XCUIApplication) {
+        for _ in 0..<8 {
+            guard el.exists else { app.swipeUp(velocity: .slow); continue }
+            let y = el.frame.midY
+            if y > 190 && y < 540 { return }
+            let move = max(-260, min(260, 360 - y))
+            let from = app.coordinate(withNormalizedOffset: CGVector(dx: 0.97, dy: 0.42))
+            from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: 0, dy: move)), withVelocity: .slow, thenHoldForDuration: 0.3)
+            sleep(1)
+        }
+    }
+}
+
+extension XCTestCase {
+    /// 추가 양식이 뜬 뒤 이름 칸이 보이게 한다. 위치가 잡히면 '혹시 여기인가요?' 목록이 길어 이름 칸이 화면 아래에 있다.
+    func qaFormReady(_ app: XCUIApplication, _ nameField: XCUIElement) {
+        guard app.navigationBars["식당 추가"].waitForExistence(timeout: 8) else { return }
+        qaAllowSystemAlert(wait: 1)
+        sleep(2)
+        for _ in 0..<4 where !(nameField.exists && nameField.isHittable) { app.swipeUp(velocity: .slow); sleep(1) }
     }
 }
