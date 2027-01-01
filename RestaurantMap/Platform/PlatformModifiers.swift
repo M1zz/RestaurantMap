@@ -136,7 +136,7 @@ extension Color {
 }
 
 #if !os(macOS)
-/// 시스템 공유 창. `ShareLink` 를 둘 수 없는 자리(시트의 메뉴 안)에서 `.sheet` 로 띄운다.
+/// 시스템 공유 창. `ShareLink` 가 창을 띄우지 못하는 자리(식당 상세의 공유 메뉴)에서 `.sheet` 로 띄운다.
 struct ShareSheet: UIViewControllerRepresentable {
     let items: [Any]
 
