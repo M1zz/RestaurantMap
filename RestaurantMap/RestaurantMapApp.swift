@@ -26,6 +26,8 @@ struct RestaurantMapApp: App {
         // 무료 한도를 먼저 정한다 — LeeoKit 이 이번 실행을 세기 전이어야 "전에 켠 적이 있나" 를 안다.
         RestaurantPlan.settleFreeLimit(priorLaunches: LeeoEngagement.shared.launchCount)
         LeeoKit.bootstrap(RestaurantMapSpec.self)
+        // 3D 장면 셋: 팁 감사 · 등급 승급 · 베타 초대 (LeeoKit 4.8). 나머지 순간은 예전 화면 그대로다.
+        LeeoStageSwitch.scenes = [.tipThanks, .gradeUp, .betaWelcome]
         // 단골 후기 공개를 심사 없이 끌 수 있는 스위치. 읽지 못하면 켠 채로 둔다.
         LeeoRemoteFlags(spec: RestaurantMapSpec.self).refreshInBackground(RestaurantFlag.self)
 
