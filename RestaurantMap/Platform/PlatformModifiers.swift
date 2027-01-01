@@ -134,3 +134,16 @@ extension Color {
     static let tertiaryBackground = Color(uiColor: .tertiarySystemBackground)
     #endif
 }
+
+#if !os(macOS)
+/// 시스템 공유 창. `ShareLink` 를 둘 수 없는 자리(시트의 메뉴 안)에서 `.sheet` 로 띄운다.
+struct ShareSheet: UIViewControllerRepresentable {
+    let items: [Any]
+
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: items, applicationActivities: nil)
+    }
+
+    func updateUIViewController(_ controller: UIActivityViewController, context: Context) {}
+}
+#endif
