@@ -1,18 +1,10 @@
 {
   "date": "2027-01-02",
-  "commit": "ec043d7",
-  "verdict": "needs-human",
-  "passed": 48,
-  "failed": 1,
-  "bugs": [
-    {
-      "id": "B1",
-      "title": "요금제 비교표가 iCloud 백업 · 복구를 무료에서 안 되는 것으로 적어, 무료라고 한 스토어 설명과 어긋난다",
-      "severity": "medium",
-      "locale": "ko, en-US",
-      "test": ""
-    }
-  ],
+  "commit": "1e92505",
+  "verdict": "pass",
+  "passed": 50,
+  "failed": 0,
+  "bugs": [],
   "notChecked": [
     "받은 링크의 '가볼 곳에 담기': App Clip 이라 실기기에서만 됨",
     "사진 찍어 남기기: 카메라는 시뮬레이터에서 못 함",
@@ -32,8 +24,8 @@
   "suspects": [
     {
       "id": "S2",
-      "title": "'방문 기록 추가' 에서 날짜와 별점만 적으면 저장이 꺼져 있고, 메뉴가 더 필요하다는 안내가 없다",
-      "severity": "medium",
+      "title": "'방문 기록 추가' 에서 날짜와 별점만 적으면 저장이 꺼져 있다. 메뉴 제목 옆에 빨간 별표가 있지만 한참 내려야 보이고, 왜 꺼졌는지 말은 없다",
+      "severity": "low",
       "locale": "ko",
       "test": "RestaurantMapUITests/QARelease53Tests/testFourDays_becomesRegular_survivesRelaunch"
     },
@@ -71,14 +63,7 @@
     "ko",
     "en-US"
   ],
-  "failures": [
-    {
-      "feature": "요금제 비교표의 백업 줄",
-      "what": "요금제 비교표를 보니 iCloud 백업 · 복구가 무료에서는 안 되는 것(—)으로 적혀 있었다. 스토어 설명은 자동 백업과 복구가 무료라고 하고, 앱에서도 무료로 복구 확인 창이 열린다",
-      "test": "",
-      "locale": "ko, en-US"
-    }
-  ],
+  "failures": [],
   "checks": [
     {
       "area": "핵심 기능",
@@ -499,7 +484,7 @@
     {
       "area": "핵심 기능",
       "feature": "주소를 적어 추가한 식당의 지도 자리",
-      "what": "지난번 실패를 다시 봤다. 현재 위치를 부산으로 두고 서울특별시 중구 세종대로 110 을 적으니 핀이 서울 세종대로(37.5744, 126.9772)에 꽂혔고, 핀을 확인하라는 안내가 나왔다. 친구에게 보내는 링크의 좌표도 서울이었다",
+      "what": "현재 위치를 부산으로 두고 서울특별시 중구 세종대로 110 을 적으니 핀이 서울 세종대로(37.5744, 126.9772)에 꽂혔고, 핀을 확인하라는 안내가 나왔다. 친구에게 보내는 링크의 좌표도 서울이었다",
       "result": "pass",
       "locale": "ko",
       "test": "RestaurantMapUITests/QAFollowUpTests/testRealAddress_pinsAtThatAddress"
@@ -531,10 +516,18 @@
     {
       "area": "핵심 기능",
       "feature": "요금제 비교표의 백업 줄",
-      "what": "요금제 비교표를 보니 iCloud 백업 · 복구가 무료에서는 안 되는 것(—)으로 적혀 있었다. 스토어 설명은 자동 백업과 복구가 무료라고 하고, 앱에서도 무료로 복구 확인 창이 열린다(스크린샷으로 확인)",
-      "result": "fail",
+      "what": "지난번 실패를 다시 봤다. 설정 ▸ Plus · Pro 보기의 '한눈에 비교' 에서 iCloud 백업 · 복구가 무료 · Plus · Pro 모두 되는 것으로 나오고, Pro 에만 있는 것은 '원할 때 직접 iCloud 백업' 이었다. Pro 혜택 목록도 같은 말이고 스토어 설명과 맞는다. 영어도 같다(그림으로 확인)",
+      "result": "pass",
       "locale": "ko, en-US",
-      "test": ""
+      "test": "RestaurantMapUITests/QALocaleTests/testLocale_ko"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "앱 켜기",
+      "what": "앱을 켜니 앞에 떴다",
+      "result": "pass",
+      "locale": "ko",
+      "test": "RestaurantMapUITests/LaunchSmokeTests/testAppLaunches"
     }
   ]
 }
