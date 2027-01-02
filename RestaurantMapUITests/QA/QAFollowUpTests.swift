@@ -163,3 +163,30 @@ final class QAFollowUpTests: XCTestCase {
         XCTAssertTrue(v.contains("s=37.5") && v.contains(",126.9"), "서울 세종대로 110 을 적었는데 저장된 자리가 서울이 아님: \(v)")
     }
 }
+
+extension QAFollowUpTests {
+    // 주소를 적고 바로 별점을 주어도, 그 별점이 저장까지 남는다(주소를 찾는 사이에 누른 것이 사라지지 않는가)
+    func testStarsRightAfterAddress_areSaved() {
+        continueAfterFailure = true
+        for (i, pause) in [UInt32(0), 1, 10].enumerated() {
+            let name = "QA별주소\(i)"
+            let app = qaStart(tab: 2)
+            app.buttons["식당 추가"].firstMatch.tap()
+            let f = qaField(app, placeholderContains: "식당 이름")
+            qaFormReady(app, f)
+            qaType(f, name)
+            qaType(qaField(app, placeholderContains: "주소"), "서울특별시 중구 세종대로 110")
+            sleep(pause)
+            let b = app.buttons["4점"]
+            qaCenter(b, app); sleep(1) // 스크롤이 멈춘 뒤 누른다
+            qaShot("stars-\(i)-before"); b.tap()
+            qaShot("stars-\(i)-tapped"); sleep(5); qaDump(app, "stars-\(i)-after5s")
+            app.navigationBars["식당 추가"].buttons["저장"].tap()
+            _ = app.navigationBars["식당 추가"].waitForNonExistence(timeout: 8)
+            qaDismissSurvey(app)
+            let row = qaFindRow(app, name)
+            XCTAssertEqual(row?.value as? String, "4점", "주소를 적고 \(pause)초 뒤 별 4개를 줬는데 저장된 별점이 다름")
+            app.terminate()
+        }
+    }
+}

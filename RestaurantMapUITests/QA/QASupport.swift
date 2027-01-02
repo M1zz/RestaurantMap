@@ -99,7 +99,8 @@ extension XCTestCase {
         }
         if let stars {
             let b = app.buttons["\(stars)점"]
-            if !b.isHittable { app.swipeUp() }
+            // 쓸어올리면 별이 위 막대 밑으로 지나쳐, 되돌아오는 스크롤 중에 눌러 빗나간다 — 가운데로 옮기고 멈춘 뒤 누른다
+            qaCenter(b, app); sleep(1)
             b.tap()
         }
         let save = app.navigationBars["식당 추가"].buttons["저장"]
