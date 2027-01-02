@@ -136,8 +136,8 @@ struct PaywallView: View {
             (String(localized: "함께한 사람으로 보기는 Pro에서 열려요"),
              String(localized: "이름을 고르면 그 사람과 간 집만 지도에 남아요. 혼자 간 집도 따로 볼 수 있어요."))
         case .backup:
-            (String(localized: "iCloud 백업은 Pro에서 열려요"),
-             String(localized: "휴대폰을 바꿔도 방문 기록과 사진을 내 iCloud에서 되살려요."))
+            (String(localized: "원할 때 직접 백업하기는 Pro에서 열려요"),
+             String(localized: "자동 백업과 복구는 무료예요. Pro에서는 원할 때 바로 한 번 더 백업할 수 있어요."))
         }
         return reasonCard(title, note)
     }
@@ -178,7 +178,7 @@ struct PaywallView: View {
                 tagline(String(localized: "다녀온 뒤 잊지 않게 알려 주고, 쌓인 기록은 지켜요."))
                 row("square.stack.3d.up", "Plus의 모든 것")
                 row("bell.badge", "다녀온 뒤 기록 알림")
-                row("icloud", "iCloud 백업 · 복구")
+                row("icloud", "원할 때 직접 iCloud 백업")
                 row("globe.asia.australia", "나라별로 가볼 만한 곳")
             }
             // 이미 이 칸 이상이면 살 것이 없다. 구독을 평생으로 바꾸는 길은 설정에 있다.
@@ -500,12 +500,14 @@ struct PlanComparisonTable: View {
             Line(title: String(localized: "단골 인정 · 나의 미슐랭"), free: .yes, plus: .yes, pro: .yes),
             Line(title: String(localized: "미식 기준 기록 · 단골 후기"), free: .yes, plus: .yes, pro: .yes),
             Line(title: String(localized: "지도 · 길찾기 · 전화"), free: .yes, plus: .yes, pro: .yes),
+            // 자동 백업과 복구는 누구나 된다. Pro 가 여는 것은 원할 때 누르는 백업뿐이다.
+            Line(title: String(localized: "iCloud 백업 · 복구"), free: .yes, plus: .yes, pro: .yes),
             Line(title: String(localized: "음식 종류 직접 추가"), free: .no, plus: .yes, pro: .yes),
             Line(title: String(localized: "기록이 말하는 취향"), free: .no, plus: .yes, pro: .yes),
             Line(title: String(localized: "미식 총평"), free: .no, plus: .yes, pro: .yes),
             Line(title: String(localized: "단골 카드"), free: .no, plus: .yes, pro: .yes),
             Line(title: String(localized: "다녀온 뒤 기록 알림"), free: .no, plus: .no, pro: .yes),
-            Line(title: String(localized: "iCloud 백업 · 복구"), free: .no, plus: .no, pro: .yes),
+            Line(title: RestaurantFeature.backup.title, free: .no, plus: .no, pro: .yes),
             Line(title: String(localized: "맛집 카드 공유"), free: .no, plus: .no, pro: .yes),
         ]
     }
@@ -635,7 +637,7 @@ extension RestaurantFeature {
         case .regularCard: String(localized: "단골 카드")
         case .avoid: String(localized: "안 갈 곳 표시")
         case .visitReminder: String(localized: "다녀온 뒤 기록 알림")
-        case .backup: String(localized: "iCloud 백업 · 복구")
+        case .backup: String(localized: "원할 때 직접 iCloud 백업")
         case .countryPicks: String(localized: "나라별로 가볼 만한 곳")
         case .placeCard: String(localized: "맛집 카드 공유")
         case .companionMap: String(localized: "함께한 사람으로 보기")
